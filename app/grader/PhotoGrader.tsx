@@ -1,0 +1,155 @@
+"use client";
+
+import { useRef, useState } from "react";
+import GradeResultPanel, { type GradeResultData } from "./GradeResult";
+
+const SAMPLE_PROMPTS: Record<string, string> = {
+  B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
+  B2: "Schreiben Sie einen Forumsbeitrag zum Thema 'Homeoffice – Vor- und Nachteile'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance.",
+};
+
+export default function PhotoGrader() {
+  const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
+  const [taskPrompt, setTaskPrompt] = useState(SAMPLE_PROMPTS.B1);
+  const [preview, setPreview] = useState("");
+  const [file, setFile] = useState<File | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const [result, setResult] = useState<GradeResultData | null>(null);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+
+  function pickImage(event: React.ChangeEvent<HTMLInputElement>) {
+    const picked = event.target.files?.[0];
+    setError("");
+    setResult(null);
+
+    if (!picked) {
+      setFile(null);
+      setPreview("");
+      return;
+    }
+
+    if (picked.size > 4 * 1024 * 1024) {
+      setError("الصورة كبيرة أوي (أكتر من ٤ ميجا). صوّرها بجودة أقل وجرّب تاني.");
+      setFile(null);
+      setPreview("");
+      return;
+    }
+
+    setFile(picked);
+    setPreview(URL.createObjectURL(picked));
+  }
+
+  async function submit(event: React.FormEvent) {
+    event.preventDefault();
+
+    if (!file) {
+      setError("اختار صورة لكتابتك الأول.");
+      return;
+    }
+
+    setLoading(true);
+    setError("");
+    setResult(null);
+
+    try {
+      const form = new FormData();
+      form.append("image", file, file.name || "handwriting.jpg");
+      form.append("level", level);
+      form.append("taskPrompt", taskPrompt);
+
+      const response = await fetch("/api/grade-photo", { method: "POST", body: form });
+      const data = await response.json();
+
+      if (!response.ok) throw new Error(data.error || "حدث خطأ أثناء التصحيح");
+
+      setResult(data as GradeResultData);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  return (
+    <section className="max-w-5xl mx-auto px-4 mt-10">
+      <div className="grid lg:grid-cols-12 gap-6">
+        <form
+          onSubmit={submit}
+          className="lg:col-span-6 bg-white p-6 rounded-2xl border border-slate-200 space-y-4 h-fit"
+        >
+          <div className="flex items-center justify-between">
+            <h2 className="text-lg font-bold">صحح خط يدك</h2>
+            <select
+              value={level}
+              onChange={(event) => {
+                const next = event.target.value as "A1" | "A2" | "B1" | "B2";
+                setLevel(next);
+                if (SAMPLE_PROMPTS[next]) setTaskPrompt(SAMPLE_PROMPTS[next]);
+              }}
+              className="border border-slate-300 rounded-lg px-3 py-1.5 text-sm font-semibold bg-slate-50"
+            >
+              <option value="A1">المستوى A1</option>
+              <option value="A2">المستوى A2</option>
+              <option value="B1">المستوى B1</option>
+              <option value="B2">المستوى B2</option>
+            </select>
+          </div>
+
+          <p className="text-sm text-slate-600 leading-relaxed">
+            صوّر الورقة اللي كتبت عليها بالألماني، وإحنا نقرا الخط ونصححه بنفس معايير جوته الأربعة.
+          </p>
+
+          <div>
+            <label className="block text-sm font-semibold mb-1.5">نص السؤال (Aufgabe):</label>
+            <textarea
+              dir="ltr"
+              rows={3}
+              value={taskPrompt}
+              onChange={(event) => setTaskPrompt(event.target.value)}
+              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              placeholder="اكتب سؤال الامتحان بالألمانية..."
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-semibold mb-1.5">صورة الكتابة:</label>
+            <input
+              ref={inputRef}
+              type="file"
+              accept="image/*"
+              capture="environment"
+              onChange={pickImage}
+              className="block w-full text-sm text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-blue-600 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-blue-700"
+            />
+            {preview && (
+              <div className="mt-3 rounded-xl border border-slate-200 overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={preview} alt="معاينة الصورة" className="w-full max-h-72 object-contain bg-slate-50" />
+              </div>
+            )}
+          </div>
+
+          {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
+
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+          >
+            {loading ? "بنقرا الخط وبنصحح..." : "قيّم الصورة"}
+          </button>
+        </form>
+
+        <div className="lg:col-span-6">
+          {!result && (
+            <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
+              ارفع صورة كتابتك، وهتلاقي هنا النص اللي اتقرا والدرجة والأخطاء.
+            </div>
+          )}
+          {result && <GradeResultPanel result={result} level={level} />}
+        </div>
+      </div>
+    </section>
+  );
+}
