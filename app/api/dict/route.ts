@@ -172,7 +172,7 @@ export async function GET(request: Request) {
     const entry = await reverseLookup(query);
     if (entry) {
       const withArabic = { ...entry, payloadArabic: undefined };
-      await writeCache(query, withArabic);
+      if (withArabic.found) await writeCache(query, withArabic);
       return NextResponse.json({ entry: withArabic, cached: false });
     }
     return NextResponse.json({
@@ -211,6 +211,6 @@ export async function GET(request: Request) {
     });
   }
 
-  await writeCache(cacheKey, entry);
+  if (entry.found) await writeCache(cacheKey, entry);
   return NextResponse.json({ entry, cached: false });
 }
