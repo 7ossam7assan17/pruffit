@@ -14,6 +14,7 @@ export default function HomePage() {
             <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
             <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <Link href="/hoeren" className="hover:text-blue-600">محاكي الاستماع</Link>
+            <Link href="/modellsatz" className="hover:text-blue-600">امتحان تجريبي</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
@@ -34,6 +35,7 @@ export default function HomePage() {
             <Link href="/lesen" className="hover:text-blue-600">Lesen</Link>
             <Link href="/hoeren" className="hover:text-blue-600">Hören</Link>
             <Link href="/sprechen" className="hover:text-blue-600">Sprechen</Link>
+            <Link href="/modellsatz" className="hover:text-blue-600">Modellsatz</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
           </div>
         </div>
@@ -47,6 +49,12 @@ export default function HomePage() {
           <SloganBand />
         </div>
         <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <Link
+            href="/modellsatz"
+            className="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"
+          >
+            امتحان تجريبي بالوقت
+          </Link>
           <Link
             href="/grader"
             className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"

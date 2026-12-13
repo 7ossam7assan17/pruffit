@@ -1,0 +1,716 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { toWav } from "@/lib/audio";
+import { READING_TESTS } from "@/lib/lesen-data";
+import { TEXTS } from "@/lib/hoeren-data";
+import { saveResult } from "@/lib/results";
+
+type Level = "B1" | "B2";
+type Stage = "intro" | "lesen" | "hoeren" | "schreiben" | "sprechen" | "done";
+
+interface SectionScore {
+  key: "lesen" | "hoeren" | "schreiben" | "sprechen";
+  label: string;
+  points: number;
+  max: number;
+  detail?: string;
+}
+
+interface WrongItem {
+  question: string;
+  chosen: string;
+  correct: string;
+  why: string;
+}
+
+interface Correction {
+  original: string;
+  corrected: string;
+  explanation_ar: string;
+}
+
+const SCHREIBEN_TASKS: Record<Level, { title: string; prompt: string; minutes: number }> = {
+  B1: {
+    title: "Schreiben – رسالة رسمية (B1)",
+    prompt:
+      "Ihre Deutschlehrerin hat Geburtstag und die Klasse möchte ihr ein Geschenk machen. Schreiben Sie eine E-Mail an die Klasse: Schlagen Sie ein Geschenk vor, erklären Sie warum, sagen Sie, wie viel jeder bezahlen soll, und schlagen Sie einen Termin für ein Treffen vor. (ca. 80 Wörter)",
+    minutes: 20,
+  },
+  B2: {
+    title: "Schreiben – منتدى (B2)",
+    prompt:
+      "Schreiben Sie einen Forumsbeitrag zum Thema „Homeoffice – Vor- und Nachteile“. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance. (ca. 150 Wörter)",
+    minutes: 30,
+  },
+};
+
+const LESEN_MINUTES = 12;
+const HOEREN_MINUTES = 10;
+const SPRECHEN_SECONDS = 120;
+const MAX_PLAYS = 2;
+
+const SPRECHEN_TASK =
+  "Teil 1: Sich vorstellen. Stellen Sie sich bitte vor. Sie können über folgende Punkte sprechen: Name, Alter, Herkunft und Wohnort, Beruf, Sprachen, Familie, Hobbys und warum Sie Deutsch lernen.";
+
+function fmt(seconds: number): string {
+  const m = Math.floor(Math.max(0, seconds) / 60);
+  const s = Math.max(0, seconds) % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+export default function ModellsatzClient() {
+  const [level, setLevel] = useState<Level>("B1");
+  const [stage, setStage] = useState<Stage>("intro");
+  const [secondsLeft, setSecondsLeft] = useState(0);
+
+  const lesenTest = useMemo(
+    () => READING_TESTS.find((test) => test.level === level) ?? READING_TESTS[0],
+    [level],
+  );
+  const hoerenTexts = level === "B1" ? TEXTS : [];
+
+  const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
+  const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
+  const [plays, setPlays] = useState<Record<string, number>>({});
+  const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
+
+  const [schreibenText, setSchreibenText] = useState("");
+  const [schreibenScore, setSchreibenScore] = useState<number | null>(null);
+  const [schreibenLoading, setSchreibenLoading] = useState(false);
+  const [schreibenError, setSchreibenError] = useState("");
+  const [schreibenCorrections, setSchreibenCorrections] = useState<Correction[]>([]);
+
+  const [recording, setRecording] = useState(false);
+  const [sprechenStatus, setSprechenStatus] = useState<"idle" | "recording" | "submitting">("idle");
+  const [sprechenScore, setSprechenScore] = useState<number | null>(null);
+  const [sprechenError, setSprechenError] = useState("");
+  const [sprechenCorrections, setSprechenCorrections] = useState<Correction[]>([]);
+  const recorderRef = useRef<MediaRecorder | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+
+  const [finalScores, setFinalScores] = useState<SectionScore[]>([]);
+  const [wrongItems, setWrongItems] = useState<WrongItem[]>([]);
+
+  const lesenCorrect = lesenTest.questions.filter((q) => lesenAnswers[q.id] === q.correctIndex).length;
+  const hoerenItems = hoerenTexts.flatMap((text) => text.items);
+  const hoerenCorrect = hoerenItems.filter((item) => hoerenAnswers[item.id] === item.correctIndex).length;
+
+  const totalItems = lesenTest.questions.length + hoerenItems.length;
+
+  const finish = useCallback(
+    (scores: SectionScore[], wrong: WrongItem[]) => {
+      const total = scores.reduce((sum, item) => sum + item.points, 0);
+      const max = scores.reduce((sum, item) => sum + item.max, 0);
+      saveResult({
+        kind: "modellsatz",
+        section: "lesen",
+        level,
+        score: Math.round(total),
+        maxScore: Math.round(max),
+        detail: {
+          sections: scores,
+          wrong,
+          total: Math.round(total),
+          max: Math.round(max),
+          passed: max > 0 && (total / max) * 100 >= 60,
+        },
+      });
+      setFinalScores(scores);
+      setWrongItems(wrong);
+      setStage("done");
+    },
+    [level],
+  );
+
+  const goToHoeren = useCallback(() => {
+    if (hoerenItems.length === 0) {
+      setStage("schreiben");
+      setSecondsLeft(SCHREIBEN_TASKS[level].minutes * 60);
+      return;
+    }
+    setStage("hoeren");
+    setSecondsLeft(HOEREN_MINUTES * 60);
+  }, [hoerenItems.length, level]);
+
+  const goToSchreiben = useCallback(() => {
+    setStage("schreiben");
+    setSecondsLeft(SCHREIBEN_TASKS[level].minutes * 60);
+  }, [level]);
+
+  const goToSprechen = useCallback(() => {
+    setStage("sprechen");
+    setSecondsLeft(SPRECHEN_SECONDS);
+  }, []);
+
+  // One countdown drives every section; at zero the section ends by itself.
+  useEffect(() => {
+    if (stage === "intro" || stage === "done") return;
+    const timer = window.setInterval(() => {
+      setSecondsLeft((current) => {
+        if (current <= 1) {
+          window.clearInterval(timer);
+          if (stage === "lesen") goToHoeren();
+          else if (stage === "hoeren") goToSchreiben();
+          else if (stage === "schreiben") goToSprechen();
+          else if (stage === "sprechen") {
+            if (recorderRef.current && recorderRef.current.state !== "inactive") recorderRef.current.stop();
+            finish(
+              buildScores(lesenCorrect, lesenTest.questions.length, hoerenCorrect, hoerenItems.length, schreibenScore, sprechenScore),
+              collectWrong(),
+            );
+          }
+          return 0;
+        }
+        return current - 1;
+      });
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [
+    stage,
+    goToHoeren,
+    goToSchreiben,
+    goToSprechen,
+    finish,
+    lesenCorrect,
+    lesenTest.questions.length,
+    hoerenCorrect,
+    hoerenItems.length,
+    schreibenScore,
+    sprechenScore,
+  ]);
+
+  function buildScores(
+    lesenRight: number,
+    lesenTotal: number,
+    hoerenRight: number,
+    hoerenTotal: number,
+    schreiben: number | null,
+    sprechen: number | null,
+  ): SectionScore[] {
+    const sections: SectionScore[] = [];
+    const lesenMax = lesenTotal > 0 ? 25 : 0;
+    const hoerenMax = hoerenTotal > 0 ? 25 : 0;
+    const rest = 100 - lesenMax - hoerenMax;
+
+    sections.push({
+      key: "lesen",
+      label: "Lesen (القراءة)",
+      points: lesenTotal > 0 ? Math.round((lesenRight / lesenTotal) * lesenMax) : 0,
+      max: lesenMax,
+      detail: `${lesenRight} من ${lesenTotal}`,
+    });
+    if (hoerenMax > 0) {
+      sections.push({
+        key: "hoeren",
+        label: "Hören (الاستماع)",
+        points: Math.round((hoerenRight / hoerenTotal) * hoerenMax),
+        max: hoerenMax,
+        detail: `${hoerenRight} من ${hoerenTotal}`,
+      });
+    }
+    sections.push({
+      key: "schreiben",
+      label: "Schreiben (الكتابة)",
+      points: schreiben === null ? 0 : Math.round((schreiben / 100) * (rest / 2)),
+      max: Math.round(rest / 2),
+      detail: schreiben === null ? "لم تُسلّم" : `${schreiben} / 100`,
+    });
+    sections.push({
+      key: "sprechen",
+      label: "Sprechen (المحادثة)",
+      points: sprechen === null ? 0 : Math.round((sprechen / 100) * (rest / 2)),
+      max: rest - Math.round(rest / 2),
+      detail: sprechen === null ? "لم تُسلّم" : `${sprechen} / 100`,
+    });
+    return sections;
+  }
+
+  function collectWrong(): WrongItem[] {
+    const wrong: WrongItem[] = [];
+    for (const question of lesenTest.questions) {
+      if (lesenAnswers[question.id] !== question.correctIndex) {
+        wrong.push({
+          question: question.text,
+          chosen: lesenAnswers[question.id] === undefined ? "بدون إجابة" : question.options[lesenAnswers[question.id]] ?? "—",
+          correct: question.options[question.correctIndex],
+          why: question.explanation_ar,
+        });
+      }
+    }
+    for (const item of hoerenItems) {
+      if (hoerenAnswers[item.id] !== item.correctIndex) {
+        wrong.push({
+          question: item.question,
+          chosen: hoerenAnswers[item.id] === undefined ? "بدون إجابة" : item.options[hoerenAnswers[item.id]] ?? "—",
+          correct: item.options[item.correctIndex],
+          why: item.explanation_ar,
+        });
+      }
+    }
+    return wrong;
+  }
+
+  async function submitSchreiben() {
+    if (schreibenText.trim().split(/\s+/).length < 15) {
+      setSchreibenError("اكتب 15 كلمة على الأقل قبل ما تخلّص القسم.");
+      return;
+    }
+    setSchreibenLoading(true);
+    setSchreibenError("");
+    try {
+      const response = await fetch("/api/grade", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ level, taskPrompt: SCHREIBEN_TASKS[level].prompt, studentText: schreibenText }),
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "فشل التصحيح");
+      setSchreibenScore(Number(data.total_score) || 0);
+      setSchreibenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
+    } catch (err: unknown) {
+      setSchreibenError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+    } finally {
+      setSchreibenLoading(false);
+    }
+  }
+
+  async function startRecording() {
+    setSprechenError("");
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
+      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
+      recorderRef.current = recorder;
+      chunksRef.current = [];
+      recorder.ondataavailable = (event) => {
+        if (event.data.size > 0) chunksRef.current.push(event.data);
+      };
+      recorder.onstop = async () => {
+        stream.getTracks().forEach((track) => track.stop());
+        const blob = new Blob(chunksRef.current, { type: chunksRef.current[0]?.type || "audio/webm" });
+        const wav = await toWav(blob);
+        await submitSprechen(wav);
+      };
+      recorder.start();
+      setRecording(true);
+      setSprechenStatus("recording");
+    } catch {
+      setSprechenError("المتصفح مش مسموح له بالميكروفون. اسمح بالميكروفون وجرّب تاني.");
+      setSprechenStatus("idle");
+    }
+  }
+
+  function stopRecording() {
+    if (recorderRef.current && recorderRef.current.state !== "inactive") recorderRef.current.stop();
+    setRecording(false);
+  }
+
+  async function submitSprechen(wav: Blob) {
+    setSprechenStatus("submitting");
+    try {
+      const form = new FormData();
+      form.append("audio", wav, "sprechen.wav");
+      form.append("level", level);
+      form.append("taskPrompt", SPRECHEN_TASK);
+      const response = await fetch("/api/sprechen", { method: "POST", body: form });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "فشل التقييم");
+      setSprechenScore(Number(data.total_score) || 0);
+      setSprechenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
+    } catch (err: unknown) {
+      setSprechenError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+    } finally {
+      setSprechenStatus("idle");
+    }
+  }
+
+  function start() {
+    setStage("lesen");
+    setSecondsLeft(LESEN_MINUTES * 60);
+    setLesenAnswers({});
+    setHoerenAnswers({});
+    setPlays({});
+    setSchreibenText("");
+    setSchreibenScore(null);
+    setSprechenScore(null);
+    setFinalScores([]);
+    setWrongItems([]);
+  }
+
+  const total = finalScores.reduce((sum, item) => sum + item.points, 0);
+  const totalMax = finalScores.reduce((sum, item) => sum + item.max, 0);
+  const pct = totalMax > 0 ? Math.round((total / totalMax) * 100) : 0;
+  const passed = pct >= 60;
+
+  const header = (
+    <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
+      <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
+        <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
+        {stage !== "intro" && stage !== "done" ? (
+          <span
+            dir="ltr"
+            className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${
+              secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"
+            }`}
+          >
+            {fmt(secondsLeft)}
+          </span>
+        ) : (
+          <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+            Modellsatz امتحان تجريبي
+          </span>
+        )}
+      </div>
+    </header>
+  );
+
+  if (stage === "intro") {
+    return (
+      <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+        {header}
+        <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h1 className="text-xl font-bold mb-2">امتحان تجريبي كامل (Modellsatz)</h1>
+            <p className="text-sm text-slate-600 leading-relaxed mb-4">
+              الأقسام بترتيب الامتحان الحقيقي، وكل قسم بوقت بيتحسب لوحده زي يوم الامتحان: Lesen ثم Hören ثم Schreiben
+              ثم Sprechen. لو الوقت خلص القسم بيتقفل لوحده، وفي الآخر بتاخد درجة لكل قسم ومجموع من 100 مع مراجعة أخطائك.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-3 mb-4">
+              {(["B1", "B2"] as Level[]).map((option) => (
+                <button
+                  key={option}
+                  type="button"
+                  onClick={() => setLevel(option)}
+                  className={`p-4 rounded-xl border text-right transition ${
+                    level === option
+                      ? "border-blue-600 bg-blue-50 text-blue-800 font-bold"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-blue-300"
+                  }`}
+                >
+                  <span className="block text-lg">{option}</span>
+                  <span className="block text-xs font-normal text-slate-500 mt-1">
+                    {option === "B1" ? "الأقسام الأربعة كاملة" : "قراءة + كتابة + محادثة (الاستماع B2 لسه مش متاح)"}
+                  </span>
+                </button>
+              ))}
+            </div>
+            <div className="text-xs text-slate-500 leading-relaxed bg-slate-50 rounded-xl p-3 mb-4">
+              التوقيت: Lesen {LESEN_MINUTES} دقيقة · {level === "B1" ? `Hören ${HOEREN_MINUTES} دقيقة · ` : ""}Schreiben{" "}
+              {SCHREIBEN_TASKS[level].minutes} دقيقة · Sprechen دقيقتين. ده نموذج مصغّر بنفس ترتيب الامتحان، والدرجة
+              محسوبة على المحتوى الموجود فعلاً.
+            </div>
+            <button
+              type="button"
+              onClick={start}
+              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+            >
+              ابدأ الامتحان
+            </button>
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  if (stage === "done") {
+    return (
+      <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+        {header}
+        <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
+          <div className={`p-6 rounded-2xl border text-center ${passed ? "bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"}`}>
+            <p className="text-sm text-slate-600 mb-1">المجموع الكلي</p>
+            <p dir="ltr" className="text-5xl font-extrabold text-slate-900">
+              {total} <span className="text-xl font-normal text-slate-400">/ {totalMax}</span>
+            </p>
+            <p className={`mt-2 font-bold ${passed ? "text-emerald-700" : "text-amber-700"}`}>
+              {passed ? "ناجح (Bestanden) 🎉" : "محتاج تحسين — جرّب تاني بعد المراجعة"}
+            </p>
+            <p className="text-xs text-slate-500 mt-2">{pct}% — النجاح من 60%.</p>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h2 className="font-bold mb-3">درجاتك في كل قسم</h2>
+            <div className="space-y-2">
+              {finalScores.map((item) => (
+                <div key={item.key} className="flex items-center justify-between text-sm bg-slate-50 rounded-xl px-4 py-2.5">
+                  <span className="font-semibold">{item.label}</span>
+                  <span dir="ltr" className="text-slate-600">
+                    {item.points} / {item.max} <span className="text-xs text-slate-400">({item.detail})</span>
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {wrongItems.length > 0 && (
+            <div className="bg-white p-6 rounded-2xl border border-slate-200">
+              <h2 className="font-bold mb-3">مراجعة الأخطاء ({wrongItems.length})</h2>
+              <div className="space-y-3">
+                {wrongItems.map((item, index) => (
+                  <div key={index} className="bg-slate-50 rounded-xl p-3 text-sm">
+                    <p className="font-semibold mb-1">{item.question}</p>
+                    <p className="text-red-600 text-xs">إجابتك: {item.chosen}</p>
+                    <p className="text-emerald-700 text-xs">الصح: {item.correct}</p>
+                    <p className="text-slate-600 text-xs mt-1 leading-relaxed">{item.why}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {(schreibenCorrections.length > 0 || sprechenCorrections.length > 0) && (
+            <div className="bg-white p-6 rounded-2xl border border-slate-200">
+              <h2 className="font-bold mb-3">تصحيح الكتابة والمحادثة</h2>
+              <div className="space-y-2">
+                {[...schreibenCorrections, ...sprechenCorrections].map((item, index) => (
+                  <div key={index} className="text-sm bg-slate-50 rounded-xl p-3">
+                    <p className="text-red-600 text-xs" dir="ltr">{item.original}</p>
+                    <p className="text-emerald-700 text-xs font-semibold" dir="ltr">{item.corrected}</p>
+                    <p className="text-slate-600 text-xs mt-1">{item.explanation_ar}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex flex-col sm:flex-row gap-3">
+            <button
+              type="button"
+              onClick={start}
+              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+            >
+              امتحان تاني
+            </button>
+            <Link
+              href="/karten"
+              className="flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+            >
+              راجع بطاقاتك
+            </Link>
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+      {header}
+      <div className="max-w-4xl mx-auto px-4 mt-6 space-y-4">
+        {stage === "lesen" && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <div className="flex items-center justify-between mb-3">
+              <h1 className="font-bold text-lg">القسم 1: Lesen</h1>
+              <span className="text-xs text-slate-500">{lesenTest.questions.length} أسئلة</span>
+            </div>
+            <p className="text-sm text-slate-600 mb-3">{lesenTest.instruction_ar}</p>
+            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-line mb-4">
+              {lesenTest.passage}
+            </div>
+            <div className="space-y-4">
+              {lesenTest.questions.map((question) => (
+                <div key={question.id}>
+                  <p className="text-sm font-semibold mb-2">{question.text}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {question.options.map((option, index) => (
+                      <button
+                        key={option}
+                        type="button"
+                        onClick={() => setLesenAnswers((prev) => ({ ...prev, [question.id]: index }))}
+                        className={`text-xs px-3 py-2 rounded-lg border transition ${
+                          lesenAnswers[question.id] === index
+                            ? "bg-blue-600 border-blue-600 text-white font-semibold"
+                            : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
+                        }`}
+                      >
+                        {option}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={goToHoeren}
+              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+            >
+              خلّصت القراءة، التالي
+            </button>
+          </div>
+        )}
+
+        {stage === "hoeren" && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h1 className="font-bold text-lg mb-3">القسم 2: Hören</h1>
+            <p className="text-sm text-slate-600 mb-4">
+              كل نص بيتسمع مرتين بس، زي الامتحان. اسمع الأول وبعدين جاوب.
+            </p>
+            <div className="space-y-6">
+              {hoerenTexts.map((text) => (
+                <div key={text.id} className="border-b border-slate-100 pb-5 last:border-0">
+                  <p className="text-sm font-semibold mb-2">{text.title}</p>
+                  <audio
+                    ref={(element) => {
+                      audioRefs.current[text.id] = element;
+                    }}
+                    src={text.audioSrc}
+                    preload="none"
+                    className="hidden"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const audio = audioRefs.current[text.id];
+                      if (!audio) return;
+                      const used = plays[text.id] ?? 0;
+                      if (used >= MAX_PLAYS) return;
+                      setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
+                      audio.currentTime = 0;
+                      void audio.play();
+                    }}
+                    disabled={(plays[text.id] ?? 0) >= MAX_PLAYS}
+                    className="text-xs bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg font-semibold disabled:bg-slate-100 disabled:text-slate-400 disabled:border-slate-200"
+                  >
+                    شغّل التسجيل ({plays[text.id] ?? 0}/{MAX_PLAYS})
+                  </button>
+                  <div className="space-y-3 mt-3">
+                    {text.items.map((item) => (
+                      <div key={item.id}>
+                        <p className="text-sm mb-1.5">{item.question}</p>
+                        <div className="flex flex-wrap gap-2">
+                          {item.options.map((option, index) => (
+                            <button
+                              key={option}
+                              type="button"
+                              onClick={() => setHoerenAnswers((prev) => ({ ...prev, [item.id]: index }))}
+                              className={`text-xs px-3 py-2 rounded-lg border transition ${
+                                hoerenAnswers[item.id] === index
+                                  ? "bg-blue-600 border-blue-600 text-white font-semibold"
+                                  : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
+                              }`}
+                            >
+                              {option}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={goToSchreiben}
+              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+            >
+              خلّصت الاستماع، التالي
+            </button>
+          </div>
+        )}
+
+        {stage === "schreiben" && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h1 className="font-bold text-lg mb-1">القسم 3: Schreiben</h1>
+            <p className="text-xs text-slate-500 mb-3">{SCHREIBEN_TASKS[level].title}</p>
+            <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-3">
+              {SCHREIBEN_TASKS[level].prompt}
+            </div>
+            <textarea
+              value={schreibenText}
+              onChange={(event) => setSchreibenText(event.target.value)}
+              rows={10}
+              dir="ltr"
+              placeholder="Schreiben Sie hier…"
+              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+            />
+            <p className="text-xs text-slate-500 mt-1">
+              {schreibenText.trim() ? schreibenText.trim().split(/\s+/).length : 0} كلمة
+            </p>
+            {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mt-2">{schreibenError}</p>}
+            {schreibenScore !== null && (
+              <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mt-2">
+                تم التصحيح: {schreibenScore} / 100 — هتلاقي التصحيحات في آخر الامتحان.
+              </p>
+            )}
+            <div className="flex flex-col sm:flex-row gap-2 mt-4">
+              <button
+                type="button"
+                onClick={() => void submitSchreiben()}
+                disabled={schreibenLoading || schreibenScore !== null}
+                className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+              >
+                {schreibenLoading ? "بيتصحح…" : schreibenScore !== null ? "اتصحح ✓" : "صحّح وسلّم"}
+              </button>
+              <button
+                type="button"
+                onClick={goToSprechen}
+                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+              >
+                التالي (Sprechen)
+              </button>
+            </div>
+          </div>
+        )}
+
+        {stage === "sprechen" && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <h1 className="font-bold text-lg mb-1">القسم 4: Sprechen</h1>
+            <p className="text-sm text-slate-600 mb-3">
+              سجّل إجابتك في دقيقتين. لو الوقت خلص قبل ما تسلّم، التسجيل بيتوقف وبيتبعت لوحده.
+            </p>
+            <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4">
+              {SPRECHEN_TASK}
+            </div>
+            {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mb-3">{sprechenError}</p>}
+            {sprechenScore !== null ? (
+              <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mb-3">
+                تم التقييم: {sprechenScore} / 100 — التصحيحات في آخر الامتحان.
+              </p>
+            ) : sprechenStatus === "submitting" ? (
+              <p className="text-sm text-slate-500 mb-3">بيتقيّم…</p>
+            ) : null}
+            <div className="flex flex-col sm:flex-row gap-2">
+              {!recording ? (
+                <button
+                  type="button"
+                  onClick={() => void startRecording()}
+                  disabled={sprechenStatus === "submitting" || sprechenScore !== null}
+                  className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+                >
+                  ابدأ التسجيل
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={stopRecording}
+                  className="flex-1 bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-xl transition"
+                >
+                  وقّف وسلّم
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() =>
+                  finish(
+                    buildScores(lesenCorrect, lesenTest.questions.length, hoerenCorrect, hoerenItems.length, schreibenScore, sprechenScore),
+                    collectWrong(),
+                  )
+                }
+                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+              >
+                شوف النتيجة
+              </button>
+            </div>
+            <p className="text-xs text-slate-500 mt-3">
+              إجمالي أسئلة القراءة والاستماع: {totalItems}. التسجيل بيتم في المتصفح ومش بيتبعت غير لما تسلّم.
+            </p>
+          </div>
+        )}
+      </div>
+    </main>
+  );
+}
