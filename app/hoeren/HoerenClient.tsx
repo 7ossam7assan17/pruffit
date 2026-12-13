@@ -5,6 +5,7 @@ import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
 import { ALL_ITEMS, TEXTS, type HoerenItem, type HoerenText } from "@/lib/hoeren-data";
+import { SectionChip } from "@/app/components/Section";
 
 const MAX_PLAYS = 2;
 
@@ -60,9 +61,7 @@ export default function HoerenClient() {
               محاكي المحادثة
             </Link>
           </div>
-          <span className="text-xs font-medium bg-purple-50 text-purple-700 px-3 py-1 rounded-full">
-            محاكي الاستماع (Hören)
-          </span>
+          <SectionChip section="hoeren" />
         </div>
       </header>
 

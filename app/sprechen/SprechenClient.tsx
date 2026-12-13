@@ -7,6 +7,7 @@ import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
 import SloganBand from "@/app/components/SloganBand";
+import { SectionChip } from "@/app/components/Section";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -215,9 +216,7 @@ export default function SprechenClient() {
               محاكي القراءة
             </Link>
           </div>
-          <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
-            محاكي المحادثة (Sprechen)
-          </span>
+          <SectionChip section="sprechen" />
         </div>
       </header>
 

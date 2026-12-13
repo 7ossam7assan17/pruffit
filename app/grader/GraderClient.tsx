@@ -7,6 +7,7 @@ import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 import PhotoGrader from "./PhotoGrader";
 import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
+import { SectionChip } from "@/app/components/Section";
 
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
@@ -74,9 +75,7 @@ export default function GraderClient() {
             <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
-            <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
-              مصحح Schreiben الذكي
-            </span>
+            <SectionChip section="schreiben" />
             <AuthStatus />
           </div>
         </div>

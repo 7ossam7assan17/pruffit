@@ -5,6 +5,7 @@ import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
 import { READING_TESTS, type Question } from "@/lib/lesen-data";
+import { SectionChip } from "@/app/components/Section";
 
 export default function LesenClient() {
   const [selectedTestId, setSelectedTestId] = useState(READING_TESTS[0].id);
@@ -74,9 +75,7 @@ export default function LesenClient() {
             <span className="text-xs font-mono bg-slate-100 px-3 py-1 rounded-full font-bold">
               {mins}:{secs}
             </span>
-            <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
-              محاكي القراءة (Lesen)
-            </span>
+            <SectionChip section="lesen" />
           </div>
         </div>
       </header>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
+import Mascot from "@/app/components/Mascot";
+import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 
 export default function HomePage() {
   return (
@@ -45,8 +47,11 @@ export default function HomePage() {
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
           اجتز امتحان جوته من أول مرة
         </h1>
-        <div className="mt-8">
-          <SloganBand />
+        <div className="mt-8 flex flex-col md:flex-row items-center gap-6">
+          <Mascot className="w-28 md:w-36 shrink-0 drop-shadow-sm" />
+          <div className="flex-1 w-full">
+            <SloganBand />
+          </div>
         </div>
         <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link
@@ -67,6 +72,28 @@ export default function HomePage() {
           >
             عرض باقات الاشتراك
           </a>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 pb-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+          {(Object.keys(SECTIONS) as SectionKey[]).map((key) => {
+            const meta = SECTIONS[key];
+            return (
+              <Link
+                key={key}
+                href={meta.href}
+                className="group bg-white border border-slate-200 rounded-2xl p-4 hover:border-slate-300 hover:shadow-sm transition"
+              >
+                <span className={`inline-flex items-center justify-center w-10 h-10 rounded-xl border ${meta.chip}`}>
+                  <SectionIcon section={key} className="w-5 h-5" />
+                </span>
+                <p className="mt-3 font-bold text-sm text-slate-900">{meta.de}</p>
+                <p className="text-xs text-slate-500">{meta.ar}</p>
+                <span className={`mt-3 block h-1 w-8 rounded-full ${meta.dot} opacity-70 group-hover:w-12 transition-all`} />
+              </Link>
+            );
+          })}
         </div>
       </section>
 
