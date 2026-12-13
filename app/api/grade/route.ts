@@ -233,13 +233,23 @@ function normalizeGrade(raw: unknown): GradeResult {
 function parseModelJson(text: string): unknown {
   const cleaned = text
     .trim()
-    .replace(/^```(?:json)?/i, "")
-    .replace(/```$/, "")
+    .replace(/```(?:json)?/gi, "")
     .trim();
 
   try {
     return JSON.parse(cleaned);
   } catch {
+    // The model sometimes wraps the object in a sentence or in stray text.
+    // Take the outermost object and try again before giving up.
+    const start = cleaned.indexOf("{");
+    const end = cleaned.lastIndexOf("}");
+    if (start !== -1 && end > start) {
+      try {
+        return JSON.parse(cleaned.slice(start, end + 1));
+      } catch {
+        return null;
+      }
+    }
     return null;
   }
 }
@@ -355,7 +365,10 @@ List every real mistake in corrections, with the exact original phrase, the corr
               responseMimeType: "application/json",
               responseSchema: RESPONSE_SCHEMA,
               temperature: 0.3,
-              maxOutputTokens: 1200,
+              // A long submission produces a long corrections list with Arabic
+              // explanations; 1200 tokens truncated the JSON and the whole
+              // attempt failed with "invalid response".
+              maxOutputTokens: 2400,
             },
           }),
         }
