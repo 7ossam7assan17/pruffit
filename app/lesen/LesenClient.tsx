@@ -112,6 +112,208 @@ Experten empfehlen daher das sogenannte hybride Modell: Zwei bis drei Tage im B�
       },
     ],
   },
+  {
+    id: "b1-teil1b",
+    level: "B1",
+    title: "Goethe B1 – Lesen Teil 1 (نص عن السكن والشغل)",
+    instruction_ar: "اقرأ النص التالي ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة:",
+    passage: `Endlich in Leipzig
+
+Hallo ihr Lieben, seit drei Monaten wohne ich jetzt in Leipzig und ich muss sagen: Die Stadt gefällt mir besser als ich gedacht habe. Ich habe die Wohnung über eine Anzeige im Internet gefunden, und sie ist sogar günstiger als meine alte Wohnung in Dortmund.
+
+Am Anfang war es stressig, weil ich gleichzeitig eine neue Arbeit gesucht habe. Zum Glück habe ich nach vier Wochen eine Stelle in einem Reisebüro gefunden. Ich arbeite jetzt von Dienstag bis Samstag, deshalb habe ich montags immer frei.
+
+Was mir hier am besten gefällt, ist der große Park direkt hinter unserem Haus. Ich gehe fast jeden Morgen dort joggen. Am Wochenende treffen wir uns oft mit den Nachbarn im Hof und kochen zusammen. Nur das Wetter ist manchmal schwierig: Es regnet hier ziemlich oft.
+
+Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unbedingt das Museum besuchen, über das alle sprechen. Ich freue mich schon sehr.`,
+    questions: [
+      {
+        id: "b1b-q1",
+        text: "1. Die neue Wohnung ist teurer als die alte.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — النص بيقول إنها أرخص من شقتها القديمة (günstiger als meine alte Wohnung).",
+      },
+      {
+        id: "b1b-q2",
+        text: "2. Sie hat sofort eine Arbeit gefunden.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — دوّرت أربع أسابيع قبل ما تلاقي شغل (nach vier Wochen).",
+      },
+      {
+        id: "b1b-q3",
+        text: "3. Am Montag arbeitet sie nicht.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — بتشتغل من الثلاثاء للسبت، ويوم الاثنين أجازة (montags immer frei).",
+      },
+      {
+        id: "b1b-q4",
+        text: "4. Ihre Schwester kommt im Sommer zu Besuch.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — أختها جايه في ديسمبر (Im Dezember).",
+      },
+    ],
+  },
+  {
+    id: "b1-teil2",
+    level: "B1",
+    title: "Goethe B1 – Lesen Teil 2 (إعلانان: مكتبة وفريق دراجات)",
+    instruction_ar: "اقرأ النصين التاليين ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
+    passage: `Text A — Stadtbibliothek Mühlheim
+
+Ab dem 1. Oktober hat die Stadtbibliothek neue Öffnungszeiten: Montag bis Freitag von 10 bis 19 Uhr, Samstag von 10 bis 14 Uhr. Am Sonntag bleibt die Bibliothek geschlossen.
+
+Für Schüler und Studenten ist die Anmeldung kostenlos, alle anderen zahlen einmalig zwölf Euro pro Jahr. Bücher können vier Wochen ausgeliehen werden. Wer ein Buch zu spät zurückbringt, zahlt pro Woche fünfzig Cent.
+
+Neu ist unser Lernraum im ersten Stock: Dort kann man in Ruhe arbeiten, es gibt WLAN und Getränke, aber keinen Lärm. Für Gruppen bitten wir um eine Anmeldung an der Information.
+
+Text B — Fahrradverleih am See
+
+Sie möchten den See mit dem Fahrrad entdecken? Bei uns leihen Sie Räder für 12 Euro pro Tag, ein Helm kostet 2 Euro extra. Für Familien gibt es ein Angebot: zwei Erwachsene und zwei Kinder zahlen zusammen 30 Euro.
+
+Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservierung ist online bis 24 Stunden vorher möglich. Bei Regen können Sie das Rad innerhalb einer Stunde kostenlos zurückgeben.`,
+    questions: [
+      {
+        id: "b1t2-q1",
+        text: "1. Am Sonntag kann man in die Bibliothek gehen.",
+        options: ["a) Richtig", "b) Falsch", "c) Das steht nicht im Text"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — النص بيقول: Am Sonntag bleibt die Bibliothek geschlossen.",
+      },
+      {
+        id: "b1t2-q2",
+        text: "2. Was ist für Studenten kostenlos?",
+        options: ["a) die Anmeldung", "b) der Lernraum", "c) die Getränke"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — Anmeldung للطلبة والدارسين مجانية، والباقي بيدفع ١٢ يورو في السنة.",
+      },
+      {
+        id: "b1t2-q3",
+        text: "3. Was kostet der Helm beim Fahrradverleih?",
+        options: ["a) nichts", "b) 2 Euro", "c) 12 Euro"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — ein Helm kostet 2 Euro extra.",
+      },
+      {
+        id: "b1t2-q4",
+        text: "4. Wann muss man das Fahrrad reservieren?",
+        options: ["a) mindestens einen Tag vorher", "b) am selben Tag", "c) nur im Geschäft"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الحجز أونلاين متاح لحد ٢٤ ساعة قبلها (bis 24 Stunden vorher).",
+      },
+    ],
+  },
+  {
+    id: "b1-teil3",
+    level: "B1",
+    title: "Goethe B1 – Lesen Teil 3 (إعلانات: اختار الإعلان المناسب)",
+    instruction_ar: "اقرأ الإعلانات الثلاثة، ثم اختر الإعلان (a أو b أو c) المناسب لكل موقف:",
+    passage: `Anzeige A — Sprachcafé im Kulturhaus
+
+Jeden Mittwoch von 18 bis 20 Uhr treffen sich in unserem Café Menschen aus vielen Ländern und sprechen Deutsch. Die Teilnahme ist kostenlos, Getränke zahlt jeder selbst. Du brauchst keine Anmeldung, komm einfach vorbei. Das Café ist für alle Niveaus von A2 bis C1 geeignet.
+
+Anzeige B — Nachhilfe Deutsch, Klasse 5 bis 10
+
+Studentin (Lehramt Deutsch) gibt Nachhilfe für Schülerinnen und Schüler der Klassen 5 bis 10. Einzelunterricht, 20 Euro pro Stunde, auch samstags. Wir arbeiten an Grammatik, Aufsätzen und Prüfungsvorbereitung. Nur für Schüler, keine Kurse für Erwachsene.
+
+Anzeige C — Deutsch für den Beruf, Abendkurs
+
+Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mails, Telefonate. Dienstags und donnerstags 19 bis 21 Uhr, zehn Wochen, 180 Euro. Kleine Gruppen bis acht Personen. Voraussetzung: Niveau B1. Anmeldung online.`,
+    questions: [
+      {
+        id: "b1t3-q1",
+        text: "1. Sie sind B1 und wollen abends Deutsch für die Arbeit lernen.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — إعلان C مخصص للموظفين (Deutsch für den Beruf)، مسائي وبمستوى B1.",
+      },
+      {
+        id: "b1t3-q2",
+        text: "2. Ihr Sohn ist in der 8. Klasse und braucht Hilfe in Grammatik.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — إعلان B للطلبة من الصف ٥ لـ ١٠.",
+      },
+      {
+        id: "b1t3-q3",
+        text: "3. Sie wollen ohne Anmeldung und ohne Kosten mit Leuten Deutsch sprechen.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — إعلان A مجاني بدون تسجيل (keine Anmeldung).",
+      },
+      {
+        id: "b1t3-q4",
+        text: "4. Sie sind A2 und suchen einen Intensivkurs am Abend für den Beruf.",
+        options: ["a) Anzeige A passt, B und C nicht", "b) Anzeige C passt nicht, weil B1 verlangt wird", "c) Keine der Anzeigen passt"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — إعلان C بيطلب B1، فمش مناسب لمستوى A2.",
+      },
+    ],
+  },
+  {
+    id: "b2-teil1",
+    level: "B2",
+    title: "Goethe B2 – Lesen Teil 1 (مقال عن العمل التطوعي)",
+    instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
+    passage: `Ehrenamt: Zwischen Engagement und Überforderung
+
+In Deutschland engagieren sich laut einer aktuellen Erhebung rund 29 Millionen Menschen ehrenamtlich, also mehr als ein Drittel der Bevölkerung ab 14 Jahren. Besonders verbreitet ist das Engagement im Sport, in der Kirche und im sozialen Bereich. Viele Kommunen sind inzwischen auf diese Arbeit angewiesen: Ohne Freiwillige gäbe es in zahlreichen Orten weder eine Bücherei noch eine Feuerwehr.
+
+Die Motive der Helfenden sind unterschiedlich. Wer neu in eine Stadt zieht, nutzt das Ehrenamt oft, um Kontakte zu knüpfen. Andere möchten etwas zurückgeben, weil sie selbst einmal Unterstützung erhalten haben. Wieder andere erhoffen sich einen Vorteil im Beruf, etwa praktische Erfahrung für die Bewerbung.
+
+Allerdings warnen Fachleute vor einer Entwicklung, die leicht übersehen wird: In Regionen, in denen die Zahl der Freiwilligen sinkt, übernehmen die verbliebenen Helfer immer mehr Aufgaben. Aus Engagement wird Verpflichtung, und aus Verpflichtung wird Überforderung. Studien zeigen, dass die Bereitschaft zu helfen deutlich zurückgeht, wenn sich Freiwillige ausgenutzt fühlen.
+
+Experten empfehlen deshalb, Ehrenamt klar von bezahlter Arbeit zu trennen: feste Zeiten, klare Aufgaben und eine ehrliche Anerkennung. Wer Freiwillige wie kostenlose Arbeitskräfte behandelt, verliert sie langfristig.`,
+    questions: [
+      {
+        id: "b2t1-q1",
+        text: "1. Warum sind viele Kommunen auf Freiwillige angewiesen?",
+        options: [
+          "a) Weil sie sonst bestimmte Angebote nicht mehr finanzieren könnten.",
+          "b) Weil Freiwillige besser ausgebildet sind als Angestellte.",
+          "c) Weil es gesetzlich vorgeschrieben ist.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص بيقول إن من غير المتطوعين مفيش مكتبة ولا مطافئ في أماكن كتير، يعني الخدمات مش هتتكفل.",
+      },
+      {
+        id: "b2t1-q2",
+        text: "2. Welches Motiv nennt der Text NICHT?",
+        options: [
+          "a) Kontakte in einer neuen Stadt finden",
+          "b) etwas zurückgeben wollen",
+          "c) eine bezahlte Stelle im Verein bekommen",
+        ],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — النص ذكر المعارف ورد الجميل والخبرة للسي في، لكن ما ذكرش وظيفة مدفوعة في الجمعية.",
+      },
+      {
+        id: "b2t1-q3",
+        text: "3. Was ist laut Text das Problem in manchen Regionen?",
+        options: [
+          "a) Es kommen zu viele Freiwillige auf einmal.",
+          "b) Weniger Helfer müssen immer mehr Aufgaben übernehmen.",
+          "c) Die Kommunen zahlen keine Versicherung mehr.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — عدد المتطوعين بيقل، والباقي بياخدوا مهام أكتر لحد ما يحسّوا بالإرهاق.",
+      },
+      {
+        id: "b2t1-q4",
+        text: "4. Was empfehlen die Experten?",
+        options: [
+          "a) Ehrenamt wie bezahlte Arbeit zu behandeln, mit klaren Zeiten und Aufgaben.",
+          "b) Freiwilligenarbeit ganz abzuschaffen.",
+          "c) Nur noch berufliche Erfahrung als Motiv zuzulassen.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — نصحوا بفصل التطوع عن الشغل المدفوع، بمواعيد ومهام واضحة وتقدير حقيقي.",
+      },
+    ],
+  },
 ];
 
 export default function LesenClient() {
@@ -154,6 +356,9 @@ export default function LesenClient() {
             <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
             <Link href="/grader" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
+            </Link>
+            <Link href="/hoeren" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              محاكي الاستماع
             </Link>
           </div>
           <div className="flex items-center gap-3">
