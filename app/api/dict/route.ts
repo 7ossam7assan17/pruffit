@@ -1,0 +1,208 @@
+import { NextResponse } from "next/server";
+import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
+
+// Dictionary lookup with German Wiktionary as the only source of meaning.
+// Nothing here invents a translation: if Wiktionary has no Arabic translation
+// for the word, the answer says so.
+
+interface Entry {
+  word: string;
+  article: string | null;
+  plural: string | null;
+  meanings: string[];
+  ipa: string | null;
+  examples: { de: string; source: string }[];
+  source: string;
+  sourceUrl: string;
+  found: boolean;
+  note_ar?: string;
+}
+
+const CACHE_TABLE = `${SUPABASE_URL}/rest/v1/dictionary`;
+const HEADERS = {
+  apikey: SUPABASE_KEY,
+  Authorization: `Bearer ${SUPABASE_KEY}`,
+  "Content-Type": "application/json",
+};
+
+const ARABIC = /[\u0600-\u06FF]/;
+
+function normalize(input: string): string {
+  return input.trim().replace(/\s+/g, " ");
+}
+
+function capitalize(word: string): string {
+  return word.charAt(0).toLocaleUpperCase("de-DE") + word.slice(1);
+}
+
+function parseWikitext(word: string, wikitext: string): Entry {
+  const arabic = [...wikitext.matchAll(/\{\{Ü\|ar\|([^}|\n]+)/g)].map((match) => match[1].trim());
+  const genus = /Genus=([mfn])/.exec(wikitext)?.[1] ?? null;
+  const plural = /Nominativ Plural=([^|\n}]+)/.exec(wikitext)?.[1]?.trim() ?? null;
+  const ipa = /\{\{Lautschrift\|([^}|\n]+)/.exec(wikitext)?.[1]?.trim() ?? null;
+  const examples = [...wikitext.matchAll(/\{\{Beispiel\|1=([^}\n]+)/g)]
+    .map((match) => match[1].trim())
+    .filter((line) => line.length > 8)
+    .slice(0, 1)
+    .map((line) => ({ de: line, source: "wiktionary" }));
+
+  const article = genus === "m" ? "der" : genus === "f" ? "die" : genus === "n" ? "das" : null;
+
+  return {
+    word,
+    article,
+    plural,
+    meanings: [...new Set(arabic)].slice(0, 6),
+    ipa,
+    examples,
+    source: "de.wiktionary.org",
+    sourceUrl: `https://de.wiktionary.org/wiki/${encodeURIComponent(word)}`,
+    found: arabic.length > 0,
+    note_ar:
+      arabic.length === 0
+        ? "الكلمة موجودة في ويكشنري الألماني بس من غير ترجمة عربية، فمش هنخترع معنى."
+        : undefined,
+  };
+}
+
+async function fetchWiktionary(word: string): Promise<Entry | null> {
+  const url = `https://de.wiktionary.org/w/api.php?action=parse&format=json&prop=wikitext&redirects=1&page=${encodeURIComponent(word)}`;
+  try {
+    const response = await fetch(url, { headers: { "User-Agent": "Pruffit/1.0 (Goethe exam practice)" } });
+    if (!response.ok) return null;
+    const data = (await response.json()) as { parse?: { wikitext?: { "*"?: string }; title?: string } };
+    const wikitext = data.parse?.wikitext?.["*"];
+    if (!wikitext) return null;
+    return parseWikitext(data.parse?.title ?? word, wikitext);
+  } catch {
+    return null;
+  }
+}
+
+async function readCache(word: string): Promise<Entry | null> {
+  try {
+    const response = await fetch(
+      `${CACHE_TABLE}?word=eq.${encodeURIComponent(word.toLowerCase())}&select=payload&limit=1`,
+      { headers: HEADERS, cache: "no-store" },
+    );
+    if (!response.ok) return null;
+    const rows = (await response.json()) as { payload?: Entry }[];
+    return rows[0]?.payload ?? null;
+  } catch {
+    return null;
+  }
+}
+
+async function writeCache(word: string, entry: Entry): Promise<void> {
+  try {
+    await fetch(CACHE_TABLE, {
+      method: "POST",
+      headers: { ...HEADERS, Prefer: "resolution=merge-duplicates" },
+      body: JSON.stringify([
+        {
+          word: word.toLowerCase(),
+          // `arabic` is a flat copy of the meanings so the reverse lookup can
+          // search it with a plain ilike filter.
+          payload: { ...entry, arabic: entry.meanings.join(" ، ") },
+          source: entry.source,
+          updated_at: new Date().toISOString(),
+        },
+      ]),
+    });
+  } catch {
+    // a cache miss is not an error for the learner
+  }
+}
+
+// Arabic to German: look in the cache first, then ask Wiktionary for German
+// entries whose Arabic translation matches the query exactly.
+async function reverseLookup(query: string): Promise<Entry | null> {
+  try {
+    const response = await fetch(
+      `${CACHE_TABLE}?select=payload&payload->>arabic=ilike.*${encodeURIComponent(query)}*&limit=3`,
+      { headers: HEADERS, cache: "no-store" },
+    );
+    if (response.ok) {
+      const rows = (await response.json()) as { payload?: Entry }[];
+      if (rows[0]?.payload) return rows[0].payload;
+    }
+  } catch {
+    // fall through to the live search
+  }
+
+  try {
+    const searchUrl = `https://de.wiktionary.org/w/api.php?action=query&format=json&list=search&srlimit=5&srsearch=${encodeURIComponent(`insource:"${query}"`)}`;
+    const response = await fetch(searchUrl, { headers: { "User-Agent": "Pruffit/1.0" } });
+    if (!response.ok) return null;
+    const data = (await response.json()) as { query?: { search?: { title: string }[] } };
+    for (const item of data.query?.search ?? []) {
+      const entry = await fetchWiktionary(item.title);
+      if (entry?.meanings.some((meaning) => meaning.includes(query))) {
+        await writeCache(item.title, entry);
+        return entry;
+      }
+    }
+  } catch {
+    // no match
+  }
+  return null;
+}
+
+export async function GET(request: Request) {
+  const url = new URL(request.url);
+  const query = normalize(url.searchParams.get("q") ?? "");
+  if (!query) return NextResponse.json({ error: "اكتب كلمة الأول." }, { status: 400 });
+  if (query.length > 60) return NextResponse.json({ error: "الكلمة طويلة أوي." }, { status: 400 });
+
+  const isArabic = ARABIC.test(query);
+  const cacheKey = query.toLowerCase();
+
+  const cached = await readCache(cacheKey);
+  if (cached) return NextResponse.json({ entry: cached, cached: true });
+
+  if (isArabic) {
+    const entry = await reverseLookup(query);
+    if (entry) {
+      const withArabic = { ...entry, payloadArabic: undefined };
+      await writeCache(query, withArabic);
+      return NextResponse.json({ entry: withArabic, cached: false });
+    }
+    return NextResponse.json({
+      entry: {
+        word: query,
+        article: null,
+        plural: null,
+        meanings: [],
+        ipa: null,
+        examples: [],
+        source: "de.wiktionary.org",
+        sourceUrl: "https://de.wiktionary.org/",
+        found: false,
+        note_ar: "مالقيناش الكلمة دي في ويكشنري بترجمة ألمانية. جرّب تكتبها بالألماني.",
+      } satisfies Entry,
+      cached: false,
+    });
+  }
+
+  const entry = await fetchWiktionary(capitalize(query));
+  if (!entry) {
+    return NextResponse.json({
+      entry: {
+        word: query,
+        article: null,
+        plural: null,
+        meanings: [],
+        ipa: null,
+        examples: [],
+        source: "de.wiktionary.org",
+        sourceUrl: `https://de.wiktionary.org/wiki/${encodeURIComponent(query)}`,
+        found: false,
+        note_ar: "الكلمة مش موجودة في ويكشنري الألماني. اتأكد من الحروف أو جرّب صيغة تانية للكلمة.",
+      } satisfies Entry,
+      cached: false,
+    });
+  }
+
+  await writeCache(cacheKey, entry);
+  return NextResponse.json({ entry, cached: false });
+}

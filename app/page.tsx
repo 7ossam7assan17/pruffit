@@ -17,6 +17,7 @@ export default function HomePage() {
             <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <Link href="/hoeren" className="hover:text-blue-600">محاكي الاستماع</Link>
             <Link href="/modellsatz" className="hover:text-blue-600">امتحان تجريبي</Link>
+            <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
@@ -38,6 +39,7 @@ export default function HomePage() {
             <Link href="/hoeren" className="hover:text-blue-600">Hören</Link>
             <Link href="/sprechen" className="hover:text-blue-600">Sprechen</Link>
             <Link href="/modellsatz" className="hover:text-blue-600">Modellsatz</Link>
+            <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
           </div>
         </div>
