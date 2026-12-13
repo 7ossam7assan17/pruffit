@@ -5,6 +5,7 @@ import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { addCorrections } from "@/lib/cards";
 import AskGrader from "@/app/components/AskGrader";
+import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
 
 const LEVEL = "B1" as const;
 const MAX_TURNS = 4;
@@ -63,6 +64,8 @@ export default function Teil2Client() {
   const [status, setStatus] = useState<Status>("idle");
   const [seconds, setSeconds] = useState(0);
   const [error, setError] = useState("");
+  const [voiceState, setVoiceState] = useState<"idle" | "loading" | "playing">("idle");
+  const [voiceError, setVoiceError] = useState("");
   const [result, setResult] = useState<Teil2Result | null>(null);
   const [askText, setAskText] = useState("");
 
@@ -97,23 +100,25 @@ export default function Teil2Client() {
     return () => window.clearInterval(timer);
   }, [status]);
 
-  function speak(text: string) {
-    if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
-
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "de-DE";
-    utterance.rate = 0.95;
-
-    const germanVoice = window.speechSynthesis
-      .getVoices()
-      .find((voice) => voice.lang?.toLowerCase().startsWith("de"));
-    if (germanVoice) utterance.voice = germanVoice;
-
-    window.speechSynthesis.speak(utterance);
+  async function speak(text: string) {
+    if (!text.trim()) return;
+    setVoiceState("loading");
+    setVoiceError("");
+    const outcome = await speakGerman(text);
+    setVoiceState(outcome === "failed" ? "idle" : "playing");
+    if (outcome === "failed") {
+      setVoiceError(
+        "الصوت مش شغال على الجهاز ده دلوقتي. لو انت على آيفون اتأكد إن زرار الصامت (الجنب) مش مقفول، وجرّب زرار \"اسمع تاني\". النص الألماني مكتوب تحت تقدر تقراه.",
+      );
+    }
+    if (outcome === "audio") {
+      window.setTimeout(() => setVoiceState("idle"), 1500);
+    }
   }
 
   function startConversation() {
+    // Runs inside the tap so iOS lets the audio element play afterwards.
+    unlockAudio();
     const opening: Turn = { role: "partner", text: OPENING_DE };
     historyRef.current = [opening];
     setHistory([opening]);
@@ -225,7 +230,7 @@ export default function Teil2Client() {
   }
 
   function restart() {
-    if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+    stopSpeaking();
     historyRef.current = [];
     turnRef.current = 0;
     setHistory([]);
@@ -326,10 +331,11 @@ export default function Teil2Client() {
                       {item.role === "partner" && (
                         <button
                           type="button"
-                          onClick={() => speak(item.text)}
-                          className="text-xs text-blue-600 hover:underline"
+                          onClick={() => void speak(item.text)}
+                          disabled={voiceState === "loading"}
+                          className="text-xs font-semibold text-blue-600 hover:underline disabled:text-slate-400 disabled:no-underline"
                         >
-                          اسمع تاني
+                          {voiceState === "loading" ? "بنجهز الصوت…" : "اسمع تاني"}
                         </button>
                       )}
                     </div>
@@ -337,6 +343,11 @@ export default function Teil2Client() {
                   </div>
                 ))}
                 {busy && <p className="text-sm text-slate-500">لحظة…</p>}
+                {voiceError && (
+                  <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-3 leading-relaxed">
+                    {voiceError}
+                  </p>
+                )}
               </div>
             )}
           </div>

@@ -1,0 +1,91 @@
+"use client";
+
+// German speech playback that works on a phone.
+//
+// iPhone Safari drops the browser voice (window.speechSynthesis) in several
+// situations: the silent switch is on, the audio session was just used by the
+// recorder, or speak() is called outside a tap. So the primary path is a real
+// audio file from /api/tts played through an <audio> element that we unlock
+// inside the first tap. The browser voice stays as a fallback.
+
+const SILENT_WAV =
+  "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAABErAAABAAgAZGF0YQAAAAA=";
+
+let audioEl: HTMLAudioElement | null = null;
+let unlocked = false;
+
+export function getAudioElement(): HTMLAudioElement {
+  if (!audioEl) {
+    audioEl = new Audio();
+    audioEl.preload = "auto";
+  }
+  return audioEl;
+}
+
+// Call synchronously inside a tap handler, before any await, so iOS marks the
+// element as user-activated and later programmatic play() calls are allowed.
+export function unlockAudio(): void {
+  if (unlocked || typeof window === "undefined") return;
+  unlocked = true;
+  const el = getAudioElement();
+  el.src = SILENT_WAV;
+  el.play().catch(() => {
+    unlocked = false;
+  });
+}
+
+function browserVoice(text: string): boolean {
+  if (typeof window === "undefined" || !window.speechSynthesis) return false;
+  try {
+    const synth = window.speechSynthesis;
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "de-DE";
+    utterance.rate = 0.95;
+    const voice = synth.getVoices().find((item) => item.lang?.toLowerCase().startsWith("de"));
+    if (voice) utterance.voice = voice;
+    // iOS drops an utterance when cancel() runs right before speak().
+    if (synth.speaking || synth.pending) {
+      synth.cancel();
+      window.setTimeout(() => synth.speak(utterance), 60);
+    } else {
+      synth.speak(utterance);
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export type SpeakOutcome = "audio" | "browser" | "failed";
+
+export async function speakGerman(text: string): Promise<SpeakOutcome> {
+  if (!text.trim()) return "failed";
+  const el = getAudioElement();
+
+  try {
+    const response = await fetch("/api/tts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    if (!response.ok) throw new Error("tts failed");
+    const blob = await response.blob();
+    if (blob.size < 1000) throw new Error("empty audio");
+    const url = URL.createObjectURL(blob);
+    el.src = url;
+    el.onended = () => URL.revokeObjectURL(url);
+    await el.play();
+    return "audio";
+  } catch {
+    return browserVoice(text) ? "browser" : "failed";
+  }
+}
+
+export function stopSpeaking(): void {
+  try {
+    getAudioElement().pause();
+  } catch {
+    // nothing to stop
+  }
+  if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+}
