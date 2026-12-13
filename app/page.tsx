@@ -10,6 +10,7 @@ export default function HomePage() {
             <a href="#features" className="hover:text-blue-600">المزايا</a>
             <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
             <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
+            <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <Link

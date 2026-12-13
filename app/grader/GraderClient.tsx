@@ -76,9 +76,17 @@ export default function GraderClient() {
       <header className="bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
           <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
-          <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
-            مصحح Schreiben الذكي
-          </span>
+          <div className="flex items-center gap-4">
+            <Link href="/sprechen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              محاكي المحادثة
+            </Link>
+            <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              محاكي القراءة
+            </Link>
+            <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+              مصحح Schreiben الذكي
+            </span>
+          </div>
         </div>
       </header>
 
@@ -152,7 +160,7 @@ export default function GraderClient() {
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
                   <span className="text-sm text-slate-500 block">الدرجة المتوقعة</span>
-                  <span className="text-4xl font-extrabold text-slate-900">
+                  <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
                 </div>
@@ -171,7 +179,7 @@ export default function GraderClient() {
                   <div key={key} className="bg-slate-50 p-3 rounded-xl">
                     <div className="flex justify-between text-sm font-semibold mb-1">
                       <span>{CRITERIA_LABELS[key] || key}</span>
-                      <span className="text-blue-600">{item.score} / {item.max}</span>
+                      <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
                     </div>
                     <p className="text-xs text-slate-600">{item.comment_ar}</p>
                   </div>
