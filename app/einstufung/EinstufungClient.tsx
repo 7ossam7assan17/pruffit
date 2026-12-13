@@ -1,0 +1,316 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+
+import {
+  judge,
+  LEVEL_AR,
+  LEVELS,
+  MAX_QUESTIONS,
+  nextLevel,
+  nextQuestion,
+  presented,
+  questionById,
+  TIME_LIMIT_SECONDS,
+  type AnsweredQuestion,
+  type PlacementLevel,
+  type PlacementVerdict,
+} from "@/lib/placement";
+import Mascot from "@/app/components/Mascot";
+
+const STORAGE_KEY = "pruffit.placement.v1";
+
+interface StoredPlacement {
+  level: PlacementLevel;
+  takenAt: number;
+  total: number;
+  correct: number;
+}
+
+function readStored(): StoredPlacement | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as StoredPlacement;
+    if (!parsed || !LEVELS.includes(parsed.level)) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+type Stage = "intro" | "question" | "done";
+
+export default function EinstufungClient() {
+  const [stage, setStage] = useState<Stage>("intro");
+  const [asked, setAsked] = useState<string[]>([]);
+  const [answers, setAnswers] = useState<AnsweredQuestion[]>([]);
+  const [level, setLevel] = useState<PlacementLevel>("A2");
+  const [secondsLeft, setSecondsLeft] = useState(TIME_LIMIT_SECONDS);
+  const [verdict, setVerdict] = useState<PlacementVerdict | null>(null);
+  const [stored, setStored] = useState<StoredPlacement | null>(null);
+  const finished = useRef(false);
+
+  useEffect(() => {
+    setStored(readStored());
+  }, []);
+
+  const currentId = asked[asked.length - 1];
+  const current = useMemo(() => (currentId ? questionById(currentId) ?? null : null), [currentId]);
+  const view = useMemo(() => (current ? presented(current) : null), [current]);
+
+  const finish = useCallback(
+    (finalAnswers: AnsweredQuestion[]) => {
+      if (finished.current) return;
+      finished.current = true;
+      const result = judge(finalAnswers);
+      setVerdict(result);
+      setStage("done");
+      if (typeof window !== "undefined") {
+        try {
+          window.localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify({
+              level: result.level,
+              takenAt: Date.now(),
+              total: result.total,
+              correct: result.correct,
+            } satisfies StoredPlacement),
+          );
+        } catch {
+          // storage blocked: the verdict still shows on this screen
+        }
+      }
+    },
+    [],
+  );
+
+  // One clock for the whole attempt: ten minutes, then the test closes itself
+  // with the answers given so far.
+  useEffect(() => {
+    if (stage !== "question") return;
+    if (secondsLeft <= 0) {
+      finish(answers);
+      return;
+    }
+    const timer = window.setTimeout(() => setSecondsLeft((value) => value - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [stage, secondsLeft, answers, finish]);
+
+  function start() {
+    finished.current = false;
+    const first = nextQuestion([], "A2");
+    setAsked(first ? [first.id] : []);
+    setAnswers([]);
+    setLevel(first?.level ?? "A2");
+    setSecondsLeft(TIME_LIMIT_SECONDS);
+    setVerdict(null);
+    setStage("question");
+  }
+
+  function answer(choiceIndex: number) {
+    if (!current || !view) return;
+    const isCorrect = choiceIndex === view.correctIndex;
+    const nextAnswers = [...answers, { id: current.id, level: current.level, correct: isCorrect }];
+    setAnswers(nextAnswers);
+
+    const nextLevelWanted = nextLevel(current.level, isCorrect);
+    setLevel(nextLevelWanted);
+
+    const following = nextQuestion([...asked, current.id], nextLevelWanted);
+    if (!following || nextAnswers.length >= MAX_QUESTIONS) {
+      finish(nextAnswers);
+      return;
+    }
+    setAsked([...asked, following.id]);
+  }
+
+  const minutes = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+  const seconds = String(secondsLeft % 60).padStart(2, "0");
+
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+      <header className="bg-white border-b border-slate-200 sticky top-0 z-10">
+        <div className="max-w-3xl mx-auto px-4 h-14 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
+            <Link href="/plan" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              خطة الأسبوع
+            </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
+          </div>
+          {stage === "question" ? (
+            <span
+              dir="ltr"
+              className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"}`}
+            >
+              {minutes}:{seconds}
+            </span>
+          ) : (
+            <span className="text-xs font-medium bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full">
+              تحديد المستوى
+            </span>
+          )}
+        </div>
+      </header>
+
+      <div className="max-w-3xl mx-auto px-4 mt-8">
+        {stage === "intro" && (
+          <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
+            <div className="flex items-start gap-5">
+              <Mascot className="w-20 shrink-0" />
+              <div className="flex-1">
+                <h1 className="text-xl font-bold mb-2">امتحان تحديد المستوى</h1>
+                <p className="text-sm text-slate-600 leading-relaxed mb-3">
+                  عشرة أسئلة في عشر دقايق. السؤال اللي بعده بيتحدد من إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما
+                  نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع يقولك تبدأ منين.
+                </p>
+                <ul className="text-xs text-slate-500 space-y-1 mb-4">
+                  <li>• عشرة أسئلة بالظبط، أو عشر دقايق، أيهما أقرب.</li>
+                  <li>• مفيش شرح أثناء الأسئلة، وفي الآخر بتشوف كل سؤال وإجابته الصح.</li>
+                  <li>• الحكم على أساس إجاباتك نفسها، مش على تخمين.</li>
+                </ul>
+                {stored && (
+                  <p className="text-xs bg-slate-50 border border-slate-200 rounded-lg p-2 mb-4">
+                    آخر مرة عملته: مستواك كان{" "}
+                    <span dir="ltr" className="font-bold">{stored.level}</span> ({stored.correct}/{stored.total}).
+                  </p>
+                )}
+                <button
+                  type="button"
+                  onClick={start}
+                  className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition"
+                >
+                  ابدأ الامتحان
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {stage === "question" && current && view && (
+          <div className="space-y-4">
+            <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft">
+              <div className="flex items-center justify-between text-xs text-slate-500 mb-2">
+                <span>سؤال {answers.length + 1} من {MAX_QUESTIONS}</span>
+                <span dir="ltr" className="font-bold text-slate-700">{current.level}</span>
+              </div>
+              <div className="h-1.5 rounded-full bg-slate-200 overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-blue-600 transition-all"
+                  style={{ width: `${((answers.length + 1) / MAX_QUESTIONS) * 100}%` }}
+                />
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <p dir="ltr" className="text-lg font-semibold leading-8 text-slate-900 mb-5">
+                {current.prompt}
+              </p>
+              <div className="space-y-2">
+                {view.options.map((option, index) => (
+                  <button
+                    key={option}
+                    type="button"
+                    onClick={() => answer(index)}
+                    className="w-full text-right bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 rounded-xl px-4 py-3 text-sm font-medium transition"
+                  >
+                    <span dir="ltr" className="block">{option}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+            <p className="text-[11px] text-slate-400">
+              مفيش رجوع لسؤال فات — ده اللي بيخلي الاختبار تكيفي وسريع.
+            </p>
+          </div>
+        )}
+
+        {stage === "done" && verdict && (
+          <div className="space-y-4">
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
+              <p className="text-xs text-slate-500 mb-1">مستواك التقديري</p>
+              <div className="flex items-end gap-3 mb-2">
+                <span dir="ltr" className="text-4xl font-extrabold text-blue-600">{verdict.level}</span>
+                <span className="text-sm font-semibold text-slate-700 mb-1">{LEVEL_AR[verdict.level]}</span>
+              </div>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                جاوبت صح <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
+                <span dir="ltr" className="font-bold">{verdict.total}</span>. الحكم هو أعلى مستوى جاوبت فيه
+                سؤالين على الأقل بنسبة ٦٠٪ أو أكتر.
+                {!verdict.enoughData && " عدد الأسئلة قليل، فخد الرقم ده كبداية مش حكم نهائي."}
+              </p>
+              <div className="flex flex-wrap gap-2 mt-4">
+                <Link href="/plan" className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition">
+                  ابدأ خطة الأسبوع
+                </Link>
+                <Link href="/modellsatz" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
+                  امتحان تجريبي كامل
+                </Link>
+                <button
+                  type="button"
+                  onClick={start}
+                  className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition"
+                >
+                  أعد الاختبار
+                </button>
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">إجاباتك مستوى بمستوى</h2>
+              <div className="space-y-2">
+                {LEVELS.map((candidate) => {
+                  const stat = verdict.perLevel[candidate];
+                  const pct = stat.asked > 0 ? Math.round((stat.correct / stat.asked) * 100) : 0;
+                  return (
+                    <div key={candidate} className="flex items-center gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                      <span dir="ltr" className="text-sm font-extrabold text-slate-700 w-8">{candidate}</span>
+                      <span className="flex-1 h-2 rounded-full bg-slate-200 overflow-hidden">
+                        <span
+                          className={`block h-full rounded-full ${pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                          style={{ width: `${stat.asked > 0 ? Math.max(4, pct) : 0}%` }}
+                        />
+                      </span>
+                      <span dir="ltr" className="text-xs font-bold text-slate-600">
+                        {stat.asked > 0 ? `${stat.correct}/${stat.asked}` : "—"}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">الأسئلة اللي جاتلك</h2>
+              <ul className="space-y-2">
+                {answers.map((answer, index) => {
+                  const question = questionById(answer.id);
+                  if (!question) return null;
+                  const options = presented(question);
+                  return (
+                    <li key={answer.id} className="bg-slate-50 rounded-xl p-3">
+                      <div className="flex items-center justify-between mb-1">
+                        <span className="text-[10px] font-bold text-slate-400">سؤال {index + 1} · {question.level}</span>
+                        <span className={`text-[10px] font-bold ${answer.correct ? "text-emerald-600" : "text-rose-600"}`}>
+                          {answer.correct ? "صح" : "غلط"}
+                        </span>
+                      </div>
+                      <p dir="ltr" className="text-sm text-slate-800 mb-1">{question.prompt}</p>
+                      <p dir="ltr" className="text-xs font-bold text-emerald-700">{options.options[options.correctIndex]}</p>
+                      <p className="text-[10px] text-slate-400 mt-1">{question.topic}</p>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </div>
+        )}
+      </div>
+    </main>
+  );
+}

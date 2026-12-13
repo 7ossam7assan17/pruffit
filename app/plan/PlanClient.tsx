@@ -113,6 +113,9 @@ export default function PlanClient() {
             <Link href="/karten" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي
             </Link>
+            <Link href="/einstufung" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تحديد المستوى
+            </Link>
           </div>
           <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
             خطة الأسبوع

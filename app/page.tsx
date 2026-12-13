@@ -22,6 +22,7 @@ export default function HomePage() {
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
             <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
             <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
+            <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <div className="flex items-center gap-4">
@@ -47,6 +48,7 @@ export default function HomePage() {
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
             <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
             <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
+            <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
           </div>
         </div>
       </header>
