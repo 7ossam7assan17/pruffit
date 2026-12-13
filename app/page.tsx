@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AuthStatus from "@/app/components/AuthStatus";
 
 export default function HomePage() {
   return (
@@ -15,12 +16,15 @@ export default function HomePage() {
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
-          <Link
-            href="/grader"
-            className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition"
-          >
-            جرب التصحيح مجاناً
-          </Link>
+          <div className="flex items-center gap-4">
+            <AuthStatus />
+            <Link
+              href="/grader"
+              className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition"
+            >
+              جرب التصحيح مجاناً
+            </Link>
+          </div>
         </div>
         {/* The desktop nav is hidden on phones, so the modules get their own strip. */}
         <div className="md:hidden border-t border-slate-200">

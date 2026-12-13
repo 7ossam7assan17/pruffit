@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { addCorrections } from "@/lib/cards";
+import { syncCardsQuietly } from "@/lib/cards-sync";
 import AskGrader from "@/app/components/AskGrader";
 
 export interface GradeCriterion {
@@ -47,6 +48,7 @@ export default function GradeResultPanel({
   // Every correction becomes a review card, so the deck fills itself.
   useEffect(() => {
     addCorrections(result.corrections, source);
+    void syncCardsQuietly();
   }, [result, source]);
 
   return (

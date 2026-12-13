@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 import PhotoGrader from "./PhotoGrader";
+import AuthStatus from "@/app/components/AuthStatus";
 
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
@@ -62,6 +63,7 @@ export default function GraderClient() {
             <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
               مصحح Schreiben الذكي
             </span>
+            <AuthStatus />
           </div>
         </div>
       </header>

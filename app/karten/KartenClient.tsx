@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import AuthStatus from "@/app/components/AuthStatus";
+import { syncCardsQuietly } from "@/lib/cards-sync";
 import {
   CARD_INTERVALS_DAYS,
   allCards,
@@ -21,10 +23,23 @@ export default function KartenClient() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const due = dueCards();
-    setCards(allCards());
-    setQueue(due);
-    setReady(true);
+    let active = true;
+
+    function load() {
+      setCards(allCards());
+      setQueue(dueCards());
+      setReady(true);
+    }
+
+    load();
+    // Signed in? Pull the account deck and push anything local it is missing.
+    void syncCardsQuietly().then(() => {
+      if (active) load();
+    });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const current = queue[index];
@@ -38,6 +53,7 @@ export default function KartenClient() {
   function rate(rating: "easy" | "hard") {
     if (!current) return;
     reviewCard(current.id, rating);
+    void syncCardsQuietly();
 
     const nextIndex = index + 1;
     if (nextIndex >= queue.length) {
@@ -70,9 +86,12 @@ export default function KartenClient() {
               مصحح Schreiben
             </Link>
           </div>
-          <span className="text-xs font-medium bg-amber-50 text-amber-700 px-3 py-1 rounded-full">
-            بطاقاتي (Wiederholung)
-          </span>
+          <div className="flex items-center gap-3">
+            <AuthStatus />
+            <span className="text-xs font-medium bg-amber-50 text-amber-700 px-3 py-1 rounded-full">
+              بطاقاتي (Wiederholung)
+            </span>
+          </div>
         </div>
       </header>
 

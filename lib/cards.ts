@@ -126,3 +126,7 @@ export function reviewCard(id: string, rating: "easy" | "hard"): void {
 export function clearCards(): void {
   write([]);
 }
+
+export function replaceAllCards(cards: CorrectionCard[]): void {
+  write(cards);
+}

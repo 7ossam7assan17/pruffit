@@ -1,0 +1,153 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { supabase } from "@/lib/supabase";
+import { syncCardsQuietly } from "@/lib/cards-sync";
+
+const AR_ERRORS: Record<string, string> = {
+  "Invalid login credentials": "الإيميل أو كلمة السر غلط.",
+  "Email not confirmed": "لازم تأكد الإيميل الأول من الرسالة اللي بعتناها.",
+  "User already registered": "الإيميل ده عليه حساب بالفعل. جرّب تسجيل الدخول.",
+  "Password should be at least 6 characters": "كلمة السر لازم تكون ٦ حروف على الأقل.",
+};
+
+function arabicError(message: string): string {
+  for (const [key, value] of Object.entries(AR_ERRORS)) {
+    if (message.toLowerCase().includes(key.toLowerCase())) return value;
+  }
+  return message;
+}
+
+export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
+  const router = useRouter();
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
+
+  const isSignup = mode === "signup";
+
+  async function submit(event: React.FormEvent) {
+    event.preventDefault();
+    const sb = supabase();
+    if (!sb) {
+      setError("الحسابات مش متظبطة على الموقع دلوقتي.");
+      return;
+    }
+    if (!email.trim() || password.length < 6) {
+      setError("اكتب إيميل صحيح وكلمة سر ٦ حروف على الأقل.");
+      return;
+    }
+
+    setLoading(true);
+    setError("");
+    setNotice("");
+
+    try {
+      if (isSignup) {
+        const { data, error: signUpError } = await sb.auth.signUp({
+          email: email.trim(),
+          password,
+        });
+        if (signUpError) throw signUpError;
+
+        if (data.session) {
+          await syncCardsQuietly();
+          router.push("/karten");
+          return;
+        }
+        setNotice("بعتنالك رسالة تأكيد على الإيميل. افتحها واضغط على اللينك، وبعدها سجّل الدخول.");
+      } else {
+        const { error: signInError } = await sb.auth.signInWithPassword({
+          email: email.trim(),
+          password,
+        });
+        if (signInError) throw signInError;
+        await syncCardsQuietly();
+        router.push("/karten");
+      }
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "حدث خطأ";
+      setError(arabicError(message));
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 flex flex-col">
+      <header className="bg-white border-b border-slate-200">
+        <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
+          <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
+          <Link href="/karten" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            بطاقاتي
+          </Link>
+        </div>
+      </header>
+
+      <div className="flex-1 flex items-start justify-center px-4 py-10">
+        <div className="w-full max-w-md bg-white p-6 rounded-2xl border border-slate-200">
+          <h1 className="text-xl font-bold mb-1">{isSignup ? "حساب جديد" : "تسجيل الدخول"}</h1>
+          <p className="text-sm text-slate-600 mb-5 leading-relaxed">
+            {isSignup
+              ? "الحساب بيحفظ بطاقاتك على السحابة، فتفتح من أي موبايل أو كمبيوتر."
+              : "ادخل عشان بطاقاتك تتزامن مع حسابك."}
+          </p>
+
+          <form onSubmit={submit} className="space-y-3">
+            <div>
+              <label className="block text-sm font-semibold mb-1.5">الإيميل</label>
+              <input
+                type="email"
+                dir="ltr"
+                value={email}
+                onChange={(event) => setEmail(event.target.value)}
+                className="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                placeholder="you@example.com"
+                autoComplete="email"
+              />
+            </div>
+            <div>
+              <label className="block text-sm font-semibold mb-1.5">كلمة السر</label>
+              <input
+                type="password"
+                dir="ltr"
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                className="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                placeholder="٦ حروف على الأقل"
+                autoComplete={isSignup ? "new-password" : "current-password"}
+              />
+            </div>
+
+            {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
+            {notice && <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg">{notice}</p>}
+
+            <button
+              type="submit"
+              disabled={loading}
+              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+            >
+              {loading ? "لحظة…" : isSignup ? "أنشئ الحساب" : "دخول"}
+            </button>
+          </form>
+
+          <p className="text-sm text-slate-600 mt-4 text-center">
+            {isSignup ? (
+              <>عندك حساب؟ <Link href="/login" className="text-blue-600 underline">سجّل الدخول</Link></>
+            ) : (
+              <>لسه معندكش حساب؟ <Link href="/signup" className="text-blue-600 underline">اعمل حساب</Link></>
+            )}
+          </p>
+
+          <p className="text-xs text-slate-500 mt-4 leading-relaxed">
+            لو مش عايز حساب، كل حاجة على الموقع شغالة من غير تسجيل، وبطاقاتك بتتحفظ على الجهاز بس.
+          </p>
+        </div>
+      </div>
+    </main>
+  );
+}
