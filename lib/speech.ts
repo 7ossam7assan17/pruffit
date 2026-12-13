@@ -18,6 +18,11 @@ export function getAudioElement(): HTMLAudioElement {
   if (!audioEl) {
     audioEl = new Audio();
     audioEl.preload = "auto";
+    // Kept in the document so the player is inspectable and so Safari treats it
+    // as a normal media element rather than a detached one.
+    audioEl.setAttribute("data-pruffit-voice", "");
+    audioEl.style.display = "none";
+    if (typeof document !== "undefined") document.body.appendChild(audioEl);
   }
   return audioEl;
 }
