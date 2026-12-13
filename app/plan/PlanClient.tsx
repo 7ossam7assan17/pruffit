@@ -5,7 +5,7 @@ import Link from "next/link";
 
 import { allResults, syncResults, type SavedResult } from "@/lib/results";
 import { allCards, dueCards } from "@/lib/cards";
-import { averagePct, buildWeek, sectionPriority, SECTION_AR, type PlanTask } from "@/lib/plan";
+import { averagePct, buildWeek, sectionPriority, SECTION_DE, SECTION_NAME_AR, type PlanTask } from "@/lib/plan";
 import { SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mascot from "@/app/components/Mascot";
 
@@ -142,7 +142,10 @@ export default function PlanClient() {
               )}
             </li>
             <li className="bg-slate-50 rounded-xl p-3">
-              الأولوية في الخطة لـ <span className="font-bold">{SECTION_AR[weakest]}</span>
+              الأولوية في الخطة لـ{" "}
+              <span className="font-bold">
+                <span dir="ltr">{SECTION_DE[weakest]}</span> — {SECTION_NAME_AR[weakest]}
+              </span>
               {weakestPct === null ? " (لسه مفيش نتايج فيه، فبنقيسه الأول)." : (
                 <> — أضعف قسم عندك بمتوسط <span dir="ltr" className="font-bold">{weakestPct}%</span>.</>
               )}

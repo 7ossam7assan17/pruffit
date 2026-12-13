@@ -34,6 +34,21 @@ const SECTION_AR: Record<PlanSection, string> = {
   sprechen: "Sprechen — المحادثة",
 };
 
+// German and Arabic kept apart so the Arabic sentence keeps its direction.
+export const SECTION_DE: Record<PlanSection, string> = {
+  lesen: "Lesen",
+  hoeren: "Hören",
+  schreiben: "Schreiben",
+  sprechen: "Sprechen",
+};
+
+export const SECTION_NAME_AR: Record<PlanSection, string> = {
+  lesen: "القراءة",
+  hoeren: "الاستماع",
+  schreiben: "الكتابة",
+  sprechen: "المحادثة",
+};
+
 function isoDay(date: Date): string {
   const month = String(date.getMonth() + 1).padStart(2, "0");
   const day = String(date.getDate()).padStart(2, "0");
