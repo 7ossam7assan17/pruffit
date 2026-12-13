@@ -3,36 +3,12 @@
 import { useState } from "react";
 import Link from "next/link";
 
-interface Correction {
-  original: string;
-  corrected: string;
-  explanation_ar: string;
-}
-
-interface GradeResult {
-  total_score: number;
-  passed: boolean;
-  criteria: {
-    aufgabenerfuellung: { score: number; max: number; comment_ar: string };
-    kohaerenz: { score: number; max: number; comment_ar: string };
-    wortschatz: { score: number; max: number; comment_ar: string };
-    strukturen: { score: number; max: number; comment_ar: string };
-  };
-  corrections: Correction[];
-  improved_version_de: string;
-  summary_advice_ar: string;
-}
+import GradeResultPanel, { type GradeResultData } from "./GradeResult";
+import PhotoGrader from "./PhotoGrader";
 
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
   B2: "Schreiben Sie einen Forumsbeitrag zum Thema 'Homeoffice – Vor- und Nachteile'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance.",
-};
-
-const CRITERIA_LABELS: Record<string, string> = {
-  aufgabenerfuellung: "إتمام المهمة (Aufgabenerfüllung)",
-  kohaerenz: "الترابط والتسلسل (Kohärenz)",
-  wortschatz: "المفردات والتعبير (Wortschatz)",
-  strukturen: "القواعد والتراكيب (Strukturen)",
 };
 
 export default function GraderClient() {
@@ -41,7 +17,7 @@ export default function GraderClient() {
   const [studentText, setStudentText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [result, setResult] = useState<GradeResult | null>(null);
+  const [result, setResult] = useState<GradeResultData | null>(null);
 
   const wordCount = studentText.trim() ? studentText.trim().split(/\s+/).length : 0;
 
@@ -155,64 +131,11 @@ export default function GraderClient() {
             </div>
           )}
 
-          {result && (
-            <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-6">
-              <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-                <div>
-                  <span className="text-sm text-slate-500 block">الدرجة المتوقعة</span>
-                  <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
-                    {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
-                  </span>
-                </div>
-                <span
-                  className={`px-4 py-1.5 rounded-full text-sm font-bold ${
-                    result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
-                  }`}
-                >
-                  {result.passed ? "ناجح (Bestanden)" : "يحتاج تحسين (Unter 60%)"}
-                </span>
-              </div>
-
-              <div className="space-y-3">
-                <h2 className="font-bold text-sm text-slate-700">تقييم المعايير الأربعة:</h2>
-                {Object.entries(result.criteria).map(([key, item]) => (
-                  <div key={key} className="bg-slate-50 p-3 rounded-xl">
-                    <div className="flex justify-between text-sm font-semibold mb-1">
-                      <span>{CRITERIA_LABELS[key] || key}</span>
-                      <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
-                    </div>
-                    <p className="text-xs text-slate-600">{item.comment_ar}</p>
-                  </div>
-                ))}
-              </div>
-
-              {result.corrections?.length > 0 && (
-                <div className="space-y-2.5">
-                  <h2 className="font-bold text-sm text-slate-700">الأخطاء والتصحيح:</h2>
-                  {result.corrections.map((c, idx) => (
-                    <div key={idx} className="p-3 rounded-xl border border-slate-200 text-sm space-y-1">
-                      <div dir="ltr" className="text-red-600 line-through">{c.original}</div>
-                      <div dir="ltr" className="text-emerald-700 font-semibold">{c.corrected}</div>
-                      <p className="text-xs text-slate-600 pt-1">{c.explanation_ar}</p>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              <div>
-                <h2 className="font-bold text-sm text-slate-700 mb-2">النسخة المحسّنة لمستوى {level}:</h2>
-                <p dir="ltr" className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 text-sm leading-relaxed text-slate-800 whitespace-pre-line">
-                  {result.improved_version_de}
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-xl bg-slate-100 text-xs text-slate-700 leading-relaxed">
-                <strong>نصيحة سريعة:</strong> {result.summary_advice_ar}
-              </div>
-            </div>
-          )}
+          {result && <GradeResultPanel result={result} level={level} />}
         </div>
       </div>
+
+      <PhotoGrader />
     </main>
   );
 }
