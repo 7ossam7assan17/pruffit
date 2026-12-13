@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { addCorrections } from "@/lib/cards";
+import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
 import SloganBand from "@/app/components/SloganBand";
 
@@ -180,6 +181,14 @@ export default function SprechenClient() {
       const graded = data as SprechenResult;
       setResult(graded);
       addCorrections(graded.corrections, "sprechen");
+      saveResult({
+        kind: "sprechen",
+        section: "sprechen",
+        level: "B1",
+        score: Number(graded.total_score) || 0,
+        maxScore: 100,
+        detail: { criteria: graded.criteria ?? {}, corrections: graded.corrections ?? [] },
+      });
       setStatus("ready");
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");

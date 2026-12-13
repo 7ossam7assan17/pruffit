@@ -6,6 +6,7 @@ import Link from "next/link";
 import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 import PhotoGrader from "./PhotoGrader";
 import AuthStatus from "@/app/components/AuthStatus";
+import { saveResult } from "@/lib/results";
 
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
@@ -41,6 +42,19 @@ export default function GraderClient() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "حدث خطأ أثناء التصحيح");
       setResult(data);
+      saveResult({
+        kind: "schreiben",
+        section: "schreiben",
+        level,
+        score: Number(data.total_score) || 0,
+        maxScore: 100,
+        detail: {
+          criteria: data.criteria ?? {},
+          corrections: data.corrections ?? [],
+          words: wordCount,
+          taskPrompt,
+        },
+      });
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
     } finally {

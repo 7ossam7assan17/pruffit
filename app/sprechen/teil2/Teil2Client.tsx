@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { addCorrections } from "@/lib/cards";
+import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
 import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
 
@@ -215,6 +216,14 @@ export default function Teil2Client() {
         const graded = data as Teil2Result;
         setResult(graded);
         addCorrections(graded.corrections, "teil2");
+        saveResult({
+          kind: "teil2",
+          section: "sprechen",
+          level: "B1",
+          score: Number(graded.total_score) || 0,
+          maxScore: 100,
+          detail: { criteria: graded.criteria ?? {}, corrections: graded.corrections ?? [] },
+        });
         setAskText(
           updated
             .map((item) => `${item.role === "partner" ? "Partner" : "Kandidat"}: ${item.text}`)

@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
+import { saveResult } from "@/lib/results";
 
 interface HoerenItem {
   id: string;
@@ -328,7 +329,23 @@ export default function HoerenClient() {
         {!submitted && (
           <button
             type="button"
-            onClick={() => setSubmitted(true)}
+            onClick={() => {
+              setSubmitted(true);
+              saveResult({
+                kind: "hoeren",
+                section: "hoeren",
+                level: "B1",
+                score: ALL_ITEMS.filter((item) => answers[item.id] === item.correctIndex).length,
+                maxScore: ALL_ITEMS.length,
+                detail: {
+                  wrong: ALL_ITEMS.filter((item) => answers[item.id] !== item.correctIndex).map((item) => ({
+                    id: item.id,
+                    chosen: answers[item.id] ?? null,
+                    correct: item.correctIndex,
+                  })),
+                },
+              });
+            }}
             className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
           >
             اعتماد الإجابات وعرض النصوص والشرح

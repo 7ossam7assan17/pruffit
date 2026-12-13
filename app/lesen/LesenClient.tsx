@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { saveResult } from "@/lib/results";
 
 interface Question {
   id: string;
@@ -342,6 +343,25 @@ export default function LesenClient() {
   const correctCount = currentTest.questions.filter(
     (q) => answers[q.id] === q.correctIndex
   ).length;
+
+  function submit() {
+    setSubmitted(true);
+    const right = currentTest.questions.filter((q) => answers[q.id] === q.correctIndex).length;
+    saveResult({
+      kind: "lesen",
+      section: "lesen",
+      level: currentTest.level,
+      score: right,
+      maxScore: currentTest.questions.length,
+      detail: {
+        testId: currentTest.id,
+        title: currentTest.title,
+        wrong: currentTest.questions
+          .filter((q) => answers[q.id] !== q.correctIndex)
+          .map((q) => ({ id: q.id, text: q.text, chosen: answers[q.id] ?? null, correct: q.correctIndex })),
+      },
+    });
+  }
   const totalQ = currentTest.questions.length;
   const scorePct = Math.round((correctCount / totalQ) * 100);
 
@@ -469,7 +489,7 @@ export default function LesenClient() {
             {!submitted && (
               <button
                 type="button"
-                onClick={() => setSubmitted(true)}
+                onClick={submit}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
               >
                 اعتماد الإجابات وعرض الشرح
