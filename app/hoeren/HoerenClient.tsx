@@ -60,6 +60,9 @@ export default function HoerenClient() {
             <Link href="/sprechen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي المحادثة
             </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
           </div>
           <SectionChip section="hoeren" />
         </div>

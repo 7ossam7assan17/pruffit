@@ -267,6 +267,9 @@ export default function Teil2Client() {
             <Link href="/grader" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
           </div>
           <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
             Sprechen Teil 2 — gemeinsam planen

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { allResults, syncResults, percentOf, type SavedResult, type Section } from "@/lib/results";
-import { allCards } from "@/lib/cards";
+import { allCards, dueCards } from "@/lib/cards";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mascot from "@/app/components/Mascot";
 
@@ -38,6 +38,17 @@ export default function FortschrittClient() {
   }, []);
 
   const cards = useMemo(() => (ready ? allCards() : []), [ready]);
+  const due = useMemo(() => (ready ? dueCards() : []), [ready]);
+
+  const byLevel = useMemo(() => {
+    const map = new Map<string, SavedResult[]>();
+    for (const result of results) {
+      const level = result.level ?? "B1";
+      if (!map.has(level)) map.set(level, []);
+      map.get(level)!.push(result);
+    }
+    return map;
+  }, [results]);
 
   const bySection = useMemo(() => {
     const map = new Map<SectionKey, SavedResult[]>();
@@ -58,6 +69,19 @@ export default function FortschrittClient() {
     }
     return out;
   }, [bySection]);
+
+  const levelStats = useMemo(() => {
+    const out: Partial<Record<"B1" | "B2", { pct: number; count: number }>> = {};
+    for (const [level, list] of byLevel) {
+      if (level !== "B1" && level !== "B2") continue;
+      if (list.length === 0) continue;
+      out[level] = {
+        pct: Math.round(list.reduce((sum, item) => sum + percentOf(item), 0) / list.length),
+        count: list.length,
+      };
+    }
+    return out;
+  }, [byLevel]);
 
   const covered = (Object.keys(averages) as SectionKey[]);
   const readiness = useMemo(() => {
@@ -188,7 +212,9 @@ export default function FortschrittClient() {
                 )}
                 <li className="bg-slate-50 rounded-xl p-3">
                   عندك <span className="font-bold">{cards.length}</span> بطاقة مراجعة
-                  {cards.length > 0 ? " — دي أكتر حاجة هتفرق في القواعد والمفردات." : " — ابدأ تجمع أخطاءك في البطاقات."}
+                  {cards.length > 0
+                    ? ` — منها ${due.length} مستحقة للمراجعة النهارده، ودي أكتر حاجة هتفرق في القواعد والمفردات.`
+                    : " — ابدأ تجمع أخطاءك في البطاقات."}
                 </li>
               </ul>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -220,6 +246,36 @@ export default function FortschrittClient() {
                         <SectionIcon section={key} className="w-4 h-4" />
                       </span>
                       <span className="text-sm font-semibold flex-1">{SECTIONS[key].de}</span>
+                      {stat ? (
+                        <span dir="ltr" className="text-sm font-bold text-slate-700">
+                          {stat.pct}% <span className="text-xs font-normal text-slate-400">({stat.count})</span>
+                        </span>
+                      ) : (
+                        <span className="text-xs text-slate-400">لسه مفيش نتايج</span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-1">جاهزيتك لكل مستوى</h2>
+              <p className="text-xs text-slate-500 mb-3">نفس الحساب، بس على نتايج كل مستوى لوحده.</p>
+              <div className="space-y-2">
+                {(["B1", "B2"] as const).map((level) => {
+                  const stat = levelStats[level];
+                  return (
+                    <div key={level} className="flex items-center gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                      <span dir="ltr" className="text-sm font-extrabold text-slate-700 w-8">
+                        {level}
+                      </span>
+                      <span className="flex-1 h-2 rounded-full bg-slate-200 overflow-hidden">
+                        <span
+                          className={`block h-full rounded-full ${stat && stat.pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                          style={{ width: `${stat ? Math.max(3, stat.pct) : 0}%` }}
+                        />
+                      </span>
                       {stat ? (
                         <span dir="ltr" className="text-sm font-bold text-slate-700">
                           {stat.pct}% <span className="text-xs font-normal text-slate-400">({stat.count})</span>

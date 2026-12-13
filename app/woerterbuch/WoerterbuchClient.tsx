@@ -95,6 +95,9 @@ export default function WoerterbuchClient() {
             <Link href="/karten" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي
             </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
           </div>
         </div>
       </header>

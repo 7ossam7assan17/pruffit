@@ -70,6 +70,9 @@ export default function LesenClient() {
             <Link href="/hoeren" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي الاستماع
             </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
           </div>
           <div className="flex items-center gap-3">
             <span className="text-xs font-mono bg-slate-100 px-3 py-1 rounded-full font-bold">

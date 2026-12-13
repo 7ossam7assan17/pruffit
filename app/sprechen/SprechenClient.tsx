@@ -215,6 +215,9 @@ export default function SprechenClient() {
             <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
+            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              تقدمي
+            </Link>
           </div>
           <SectionChip section="sprechen" />
         </div>
