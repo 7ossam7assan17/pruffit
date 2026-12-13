@@ -353,10 +353,18 @@ export default function ModellsatzClient() {
   const pct = totalMax > 0 ? Math.round((total / totalMax) * 100) : 0;
   const passed = pct >= 60;
 
-  const officialForStage =
-    stage === "lesen" || stage === "hoeren" || stage === "schreiben" || stage === "sprechen"
-      ? OFFICIAL_MINUTES[level][stage]
-      : "";
+  const activeStage =
+    stage === "lesen" || stage === "hoeren" || stage === "schreiben" || stage === "sprechen" ? stage : null;
+  const officialForStage = activeStage ? OFFICIAL_MINUTES[level][activeStage] : "";
+  const practiceForStage = activeStage
+    ? activeStage === "lesen"
+      ? LESEN_MINUTES
+      : activeStage === "hoeren"
+        ? HOEREN_MINUTES
+        : activeStage === "schreiben"
+          ? SCHREIBEN_TASKS[level].minutes
+          : Math.round(SPRECHEN_SECONDS / 60)
+    : 0;
 
   const header = (
     <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
@@ -365,7 +373,7 @@ export default function ModellsatzClient() {
         {stage !== "intro" && stage !== "done" ? (
           <div className="flex items-center gap-2">
             <span className="text-[10px] leading-tight text-slate-500 text-left">
-              تدريب <span dir="ltr" className="font-bold">{officialForStage ? "—" : ""}</span>
+              تدريب <span dir="ltr" className="font-bold">{practiceForStage} د</span>
               <br />
               الرسمي <span dir="ltr" className="font-bold">{officialForStage} د</span>
             </span>
@@ -550,19 +558,23 @@ export default function ModellsatzClient() {
               <span className="text-xs text-slate-500">{lesenTest.questions.length} أسئلة</span>
             </div>
             <p className="text-sm text-slate-600 mb-3">{lesenTest.instruction_ar}</p>
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-line mb-4">
+            <div
+              dir="ltr"
+              className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-line mb-4 text-left"
+            >
               {lesenTest.passage}
             </div>
             <div className="space-y-4">
               {lesenTest.questions.map((question) => (
                 <div key={question.id}>
-                  <p className="text-sm font-semibold mb-2">{question.text}</p>
+                  <p dir="ltr" className="text-sm font-semibold mb-2 text-left">{question.text}</p>
                   <div className="flex flex-wrap gap-2">
                     {question.options.map((option, index) => (
                       <button
                         key={option}
                         type="button"
                         onClick={() => setLesenAnswers((prev) => ({ ...prev, [question.id]: index }))}
+                        dir="ltr"
                         className={`text-xs px-3 py-2 rounded-lg border transition ${
                           lesenAnswers[question.id] === index
                             ? "bg-blue-600 border-blue-600 text-white font-semibold"
