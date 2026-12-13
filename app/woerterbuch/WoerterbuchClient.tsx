@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { addCorrections } from "@/lib/cards";
 import { speakGerman, unlockAudio } from "@/lib/speech";
-import { SectionChip } from "@/app/components/Section";
 
 interface Entry {
   word: string;
@@ -77,7 +76,9 @@ export default function WoerterbuchClient() {
         <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
           <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
           <div className="flex items-center gap-3">
-            <SectionChip section="lesen" />
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
+              قاموس · Wörterbuch
+            </span>
             <Link href="/karten" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي
             </Link>
