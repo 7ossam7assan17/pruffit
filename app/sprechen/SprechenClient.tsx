@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
+import { addCorrections } from "@/lib/cards";
+import AskGrader from "@/app/components/AskGrader";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -174,7 +176,9 @@ export default function SprechenClient() {
 
       if (!response.ok) throw new Error(data.error || "حدث خطأ أثناء التقييم");
 
-      setResult(data as SprechenResult);
+      const graded = data as SprechenResult;
+      setResult(graded);
+      addCorrections(graded.corrections, "sprechen");
       setStatus("ready");
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
@@ -361,6 +365,10 @@ export default function SprechenClient() {
                 <div className="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
                   {result.feedback_ar}
                 </div>
+              )}
+
+              {result.corrections?.length > 0 && (
+                <AskGrader text={result.transcript_de} level={LEVEL} corrections={result.corrections} />
               )}
             </div>
           )}

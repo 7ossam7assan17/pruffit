@@ -147,7 +147,9 @@ export default function PhotoGrader() {
               ارفع صورة كتابتك، وهتلاقي هنا النص اللي اتقرا والدرجة والأخطاء.
             </div>
           )}
-          {result && <GradeResultPanel result={result} level={level} />}
+          {result && (
+            <GradeResultPanel result={result} level={level} sourceText={result.transcript_de || ""} source="foto" />
+          )}
         </div>
       </div>
     </section>

@@ -131,7 +131,7 @@ export default function GraderClient() {
             </div>
           )}
 
-          {result && <GradeResultPanel result={result} level={level} />}
+          {result && <GradeResultPanel result={result} level={level} sourceText={studentText} source="schreiben" />}
         </div>
       </div>
 

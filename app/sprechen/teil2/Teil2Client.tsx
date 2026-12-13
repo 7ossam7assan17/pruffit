@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
+import { addCorrections } from "@/lib/cards";
+import AskGrader from "@/app/components/AskGrader";
 
 const LEVEL = "B1" as const;
 const MAX_TURNS = 4;
@@ -62,6 +64,7 @@ export default function Teil2Client() {
   const [seconds, setSeconds] = useState(0);
   const [error, setError] = useState("");
   const [result, setResult] = useState<Teil2Result | null>(null);
+  const [askText, setAskText] = useState("");
 
   const historyRef = useRef<Turn[]>([]);
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -204,7 +207,14 @@ export default function Teil2Client() {
       speak(partnerTurn.text);
 
       if (action === "final") {
-        setResult(data as Teil2Result);
+        const graded = data as Teil2Result;
+        setResult(graded);
+        addCorrections(graded.corrections, "teil2");
+        setAskText(
+          updated
+            .map((item) => `${item.role === "partner" ? "Partner" : "Kandidat"}: ${item.text}`)
+            .join("\n"),
+        );
       }
 
       setStatus("idle");
@@ -439,6 +449,10 @@ export default function Teil2Client() {
                 <div className="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
                   {result.feedback_ar}
                 </div>
+              )}
+
+              {result.corrections?.length > 0 && (
+                <AskGrader text={askText} level={LEVEL} corrections={result.corrections} />
               )}
             </div>
           )}

@@ -1,5 +1,9 @@
 "use client";
 
+import { useEffect } from "react";
+import { addCorrections } from "@/lib/cards";
+import AskGrader from "@/app/components/AskGrader";
+
 export interface GradeCriterion {
   score: number;
   max: number;
@@ -32,10 +36,19 @@ export const CRITERIA_LABELS: Record<string, string> = {
 export default function GradeResultPanel({
   result,
   level,
+  sourceText = "",
+  source = "schreiben",
 }: {
   result: GradeResultData;
   level: string;
+  sourceText?: string;
+  source?: string;
 }) {
+  // Every correction becomes a review card, so the deck fills itself.
+  useEffect(() => {
+    addCorrections(result.corrections, source);
+  }, [result, source]);
+
   return (
     <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-6">
       <div className="flex items-center justify-between border-b border-slate-100 pb-4">
@@ -102,6 +115,10 @@ export default function GradeResultPanel({
             {result.improved_version_de}
           </p>
         </div>
+      )}
+
+      {result.corrections?.length > 0 && (
+        <AskGrader text={sourceText || result.transcript_de || ""} level={level} corrections={result.corrections} />
       )}
 
       {result.summary_advice_ar && (
