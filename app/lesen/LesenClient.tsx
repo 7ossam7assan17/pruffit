@@ -15,6 +15,17 @@ export default function LesenClient() {
 
   const currentTest = READING_TESTS.find((t) => t.id === selectedTestId) || READING_TESTS[0];
 
+  // The weekly plan deep-links a specific test with #<testId>.
+  useEffect(() => {
+    const id = window.location.hash.replace("#", "");
+    if (id && READING_TESTS.some((test) => test.id === id)) {
+      setSelectedTestId(id);
+      setAnswers({});
+      setSubmitted(false);
+      setSecondsLeft(20 * 60);
+    }
+  }, []);
+
   useEffect(() => {
     if (submitted) return;
     const timer = setInterval(() => {

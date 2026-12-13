@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 
 import GradeResultPanel, { type GradeResultData } from "./GradeResult";
@@ -21,6 +21,15 @@ export default function GraderClient() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [result, setResult] = useState<GradeResultData | null>(null);
+
+  // The weekly plan deep-links a level with #b1 or #b2.
+  useEffect(() => {
+    const hash = window.location.hash.replace("#", "").toUpperCase();
+    if (hash === "A1" || hash === "A2" || hash === "B1" || hash === "B2") {
+      setLevel(hash);
+      setTaskPrompt(SAMPLE_PROMPTS[hash]);
+    }
+  }, []);
 
   const wordCount = studentText.trim() ? studentText.trim().split(/\s+/).length : 0;
 

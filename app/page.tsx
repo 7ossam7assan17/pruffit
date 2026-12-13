@@ -20,6 +20,7 @@ export default function HomePage() {
             <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
+            <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <div className="flex items-center gap-4">
@@ -43,6 +44,7 @@ export default function HomePage() {
             <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
+            <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
           </div>
         </div>
       </header>
