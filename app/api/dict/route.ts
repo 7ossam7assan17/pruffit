@@ -162,7 +162,8 @@ async function reverseLookup(query: string): Promise<Entry | null> {
 async function machineTranslate(word: string): Promise<{ meanings: string[]; example_de: string; example_ar: string } | null> {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) return null;
-  const models = ["gemini-2.5-flash-lite", "gemini-2.5-flash"];
+  // Same model list the grader uses in production.
+  const models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-3-flash-preview"];
   for (const model of models) {
     try {
       const response = await fetch(
@@ -201,7 +202,8 @@ async function machineTranslate(word: string): Promise<{ meanings: string[]; exa
       };
       const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
       if (!text) continue;
-      const parsed = JSON.parse(text) as { meanings?: string[]; example_de?: string; example_ar?: string };
+      const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
+      const parsed = JSON.parse(cleaned) as { meanings?: string[]; example_de?: string; example_ar?: string };
       if (!parsed.meanings || parsed.meanings.length === 0) continue;
       return {
         meanings: parsed.meanings.slice(0, 3),
