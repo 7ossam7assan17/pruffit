@@ -160,8 +160,9 @@ export function buildWeek({ results, dueCount, start = new Date() }: WeekInput):
       day.tasks.push({
         id: `exam-${day.date}`,
         kind: "exam",
-        title: `امتحان تجريبي كامل ${level}`,
-        detail: "الامتحان كله بالوقت (Lesen ثم Hören ثم Schreiben ثم Sprechen) ودرجة لكل قسم — ده مقياس الأسبوع.",
+        title: `تدريب بالوقت على ترتيب الامتحان ${level}`,
+        detail:
+          "تمرين بالوقت على ترتيب الأقسام (Lesen ثم Hören ثم Schreiben ثم Sprechen) ودرجة لكل قسم — ده مقياس الأسبوع، وأوقاته مضغوطة مش أوقات الامتحان الرسمي.",
         href: "/modellsatz",
         minutes: 90,
       });

@@ -132,7 +132,7 @@ export default function FortschrittClient() {
         <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
           <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
           <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
-            <Link href="/modellsatz" className="hover:text-blue-600">امتحان تجريبي</Link>
+            <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
             <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
@@ -147,14 +147,14 @@ export default function FortschrittClient() {
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
             <Mascot className="w-24 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              لسه مفيش نتايج متسجلة. اعمل امتحان تجريبي أو صحح موضوع، وأول ما تخلص هتلاقي هنا درجة جاهزيتك
+              لسه مفيش نتايج متسجلة. اعمل تدريب بالوقت أو صحح موضوع، وأول ما تخلص هتلاقي هنا تقدير جاهزيتك
               وإيه اللي محتاج شغل.
             </p>
             <Link
               href="/modellsatz"
               className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition"
             >
-              ابدأ امتحان تجريبي
+              ابدأ تدريب بالوقت
             </Link>
           </div>
         ) : (
@@ -180,10 +180,10 @@ export default function FortschrittClient() {
                   </span>
                 </div>
                 <div className="flex-1">
-                  <p className="font-bold mb-1">درجة الجاهزية للامتحان</p>
+                  <p className="font-bold mb-1">تقدير الجاهزية (من تدريبك)</p>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    محسوبة من {results.length} محاولة مسجلة عندك، والأقسام اللي عندك فيها نتايج بس هي اللي داخلة في
-                    الحساب. مفيش رقم متألّف.
+                    محسوبة من {results.length} محاولة تدريب مسجلة عندك، والأقسام اللي عندك فيها نتايج بس هي اللي داخلة
+                    في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة الامتحان الحقيقي.
                   </p>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">

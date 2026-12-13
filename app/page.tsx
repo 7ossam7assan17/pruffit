@@ -16,7 +16,7 @@ export default function HomePage() {
             <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
             <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <Link href="/hoeren" className="hover:text-blue-600">محاكي الاستماع</Link>
-            <Link href="/modellsatz" className="hover:text-blue-600">امتحان تجريبي</Link>
+            <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
             <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
@@ -68,7 +68,7 @@ export default function HomePage() {
             href="/modellsatz"
             className="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"
           >
-            امتحان تجريبي بالوقت
+            تدريب بالوقت على ترتيب الامتحان
           </Link>
           <Link
             href="/grader"

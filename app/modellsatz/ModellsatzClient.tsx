@@ -46,6 +46,15 @@ const SCHREIBEN_TASKS: Record<Level, { title: string; prompt: string; minutes: n
   },
 };
 
+// Official Goethe durations, from the Durchführungsbestimmungen (B1: Lesen 65,
+// Hören ca. 40, Schreiben 60, Sprechen ca. 15; B2: Lesen 65, Hören ca. 40,
+// Schreiben 75, Sprechen ca. 15). The practice timings below are compressed on
+// purpose, so both numbers are always shown together.
+const OFFICIAL_MINUTES: Record<Level, { lesen: string; hoeren: string; schreiben: string; sprechen: string }> = {
+  B1: { lesen: "65", hoeren: "~40", schreiben: "60", sprechen: "~15" },
+  B2: { lesen: "65", hoeren: "~40", schreiben: "75", sprechen: "~15" },
+};
+
 const LESEN_MINUTES = 12;
 const HOEREN_MINUTES = 10;
 const SPRECHEN_SECONDS = 120;
@@ -344,22 +353,34 @@ export default function ModellsatzClient() {
   const pct = totalMax > 0 ? Math.round((total / totalMax) * 100) : 0;
   const passed = pct >= 60;
 
+  const officialForStage =
+    stage === "lesen" || stage === "hoeren" || stage === "schreiben" || stage === "sprechen"
+      ? OFFICIAL_MINUTES[level][stage]
+      : "";
+
   const header = (
     <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
       <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
         <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
         {stage !== "intro" && stage !== "done" ? (
-          <span
-            dir="ltr"
-            className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${
-              secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"
-            }`}
-          >
-            {fmt(secondsLeft)}
-          </span>
+          <div className="flex items-center gap-2">
+            <span className="text-[10px] leading-tight text-slate-500 text-left">
+              تدريب <span dir="ltr" className="font-bold">{officialForStage ? "—" : ""}</span>
+              <br />
+              الرسمي <span dir="ltr" className="font-bold">{officialForStage} د</span>
+            </span>
+            <span
+              dir="ltr"
+              className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${
+                secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"
+              }`}
+            >
+              {fmt(secondsLeft)}
+            </span>
+          </div>
         ) : (
           <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
-            Modellsatz امتحان تجريبي
+            تدريب بالوقت — مش امتحان كامل
           </span>
         )}
       </div>
@@ -372,10 +393,12 @@ export default function ModellsatzClient() {
         {header}
         <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <h1 className="text-xl font-bold mb-2">امتحان تجريبي كامل (Modellsatz)</h1>
+            <h1 className="text-xl font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              الأقسام بترتيب الامتحان الحقيقي، وكل قسم بوقت بيتحسب لوحده زي يوم الامتحان: Lesen ثم Hören ثم Schreiben
-              ثم Sprechen. لو الوقت خلص القسم بيتقفل لوحده، وفي الآخر بتاخد درجة لكل قسم ومجموع من 100 مع مراجعة أخطائك.
+              ده <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
+              Sprechen، وكل قسم بيتقفل لما وقته يخلص. الأوقات هنا مضغوطة عشان تقدر تخلص في نص ساعة تقريباً،
+              <span className="font-bold"> ومش أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
+              الدرجة اللي في الآخر تدريب، مش درجة جوته ولا تنبؤ بنتيجتك.
             </p>
             <div className="grid sm:grid-cols-2 gap-3 mb-4">
               {(["B1", "B2"] as Level[]).map((option) => (
@@ -396,17 +419,25 @@ export default function ModellsatzClient() {
                 </button>
               ))}
             </div>
-            <div className="text-xs text-slate-500 leading-relaxed bg-slate-50 rounded-xl p-3 mb-4">
-              التوقيت: Lesen {LESEN_MINUTES} دقيقة · {level === "B1" ? `Hören ${HOEREN_MINUTES} دقيقة · ` : ""}Schreiben{" "}
-              {SCHREIBEN_TASKS[level].minutes} دقيقة · Sprechen دقيقتين. ده نموذج مصغّر بنفس ترتيب الامتحان، والدرجة
-              محسوبة على المحتوى الموجود فعلاً.
+            <div className="text-xs text-slate-600 leading-relaxed bg-slate-50 rounded-xl p-3 mb-4">
+              <p className="font-bold text-slate-700 mb-2">التوقيت: تدريب ↔ رسمي</p>
+              <ul className="space-y-1">
+                <li>• Lesen: <span dir="ltr" className="font-bold">{LESEN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].lesen} د</span> رسمي</li>
+                {level === "B1" ? (
+                  <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
+                ) : (
+                  <li>• Hören: <span className="font-bold">مش موجود في التدريب ده</span> — الرسمي <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span>، فمجموع B2 هنا ناقص.</li>
+                )}
+                <li>• Schreiben: <span dir="ltr" className="font-bold">{SCHREIBEN_TASKS[level].minutes} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].schreiben} د</span> رسمي</li>
+                <li>• Sprechen: <span dir="ltr" className="font-bold">2 د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].sprechen} د</span> رسمي</li>
+              </ul>
             </div>
             <button
               type="button"
               onClick={start}
               className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
             >
-              ابدأ الامتحان
+              ابدأ التدريب
             </button>
           </div>
         </div>
@@ -424,14 +455,23 @@ export default function ModellsatzClient() {
               passed ? "celebrate bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"
             }`}
           >
-            <p className="text-sm text-slate-600 mb-1">المجموع الكلي</p>
+            <p className="text-sm text-slate-600 mb-1">مجموع التدريب</p>
             <p dir="ltr" className="text-5xl font-extrabold text-slate-900">
               {total} <span className="text-xl font-normal text-slate-400">/ {totalMax}</span>
             </p>
             <p className={`mt-2 font-bold ${passed ? "text-emerald-700" : "text-amber-700"}`}>
-              {passed ? "ناجح (Bestanden) 🎉" : "محتاج تحسين — جرّب تاني بعد المراجعة"}
+              {passed ? "فوق حد النجاح في التدريب 🎉" : "محتاج تحسين — جرّب تاني بعد المراجعة"}
             </p>
-            <p className="text-xs text-slate-500 mt-2">{pct}% — النجاح من 60%.</p>
+            <p className="text-xs text-slate-500 mt-2">{pct}% — حد النجاح في التدريب 60%.</p>
+          </div>
+
+          <div className="animate-rise bg-white p-5 rounded-2xl border border-amber-200 bg-amber-50/60">
+            <p className="text-sm font-bold text-amber-900 mb-1">دي درجة تدريب، مش درجة جوته</p>
+            <p className="text-xs text-amber-900/80 leading-relaxed">
+              الأوقات هنا مضغوطة، والمحتوى أقصر من الامتحان الرسمي، فالمجموع ده بيقيس تدريبك مش مستواك النهائي ومش
+              تنبؤ بنتيجتك في الامتحان.
+              {level === "B2" && " وكمان B2 هنا ناقصه قسم Hören، فالمجموع مش كامل أصلاً."}
+            </p>
           </div>
 
           <div className="animate-rise bg-white p-6 rounded-2xl border border-slate-200 card-soft">
@@ -485,7 +525,7 @@ export default function ModellsatzClient() {
               onClick={start}
               className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
             >
-              امتحان تاني
+              تدريب تاني
             </button>
             <Link
               href="/karten"

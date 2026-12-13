@@ -44,7 +44,7 @@ const KIND_STYLE: Record<PlanTask["kind"], { chip: string; label: string }> = {
   schreiben: { chip: "bg-amber-50 text-amber-700 border-amber-200", label: "Schreiben" },
   sprechen: { chip: "bg-emerald-50 text-emerald-700 border-emerald-200", label: "Sprechen" },
   review: { chip: "bg-rose-50 text-rose-700 border-rose-200", label: "مراجعة" },
-  exam: { chip: "bg-slate-900 text-white border-slate-900", label: "امتحان" },
+  exam: { chip: "bg-slate-900 text-white border-slate-900", label: "تدريب بالوقت" },
 };
 
 export default function PlanClient() {
@@ -252,7 +252,7 @@ export default function PlanClient() {
         )}
 
         <p className="text-[11px] text-slate-400 leading-relaxed">
-          علامة ✓ بتتحفظ على الجهاز، والأسبوع بيبدأ من أول يوم تفتح فيه الصفحة. أول ما تعمل امتحان تجريبي جديد،
+          علامة ✓ بتتحفظ على الجهاز، والأسبوع بيبدأ من أول يوم تفتح فيه الصفحة. أول ما تعمل تدريب بالوقت جديد،
           الخطة بتتغير لوحدها على أساس أضعف قسم عندك.
         </p>
       </div>
