@@ -1,0 +1,258 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { allResults, syncResults, percentOf, type SavedResult, type Section } from "@/lib/results";
+import { allCards } from "@/lib/cards";
+import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
+import Mascot from "@/app/components/Mascot";
+
+const WEIGHTS: Record<SectionKey, number> = { lesen: 25, hoeren: 25, schreiben: 25, sprechen: 25 };
+const MIN_ATTEMPTS = 3;
+
+interface Criterion {
+  score?: number;
+  max?: number;
+  comment_ar?: string;
+}
+
+function criteriaOf(result: SavedResult): Record<string, Criterion> {
+  const detail = result.detail as { criteria?: Record<string, Criterion> };
+  return detail?.criteria ?? {};
+}
+
+export default function FortschrittClient() {
+  const [results, setResults] = useState<SavedResult[]>([]);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    setResults(allResults());
+    setReady(true);
+    void syncResults().then(() => {
+      if (active) setResults(allResults());
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const cards = useMemo(() => (ready ? allCards() : []), [ready]);
+
+  const bySection = useMemo(() => {
+    const map = new Map<SectionKey, SavedResult[]>();
+    for (const key of Object.keys(WEIGHTS) as SectionKey[]) map.set(key, []);
+    for (const result of results) {
+      const section = (result.section as Section) ?? "schreiben";
+      if (map.has(section as SectionKey)) map.get(section as SectionKey)!.push(result);
+    }
+    return map;
+  }, [results]);
+
+  const averages = useMemo(() => {
+    const out: Partial<Record<SectionKey, { pct: number; count: number }>> = {};
+    for (const [key, list] of bySection) {
+      if (list.length === 0) continue;
+      const pct = Math.round(list.reduce((sum, item) => sum + percentOf(item), 0) / list.length);
+      out[key] = { pct, count: list.length };
+    }
+    return out;
+  }, [bySection]);
+
+  const covered = (Object.keys(averages) as SectionKey[]);
+  const readiness = useMemo(() => {
+    if (covered.length === 0) return null;
+    const weightSum = covered.reduce((sum, key) => sum + WEIGHTS[key], 0);
+    const weighted = covered.reduce((sum, key) => sum + (averages[key]?.pct ?? 0) * WEIGHTS[key], 0);
+    return Math.round(weighted / weightSum);
+  }, [covered, averages]);
+
+  const weakest = useMemo(() => {
+    if (covered.length === 0) return null;
+    return covered.reduce((lowest, key) =>
+      (averages[key]?.pct ?? 100) < (averages[lowest]?.pct ?? 100) ? key : lowest,
+    covered[0]);
+  }, [covered, averages]);
+
+  const weakestCriteria = useMemo(() => {
+    const totals = new Map<string, { score: number; max: number }>();
+    for (const result of results) {
+      for (const [key, value] of Object.entries(criteriaOf(result))) {
+        if (typeof value?.score !== "number") continue;
+        const current = totals.get(key) ?? { score: 0, max: 0 };
+        current.score += value.score;
+        current.max += typeof value.max === "number" ? value.max : 25;
+        totals.set(key, current);
+      }
+    }
+    const list = [...totals.entries()]
+      .map(([key, value]) => ({ key, pct: value.max > 0 ? Math.round((value.score / value.max) * 100) : 0 }))
+      .sort((a, b) => a.pct - b.pct);
+    return list[0] ?? null;
+  }, [results]);
+
+  const trend = useMemo(() => [...results].reverse().slice(-12), [results]);
+
+  const CRITERIA_AR: Record<string, string> = {
+    erfuellung: "إتمام المهمة",
+    kohaerenz: "ترابط الأفكار",
+    wortschatz: "المفردات",
+    strukturen: "القواعد",
+    aussprache: "النطق",
+    aufgabenerfuellung: "إتمام المهمة",
+  };
+
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+      <header className="bg-white border-b border-slate-200">
+        <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
+          <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
+          <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
+            <Link href="/modellsatz" className="hover:text-blue-600">امتحان تجريبي</Link>
+            <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
+          </div>
+        </div>
+      </header>
+
+      <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
+        <h1 className="text-xl font-bold">تقدمي</h1>
+
+        {results.length === 0 ? (
+          <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
+            <Mascot className="w-24 mx-auto mb-4" />
+            <p className="text-sm text-slate-600 leading-relaxed mb-4">
+              لسه مفيش نتايج متسجلة. اعمل امتحان تجريبي أو صحح موضوع، وأول ما تخلص هتلاقي هنا درجة جاهزيتك
+              وإيه اللي محتاج شغل.
+            </p>
+            <Link
+              href="/modellsatz"
+              className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition"
+            >
+              ابدأ امتحان تجريبي
+            </Link>
+          </div>
+        ) : (
+          <>
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
+              <div className="flex items-center gap-6">
+                <div className="relative w-28 h-28 shrink-0">
+                  <svg viewBox="0 0 36 36" className="w-28 h-28 -rotate-90">
+                    <circle cx="18" cy="18" r="15.5" fill="none" stroke="#e2e8f0" strokeWidth="3.5" />
+                    <circle
+                      cx="18"
+                      cy="18"
+                      r="15.5"
+                      fill="none"
+                      stroke="#2563eb"
+                      strokeWidth="3.5"
+                      strokeLinecap="round"
+                      strokeDasharray={`${((readiness ?? 0) / 100) * 97.4} 97.4`}
+                    />
+                  </svg>
+                  <span className="absolute inset-0 flex items-center justify-center text-2xl font-extrabold text-slate-900">
+                    {readiness ?? 0}%
+                  </span>
+                </div>
+                <div className="flex-1">
+                  <p className="font-bold mb-1">درجة الجاهزية للامتحان</p>
+                  <p className="text-xs text-slate-500 leading-relaxed">
+                    محسوبة من {results.length} محاولة مسجلة عندك، والأقسام اللي عندك فيها نتايج بس هي اللي داخلة في
+                    الحساب. مفيش رقم متألّف.
+                  </p>
+                  {results.length < MIN_ATTEMPTS && (
+                    <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">
+                      الرقم ده تقريبي دلوقتي لأن محاولاتك أقل من {MIN_ATTEMPTS}. كتر المحاولات يخليه أدق.
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">إيه اللي بيشد الرقم لتحت؟</h2>
+              <ul className="space-y-2 text-sm">
+                {weakest && (
+                  <li className="bg-slate-50 rounded-xl p-3">
+                    أضعف قسم عندك دلوقتي:{" "}
+                    <span className="font-bold">{SECTIONS[weakest].de} ({SECTIONS[weakest].ar})</span> بمتوسط{" "}
+                    <span dir="ltr" className="font-bold">{averages[weakest]?.pct}%</span> في{" "}
+                    {averages[weakest]?.count} محاولة.
+                  </li>
+                )}
+                {weakestCriteria && (
+                  <li className="bg-slate-50 rounded-xl p-3">
+                    أضعف معيار في التصحيح:{" "}
+                    <span className="font-bold">{CRITERIA_AR[weakestCriteria.key] ?? weakestCriteria.key}</span> بمتوسط{" "}
+                    <span dir="ltr" className="font-bold">{weakestCriteria.pct}%</span>.
+                  </li>
+                )}
+                <li className="bg-slate-50 rounded-xl p-3">
+                  عندك <span className="font-bold">{cards.length}</span> بطاقة مراجعة
+                  {cards.length > 0 ? " — دي أكتر حاجة هتفرق في القواعد والمفردات." : " — ابدأ تجمع أخطاءك في البطاقات."}
+                </li>
+              </ul>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {weakest && (
+                  <Link
+                    href={SECTIONS[weakest].href}
+                    className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition"
+                  >
+                    اتمرن على {SECTIONS[weakest].de}
+                  </Link>
+                )}
+                <Link
+                  href="/karten"
+                  className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 px-4 py-2 rounded-lg transition"
+                >
+                  راجع البطاقات
+                </Link>
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">درجاتك في كل قسم</h2>
+              <div className="space-y-2">
+                {(Object.keys(SECTIONS) as SectionKey[]).map((key) => {
+                  const stat = averages[key];
+                  return (
+                    <div key={key} className="flex items-center gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                      <span className={`inline-flex items-center justify-center w-8 h-8 rounded-lg border ${SECTIONS[key].chip}`}>
+                        <SectionIcon section={key} className="w-4 h-4" />
+                      </span>
+                      <span className="text-sm font-semibold flex-1">{SECTIONS[key].de}</span>
+                      {stat ? (
+                        <span dir="ltr" className="text-sm font-bold text-slate-700">
+                          {stat.pct}% <span className="text-xs font-normal text-slate-400">({stat.count})</span>
+                        </span>
+                      ) : (
+                        <span className="text-xs text-slate-400">لسه مفيش نتايج</span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">آخر {trend.length} محاولة</h2>
+              <div className="flex items-end gap-1.5 h-24">
+                {trend.map((result) => {
+                  const pct = Math.max(4, percentOf(result));
+                  return (
+                    <div
+                      key={result.id}
+                      title={`${result.kind} — ${pct}%`}
+                      className={`flex-1 rounded-t ${pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                      style={{ height: `${pct}%` }}
+                    />
+                  );
+                })}
+              </div>
+              <p className="text-xs text-slate-500 mt-2">الأخضر من 60% وأعلى، والعنبري أقل من كده.</p>
+            </div>
+          </>
+        )}
+      </div>
+    </main>
+  );
+}

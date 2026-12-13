@@ -18,11 +18,18 @@ interface Entry {
   note_ar?: string;
 }
 
+interface Machine {
+  meanings: string[];
+  example_de: string;
+  example_ar: string;
+}
+
 const SUGGESTIONS = ["Termin", "Wohnung", "Bewerbung", "Verspätung", "Behörde", "Krankenkasse"];
 
 export default function WoerterbuchClient() {
   const [query, setQuery] = useState("");
   const [entry, setEntry] = useState<Entry | null>(null);
+  const [machine, setMachine] = useState<Machine | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState<string | null>(null);
@@ -35,11 +42,13 @@ export default function WoerterbuchClient() {
     setError("");
     setSaved(null);
     setEntry(null);
+    setMachine(null);
     try {
       const response = await fetch(`/api/dict?q=${encodeURIComponent(value)}`);
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "فشل البحث");
       setEntry(data.entry as Entry);
+      setMachine((data.machine as Machine | null) ?? null);
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
     } finally {
@@ -47,13 +56,14 @@ export default function WoerterbuchClient() {
     }
   }
 
-  function saveWord(current: Entry) {
-    if (current.meanings.length === 0) return;
+  function saveWord(current: Entry, fallback: Machine | null) {
+    const meanings = current.found ? current.meanings : fallback?.meanings ?? [];
+    if (meanings.length === 0) return;
     addCorrections(
       [
         {
           original: `${current.article ? current.article + " " : ""}${current.word}`,
-          corrected: current.meanings[0],
+          corrected: meanings[0],
           explanation_ar: current.plural ? `الجمع: ${current.plural}` : "كلمة من القاموس",
         },
       ],
@@ -69,6 +79,9 @@ export default function WoerterbuchClient() {
     const outcome = await speakGerman(entry.word);
     setVoiceState(outcome === "failed" ? "failed" : "idle");
   }
+
+  const hasDictionaryMeaning = Boolean(entry?.found);
+  const hasMachine = Boolean(machine && machine.meanings.length > 0);
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
@@ -89,8 +102,8 @@ export default function WoerterbuchClient() {
       <div className="max-w-3xl mx-auto px-4 mt-8">
         <h1 className="text-xl font-bold mb-1">القاموس</h1>
         <p className="text-sm text-slate-600 mb-5 leading-relaxed">
-          بحث ألماني ↔ عربي. المصدر ويكشنري الألماني (de.wiktionary.org) ومكتوب تحت كل كلمة، ومفيش أي معنى متألّف من
-          موديل. لو الكلمة مش موجودة بنقولك بصراحة.
+          بحث ألماني ↔ عربي. المعنى الأساسي من ويكشنري الألماني (de.wiktionary.org) ومكتوب تحت كل كلمة. لو المصدر مفيهوش
+          ترجمة عربية، بنعرض ترجمة آلية في بلوك منفصل ومكتوب عليها إنها آلية، عشان تفرق بين الاتنين دايماً.
         </p>
 
         <form
@@ -134,71 +147,97 @@ export default function WoerterbuchClient() {
         {error && <p className="mt-4 text-sm text-red-600 bg-red-50 p-3 rounded-xl">{error}</p>}
 
         {entry && (
-          <div className="mt-6 bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <p dir="ltr" className="text-2xl font-extrabold text-slate-900">
-                  {entry.article ? `${entry.article} ` : ""}
-                  {entry.word}
-                </p>
-                {entry.plural && (
-                  <p dir="ltr" className="text-xs text-slate-500 mt-1">
-                    Plural: {entry.plural}
+          <div className="mt-6 bg-white border border-slate-200 rounded-2xl overflow-hidden card-soft animate-rise">
+            <div className="p-5 md:p-6">
+              <div className="flex items-start justify-between gap-4">
+                <div className="min-w-0">
+                  <p dir="ltr" className="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight break-words">
+                    {entry.article && <span className="text-blue-600">{entry.article} </span>}
+                    {entry.word}
                   </p>
-                )}
-                {entry.ipa && (
-                  <p dir="ltr" className="text-xs text-slate-400 mt-0.5">
-                    [{entry.ipa}]
-                  </p>
-                )}
+                  <div className="flex flex-wrap items-center gap-2 mt-2.5 text-xs text-slate-600">
+                    {entry.article && (
+                      <span className="bg-slate-100 rounded-md px-2 py-0.5">
+                        <span dir="ltr">{entry.article}</span>
+                      </span>
+                    )}
+                    {entry.plural && (
+                      <span className="bg-slate-100 rounded-md px-2 py-0.5">
+                        Plural: <span dir="ltr" className="font-semibold">{entry.plural}</span>
+                      </span>
+                    )}
+                    {entry.ipa && (
+                      <span dir="ltr" className="bg-slate-100 rounded-md px-2 py-0.5 text-slate-500">
+                        [{entry.ipa}]
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => void play()}
+                  disabled={voiceState === "loading"}
+                  className="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
+                >
+                  {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
+                </button>
               </div>
-              <button
-                type="button"
-                onClick={() => void play()}
-                disabled={voiceState === "loading"}
-                className="shrink-0 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg disabled:text-slate-400"
-              >
-                {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
-              </button>
-            </div>
 
-            {entry.found ? (
-              <>
-                <p className="mt-4 text-sm font-semibold text-slate-700">المعنى بالعربي</p>
-                <p className="text-lg text-slate-900 mt-1">{entry.meanings.join(" ، ")}</p>
-                {entry.examples.length > 0 && (
-                  <div className="mt-4 bg-slate-50 rounded-xl p-3">
-                    <p className="text-xs font-semibold text-slate-600 mb-1">مثال من المصدر</p>
-                    <p dir="ltr" className="text-sm text-slate-800">{entry.examples[0].de}</p>
+              <div className="mt-5 border-t border-slate-100 pt-4">
+                {hasDictionaryMeaning ? (
+                  <>
+                    <p className="text-xs font-semibold text-slate-500 mb-1">المعنى بالعربي · من القاموس</p>
+                    <p className="text-xl font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>
+                    {entry.examples.length > 0 && (
+                      <div className="mt-4 bg-slate-50 rounded-xl p-3.5">
+                        <p className="text-xs font-semibold text-slate-600 mb-1">مثال من المصدر</p>
+                        <p dir="ltr" className="text-sm text-slate-800 leading-relaxed">{entry.examples[0].de}</p>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <p className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3.5 leading-relaxed">
+                    {entry.note_ar ?? "مالقيناش ترجمة عربية للكلمة دي في المصدر."}
+                  </p>
+                )}
+
+                {!hasDictionaryMeaning && hasMachine && machine && (
+                  <div className="mt-3 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-3.5">
+                    <p className="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-500 bg-white border border-slate-200 rounded-full px-2.5 py-0.5 mb-2">
+                      ترجمة آلية · مش من القاموس
+                    </p>
+                    <p className="text-lg font-bold text-slate-800 leading-snug">{machine.meanings.join(" ، ")}</p>
+                    {machine.example_de && (
+                      <div className="mt-2.5">
+                        <p dir="ltr" className="text-sm text-slate-700">{machine.example_de}</p>
+                        <p className="text-xs text-slate-500 mt-0.5">{machine.example_ar}</p>
+                      </div>
+                    )}
                   </div>
                 )}
-                <div className="mt-4 flex flex-wrap items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => saveWord(entry)}
-                    className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg transition"
-                  >
-                    {saved === entry.word ? "اتضافت لبطاقاتك ✓" : "ضيفها لبطاقات المراجعة"}
-                  </button>
-                  {saved === entry.word && (
-                    <Link href="/karten" className="text-xs text-blue-600 underline">
-                      افتح بطاقاتي
-                    </Link>
-                  )}
-                </div>
-              </>
-            ) : (
-              <p className="mt-4 text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
-                {entry.note_ar ?? "مالقيناش معنى عربي للكلمة دي في المصدر."}
-              </p>
-            )}
+              </div>
+            </div>
 
-            <p className="mt-4 text-xs text-slate-400">
-              المصدر:{" "}
-              <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="underline">
-                {entry.source}
-              </a>
-            </p>
+            <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-50 border-t border-slate-100 px-5 md:px-6 py-3">
+              <button
+                type="button"
+                onClick={() => saveWord(entry, machine)}
+                disabled={!hasDictionaryMeaning && !hasMachine}
+                className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-300 text-white px-4 py-2 rounded-lg transition"
+              >
+                {saved === entry.word ? "اتضافت لبطاقاتك ✓" : "ضيفها لبطاقات المراجعة"}
+              </button>
+              <div className="flex items-center gap-3 text-xs text-slate-400">
+                {saved === entry.word && (
+                  <Link href="/karten" className="text-blue-600 underline">
+                    افتح بطاقاتي
+                  </Link>
+                )}
+                <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="underline">
+                  المصدر: {entry.source}
+                </a>
+              </div>
+            </div>
           </div>
         )}
       </div>

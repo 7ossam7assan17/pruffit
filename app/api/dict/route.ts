@@ -156,6 +156,65 @@ async function reverseLookup(query: string): Promise<Entry | null> {
   return null;
 }
 
+
+// When Wiktionary has no Arabic translation we say so and, under a separate
+// visible label, offer a machine translation. The two are never mixed.
+async function machineTranslate(word: string): Promise<{ meanings: string[]; example_de: string; example_ar: string } | null> {
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) return null;
+  const models = ["gemini-2.5-flash-lite", "gemini-2.5-flash"];
+  for (const model of models) {
+    try {
+      const response = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [
+              {
+                parts: [
+                  {
+                    text: `Deutsches Wort: "${word}". Gib die wichtigsten arabischen Bedeutungen (maximal 3, kurz), einen kurzen deutschen Beispielsatz und dessen arabische Übersetzung.`,
+                  },
+                ],
+              },
+            ],
+            generationConfig: {
+              responseMimeType: "application/json",
+              responseSchema: {
+                type: "OBJECT",
+                properties: {
+                  meanings: { type: "ARRAY", items: { type: "STRING" } },
+                  example_de: { type: "STRING" },
+                  example_ar: { type: "STRING" },
+                },
+                required: ["meanings", "example_de", "example_ar"],
+              },
+            },
+          }),
+        },
+      );
+      if (!response.ok) continue;
+      const data = (await response.json()) as {
+        candidates?: { content?: { parts?: { text?: string }[] } }[];
+      };
+      const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!text) continue;
+      const parsed = JSON.parse(text) as { meanings?: string[]; example_de?: string; example_ar?: string };
+      if (!parsed.meanings || parsed.meanings.length === 0) continue;
+      return {
+        meanings: parsed.meanings.slice(0, 3),
+        example_de: parsed.example_de ?? "",
+        example_ar: parsed.example_ar ?? "",
+      };
+    } catch {
+      continue;
+    }
+  }
+  return null;
+}
+
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const query = normalize(url.searchParams.get("q") ?? "");
@@ -212,5 +271,7 @@ export async function GET(request: Request) {
   }
 
   if (entry.found) await writeCache(cacheKey, entry);
-  return NextResponse.json({ entry, cached: false });
+
+  const machine = entry.found ? null : await machineTranslate(entry.word);
+  return NextResponse.json({ entry, machine, cached: false });
 }
