@@ -1,0 +1,145 @@
+import Link from "next/link";
+
+export default function HomePage() {
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
+      <header className="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-20">
+        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+          <span className="text-xl font-bold text-blue-600">PrüfFit</span>
+          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+            <a href="#features" className="hover:text-blue-600">المزايا</a>
+            <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
+            <a href="#pricing" className="hover:text-blue-600">الباقات</a>
+          </nav>
+          <Link
+            href="/grader"
+            className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition"
+          >
+            جرب التصحيح مجاناً
+          </Link>
+        </div>
+      </header>
+
+      <section className="max-w-5xl mx-auto px-4 pt-16 pb-20 text-center">
+        <span className="inline-block bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+          متاح لمستويات A1 – A2 – B1 – B2
+        </span>
+        <h1 className="text-3xl md:text-5xl font-extrabold leading-tight text-slate-900 mb-5">
+          اجتز امتحان جوته من أول مرة بتدريب ذكي وتصحيح فوري
+        </h1>
+        <p className="text-base md:text-lg text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
+          تدرّب على نماذج محاكية لامتحان جوته الحقيقي، واحصل على تقييم فوري بالذكاء الاصطناعي لكتاباتك (Schreiben) وفق معايير المصححين الرسميين مع تصحيح كل خطأ بالعربي.
+        </p>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <Link
+            href="/grader"
+            className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"
+          >
+            ابدأ تصحيح Schreiben مجاناً
+          </Link>
+          <a
+            href="#pricing"
+            className="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold px-7 py-3.5 rounded-xl transition"
+          >
+            عرض باقات الاشتراك
+          </a>
+        </div>
+      </section>
+
+      <section id="features" className="bg-white py-16 border-y border-slate-200">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">
+            ليه تتدرب معنا بدل ملفات الـ PDF؟
+          </h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+              <h3 className="font-bold text-lg mb-2">تقييم وفق معايير جوته الـ 4</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                لا نكتفي بالإملاء؛ نقيم إتمام المهمة، ترابط الأفكار، المفردات، والقواعد مع درجة من 100.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+              <h3 className="font-bold text-lg mb-2">نسخة ألمانية محسّنة لمستواك</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                بعد كل تصحيح تحصل على إعادة صياغة احترافية لنصك تناسب مستوى B1 أو B2 لتتعلم الأسلوب الصحيح.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+              <h3 className="font-bold text-lg mb-2">توفير الوقت وتكلفة الكورسات</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                صحح عشرات الموضوعات في أي وقت من موبايلك بدون انتظار مدرس أو إعادة دفع رسوم الامتحان.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" className="max-w-5xl mx-auto px-4 py-16">
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">كيف تعمل المنصة؟</h2>
+        <div className="grid md:grid-cols-3 gap-6 text-center">
+          {[
+            { n: "1", t: "اختر مستواك والمهمة", d: "حدد B1 أو B2 واختر موضوع امتحان جاهز أو اكتب سؤالك." },
+            { n: "2", t: "اكتب موضوعك بالألماني", d: "اكتب الإيميل أو الرأي كما في قاعة الامتحان تماماً." },
+            { n: "3", t: "استلم التقرير في ثوانٍ", d: "شاهد درجتك المتوقعة، أخطاءك، والشرح المبسط بالعربي." },
+          ].map((s) => (
+            <div key={s.n} className="p-6 bg-white rounded-2xl border border-slate-200">
+              <div className="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mx-auto mb-3">
+                {s.n}
+              </div>
+              <h3 className="font-bold mb-2">{s.t}</h3>
+              <p className="text-sm text-slate-600">{s.d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="pricing" className="bg-white py-16 border-t border-slate-200">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">باقات الاشتراك</h2>
+          <p className="text-center text-sm text-slate-600 mb-10">
+            الدفع متاح عبر البطاقات البنكية، فودافون كاش، وإنستا باي
+          </p>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
+              <h3 className="font-bold text-lg">التجربة المجانية</h3>
+              <p className="text-3xl font-extrabold my-4">0 ج.م</p>
+              <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
+                <li>• تصحيح موضوعين Schreiben بالـ AI</li>
+                <li>• نموذج امتحان قراءة مجاني</li>
+              </ul>
+              <Link href="/grader" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
+                ابدأ مجاناً
+              </Link>
+            </div>
+
+            <div className="p-6 rounded-2xl border-2 border-blue-600 bg-blue-50/30 flex flex-col">
+              <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلباً</span>
+              <h3 className="font-bold text-lg">الباقة الشهرية</h3>
+              <p className="text-3xl font-extrabold my-4">200 ج.م <span className="text-sm font-normal text-slate-500">/ شهر</span></p>
+              <ul className="text-sm text-slate-700 space-y-2 mb-6 flex-1">
+                <li>• تصحيح غير محدود لـ Schreiben</li>
+                <li>• جميع نماذج Lesen و Hören</li>
+                <li>• تتبع تطور مستواك</li>
+              </ul>
+              <Link href="/grader" className="text-center py-2.5 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700">
+                اشترك الآن
+              </Link>
+            </div>
+
+            <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
+              <h3 className="font-bold text-lg">باقة المعسكر (3 شهور)</h3>
+              <p className="text-3xl font-extrabold my-4">490 ج.م <span className="text-sm font-normal text-slate-500">/ 3 شهور</span></p>
+              <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
+                <li>• كل مزايا الباقة الشهرية بخصم 18%</li>
+                <li>• مثالية للاستعداد لموعد امتحان قريب</li>
+              </ul>
+              <Link href="/grader" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
+                اختر باقة المعسكر
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
