@@ -9,6 +9,7 @@ export default function HomePage() {
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
             <a href="#features" className="hover:text-blue-600">المزايا</a>
             <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
+            <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <Link
@@ -107,7 +108,7 @@ export default function HomePage() {
                 <li>• تصحيح موضوعين Schreiben بالـ AI</li>
                 <li>• نموذج امتحان قراءة مجاني</li>
               </ul>
-              <Link href="/grader" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
+              <Link href="/lesen" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
                 ابدأ مجاناً
               </Link>
             </div>
