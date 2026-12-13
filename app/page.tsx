@@ -9,6 +9,7 @@ export default function HomePage() {
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
             <a href="#features" className="hover:text-blue-600">المزايا</a>
             <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
+            <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <Link
