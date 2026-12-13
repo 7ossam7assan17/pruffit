@@ -39,12 +39,26 @@ export default function HomePage() {
       </header>
 
       <section className="max-w-5xl mx-auto px-4 pt-16 pb-20 text-center">
+        <h1 className="mb-6">
+          <span className="block text-2xl md:text-4xl font-extrabold leading-snug text-slate-900">
+            بص، لوحدك مفيش حد بيسمعك.
+          </span>
+          <span className="block text-2xl md:text-4xl font-extrabold leading-snug text-blue-600 mt-2">
+            احنا هنسمعك، ونصلح لك، ونعلمك، ونفهمك.
+          </span>
+          <span className="block text-lg md:text-2xl font-bold text-slate-700 mt-4">
+            يعني مش لجان.
+          </span>
+          <span className="block text-base md:text-xl font-semibold text-slate-500 mt-1">
+            فكر كده، سجّل، وقول.
+          </span>
+        </h1>
         <span className="inline-block bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">
           متاح لمستويات A1 – A2 – B1 – B2
         </span>
-        <h1 className="text-3xl md:text-5xl font-extrabold leading-tight text-slate-900 mb-5">
+        <h2 className="text-lg md:text-2xl font-bold leading-tight text-slate-800 mb-4">
           اجتز امتحان جوته من أول مرة بتدريب ذكي وتصحيح فوري
-        </h1>
+        </h2>
         <p className="text-base md:text-lg text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
           تدرّب على نماذج محاكية لامتحان جوته الحقيقي، واحصل على تقييم فوري بالذكاء الاصطناعي لكتاباتك (Schreiben) وفق معايير المصححين الرسميين مع تصحيح كل خطأ بالعربي.
         </p>

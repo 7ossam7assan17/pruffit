@@ -211,7 +211,15 @@ export default function SprechenClient() {
         </div>
       </header>
 
-      <div className="max-w-5xl mx-auto px-4 mt-8 grid lg:grid-cols-12 gap-6">
+      <div className="max-w-5xl mx-auto px-4 mt-6">
+        <p className="text-sm md:text-base font-bold leading-relaxed text-slate-800 bg-white border border-slate-200 rounded-2xl px-5 py-4 text-center">
+          بص، لوحدك مفيش حد بيسمعك.{" "}
+          <span className="text-blue-600">احنا هنسمعك، ونصلح لك، ونعلمك، ونفهمك.</span>{" "}
+          <span className="text-slate-500 font-semibold">يعني مش لجان. فكر كده، سجّل، وقول.</span>
+        </p>
+      </div>
+
+      <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
         <section className="lg:col-span-6 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md mb-3">
