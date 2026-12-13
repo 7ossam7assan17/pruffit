@@ -43,7 +43,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      <section className="max-w-5xl mx-auto px-4 pt-14 pb-20">
+      <section className="hero-wash max-w-5xl mx-auto px-4 pt-14 pb-20">
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
           اجتز امتحان جوته من أول مرة
         </h1>
@@ -83,7 +83,7 @@ export default function HomePage() {
               <Link
                 key={key}
                 href={meta.href}
-                className="group bg-white border border-slate-200 rounded-2xl p-4 hover:border-slate-300 hover:shadow-sm transition"
+                className="group card-lift bg-white border border-slate-200 rounded-2xl p-4 hover:border-slate-300"
               >
                 <span className={`inline-flex items-center justify-center w-10 h-10 rounded-xl border ${meta.chip}`}>
                   <SectionIcon section={key} className="w-5 h-5" />

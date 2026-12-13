@@ -419,7 +419,11 @@ export default function ModellsatzClient() {
       <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
         {header}
         <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
-          <div className={`p-6 rounded-2xl border text-center ${passed ? "bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"}`}>
+          <div
+            className={`relative animate-rise p-6 rounded-2xl border text-center ${
+              passed ? "celebrate bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"
+            }`}
+          >
             <p className="text-sm text-slate-600 mb-1">المجموع الكلي</p>
             <p dir="ltr" className="text-5xl font-extrabold text-slate-900">
               {total} <span className="text-xl font-normal text-slate-400">/ {totalMax}</span>
@@ -430,7 +434,7 @@ export default function ModellsatzClient() {
             <p className="text-xs text-slate-500 mt-2">{pct}% — النجاح من 60%.</p>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+          <div className="animate-rise bg-white p-6 rounded-2xl border border-slate-200 card-soft">
             <h2 className="font-bold mb-3">درجاتك في كل قسم</h2>
             <div className="space-y-2">
               {finalScores.map((item) => (

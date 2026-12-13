@@ -1,8 +1,17 @@
 @import "tailwindcss";
 
+/* One accent, one neutral scale, three radii, two shadows. Everything else in
+   the app composes these so pages feel designed rather than assembled. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(15 23 42 / 0.05), 0 18px 40px -18px rgb(37 99 235 / 0.35);
 }
 
 @theme inline {
@@ -12,15 +21,86 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), var(--font-cairo), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Soft depth for the main surfaces. */
+.card-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+.card-lift {
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
+}
+
+/* A quiet gradient wash behind the hero band. */
+.hero-wash {
+  background:
+    radial-gradient(60% 60% at 80% 0%, rgb(59 130 246 / 0.10), transparent 70%),
+    radial-gradient(50% 50% at 10% 10%, rgb(148 163 184 / 0.12), transparent 70%);
+}
+
+/* Micro-animation: a correct answer pops, a wrong one shakes once. */
+@keyframes pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-pop { animation: pop 260ms ease-out; }
+.animate-shake { animation: shake 220ms ease-in-out; }
+.animate-rise { animation: rise 260ms ease-out both; }
+
+/* Celebration on a passed mock exam: a few soft rings expanding once. */
+@keyframes halo {
+  from { opacity: 0.55; transform: scale(0.85); }
+  to { opacity: 0; transform: scale(1.35); }
+}
+
+.celebrate::before,
+.celebrate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid rgb(16 185 129 / 0.5);
+  animation: halo 1200ms ease-out forwards;
+  pointer-events: none;
+}
+
+.celebrate::after {
+  animation-delay: 260ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop,
+  .animate-shake,
+  .animate-rise,
+  .celebrate::before,
+  .celebrate::after {
+    animation: none;
+  }
+  .card-lift:hover {
+    transform: none;
+  }
 }
