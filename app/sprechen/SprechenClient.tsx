@@ -5,6 +5,7 @@ import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { addCorrections } from "@/lib/cards";
 import AskGrader from "@/app/components/AskGrader";
+import SloganBand from "@/app/components/SloganBand";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -212,11 +213,7 @@ export default function SprechenClient() {
       </header>
 
       <div className="max-w-5xl mx-auto px-4 mt-6">
-        <p className="text-sm md:text-base font-bold leading-relaxed text-slate-800 bg-white border border-slate-200 rounded-2xl px-5 py-4 text-center">
-          بص، لوحدك مفيش حد بيسمعك.{" "}
-          <span className="text-blue-600">احنا هنسمعك، ونصلح لك، ونعلمك، ونفهمك.</span>{" "}
-          <span className="text-slate-500 font-semibold">يعني مش لجان. فكر كده، سجّل، وقول.</span>
-        </p>
+        <SloganBand compact />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
