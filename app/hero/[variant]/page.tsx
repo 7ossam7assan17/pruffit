@@ -52,7 +52,7 @@ function Header() {
 function VariantA() {
   return (
     <section className="max-w-6xl mx-auto px-4 pt-14 pb-20 text-center">
-      <h1 className="text-lg md:text-[22px] lg:text-2xl font-extrabold leading-relaxed text-slate-900">
+      <h1 className="text-[15px] md:text-lg lg:text-xl font-extrabold leading-relaxed text-slate-900">
         {S1} {S2} {S3} {S4}
       </h1>
       <p className="text-sm md:text-base text-slate-500 mt-3">
@@ -81,12 +81,12 @@ function VariantA() {
 
 function VariantB() {
   return (
-    <section className="max-w-4xl mx-auto px-4 pt-16 pb-20 text-center">
+    <section className="max-w-5xl mx-auto px-4 pt-16 pb-20 text-center">
       <h1>
-        <span className="block text-3xl md:text-4xl font-extrabold leading-snug text-slate-900">
+        <span className="block text-2xl md:text-3xl font-extrabold leading-snug text-slate-900">
           {S1}
         </span>
-        <span className="block text-3xl md:text-5xl font-extrabold leading-tight text-blue-600 mt-3">
+        <span className="block text-3xl md:text-[44px] font-extrabold leading-tight text-blue-600 mt-3">
           {S2}
         </span>
       </h1>
