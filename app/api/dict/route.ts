@@ -36,15 +36,23 @@ function capitalize(word: string): string {
 }
 
 function parseWikitext(word: string, wikitext: string): Entry {
-  const arabic = [...wikitext.matchAll(/\{\{Ü\|ar\|([^}|\n]+)/g)].map((match) => match[1].trim());
+  // Wiktionary has two translation templates: {{Ü|ar|Wort}} and
+  // {{Üt|ar|Wort|Umschrift}}. Both start with the Arabic word after the code.
+  const arabic = [...wikitext.matchAll(/\{\{Üt?\|ar\|([^}|\n]+)/g)]
+    .map((match) => match[1].replace(/\[\[|\]\]/g, "").trim())
+    .filter((value) => /[\u0600-\u06FF]/.test(value));
   const genus = /Genus=([mfn])/.exec(wikitext)?.[1] ?? null;
   const plural = /Nominativ Plural=([^|\n}]+)/.exec(wikitext)?.[1]?.trim() ?? null;
   const ipa = /\{\{Lautschrift\|([^}|\n]+)/.exec(wikitext)?.[1]?.trim() ?? null;
-  const examples = [...wikitext.matchAll(/\{\{Beispiel\|1=([^}\n]+)/g)]
-    .map((match) => match[1].trim())
-    .filter((line) => line.length > 8)
+  const exampleMatches = [...wikitext.matchAll(/\{\{Beispiel\|1=([^}\n]+)/g)].map((match) => match[1].trim());
+  const exampleLines = wikitext
+    .split("\n")
+    .filter((line) => line.startsWith(": ") && !line.includes("{{") && line.length > 12)
+    .map((line) => line.slice(2).trim());
+  const examples = [...new Set([...exampleMatches, ...exampleLines])]
+    .filter((line) => line.length > 8 && /[a-zA-ZäöüßÄÖÜ]/.test(line))
     .slice(0, 1)
-    .map((line) => ({ de: line, source: "wiktionary" }));
+    .map((line) => ({ de: line.replace(/''/g, ""), source: "wiktionary" }));
 
   const article = genus === "m" ? "der" : genus === "f" ? "die" : genus === "n" ? "das" : null;
 
