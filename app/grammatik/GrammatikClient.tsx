@@ -44,14 +44,16 @@ function nodeStyle(score: Score | undefined, groupColor: string): { fill: string
   return { fill: "#fee2e2", stroke: "#dc2626", text: "#7f1d1d" };
 }
 
-const ISLAND_W = 300;
-const ISLAND_H = 236;
-const GAP_X = 34;
-const GAP_Y = 34;
-const MARGIN = 26;
-const PILL_W = 128;
-const PILL_H = 40;
+const ISLAND_W = 310;
+const GAP_X = 28;
+const GAP_Y = 24;
+const MARGIN = 24;
+const PILL_W = 136;
+const PILL_H = 46;
 const COLS_PER_ISLAND = 2;
+const HEADER_H = 58;
+const PILL_GAP = 10;
+const PAD_BOTTOM = 18;
 
 export default function GrammatikClient() {
   const [scores, setScores] = useState<Scores>({});
@@ -62,27 +64,53 @@ export default function GrammatikClient() {
     setScores(readScores());
   }, []);
 
-  const layout = useMemo(() => {
-    const islands = GRUPPEN.map((group, index) => {
-      const col = index % 3;
-      const row = Math.floor(index / 3);
-      const x = MARGIN + col * (ISLAND_W + GAP_X);
-      const y = MARGIN + row * (ISLAND_H + GAP_Y);
-      const nodes = KNOTEN.filter((node) => node.gruppe === group.id).map((node, nodeIndex) => {
-        const nodeCol = nodeIndex % COLS_PER_ISLAND;
-        const nodeRow = Math.floor(nodeIndex / COLS_PER_ISLAND);
-        return {
-          node,
-          x: x + 20 + nodeCol * (PILL_W + 8),
-          y: y + 62 + nodeRow * (PILL_H + 10),
-        };
-      });
-      return { group, x, y, nodes };
-    });
-    const width = MARGIN * 2 + 3 * ISLAND_W + 2 * GAP_X;
-    const height = MARGIN * 2 + 2 * ISLAND_H + GAP_Y;
-    return { islands, width, height };
+  const [narrow, setNarrow] = useState(false);
+
+  useEffect(() => {
+    const check = () => setNarrow(window.innerWidth < 640);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
   }, []);
+
+  const layout = useMemo(() => {
+    // Three columns on a laptop, one column of wide cards on a phone, so the map
+    // stays readable instead of shrinking to unreadable pills.
+    const columnCount = narrow ? 1 : 3;
+    const islandWidth = narrow ? 340 : ISLAND_W;
+    const pillWidth = narrow ? 150 : PILL_W;
+    const columns: number[][] = Array.from({ length: columnCount }, () => []);
+    GRUPPEN.forEach((_, index) => columns[index % columnCount].push(index));
+
+    let maxColumnHeight = 0;
+    const islands = columns.flatMap((groupIndexes, columnIndex) => {
+      let y = MARGIN;
+      const placed = groupIndexes.map((groupIndex) => {
+        const group = GRUPPEN[groupIndex];
+        const nodes = KNOTEN.filter((node) => node.gruppe === group.id);
+        const rows = Math.ceil(nodes.length / COLS_PER_ISLAND);
+        const height = HEADER_H + rows * (PILL_H + PILL_GAP) + PAD_BOTTOM;
+        const x = MARGIN + columnIndex * (islandWidth + GAP_X);
+        const positioned = nodes.map((node, nodeIndex) => ({
+          node,
+          x:
+            x +
+            (islandWidth - COLS_PER_ISLAND * pillWidth - (COLS_PER_ISLAND - 1) * PILL_GAP) / 2 +
+            (nodeIndex % COLS_PER_ISLAND) * (pillWidth + PILL_GAP),
+          y: y + HEADER_H + Math.floor(nodeIndex / COLS_PER_ISLAND) * (PILL_H + PILL_GAP),
+        }));
+        const island = { group, x, y, height, width: islandWidth, pillWidth, nodes: positioned };
+        y += height + GAP_Y;
+        return island;
+      });
+      maxColumnHeight = Math.max(maxColumnHeight, y - GAP_Y - MARGIN);
+      return placed;
+    });
+
+    const width = MARGIN * 2 + columnCount * islandWidth + (columnCount - 1) * GAP_X;
+    const height = MARGIN * 2 + maxColumnHeight;
+    return { islands, width, height };
+  }, [narrow]);
 
   const openNode = KNOTEN.find((node) => node.id === openId) ?? null;
   const openGroup = openNode ? GRUPPEN.find((group) => group.id === openNode.gruppe) : undefined;
@@ -158,23 +186,41 @@ export default function GrammatikClient() {
             </pattern>
           </defs>
           <rect width={layout.width} height={layout.height} fill="url(#grid)" opacity="0.5" />
-          {layout.islands.map(({ group, x, y, nodes }) => (
+          {layout.islands.map(({ group, x, y, height, width, pillWidth, nodes }) => (
             <g key={group.id}>
               <rect
                 x={x}
                 y={y}
-                width={ISLAND_W}
-                height={ISLAND_H}
-                rx={26}
+                width={width}
+                height={height}
+                rx={24}
                 fill="#ffffff"
                 stroke={group.farbe}
-                strokeOpacity={0.35}
+                strokeOpacity={0.4}
                 strokeWidth={2}
               />
-              <text x={x + ISLAND_W - 18} y={y + 34} textAnchor="end" fontSize={16} fontWeight={700} fill={group.farbe}>
+              <rect x={x} y={y} width={width} height={6} rx={3} fill={group.farbe} opacity={0.85} />
+              {/* Inside an RTL document SVG text-anchor flips, so the Arabic title
+                  anchors at the card's right edge with "start" and the German one
+                  is pinned LTR at the left. */}
+              <text
+                x={x + width - 16}
+                y={y + 36}
+                textAnchor="start"
+                fontSize={18}
+                fontWeight={700}
+                fill={group.farbe}
+              >
                 {group.titelAr}
               </text>
-              <text x={x + 20} y={y + 34} textAnchor="start" fontSize={12} fill="#94a3b8">
+              <text
+                x={x + 16}
+                y={y + 36}
+                textAnchor="start"
+                direction="ltr"
+                fontSize={13}
+                fill="#94a3b8"
+              >
                 {group.titelDe}
               </text>
               {nodes.map(({ node, x: nx, y: ny }) => {
@@ -190,7 +236,7 @@ export default function GrammatikClient() {
                     <rect
                       x={nx}
                       y={ny}
-                      width={PILL_W}
+                      width={pillWidth}
                       height={PILL_H}
                       rx={PILL_H / 2}
                       fill={style.fill}
@@ -198,17 +244,17 @@ export default function GrammatikClient() {
                       strokeWidth={2}
                     />
                     <text
-                      x={nx + PILL_W / 2}
-                      y={ny + 18}
+                      x={nx + pillWidth / 2}
+                      y={ny + 20}
                       textAnchor="middle"
-                      fontSize={12}
+                      fontSize={13}
                       fontWeight={700}
                       fill={style.text}
                       direction="ltr"
                     >
-                      {node.labelDe.length > 18 ? `${node.labelDe.slice(0, 17)}…` : node.labelDe}
+                      {node.labelDe.length > 19 ? `${node.labelDe.slice(0, 18)}…` : node.labelDe}
                     </text>
-                    <text x={nx + PILL_W / 2} y={ny + 32} textAnchor="middle" fontSize={11} fill="#64748b">
+                    <text x={nx + PILL_W / 2} y={ny + 36} textAnchor="middle" fontSize={11.5} fill="#64748b">
                       {node.labelAr}
                     </text>
                   </g>
