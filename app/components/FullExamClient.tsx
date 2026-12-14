@@ -66,6 +66,25 @@ function fmt(seconds: number): string {
   return `${m}:${String(s).padStart(2, "0")}`;
 }
 
+// A student who closes the tab or loses signal must not lose the exam: the
+// answers, the current part and the moment the clock runs out are kept in the
+// browser, and coming back resumes the same sitting.
+const SESSION_KEY = "pruffit-exam-session";
+
+interface SavedSession {
+  level: ExamLevel;
+  model: ModelId;
+  stage: Stage;
+  lesenIdx: number;
+  hoerenIdx: number;
+  schreibenIdx: number;
+  sprechenIdx: number;
+  lesenAnswers: Record<string, number>;
+  hoerenAnswers: Record<string, number>;
+  essays: Record<string, string>;
+  deadline: number;
+}
+
 export default function FullExamClient() {
   const [level, setLevel] = useState<ExamLevel>("B1");
   const [model, setModel] = useState<ModelId>("1");
@@ -115,8 +134,36 @@ export default function FullExamClient() {
   const [access, setAccess] = useState<Access | null>(null);
   const [locked, setLocked] = useState("");
 
+  const restoredDeadline = useRef<number | null>(null);
+  const lastSavedAt = useRef(0);
+  const [resumed, setResumed] = useState(false);
+
   useEffect(() => {
     void myAccess().then(setAccess);
+    try {
+      const raw = window.localStorage.getItem(SESSION_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw) as SavedSession;
+      if (!saved?.stage || saved.stage === "intro" || saved.stage === "report") return;
+      if (!saved.deadline || saved.deadline < Date.now()) {
+        window.localStorage.removeItem(SESSION_KEY);
+        return;
+      }
+      setLevel(saved.level);
+      setModel(saved.model);
+      setLesenAnswers(saved.lesenAnswers ?? {});
+      setHoerenAnswers(saved.hoerenAnswers ?? {});
+      setEssays(saved.essays ?? {});
+      setLesenIdx(saved.lesenIdx ?? 0);
+      setHoerenIdx(saved.hoerenIdx ?? 0);
+      setSchreibenIdx(saved.schreibenIdx ?? 0);
+      setSprechenIdx(saved.sprechenIdx ?? 0);
+      restoredDeadline.current = saved.deadline;
+      setResumed(true);
+      setStage(saved.stage);
+    } catch {
+      window.localStorage.removeItem(SESSION_KEY);
+    }
   }, []);
 
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
@@ -150,7 +197,14 @@ export default function FullExamClient() {
       setRunning(false);
       return;
     }
-    setRemaining(partSeconds);
+    const deadline = restoredDeadline.current;
+    if (deadline && deadline > Date.now()) {
+      restoredDeadline.current = null;
+      setRemaining(Math.ceil((deadline - Date.now()) / 1000));
+    } else {
+      restoredDeadline.current = null;
+      setRemaining(partSeconds);
+    }
     setTimeUp(false);
     setRunning(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -172,6 +226,47 @@ export default function FullExamClient() {
     return () => window.clearInterval(timer);
   }, [running, clockKey]);
 
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (stage === "intro" || stage === "report") {
+      window.localStorage.removeItem(SESSION_KEY);
+      return;
+    }
+    const now = Date.now();
+    if (now - lastSavedAt.current < 900) return;
+    lastSavedAt.current = now;
+    const session: SavedSession = {
+      level,
+      model,
+      stage,
+      lesenIdx,
+      hoerenIdx,
+      schreibenIdx,
+      sprechenIdx,
+      lesenAnswers,
+      hoerenAnswers,
+      essays,
+      deadline: now + Math.max(0, remaining) * 1000,
+    };
+    try {
+      window.localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+    } catch {
+      // A full or blocked storage must never stop the exam.
+    }
+  }, [
+    stage,
+    level,
+    model,
+    lesenIdx,
+    hoerenIdx,
+    schreibenIdx,
+    sprechenIdx,
+    lesenAnswers,
+    hoerenAnswers,
+    essays,
+    remaining,
+  ]);
+
   async function start() {
     setLocked("");
     const gate = await consume("fullExam");
@@ -190,6 +285,12 @@ export default function FullExamClient() {
     setSprechenScores({});
     setResults([]);
     savedSectionsRef.current.clear();
+    try {
+      window.localStorage.removeItem(SESSION_KEY);
+    } catch {
+      // ignore
+    }
+    setResumed(false);
     setStage("lesen");
   }
 
@@ -672,6 +773,29 @@ export default function FullExamClient() {
             ابدأ الامتحان
           </button>
         </section>
+      )}
+
+      {resumed && stage !== "intro" && stage !== "report" && (
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-blue-200 bg-blue-50 px-4 py-2">
+          <p className="text-xs font-semibold text-blue-900">
+            كمّلت من النقطة اللي وقفت عندها، والعداد ماشي على الوقت المتبقي.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              try {
+                window.localStorage.removeItem(SESSION_KEY);
+              } catch {
+                // ignore
+              }
+              setResumed(false);
+              setStage("intro");
+            }}
+            className="text-xs font-semibold text-blue-700 underline"
+          >
+            ابدأ من الأول
+          </button>
+        </div>
       )}
 
       {stage === "lesen" && (
