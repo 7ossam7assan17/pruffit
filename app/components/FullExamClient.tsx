@@ -502,7 +502,7 @@ export default function FullExamClient() {
                     nothing the real exam would not give. */}
                 <p
                   dir="ltr"
-                  className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-800"
+                  className="mt-3 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-800"
                 >
                   {text.passage}
                 </p>
@@ -874,9 +874,14 @@ export default function FullExamClient() {
               المتوسط: <span className="font-mono">{average === null ? "—" : `${average}/100`}</span> — حد النجاح
               الرسمي ٦٠ من ١٠٠ في كل جزء على حدة.
             </p>
+            {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
+              <p className="mt-2 text-xs text-slate-500">
+                الورقة الرسمية فيها ٣٠ سؤال في القراءة و٣٠ في الاستماع. الأرقام فوق هي اللي متاح على المنصة
+                النهاردة، والباقي متسجل على الجزء اللي ناقصه محتوى. النتيجة تقدير تدريب، مش درجة رسمية.
+              </p>
+            )}
             <p className="mt-2 text-xs text-slate-500">
-              دي نسبة الإجابات الصح في الأوراق اللي عندنا، مش نقاط جوته الرسمية: الورقة الرسمية فيها ٣٠ سؤال في
-              القراءة و٣٠ في الاستماع، وإحنا بنستخدم اللي متاح على المنصة. النتيجة تقدير تدريب، مش درجة رسمية.
+              دي نسبة الإجابات الصح في الورقة دي، مش نقاط جوته الرسمية. النتيجة تقدير تدريب، مش درجة رسمية.
             </p>
             <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           </div>
