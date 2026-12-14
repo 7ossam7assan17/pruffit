@@ -162,6 +162,15 @@ export function classify(wrong: string, right: string): MistakeCategory {
     // different word and not a verb conjugation.
     const added = from && to ? Math.abs(to.length - from.length) : 99;
     const prefix = Boolean(from && to) && (to.startsWith(from) || from.startsWith(to));
+
+    // A lowercase word that only gained or lost an ending ("muss" -> "musst")
+    // is a conjugation mistake. Nouns are capitalised in German, so a lowercase
+    // pair sharing a stem is never the plural bucket.
+    let shared = 0;
+    while (shared < Math.min(from.length, to.length) && from[shared] === to[shared]) shared += 1;
+    const bothLower = from === from.toLowerCase() && to === to.toLowerCase();
+    if (from && to && !isNoun && bothLower && shared >= 3 && added <= 2) return "verbform";
+
     if (prefix && added <= 3 && (isNoun || added > 0)) return "plural";
 
     if (from && to && !isNoun && stemOf(from) === stemOf(to) && stemOf(from).length >= 3) {
