@@ -375,6 +375,25 @@ async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?:
   }
 }
 
+// A correction that never came back must not cost the student their one free
+// correction for the day: the database gives the used slot back.
+async function releaseUsage(req: Request, kind: string): Promise<void> {
+  const auth = req.headers.get("authorization") ?? "";
+  if (!auth.toLowerCase().startsWith("bearer ")) return;
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://wbaiiuzizeoqputlfpqz.supabase.co";
+  const key =
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "sb_publishable_9qpWAuOgjAXz3JepbpZ3Lw_bU8XTOr6";
+  try {
+    await fetch(`${url}/rest/v1/rpc/release_usage`, {
+      method: "POST",
+      headers: { apikey: key, Authorization: auth, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_kind: kind }),
+    });
+  } catch {
+    // Best effort: a failed refund must never turn into a failed response.
+  }
+}
+
 export async function POST(req: Request) {
   const startedAt = Date.now();
   try {
@@ -502,6 +521,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
       );
     }
 
+    await releaseUsage(req, "schreiben");
     return NextResponse.json({ error: lastError }, { status: 502 });
   } catch (error) {
     console.error("Grading error:", error);
