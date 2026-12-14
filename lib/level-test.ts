@@ -1,3 +1,5 @@
+import { spreadOptions } from "./option-order";
+
 // The short placement test that opens the new-student path: twenty graded
 // questions walking from A2 to B2, then a short writing task. The level and the
 // three weak spots are read off the answers actually given — nothing is invented
@@ -37,7 +39,7 @@ export const GROUPS: GroupDef[] = [
 ];
 
 
-export const LEVEL_QUESTIONS: LevelQuestion[] = [
+const RAW_QUESTIONS: LevelQuestion[] = [
   // Zeiten — 4
   {
     id: "z-perfekt",
@@ -248,6 +250,11 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = [
     knoten: "konjunktiv2",
   },
 ];
+
+// Spread over the positions, so the placement cannot be passed by tapping the
+// first option every time.
+export const LEVEL_QUESTIONS: LevelQuestion[] = spreadOptions(RAW_QUESTIONS);
+
 
 export const WRITING_TASK = {
   promptAr: "اكتب ٤ لـ٦ جمل عن يومك: إيه اللي بتعمله الصبح، وإيه اللي هتعمله بكرة. استخدم فعلين في الماضي وفعل في المستقبل.",

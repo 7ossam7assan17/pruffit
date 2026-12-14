@@ -1,3 +1,5 @@
+import { spreadOptions } from "./option-order";
+
 // A ten-minute placement test: a small bank per level, an adaptive walk up and
 // down it, and a verdict read off the answers actually given. No model call and
 // no hidden score: the verdict is the highest level answered well enough.
@@ -16,7 +18,7 @@ export interface PlacementQuestion {
   topic: string;
 }
 
-export const QUESTIONS: PlacementQuestion[] = [
+const RAW_QUESTIONS: PlacementQuestion[] = [
   // A1
   { id: "a1-1", level: "A1", prompt: "Ich ___ aus Ägypten.", options: ["komme", "kommt", "kommen", "kommst"], correctIndex: 0, topic: "تصريف الفعل" },
   { id: "a1-2", level: "A1", prompt: "Das ist ___ Buch.", options: ["ein", "eine", "einen", "einem"], correctIndex: 0, topic: "أدوات النكرة" },
@@ -49,6 +51,10 @@ export const QUESTIONS: PlacementQuestion[] = [
   { id: "b2-5", level: "B2", prompt: "Trotz ___ Regens gingen wir spazieren.", options: ["des", "dem", "der", "den"], correctIndex: 0, topic: "حروف الجر + Genitiv" },
   { id: "b2-6", level: "B2", prompt: "Er ist nicht so erfahren, ___ er behauptet.", options: ["wie", "als", "dass", "ob"], correctIndex: 0, topic: "als / wie" },
 ];
+
+// The answer positions are spread so "always the first option" is not a strategy.
+export const QUESTIONS: PlacementQuestion[] = spreadOptions(RAW_QUESTIONS);
+
 
 export interface AnsweredQuestion {
   id: string;
