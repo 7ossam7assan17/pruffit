@@ -336,15 +336,25 @@ export default function FullExamClient() {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
     const used = plays[text.id] ?? 0;
     if (used >= 2) return;
-    setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
     const synth = window.speechSynthesis;
-    synth.cancel();
     const utterance = new SpeechSynthesisUtterance(text.transcript_de);
     utterance.lang = "de-DE";
     utterance.rate = rate;
-    const german = synth.getVoices().find((voice) => voice.lang.toLowerCase().startsWith("de"));
-    if (german) utterance.voice = german;
-    synth.speak(utterance);
+    try {
+      const german = synth.getVoices().find((voice) => voice.lang.toLowerCase().startsWith("de"));
+      // A browser that hands back a voice object it then refuses to accept still
+      // gets to speak, just with its default voice.
+      if (german) utterance.voice = german;
+    } catch {
+      /* keep the default voice */
+    }
+    try {
+      synth.cancel();
+      synth.speak(utterance);
+    } catch {
+      return;
+    }
+    setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
   }
 
   function speakExaminer(part: { examiner_de: string[] }) {
