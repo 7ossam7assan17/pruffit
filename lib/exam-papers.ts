@@ -31,14 +31,21 @@ export function readingPartsCount(level: ExamLevelId, model: ModelId): number {
   return new Set(readingPool(level, model).map((test) => test.part)).size;
 }
 
+// Only texts whose recording exists may be used in a timed run: playing nothing
+// would be worse than a shorter exam. The B2 model 2 list is trimmed while the
+// speech service is unavailable.
+const AUDIO_READY_B2_2 = new Set(["m2-b2-1", "m2-b2-3", "m2-b2-4"]);
+
 export function listeningTexts(level: ExamLevelId, model: ModelId, take = 2): HoerenText[] {
   if (model === "1") return textsForLevel(level).slice(0, take);
-  const pool = level === "B1" ? HOEREN_B1_2 : HOEREN_B2_2;
+  const pool = level === "B1" ? HOEREN_B1_2 : HOEREN_B2_2.filter((text) => AUDIO_READY_B2_2.has(text.id));
   return pool.slice(0, take);
 }
 
 export function listeningTotal(level: ExamLevelId, model: ModelId): number {
-  return model === "1" ? textsForLevel(level).length : (level === "B1" ? HOEREN_B1_2 : HOEREN_B2_2).length;
+  return model === "1"
+    ? textsForLevel(level).length
+    : (level === "B1" ? HOEREN_B1_2 : HOEREN_B2_2.filter((text) => AUDIO_READY_B2_2.has(text.id))).length;
 }
 
 export function writingTask(level: ExamLevelId, model: ModelId): SchreibenTask | undefined {
