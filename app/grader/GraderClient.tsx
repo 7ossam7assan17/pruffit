@@ -51,7 +51,12 @@ export default function GraderClient() {
       const res = await fetch("/api/grade", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ level, taskPrompt, studentText }),
+        body: JSON.stringify({
+          level,
+          taskPrompt,
+          studentText,
+          minWords: tasksFor(level).find((task) => task.id === taskId)?.minWords,
+        }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "حدث خطأ أثناء التصحيح");

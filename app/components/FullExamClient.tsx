@@ -145,7 +145,12 @@ export default function FullExamClient() {
       const response = await fetch("/api/grade", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ level, taskPrompt: schreibenTask.task_de, studentText: essay }),
+        body: JSON.stringify({
+          level,
+          taskPrompt: schreibenTask.task_de,
+          studentText: essay,
+          minWords: schreibenTask.minWords,
+        }),
       });
       const data = (await response.json()) as { total_score?: number; error?: string };
       if (!response.ok || typeof data.total_score !== "number") {
