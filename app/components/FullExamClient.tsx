@@ -557,6 +557,18 @@ export default function FullExamClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8">
+      <div className="mb-4 flex items-center justify-between gap-3">
+        <Link href="/" className="font-bold text-blue-600 text-lg">
+          PrüfFit
+        </Link>
+        {stage !== "intro" ? (
+          <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
+        ) : (
+          <Link href="/" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            رجوع للصفحة الرئيسية
+          </Link>
+        )}
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-slate-900">امتحان كامل بالوقت</h1>
         {stage !== "intro" && stage !== "report" && (
