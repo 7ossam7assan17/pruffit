@@ -288,5 +288,60 @@ export const TEXTS_TEIL2: HoerenText[] = [
   },
 ];
 
+// Teil 3 practice: two short announcements, two items each. The official part
+// asks more items per text; these are practice in the same style.
+export const TEXTS_TEIL3: HoerenText[] = [
+  {
+    id: "b1t3-1",
+    level: "B1",
+    part: 3,
+    title: "Text 8 — Nachricht auf dem Anrufbeantworter",
+    audioSrc: "/audio/hoeren/b1-teil3-1.mp3",
+    transcript_de:
+      "Hallo, hier ist Nadja. Ich wollte nur sagen, dass ich morgen leider nicht zum Treffen kommen kann. Mein Chef ist krank geworden und ich muss die Frühschicht übernehmen. Können wir uns stattdessen am Freitag um sechs im Café am Markt treffen? Schreib mir bitte kurz, ob das für dich passt.",
+    items: [
+      {
+        id: "b1t3-1-a",
+        question: "Warum kann Nadja morgen nicht kommen?",
+        options: ["a) Sie muss arbeiten.", "b) Sie ist krank.", "c) Sie fährt in den Urlaub."],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — مديرها تعب وهي لازم تاخد الشيفت الصبح، يعني شغل.",
+      },
+      {
+        id: "b1t3-1-b",
+        question: "Was schlägt Nadja vor?",
+        options: ["a) am Freitag um sechs im Café", "b) am Samstag bei ihr zu Hause", "c) ein Telefonat am Abend"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — اقترحت الجمعة الساعة ٦ في القهوة اللي جنب السوق.",
+      },
+    ],
+  },
+  {
+    id: "b1t3-2",
+    level: "B1",
+    part: 3,
+    title: "Text 9 — Ansage im Schwimmbad",
+    audioSrc: "/audio/hoeren/b1-teil3-2.mp3",
+    transcript_de:
+      "Liebe Gäste, das Schwimmbad schließt heute ausnahmsweise schon um neunzehn Uhr, weil das Wasser gewechselt wird. Bitte verlassen Sie das Becken fünfzehn Minuten vorher. Das Sportbecken bleibt morgen früh geschlossen, das Lehrbecken ist ab sieben Uhr wieder geöffnet. Ihre Jahreskarten verlieren dadurch keine Gültigkeit.",
+    items: [
+      {
+        id: "b1t3-2-a",
+        question: "Warum schließt das Schwimmbad früher?",
+        options: ["a) wegen einer Reinigung des Beckens", "b) weil das Wasser gewechselt wird", "c) wegen eines Feiertags"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الإعلان قال weil das Wasser gewechselt wird (تغيير المياه).",
+      },
+      {
+        id: "b1t3-2-b",
+        question: "Was passiert mit den Jahreskarten?",
+        options: ["a) Sie werden ungültig.", "b) Man muss sie neu kaufen.", "c) Sie bleiben gültig."],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — الإعلان طمّن إن الاشتراكات السنوية مش هتتأثر.",
+      },
+    ],
+  },
+];
+
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
-export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_B2];
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_B2];

@@ -440,7 +440,74 @@ d) Das Problem ist doch nicht der Sonntag, sondern der Abend. Ich komme um zwanz
       },
     ],
   },
+  {
+    id: "b1-teil5",
+    level: "B1",
+    part: 5,
+    title: "Goethe B1 – Lesen Teil 5 (تعليمات: اختار الإجابة الصح)",
+    instruction_ar: "اقرأ التعليمات التالية ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
+    passage: `Informationen für Teilnehmerinnen und Teilnehmer des Abendkurses
+
+Anmeldung und Bezahlung
+Die Anmeldung ist nur gültig, wenn die Kursgebühr innerhalb von sieben Tagen überwiesen wird. Wer den Betrag nicht fristgerecht zahlt, verliert den Platz; es gibt keine automatische Erinnerung.
+
+Unterricht
+Der Kurs umfasst 24 Abende, immer dienstags und donnerstags von 18.30 bis 20.00 Uhr. Wer mehr als vier Abende fehlt, bekommt am Ende keine Teilnahmebestätigung. Fehlstunden müssen nicht entschuldigt werden, aber wer eine Prüfung im Kurs verpasst, kann sie nur einmal nachschreiben.
+
+Bücher und Materialien
+Das Lehrbuch ist nicht in der Gebühr enthalten und muss selbst gekauft werden. Kopien werden im Unterricht verteilt und dürfen nicht weitergegeben werden.
+
+Änderungen
+Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen. In diesem Fall wird die Gebühr vollständig zurückgezahlt. Bei einem Wechsel in einen anderen Kurs wird eine Bearbeitungsgebühr von 20 Euro fällig.`,
+    questions: [
+      {
+        id: "b1t5-q1",
+        text: "1. Wann muss die Kursgebühr bezahlt werden?",
+        options: [
+          "a) am ersten Unterrichtsabend",
+          "b) innerhalb von sieben Tagen nach der Anmeldung",
+          "c) am Ende des Kurses",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — النص بيقول إن التسجيل سليم بس لو الرسوم اتحوّلت خلال ٧ أيام.",
+      },
+      {
+        id: "b1t5-q2",
+        text: "2. Was passiert, wenn jemand mehr als vier Abende fehlt?",
+        options: [
+          "a) Er bekommt keine Teilnahmebestätigung.",
+          "b) Er muss den Kurs wiederholen.",
+          "c) Er muss eine Strafe zahlen.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الغياب أكتر من ٤ مرات معناه مفيش شهادة حضور في الآخر.",
+      },
+      {
+        id: "b1t5-q3",
+        text: "3. Was gilt für das Lehrbuch?",
+        options: [
+          "a) Es ist im Preis inbegriffen.",
+          "b) Es wird von der Schule ausgeliehen.",
+          "c) Es muss selbst gekauft werden.",
+        ],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — الكتاب مش داخل في الرسوم ولازم الطالب يشتريه بنفسه.",
+      },
+      {
+        id: "b1t5-q4",
+        text: "4. Wann bekommt man die Gebühr vollständig zurück?",
+        options: [
+          "a) wenn man in einen anderen Kurs wechselt",
+          "b) wenn der Kurs wegen zu weniger Anmeldungen nicht stattfindet",
+          "c) wenn man die Prüfung nicht besteht",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الاسترداد الكامل بس لو المدرسة ألغت الكورس لقلة العدد، والتحويل لكورس تاني عليه رسوم ٢٠ يورو.",
+      },
+    ],
+  },
 ];
+
 
 
 
