@@ -6,7 +6,7 @@ import Link from "next/link";
 import { allResults, syncResults, type SavedResult } from "@/lib/results";
 import { allCards, dueCards } from "@/lib/cards";
 import { allStudy, logStudy, syncStudy, dayKey, type StudyEntry } from "@/lib/study-log";
-import { LEVEL_QUESTIONS, WRITING_TASK, judgeLevel, type GroupStat, type LevelVerdict, type SubPoint } from "@/lib/level-test";
+import { BAND_THRESHOLD_PCT, LEVEL_QUESTIONS, WRITING_TASK, judgeLevel, requiredCorrect, type BandResult, type GroupStat, type LevelVerdict, type SubPoint } from "@/lib/level-test";
 import { buildPlanFromWeakSpots, type FirstWeekDay } from "@/lib/first-week";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
@@ -20,6 +20,7 @@ interface LevelDetail {
   total?: number;
   weakSpots?: SubPoint[];
   groups?: GroupStat[];
+  bands?: BandResult[];
   weakestGroupId?: string | null;
   reasonAr?: string;
 }
@@ -120,6 +121,7 @@ export default function StartClient() {
         total: result.total,
         weakSpots: result.weakSpots,
         groups: result.groups,
+        bands: result.bands,
         weakestGroupId: result.weakestGroup?.id ?? null,
         reasonAr: result.reasonAr,
         perLevel: result.perLevel,
@@ -325,10 +327,20 @@ export default function StartClient() {
                   const stat =
                     verdict?.perLevel?.[band] ??
                     (stored as { perLevel?: Record<string, { correct: number; total: number }> }).perLevel?.[band];
+                  const required = stat ? requiredCorrect(stat.total) : null;
+                  const passes = stat && required !== null ? stat.correct >= required : false;
                   return (
-                    <span key={band} className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                    <span
+                      key={band}
+                      className={`rounded-lg border px-2.5 py-1 text-xs font-semibold ${
+                        passes ? "border-emerald-300 bg-emerald-50 text-emerald-800" : "border-slate-200 bg-slate-50 text-slate-600"
+                      }`}
+                    >
                       <span dir="ltr">
                         {band} {stat ? `${stat.correct}/${stat.total}` : "—"}
+                      </span>
+                      <span className="mr-1 text-[10px] font-normal text-slate-500">
+                        {stat ? (passes ? "عدّت العتبة" : `محتاج ${required} من ${stat.total}`) : ""}
                       </span>
                     </span>
                   );
@@ -339,6 +351,9 @@ export default function StartClient() {
               </div>
               <p className="mt-2 rounded-xl bg-slate-50 p-3 text-sm leading-7 text-slate-700">
                 {verdict?.reasonAr ?? stored.reasonAr ?? "النتيجة محفوظة من امتحان المستوى اللي عملته."}
+              </p>
+              <p className="mt-1 text-xs text-slate-500">
+                العتبة {BAND_THRESHOLD_PCT}٪ على كل شريحة، ونفس العتبة بتتطبق على المحاكاة الكاملة بعد الأسبوع عشان التقدم يبقى قابل للمقارنة.
               </p>
             </section>
 

@@ -286,8 +286,17 @@ export interface GroupStat {
   subPoints: SubPoint[];
 }
 
+export interface BandResult {
+  band: TestLevel;
+  correct: number;
+  total: number;
+  required: number;
+  qualifies: boolean;
+}
+
 export interface LevelVerdict {
   level: TestLevel;
+  bands: BandResult[];
   correct: number;
   total: number;
   perLevel: Record<TestLevel, { correct: number; total: number }>;
@@ -298,6 +307,12 @@ export interface LevelVerdict {
 }
 
 export const MIN_EVIDENCE = 3;
+/** A band counts only when at least this share of it was answered correctly. */
+export const BAND_THRESHOLD_PCT = 80;
+
+export function requiredCorrect(total: number): number {
+  return Math.ceil((total * BAND_THRESHOLD_PCT) / 100);
+}
 
 // The level is the highest band answered well enough; the weakness is the group
 // with the lowest measured score, and the plan follows that group.
@@ -348,12 +363,24 @@ export function judgeLevel(answers: Record<string, number>): LevelVerdict {
     subPoints: [...group.subPoints].sort((a, b) => a.pct - b.pct),
   }));
 
+  // The threshold is explicit and shown on screen: a band counts when at least
+  // 80% of its questions are right. The level is the highest band that clears it.
+  const bands: BandResult[] = (["B2", "B1", "A2"] as const).map((band) => {
+    const stat = perLevel[band];
+    const required = requiredCorrect(stat.total);
+    return { band, correct: stat.correct, total: stat.total, required, qualifies: stat.correct >= required };
+  });
+
   let level: TestLevel = "A2";
-  if (perLevel.B1.correct >= 3 && perLevel.B2.correct >= 2) level = "B2";
-  else if (perLevel.B1.correct >= 2) level = "B1";
-  // The sentence never carries the counts itself: the card shows the three bands
-  // as separate LTR chips, so the numbers always add up to the total.
-  const reasonAr = `أعلى شريحة جاوبتها بشكل كافٍ هي ${level}، فمستوى البداية ${level}.`;
+  for (const band of bands) {
+    if (band.qualifies) {
+      level = band.band;
+      break;
+    }
+  }
+  // Highest band that clears the threshold wins; if none does, A2 is the floor.
+
+  const reasonAr = `الشريحة بتتحسب لو جاوبت ${BAND_THRESHOLD_PCT}٪ على الأقل. أعلى شريحة عدّت العتبة هي ${level}، فمستوى البداية ${level}.`;
 
   // A group only counts as a weakness when it has enough answers behind it and
   // is not already perfect.
@@ -367,5 +394,5 @@ export function judgeLevel(answers: Record<string, number>): LevelVerdict {
     ? weakestGroup.subPoints.filter((point) => point.pct < 100).slice(0, 3)
     : [];
 
-  return { level, correct, total: LEVEL_QUESTIONS.length, perLevel, groups, weakestGroup, weakSpots, reasonAr };
+  return { level, bands, correct, total: LEVEL_QUESTIONS.length, perLevel, groups, weakestGroup, weakSpots, reasonAr };
 }
