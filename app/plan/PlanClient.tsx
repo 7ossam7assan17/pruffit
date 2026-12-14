@@ -135,6 +135,7 @@ export default function PlanClient() {
           <h1 className="text-xl font-bold">خطة الأسبوع</h1>
           <p className="text-xs text-slate-500 mt-1">
             سبعة أيام، تاسك واضح كل يوم. الخطة بتتولد من نتايجك المحفوظة، وبتتحدث لوحدها أول ما تعمل محاولة جديدة.
+            المدد المكتوبة جنب كل تاسك تقدير مننا لحجمه، مش وقت رسمي من جوته.
             <span className="mt-1 block text-[11px] text-slate-400">الخطة دي بيجهزها {LEIL_DE} من نتايجك.</span>
           </p>
         </div>
