@@ -36,8 +36,10 @@ export default function WortbilderPage() {
               </div>
               <p
                 dir="ltr"
+                lang="de"
+                style={{ hyphens: "auto", WebkitHyphens: "auto" } as React.CSSProperties}
                 className={`mt-2 break-words text-right font-bold text-slate-900 ${
-                  wort.wort.length > 13 ? "text-sm leading-6" : "text-base"
+                  wort.wort.length > 13 ? "text-[13px] leading-5" : "text-base"
                 }`}
               >
                 {wort.artikel} {wort.wort}
