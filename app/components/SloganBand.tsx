@@ -1,9 +1,7 @@
 // Hossam's slogan, set as one block so the homepage hero and the Sprechen page
 // use exactly the same treatment. Wording is fixed; do not rewrite it.
-const S1 = "بص، لوحدك مفيش حد بيسمعك.";
-const S2 = "احنا هنسمعك، ونصلح لك، ونعلمك، ونفهمك.";
-const S3 = "يعني مش لجان.";
-const S4 = "فكر كده، سجّل، وقول.";
+const MAIN = "كل غلطة بتتصحح قبل الامتحان، مش بعده.";
+const SUB = "امتحن نفسك، واعرف غلطك، وصلّحه — قبل ما تدخل جوته.";
 
 export default function SloganBand({ compact = false }: { compact?: boolean }) {
   return (
@@ -13,25 +11,18 @@ export default function SloganBand({ compact = false }: { compact?: boolean }) {
       }`}
     >
       <p
-        className={`font-bold text-blue-50 leading-snug ${
-          compact ? "text-sm md:text-base" : "text-lg md:text-xl"
+        className={`font-extrabold text-white leading-tight ${
+          compact ? "text-lg md:text-xl" : "text-2xl md:text-3xl"
         }`}
       >
-        {S1}
+        {MAIN}
       </p>
       <p
-        className={`font-extrabold text-white leading-tight mt-2 ${
-          compact ? "text-base md:text-xl" : "text-xl md:text-3xl"
-        }`}
-      >
-        {S2}
-      </p>
-      <p
-        className={`font-semibold text-blue-100 mt-2 ${
+        className={`font-semibold text-blue-100 mt-2 leading-snug ${
           compact ? "text-xs md:text-sm" : "text-sm md:text-base"
         }`}
       >
-        {S3} {S4}
+        {SUB}
       </p>
     </div>
   );
