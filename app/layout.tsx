@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cairo, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -21,6 +21,12 @@ const cairo = Cairo({
 const siteDescription =
   "منصة عربية للتدريب على امتحان جوته B1 و B2: تصحيح فوري بالذكاء الاصطناعي لمواضيع Schreiben مع شرح كل خطأ بالعربي، ونماذج قراءة Lesen تفاعلية.";
 
+export const viewport: Viewport = {
+  themeColor: "#2563eb",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://pruffit.vercel.app"),
   title: {
@@ -37,11 +43,20 @@ export const metadata: Metadata = {
     siteName: "PrüfFit",
     title: "PrüfFit — تدريب امتحان جوته B1 و B2",
     description: siteDescription,
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "PrüfFit — منصة عربية للتدريب على امتحان جوته B1 و B2",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "PrüfFit — تدريب امتحان جوته B1 و B2",
     description: siteDescription,
+    images: ["/og.png"],
   },
   robots: { index: true, follow: true },
 };

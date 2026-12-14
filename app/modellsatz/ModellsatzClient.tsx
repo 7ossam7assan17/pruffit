@@ -370,7 +370,7 @@ export default function ModellsatzClient() {
   const header = (
     <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
       <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="font-bold text-blue-600 text-lg">PrüfFit</Link>
+        <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
         {stage !== "intro" && stage !== "done" ? (
           <div className="flex items-center gap-2">
             <span className="text-[10px] leading-tight text-slate-500 text-left">

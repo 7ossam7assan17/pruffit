@@ -1,0 +1,26 @@
+import Link from "next/link";
+import Mascot from "@/app/components/Mascot";
+
+export const metadata = { title: "الصفحة مش موجودة" };
+
+export default function NotFound() {
+  return (
+    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center px-4">
+      <div className="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
+        <Mascot className="w-24 mx-auto mb-4" />
+        <h1 className="text-lg font-bold mb-2">الصفحة دي مش موجودة</h1>
+        <p className="text-sm text-slate-600 leading-relaxed mb-5">
+          يمكن اللينك قديم أو فيه غلطة. ارجع للصفحة الرئيسية واختار القسم اللي عايزه.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-2 justify-center">
+          <Link href="/" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-xl transition">
+            الرئيسية
+          </Link>
+          <Link href="/plan" className="bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-5 py-2.5 rounded-xl transition">
+            خطة الأسبوع
+          </Link>
+        </div>
+      </div>
+    </main>
+  );
+}

@@ -9,7 +9,7 @@ export default function HomePage() {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
       <header className="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-20">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <span className="text-xl font-bold text-blue-600">PrüfFit</span>
+          <span className="text-xl font-bold text-blue-600 shrink-0">PrüfFit</span>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
             <a href="#features" className="hover:text-blue-600">المزايا</a>
             <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
@@ -27,7 +27,7 @@ export default function HomePage() {
             <Link href="/pruefer" className="hover:text-blue-600">ممتحن Sprechen</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 min-w-0 overflow-x-auto whitespace-nowrap">
             <AuthStatus />
             <Link
               href="/grader"
