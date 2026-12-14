@@ -6,6 +6,7 @@ import Mascot from "@/app/components/Mascot";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { PLANS } from "@/lib/plans";
 import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
+import MobileMenu from "@/app/components/MobileMenu";
 
 export const metadata: Metadata = {
   title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
@@ -18,7 +19,10 @@ export default function HomePage() {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
       <header className="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-20">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <span className="text-xl font-bold text-blue-600 shrink-0">PrüfFit</span>
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="min-[361px]:hidden"><MobileMenu /></div>
+            <span className="text-xl font-bold text-blue-600 shrink-0">PrüfFit</span>
+          </div>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
             <a href="#features" className="hover:text-blue-600">المزايا</a>
             <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
@@ -49,7 +53,7 @@ export default function HomePage() {
           </div>
         </div>
         {/* The desktop nav is hidden on phones, so the modules get their own strip. */}
-        <div className="md:hidden border-t border-slate-200">
+        <div className="hidden min-[361px]:block md:hidden border-t border-slate-200">
           <div className="max-w-6xl mx-auto px-4 py-2 flex gap-4 overflow-x-auto text-xs font-medium text-slate-600 whitespace-nowrap">
             <Link href="/grader" className="hover:text-blue-600">Schreiben</Link>
             <Link href="/pruefung" className="hover:text-blue-600">امتحان كامل</Link>
