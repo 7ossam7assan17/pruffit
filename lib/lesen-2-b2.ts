@@ -22,7 +22,12 @@ Aussagen:
 1. Diese Person hat das Gerät ganz aufgegeben.
 2. Diese Person braucht es beruflich, weil sich Pläne kurzfristig ändern.
 3. Diese Person hat in der Familie Regeln für die Nutzung aufgestellt.
-4. Diese Person nutzt es vor allem zum Lernen einer Sprache.`,
+4. Diese Person nutzt es vor allem zum Lernen einer Sprache.
+5. Diese Person vermisst eine Funktion des Geräts.
+6. Diese Person findet es unfair, dass Menschen mit einem guten Leben zum Verzicht raten.
+7. Diese Person sagt, dass die Regeln zu Hause besser funktionieren als in anderen Familien.
+8. Diese Person schläft besser, seit sie das Gerät nicht mehr nutzt.
+9. Diese Person meint, das Problem sei nicht das Gerät, sondern die Erwartung, immer erreichbar zu sein.`,
     questions: [
       {
         id: "m2-b2t1-q1",
@@ -51,6 +56,41 @@ Aussagen:
         options: ["a", "b", "c", "d"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — بيدرو استخدمه في تعلم الألماني: قاموس وبودكاست ومترجم.",
+      },
+      {
+        id: "m2-b2t1-q5",
+        text: "5. Diese Person vermisst eine Funktion des Geräts.",
+        options: ["a", "b", "c", "d"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — ميريام بتقول اللي بيوحشها هو الموسيقى في الطريق للشغل.",
+      },
+      {
+        id: "m2-b2t1-q6",
+        text: "6. Diese Person findet es unfair, dass Menschen mit einem guten Leben zum Verzicht raten.",
+        options: ["a", "b", "c", "d"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — بيدرو شايف إن اللي عايشين مرتاحين مش من حقهم يقولوا للناس استغنوا عنه.",
+      },
+      {
+        id: "m2-b2t1-q7",
+        text: "7. Diese Person sagt, dass die Regeln zu Hause besser funktionieren als in anderen Familien.",
+        options: ["a", "b", "c", "d"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — آنا بتقول إنهم بيتخانقوا أقل بكتير من صاحباتها.",
+      },
+      {
+        id: "m2-b2t1-q8",
+        text: "8. Diese Person schläft besser, seit sie das Gerät nicht mehr nutzt.",
+        options: ["a", "b", "c", "d"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — ميريام بتنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل بالليل.",
+      },
+      {
+        id: "m2-b2t1-q9",
+        text: "9. Diese Person meint, das Problem sei nicht das Gerät, sondern die Erwartung, immer erreichbar zu sein.",
+        options: ["a", "b", "c", "d"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — توبياس بيقول المشكلة مش في الجهاز لكن في توقع إنك ترد دايمًا.",
       },
     ],
   },
@@ -96,6 +136,27 @@ Was bleibt am Ende? Eine Untersuchung unter Rückkehrerinnen und Rückkehrern ze
         ],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — الدراسة قالت إن أهم مكسب هو القدرة على التعامل مع عدم اليقين.",
+      },
+      {
+        id: "m2-b2t2-q4",
+        text: "4. Wie viele Austauschstudierende nimmt die Universität Bergen jedes Jahr auf?",
+        options: ["a) rund 200", "b) rund 400", "c) rund 600"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — النص بيقول rund 400 Austauschstudierende.",
+      },
+      {
+        id: "m2-b2t2-q5",
+        text: "5. Wo wohnen viele Studierende, die erst im August ankommen?",
+        options: ["a) im Hostel", "b) bei Gastfamilien", "c) im Studentenwohnheim"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — لأن الشقق قليلة، بيفضلوا في الهوستل أسابيع.",
+      },
+      {
+        id: "m2-b2t2-q6",
+        text: "6. Seit wann gibt es das Mentorprogramm?",
+        options: ["a) seit einem Jahr", "b) seit zwei Jahren", "c) seit fünf Jahren"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — seit zwei Jahren.",
       },
     ],
   },
@@ -146,6 +207,27 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — مش إنقاذ كل شجرة، لكن تعويض كل شجرة بتتشال في نفس المكان.",
       },
+      {
+        id: "m2-b2t3-q4",
+        text: "4. Um wie viel kühler ist eine Straße mit alten Bäumen?",
+        options: ["a) bis zu zwei Grad", "b) bis zu fünf Grad", "c) bis zu zehn Grad"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — لحد ٥ درجات أقل بعد الضهر.",
+      },
+      {
+        id: "m2-b2t3-q5",
+        text: "5. Welche Gruppen leiden laut Text besonders unter Hitze?",
+        options: ["a) ältere Menschen und kleine Kinder", "b) Studenten", "c) Autofahrer"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الحرارة بتتعب كبار السن والأطفال الصغار أكتر.",
+      },
+      {
+        id: "m2-b2t3-q6",
+        text: "6. Wie lange dauert es, bis eine junge Eiche Schatten wirft?",
+        options: ["a) wenige Jahre", "b) Jahrzehnte", "c) ein Jahr"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — محتاجة عشرات السنين، والوقت ده هو اللي ناقص في الأحياء الأكثر حرّاً.",
+      },
     ],
   },
   {
@@ -192,6 +274,13 @@ e) Was oft vergessen wird: Das zusätzliche Jahr kostet die Eltern Geld und den 
         options: ["a", "b", "c", "d", "e"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — يوسف خلص في ١٧ وسافر واشتغل واتعلم لغة قبل الجامعة.",
+      },
+      {
+        id: "m2-b2t4-q5",
+        text: "5. Das zusätzliche Jahr kostet Geld und ein Jahr Gehalt.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — ماركوس بيتكلم عن التكلفة على الأهل والدولة وفقدان سنة دخل.",
       },
     ],
   },

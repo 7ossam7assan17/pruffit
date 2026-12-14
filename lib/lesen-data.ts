@@ -102,6 +102,27 @@ Experten empfehlen daher das sogenannte hybride Modell: Zwei bis drei Tage im B�
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — الخبراء نصحوا بالنموذج الهجين (hybride Modell): يومين أو تلاتة في المكتب والباقي من البيت.",
       },
+      {
+        id: "b2-q4",
+        text: "4. Wie viel Zeit sparen die Befragten täglich?",
+        options: ["a) bis zu einer Stunde", "b) bis zu zwei Stunden", "c) bis zu drei Stunden"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الدراسة بتقول لحد ساعتين مواصلات يومياً (bis zu zwei Stunden Pendelzeit).",
+      },
+      {
+        id: "b2-q5",
+        text: "5. Warum fällt es vielen schwer, nach der Arbeit abzuschalten?",
+        options: ["a) weil das Wohnzimmer gleichzeitig das Büro ist", "b) weil die Kollegen ständig anrufen", "c) weil sie zu wenig Aufgaben haben"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص بيقول إن الصالة بتبقى المكتب في نفس الوقت، فالفصل صعب.",
+      },
+      {
+        id: "b2-q6",
+        text: "6. Wie viele Tage im Büro empfiehlt das hybride Modell?",
+        options: ["a) einen Tag", "b) zwei bis drei Tage", "c) die ganze Woche"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — يومين لتلاتة في المكتب للاجتماعات والشغل الجماعي، والباقي من البيت.",
+      },
     ],
   },
   {
@@ -398,6 +419,13 @@ Fachleute raten deshalb zu klaren Regeln: Der Mensch muss die letzte Entscheidun
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — الخبراء بيطالبوا بقواعد واضحة: الإنسان هو اللي بياخد القرار الأخير، خصوصاً لو الموضوع بيخص ناس.",
       },
+      {
+        id: "b2t1b-q5",
+        text: "5. Was passiert laut Text, wenn Beschäftigte jede Empfehlung ungeprüft übernehmen?",
+        options: ["a) Sie verlieren genau die Fähigkeit, die sie unersetzlich macht.", "b) Sie werden schneller befördert.", "c) Sie arbeiten zuverlässiger als vorher."],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص بيقول إن اللي بياخد التوصيات من غير فحص بيفقد القدرة اللي بتخليه مش سهل الاستبدال.",
+      },
     ],
   },
   {
@@ -587,6 +615,27 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         explanation_ar:
           "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ٣ دول حاليًا محتاج ٣ مواقع ودفع مزدوج.",
       },
+      {
+        id: "b2t3-q4",
+        text: "4. Welche Länder haben laut Text neue Nachtzug-Verbindungen bestellt?",
+        options: ["a) Österreich, Schweden und Frankreich", "b) Deutschland, Polen und Italien", "c) Spanien, Portugal und Griechenland"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص ذكر النمسا والسويد وفرنسا.",
+      },
+      {
+        id: "b2t3-q5",
+        text: "5. Warum sind beliebte Abteile oft Monate vorher ausgebucht?",
+        options: ["a) weil es zu wenige Wagen gibt", "b) weil die Preise besonders niedrig sind", "c) weil die Züge zu langsam fahren"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — عدد العربيات قليل، وطلب العربيات الجديدة بياخد سنين.",
+      },
+      {
+        id: "b2t3-q6",
+        text: "6. Was erschwert laut Text die Buchung über mehrere Länder?",
+        options: ["a) drei verschiedene Websites und teilweise doppelte Zahlung", "b) fehlende Kreditkarten", "c) Sprachprobleme am Schalter"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — لازم تدور على ٣ مواقع وتدفع مرتين في بعض الأحيان.",
+      },
     ],
   },
   {
@@ -634,6 +683,13 @@ e) Ich glaube nicht, dass das Modell flächendeckend funktioniert. In einem Hand
         correctIndex: 4,
         explanation_ar: "الإجابة (e) — بيرند بيشرح إن العميل عايز حد متاح من الاتنين للجمعة، والقفل بيخسّره شغل.",
       },
+      {
+        id: "b2t4-q5",
+        text: "26. Wer weniger arbeitet, nimmt am Ende Arbeit mit nach Hause, die niemand bezahlt.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — ماريك بيقول إن الشغل مش بيخلص أسرع، فبيتاخد البيت من غير مقابل.",
+      },
     ],
   },
   {
@@ -658,28 +714,37 @@ h) Datenschutz
 
 § 13 Wer ein Medium nach Ablauf der Leihfrist zurückgibt, zahlt 1,50 Euro pro angefangene Woche und Medium. Der Betrag ist auf 15 Euro pro Medium begrenzt. Bei mehr als 30 Euro offenen Gebühren wird die Ausleihe gesperrt.
 
-§ 14 Der Bibliotheksausweis ist nicht übertragbar. Der Verlust ist unverzüglich zu melden. Bis zur Meldung haftet die ausleihende Person für alle Medien, die auf den Ausweis gebucht werden.`,
+§ 14 Der Bibliotheksausweis ist nicht übertragbar. Der Verlust ist unverzüglich zu melden. Bis zur Meldung haftet die ausleihende Person für alle Medien, die auf den Ausweis gebucht werden.
+
+§ 15 Gruppenräume können höchstens drei Stunden pro Tag gebucht werden; eine Verlängerung ist am Servicetresen möglich, wenn der Raum frei bleibt. In den Lesesälen sind Getränke nur in geschlossenen Behältern erlaubt, Speisen sind nicht gestattet.`,
     questions: [
       {
         id: "b2t5-q1",
-        text: "26. § 12",
+        text: "27. § 12",
         options: ["a", "b", "c", "d", "e", "f", "g", "h"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — البند عن مدة الإعارة (٤ أسابيع) والتمديد مرتين، وده عنوان Ausleihe und Leihfristen.",
       },
       {
         id: "b2t5-q2",
-        text: "27. § 13",
+        text: "28. § 13",
         options: ["a", "b", "c", "d", "e", "f", "g", "h"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١٫٥٠ يورو في الأسبوع بحد ١٥)، وده Rückgabe und Mahngebühren.",
       },
       {
         id: "b2t5-q3",
-        text: "28. § 14",
+        text: "29. § 14",
         options: ["a", "b", "c", "d", "e", "f", "g", "h"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — البند عن كارنيه المكتبة وإنه مش ينتقل لغيره والمسؤولية عند الفقد، وده Anmeldung und Bibliotheksausweis.",
+      },
+      {
+        id: "b2t5-q4",
+        text: "30. § 15",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — البند عن حجز غرف المجموعات والقراءة، وده Arbeitsplätze und Gruppenräume.",
       },
     ],
   },
