@@ -3,27 +3,14 @@
 import { useState } from "react";
 import Link from "next/link";
 
-// On the narrowest phones the header links do not fit on one line, so they move
-// behind this button. Nothing is removed: the panel carries the same
-// destinations the wide header shows, plus the rest of the site.
-const LINKS: { href: string; label: string }[] = [
-  { href: "/lesen", label: "محاكي القراءة" },
-  { href: "/hoeren", label: "محاكي الاستماع" },
-  { href: "/grader", label: "مصحح Schreiben" },
-  { href: "/sprechen", label: "محاكي المحادثة" },
-  { href: "/pruefung", label: "امتحان كامل بالوقت" },
-  { href: "/modellsatz", label: "تدريب بالوقت" },
-  { href: "/fortschritt", label: "تقدمي" },
-  { href: "/wortbilder", label: "بطاقات الكلمات بالصور" },
-  { href: "/karten", label: "بطاقاتي" },
-  { href: "/plan", label: "خطة الأسبوع" },
-  { href: "/fehler", label: "خريطة الأخطاء" },
-];
+import { NAV_GROUPS } from "@/lib/nav";
 
+// The menu button used by every page header below 1025px. It carries the same
+// grouped destinations as the wide bar, so nothing disappears on a phone.
 export default function MobileMenu() {
   const [open, setOpen] = useState(false);
   return (
-    <div className="min-[361px]:hidden">
+    <div className="min-[1025px]:hidden">
       <button
         type="button"
         aria-expanded={open}
@@ -35,15 +22,22 @@ export default function MobileMenu() {
       </button>
       {open && (
         <nav className="absolute inset-x-0 top-full z-30 border-b border-slate-200 bg-white shadow-sm">
-          <ul className="mx-auto grid max-w-5xl grid-cols-2 gap-x-3 gap-y-1 px-4 py-2 text-[11px] font-medium text-slate-700">
-            {LINKS.map((link) => (
-              <li key={link.href}>
-                <Link href={link.href} onClick={() => setOpen(false)} className="block py-1 hover:text-blue-600">
-                  {link.label}
-                </Link>
-              </li>
+          <div className="mx-auto max-w-5xl px-4 py-3">
+            {NAV_GROUPS.map((group) => (
+              <div key={group.key} className="mb-3 last:mb-0">
+                <p className="mb-1 text-[11px] font-bold text-slate-400">{group.label}</p>
+                <ul className="grid grid-cols-2 gap-x-3 gap-y-1 text-sm text-slate-700">
+                  {group.links.map((link) => (
+                    <li key={link.href}>
+                      <Link href={link.href} onClick={() => setOpen(false)} className="block py-1 hover:text-blue-600">
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
         </nav>
       )}
     </div>

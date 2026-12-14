@@ -21,7 +21,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
           <div className="flex items-center gap-2">
-            <div className="min-[361px]:hidden"><MobileMenu /></div>
+            <div className="min-[1025px]:hidden"><MobileMenu /></div>
             <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
           </div>
           <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
