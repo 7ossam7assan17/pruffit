@@ -6,6 +6,7 @@ import Link from "next/link";
 import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
 import { saveResult } from "@/lib/results";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
+import { logStudy } from "@/lib/study-log";
 
 const STORE_KEY = "pruffit.grammatik.v1";
 
@@ -156,11 +157,20 @@ export default function GrammatikClient() {
     if (next[node.id].total >= node.uebungen.length) {
       saveResult({
         kind: "grammatik",
-        section: "lesen",
+        section: "grammatik",
         level: node.level === "B2" ? "B2" : "B1",
         score: Math.round((next[node.id].correct / next[node.id].total) * 100),
         maxScore: 100,
         detail: { node: node.id },
+      });
+      // The first-week path reads this trail: a node drilled today counts as a
+      // grammar task done today, and shows up in تقدمي.
+      logStudy({
+        kind: "grammatik",
+        ref: node.id,
+        score: next[node.id].correct,
+        maxScore: next[node.id].total,
+        detail: { label: node.labelDe },
       });
     }
   }

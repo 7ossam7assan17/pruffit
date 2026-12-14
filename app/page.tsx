@@ -5,6 +5,7 @@ import SloganBand from "@/app/components/SloganBand";
 import Mascot from "@/app/components/Mascot";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { PLANS } from "@/lib/plans";
+import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
 
 export const metadata: Metadata = {
   title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
@@ -98,6 +99,32 @@ export default function HomePage() {
           >
             عرض باقات الاشتراك
           </a>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 pb-4">
+        <div className="rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-5">
+          <p className="text-sm font-bold text-slate-900">
+            {LEIL_FIRST_MENTION} — {LEIL_WHAT_AR}
+          </p>
+          <p className="mt-2 text-sm leading-7 text-slate-700">
+            أهلاً بيك. لو دي أول مرة، ابدأ من «أول أسبوع»: امتحان مستوى ٢٠ سؤال في ١٠ دقايق، وبعده خطة أسبوع
+            مبنية على أضعف ٣ نقاط عندك، وكل نقطة مربوطة بعقدة في خريطة الجرامر.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Link
+              href="/start"
+              className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
+            >
+              ابدأ أول أسبوع
+            </Link>
+            <Link
+              href="/grammatik"
+              className="rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800"
+            >
+              خريطة الجرامر
+            </Link>
+          </div>
         </div>
       </section>
 

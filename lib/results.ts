@@ -5,7 +5,7 @@ import { supabase } from "./supabase";
 // Every graded attempt, kept on the device and, when signed in, in the account.
 // localStorage stays the offline copy, exactly like the review cards.
 
-export type Section = "lesen" | "hoeren" | "schreiben" | "sprechen";
+export type Section = "lesen" | "hoeren" | "schreiben" | "sprechen" | "grammatik";
 export type Level = "A1" | "A2" | "B1" | "B2";
 
 export interface SavedResult {

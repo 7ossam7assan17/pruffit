@@ -46,6 +46,7 @@ const KIND_STYLE: Record<PlanTask["kind"], { chip: string; label: string }> = {
   sprechen: { chip: "bg-emerald-50 text-emerald-700 border-emerald-200", label: "Sprechen" },
   review: { chip: "bg-rose-50 text-rose-700 border-rose-200", label: "مراجعة" },
   exam: { chip: "bg-slate-900 text-white border-slate-900", label: "تدريب بالوقت" },
+  grammatik: { chip: "bg-indigo-50 text-indigo-700 border-indigo-200", label: "جرامر" },
 };
 
 export default function PlanClient() {
