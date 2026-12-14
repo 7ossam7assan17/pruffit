@@ -62,7 +62,13 @@ export default function FullExamClient() {
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
 
-  // One clock for the whole exam: it starts at the intro and never pauses.
+  // One clock for the whole exam: it starts at the intro and never pauses. It
+  // stops once the report is on screen, so the number left is what the student
+  // actually finished with.
+  useEffect(() => {
+    if (stage === "report" && running) setRunning(false);
+  }, [stage, running]);
+
   useEffect(() => {
     if (!running) return;
     const timer = window.setInterval(() => {
