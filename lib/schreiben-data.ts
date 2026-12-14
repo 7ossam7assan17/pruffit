@@ -60,7 +60,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     points_ar: ["اتكلم عن الرأيين", "قول رأيك مع تبرير", "اربط الموضوع ببلدك", "اقترح خطوة عملية"],
     minWords: 150,
     model_de:
-      "Der Vorschlag von autofreien Tagen in der Innenstadt wird oft sehr emotional diskutiert. Die Befürworter argumentieren, dass weniger Autos bedeutet: sauberere Luft, weniger Lärm und mehr Platz für Fußgänger und Kinder. Die Gegner sagen, dass nicht alle Menschen auf Bus und Bahn umsteigen können, zum Beispiel Handwerker oder Menschen mit Behinderung, und dass Geschäfte dadurch Kunden verlieren.\n\nIch finde, ein autofreier Tag pro Monat ist ein guter Anfang, aber er löst nicht das ganze Problem. In meinem Land ist das Auto für viele Familien sehr wichtig, weil die öffentlichen Verkehrsmittel auf dem Land kaum vorhanden sind. In der Innenstadt dagegen fahren viele nur kurze Strecken mit dem Auto, und das könnte man ändern.\n\nMein Vorschlag: Man sollte autofreie Tage nur in Bereichen einführen, wo Busse und Bahnen wirklich gut fahren, und gleichzeitig das Parken am Stadtrand günstiger machen. So bleiben die Städte lebendig und die Menschen beweglich.",
+      "Der Vorschlag von autofreien Tagen in der Innenstadt wird oft sehr emotional diskutiert. Die Befürworter argumentieren, dass weniger Autos sauberere Luft, weniger Lärm und mehr Platz für Fußgänger und Kinder bedeuten. Die Gegner sagen, dass nicht alle Menschen auf Bus und Bahn umsteigen können, zum Beispiel Handwerker oder Menschen mit Behinderung, und dass Geschäfte dadurch Kunden verlieren.\n\nIch finde, ein autofreier Tag pro Monat ist ein guter Anfang, aber er löst nicht das ganze Problem. In meinem Land ist das Auto für viele Familien sehr wichtig, weil die öffentlichen Verkehrsmittel auf dem Land kaum vorhanden sind. In der Innenstadt dagegen fahren viele nur kurze Strecken mit dem Auto, und das könnte man ändern. Außerdem würden die Geschäfte in der Innenstadt mehr Laufkundschaft bekommen, weil ruhigere Straßen mehr Menschen zum Bummeln einladen.\n\nMein Vorschlag: Man sollte autofreie Tage nur in Bereichen einführen, wo Busse und Bahnen wirklich gut fahren, und gleichzeitig das Parken am Stadtrand günstiger machen. So bleiben die Städte lebendig und die Menschen beweglich.",
   },
   {
     id: "b2s2",
@@ -68,7 +68,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     part: 2,
     title: "Aufgabe 2 — E-Mail an eine Firma",
     task_de:
-      "Sie haben bei der Firma TechnoMarkt einen Laptop gekauft. Nach zwei Wochen funktioniert der Akku nicht mehr richtig, und die Reparatur dauert laut Hotline vier Wochen. Schreiben Sie eine E-Mail an die Firma: Beschreiben Sie das Problem, äußern Sie Ihr Unzufriedenheit mit dem Service und fordern Sie eine konkrete Lösung (Ersatzgerät oder Geld zurück).",
+      "Sie haben bei der Firma TechnoMarkt einen Laptop gekauft. Nach zwei Wochen funktioniert der Akku nicht mehr richtig, und die Reparatur dauert laut Hotline vier Wochen. Schreiben Sie eine E-Mail an die Firma: Beschreiben Sie das Problem, äußern Sie Ihre Unzufriedenheit mit dem Service und fordern Sie eine konkrete Lösung (Ersatzgerät oder Geld zurück).",
     points_ar: ["وصف المشكلة بدقة", "عبّر عن عدم الرضا عن الخدمة", "اطلب حل واضح (بديل أو استرداد)", "اذكر ميعاد وتوقّع رد"],
     minWords: 100,
     model_de:

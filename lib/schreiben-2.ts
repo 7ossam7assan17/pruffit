@@ -13,7 +13,7 @@ export const SCHREIBEN_TASKS_2: SchreibenTask[] = [
     points_ar: ["اشكره على الدعوة", "قول هتيجي ولا لأ وليه", "اسأل عن المكان والميعاد"],
     minWords: 80,
     model_de:
-      "Lieber Daniel,\n\nvielen Dank für deine Nachricht! Ich freue mich sehr über die Einladung, und ich gratuliere dir und Sara von ganzem Herzen. Das ist eine wunderbare Nachricht.\n\nNatürlich möchte ich an eurem Fest dabei sein. Am Wochenende habe ich keine Prüfung, und mein Chef hat mir schon frei gegeben. Ich komme gern.\n\nEine Frage habe ich noch: Wo genau findet die Feier statt, und um wie viel Uhr sollen wir da sein? Gibt es auch einen Plan für die Kirche?\n\nLiebe Grüße\nHossam",
+      "Lieber Daniel,\n\nvielen Dank für deine Nachricht! Ich freue mich sehr über die Einladung, und ich gratuliere dir und Sara von ganzem Herzen. Das ist eine wunderbare Nachricht.\n\nNatürlich möchte ich an eurem Fest dabei sein. Am Wochenende habe ich keine Prüfung, und mein Chef hat mir schon freigegeben. Ich komme gern.\n\nEine Frage habe ich noch: Wo genau findet die Feier statt, und um wie viel Uhr sollen wir da sein? Gibt es auch einen Plan für die Kirche?\n\nLiebe Grüße\nHossam",
   },
   {
     id: "m2-b1s2",
@@ -25,7 +25,7 @@ export const SCHREIBEN_TASKS_2: SchreibenTask[] = [
     points_ar: ["قول رأيك بصراحة", "اذكر حجة واحدة على الأقل", "مثال من تجربتك"],
     minWords: 80,
     model_de:
-      "Ich finde die Idee grundsätzlich gut, aber ich habe auch Zweifel. Wenn Busse und Bahnen kostenlos sind, fahren mehr Menschen mit ihnen, und das ist gut für die Umwelt und für die Leute, die wenig Geld haben. In meiner Heimatstadt kostet die Monatskarte fast ein Drittel von meinem Gehalt, deshalb fahren viele lieber mit dem Auto. Das ist doch verrückt. Aber ich verstehe auch die Leute, die nicht mehr Steuern zahlen wollen. Vielleicht wäre es besser, zuerst die Preise für Schüler und Studenten auf null zu setzen und dann zu sehen, ob es funktioniert.",
+      "Ich finde die Idee grundsätzlich gut, aber ich habe auch Zweifel. Wenn Busse und Bahnen kostenlos sind, fahren mehr Menschen mit ihnen, und das ist gut für die Umwelt und für die Leute, die wenig Geld haben. In meiner Heimatstadt kostet die Monatskarte fast ein Drittel meines Gehalts, deshalb fahren viele lieber mit dem Auto. Das ist doch verrückt. Aber ich verstehe auch die Leute, die nicht mehr Steuern zahlen wollen. Vielleicht wäre es besser, zuerst die Preise für Schüler und Studenten auf null zu setzen und dann zu sehen, ob es funktioniert.",
   },
   {
     id: "m2-b1s3",

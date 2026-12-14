@@ -18,7 +18,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     ],
     minWords: 80,
     model_de:
-      "Liebe Nadia,\n\nvielen Dank für deine Nachricht und dass du an mich gedacht hast. Ich freue mich sehr, dass du mir deine Wohnung anvertrauen willst.\n\nGern passe ich im August auf die Wohnung und auf die Katze auf. In diesem Monat habe ich Urlaub, deshalb ist es kein Problem. Ich mag Katzen sehr, und ich habe auch früher auf die Katze meiner Schwester aufgepasst.\n\nKannst du mir noch ein paar Dinge sagen? Was frisst die Katze genau, und wie oft muss ich zum Tierarzt? Wo bekomme ich den Schlüssel, und soll ich die Blumen gießen? Und soll ich die Nachbarn informieren, dass ich da bin?\n\nSchreib mir, wenn du die genauen Daten hast.\n\nLiebe Grüße\nHossam",
+      "Liebe Nadia,\n\nvielen Dank für deine Nachricht und dass du an mich gedacht hast. Ich freue mich sehr, dass du mir deine Wohnung anvertrauen willst.\n\nGern passe ich im August auf die Wohnung und auf die Katze auf. In diesem Monat habe ich Urlaub, deshalb ist es kein Problem. Ich mag Katzen sehr, und ich habe auch früher auf die Katze meiner Schwester aufgepasst.\n\nKannst du mir noch ein paar Dinge sagen? Was frisst die Katze genau, und muss ich mit ihr zum Tierarzt? Wo bekomme ich den Schlüssel, und soll ich die Blumen gießen? Und soll ich die Nachbarn informieren, dass ich da bin?\n\nSchreib mir, wenn du die genauen Daten hast.\n\nLiebe Grüße\nHossam",
   },
   {
     id: "x-b1s2",
