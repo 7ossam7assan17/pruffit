@@ -210,7 +210,11 @@ function normalizeCriterion(raw: unknown): Criterion {
 // The model is told to score 0-25 per criterion, but it sometimes answers on
 // another scale (a 6-point scale has been seen in production). Everything is
 // clamped and rescaled here, and the total is computed, never taken from the model.
-function normalizeGrade(raw: unknown): GradeResult {
+function normalizeGrade(
+  raw: unknown,
+  wordCount?: number,
+  minWords?: number,
+): GradeResult {
   const root = asRecord(raw);
   const rawCriteria = asRecord(root.criteria);
 
@@ -237,13 +241,26 @@ function normalizeGrade(raw: unknown): GradeResult {
       explanation_ar: asString(item.explanation_ar),
     }));
 
+  // A submission under the required length is never a pass, whatever the
+  // total works out to: the length is part of the task, and the model's own
+  // length cap can land exactly on the pass mark.
+  const tooShort =
+    typeof wordCount === "number" &&
+    typeof minWords === "number" &&
+    minWords > 0 &&
+    wordCount < minWords;
+  const advice = asString(root.summary_advice_ar);
+  const lengthNote = tooShort
+    ? `النص ${wordCount} كلمة والطول المطلوب ${minWords} كلمة على الأقل، فده مش نجاح حتى لو الدرجة عدّت الحد.`
+    : "";
+
   return {
     total_score: total,
-    passed: total >= PASS_MARK,
+    passed: total >= PASS_MARK && !tooShort,
     criteria,
     corrections,
     improved_version_de: asString(root.improved_version_de),
-    summary_advice_ar: asString(root.summary_advice_ar),
+    summary_advice_ar: lengthNote ? `${lengthNote}\n${advice}` : advice,
   };
 }
 
@@ -471,7 +488,13 @@ List every real mistake in corrections, with the exact original phrase, the corr
         continue;
       }
 
-      return NextResponse.json(normalizeGrade(parsed));
+      return NextResponse.json(
+        normalizeGrade(
+          parsed,
+          studentText.split(/\s+/).filter(Boolean).length,
+          minWords,
+        ),
+      );
     }
 
     return NextResponse.json({ error: lastError }, { status: 502 });
