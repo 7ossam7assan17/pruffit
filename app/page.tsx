@@ -21,7 +21,7 @@ export default function HomePage() {
 
       <section className="hero-wash max-w-5xl mx-auto px-4 pt-14 pb-20">
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
-          اجتز امتحان جوته من أول مرة
+          محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
         </h1>
         <div className="mt-8 flex flex-col md:flex-row items-center gap-6">
           <Mascot className="w-28 md:w-36 shrink-0 drop-shadow-sm" />
