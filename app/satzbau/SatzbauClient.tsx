@@ -99,7 +99,7 @@ export default function SatzbauClient() {
       return;
     }
     if (chip && targetSlot?.rolle && targetSlot.rolle !== chip.rolle) {
-      setReject(`«${chip.text}» جزء ${rolleAr(chip.rolle)} — الخانة دي ${targetSlot.labelAr}.`);
+      setReject(`«${chip.text}» جزء ${chip.etikettAr ?? rolleAr(chip.rolle)} — الخانة دي ${targetSlot.labelAr}.`);
       setDrag(null);
       setHoverSlot(null);
       window.setTimeout(() => setReject(""), 3000);
@@ -234,7 +234,7 @@ export default function SatzbauClient() {
                       style={{ background: color.bg, color: color.text, border: `1.5px solid ${color.border}` }}
                     >
                       <span dir="ltr">{chip.text}</span>
-                      <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{rolleAr(chip.rolle)}</span>
+                      <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
                     </button>
                   ) : (
                     <span className="text-xs text-slate-300">حط الجزء هنا</span>
@@ -267,7 +267,7 @@ export default function SatzbauClient() {
                   style={{ background: color.bg, color: color.text, border: `1.5px solid ${color.border}` }}
                 >
                   <span dir="ltr">{chip.text}</span>
-                  <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{rolleAr(chip.rolle)}</span>
+                  <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
                 </button>
               );
             })}

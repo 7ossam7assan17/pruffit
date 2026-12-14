@@ -16,6 +16,8 @@ export interface Chip {
   /** false when this form cannot stand in this sentence; the reason is shown. */
   korrekt?: boolean;
   ablehnungAr?: string;
+  /** Label under the chip; follows the tab, not the slot ("اتجاه" vs "مكان"). */
+  etikettAr?: string;
 }
 
 export interface Scenario {
@@ -49,6 +51,7 @@ const WECHSEL: Scenario = {
       id: "w-akk",
       text: "an die Wand",
       rolle: "pp",
+      etikettAr: "اتجاه",
       fall: "Akkusativ",
       korrekt: true,
       grundAr: "حركة ناحية الحيطة (Wohin?) → Akkusativ، فالمؤنث بيبقى die Wand.",
@@ -57,6 +60,7 @@ const WECHSEL: Scenario = {
       id: "w-dat",
       text: "an der Wand",
       rolle: "pp",
+      etikettAr: "اتجاه",
       fall: "Dativ",
       korrekt: false,
       ablehnungAr:
