@@ -165,18 +165,18 @@ export const HOEREN_B2_2: HoerenText[] = [
     title: "Gespräch: Umzug in eine kleinere Wohnung",
     audioSrc: "/audio/hoeren/m2-b2-7.mp3",
     transcript_de:
-      "Thomas: Ich finde, wir sollten in eine kleinere Wohnung ziehen. Wir zahlen für drei Zimmer, und zwei davon stehen halb leer. Nina: Das klingt vernünftig, aber hast du an das Arbeitszimmer gedacht? Seit ich zwei Tage zu Hause arbeite, brauche ich einen Raum mit einer Tür, die ich schließen kann. Thomas: Dann suchen wir eine Wohnung mit zwei großen Zimmern statt drei kleinen. Das ist oft sogar günstiger. Nina: Und der Balkon? Den nutze ich im Sommer jeden Tag. Thomas: Ein kleiner Balkon reicht. Wichtig ist mir die Nähe zur S-Bahn, sonst fahre ich jeden Tag vierzig Minuten länger.",
+      "Mitbewohner: Ich finde, wir sollten in eine kleinere Wohnung ziehen. Wir zahlen für drei Zimmer, und zwei davon stehen halb leer. Mitbewohnerin: Das klingt vernünftig, aber hast du an das Arbeitszimmer gedacht? Seit ich zwei Tage zu Hause arbeite, brauche ich einen Raum mit einer Tür, die ich schließen kann. Mitbewohner: Dann suchen wir eine Wohnung mit zwei großen Zimmern statt drei kleinen. Das ist oft sogar günstiger. Mitbewohnerin: Und der Balkon? Den nutze ich im Sommer jeden Tag. Mitbewohner: Ein kleiner Balkon reicht. Wichtig ist mir die Nähe zur S-Bahn, sonst fahre ich jeden Tag vierzig Minuten länger.",
     items: [
       {
         id: "m2-b2h7-a",
-        question: "Nina braucht ein Zimmer, das sie schließen kann.",
+        question: "Die Mitbewohnerin braucht ein Zimmer, das sie schließen kann.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 0,
-        explanation_ar: "صح — نينا بتشتغل من البيت يومين، فمحتاجة أوضة بقفل.",
+        explanation_ar: "صح — بتشتغل من البيت يومين، فمحتاجة أوضة بقفل.",
       },
       {
         id: "m2-b2h7-b",
-        question: "Was ist Thomas besonders wichtig?",
+        question: "Was ist dem Mitbewohner besonders wichtig?",
         options: [
           "a) ein großer Balkon",
           "b) die Nähe zur S-Bahn",
