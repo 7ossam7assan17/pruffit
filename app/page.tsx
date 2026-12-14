@@ -102,28 +102,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="max-w-5xl mx-auto px-4 pb-16">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          {(Object.keys(SECTIONS) as SectionKey[]).map((key) => {
-            const meta = SECTIONS[key];
-            return (
-              <Link
-                key={key}
-                href={meta.href}
-                className="group card-lift bg-white border border-slate-200 rounded-2xl p-4 hover:border-slate-300"
-              >
-                <span className={`inline-flex items-center justify-center w-10 h-10 rounded-xl border ${meta.chip}`}>
-                  <SectionIcon section={key} className="w-5 h-5" />
-                </span>
-                <p className="mt-3 font-bold text-sm text-slate-900">{meta.de}</p>
-                <p className="text-xs text-slate-500">{meta.ar}</p>
-                <span className={`mt-3 block h-1 w-8 rounded-full ${meta.dot} opacity-70 group-hover:w-12 transition-all`} />
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
       <section className="max-w-5xl mx-auto px-4 pb-4">
         <div className="rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-5">
           <p className="text-sm font-bold text-slate-900">
@@ -147,6 +125,28 @@ export default function HomePage() {
               خريطة الجرامر
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 pb-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+          {(Object.keys(SECTIONS) as SectionKey[]).map((key) => {
+            const meta = SECTIONS[key];
+            return (
+              <Link
+                key={key}
+                href={meta.href}
+                className="group card-lift bg-white border border-slate-200 rounded-2xl p-4 hover:border-slate-300"
+              >
+                <span className={`inline-flex items-center justify-center w-10 h-10 rounded-xl border ${meta.chip}`}>
+                  <SectionIcon section={key} className="w-5 h-5" />
+                </span>
+                <p className="mt-3 font-bold text-sm text-slate-900">{meta.de}</p>
+                <p className="text-xs text-slate-500">{meta.ar}</p>
+                <span className={`mt-3 block h-1 w-8 rounded-full ${meta.dot} opacity-70 group-hover:w-12 transition-all`} />
+              </Link>
+            );
+          })}
         </div>
       </section>
 
