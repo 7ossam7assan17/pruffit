@@ -398,5 +398,68 @@ export const TEXTS_TEIL4: HoerenText[] = [
   },
 ];
 
+// Two more B2 practice texts in the exam style (part 0 = practice, not an
+// official part number).
+export const TEXTS_B2_EXTRA: HoerenText[] = [
+  {
+    id: "b2-4",
+    level: "B2",
+    part: 0,
+    title: "Text 4 — Vortrag: Ehrenamt und Zeit",
+    audioSrc: "/audio/hoeren/b2-4.mp3",
+    transcript_de:
+      "Viele Menschen sagen, sie hätten keine Zeit für ein Ehrenamt. Dabei zeigen Umfragen ein anderes Bild: Wer sich regelmäßig engagiert, berichtet oft, dass er seine Zeit besser einteilt als vorher. Entscheidend ist nämlich nicht die Menge der freien Stunden, sondern die Regelmäßigkeit. Wer einmal pro Woche zwei Stunden in einem Verein hilft, empfindet das selten als Belastung. Schwierig wird es erst, wenn das Engagement unverbindlich bleibt: Ohne festen Termin verschiebt man es immer wieder. Mein Rat ist deshalb, sich für ein halbes Jahr zu verpflichten und danach ehrlich zu prüfen, ob es noch passt.",
+    items: [
+      {
+        id: "b2-4-a",
+        question: "Laut dem Vortrag fehlt den meisten Menschen vor allem freie Zeit.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — المتحدث قال المشكلة مش كمية الوقت الحر، لكن الانتظام. اللي بيتطوع بانتظام بيحس إنه بينظم وقته أحسن.",
+      },
+      {
+        id: "b2-4-b",
+        question: "Was empfiehlt der Redner?",
+        options: [
+          "a) möglichst viele Stunden pro Woche zu helfen",
+          "b) sich für einen festen Zeitraum zu verpflichten",
+          "c) nur in der Freizeit zu helfen, wenn Zeit bleibt",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — نصح إنه يلتزم لمدة نص سنة، وبعدها يراجع بصراحة إذا كان لسه مناسب.",
+      },
+    ],
+  },
+  {
+    id: "b2-5",
+    level: "B2",
+    part: 0,
+    title: "Text 5 — Interview: Verpackungen im Supermarkt",
+    audioSrc: "/audio/hoeren/b2-5.mp3",
+    transcript_de:
+      "Frau Sommer, Sie beraten Supermärkte zum Thema Verpackungen. Was hat sich in den letzten Jahren verändert? Viel, aber langsamer als erhofft. Viele Ketten testen offene Regale, in denen Kundinnen und Kunden ihre eigenen Behälter füllen können. Das funktioniert gut bei Nüssen und Müsli, schwierig ist es bei Fleisch und Milchprodukten, weil dort strenge Hygieneregeln gelten. Und was erwarten die Kunden? Sie wollen weniger Plastik, aber sie wollen nicht mehr bezahlen und nicht länger anstehen. Genau da liegt das Problem: Wer Verpackungen spart, muss am Anfang mehr Personal einsetzen. Deshalb rechnet sich das Modell erst, wenn es genug Kunden nutzen.",
+    items: [
+      {
+        id: "b2-5-a",
+        question: "Offene Regale zum Selbstabfüllen funktionieren bei allen Produkten gleich gut.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — بتنجح مع المكسرات والحبوب، لكن صعب مع اللحمة والألبان بسبب قواعد النظافة.",
+      },
+      {
+        id: "b2-5-b",
+        question: "Warum rechnet sich das Modell oft noch nicht?",
+        options: [
+          "a) weil die Kunden mehr bezahlen wollen",
+          "b) weil am Anfang mehr Personal nötig ist",
+          "c) weil die Supermärkte kein Interesse haben",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — تقليل البلاستيك محتاج عمالة أكتر في الأول، فالحساب بيظبط لما العملاء يزيدوا.",
+      },
+    ],
+  },
+];
+
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
-export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2];
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2, ...TEXTS_B2_EXTRA];
