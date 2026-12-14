@@ -6,7 +6,7 @@ import Mascot from "@/app/components/Mascot";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { PLANS } from "@/lib/plans";
 import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
-import MobileMenu from "@/app/components/MobileMenu";
+import SiteHeader from "@/app/components/SiteHeader";
 
 export const metadata: Metadata = {
   title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
@@ -17,64 +17,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
-      <header className="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-20">
-        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2 min-w-0">
-            <div className="min-[361px]:hidden"><MobileMenu /></div>
-            <span className="text-xl font-bold text-blue-600 shrink-0">PrüfFit</span>
-          </div>
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-            <a href="#features" className="hover:text-blue-600">المزايا</a>
-            <a href="#how" className="hover:text-blue-600">كيف تعمل</a>
-            <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
-            <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
-            <Link href="/hoeren" className="hover:text-blue-600">محاكي الاستماع</Link>
-            <Link href="/pruefung" className="hover:text-blue-600">امتحان كامل</Link>
-            <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
-            <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
-            <Link href="/wortbilder" className="hover:text-blue-600">بطاقات الكلمات</Link>
-            <Link href="/wortbilder" className="hover:text-blue-600">بطاقات الكلمات</Link>
-            <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
-            <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
-            <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
-            <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
-            <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
-            <Link href="/gespraech" className="hover:text-blue-600">دروس المحادثة</Link>
-            <Link href="/pruefer" className="hover:text-blue-600">ممتحن Sprechen</Link>
-            <Link href="/tagesaufgabe" className="hover:text-blue-600">تحدي اليوم</Link>
-            <a href="#pricing" className="hover:text-blue-600">الباقات</a>
-          </nav>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <AuthStatus />
-            <Link
-              href="/grader"
-              className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition"
-            >
-              جرب التصحيح مجاناً
-            </Link>
-          </div>
-        </div>
-        {/* The desktop nav is hidden on phones, so the modules get their own strip. */}
-        <div className="hidden min-[361px]:block md:hidden border-t border-slate-200">
-          <div className="max-w-6xl mx-auto px-4 py-2 flex gap-4 overflow-x-auto text-xs font-medium text-slate-600 whitespace-nowrap">
-            <Link href="/grader" className="hover:text-blue-600">Schreiben</Link>
-            <Link href="/pruefung" className="hover:text-blue-600">امتحان كامل</Link>
-            <Link href="/lesen" className="hover:text-blue-600">Lesen</Link>
-            <Link href="/hoeren" className="hover:text-blue-600">Hören</Link>
-            <Link href="/sprechen" className="hover:text-blue-600">Sprechen</Link>
-            <Link href="/modellsatz" className="hover:text-blue-600">Modellsatz</Link>
-            <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
-            <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
-            <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
-            <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
-            <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
-            <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
-            <Link href="/gespraech" className="hover:text-blue-600">دروس المحادثة</Link>
-            <Link href="/pruefer" className="hover:text-blue-600">ممتحن Sprechen</Link>
-            <Link href="/tagesaufgabe" className="hover:text-blue-600">تحدي اليوم</Link>
-          </div>
-        </div>
-      </header>
+      <SiteHeader />
 
       <section className="hero-wash max-w-5xl mx-auto px-4 pt-14 pb-20">
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
