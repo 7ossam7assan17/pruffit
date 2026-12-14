@@ -20,7 +20,7 @@ export interface Scenario {
   titelAr: string;
   titelDe: string;
   kurzAr: string;
-  slots: { id: string; labelAr: string }[];
+  slots: { id: string; labelAr: string; labelDe?: string; rolle?: Rolle }[];
   chips: Chip[];
   /** Arabic note per placed chip id, added under the sentence. */
   hinweise: Record<string, string>;
@@ -33,10 +33,10 @@ const WECHSEL: Scenario = {
   kurzAr:
     "نفس الفعل ونفس حرف الجر، والحالة بتتغير حسب المعنى: حركة ناحية حاجة (Wohin?) بتاخد Akkusativ، ومكان ثابت (Wo?) بياخد Dativ. اسحب الجزء الأخير وشوف الجملة بتتغير.",
   slots: [
-    { id: "s1", labelAr: "الفاعل" },
-    { id: "s2", labelAr: "الفعل" },
-    { id: "s3", labelAr: "المفعول" },
-    { id: "s4", labelAr: "المكان / الاتجاه" },
+    { id: "s1", labelAr: "الفاعل", labelDe: "Subjekt", rolle: "subjekt" },
+    { id: "s2", labelAr: "الفعل", labelDe: "Verb", rolle: "verb" },
+    { id: "s3", labelAr: "المفعول", labelDe: "Objekt", rolle: "objekt" },
+    { id: "s4", labelAr: "المكان / الاتجاه", labelDe: "Ort", rolle: "pp" },
   ],
   chips: [
     { id: "w-ich", text: "Ich", rolle: "subjekt", fall: "Nominativ" },
@@ -68,13 +68,13 @@ const TEKAMOLO: Scenario = {
   titelAr: "ترتيب الجملة",
   titelDe: "Satzstellung (TeKaMoLo)",
   kurzAr:
-    "الفعل في المكان التاني دايماً، وبعده الترتيب المحايد: الزمن، ثم السبب، ثم الطريقة، ثم المكان. اسحب الأجزاء وغيّر الترتيب، وشوف الجملة والتفسير بيتغيروا معاك.",
+    "كل خانة معناها واضح: فاعل، فعل، زمان، طريقة، مكان. اسحب كل جزء لخانته الصح، والجملة بتتبني بالترتيب المحايد: الفعل تاني، وبعده الزمن ثم الطريقة ثم المكان. لو حطيت جزء في خانة مش خانته، التطبيق بيرجّعه ويقولك ليه.",
   slots: [
-    { id: "t1", labelAr: "١" },
-    { id: "t2", labelAr: "٢" },
-    { id: "t3", labelAr: "٣" },
-    { id: "t4", labelAr: "٤" },
-    { id: "t5", labelAr: "٥" },
+    { id: "t1", labelAr: "فاعل", labelDe: "Subjekt", rolle: "subjekt" },
+    { id: "t2", labelAr: "فعل", labelDe: "Verb", rolle: "verb" },
+    { id: "t3", labelAr: "زمان", labelDe: "Zeit", rolle: "zeit" },
+    { id: "t4", labelAr: "طريقة", labelDe: "Art", rolle: "art" },
+    { id: "t5", labelAr: "مكان", labelDe: "Ort", rolle: "pp" },
   ],
   chips: [
     { id: "k-ich", text: "Ich", rolle: "subjekt" },

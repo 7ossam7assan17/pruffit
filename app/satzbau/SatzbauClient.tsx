@@ -21,10 +21,8 @@ function colorOf(chip: Chip | null) {
 interface DragState {
   chipId: string;
   from: number | null; // slot index it came from, null when it came from the tray
-  x: number;
-  y: number;
-  offsetX: number;
-  offsetY: number;
+  originX: number;
+  originY: number;
 }
 
 export default function SatzbauClient() {
@@ -33,7 +31,10 @@ export default function SatzbauClient() {
   const [placed, setPlaced] = useState<(string | null)[]>(() => Array(SCENARIOS[0].slots.length).fill(null));
   const [drag, setDrag] = useState<DragState | null>(null);
   const [hoverSlot, setHoverSlot] = useState<number | null>(null);
+  const [reject, setReject] = useState<string>("");
   const ghostRef = useRef<HTMLDivElement | null>(null);
+  const startRef = useRef<{ x: number; y: number } | null>(null);
+  const frameRef = useRef<number | null>(null);
 
   useEffect(() => {
     setPlaced(Array(scenario.slots.length).fill(null));
@@ -50,23 +51,34 @@ export default function SatzbauClient() {
   function startDrag(event: React.PointerEvent, chip: Chip, from: number | null) {
     const rect = (event.currentTarget as HTMLElement).getBoundingClientRect();
     event.currentTarget.setPointerCapture?.(event.pointerId);
+    startRef.current = { x: event.clientX, y: event.clientY };
     setDrag({
       chipId: chip.id,
       from,
-      x: event.clientX,
-      y: event.clientY,
-      offsetX: event.clientX - rect.left,
-      offsetY: event.clientY - rect.top,
+      originX: rect.left,
+      originY: rect.top,
     });
     setHoverSlot(null);
   }
 
+  // The ghost follows the finger through the element itself, once per frame:
+  // no React state per move, so the drag stays smooth on a phone.
   function moveDrag(event: React.PointerEvent) {
     if (!drag) return;
-    setDrag({ ...drag, x: event.clientX, y: event.clientY });
+    const start = startRef.current;
+    const ghost = ghostRef.current;
+    if (start && ghost) {
+      const dx = event.clientX - start.x;
+      const dy = event.clientY - start.y;
+      if (frameRef.current !== null) cancelAnimationFrame(frameRef.current);
+      frameRef.current = requestAnimationFrame(() => {
+        ghost.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+      });
+    }
     const target = document.elementFromPoint(event.clientX, event.clientY);
     const slot = target?.closest("[data-slot]") as HTMLElement | null;
-    setHoverSlot(slot ? Number(slot.dataset.slot) : null);
+    const next = slot ? Number(slot.dataset.slot) : null;
+    setHoverSlot((current) => (current === next ? current : next));
   }
 
   function endDrag(event: React.PointerEvent) {
@@ -74,6 +86,19 @@ export default function SatzbauClient() {
     const target = document.elementFromPoint(event.clientX, event.clientY);
     const slotEl = target?.closest("[data-slot]") as HTMLElement | null;
     const slotIndex = slotEl ? Number(slotEl.dataset.slot) : null;
+
+    const chip = chipById(scenario, drag.chipId);
+    const targetSlot = slotIndex !== null ? scenario.slots[slotIndex] : null;
+    // A part only lands in a slot that matches what it is: "nach Berlin" is a
+    // place, so it cannot sit in the time slot and produce a wrong warning.
+    if (chip && targetSlot?.rolle && targetSlot.rolle !== chip.rolle) {
+      setReject(`«${chip.text}» جزء ${rolleAr(chip.rolle)} — الخانة دي ${targetSlot.labelAr}.`);
+      setDrag(null);
+      setHoverSlot(null);
+      window.setTimeout(() => setReject(""), 3000);
+      return;
+    }
+    setReject("");
 
     setPlaced((current) => {
       const next = [...current];
@@ -175,7 +200,7 @@ export default function SatzbauClient() {
 
         {/* the slots: real drop targets, they take a finger */}
         <section className="mt-4">
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-4">
+          <div className={`grid grid-cols-2 gap-2 ${scenario.slots.length > 4 ? "sm:grid-cols-5" : "sm:grid-cols-4"}`}>
             {scenario.slots.map((slot, index) => {
               const chip = placedChips[index];
               const color = colorOf(chip);
@@ -188,7 +213,10 @@ export default function SatzbauClient() {
                     isHover ? "border-blue-500 bg-blue-50" : "border-slate-300 bg-white"
                   }`}
                 >
-                  <span className="mb-1 text-[10px] font-semibold text-slate-400">{slot.labelAr}</span>
+                  <span className="mb-1 text-[11px] font-bold text-slate-500">
+                    {slot.labelAr}
+                    {slot.labelDe && <span dir="ltr" className="mr-1 font-normal text-slate-400">{slot.labelDe}</span>}
+                  </span>
                   {chip ? (
                     <button
                       onPointerDown={(event) => startDrag(event, chip, index)}
@@ -209,6 +237,10 @@ export default function SatzbauClient() {
             })}
           </div>
         </section>
+
+        {reject && (
+          <p className="mt-2 rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-900">{reject}</p>
+        )}
 
         {/* the tray */}
         <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-4">
@@ -289,8 +321,10 @@ export default function SatzbauClient() {
           ref={ghostRef}
           className="pointer-events-none fixed z-50 rounded-xl px-3 py-2 text-sm font-bold shadow-lg"
           style={{
-            left: drag.x - drag.offsetX,
-            top: drag.y - drag.offsetY,
+            left: drag.originX,
+            top: drag.originY,
+            transform: "translate3d(0, 0, 0)",
+            willChange: "transform",
             background: draggedColor.bg,
             color: draggedColor.text,
             border: `1.5px solid ${draggedColor.border}`,
