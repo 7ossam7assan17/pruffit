@@ -236,8 +236,9 @@ export default function FortschrittClient() {
                 <div className="flex-1">
                   <p className="font-bold mb-1">تقدير الجاهزية (من تدريبك)</p>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    محسوبة من {results.length} محاولة تدريب مسجلة عندك، والأقسام اللي عندك فيها نتايج بس هي اللي داخلة
-                    في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة الامتحان الحقيقي.
+                    محسوبة من {results.length} محاولة تدريب مسجلة عندك: كل قسم بوزن متساوي (٢٥٪)، والأقسام اللي عندك
+                    فيها نتايج بس هي اللي داخلة في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة
+                    الامتحان الحقيقي.
                   </p>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">
