@@ -1100,9 +1100,9 @@ export default function FullExamClient() {
                         {points === null ? (
                           <span className="text-slate-500">مش متصحح</span>
                         ) : points >= PASS_MARK ? (
-                          <span className="font-semibold text-emerald-700">ناجح</span>
+                          <span className="font-semibold text-emerald-700">فوق حد النجاح في التدريب</span>
                         ) : (
-                          <span className="font-semibold text-rose-700">محتاج شغل</span>
+                          <span className="font-semibold text-rose-700">تحت حد النجاح في التدريب</span>
                         )}
                         {result?.detail && <span className="block text-xs text-slate-500">{result.detail}</span>}
                         {result?.note && <span className="block text-xs text-amber-700">{result.note}</span>}

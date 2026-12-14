@@ -214,6 +214,11 @@ export default function GraderClient() {
             />
           </div>
 
+          <p className="text-[11px] leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2.5">
+            الدرجة دي <strong>تدريب</strong>، مش درجة جوته. التصحيح مبني على معايير التقييم الأربعة اللي جوته بتقيس
+            بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
+          </p>
+
           {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
 
           <button

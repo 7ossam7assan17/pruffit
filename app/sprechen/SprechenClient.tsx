@@ -345,7 +345,7 @@ export default function SprechenClient() {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-6">
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
-                  <span className="text-sm text-slate-500 block">الدرجة المتوقعة</span>
+                  <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
                   <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
@@ -355,7 +355,7 @@ export default function SprechenClient() {
                     result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
                   }`}
                 >
-                  {result.passed ? "ناجح (Bestanden)" : "يحتاج تحسين (Unter 60%)"}
+                  {result.passed ? "فوق حد النجاح في التدريب (60%+)" : "تحت حد النجاح في التدريب"}
                 </span>
               </div>
 
