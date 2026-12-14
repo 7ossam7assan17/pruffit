@@ -82,6 +82,9 @@ export async function POST(request: Request) {
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
+          // A stalled provider call used to hold the whole route open until the
+          // platform killed it; fail fast and let the next model try instead.
+          signal: AbortSignal.timeout(20000),
           body: JSON.stringify({
             contents: [
               {
