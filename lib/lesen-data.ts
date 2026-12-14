@@ -310,5 +310,67 @@ Experten empfehlen deshalb, Ehrenamt klar von bezahlter Arbeit zu trennen: feste
       },
     ],
   },
+  {
+    id: "b2-teil1b",
+    level: "B2",
+    title: "Goethe B2 – Lesen Teil 1 (مقال عن الذكاء الاصطناعي)",
+    instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
+    passage: `KI im Alltag: Helfer oder Kontrolleur?
+
+Künstliche Intelligenz ist längst keine Zukunftsmusik mehr. Sie sortiert unsere Fotos, schlägt die Route im Auto vor und entscheidet mit, welche Nachrichten wir zuerst sehen. In deutschen Unternehmen hat sich der Einsatz in den letzten Jahren verdoppelt: Vor allem in der Verwaltung, im Kundenservice und in der Produktion übernehmen Programme Aufgaben, für die früher ganze Abteilungen zuständig waren.
+
+Befürworter betonen, dass KI vor allem monotone Arbeit übernimmt. Wer früher täglich hunderte Rechnungen abtippte, kann sich heute um die Fälle kümmern, die wirklich Aufmerksamkeit brauchen. Auch in der Medizin hilft Software, Bilder schneller zu beurteilen als ein überarbeiteter Arzt am Ende einer Nachtschicht.
+
+Kritiker sehen jedoch zwei Probleme. Erstens sind die Daten, mit denen die Systeme trainiert werden, oft einseitig: Wer in den Trainingsdaten selten vorkommt, wird auch vom Programm schlechter erkannt. Zweitens fehlt vielen Beschäftigten die Zeit, sich mit den Ergebnissen auseinanderzusetzen. Wer jede Empfehlung ungeprüft übernimmt, verliert genau die Fähigkeit, die ihn unersetzlich macht.
+
+Fachleute raten deshalb zu klaren Regeln: Der Mensch muss die letzte Entscheidung treffen, besonders wenn es um Menschen geht — bei Bewerbungen, Krediten oder medizinischen Befunden.`,
+    questions: [
+      {
+        id: "b2t1b-q1",
+        text: "1. Was sagt der Text über den Einsatz von KI in deutschen Unternehmen?",
+        options: [
+          "a) Er hat in den letzten Jahren stark zugenommen.",
+          "b) Er ist in der Verwaltung verboten.",
+          "c) Er betrifft nur große Konzerne.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص بيقول إن الاستخدام اتضاعف في السنين الأخيرة، وذكر الإدارة وخدمة العملاء والإنتاج.",
+      },
+      {
+        id: "b2t1b-q2",
+        text: "2. Welchen Vorteil nennt der Text?",
+        options: [
+          "a) Firmen brauchen keine Angestellten mehr.",
+          "b) Zeit für monotone Aufgaben wird mehr.",
+          "c) Beschäftigte können sich auf Fälle konzentrieren, die Aufmerksamkeit brauchen.",
+        ],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — اللي كان بيكتب فواتير بقى عنده وقت للحالات اللي محتاجة تركيز حقيقي.",
+      },
+      {
+        id: "b2t1b-q3",
+        text: "3. Was ist laut Text ein Problem mit den Trainingsdaten?",
+        options: [
+          "a) Sie sind oft einseitig, deshalb werden seltene Fälle schlechter erkannt.",
+          "b) Sie sind zu teuer für kleine Firmen.",
+          "c) Sie werden zu schnell gelöscht.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — البيانات أحادية الجانب، فاللي مش ممثّل فيها كفاية بيتعرّف عليه بشكل أسوأ.",
+      },
+      {
+        id: "b2t1b-q4",
+        text: "4. Was empfehlen Fachleute?",
+        options: [
+          "a) KI nur noch in der Medizin einzusetzen",
+          "b) Dass der Mensch die letzte Entscheidung trifft",
+          "c) Dass Beschäftigte Ergebnisse grundsätzlich ablehnen",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الخبراء بيطالبوا بقواعد واضحة: الإنسان هو اللي بياخد القرار الأخير، خصوصاً لو الموضوع بيخص ناس.",
+      },
+    ],
+  },
 ];
+
 
