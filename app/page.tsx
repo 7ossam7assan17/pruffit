@@ -1,8 +1,15 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
 import Mascot from "@/app/components/Mascot";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
+
+export const metadata: Metadata = {
+  title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
+  description:
+    "منصة عربية للتدريب على جوته B1 و B2: تصحيح Schreiben فوري، قراءة واستماع بالوقت، محادثة بالصوت مع ممتحن، خطة أسبوع، وخريطة أخطاء — كلها من نتايجك الحقيقية.",
+};
 
 export default function HomePage() {
   return (
