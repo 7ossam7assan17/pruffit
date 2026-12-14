@@ -5,6 +5,186 @@ import type { ReadingPart } from "./lesen-data";
 
 export const READING_EXTRA: ReadingPart[] = [
   {
+    id: "x-b1-teil1-umzug",
+    level: "B1",
+    part: 1,
+    title: "مدونة عن أول أسبوع في مدينة جديدة",
+    instruction_ar:
+      "اقرأ النص ثم اقرر لكل جملة: صح (Richtig) أم خطأ (Falsch). النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+    passage: `Meine erste Woche in Freiburg
+
+Hallo! Ich bin Lina, 26, und komme aus Tunesien. Vor einer Woche bin ich nach Freiburg gezogen, weil ich hier eine Ausbildung als Krankenpflegerin anfange. Die Wohnung habe ich schon im Sommer gesucht — das war schwer, weil viele Vermieter kein Zimmer an jemanden ohne deutschen Arbeitsvertrag geben wollten. Am Ende habe ich über eine Kollegin ein kleines Zimmer in einer Dreier-WG gefunden.
+
+Die erste Woche war anstrengend. Ich musste mich beim Einwohnermeldeamt anmelden, ein Bankkonto eröffnen und eine Krankenversicherung abschließen. Ohne Termin geht hier fast nichts: Für die Anmeldung habe ich vierzehn Tage gewartet. Das war neu für mich, denn zu Hause regelt man so etwas oft am selben Tag.
+
+Mein Deutsch ist noch nicht perfekt. Im Supermarkt verstehe ich fast alles, aber wenn zwei Leute schnell miteinander sprechen, verliere ich den Faden. Meine Mitbewohner sind geduldig und korrigieren mich freundlich. Am Wochenende waren wir zusammen wandern, und ich habe zum ersten Mal „Grüß Gott“ gehört — hier sagt man das oft.
+
+Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hören. Das habe ich mir fest vorgenommen.`,
+    questions: [
+      {
+        id: "x-b1-t1-q1",
+        text: "1. Lina hat ihre Wohnung in Freiburg schon vor dem Umzug gefunden.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — هي دوّرت على الشقة في الصيف قبل ما تنتقل.",
+      },
+      {
+        id: "x-b1-t1-q2",
+        text: "2. Viele Vermieter wollten ihr ohne deutschen Arbeitsvertrag kein Zimmer geben.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — النص بيقول إن ده كان أصعب حاجة.",
+      },
+      {
+        id: "x-b1-t1-q3",
+        text: "3. Für die Anmeldung beim Amt hat sie keinen Termin gebraucht.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — استنت أربعتاشر يوم لميعاد التسجيل.",
+      },
+      {
+        id: "x-b1-t1-q4",
+        text: "4. Was macht sie jeden Tag für ihr Deutsch?",
+        options: [
+          "a) Sie liest ein Buch.",
+          "b) Sie hört zwanzig Minuten Nachrichten.",
+          "c) Sie schreibt E-Mails an die Kollegin.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — بتسمع أخبار بالألماني عشرين دقيقة كل يوم.",
+      },
+      {
+        id: "x-b1-t1-q5",
+        text: "5. Ihre Mitbewohner ärgern sich über ihre Fehler.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — بيصححوا لها بلطف (freundlich).",
+      },
+    ],
+  },
+  {
+    id: "x-b1-teil3-kurse",
+    level: "B1",
+    part: 3,
+    title: "إعلانات: مكتبة وشغل وركن تعلم",
+    instruction_ar:
+      "اقرأ الإعلانات الثلاثة، ثم اختر الإعلان (a أو b أو c) المناسب لكل موقف:",
+    passage: `Anzeige A — Offene Werkstatt im Jugendzentrum
+
+Wer möchte, kann dienstags und freitags von 16 bis 19 Uhr in unserer Werkstatt mit Holz und Metall arbeiten. Werkzeug und Material sind vorhanden, die Nutzung kostet nichts. Kinder unter 14 Jahren dürfen nur mit einem Erwachsenen teilnehmen. Vorkenntnisse braucht man nicht, ein Betreuer hilft.
+
+Anzeige B — Bücherbus für Erwachsene
+
+Unser Bücherbus hält jeden Montag von 15 bis 17 Uhr am Rathaus. Wer einen gültigen Ausweis hat, kann Bücher, Hörbücher und Zeitschriften für vier Wochen kostenlos ausleihen. Für Kinder ist der Bus nicht geeignet: Es gibt keine Bilderbücher und keine Spiele.
+
+Anzeige C — Abendkurs für Deutsch im Alltag
+
+Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine, Ämter, Wohnungssuche. Der Kurs kostet 8 Euro pro Abend, bezahlt wird direkt im Kurs. Für Teilnehmende ab Niveau A2. Anmeldung bis Montag per E-Mail, die Plätze sind begrenzt.`,
+    questions: [
+      {
+        id: "x-b1-t3-q1",
+        text: "1. Sie sind neu in Deutschland und brauchen Deutsch für Ämter und Arzttermine.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — إعلان C مخصص لألماني الحياة اليومية (Ämter, Arzttermine).",
+      },
+      {
+        id: "x-b1-t3-q2",
+        text: "2. Sie möchten mit Ihrer zwölfjährigen Tochter etwas mit Holz bauen.",
+        options: ["a) Anzeige A mit Begleitung eines Erwachsenen", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الورشة بتسمح لأقل من ١٤ سنة بمرافقة شخص كبير.",
+      },
+      {
+        id: "x-b1-t3-q3",
+        text: "3. Sie suchen kostenlos Lesestoff für sich selbst.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — أتوبيس الكتب فيه استعارة مجانية للكبار بأربع أسابيع.",
+      },
+      {
+        id: "x-b1-t3-q4",
+        text: "4. Sie möchten einen Kurs, den man direkt vor Ort bezahlen kann.",
+        options: [
+          "a) Anzeige A, weil dort alles kostenlos ist",
+          "b) Anzeige C, weil man dort 8 Euro pro Abend im Kurs bezahlt",
+          "c) Keine der Anzeigen",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — إعلان C بيتدفع فيه ٨ يورو كل ليلة في الكورس نفسه.",
+      },
+    ],
+  },
+  {
+    id: "x-b1-teil5-wohnung",
+    level: "B1",
+    part: 5,
+    title: "تعليمات: ورقة من شركة إسكان عن إصلاح المبنى",
+    instruction_ar:
+      "اقرأ التعليمات التالية ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
+    passage: `Information der Wohnungsverwaltung Sonnental: Bauarbeiten im Haus
+
+Sehr geehrte Mieterinnen und Mieter,
+
+von Montag, 9. März, bis Freitag, 27. März, werden im ganzen Haus die Wasserleitungen erneuert. In dieser Zeit bleibt das Wasser in der Regel von 8 bis 16 Uhr abgestellt. An den Wochenenden wird nicht gearbeitet, und das Wasser ist dann den ganzen Tag verfügbar.
+
+Bitte halten Sie an diesen Tagen den Aufzug frei: Die Handwerker transportieren Material in den oberen Stockwerken. Der Keller kann in den drei Wochen nur am frühen Morgen vor 8 Uhr betreten werden.
+
+Die Arbeit in den Wohnungen dauert jeweils etwa zwei Stunden. Wir kommen nur nach vorheriger Anmeldung, und Sie müssen dabei sein. Für Alleinerziehende und ältere Menschen bieten wir einen Termin am Nachmittag an; bitte melden Sie sich bis 1. März im Büro.
+
+Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir auf, wenn Sie uns innerhalb von drei Tagen informieren.`,
+    questions: [
+      {
+        id: "x-b1-t5-q1",
+        text: "1. Wann ist das Wasser an Werktagen meistens abgestellt?",
+        options: ["a) von 8 bis 16 Uhr", "b) von 16 bis 20 Uhr", "c) den ganzen Tag"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — المياه مقطوعة من ٨ الصبح لـ ٤ العصر أيام الأسبوع.",
+      },
+      {
+        id: "x-b1-t5-q2",
+        text: "2. Was sollen die Mieter während der Bauarbeiten tun?",
+        options: [
+          "a) den Aufzug frei halten",
+          "b) den Keller jeden Tag putzen",
+          "c) die Wohnung verlassen",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — مطلوب منهم يسيبوا الأسانسير فاضي للعمال.",
+      },
+      {
+        id: "x-b1-t5-q3",
+        text: "3. Wann darf man in den Keller?",
+        options: ["a) jederzeit", "b) nur morgens vor 8 Uhr", "c) nur am Wochenende"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — القبو متاح بس الصبح قبل ٨.",
+      },
+      {
+        id: "x-b1-t5-q4",
+        text: "4. Wer bekommt einen Termin am Nachmittag?",
+        options: [
+          "a) alle Mieter",
+          "b) Alleinerziehende und ältere Menschen, wenn sie sich bis 1. März melden",
+          "c) nur Familien mit Kindern",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — لازم يبلّغوا المكتب قبل ١ مارس.",
+      },
+      {
+        id: "x-b1-t5-q5",
+        text: "5. Muss man während der Arbeiten in der Wohnung sein?",
+        options: [
+          "a) Nein, die Handwerker kommen allein hinein.",
+          "b) Ja, nur nach Anmeldung und man muss dabei sein.",
+          "c) Nur am Wochenende.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — لازم ميعاد متفق عليه وحضور المستأجر.",
+      },
+    ],
+  },
+
+  {
     id: "x-b1-teil2-fahrrad",
     level: "B1",
     part: 2,
