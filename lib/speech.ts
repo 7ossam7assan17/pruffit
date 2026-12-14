@@ -63,20 +63,40 @@ function browserVoice(text: string): boolean {
 
 export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
 
+// When the speech service answers 429 or 502 it is out of quota or down, and it
+// stays that way for a while. Asking again for every word costs the learner a
+// round trip of silence each time, so the browser voice is used straight away
+// for the next ten minutes.
+let ttsDownUntil = 0;
+const TTS_RETRY_MS = 10 * 60 * 1000;
+
 export async function speakGerman(text: string): Promise<SpeakOutcome> {
   if (!text.trim()) return "failed";
   const el = getAudioElement();
 
+  if (Date.now() < ttsDownUntil) {
+    return browserVoice(text) ? "unavailable" : "failed";
+  }
+
   try {
-    const response = await fetch("/api/tts", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text }),
-    });
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 4000);
+    let response: Response;
+    try {
+      response = await fetch("/api/tts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+        signal: controller.signal,
+      });
+    } finally {
+      window.clearTimeout(timer);
+    }
     // 429/502 means the provider is out of quota or down. That is not a broken
     // device: try the browser voice, then tell the screen to show the text.
     if (!response.ok) {
       if (response.status === 429 || response.status === 502) {
+        ttsDownUntil = Date.now() + TTS_RETRY_MS;
         browserVoice(text);
         return "unavailable";
       }
