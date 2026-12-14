@@ -116,7 +116,7 @@ Jonas (24, Student und Werkstudent): Ich arbeite lieber im Büro, weil ich dort 
     id: "x-b2-teil2-ehrenamt",
     level: "B2",
     part: 2,
-    title: "مقال عن العمل التطوعي في الشركات",
+    title: "مقال عن الشركات اللي بتدّي موظفيها وقت للتطوع",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
     passage: `Wenn Firmen ihre Mitarbeiter freistellen
