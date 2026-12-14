@@ -13,7 +13,7 @@ const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
 
 const TASK_DE =
-  "Teil 1: Sich vorstellen. Stellen Sie sich bitte vor. Sie können über folgende Punkte sprechen: Name, Alter, Herkunft und Wohnort, Beruf, Sprachen, Familie, Hobbys und warum Sie Deutsch lernen.";
+  "Stellen Sie sich vor. Sie können über folgende Punkte sprechen: Name, Alter, Herkunft und Wohnort, Beruf, Sprachen, Familie, Hobbys und warum Sie Deutsch lernen.";
 
 const KEYWORDS: { de: string; ar: string }[] = [
   { de: "Name", ar: "الاسم" },
@@ -210,7 +210,7 @@ export default function SprechenClient() {
               مصحح Schreiben
             </Link>
             <Link href="/sprechen/teil2" className="text-xs font-medium text-slate-600 hover:text-blue-600">
-              Sprechen Teil 2
+              gemeinsam planen
             </Link>
             <Link href="/gespraech" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               دروس المحادثة
@@ -233,10 +233,17 @@ export default function SprechenClient() {
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
         <section className="lg:col-span-6 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md mb-3">
-              Goethe B1 – Sprechen Teil 1
+            <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2.5 py-1 rounded-md mb-3">
+              تمرين تسخين — مش جزء رسمي
             </span>
             <h1 className="text-xl font-bold mb-3">قدّم نفسك (Sich vorstellen)</h1>
+            <p className="text-[11px] text-slate-500 leading-relaxed mb-3 bg-slate-50 border border-slate-200 rounded-lg p-2">
+              ده تسخين للسانك قبل الامتحان: تقديم نفسك مش جزء من Goethe B1 الرسمي. الجزء الرسمي الأول في B1 هو
+              التخطيط المشترك (gemeinsam planen) — موجود في{" "}
+              <Link href="/sprechen/teil2" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
+              <Link href="/pruefer" className="text-blue-600 font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
+              ترتيب الامتحان كامل.
+            </p>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
               في الامتحان بيتكلم الطالب دقيقتين تقريباً عن نفسه. سجّل إجابتك بصوتك هنا، اسمعها، وبعدين ابعت التقييم.
             </p>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import SprechenClient from "./SprechenClient";
 
 export const metadata: Metadata = {
-  title: "محاكي المحادثة (Sprechen) — Goethe B1 Teil 1",
+  title: "تمرين تقديم نفسك (Sich vorstellen) — تسخين قبل Sprechen",
   description:
-    "سجّل إجابتك في Sprechen Teil 1 (Sich vorstellen) من المتصفح، واسمع تقييم فوري على معايير جوته الأربعة مع شرح كل خطأ بالعربي.",
+    "تمرين تسخين لتقديم نفسك بالألماني بصوتك مع تقييم فوري بالعربي. ملاحظة: الجزء الرسمي الأول في Goethe B1 هو التخطيط المشترك (gemeinsam planen)، وده موجود في صفحة التخطيط وفي ممتحن Sprechen.",
 };
 
 export default function SprechenPage() {
