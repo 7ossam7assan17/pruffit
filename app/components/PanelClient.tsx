@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
+import { createCodes } from "@/lib/access";
+import { PLANS } from "@/lib/plans";
 
 // Authoring panel. The gate is the database, not this component: the row in
 // public.authors is what lets a signed-in account read drafts and write at all.
@@ -90,6 +92,11 @@ export default function PanelClient() {
   const [draft, setDraft] = useState<ExerciseRow>(emptyDraft);
   const [payloadText, setPayloadText] = useState(JSON.stringify(TEMPLATES.hoeren, null, 2));
   const [status, setStatus] = useState("");
+  const [codePlan, setCodePlan] = useState<string>(PLANS[0].id);
+  const [codeCount, setCodeCount] = useState(5);
+  const [codeDays, setCodeDays] = useState(PLANS[0].days);
+  const [generated, setGenerated] = useState<string[]>([]);
+  const [codeMessage, setCodeMessage] = useState("");
   const [views, setViews] = useState<{ path: string; count: number }[]>([]);
   const [viewsTotal, setViewsTotal] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -354,6 +361,77 @@ export default function PanelClient() {
         </aside>
 
         <div className="space-y-6">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+          <h2 className="text-lg font-semibold text-slate-900">أكواد التفعيل</h2>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            <label className="block text-sm">
+              <span className="text-slate-600">الباقة</span>
+              <select
+                value={codePlan}
+                onChange={(event) => {
+                  const plan = PLANS.find((item) => item.id === event.target.value);
+                  setCodePlan(event.target.value);
+                  if (plan) setCodeDays(plan.days);
+                }}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+              >
+                {PLANS.map((plan) => (
+                  <option key={plan.id} value={plan.id}>
+                    {plan.nameAr}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">عدد الأكواد</span>
+              <input
+                type="number"
+                min={1}
+                max={100}
+                value={codeCount}
+                onChange={(event) => setCodeCount(Number(event.target.value))}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+              />
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">المدة (يوم)</span>
+              <input
+                type="number"
+                min={1}
+                value={codeDays}
+                onChange={(event) => setCodeDays(Number(event.target.value))}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+              />
+            </label>
+          </div>
+          <button
+            onClick={async () => {
+              setCodeMessage("");
+              const result = await createCodes(codePlan, codeCount, codeDays, 1);
+              if (!result.ok) {
+                setCodeMessage(`مش قادر أولّد: ${result.reason ?? "خطأ"}`);
+                return;
+              }
+              setGenerated(result.codes ?? []);
+              setCodeMessage(`اتولّد ${result.codes?.length ?? 0} كود.`);
+            }}
+            className="mt-3 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
+          >
+            ولّد أكواد
+          </button>
+          {codeMessage && <p className="mt-2 text-sm text-slate-600">{codeMessage}</p>}
+          {generated.length > 0 && (
+            <div className="mt-3 rounded-xl bg-slate-50 p-3">
+              <p className="text-xs text-slate-500">انسخهم دلوقتي — مش هيتعرضوا تاني في الصفحة دي.</p>
+              <ul dir="ltr" className="mt-2 space-y-1 font-mono text-sm text-slate-800">
+                {generated.map((code) => (
+                  <li key={code}>{code}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
+
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
           <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر ٧ أيام</h2>
           <p className="mt-1 text-sm text-slate-500">
