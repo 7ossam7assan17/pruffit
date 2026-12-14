@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
-const MODELS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"];
+const MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"];
 const MAX_CHARS = 600;
 
 const WINDOW_MS = 10 * 60 * 1000;
@@ -64,6 +64,8 @@ export async function POST(request: Request) {
   if (!text) return NextResponse.json({ error: "Empty text." }, { status: 400 });
   if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS);
 
+  let lastDetail = "";
+
   for (const model of MODELS) {
     try {
       const response = await fetch(
@@ -89,14 +91,23 @@ export async function POST(request: Request) {
         },
       );
 
-      if (!response.ok) continue;
+      if (!response.ok) {
+        const body = await response.text().catch(() => "");
+        lastDetail = `${model} ${response.status} ${body.slice(0, 240)}`;
+        console.error("[tts]", lastDetail);
+        continue;
+      }
 
       const data = (await response.json()) as {
         candidates?: { content?: { parts?: { inlineData?: { data?: string } }[] } }[];
       };
       const base64 = data.candidates?.[0]?.content?.parts?.find((part) => part.inlineData?.data)?.inlineData
         ?.data;
-      if (!base64) continue;
+      if (!base64) {
+        lastDetail = `${model} returned no audio: ${JSON.stringify(data).slice(0, 240)}`;
+        console.error("[tts]", lastDetail);
+        continue;
+      }
 
       const wav = pcmToWav(Buffer.from(base64, "base64"));
       return new NextResponse(new Uint8Array(wav), {
@@ -111,5 +122,11 @@ export async function POST(request: Request) {
     }
   }
 
-  return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
+  // The detail field is temporary: it lets us tell "model not found" apart from
+  // "quota exceeded" without dashboard access. Remove once the provider side is
+  // settled.
+  return NextResponse.json(
+    { error: "Speech is unavailable right now.", detail: lastDetail || "no provider response" },
+    { status: 502 },
+  );
 }
