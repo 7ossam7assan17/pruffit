@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { createHash } from "node:crypto";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
@@ -18,6 +19,67 @@ function overLimit(ip: string): boolean {
   }
   bucket.count += 1;
   return bucket.count > MAX_PER_WINDOW;
+}
+
+// Usage counters and a small cache, both in Supabase so they survive a cold
+// start. Every call here is best-effort: audio must still work when the
+// database is unreachable.
+const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const CACHE_MAX_CHARS = 200;
+
+function restHeaders(): Record<string, string> | null {
+  if (!SUPABASE_URL || !SUPABASE_KEY) return null;
+  return {
+    apikey: SUPABASE_KEY,
+    Authorization: `Bearer ${SUPABASE_KEY}`,
+    "Content-Type": "application/json",
+  };
+}
+
+async function recordEvent(kind: "ok" | "cached" | "fail" | "quota"): Promise<void> {
+  const headers = restHeaders();
+  if (!headers) return;
+  try {
+    await fetch(`${SUPABASE_URL}/rest/v1/tts_events`, {
+      method: "POST",
+      headers: { ...headers, Prefer: "return=minimal" },
+      body: JSON.stringify({ kind }),
+    });
+  } catch {
+    // Counting is a nicety; never fail a request over it.
+  }
+}
+
+async function readCache(hash: string): Promise<Buffer | null> {
+  const headers = restHeaders();
+  if (!headers) return null;
+  try {
+    const response = await fetch(
+      `${SUPABASE_URL}/rest/v1/tts_cache?hash=eq.${hash}&select=audio_b64&limit=1`,
+      { headers, signal: AbortSignal.timeout(4000) },
+    );
+    if (!response.ok) return null;
+    const rows = (await response.json()) as { audio_b64?: string }[];
+    const value = rows[0]?.audio_b64;
+    return value ? Buffer.from(value, "base64") : null;
+  } catch {
+    return null;
+  }
+}
+
+async function writeCache(hash: string, textLength: number, audioB64: string): Promise<void> {
+  const headers = restHeaders();
+  if (!headers) return;
+  try {
+    await fetch(`${SUPABASE_URL}/rest/v1/tts_cache`, {
+      method: "POST",
+      headers: { ...headers, Prefer: "return=minimal,resolution=ignore-duplicates" },
+      body: JSON.stringify({ hash, text_len: textLength, audio_b64: audioB64 }),
+    });
+  } catch {
+    // Same as above: a cache miss costs quota, not correctness.
+  }
 }
 
 // Gemini TTS returns raw 16-bit little-endian PCM at 24 kHz, mono.
@@ -73,6 +135,23 @@ export async function POST(request: Request) {
   if (!text) return NextResponse.json({ error: "Empty text." }, { status: 400 });
   if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS);
 
+  const cacheKey = createHash("sha256")
+    .update(text + "|" + speakers.map((speaker) => `${speaker.name}:${speaker.voice}`).join(","))
+    .digest("hex");
+
+  // A repeated sentence is the common case: serve it from the database and never
+  // touch the provider. Only short lines are cached, so the table stays small.
+  if (text.length <= CACHE_MAX_CHARS) {
+    const cached = await readCache(cacheKey);
+    if (cached) {
+      void recordEvent("cached");
+      return new NextResponse(new Uint8Array(cached), {
+        status: 200,
+        headers: { "Content-Type": "audio/wav", "Cache-Control": "public, max-age=86400" },
+      });
+    }
+  }
+
   let lastDetail = "";
 
   for (const model of MODELS) {
@@ -120,7 +199,15 @@ export async function POST(request: Request) {
         const body = await response.text().catch(() => "");
         lastDetail = `${model} ${response.status} ${body.slice(0, 240)}`;
         console.error("[tts]", lastDetail);
-        continue;
+        // Quota is the expensive failure: stop at once instead of paying for
+        // another model that will answer exactly the same way.
+        if (response.status === 429) {
+          void recordEvent("quota");
+          return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
+        }
+        // Only a missing or rejected model is worth another try.
+        if (response.status === 404 || response.status === 400) continue;
+        break;
       }
 
       const data = (await response.json()) as {
@@ -131,10 +218,12 @@ export async function POST(request: Request) {
       if (!base64) {
         lastDetail = `${model} returned no audio: ${JSON.stringify(data).slice(0, 240)}`;
         console.error("[tts]", lastDetail);
-        continue;
+        break;
       }
 
       const wav = pcmToWav(Buffer.from(base64, "base64"));
+      if (text.length <= CACHE_MAX_CHARS) void writeCache(cacheKey, text.length, wav.toString("base64"));
+      void recordEvent("ok");
       return new NextResponse(new Uint8Array(wav), {
         status: 200,
         headers: {
@@ -143,10 +232,11 @@ export async function POST(request: Request) {
         },
       });
     } catch {
-      continue;
+      break;
     }
   }
 
+  void recordEvent("fail");
   // Provider details stay in the server log; the browser only gets a clean line.
   console.error("[tts] all models failed", lastDetail || "no provider response");
   return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });

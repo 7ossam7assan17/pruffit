@@ -107,6 +107,7 @@ export default function PanelClient() {
   const [codeMessage, setCodeMessage] = useState("");
   const [views, setViews] = useState<{ path: string; count: number }[]>([]);
   const [viewsTotal, setViewsTotal] = useState(0);
+  const [audioStats, setAudioStats] = useState<{ ok: number; cached: number; fail: number; quota: number } | null>(null);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
@@ -182,6 +183,30 @@ export default function PanelClient() {
             .sort((a, b) => b.count - a.count)
             .slice(0, 8),
         );
+      });
+    return () => {
+      active = false;
+    };
+  }, [allowed]);
+
+  useEffect(() => {
+    if (!allowed) return;
+    const sb = supabase();
+    if (!sb) return;
+    let active = true;
+    const start = new Date();
+    start.setHours(0, 0, 0, 0);
+    sb.from("tts_events")
+      .select("kind")
+      .gte("ts", start.toISOString())
+      .limit(5000)
+      .then(({ data }) => {
+        if (!active || !data) return;
+        const counts = { ok: 0, cached: 0, fail: 0, quota: 0 };
+        for (const row of data as { kind: keyof typeof counts }[]) {
+          if (row.kind in counts) counts[row.kind] += 1;
+        }
+        setAudioStats(counts);
       });
     return () => {
       active = false;
@@ -536,6 +561,18 @@ export default function PanelClient() {
               ))}
             </ul>
           )}
+        </section>
+
+        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+          <h2 className="text-lg font-semibold text-slate-900">الصوت — النهاردة</h2>
+          <p className="mt-1 text-sm text-slate-500">
+            {audioStats
+              ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الكاش، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`
+              : "مفيش بيانات لسه."}
+          </p>
+          <p className="mt-1 text-xs text-slate-400">
+            كل طلب للمزوّد بياكل من حصة المفتاح، والكاش بيوفّر الطلبات المتكررة.
+          </p>
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
