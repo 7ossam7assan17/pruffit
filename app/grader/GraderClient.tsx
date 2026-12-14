@@ -191,6 +191,7 @@ export default function GraderClient() {
             <label className="block text-sm font-semibold mb-1.5">نص السؤال (Aufgabe):</label>
             <textarea
               dir="ltr"
+              spellCheck={false}
               rows={3}
               value={taskPrompt}
               onChange={(e) => setTaskPrompt(e.target.value)}
@@ -206,6 +207,7 @@ export default function GraderClient() {
             </div>
             <textarea
               dir="ltr"
+              spellCheck={false}
               rows={9}
               value={studentText}
               onChange={(e) => setStudentText(e.target.value)}
