@@ -9,7 +9,8 @@ import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
 import { SectionChip } from "@/app/components/Section";
 
-import { tasksFor, type SchreibenTask } from "@/lib/schreiben-data";
+import { type SchreibenTask } from "@/lib/schreiben-data";
+import { tasksWithExtra as tasksFor } from "@/lib/schreiben-extra";
 
 async function authHeader(): Promise<Record<string, string>> {
   const { supabase } = await import("@/lib/supabase");
