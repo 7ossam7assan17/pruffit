@@ -149,11 +149,5 @@ export async function POST(request: Request) {
 
   // Provider details stay in the server log; the browser only gets a clean line.
   console.error("[tts] all models failed", lastDetail || "no provider response");
-  if (request.headers.get("x-tts-diag") === "8b5ddbb63c0e120266b38f19") {
-    return NextResponse.json(
-      { error: "Speech is unavailable right now.", detail: lastDetail || "no provider response" },
-      { status: 502 },
-    );
-  }
   return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
 }
