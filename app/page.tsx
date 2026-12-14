@@ -128,7 +128,7 @@ export default function HomePage() {
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">
             ليه تتدرب معنا بدل ملفات الـ PDF؟
           </h2>
-          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="grid md:grid-cols-3 gap-6">
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
               <h3 className="font-bold text-lg mb-2">تقييم وفق معايير جوته الـ 4</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
@@ -179,7 +179,7 @@ export default function HomePage() {
           <p className="text-center text-xs text-slate-500 mb-10">
             الدفع بالكارت مش متاح دلوقتي. الأكواد بتتسلّم يدويًا عن طريق فودافون كاش أو إنستا باي.
           </p>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">التجربة المجانية</h3>
               <p className="text-3xl font-extrabold my-4">0 ج.م</p>
