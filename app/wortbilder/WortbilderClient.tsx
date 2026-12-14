@@ -18,7 +18,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="border-b border-slate-200 bg-white">
+      <header className="relative border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
           <div className="flex items-center gap-2">
             <div className="min-[1025px]:hidden"><MobileMenu /></div>
