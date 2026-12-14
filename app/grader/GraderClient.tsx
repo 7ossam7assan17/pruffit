@@ -233,7 +233,7 @@ export default function GraderClient() {
         <div className="lg:col-span-6 space-y-4">
           {!result && !loading && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              اكتب موضوعك واضغط على "تقييم" لتظهر لك الدرجة المتوقعة والأخطاء المصححة هنا.
+              اكتب موضوعك واضغط على "تقييم" لتظهر لك درجة التدريب والأخطاء المصححة هنا.
             </div>
           )}
 
