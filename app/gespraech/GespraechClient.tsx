@@ -240,6 +240,9 @@ export default function GespraechClient() {
             <Link href="/sprechen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               Sprechen
             </Link>
+            <Link href="/pruefer" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              ممتحن Sprechen
+            </Link>
             <Link href="/plan" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               خطة الأسبوع
             </Link>

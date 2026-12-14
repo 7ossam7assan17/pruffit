@@ -182,9 +182,14 @@ const REPLY_SCHEMA = {
       type: "STRING",
       description: "One short German reply, in character, max 25 words, ending with one question or reaction.",
     },
+    kind: {
+      type: "STRING",
+      description:
+        "What the reply does: frage (asks something), einwand (disagrees or pushes back), unterbrechung (cuts in), hinweis (helps or redirects), aussage (plain statement).",
+    },
   },
   required: ["transcript_de", "partner_de"],
-  propertyOrdering: ["transcript_de", "partner_de"],
+  propertyOrdering: ["transcript_de", "partner_de", "kind"],
 };
 
 const FINAL_SCHEMA = {
@@ -353,7 +358,8 @@ ${turnLine}
 
 Do all of the following:
 1. transcript_de: ${typedTurn ? "the learner's turn exactly as typed" : "transcribe that turn verbatim in German, [unverständlich] for unclear parts"}.
-2. partner_de: reply in character in ONE German sentence (max 25 words) at ${levelValue} level. React to what they actually said, then push the scene forward the way this person would — ask about one open point, or answer what they asked. Never grade, never switch to Arabic, and never say you are an AI.`;
+2. partner_de: reply in character in ONE German sentence (max 25 words) at ${levelValue} level. React to what they actually said, then push the scene forward the way this person would — ask about one open point, or answer what they asked. If the role is an examiner, you may also cut in briefly (unterbrechung), disagree (einwand) or redirect (hinweis) when the candidate rambles, stays vague or avoids the question. Never grade, never switch to Arabic, and never say you are an AI.
+3. kind: one of frage, einwand, unterbrechung, hinweis, aussage — what your reply does.`;
 
     let lastError = "لم يتم استلام رد من الذكاء الاصطناعي";
 
@@ -404,6 +410,7 @@ Do all of the following:
       return NextResponse.json({
         transcript_de: asString(reply.transcript_de),
         partner_de: asString(reply.partner_de),
+        kind: asString(reply.kind),
       });
     }
 
