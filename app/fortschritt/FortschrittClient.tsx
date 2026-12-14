@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { allResults, syncResults, percentOf, type SavedResult, type Section } from "@/lib/results";
 import { allCards, dueCards } from "@/lib/cards";
+import { allStudy, syncStudy, type StudyEntry } from "@/lib/study-log";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mascot from "@/app/components/Mascot";
 
@@ -23,14 +24,19 @@ function criteriaOf(result: SavedResult): Record<string, Criterion> {
 
 export default function FortschrittClient() {
   const [results, setResults] = useState<SavedResult[]>([]);
+  const [study, setStudy] = useState<StudyEntry[]>([]);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
     let active = true;
     setResults(allResults());
+    setStudy(allStudy());
     setReady(true);
-    void syncResults().then(() => {
-      if (active) setResults(allResults());
+    void Promise.all([syncResults(), syncStudy()]).then(() => {
+      if (active) {
+        setResults(allResults());
+        setStudy(allStudy());
+      }
     });
     return () => {
       active = false;
@@ -117,6 +123,23 @@ export default function FortschrittClient() {
 
   const trend = useMemo(() => [...results].reverse().slice(-12), [results]);
 
+  // What the student actually did in the first-week path: tasks ticked and
+  // grammar nodes drilled. Both come from the study trail, not from guesses.
+  const studyStats = useMemo(() => {
+    const tasks = study.filter((entry) => entry.kind === "plan-task");
+    const grammar = study.filter((entry) => entry.kind === "grammatik");
+    const days = [...new Set(tasks.map((entry) => entry.day))].sort();
+    const grammarCorrect = grammar.reduce((sum, entry) => sum + (entry.score ?? 0), 0);
+    const grammarTotal = grammar.reduce((sum, entry) => sum + (entry.maxScore ?? 0), 0);
+    return {
+      tasks: tasks.length,
+      days: days.length,
+      lastDay: days[days.length - 1] ?? null,
+      grammar: grammar.length,
+      grammarPct: grammarTotal > 0 ? Math.round((grammarCorrect / grammarTotal) * 100) : null,
+    };
+  }, [study]);
+
   const CRITERIA_AR: Record<string, string> = {
     erfuellung: "إتمام المهمة",
     kohaerenz: "ترابط الأفكار",
@@ -142,6 +165,21 @@ export default function FortschrittClient() {
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <h1 className="text-xl font-bold">تقدمي</h1>
+
+        <Link
+          href="/start"
+          className="flex items-center justify-between gap-3 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4"
+        >
+          <div>
+            <p className="font-semibold text-slate-900">أول أسبوع</p>
+            <p className="text-xs text-slate-600">
+              {studyStats.tasks === 0
+                ? "لسه مبدأتش. امتحان مستوى قصير وبعده خطة أسبوع على أضعف نقاطك."
+                : `${studyStats.tasks} تاسك خلصت في ${studyStats.days} ${studyStats.days === 1 ? "يوم" : "أيام"}، و${studyStats.grammar} تدريب جرامر${studyStats.grammarPct !== null ? ` بمتوسط ${studyStats.grammarPct}%` : ""}.`}
+            </p>
+          </div>
+          <span className="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white">افتح المسار</span>
+        </Link>
 
         <Link
           href="/grammatik"
