@@ -5,6 +5,218 @@ import type { ReadingPart } from "./lesen-data";
 
 export const READING_EXTRA: ReadingPart[] = [
   {
+    id: "x-b2-teil1-repair",
+    level: "B2",
+    part: 1,
+    title: "مقال عن ورش التصليح بدل رمي الأجهزة",
+    instruction_ar:
+      "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+    passage: `Reparieren statt wegwerfen: Was Repair-Cafés leisten
+
+In Deutschland gibt es inzwischen mehr als tausend Repair-Cafés. Wer ein defektes Gerät hat, kommt an einem Samstag im Monat vorbei, trinkt Kaffee und setzt sich mit einem Freiwilligen an einen Tisch, bis der Toaster wieder läuft. Das Konzept stammt aus den Niederlanden und ist inzwischen in vielen Ländern verbreitet.
+
+Die Zahlen klingen beeindruckend: In einer Umfrage unter 60 Werkstätten gaben die Helfer an, etwa zwei Drittel der mitgebrachten Geräte wieder zum Laufen zu bringen. Am häufigsten kamen Kaffeemaschinen, Staubsauger und Fahrräder. Für die Besucher ist der finanzielle Vorteil allerdings nicht der einzige Grund: Viele sagen, sie wollten verstehen, wie ihr Gerät funktioniert, und sie schätzten das Gespräch mit den Helfern.
+
+Kritiker weisen auf zwei Grenzen hin. Erstens sind die meisten Helfer ältere Männer mit technischer Erfahrung; jüngere Freiwillige fehlen, und ohne Nachwuchs drohen viele Werkstätten zu schließen. Zweitens lassen sich moderne Geräte oft gar nicht öffnen: Akkus sind verklebt, Ersatzteile gibt es nur für autorisierte Werkstätten. Genau deshalb fordern Verbraucherschützer seit Jahren ein Recht auf Reparatur, das Hersteller verpflichtet, Ersatzteile und Anleitungen mehrere Jahre anzubieten.
+
+Ob das gelingt, ist offen. Sicher ist nur: Solange ein Gerät nach zwei Jahren im Müll landet, bleibt jede Reparaturwerkstatt eine kleine Insel im großen Strom der Wegwerfgesellschaft.`,
+    questions: [
+      {
+        id: "x-b2-t1-q1",
+        text: "1. Wie viele der mitgebrachten Geräte werden laut Umfrage wieder repariert?",
+        options: ["a) etwa ein Drittel", "b) etwa zwei Drittel", "c) fast alle"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — النص بيقول إن حوالي تلتين الأجهزة بترجع تشتغل.",
+      },
+      {
+        id: "x-b2-t1-q2",
+        text: "2. Was ist für viele Besucher außer dem Geld wichtig?",
+        options: [
+          "a) das Gespräch mit den Helfern und zu verstehen, wie das Gerät funktioniert",
+          "b) ein neues Gerät zu kaufen",
+          "c) eine Garantie zu bekommen",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بيهتموا بالفهم والكلام مع المتطوعين مش بالفلوس بس.",
+      },
+      {
+        id: "x-b2-t1-q3",
+        text: "3. Welches Problem nennt der Text?",
+        options: [
+          "a) Es kommen zu viele Besucher.",
+          "b) Es fehlen jüngere Freiwillige.",
+          "c) Die Werkstätten sind zu teuer.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — أغلب المتطوعين كبار في السن ومفيش شباب بييجوا.",
+      },
+      {
+        id: "x-b2-t1-q4",
+        text: "4. Warum lassen sich manche Geräte nicht reparieren?",
+        options: [
+          "a) weil die Besitzer die Anleitung verloren haben",
+          "b) weil Akkus verklebt sind und Ersatzteile nur für autorisierte Werkstätten erhältlich sind",
+          "c) weil die Helfer keine Zeit haben",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — البطاريات ملزوقة وقطع الغيار متاحة للورش المعتمدة بس.",
+      },
+      {
+        id: "x-b2-t1-q5",
+        text: "5. Was fordern Verbraucherschützer?",
+        options: [
+          "a) ein Recht auf Reparatur mit Ersatzteilen und Anleitungen über mehrere Jahre",
+          "b) höhere Preise für neue Geräte",
+          "c) das Ende der Repair-Cafés",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بيطالبوا بحق الإصلاح مع قطع غيار وتعليمات لسنين.",
+      },
+    ],
+  },
+  {
+    id: "x-b2-teil3-wald",
+    level: "B2",
+    part: 3,
+    title: "مقال من جريدة عن الغابة في أزمة المناخ",
+    instruction_ar:
+      "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+    passage: `Der Wald unter Stress
+
+Wer heute durch einen Fichtenwald im Harz wandert, sieht braune Kronen und kahle Flächen. Drei trockene Sommer in Folge haben die Bäume so geschwächt, dass der Borkenkäfer leichtes Spiel hatte. Förster sprechen von einer Krise, die schneller kommt, als alle Modelle vorhergesagt hatten.
+
+Die Ursache ist nicht allein die Hitze. Fichten wurden über Jahrzehnte gepflanzt, weil sie schnell wachsen und gutes Holz liefern. Sie stehen aber flach im Boden und brauchen viel Wasser – genau das, was in trockenen Jahren fehlt. Natürliche Mischwälder mit Buchen und Eichen halten mehr aus, doch sie brauchen Jahrzehnte, bis sie wirtschaftlich genutzt werden können.
+
+Forstbetriebe reagieren unterschiedlich. Einige roden die Flächen und verkaufen das Holz, bevor es an Wert verliert. Andere lassen die Flächen bewusst in Ruhe und hoffen, dass sich von selbst eine Mischung einstellt. Wieder andere pflanzen Baumarten aus wärmeren Regionen, etwa Esskastanien – ein Experiment, dessen Ergebnis erst die nächste Generation sieht.
+
+Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als der von heute. Die Frage ist nur, ob er dann noch dieselben Aufgaben erfüllt – Wasser speichern, CO2 binden, Menschen erholen lassen.`,
+    questions: [
+      {
+        id: "x-b2-t3-q1",
+        text: "1. Warum hatten die Borkenkäfer leichtes Spiel?",
+        options: [
+          "a) weil die Bäume durch trockene Sommer geschwächt waren",
+          "b) weil die Förster zu wenig gearbeitet haben",
+          "c) weil es zu viel geregnet hat",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الصيف الجاف ضعّف الشجر فبقى سهل على الخنفساء.",
+      },
+      {
+        id: "x-b2-t3-q2",
+        text: "2. Warum wurden Fichten so oft gepflanzt?",
+        options: [
+          "a) Sie halten Trockenheit besonders gut aus.",
+          "b) Sie wachsen schnell und liefern gutes Holz.",
+          "c) Sie brauchen keinen Platz.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — بتكبر بسرعة وخشبها كويس.",
+      },
+      {
+        id: "x-b2-t3-q3",
+        text: "3. Was ist der Nachteil von Mischwäldern?",
+        options: [
+          "a) Sie sind für die Wirtschaft uninteressant.",
+          "b) Sie brauchen Jahrzehnte, bis man sie nutzen kann.",
+          "c) Sie vertragen kein Wasser.",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — محتاجة عشرات السنين لحد ما تبقى مجدية اقتصاديًا.",
+      },
+      {
+        id: "x-b2-t3-q4",
+        text: "4. Was machen manche Forstbetriebe mit den geschädigten Flächen?",
+        options: [
+          "a) Sie verkaufen das Holz schnell, bevor es an Wert verliert.",
+          "b) Sie bauen Häuser darauf.",
+          "c) Sie verkaufen die Flächen an Banken.",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بيقطعوا ويبيعوا الخشب قبل ما قيمته تقل.",
+      },
+      {
+        id: "x-b2-t3-q5",
+        text: "5. Was ist laut Text offen?",
+        options: [
+          "a) ob es überhaupt noch Wald geben wird",
+          "b) ob der neue Wald dieselben Aufgaben erfüllen kann",
+          "c) ob Förster weiterarbeiten dürfen",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — السؤال المفتوح هو هل الغابة الجديدة هتقدر تعمل نفس الوظايف.",
+      },
+    ],
+  },
+  {
+    id: "x-b2-teil5-makerspace",
+    level: "B2",
+    part: 5,
+    title: "لائحة استخدام ورشة الحي (عناوين للبنود)",
+    instruction_ar:
+      "اقرأ البنود من لائحة الاستخدام، واختار العنوان المناسب لكل بند من العناوين a إلى h. أربع عناوين مش هتستخدم.",
+    passage: `Hausordnung des Stadtteilzentrums „Werkraum“
+
+a) Öffnungszeiten und Zugang
+b) Mitgliedschaft und Kosten
+c) Sicherheit an den Maschinen
+d) Aufsicht und Minderjährige
+e) Material und Werkzeug
+f) Lärm und Rücksicht
+g) Reinigung und Ordnung
+h) Haftung und Schäden
+
+§ 21 Der Werkraum ist montags bis freitags von 14 bis 21 Uhr geöffnet, samstags von 10 bis 16 Uhr. Der Zugang erfolgt über den Hof; der Schlüssel wird an der Rezeption abgeholt und muss vor dem Verlassen zurückgebracht werden.
+
+§ 22 Die Nutzung kostet 12 Euro im Monat. Wer nur einmal hereinschauen möchte, zahlt 4 Euro pro Tag. Für Schülerinnen, Studierende und Auszubildende gilt der halbe Preis; der Nachweis ist bei der Anmeldung vorzulegen.
+
+§ 23 An Kreissäge, Bandsäge und Bohrmaschine darf nur arbeiten, wer eine Einweisung von mindestens einer Stunde besucht hat. Schutzbrille und Gehörschutz sind Pflicht. Wer ohne Einweisung eine Maschine startet, verliert die Nutzungsberechtigung für vier Wochen.
+
+§ 24 Jugendliche unter 16 Jahren dürfen den Werkraum nur in Begleitung einer erwachsenen Person betreten. Für Schulklassen ist eine Anmeldung zwei Wochen vorher nötig.
+
+§ 25 Werkzeug wird nach Gebrauch gereinigt an seinen Platz zurückgebracht. Wer eine Maschine beschädigt, meldet das sofort der Aufsicht. Absichtliche Schäden werden der Versicherung gemeldet; fahrlässige Schäden bis 50 Euro trägt die Nutzerin oder der Nutzer selbst.
+
+§ 26 Zwischen 20 und 21 Uhr sind lärmintensive Arbeiten zu unterlassen, weil im selben Gebäude eine Beratungsstelle arbeitet.`,
+    questions: [
+      {
+        id: "x-b2-t5-q1",
+        text: "1. § 22",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — البند عن الاشتراك والتكلفة (١٢ يورو شهريًا ونص السعر للطلبة) = Mitgliedschaft und Kosten.",
+      },
+      {
+        id: "x-b2-t5-q2",
+        text: "2. § 23",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — البند عن السلامة على الماكينات والتدريب الإلزامي = Sicherheit an den Maschinen.",
+      },
+      {
+        id: "x-b2-t5-q3",
+        text: "3. § 24",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — البند عن القُصّر والإشراف = Aufsicht und Minderjährige.",
+      },
+      {
+        id: "x-b2-t5-q4",
+        text: "4. § 25",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 7,
+        explanation_ar: "الإجابة (h) — البند عن المسؤولية والتعويض عن الأضرار = Haftung und Schäden.",
+      },
+      {
+        id: "x-b2-t5-q5",
+        text: "5. § 26",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 5,
+        explanation_ar: "الإجابة (f) — البند عن الهدوء بعد الثامنة = Lärm und Rücksicht.",
+      },
+    ],
+  },
+
+  {
     id: "x-b1-teil1-umzug",
     level: "B1",
     part: 1,
