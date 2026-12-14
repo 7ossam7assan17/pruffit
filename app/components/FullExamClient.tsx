@@ -8,8 +8,18 @@ import { textsForLevel, type HoerenText } from "@/lib/hoeren-data";
 import { SCHREIBEN_TASKS, type SchreibenTask } from "@/lib/schreiben-data";
 import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/full-exam";
 import { saveResult } from "@/lib/results";
+import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
 import { toWav } from "@/lib/audio";
 import TapWords from "@/app/components/TapWords";
+
+async function authHeader(): Promise<Record<string, string>> {
+  const { supabase } = await import("@/lib/supabase");
+  const sb = supabase();
+  if (!sb) return {};
+  const { data } = await sb.auth.getSession();
+  const token = data.session?.access_token;
+  return token ? { Authorization: `Bearer ${token}` } : {};
+}
 
 type Stage = "intro" | "lesen" | "hoeren" | "schreiben" | "sprechen" | "report";
 
@@ -57,6 +67,12 @@ export default function FullExamClient() {
   const [speakingNote, setSpeakingNote] = useState("");
   const [results, setResults] = useState<ModuleResult[]>([]);
   const [busy, setBusy] = useState("");
+  const [access, setAccess] = useState<Access | null>(null);
+  const [locked, setLocked] = useState("");
+
+  useEffect(() => {
+    void myAccess().then(setAccess);
+  }, []);
 
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -85,7 +101,13 @@ export default function FullExamClient() {
     return () => window.clearInterval(timer);
   }, [running]);
 
-  function start() {
+  async function start() {
+    setLocked("");
+    const gate = await consume("fullExam");
+    if (!gate.allowed) {
+      setLocked(reasonAr(gate.reason));
+      return;
+    }
     setLesenAnswers({});
     setHoerenAnswers({});
     setPlays({});
@@ -144,7 +166,7 @@ export default function FullExamClient() {
     try {
       const response = await fetch("/api/grade", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", ...(await authHeader()) },
         body: JSON.stringify({
           level,
           taskPrompt: schreibenTask.task_de,
@@ -302,8 +324,22 @@ export default function FullExamClient() {
             والمحادثة بيتصححوا بالذكاء الاصطناعي على معايير جوته. النجاح في كل جزء لوحده من ٦٠ من ١٠٠.
           </p>
           <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
+          {access && access.plan === "free" && (
+            <p className="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+              الامتحان الكامل للمشتركين. من غير اشتراك تقدر تتدرب على كل جزء لوحده من صفحات القراءة والاستماع
+              والكتابة.
+            </p>
+          )}
+          {locked && (
+            <p className="mt-3 rounded-xl bg-rose-50 p-3 text-sm text-rose-900">
+              {locked}{" "}
+              <Link href="/preise" className="underline">
+                شوف الباقات
+              </Link>
+            </p>
+          )}
           <button
-            onClick={start}
+            onClick={() => void start()}
             className="mt-5 w-full rounded-xl bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700"
           >
             ابدأ الامتحان

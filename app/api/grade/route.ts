@@ -329,11 +329,42 @@ const RESPONSE_SCHEMA = {
   ],
 };
 
+// The daily limit is a database decision, not a UI one: when the request
+// carries a signed-in user's token we ask the database whether that user may
+// spend one writing correction today.
+async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?: string }> {
+  const auth = req.headers.get("authorization") ?? "";
+  if (!auth.toLowerCase().startsWith("bearer ")) return { allowed: true };
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://wbaiiuzizeoqputlfpqz.supabase.co";
+  const key =
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "sb_publishable_9qpWAuOgjAXz3JepbpZ3Lw_bU8XTOr6";
+  try {
+    const response = await fetch(`${url}/rest/v1/rpc/consume_usage`, {
+      method: "POST",
+      headers: { apikey: key, Authorization: auth, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_kind: "schreiben" }),
+    });
+    if (!response.ok) return { allowed: true };
+    const data = (await response.json()) as { allowed?: boolean };
+    if (data.allowed === false) {
+      return { allowed: false, message: "وصلت لحد التصحيح المجاني النهاردة. الاشتراك بيفتحه من غير حد." };
+    }
+    return { allowed: true };
+  } catch {
+    return { allowed: true };
+  }
+}
+
 export async function POST(req: Request) {
   try {
     const limited = checkRateLimit(clientIp(req));
     if (limited) {
       return NextResponse.json({ error: limited }, { status: 429 });
+    }
+
+    const usage = await usageAllowed(req);
+    if (!usage.allowed) {
+      return NextResponse.json({ error: usage.message, limit: true }, { status: 402 });
     }
 
     const parsedBody = parseBody(await req.json().catch(() => null));

@@ -11,6 +11,15 @@ import { SectionChip } from "@/app/components/Section";
 
 import { tasksFor, type SchreibenTask } from "@/lib/schreiben-data";
 
+async function authHeader(): Promise<Record<string, string>> {
+  const { supabase } = await import("@/lib/supabase");
+  const sb = supabase();
+  if (!sb) return {};
+  const { data } = await sb.auth.getSession();
+  const token = data.session?.access_token;
+  return token ? { Authorization: `Bearer ${token}` } : {};
+}
+
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
   B2: "Schreiben Sie einen Forumsbeitrag zum Thema 'Homeoffice – Vor- und Nachteile'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance.",
@@ -50,7 +59,7 @@ export default function GraderClient() {
     try {
       const res = await fetch("/api/grade", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", ...(await authHeader()) },
         body: JSON.stringify({
           level,
           taskPrompt,
