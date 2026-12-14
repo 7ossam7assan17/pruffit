@@ -61,7 +61,7 @@ function browserVoice(text: string): boolean {
   }
 }
 
-export type SpeakOutcome = "audio" | "browser" | "failed";
+export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
 
 export async function speakGerman(text: string): Promise<SpeakOutcome> {
   if (!text.trim()) return "failed";
@@ -73,7 +73,15 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ text }),
     });
-    if (!response.ok) throw new Error("tts failed");
+    // 429/502 means the provider is out of quota or down. That is not a broken
+    // device: try the browser voice, then tell the screen to show the text.
+    if (!response.ok) {
+      if (response.status === 429 || response.status === 502) {
+        browserVoice(text);
+        return "unavailable";
+      }
+      throw new Error("tts failed");
+    }
     const blob = await response.blob();
     if (blob.size < 1000) throw new Error("empty audio");
     const url = URL.createObjectURL(blob);

@@ -106,8 +106,10 @@ export default function Teil2Client() {
     setVoiceState("loading");
     setVoiceError("");
     const outcome = await speakGerman(text);
-    setVoiceState(outcome === "failed" ? "idle" : "playing");
-    if (outcome === "failed") {
+    setVoiceState(outcome === "failed" || outcome === "unavailable" ? "idle" : "playing");
+    if (outcome === "unavailable") {
+      setVoiceError("الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.");
+    } else if (outcome === "failed") {
       setVoiceError(
         "الصوت مش شغال على الجهاز ده دلوقتي. لو انت على آيفون اتأكد إن زرار الصامت (الجنب) مش مقفول، وجرّب زرار \"اسمع تاني\". النص الألماني مكتوب تحت تقدر تقراه.",
       );

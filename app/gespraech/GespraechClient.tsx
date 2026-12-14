@@ -55,6 +55,7 @@ export default function GespraechClient() {
   const [finalArmed, setFinalArmed] = useState(false);
   const [result, setResult] = useState<GespraechResult | null>(null);
   const [voiceState, setVoiceState] = useState<"idle" | "loading" | "playing">("idle");
+  const [audioDown, setAudioDown] = useState(false);
   const [typed, setTyped] = useState("");
 
   const historyRef = useRef<Turn[]>([]);
@@ -90,7 +91,8 @@ export default function GespraechClient() {
     if (!text.trim()) return;
     setVoiceState("loading");
     const outcome = await speakGerman(text);
-    setVoiceState(outcome === "failed" ? "idle" : "playing");
+    setAudioDown(outcome === "unavailable");
+    setVoiceState(outcome === "failed" || outcome === "unavailable" ? "idle" : "playing");
     if (outcome === "audio") window.setTimeout(() => setVoiceState("idle"), 1500);
   }
 
@@ -317,6 +319,11 @@ export default function GespraechClient() {
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft space-y-3">
+              {audioDown && (
+                <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800 text-center">
+                  الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.
+                </p>
+              )}
               {history.map((item, index) => (
                 <div key={index} className={`flex ${item.role === "student" ? "justify-start" : "justify-end"}`}>
                   <div
@@ -327,7 +334,7 @@ export default function GespraechClient() {
                     }`}
                   >
                     <p dir="ltr" className="text-left leading-relaxed">{item.text}</p>
-                    {item.role === "partner" && (
+                    {item.role === "partner" && !audioDown && (
                       <button
                         type="button"
                         onClick={() => speak(item.text)}

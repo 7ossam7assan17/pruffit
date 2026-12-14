@@ -63,6 +63,7 @@ export default function PrueferClient() {
   const [finalArmed, setFinalArmed] = useState(false);
   const [result, setResult] = useState<PrueferResult | null>(null);
   const [turns, setTurns] = useState(0);
+  const [audioDown, setAudioDown] = useState(false);
 
   const historyRef = useRef<Turn[]>([]);
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -98,7 +99,8 @@ export default function PrueferClient() {
 
   async function speak(text: string) {
     if (!text.trim()) return;
-    await speakGerman(text);
+    const outcome = await speakGerman(text);
+    setAudioDown(outcome === "unavailable");
   }
 
   function beginLevel(next: PrueferLevel) {
@@ -352,6 +354,11 @@ export default function PrueferClient() {
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft space-y-3">
+              {audioDown && (
+                <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800 text-center">
+                  الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.
+                </p>
+              )}
               {history.map((item, index) => (
                 <div key={index} className={`flex ${item.role === "student" ? "justify-start" : "justify-end"}`}>
                   <div
@@ -365,7 +372,7 @@ export default function PrueferClient() {
                       </span>
                     )}
                     <p dir="ltr" className="text-left leading-relaxed">{item.text}</p>
-                    {item.role === "partner" && (
+                    {item.role === "partner" && !audioDown && (
                       <button type="button" onClick={() => speak(item.text)} className="text-[10px] text-blue-600 mt-1 hover:underline">
                         اسمع
                       </button>
