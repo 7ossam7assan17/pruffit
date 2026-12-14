@@ -16,7 +16,7 @@ export default function MobileMenu() {
         aria-expanded={open}
         aria-label="القائمة"
         onClick={() => setOpen((value) => !value)}
-        className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-base leading-none text-slate-700"
+        className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-300 bg-white text-base leading-none text-slate-700"
       >
         {open ? "×" : "☰"}
       </button>

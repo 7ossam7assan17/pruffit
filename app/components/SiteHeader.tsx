@@ -90,7 +90,7 @@ export default function SiteHeader() {
             aria-label="القائمة"
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((value) => !value)}
-            className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-base leading-none text-slate-700 min-[1025px]:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-300 bg-white text-base leading-none text-slate-700 min-[1025px]:hidden"
           >
             {mobileOpen ? "×" : "☰"}
           </button>
