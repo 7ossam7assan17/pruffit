@@ -10,6 +10,7 @@ export interface HoerenItem {
 export interface HoerenText {
   id: string;
   level: "B1" | "B2";
+  part: number;
   title: string;
   audioSrc: string;
   transcript_de: string;
@@ -20,6 +21,7 @@ export interface HoerenText {
 export const TEXTS: HoerenText[] = [
   {
     level: "B1",
+    part: 1,
     id: "t1",
     title: "Text 1 — Ansage am Bahnhof",
     audioSrc: "/audio/hoeren/b1-teil1-1.mp3",
@@ -44,6 +46,7 @@ export const TEXTS: HoerenText[] = [
   },
   {
     level: "B1",
+    part: 1,
     id: "t2",
     title: "Text 2 — Gespräch in der Sprachschule",
     audioSrc: "/audio/hoeren/b1-teil1-2.mp3",
@@ -68,6 +71,7 @@ export const TEXTS: HoerenText[] = [
   },
   {
     level: "B1",
+    part: 1,
     id: "t3",
     title: "Text 3 — Ansage im Geschäft",
     audioSrc: "/audio/hoeren/b1-teil1-3.mp3",
@@ -92,6 +96,7 @@ export const TEXTS: HoerenText[] = [
   },
   {
     level: "B1",
+    part: 1,
     id: "t4",
     title: "Text 4 — Nachricht auf dem Anrufbeantworter",
     audioSrc: "/audio/hoeren/b1-teil1-4.mp3",
@@ -116,6 +121,7 @@ export const TEXTS: HoerenText[] = [
   },
   {
     level: "B1",
+    part: 1,
     id: "t5",
     title: "Text 5 — Verkehrsmeldung im Radio",
     audioSrc: "/audio/hoeren/b1-teil1-5.mp3",
@@ -149,6 +155,7 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-1",
     level: "B2",
+    part: 0,
     title: "Text 1 — Ansage im Fitnessstudio",
     audioSrc: "/audio/hoeren/b2-1.mp3",
     transcript_de:
@@ -173,6 +180,7 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-2",
     level: "B2",
+    part: 0,
     title: "Text 2 — Radiobeitrag über das Fahrradfahren",
     audioSrc: "/audio/hoeren/b2-2.mp3",
     transcript_de:
@@ -201,6 +209,7 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-3",
     level: "B2",
+    part: 0,
     title: "Text 3 — Gespräch im Büro",
     audioSrc: "/audio/hoeren/b2-3.mp3",
     transcript_de:
@@ -224,5 +233,6 @@ export const TEXTS_B2: HoerenText[] = [
   },
 ];
 
-// The page and the drill both read this: B1 first, then B2.
+
+// The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
 export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_B2];
