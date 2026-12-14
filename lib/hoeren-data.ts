@@ -155,8 +155,8 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-1",
     level: "B2",
-    part: 0,
-    title: "Text 1 — Ansage im Fitnessstudio",
+    part: 1,
+    title: "Teil 1 · Ansage im Fitnessstudio",
     audioSrc: "/audio/hoeren/b2-1.mp3",
     transcript_de:
       "Liebe Mitglieder, ab dem ersten Oktober ändern sich unsere Öffnungszeiten: Wir öffnen montags bis freitags bereits um sechs Uhr und schließen erst um dreiundzwanzig Uhr. Am Wochenende bleibt es bei neun bis zwanzig Uhr. Außerdem ist der Kursraum am Samstag wegen Renovierung geschlossen; die Yoga-Kurse finden stattdessen im Raum zwei im ersten Stock statt.",
@@ -180,8 +180,8 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-2",
     level: "B2",
-    part: 0,
-    title: "Text 2 — Radiobeitrag über das Fahrradfahren",
+    part: 2,
+    title: "Teil 2 · Radiobeitrag über das Fahrradfahren",
     audioSrc: "/audio/hoeren/b2-2.mp3",
     transcript_de:
       "Immer mehr Menschen in deutschen Städten fahren Fahrrad, nicht nur in der Freizeit, sondern auch zur Arbeit. Eine neue Studie zeigt: Wer mit dem Rad pendelt, ist im Durchschnitt zufriedener mit seinem Arbeitsweg als Autofahrer. Kritiker weisen jedoch darauf hin, dass viele Städte noch keine sicheren Radwege haben. Die Stadt Freiburg hat deshalb beschlossen, bis 2030 jede Hauptstraße mit einem geschützten Radstreifen auszustatten.",
@@ -209,8 +209,8 @@ export const TEXTS_B2: HoerenText[] = [
   {
     id: "b2-3",
     level: "B2",
-    part: 0,
-    title: "Text 3 — Gespräch im Büro",
+    part: 1,
+    title: "Teil 1 · Gespräch im Büro",
     audioSrc: "/audio/hoeren/b2-3.mp3",
     transcript_de:
       "Frau Sommer: Herr Yilmaz, haben Sie die Unterlagen für das Meeting morgen vorbereitet? Herr Yilmaz: Die Präsentation ist fertig, aber die Zahlen von der Buchhaltung fehlen noch. Frau Sommer: Dann rufen Sie dort bitte heute noch an. Und verschieben Sie das Gespräch mit dem Kunden auf Donnerstag, wir schaffen das morgen nicht.",
@@ -404,8 +404,8 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
   {
     id: "b2-4",
     level: "B2",
-    part: 0,
-    title: "Text 4 — Vortrag: Ehrenamt und Zeit",
+    part: 4,
+    title: "Teil 4 · Vortrag: Ehrenamt und Zeit",
     audioSrc: "/audio/hoeren/b2-4.mp3",
     transcript_de:
       "Viele Menschen sagen, sie hätten keine Zeit für ein Ehrenamt. Dabei zeigen Umfragen ein anderes Bild: Wer sich regelmäßig engagiert, berichtet oft, dass er seine Zeit besser einteilt als vorher. Entscheidend ist nämlich nicht die Menge der freien Stunden, sondern die Regelmäßigkeit. Wer einmal pro Woche zwei Stunden in einem Verein hilft, empfindet das selten als Belastung. Schwierig wird es erst, wenn das Engagement unverbindlich bleibt: Ohne festen Termin verschiebt man es immer wieder. Mein Rat ist deshalb, sich für ein halbes Jahr zu verpflichten und danach ehrlich zu prüfen, ob es noch passt.",
@@ -433,8 +433,8 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
   {
     id: "b2-5",
     level: "B2",
-    part: 0,
-    title: "Text 5 — Interview: Verpackungen im Supermarkt",
+    part: 2,
+    title: "Teil 2 · Interview: Verpackungen im Supermarkt",
     audioSrc: "/audio/hoeren/b2-5.mp3",
     transcript_de:
       "Frau Sommer, Sie beraten Supermärkte zum Thema Verpackungen. Was hat sich in den letzten Jahren verändert? Viel, aber langsamer als erhofft. Viele Ketten testen offene Regale, in denen Kundinnen und Kunden ihre eigenen Behälter füllen können. Das funktioniert gut bei Nüssen und Müsli, schwierig ist es bei Fleisch und Milchprodukten, weil dort strenge Hygieneregeln gelten. Und was erwarten die Kunden? Sie wollen weniger Plastik, aber sie wollen nicht mehr bezahlen und nicht länger anstehen. Genau da liegt das Problem: Wer Verpackungen spart, muss am Anfang mehr Personal einsetzen. Deshalb rechnet sich das Modell erst, wenn es genug Kunden nutzen.",
@@ -463,3 +463,13 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
 
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
 export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2, ...TEXTS_B2_EXTRA];
+
+// The B2 practice texts are grouped by the official part number, but the array
+// keeps them in the order they were written, so sort for display.
+export function textsForLevel(level: "B1" | "B2"): HoerenText[] {
+  const list = ALL_TEXTS.filter((text) => text.level === level);
+  return list
+    .map((text, index) => ({ text, index }))
+    .sort((a, b) => a.text.part - b.text.part || a.index - b.index)
+    .map((entry) => entry.text);
+}

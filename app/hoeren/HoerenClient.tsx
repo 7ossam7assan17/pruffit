@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
-import { ALL_TEXTS, type HoerenItem, type HoerenText } from "@/lib/hoeren-data";
+import { ALL_TEXTS, type HoerenItem, type HoerenText, textsForLevel } from "@/lib/hoeren-data";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 
@@ -19,7 +19,7 @@ export default function HoerenClient() {
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
 
   const answered = Object.keys(answers).length;
-  const texts = ALL_TEXTS.filter((text) => text.level === level);
+  const texts = textsForLevel(level);
   const items = texts.flatMap((text) => text.items);
   const correctCount = items.filter((item) => answers[item.id] === item.correctIndex).length;
   const total = items.length;
@@ -95,7 +95,7 @@ export default function HoerenClient() {
                   </button>
                 ))}
                 <span className="text-[10px] text-slate-400">
-                  {level === "B1" ? "Goethe B1 – Hören Teil 1" : "تدريب استماع B2"}
+                  {level === "B1" ? "Goethe B1 – Hören Teil 1" : "تدريب استماع B2 — أجزاء 1 و2 و4"}
                 </span>
               </div>
               <h1 className="text-xl font-bold">
@@ -106,7 +106,7 @@ export default function HoerenClient() {
               </p>
               {level === "B2" && (
                 <p className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
-                  دي نصوص تدريب بنمط امتحان B2، مش نسخة من جزء رسمي بعينه — امتحان B2 الرسمي له ترتيب أجزاء خاص بيه.
+                  النصوص دي من تأليفنا على نمط أجزاء B2 الأربعة، مش تسجيلات جوته الرسمية. الجزء 3 (حوار بين أكتر من شخص) لسه مش موجود.
                 </p>
               )}
             </div>

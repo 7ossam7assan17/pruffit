@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { READING_TESTS } from "@/lib/lesen-data";
-import { TEXTS, TEXTS_B2 } from "@/lib/hoeren-data";
+import { textsForLevel } from "@/lib/hoeren-data";
 import { saveResult } from "@/lib/results";
 import TapWords from "@/app/components/TapWords";
 
@@ -81,7 +81,7 @@ export default function ModellsatzClient() {
   );
   // B1 uses the five Teil 1 texts; B2 uses its three practice texts, so the
   // drill covers all four sections at both levels.
-  const hoerenTexts = level === "B1" ? TEXTS : TEXTS_B2;
+  const hoerenTexts = textsForLevel(level);
 
   const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
   const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
