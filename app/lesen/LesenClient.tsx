@@ -4,9 +4,23 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
-import { READING_TESTS, type Question } from "@/lib/lesen-data";
+import { READING_TESTS, type Question, type ReadingPart } from "@/lib/lesen-data";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
+
+
+// Two tests can share a part (B1 Teil 1 has two texts), so the tab says which
+// one it is instead of repeating the same name twice.
+function labelFor(test: ReadingPart, all: ReadingPart[]): string {
+  const samePart = all.filter((item) => item.level === test.level && item.part === test.part);
+  const index = samePart.findIndex((item) => item.id === test.id);
+  const suffix = samePart.length > 1 ? ` — نص ${index + 1} من ${samePart.length}` : "";
+  const topic = test.title
+    .replace(/^(Goethe\s+)?B[12]\s*[–-]\s*Lesen\s+Teil\s*\d+\s*/i, "")
+    .replace(/^\(([^)]*)\)$/, "$1")
+    .trim();
+  return `${test.level} · Teil ${test.part}${suffix}${topic ? ` — ${topic}` : ""}`;
+}
 
 export default function LesenClient() {
   const [selectedTestId, setSelectedTestId] = useState(READING_TESTS[0].id);
@@ -108,7 +122,7 @@ export default function LesenClient() {
                   : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
               }`}
             >
-              {t.title}
+              {labelFor(t, READING_TESTS)}
             </button>
           ))}
         </div>
