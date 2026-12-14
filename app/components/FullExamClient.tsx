@@ -3,9 +3,18 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 
-import { READING_TESTS, type ReadingPart } from "@/lib/lesen-data";
-import { textsForLevel, type HoerenText } from "@/lib/hoeren-data";
-import { SCHREIBEN_TASKS, type SchreibenTask } from "@/lib/schreiben-data";
+import type { ReadingPart } from "@/lib/lesen-data";
+import type { HoerenText } from "@/lib/hoeren-data";
+import type { SchreibenTask } from "@/lib/schreiben-data";
+import {
+  MODEL_LABEL_AR,
+  listeningTexts,
+  listeningTotal,
+  readingPart,
+  readingPartsCount,
+  writingTask,
+  type ModelId,
+} from "@/lib/exam-papers";
 import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/full-exam";
 import { saveResult } from "@/lib/results";
 import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
@@ -41,21 +50,19 @@ function fmt(seconds: number): string {
 
 export default function FullExamClient() {
   const [level, setLevel] = useState<ExamLevel>("B1");
+  const [model, setModel] = useState<ModelId>("1");
   const [stage, setStage] = useState<Stage>("intro");
   const [remaining, setRemaining] = useState(0);
   const [running, setRunning] = useState(false);
 
-  const lesen = useMemo<ReadingPart>(
-    () => READING_TESTS.find((test) => test.level === level) ?? READING_TESTS[0],
-    [level],
-  );
+  const lesen = useMemo<ReadingPart>(() => readingPart(level, model), [level, model]);
   const hoerenTexts = useMemo<HoerenText[]>(
-    () => textsForLevel(level).slice(0, HOEREN_TEXTS_IN_EXAM),
-    [level],
+    () => listeningTexts(level, model, HOEREN_TEXTS_IN_EXAM),
+    [level, model],
   );
   const schreibenTask = useMemo<SchreibenTask | undefined>(
-    () => SCHREIBEN_TASKS.find((task) => task.level === level),
-    [level],
+    () => writingTask(level, model),
+    [level, model],
   );
   const plan = EXAM_PLANS[level];
 
@@ -143,7 +150,7 @@ export default function FullExamClient() {
         key: "hoeren",
         points,
         detail: `${correct} من ${items.length} صح`,
-        note: `سمعت ${hoerenTexts.length} نصوص من ${textsForLevel(level).length}؛ الورقة الرسمية ٣٠ سؤال`,
+        note: `سمعت ${hoerenTexts.length} نصوص من ${listeningTotal(level, model)}؛ الورقة الرسمية ٣٠ سؤال`,
       },
     ]);
   }
@@ -296,7 +303,22 @@ export default function FullExamClient() {
 
       {stage === "intro" && (
         <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5">
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
+            {(["1", "2"] as const).map((option) => (
+              <button
+                key={option}
+                onClick={() => setModel(option)}
+                className={`rounded-xl border px-4 py-2 text-sm font-semibold ${
+                  model === option
+                    ? "border-blue-600 bg-blue-600 text-white"
+                    : "border-slate-200 text-slate-700"
+                }`}
+              >
+                {MODEL_LABEL_AR[option]}
+              </button>
+            ))}
+          </div>
+          <div className="mt-2 flex gap-2">
             {(["B1", "B2"] as const).map((option) => (
               <button
                 key={option}
@@ -540,6 +562,10 @@ export default function FullExamClient() {
       {stage === "report" && (
         <section className="mt-6 space-y-4">
           <h2 className="text-lg font-semibold text-slate-900">تقرير الامتحان</h2>
+          <p className="text-sm text-slate-600">
+            {MODEL_LABEL_AR[model]} — مستوى {level}
+            {` · ${readingPartsCount(level, model)} أجزاء قراءة في النموذج ده`}
+          </p>
           <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
             <table className="w-full text-sm">
               <thead className="bg-slate-50 text-slate-600">
