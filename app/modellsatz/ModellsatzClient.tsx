@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
 import { READING_TESTS } from "@/lib/lesen-data";
-import { TEXTS } from "@/lib/hoeren-data";
+import { TEXTS, TEXTS_B2 } from "@/lib/hoeren-data";
 import { saveResult } from "@/lib/results";
 import TapWords from "@/app/components/TapWords";
 
@@ -79,7 +79,9 @@ export default function ModellsatzClient() {
     () => READING_TESTS.find((test) => test.level === level) ?? READING_TESTS[0],
     [level],
   );
-  const hoerenTexts = level === "B1" ? TEXTS : [];
+  // B1 uses the five Teil 1 texts; B2 uses its three practice texts, so the
+  // drill covers all four sections at both levels.
+  const hoerenTexts = level === "B1" ? TEXTS : TEXTS_B2;
 
   const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
   const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
@@ -423,7 +425,7 @@ export default function ModellsatzClient() {
                 >
                   <span className="block text-lg">{option}</span>
                   <span className="block text-xs font-normal text-slate-500 mt-1">
-                    {option === "B1" ? "الأقسام الأربعة كاملة" : "قراءة + كتابة + محادثة (الاستماع B2 لسه مش متاح)"}
+                    {option === "B1" ? "الأقسام الأربعة كاملة" : "الأقسام الأربعة كاملة (Hören: ٣ نصوص تدريب)"}
                   </span>
                 </button>
               ))}
@@ -435,7 +437,7 @@ export default function ModellsatzClient() {
                 {level === "B1" ? (
                   <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
                 ) : (
-                  <li>• Hören: <span className="font-bold">مش موجود في التدريب ده</span> — الرسمي <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span>، فمجموع B2 هنا ناقص.</li>
+                  <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب (٣ نصوص) ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
                 )}
                 <li>• Schreiben: <span dir="ltr" className="font-bold">{SCHREIBEN_TASKS[level].minutes} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].schreiben} د</span> رسمي</li>
                 <li>• Sprechen: <span dir="ltr" className="font-bold">2 د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].sprechen} د</span> رسمي</li>
@@ -479,7 +481,7 @@ export default function ModellsatzClient() {
             <p className="text-xs text-amber-900/80 leading-relaxed">
               الأوقات هنا مضغوطة، والمحتوى أقصر من الامتحان الرسمي، فالمجموع ده بيقيس تدريبك مش مستواك النهائي ومش
               تنبؤ بنتيجتك في الامتحان.
-              {level === "B2" && " وكمان B2 هنا ناقصه قسم Hören، فالمجموع مش كامل أصلاً."}
+              
             </p>
           </div>
 
