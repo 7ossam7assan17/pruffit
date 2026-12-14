@@ -1,5 +1,7 @@
 "use client";
 
+import MobileMenu from "@/app/components/MobileMenu";
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 
@@ -142,6 +144,7 @@ export default function SatzbauClient() {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16" style={{ touchAction: "pan-y" }}>
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-4">
+          <div className="mr-auto min-[361px]:hidden"><MobileMenu /></div>
           <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
           <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
             <Link href="/grammatik" className="hover:text-blue-600">خريطة الجرامر</Link>
