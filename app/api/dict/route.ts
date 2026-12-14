@@ -217,7 +217,43 @@ async function machineTranslate(word: string): Promise<{ meanings: string[]; exa
   return null;
 }
 
+
+// Best-effort in-memory limit, same caveat as the other routes: one warm
+// serverless instance counts its own hits. Wiktionary is a free service, so
+// this is politeness as much as protection.
+const dictHits = new Map<string, number[]>();
+const DICT_WINDOW_MS = 10 * 60 * 1000;
+const DICT_MAX_PER_WINDOW = 40;
+
+function dictLimited(request: Request): boolean {
+  const ip =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    request.headers.get("x-real-ip") ||
+    "unknown";
+  const now = Date.now();
+  const hits = (dictHits.get(ip) ?? []).filter((time) => now - time < DICT_WINDOW_MS);
+  if (hits.length >= DICT_MAX_PER_WINDOW) {
+    dictHits.set(ip, hits);
+    return true;
+  }
+  hits.push(now);
+  dictHits.set(ip, hits);
+  if (dictHits.size > 500) {
+    for (const [key, value] of dictHits) {
+      if (!value.some((time) => now - time < DICT_WINDOW_MS)) dictHits.delete(key);
+    }
+  }
+  return false;
+}
+
 export async function GET(request: Request) {
+  if (dictLimited(request)) {
+    return NextResponse.json(
+      { error: "طلبات كتير على القاموس. استنى دقيقة وجرب تاني." },
+      { status: 429 },
+    );
+  }
+
   const url = new URL(request.url);
   const query = normalize(url.searchParams.get("q") ?? "");
   if (!query) return NextResponse.json({ error: "اكتب كلمة الأول." }, { status: 400 });
