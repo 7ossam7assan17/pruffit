@@ -51,7 +51,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "krankenhaus", wort: "Krankenhaus", artikel: "das", plural: "Krankenhäuser", arabisch: "مستشفى", niveau: "A2", thema: "gesundheit", icon: "krankenhaus", beispiel: "Er liegt seit gestern im Krankenhaus.", beispielAr: "هو في المستشفى من امبارح." },
   { id: "tablette", wort: "Tablette", artikel: "die", plural: "Tabletten", arabisch: "حبة دواء", niveau: "A2", thema: "gesundheit", icon: "tablette", beispiel: "Nehmen Sie die Tablette nach dem Essen.", beispielAr: "خد الحبة بعد الأكل." },
   { id: "krankenkasse", wort: "Krankenkasse", artikel: "die", plural: "Krankenkassen", arabisch: "شركة التأمين الصحي", niveau: "B1", thema: "gesundheit", icon: "karte", beispiel: "Die Krankenkasse zahlt die Behandlung.", beispielAr: "شركة التأمين بتدفع العلاج." },
-  { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "Schmerzen", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
+  { id: "schmerzen", wort: "Schmerzen", artikel: "die", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
   { id: "rezept", wort: "Rezept", artikel: "das", plural: "Rezepte", arabisch: "روشتة", niveau: "A2", thema: "gesundheit", icon: "rezept", beispiel: "Der Arzt schreibt mir ein Rezept.", beispielAr: "الدكتور بيكتبلي روشتة." },
   { id: "apotheke", wort: "Apotheke", artikel: "die", plural: "Apotheken", arabisch: "صيدلية", niveau: "A2", thema: "gesundheit", icon: "apotheke", beispiel: "Die Apotheke ist bis zwanzig Uhr offen.", beispielAr: "الصيدلية فاتحة لحد تمانية بالليل." },
 
@@ -77,9 +77,9 @@ export const WORTBILDER: Wortbild[] = [
 
   // Einkaufen
   { id: "rechnung", wort: "Rechnung", artikel: "die", plural: "Rechnungen", arabisch: "فاتورة", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Kann ich die Rechnung bitte mitnehmen?", beispielAr: "ممكن آخد الفاتورة لو سمحت؟" },
-  { id: "kasse", wort: "Kasse", artikel: "die", plural: "Kassen", arabisch: "كاشير", niveau: "A2", thema: "einkaufen", icon: "kasse", beispiel: "Bitte zahlen Sie an der Kasse.", beispielAr: "لو سمحت ادفع عند الكاشير." },
+  { id: "kasse", wort: "Kasse", artikel: "die", plural: "Kassen", arabisch: "الكاشير (الصندوق)", niveau: "A2", thema: "einkaufen", icon: "kasse", beispiel: "Bitte zahlen Sie an der Kasse.", beispielAr: "لو سمحت ادفع عند الكاشير." },
   { id: "rabatt", wort: "Rabatt", artikel: "der", plural: "Rabatte", arabisch: "خصم", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Auf diese Jacke gibt es 20 Prozent Rabatt.", beispielAr: "على الجاكيت دي خصم ٢٠ في المية." },
-  { id: "umtausch", wort: "Umtausch", artikel: "der", plural: "Umtausche", arabisch: "استبدال", niveau: "B1", thema: "einkaufen", icon: "umtausch", beispiel: "Der Umtausch ist nur mit Kassenbon möglich.", beispielAr: "الاستبدال بفاتورة بس." },
+  { id: "umtausch", wort: "Umtausch", artikel: "der", arabisch: "استبدال", niveau: "B1", thema: "einkaufen", icon: "umtausch", beispiel: "Der Umtausch ist nur mit Kassenbon möglich.", beispielAr: "الاستبدال بفاتورة بس." },
   { id: "kassenbon", wort: "Kassenbon", artikel: "der", plural: "Kassenbons", arabisch: "إيصال", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Den Kassenbon brauchen Sie beim Umtausch.", beispielAr: "الإيصال هتحتاجه وقت الاستبدال." },
   { id: "angebot", wort: "Angebot", artikel: "das", plural: "Angebote", arabisch: "عرض", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Diese Woche ist Milch im Angebot.", beispielAr: "الأسبوع ده اللبن عليه عرض." },
   { id: "lieferung", wort: "Lieferung", artikel: "die", plural: "Lieferungen", arabisch: "توصيل", niveau: "B1", thema: "einkaufen", icon: "paket", beispiel: "Die Lieferung kommt am Dienstag.", beispielAr: "التوصيل بييجي يوم الثلاثاء." },
