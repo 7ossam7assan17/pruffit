@@ -1,0 +1,429 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { supabase } from "@/lib/supabase";
+
+// Authoring panel. The gate is the database, not this component: the row in
+// public.authors is what lets a signed-in account read drafts and write at all.
+// This screen only decides what to show.
+
+type Level = "A1" | "A2" | "B1" | "B2";
+type SectionKey = "lesen" | "hoeren" | "schreiben" | "sprechen";
+
+interface ExerciseRow {
+  id: string;
+  level: Level;
+  section: SectionKey;
+  part: number;
+  title: string;
+  payload: Record<string, unknown>;
+  published: boolean;
+  position: number;
+  updated_at: string;
+}
+
+const LEVELS: Level[] = ["A1", "A2", "B1", "B2"];
+const SECTIONS: { key: SectionKey; label: string }[] = [
+  { key: "lesen", label: "Lesen" },
+  { key: "hoeren", label: "Hören" },
+  { key: "schreiben", label: "Schreiben" },
+  { key: "sprechen", label: "Sprechen" },
+];
+
+const TEMPLATES: Record<SectionKey, Record<string, unknown>> = {
+  hoeren: {
+    audioSrc: "/audio/hoeren/neu-1.mp3",
+    transcript_de: "Text des Hörbeitrags …",
+    items: [
+      {
+        question: "…?",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "شرح الإجابة بالعربي.",
+      },
+    ],
+  },
+  lesen: {
+    passage_de: "Text …",
+    items: [
+      {
+        question: "…?",
+        options: ["a) …", "b) …", "c) …"],
+        correctIndex: 0,
+        explanation_ar: "شرح الإجابة بالعربي.",
+      },
+    ],
+  },
+  schreiben: {
+    task_de: "Aufgabe …",
+    points: ["…", "…"],
+    minWords: 80,
+    model_de: "Musterlösung …",
+  },
+  sprechen: {
+    task_de: "Aufgabe …",
+    points: ["…", "…"],
+    model_de: "Musterantwort …",
+  },
+};
+
+function emptyDraft(): ExerciseRow {
+  return {
+    id: "",
+    level: "B1",
+    section: "hoeren",
+    part: 1,
+    title: "",
+    payload: TEMPLATES.hoeren,
+    published: false,
+    position: 0,
+    updated_at: "",
+  };
+}
+
+export default function PanelClient() {
+  const [ready, setReady] = useState(false);
+  const [email, setEmail] = useState<string | null>(null);
+  const [allowed, setAllowed] = useState(false);
+  const [rows, setRows] = useState<ExerciseRow[]>([]);
+  const [draft, setDraft] = useState<ExerciseRow>(emptyDraft);
+  const [payloadText, setPayloadText] = useState(JSON.stringify(TEMPLATES.hoeren, null, 2));
+  const [status, setStatus] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    const sb = supabase();
+    if (!sb) {
+      setStatus("سوبابيز مش متظبط.");
+      setReady(true);
+      return;
+    }
+    let active = true;
+    sb.auth.getSession().then(async ({ data }) => {
+      if (!active) return;
+      const mail = data.session?.user.email ?? null;
+      setEmail(mail);
+      if (!mail) {
+        setReady(true);
+        return;
+      }
+      const { data: authorRows } = await sb.from("authors").select("email").limit(1);
+      if (!active) return;
+      setAllowed(Boolean(authorRows && authorRows.length > 0));
+      setReady(true);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!allowed) return;
+    const sb = supabase();
+    if (!sb) return;
+    let active = true;
+    sb.from("exercises")
+      .select("id,level,section,part,title,payload,published,position,updated_at")
+      .order("level")
+      .order("section")
+      .order("part")
+      .order("position")
+      .then(({ data, error }) => {
+        if (!active) return;
+        if (error) {
+          setStatus(`مشكلة في التحميل: ${error.message}`);
+          return;
+        }
+        setRows((data ?? []) as ExerciseRow[]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [allowed]);
+
+  const grouped = useMemo(() => {
+    const map = new Map<string, ExerciseRow[]>();
+    for (const row of rows) {
+      const key = `${row.level} · ${row.section}`;
+      const list = map.get(key) ?? [];
+      list.push(row);
+      map.set(key, list);
+    }
+    return [...map.entries()];
+  }, [rows]);
+
+  function pick(row: ExerciseRow) {
+    setDraft(row);
+    setPayloadText(JSON.stringify(row.payload ?? {}, null, 2));
+    setStatus("");
+  }
+
+  function startNew() {
+    const fresh = emptyDraft();
+    setDraft(fresh);
+    setPayloadText(JSON.stringify(TEMPLATES[fresh.section], null, 2));
+    setStatus("");
+  }
+
+  function setSection(section: SectionKey) {
+    setDraft((d) => ({ ...d, section }));
+    if (!draft.id) setPayloadText(JSON.stringify(TEMPLATES[section], null, 2));
+  }
+
+  async function save() {
+    const sb = supabase();
+    if (!sb) return;
+    let payload: Record<string, unknown>;
+    try {
+      payload = JSON.parse(payloadText) as Record<string, unknown>;
+    } catch {
+      setStatus("المحتوى مش JSON صحيح. صلّح الأقواس الأول.");
+      return;
+    }
+    if (!draft.title.trim()) {
+      setStatus("اكتب عنوان للتمرين.");
+      return;
+    }
+    setBusy(true);
+    setStatus("");
+    const body = {
+      level: draft.level,
+      section: draft.section,
+      part: Number(draft.part) || 0,
+      title: draft.title.trim(),
+      payload,
+      published: draft.published,
+      position: Number(draft.position) || 0,
+      created_by: email,
+    };
+    if (draft.id) {
+      const { error } = await sb.from("exercises").update(body).eq("id", draft.id);
+      setBusy(false);
+      if (error) {
+        setStatus(`مش قادر أحفظ: ${error.message}`);
+        return;
+      }
+      setRows((list) => list.map((row) => (row.id === draft.id ? { ...row, ...body } as ExerciseRow : row)));
+      setStatus("اتحفظ.");
+      return;
+    }
+    const { data, error } = await sb.from("exercises").insert(body).select().single();
+    setBusy(false);
+    if (error) {
+      setStatus(`مش قادر أضيف: ${error.message}`);
+      return;
+    }
+    setRows((list) => [...list, data as ExerciseRow]);
+    setDraft(data as ExerciseRow);
+    setStatus("اتضاف.");
+  }
+
+  async function remove() {
+    const sb = supabase();
+    if (!sb || !draft.id) return;
+    if (!window.confirm("هتمسح التمرين ده نهائي. متأكد؟")) return;
+    setBusy(true);
+    const { error } = await sb.from("exercises").delete().eq("id", draft.id);
+    setBusy(false);
+    if (error) {
+      setStatus(`مش قادر أمسح: ${error.message}`);
+      return;
+    }
+    setRows((list) => list.filter((row) => row.id !== draft.id));
+    startNew();
+    setStatus("اتمسح.");
+  }
+
+  if (!ready) {
+    return (
+      <main dir="rtl" className="mx-auto max-w-3xl px-4 py-16 text-slate-500">
+        بنحمّل…
+      </main>
+    );
+  }
+
+  if (!email) {
+    return (
+      <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
+        <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
+        <p className="mt-3 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
+        <Link
+          href="/login"
+          className="mt-6 inline-flex rounded-xl bg-slate-900 px-5 py-3 text-white hover:bg-slate-800"
+        >
+          تسجيل الدخول
+        </Link>
+      </main>
+    );
+  }
+
+  if (!allowed) {
+    return (
+      <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
+        <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
+        <p className="mt-3 text-slate-600">
+          الحساب <span dir="ltr">{email}</span> مسجّل، بس مش من ضمن حسابات التأليف.
+        </p>
+      </main>
+    );
+  }
+
+  return (
+    <main dir="rtl" className="mx-auto max-w-6xl px-4 py-10">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
+          <p className="mt-1 text-sm text-slate-500">
+            التمارين بتتحفظ في قاعدة البيانات. المنشور بس اللي بيظهر للناس.
+          </p>
+        </div>
+        <button
+          onClick={startNew}
+          className="rounded-xl bg-slate-900 px-4 py-2 text-white hover:bg-slate-800"
+        >
+          تمرين جديد
+        </button>
+      </div>
+
+      <div className="mt-8 grid gap-6 lg:grid-cols-[280px_1fr]">
+        <aside className="space-y-4">
+          {grouped.length === 0 && (
+            <p className="rounded-2xl border border-dashed border-slate-300 p-4 text-sm text-slate-500">
+              مفيش تمارين في القاعدة لسه.
+            </p>
+          )}
+          {grouped.map(([key, list]) => (
+            <div key={key} className="rounded-2xl border border-slate-200 bg-white p-3">
+              <div dir="ltr" className="px-1 pb-2 text-xs font-semibold text-slate-500">
+                {key}
+              </div>
+              <ul className="space-y-1">
+                {list.map((row) => (
+                  <li key={row.id}>
+                    <button
+                      onClick={() => pick(row)}
+                      className={`w-full rounded-lg px-2 py-2 text-right text-sm hover:bg-slate-50 ${
+                        draft.id === row.id ? "bg-slate-100 font-semibold" : ""
+                      }`}
+                    >
+                      <span dir="ltr" className="block truncate">
+                        {row.part > 0 ? `T${row.part} · ` : ""}
+                        {row.title}
+                      </span>
+                      <span className={`text-xs ${row.published ? "text-emerald-600" : "text-amber-600"}`}>
+                        {row.published ? "منشور" : "مسودة"}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </aside>
+
+        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="grid gap-4 sm:grid-cols-2">
+            <label className="block text-sm">
+              <span className="text-slate-600">المستوى</span>
+              <select
+                value={draft.level}
+                onChange={(e) => setDraft((d) => ({ ...d, level: e.target.value as Level }))}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+              >
+                {LEVELS.map((level) => (
+                  <option key={level} value={level}>
+                    {level}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">القسم</span>
+              <select
+                value={draft.section}
+                onChange={(e) => setSection(e.target.value as SectionKey)}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+              >
+                {SECTIONS.map((section) => (
+                  <option key={section.key} value={section.key}>
+                    {section.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">الجزء</span>
+              <input
+                type="number"
+                min={0}
+                value={draft.part}
+                onChange={(e) => setDraft((d) => ({ ...d, part: Number(e.target.value) }))}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+              />
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">الترتيب</span>
+              <input
+                type="number"
+                min={0}
+                value={draft.position}
+                onChange={(e) => setDraft((d) => ({ ...d, position: Number(e.target.value) }))}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+              />
+            </label>
+            <label className="block text-sm sm:col-span-2">
+              <span className="text-slate-600">العنوان</span>
+              <input
+                value={draft.title}
+                onChange={(e) => setDraft((d) => ({ ...d, title: e.target.value }))}
+                dir="ltr"
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+              />
+            </label>
+          </div>
+
+          <label className="mt-4 block text-sm">
+            <span className="text-slate-600">المحتوى (JSON)</span>
+            <textarea
+              value={payloadText}
+              onChange={(e) => setPayloadText(e.target.value)}
+              dir="ltr"
+              rows={16}
+              spellCheck={false}
+              className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-xs leading-5"
+            />
+          </label>
+
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <label className="flex items-center gap-2 text-sm text-slate-700">
+              <input
+                type="checkbox"
+                checked={draft.published}
+                onChange={(e) => setDraft((d) => ({ ...d, published: e.target.checked }))}
+              />
+              منشور (يظهر للناس)
+            </label>
+            <button
+              onClick={save}
+              disabled={busy}
+              className="rounded-xl bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700 disabled:opacity-50"
+            >
+              {draft.id ? "حفظ التعديل" : "إضافة"}
+            </button>
+            {draft.id && (
+              <button
+                onClick={remove}
+                disabled={busy}
+                className="rounded-xl border border-rose-200 px-4 py-2 text-rose-700 hover:bg-rose-50 disabled:opacity-50"
+              >
+                مسح
+              </button>
+            )}
+            {status && <span className="text-sm text-slate-600">{status}</span>}
+          </div>
+        </section>
+      </div>
+    </main>
+  );
+}
