@@ -185,6 +185,7 @@ export default function FullExamClient() {
     setSprechenIdx(0);
     setSprechenScores({});
     setResults([]);
+    savedSectionsRef.current.clear();
     setStage("lesen");
   }
 
@@ -291,16 +292,6 @@ export default function FullExamClient() {
           note: notes.length ? notes.join(" · ") : undefined,
         },
       ]);
-      if (average !== null) {
-        saveResult({
-          kind: "full-exam-schreiben",
-          section: "schreiben",
-          level,
-          score: average,
-          maxScore: 100,
-          detail: { tasks: schreibenTasks.map((task) => task.id) },
-        });
-      }
     } finally {
       setBusy("");
       setStage("sprechen");
@@ -309,6 +300,7 @@ export default function FullExamClient() {
 
   const [examinerSpeaking, setExaminerSpeaking] = useState(false);
   const [hasPending, setHasPending] = useState(false);
+  const savedSectionsRef = useRef<Set<string>>(new Set());
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -487,6 +479,26 @@ export default function FullExamClient() {
     ]);
     setStage("report");
   }
+
+  // One exam attempt should show up in the progress page as four section
+  // results, not only the writing one, so a student can look back at it.
+  useEffect(() => {
+    if (stage !== "report") return;
+    for (const item of results) {
+      if (typeof item.points !== "number") continue;
+      if (savedSectionsRef.current.has(item.key)) continue;
+      savedSectionsRef.current.add(item.key);
+      saveResult({
+        kind: "full-exam",
+        section: item.key,
+        level,
+        score: item.points,
+        maxScore: 100,
+        detail: { model, module: item.key, detail: item.detail },
+      });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stage]);
 
   const attempted = results.filter((result) => typeof result.points === "number");
   const average = attempted.length
