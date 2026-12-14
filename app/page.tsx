@@ -38,7 +38,7 @@ export default function HomePage() {
             <Link href="/tagesaufgabe" className="hover:text-blue-600">تحدي اليوم</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
-          <div className="flex items-center gap-4 min-w-0 overflow-x-auto whitespace-nowrap">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
             <AuthStatus />
             <Link
               href="/grader"

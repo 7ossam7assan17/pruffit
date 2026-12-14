@@ -260,22 +260,24 @@ export default function Teil2Client() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
-          <div className="flex items-center gap-4 min-w-0 overflow-x-auto whitespace-nowrap">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <div className="flex items-center justify-between gap-3">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <Link href="/sprechen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
+            gemeinsam planen — Teil 1 الرسمي
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/sprechen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               Sprechen Teil 1
             </Link>
-            <Link href="/grader" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
-          <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
-            gemeinsam planen — Teil 1 الرسمي
-          </span>
         </div>
       </header>
 

@@ -203,26 +203,28 @@ export default function SprechenClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
-          <div className="flex items-center gap-4 min-w-0 overflow-x-auto whitespace-nowrap">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <div className="flex items-center justify-between gap-3">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <Link href="/grader" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <SectionChip section="sprechen" />
+          </div>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/sprechen/teil2" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/sprechen/teil2" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               gemeinsam planen
             </Link>
-            <Link href="/gespraech" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/gespraech" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               دروس المحادثة
             </Link>
-            <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/lesen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
-            <Link href="/fortschritt" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
-          <SectionChip section="sprechen" />
         </div>
       </header>
 

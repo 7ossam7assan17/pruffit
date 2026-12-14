@@ -82,7 +82,7 @@ export function SectionChip({ section, className = "" }: { section: SectionKey; 
   const meta = SECTIONS[section];
   return (
     <span
-      className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full border ${meta.chip} ${className}`}
+      className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-xs font-semibold px-3 py-1 rounded-full border ${meta.chip} ${className}`}
     >
       <SectionIcon section={section} className="w-3.5 h-3.5" />
       {meta.de} · {meta.ar}
