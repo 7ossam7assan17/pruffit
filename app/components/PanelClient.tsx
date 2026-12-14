@@ -92,6 +92,11 @@ export default function PanelClient() {
   const [draft, setDraft] = useState<ExerciseRow>(emptyDraft);
   const [payloadText, setPayloadText] = useState(JSON.stringify(TEMPLATES.hoeren, null, 2));
   const [status, setStatus] = useState("");
+  const planLabel = (id: string) => {
+    const plan = PLANS.find((item) => item.id === id);
+    return plan ? `${plan.nameAr} — ${plan.priceEGP} جنيه` : id;
+  };
+
   const [codePlan, setCodePlan] = useState<string>(PLANS[0].id);
   const [codeCount, setCodeCount] = useState(5);
   const [codeDays, setCodeDays] = useState(PLANS[0].days);
@@ -464,7 +469,7 @@ export default function PanelClient() {
                   {codeRows.slice(0, 30).map((row) => (
                     <tr key={row.code} className="border-t border-slate-100">
                       <td dir="ltr" className="p-2 font-mono">{row.code}</td>
-                      <td className="p-2">{row.plan}</td>
+                      <td className="p-2">{planLabel(row.plan)}</td>
                       <td className="p-2 text-slate-500">{new Date(row.createdAt).toLocaleDateString("ar-EG")}</td>
                       <td className="p-2">
                         {row.usedCount}/{row.maxUses}
