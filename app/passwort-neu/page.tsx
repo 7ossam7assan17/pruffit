@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ResetPasswordClient from "@/app/components/ResetPasswordClient";
 
 export const metadata: Metadata = {
-  title: "كلمة سر جديدة — PrüfFit",
+  title: "كلمة سر جديدة",
   robots: { index: false, follow: false },
 };
 

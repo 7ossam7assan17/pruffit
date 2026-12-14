@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PanelClient from "@/app/components/PanelClient";
 
 export const metadata: Metadata = {
-  title: "لوحة التأليف — PrüfFit",
+  title: "لوحة التأليف",
   robots: { index: false, follow: false },
 };
 

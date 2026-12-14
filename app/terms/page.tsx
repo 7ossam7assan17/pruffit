@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "شروط الاستخدام — PrüfFit",
+  title: "شروط الاستخدام",
   description: "شروط استخدام منصة PrüfFit للتدريب على امتحان جوته B1 وB2.",
 };
 

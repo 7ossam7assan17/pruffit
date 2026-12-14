@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "الخصوصية — PrüfFit",
+  title: "الخصوصية",
   description: "إيه البيانات اللي PrüfFit بيحفظها، وليه، ومين بيشوفها.",
 };
 
