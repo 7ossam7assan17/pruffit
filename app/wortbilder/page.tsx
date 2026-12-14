@@ -34,7 +34,12 @@ export default function WortbilderPage() {
               <div className="rounded-xl bg-slate-50 p-2">
                 <WortBild id={wort.id} className="mx-auto h-24 w-24" />
               </div>
-              <p dir="ltr" className="mt-2 text-right text-base font-bold text-slate-900">
+              <p
+                dir="ltr"
+                className={`mt-2 break-words text-right font-bold text-slate-900 ${
+                  wort.wort.length > 13 ? "text-sm leading-6" : "text-base"
+                }`}
+              >
                 {wort.artikel} {wort.wort}
               </p>
               <p className="text-sm text-slate-700">{wort.arabisch}</p>

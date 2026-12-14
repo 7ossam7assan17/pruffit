@@ -65,6 +65,36 @@ export const WORTBILDER: Wortbild[] = [
     beispielAr: "الدكتور بيقول أقعد في البيت يومين.",
   },
   {
+    id: "verspaetung",
+    wort: "Verspätung",
+    artikel: "die",
+    plural: "Verspätungen",
+    arabisch: "تأخير",
+    niveau: "A2",
+    beispiel: "Der Zug hat zwanzig Minuten Verspätung.",
+    beispielAr: "القطر متأخر عشرين دقيقة.",
+  },
+  {
+    id: "miete",
+    wort: "Miete",
+    artikel: "die",
+    plural: "Mieten",
+    arabisch: "إيجار",
+    niveau: "A2",
+    beispiel: "Die Miete für die Wohnung ist zu teuer.",
+    beispielAr: "إيجار الشقة غالي أوي.",
+  },
+  {
+    id: "vorstellungsgespraech",
+    wort: "Vorstellungsgespräch",
+    artikel: "das",
+    plural: "Vorstellungsgespräche",
+    arabisch: "مقابلة عمل",
+    niveau: "B1",
+    beispiel: "Morgen habe ich ein Vorstellungsgespräch bei einer Firma.",
+    beispielAr: "بكرة عندي مقابلة عمل في شركة.",
+  },
+  {
     id: "urlaub",
     wort: "Urlaub",
     artikel: "der",
@@ -151,6 +181,49 @@ export function WortBild({ id, className }: { id: string; className?: string }) 
         <path d="M20 66 H100" stroke="#b91c1c" strokeWidth="2.5" />
         <rect x="54" y="60" width="12" height="34" rx="3" fill="#dc2626" />
         <rect x="44" y="70" width="32" height="12" rx="3" fill="#dc2626" />
+      </svg>
+    );
+  }
+
+  if (id === "verspaetung") {
+    return (
+      <svg viewBox="0 0 120 120" className={className} role="img" aria-label="ساعة تأخير">
+        <circle cx="60" cy="62" r="40" fill="#fff7ed" stroke="#c2410c" strokeWidth="4" />
+        <circle cx="60" cy="62" r="32" fill="#ffedd5" />
+        <path d="M60 62 V42" stroke="#9a3412" strokeWidth="5" strokeLinecap="round" />
+        <path d="M60 62 L76 72" stroke="#c2410c" strokeWidth="5" strokeLinecap="round" />
+        <circle cx="60" cy="62" r="4" fill="#9a3412" />
+        <path d="M60 10 V20 M60 104 V114 M8 62 H18 M102 62 H112" stroke="#c2410c" strokeWidth="4" strokeLinecap="round" />
+        <path d="M92 30 L100 22 M92 94 L100 102" stroke="#fdba74" strokeWidth="4" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  if (id === "miete") {
+    return (
+      <svg viewBox="0 0 120 120" className={className} role="img" aria-label="إيجار">
+        <rect x="14" y="46" width="76" height="40" rx="6" fill="#dcfce7" stroke="#166534" strokeWidth="3" />
+        <circle cx="52" cy="66" r="13" fill="#bbf7d0" stroke="#166534" strokeWidth="3" />
+        <path d="M46 66 L50 70 L59 60" fill="none" stroke="#166534" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x="22" y="56" width="12" height="6" rx="3" fill="#166534" opacity="0.5" />
+        <rect x="70" y="56" width="12" height="6" rx="3" fill="#166534" opacity="0.5" />
+        <path d="M74 46 V34 H96 V46" fill="#fef3c7" stroke="#b45309" strokeWidth="3" strokeLinejoin="round" />
+        <rect x="80" y="26" width="10" height="8" rx="2" fill="#b45309" opacity="0.35" />
+      </svg>
+    );
+  }
+
+  if (id === "vorstellungsgespraech") {
+    return (
+      <svg viewBox="0 0 120 120" className={className} role="img" aria-label="مقابلة عمل">
+        <circle cx="38" cy="34" r="12" fill="#e0e7ff" stroke="#4338ca" strokeWidth="3" />
+        <path d="M20 74 Q20 50 38 50 Q56 50 56 74" fill="#e0e7ff" stroke="#4338ca" strokeWidth="3" strokeLinejoin="round" />
+        <circle cx="82" cy="34" r="12" fill="#fce7f3" stroke="#9d174d" strokeWidth="3" />
+        <path d="M64 74 Q64 50 82 50 Q100 50 100 74" fill="#fce7f3" stroke="#9d174d" strokeWidth="3" strokeLinejoin="round" />
+        <rect x="18" y="78" width="84" height="10" rx="5" fill="#c7d2fe" stroke="#4338ca" strokeWidth="2.5" />
+        <rect x="30" y="88" width="8" height="18" rx="3" fill="#4338ca" opacity="0.6" />
+        <rect x="82" y="88" width="8" height="18" rx="3" fill="#9d174d" opacity="0.6" />
+        <rect x="50" y="60" width="20" height="14" rx="2" fill="#fff" stroke="#4338ca" strokeWidth="2" transform="rotate(-8 60 67)" />
       </svg>
     );
   }
