@@ -18,6 +18,7 @@ import {
   type PlacementVerdict,
 } from "@/lib/placement";
 import Mascot from "@/app/components/Mascot";
+import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
 const STORAGE_KEY = "pruffit.placement.v1";
 
@@ -165,6 +166,7 @@ export default function EinstufungClient() {
               <Mascot className="w-20 shrink-0" />
               <div className="flex-1">
                 <h1 className="text-xl font-bold mb-2">امتحان تحديد المستوى</h1>
+                <p className="text-xs text-slate-500 mb-2">{leilIntroAr()}</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-3">
                   عشرة أسئلة في عشر دقايق. السؤال اللي بعده بيتحدد من إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما
                   نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع يقولك تبدأ منين.

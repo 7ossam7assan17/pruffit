@@ -8,6 +8,7 @@ import { allCards, dueCards } from "@/lib/cards";
 import { averagePct, buildWeek, sectionPriority, SECTION_DE, SECTION_NAME_AR, type PlanTask } from "@/lib/plan";
 import { SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mascot from "@/app/components/Mascot";
+import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
 const STORAGE_KEY = "pruffit.plan.v1";
 
@@ -128,6 +129,7 @@ export default function PlanClient() {
           <h1 className="text-xl font-bold">خطة الأسبوع</h1>
           <p className="text-xs text-slate-500 mt-1">
             سبعة أيام، تاسك واضح كل يوم. الخطة بتتولد من نتايجك المحفوظة، وبتتحدث لوحدها أول ما تعمل محاولة جديدة.
+            <span className="mt-1 block text-[11px] text-slate-400">الخطة دي بيجهزها {LEIL_DE} من نتايجك.</span>
           </p>
         </div>
 
