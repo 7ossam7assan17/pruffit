@@ -231,8 +231,8 @@ export async function POST(req: Request) {
     const mimeType = audio.type || "audio/wav";
     const base64 = Buffer.from(await audio.arrayBuffer()).toString("base64");
 
-    const prompt = `You are an official Goethe-Institut examiner for the speaking module (Sprechen), level ${levelValue}, Teil 1: "Sich vorstellen".
-You will hear a recording of a candidate introducing themselves in German.
+    const prompt = `You are an examiner for the speaking part of the Goethe-Zertifikat, level ${levelValue}. The task below is the one the candidate was actually given, so judge the recording against that task and nothing else.
+You will hear a recording of a candidate speaking German.
 
 Task the candidate was given:
 ${taskPrompt}
@@ -240,7 +240,7 @@ ${taskPrompt}
 Do all of the following:
 1. transcribe_de: transcribe the recording verbatim in German. Write [unverständlich] where you cannot make out the words. If there is no German speech at all, say so.
 2. Score four criteria from 0 to 25 points each, where 25 is the maximum:
-   - erfuellung: Erfüllung der Aufgabe (did they cover the required points, was the answer long enough for B1)
+   - erfuellung: Erfüllung der Aufgabe (did they cover the points the task asks for, and was the answer long enough for ${levelValue})
    - aussprache: Aussprache und Intonation
    - wortschatz: Wortschatz
    - strukturen: Strukturen (grammar, sentence order)
