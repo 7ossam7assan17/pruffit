@@ -697,7 +697,7 @@ export default function ModellsatzClient() {
             {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mt-2">{schreibenError}</p>}
             {schreibenScore !== null && (
               <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mt-2">
-                تم التصحيح: {schreibenScore} / 100 — هتلاقي التصحيحات في آخر الامتحان.
+                اتصحح: {schreibenScore} / 100 — التصحيحات في آخر الامتحان.
               </p>
             )}
             <div className="flex flex-col sm:flex-row gap-2 mt-4">
@@ -732,7 +732,7 @@ export default function ModellsatzClient() {
             {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mb-3">{sprechenError}</p>}
             {sprechenScore !== null ? (
               <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mb-3">
-                تم التقييم: {sprechenScore} / 100 — التصحيحات في آخر الامتحان.
+                اتقيّم: {sprechenScore} / 100 — التقييم في آخر الامتحان.
               </p>
             ) : sprechenStatus === "submitting" ? (
               <p className="text-sm text-slate-500 mb-3">بيتقيّم…</p>

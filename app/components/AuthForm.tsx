@@ -120,8 +120,8 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
           <h1 className="text-xl font-bold mb-1">{isSignup ? "حساب جديد" : "تسجيل الدخول"}</h1>
           <p className="text-sm text-slate-600 mb-5 leading-relaxed">
             {isSignup
-              ? "الحساب بيحفظ بطاقاتك على السحابة، فتفتح من أي موبايل أو كمبيوتر."
-              : "ادخل عشان بطاقاتك تتزامن مع حسابك."}
+              ? "حسابك بيحفظ بطاقاتك، فتفتح من أي موبايل أو كمبيوتر."
+              : "ادخل عشان تلاقي بطاقاتك على أي جهاز."}
           </p>
 
           <form onSubmit={submit} className="space-y-3">
@@ -158,7 +158,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
               disabled={loading}
               className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
             >
-              {loading ? "لحظة…" : isSignup ? "أنشئ الحساب" : "دخول"}
+              {loading ? "لحظة…" : isSignup ? "اعمل الحساب" : "ادخل"}
             </button>
             {!isSignup && (
               <button
@@ -174,14 +174,14 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
           <p className="text-sm text-slate-600 mt-4 text-center">
             {isSignup ? (
-              <>عندك حساب؟ <Link href="/login" className="text-blue-600 underline">سجّل الدخول</Link></>
+              <>عندك حساب؟ <Link href="/login" className="text-blue-600 underline">ادخل</Link></>
             ) : (
               <>لسه معندكش حساب؟ <Link href="/signup" className="text-blue-600 underline">اعمل حساب</Link></>
             )}
           </p>
 
           <p className="text-xs text-slate-500 mt-4 leading-relaxed">
-            لو مش عايز حساب، كل حاجة على الموقع شغالة من غير تسجيل، وبطاقاتك بتتحفظ على الجهاز بس.
+            مش عايز حساب؟ كله شغال من غير تسجيل، وبطاقاتك بتتحفظ على جهازك بس.
           </p>
         </div>
       </div>
