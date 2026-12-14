@@ -249,7 +249,7 @@ export default function EinstufungClient() {
                   ابدأ خطة الأسبوع
                 </Link>
                 <Link href="/modellsatz" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
-                  امتحان تجريبي كامل
+                  تدريب بالوقت على ترتيب الامتحان
                 </Link>
                 <button
                   type="button"
