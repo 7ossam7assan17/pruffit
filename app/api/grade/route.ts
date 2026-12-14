@@ -376,6 +376,7 @@ async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?:
 }
 
 export async function POST(req: Request) {
+  const startedAt = Date.now();
   try {
     const limited = checkRateLimit(clientIp(req));
     if (limited) {
@@ -438,7 +439,11 @@ List every real mistake in corrections, with the exact original phrase, the corr
     for (const model of MODELS) {
       // Google can sit on a request until the platform kills the function, and
       // a student then waits forever with no way out. Each attempt gets its own
-      // deadline so the next model, or a clear error, comes quickly.
+      // deadline so the next model, or a clear error, comes quickly. A full
+      // correction regularly needs more than 12s, so each attempt may use up to
+      // 22s, never past the function's own 60s budget.
+      const elapsed = Date.now() - startedAt;
+      const attemptMs = Math.min(22000, Math.max(8000, 55000 - elapsed));
       let response: Response;
       try {
         response = await fetch(
@@ -461,7 +466,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
                 maxOutputTokens: 2400,
               },
             }),
-            signal: AbortSignal.timeout(12000),
+            signal: AbortSignal.timeout(attemptMs),
           }
         );
       } catch (error) {
