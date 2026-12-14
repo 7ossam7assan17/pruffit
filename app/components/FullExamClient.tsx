@@ -26,7 +26,6 @@ import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/fu
 import { saveResult } from "@/lib/results";
 import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
 import { toWav } from "@/lib/audio";
-import TapWords from "@/app/components/TapWords";
 
 // A grading call that never comes back must not trap a student mid-exam: every
 // request gets a deadline, and the caller shows the failure and moves on.
@@ -261,7 +260,7 @@ export default function FullExamClient() {
       setStage("sprechen");
       return;
     }
-    setBusy("بصحح الكتابة…");
+    setBusy("بحفظ الكتابة…");
     const scores: number[] = [];
     const notes: string[] = [];
     try {
@@ -336,7 +335,7 @@ export default function FullExamClient() {
   }
 
   async function submitSpeaking(blob: Blob, part: { key: string; titleDe: string; noteAr: string }) {
-    setBusy(`بصحح ${part.titleDe}…`);
+    setBusy(`بحفظ تسجيل ${part.titleDe}…`);
     try {
       const wav = await toWav(blob);
       const form = new FormData();
@@ -499,10 +498,14 @@ export default function FullExamClient() {
             <div key={text.id} className="space-y-4">
               <div className="rounded-2xl border border-slate-200 bg-white p-5">
                 <p className="text-sm text-slate-600">{text.instruction_ar}</p>
-                <TapWords
-                  text={text.passage}
+                {/* No word lookup, no hints: the simulation must give the student
+                    nothing the real exam would not give. */}
+                <p
+                  dir="ltr"
                   className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-800"
-                />
+                >
+                  {text.passage}
+                </p>
               </div>
               {text.questions.map((question) => (
                 <div key={question.id} className="rounded-2xl border border-slate-200 bg-white p-4">
@@ -786,8 +789,8 @@ export default function FullExamClient() {
                 </button>
               </div>
               {typeof sprechenScores[sprechenPart.key] === "number" && (
-                <p className="mt-3 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
-                  الجزء ده اتصحح: {sprechenScores[sprechenPart.key]} من ١٠٠
+                <p className="mt-3 rounded-xl bg-slate-100 p-3 text-sm text-slate-700">
+                  التسجيل اتحفظ. الدرجة هتظهر في تقرير آخر الامتحان مع باقي الأقسام.
                 </p>
               )}
               {sprechenScores[sprechenPart.key] === null && (
