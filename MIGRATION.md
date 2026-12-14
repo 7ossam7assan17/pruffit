@@ -29,7 +29,7 @@
 ## 2. شكل الريبو دلوقتي (اللي بيتنقل)
 
 - Next.js 16 + React 19، App Router، كل الصفحات client components تقريبًا.
-- **10 مسارات API**: `ask`, `dict`, `gespraech`, `grade`, `grade-photo`, `paymob`, `paymob/webhook`, `sprechen`, `sprechen-teil2`, `tts`.
+- **9 مسارات API**: `ask`, `dict`, `gespraech`, `grade`, `grade-photo`, `sprechen`, `sprechen-teil2`, `tts` (ومسار الـPaymob اتشال).
 - **Supabase** للداتابيز والـauth: الاتصال client-side بـ`@supabase/supabase-js` من `lib/supabase.ts`. مفيش SSR cookies ولا middleware بيعتمد على جلسة السيرفر — ده بيبسّط النقل كثير.
 - **ملفات ثابتة**: `public/audio/hoeren/*.mp3` (31 ملف، ~12 ميجا) + `public/og.png` و`icon.svg`.
 - **مفيش cron** ولا `vercel.json`. لا مهام مجدولة على السيرفر.
@@ -39,7 +39,7 @@
 | الملف | الاستخدام |
 | --- | --- |
 | `app/api/tts/route.ts` | `node:crypto` (sha256 لمفتاح الكاش) + `Buffer.alloc/concat/from` لبناء هيدر WAV |
-| `app/api/paymob/webhook/route.ts` | `node:crypto` للتحقق من توقيع HMAC |
+
 | `app/api/grade-photo/route.ts` | `arrayBuffer()` → base64 (Web API، مش Node) |
 | `app/api/sprechen/route.ts`, `sprechen-teil2`, `gespraech` | `arrayBuffer()` → base64 (Web API) |
 
@@ -52,9 +52,7 @@
 | `GEMINI_API_KEY` | سر | `wrangler secret put` |
 | `NEXT_PUBLIC_SUPABASE_URL` | عام | بيتحط وقت البناء (`vars` في wrangler أو `.env`) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | عام | نفس الحكاية؛ القيمة موجودة كـfallback في `lib/supabase-config.ts` |
-| `PAYMOB_API_KEY` | سر | مش مستخدم دلوقتي (stub) |
-| `PAYMOB_ENABLED` | عام | `"false"` |
-| `PAYMOB_HMAC_SECRET` | سر | للـwebhook لما يتفعّل |
+| ~~`PAYMOB_*`~~ | — | اتشالت خلاص: مفيش بوابة كارت، الدفع تحويل إنستاباي/محفظة وبعده كود تفعيل |
 
 المتغيرين `NEXT_PUBLIC_*` بيتحوّلوا وقت البناء، فتغييرهم بعد النشر مش بيسري من غير إعادة بناء.
 

@@ -177,7 +177,7 @@ export default function HomePage() {
             الاشتراك حاليًا بكود تفعيل: بتشتري الكود وتفعّله من صفحة «تفعيل كود».
           </p>
           <p className="text-center text-xs text-slate-500 mb-10">
-            الدفع بالكارت مش متاح دلوقتي. الأكواد بتتسلّم يدويًا عن طريق فودافون كاش أو إنستا باي.
+            التحويل بإنستاباي أو محفظة، وبعد التحويل بيوصلك كود التفعيل.
           </p>
           <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
@@ -224,7 +224,16 @@ export default function HomePage() {
             ))}
           </div>
           <p className="text-center text-xs text-slate-500 mt-8">
-            عايز كود؟ بنبعت طريقة الدفع والتسليم على واتساب، والكود بيتفعّل من صفحة «تفعيل كود».
+            عايز كود؟{" "}
+            <a
+              href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-emerald-700 underline"
+            >
+              كلّمنا على واتساب
+            </a>{" "}
+            وبنبعتلك طريقة التحويل والكود، والكود بيتفعّل من صفحة «تفعيل كود».
           </p>
         </div>
       </section>
