@@ -143,19 +143,6 @@ export default function FortschrittClient() {
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <h1 className="text-xl font-bold">تقدمي</h1>
 
-        <Link
-          href="/grammatik"
-          className="flex items-center justify-between gap-3 rounded-2xl border border-indigo-200 bg-gradient-to-l from-indigo-50 to-white p-4"
-        >
-          <div>
-            <p className="font-semibold text-slate-900">خريطة الجرامر</p>
-            <p className="text-xs text-slate-600">
-              كل قواعد B1 وB2 على خريطة واحدة، والعقدة بتتلون حسب مستواك فيها.
-            </p>
-          </div>
-          <span className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white">افتح الخريطة</span>
-        </Link>
-
         {results.length === 0 ? (
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
             <Mascot className="w-24 mx-auto mb-4" />
