@@ -9,7 +9,7 @@ import { allResults, syncResults, type SavedResult } from "@/lib/results";
 import { allCards, type CorrectionCard } from "@/lib/cards";
 import { CATEGORIES, classify, type MistakeCategory } from "@/lib/mistakes";
 import { SectionIcon, type SectionKey } from "@/app/components/Section";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 
 interface MistakePair {
   id: string;
@@ -164,7 +164,7 @@ export default function FehlerClient() {
 
         {total === 0 ? (
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
-            <Mascot className="w-24 mx-auto mb-4" />
+            <Mark className="w-12 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               لسه مفيش أخطاء متسجلة. أول موضوع تكتبه في مصحح Schreiben أو تسجّله في Sprechen، كل تصحيح هيتحول هنا
               لخريطة بتوريك إيه أكتر نوع غلط بتكرره.

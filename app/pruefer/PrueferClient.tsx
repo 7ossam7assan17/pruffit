@@ -11,7 +11,7 @@ import { saveResult } from "@/lib/results";
 import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
 import { PRUEFER, type PrueferLevel, type PrueferPhase } from "@/lib/pruefer-data";
 import { SectionChip } from "@/app/components/Section";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 
 const MAX_SECONDS = 90;
 
@@ -278,7 +278,7 @@ export default function PrueferClient() {
           <div className="space-y-4">
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
               <div className="flex items-start gap-5">
-                <Mascot className="w-20 shrink-0" />
+                <Mark className="w-10 shrink-0" />
                 <div>
                   <h1 className="text-xl font-bold mb-2">ممتحن Sprechen</h1>
                   <p className="text-sm text-slate-600 leading-relaxed">

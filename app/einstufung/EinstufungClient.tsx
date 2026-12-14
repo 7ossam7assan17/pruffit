@@ -19,7 +19,7 @@ import {
   type PlacementLevel,
   type PlacementVerdict,
 } from "@/lib/placement";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
 const STORAGE_KEY = "pruffit.placement.v1";
@@ -168,7 +168,7 @@ export default function EinstufungClient() {
         {stage === "intro" && (
           <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
             <div className="flex items-start gap-5">
-              <Mascot className="w-20 shrink-0" />
+              <Mark className="w-10 shrink-0" />
               <div className="flex-1">
                 <h1 className="text-xl font-bold mb-2">امتحان تحديد المستوى</h1>
                 <p className="text-xs text-slate-500 mb-2">{leilIntroAr()}</p>

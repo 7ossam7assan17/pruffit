@@ -7,7 +7,7 @@ import Link from "next/link";
 
 import { saveResult } from "@/lib/results";
 import { completeToday, dailyTask, isDoneToday, readStreak, type DailyTask, type Streak } from "@/lib/daily";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 
 export default function DailyClient() {
   // The task belongs to the learner's own calendar day, so it is chosen in the
@@ -156,7 +156,7 @@ export default function DailyClient() {
         </div>
 
         <div className="bg-white border border-slate-200 rounded-2xl p-5 card-soft flex items-center gap-4">
-          <Mascot className="w-14 shrink-0" />
+          <Mark className="w-14 shrink-0" />
           <p className="text-xs text-slate-600 leading-relaxed">
             التحدي بياخد من نصوص القراءة الموجودة، مش أسئلة مخترعة. الستريك بيتحفظ على جهازك، وبيتصفّر لو فوّت يوم.
           </p>

@@ -8,7 +8,7 @@ import { allResults, syncResults, percentOf, type SavedResult, type Section } fr
 import { allCards, dueCards } from "@/lib/cards";
 import { allStudy, syncStudy, type StudyEntry } from "@/lib/study-log";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 
 const WEIGHTS: Record<SectionKey, number> = { lesen: 25, hoeren: 25, schreiben: 25, sprechen: 25 };
 const MIN_ATTEMPTS = 3;
@@ -199,7 +199,7 @@ export default function FortschrittClient() {
 
         {results.length === 0 ? (
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
-            <Mascot className="w-24 mx-auto mb-4" />
+            <Mark className="w-12 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               لسه مفيش نتايج متسجلة. اعمل تدريب بالوقت أو صحح موضوع، وأول ما تخلص هتلاقي هنا تقدير جاهزيتك
               وإيه اللي محتاج شغل.

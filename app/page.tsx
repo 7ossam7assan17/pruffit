@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
-import Mascot from "@/app/components/Mascot";
+import Mark from "@/app/components/Mark";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { PLANS } from "@/lib/plans";
 import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
@@ -24,7 +24,7 @@ export default function HomePage() {
           محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
         </h1>
         <div className="mt-8 flex flex-col md:flex-row items-center gap-6">
-          <Mascot className="w-28 md:w-36 shrink-0 drop-shadow-sm" />
+          <Mark className="hidden md:block w-20 shrink-0" />
           <div className="flex-1 w-full">
             <SloganBand />
           </div>
