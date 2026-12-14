@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-// Three model attempts with a 20s deadline each can pass the default limit.
+// Three model attempts with a 12s deadline each can pass the default limit.
 export const maxDuration = 60;
 
 const MODELS = [
@@ -444,7 +444,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
                 maxOutputTokens: 2400,
               },
             }),
-            signal: AbortSignal.timeout(20000),
+            signal: AbortSignal.timeout(12000),
           }
         );
       } catch (error) {
