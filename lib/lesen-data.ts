@@ -506,6 +506,155 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
       },
     ],
   },
+  {
+    id: "b2-teil3",
+    level: "B2",
+    part: 3,
+    title: "B2 – Lesen Teil 3 (تدريب بنمط الامتحان): عودة القطارات الليلية",
+    instruction_ar:
+      "اقرأ المقال من جريدة ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+    passage: `Die Rückkehr der Nachtzüge
+
+Lange Zeit sah es so aus, als würden Nachtzüge in Europa verschwinden. In den neunziger Jahren stellten viele Bahngesellschaften ihre Schlafwagen ein: Schnelle Verbindungen am Tag und billige Flüge machten das Reisen im Liegen unrentabel. Wer von Wien nach Berlin wollte, nahm den Flieger oder den ICE – und kam am selben Tag an.
+
+Seit einigen Jahren ist die Nachfrage jedoch wieder gestiegen. Mehrere Länder haben neue Verbindungen bestellt, darunter Österreich, Schweden und Frankreich. Die Gründe sind unterschiedlich: Für Geschäftsreisende zählt, dass sie morgens ausgeruht ankommen und kein Hotel bezahlen. Für Familien ist wichtig, dass die Kinder während der Fahrt schlafen. Und wer auf das Klima achtet, rechnet die eingesparten Flugkilometer gern vor.
+
+Ganz so einfach ist die Renaissance aber nicht. Kritiker weisen auf zwei Punkte hin. Erstens schwanken die Preise stark: Ein Bett in einem Einzelabteil kann teurer sein als ein Flug und ein Hotelzimmer zusammen. Zweitens sind die beliebten Abteile oft Monate im Voraus ausgebucht, weil es zu wenige Wagen gibt. Neue Schlafwagen zu bestellen dauert Jahre, und die Hersteller sind ausgelastet.
+
+Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht nur Geld für neue Fahrzeuge, sondern auch ein gemeinsames Buchungssystem: Wer heute eine Strecke über drei Länder plant, muss auf drei Websites suchen und teilweise doppelt bezahlen. Solange das so bleibt, wird der Nachtzug für viele eine schöne Idee bleiben – und kein Verkehrsmittel für den Alltag.`,
+    questions: [
+      {
+        id: "b2t3-q1",
+        text: "1. Warum wurden in den neunziger Jahren viele Nachtzüge eingestellt?",
+        options: [
+          "a) weil die Fahrgäste lieber im Liegen reisten",
+          "b) weil schnelle Tagverbindungen und billige Flüge ihnen die Kunden nahmen",
+          "c) weil es nicht genug Personal gab",
+        ],
+        correctIndex: 1,
+        explanation_ar:
+          "الإجابة (b) — المقال بيقول إن القطارات السريعة بالنهار والطيران الرخيص خلّوا السفر بالليل مش مربح.",
+      },
+      {
+        id: "b2t3-q2",
+        text: "2. Was kritisiert der Text?",
+        options: [
+          "a) dass die Preise stark schwanken und die Betten oft ausgebucht sind",
+          "b) dass es zu wenige Fahrgäste gibt",
+          "c) dass die Züge zu langsam fahren",
+        ],
+        correctIndex: 0,
+        explanation_ar:
+          "الإجابة (a) — النقطتين اللي اتنقدوا: الأسعار بتتغير بشدة، والأسرّة الشعبية بتبقى محجوزة لشهور.",
+      },
+      {
+        id: "b2t3-q3",
+        text: "3. Was fordern die Befürworter außer Geld für neue Wagen?",
+        options: [
+          "a) mehr Werbung in den Medien",
+          "b) ein gemeinsames Buchungssystem für mehrere Länder",
+          "c) den Ausbau von Flughäfen",
+        ],
+        correctIndex: 1,
+        explanation_ar:
+          "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ٣ دول حاليًا محتاج ٣ مواقع ودفع مزدوج.",
+      },
+    ],
+  },
+  {
+    id: "b2-teil4",
+    level: "B2",
+    part: 4,
+    title: "B2 – Lesen Teil 4 (تدريب بنمط الامتحان): أربعة أيام عمل في الأسبوع",
+    instruction_ar:
+      "اقرأ الآراء من a إلى e، وحدد الرأي اللي يناسب كل عنوان. رأي واحد مش مستخدم. النصوص تدريب على نمط الامتحان.",
+    passage: `a) Vier Tage arbeiten, aber dieselbe Menge schaffen – das halte ich für eine Illusion. In meinem Beruf kann ich Aufgaben nicht schneller erledigen, nur weil ich weniger Zeit habe. Am Ende nimmt man die Arbeit mit nach Hause, und niemand bezahlt sie. (Marek, Leipzig)
+
+b) Für mich war der zusätzliche freie Tag der Wendepunkt. Arzttermine, Haushalt, der Weg zur Kita – alles, was früher in den Abend gequetscht wurde, hat jetzt Platz. Ich bin abends deutlich ruhiger, und mein Sohn merkt das auch. (Tanja, Kassel)
+
+c) Bei uns wurde die Umstellung von der Geschäftsleitung beschlossen, ohne die Teams zu fragen. Die Kundentermine blieben gleich, die Kolleginnen fehlen aber einen Tag. Seitdem ist die Stimmung schlecht, und zwei erfahrene Leute haben gekündigt. (Rolf, Dortmund)
+
+d) Natürlich verdiene ich jetzt zwanzig Prozent weniger. Das war mir vorher klar, und ich habe mich bewusst dafür entschieden: Ich brauche das Geld nicht für ein größeres Auto, sondern für Zeit. Wer das anders sieht, soll es anders machen. (Ines, Freiburg)
+
+e) Ich glaube nicht, dass das Modell flächendeckend funktioniert. In einem Handwerksbetrieb mit acht Leuten erwarten die Kunden, dass jemand von Montag bis Freitag erreichbar ist. Wir könnten höchstens abwechselnd schließen – und das kostet Aufträge. (Bernd, Erfurt)`,
+    questions: [
+      {
+        id: "b2t4-q1",
+        text: "22. Der freie Tag entlastet den Alltag mit Kindern.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — تانيا بتتكلم عن ابنها والمواعيد والروضة، والراحة النفسية اللي حسّت بيها.",
+      },
+      {
+        id: "b2t4-q2",
+        text: "23. Die Umstellung muss mit den Mitarbeitenden abgestimmt werden.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — رولف بيقول القرار اتاخد من فوق من غير سؤال الفرق، والنتيجة استقالات.",
+      },
+      {
+        id: "b2t4-q3",
+        text: "24. Wer weniger arbeitet, verdient auch weniger.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — إينيس بتقول صريح إن دخلها قل ٢٠٪ وهي اختارت كده بنفسها.",
+      },
+      {
+        id: "b2t4-q4",
+        text: "25. In kleinen Handwerksbetrieben ist das Modell kaum umsetzbar.",
+        options: ["a", "b", "c", "d", "e"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — بيرند بيشرح إن العميل عايز حد متاح من الاتنين للجمعة، والقفل بيخسّره شغل.",
+      },
+    ],
+  },
+  {
+    id: "b2-teil5",
+    level: "B2",
+    part: 5,
+    title: "B2 – Lesen Teil 5 (تدريب بنمط الامتحان): لائحة استخدام مكتبة",
+    instruction_ar:
+      "اقرأ البنود من لائحة المكتبة، واختار العنوان المناسب لكل بند من العناوين a إلى h. أربع عناوين مش هتستخدم.",
+    passage: `Inhaltsverzeichnis der Benutzungsordnung
+
+a) Öffnungszeiten
+b) Anmeldung und Bibliotheksausweis
+c) Ausleihe und Leihfristen
+d) Rückgabe und Mahngebühren
+e) Arbeitsplätze und Gruppenräume
+f) Kopieren und Drucken
+g) Veranstaltungen
+h) Datenschutz
+
+§ 12 Medien werden grundsätzlich für vier Wochen ausgeliehen. Ist ein Medium nicht vorgemerkt, kann die Frist zweimal um jeweils zwei Wochen verlängert werden – online oder am Servicetresen.
+
+§ 13 Wer ein Medium nach Ablauf der Leihfrist zurückgibt, zahlt 1,50 Euro pro angefangene Woche und Medium. Der Betrag ist auf 15 Euro pro Medium begrenzt. Bei mehr als 30 Euro offenen Gebühren wird die Ausleihe gesperrt.
+
+§ 14 Der Bibliotheksausweis ist nicht übertragbar. Der Verlust ist unverzüglich zu melden. Bis zur Meldung haftet die ausleihende Person für alle Medien, die auf den Ausweis gebucht werden.`,
+    questions: [
+      {
+        id: "b2t5-q1",
+        text: "26. § 12",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — البند عن مدة الإعارة (٤ أسابيع) والتمديد مرتين، وده عنوان Ausleihe und Leihfristen.",
+      },
+      {
+        id: "b2t5-q2",
+        text: "27. § 13",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١٫٥٠ يورو في الأسبوع بحد ١٥)، وده Rückgabe und Mahngebühren.",
+      },
+      {
+        id: "b2t5-q3",
+        text: "28. § 14",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — البند عن كارنيه المكتبة وإنه مش ينتقل لغيره والمسؤولية عند الفقد، وده Anmeldung und Bibliotheksausweis.",
+      },
+    ],
+  },
 ];
 
 
