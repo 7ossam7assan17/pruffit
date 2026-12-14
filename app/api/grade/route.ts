@@ -1,5 +1,8 @@
 import { NextResponse } from "next/server";
 
+// Three model attempts with a 20s deadline each can pass the default limit.
+export const maxDuration = 60;
+
 const MODELS = [
   "gemini-3.5-flash-lite",
   "gemini-2.5-flash-lite",
@@ -416,30 +419,43 @@ List every real mistake in corrections, with the exact original phrase, the corr
     let lastError = "لم يتم استلام رد من الذكاء الاصطناعي";
 
     for (const model of MODELS) {
-      const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "x-goog-api-key": apiKey,
-          },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              responseMimeType: "application/json",
-              responseSchema: RESPONSE_SCHEMA,
-              temperature: 0.3,
-              // A long submission produces a long corrections list with Arabic
-              // explanations; 1200 tokens truncated the JSON and the whole
-              // attempt failed with "invalid response".
-              maxOutputTokens: 2400,
+      // Google can sit on a request until the platform kills the function, and
+      // a student then waits forever with no way out. Each attempt gets its own
+      // deadline so the next model, or a clear error, comes quickly.
+      let response: Response;
+      try {
+        response = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-goog-api-key": apiKey,
             },
-          }),
-        }
-      );
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: prompt }] }],
+              generationConfig: {
+                responseMimeType: "application/json",
+                responseSchema: RESPONSE_SCHEMA,
+                temperature: 0.3,
+                // A long submission produces a long corrections list with Arabic
+                // explanations; 1200 tokens truncated the JSON and the whole
+                // attempt failed with "invalid response".
+                maxOutputTokens: 2400,
+              },
+            }),
+            signal: AbortSignal.timeout(20000),
+          }
+        );
+      } catch (error) {
+        lastError =
+          error instanceof Error && error.name === "TimeoutError"
+            ? "الذكاء الاصطناعي ما ردش في الوقت"
+            : "مشكلة اتصال بالذكاء الاصطناعي";
+        continue;
+      }
 
-      const data = await response.json();
+      const data = await response.json().catch(() => null);
 
       if (!response.ok) {
         lastError = `خطأ من جوجل (${response.status}): ${data?.error?.message || "غير معروف"}`;

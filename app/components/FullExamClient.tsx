@@ -28,6 +28,18 @@ import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
 import { toWav } from "@/lib/audio";
 import TapWords from "@/app/components/TapWords";
 
+// A grading call that never comes back must not trap a student mid-exam: every
+// request gets a deadline, and the caller shows the failure and moves on.
+async function fetchWithDeadline(input: string, init: RequestInit, ms: number): Promise<Response> {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), ms);
+  try {
+    return await fetch(input, { ...init, signal: controller.signal });
+  } finally {
+    window.clearTimeout(timer);
+  }
+}
+
 async function authHeader(): Promise<Record<string, string>> {
   const { supabase } = await import("@/lib/supabase");
   const sb = supabase();
@@ -216,15 +228,24 @@ export default function FullExamClient() {
   }
 
   async function gradeOneTask(task: SchreibenTask, text: string): Promise<number> {
-    const response = await fetch("/api/grade", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", ...(await authHeader()) },
-      body: JSON.stringify({
-        level,
-        taskPrompt: task.task_de,
-        studentText: text,
-        minWords: task.minWords,
-      }),
+    const response = await fetchWithDeadline(
+      "/api/grade",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...(await authHeader()) },
+        body: JSON.stringify({
+          level,
+          taskPrompt: task.task_de,
+          studentText: text,
+          minWords: task.minWords,
+        }),
+      },
+      70000,
+    ).catch((error: unknown) => {
+      if (error instanceof Error && error.name === "AbortError") {
+        throw new Error("التصحيح ما ردش في الوقت — جرّب تاني");
+      }
+      throw error;
     });
     const data = (await response.json()) as { total_score?: number; error?: string };
     if (!response.ok || typeof data.total_score !== "number") {
@@ -321,7 +342,14 @@ export default function FullExamClient() {
       form.append("audio", wav, "sprechen.wav");
       form.append("level", level);
       form.append("taskPrompt", `${part.titleDe}. ${part.noteAr}`);
-      const response = await fetch("/api/sprechen", { method: "POST", body: form });
+      const response = await fetchWithDeadline("/api/sprechen", { method: "POST", body: form }, 70000).catch(
+        (error: unknown) => {
+          if (error instanceof Error && error.name === "AbortError") {
+            throw new Error("التصحيح ما ردش في الوقت — جرّب تاني");
+          }
+          throw error;
+        },
+      );
       const data = (await response.json()) as { total_score?: number; error?: string };
       if (!response.ok || typeof data.total_score !== "number") {
         throw new Error(data.error ?? "تصحيح المحادثة مش شغال دلوقتي");
