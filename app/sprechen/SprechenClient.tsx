@@ -194,7 +194,7 @@ export default function SprechenClient() {
       });
       setStatus("ready");
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
       setStatus("ready");
     }
   }
@@ -312,7 +312,7 @@ export default function SprechenClient() {
                     disabled={status === "submitting"}
                     className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
                   >
-                    {status === "submitting" ? "جاري التقييم..." : "أرسل التقييم"}
+                    {status === "submitting" ? "بنصحح..." : "قيّم إجابتي"}
                   </button>
                   <button
                     type="button"

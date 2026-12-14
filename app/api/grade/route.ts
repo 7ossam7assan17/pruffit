@@ -115,23 +115,23 @@ function defaultMinWords(level: string): number {
 
 function parseBody(raw: unknown): { body: GradeBody } | { error: string } {
   if (typeof raw !== "object" || raw === null) {
-    return { error: "البيانات غير مكتملة" };
+    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
   }
 
   const { level, taskPrompt, studentText, minWords } = raw as Record<string, unknown>;
 
   if (typeof taskPrompt !== "string" || typeof studentText !== "string") {
-    return { error: "البيانات غير مكتملة" };
+    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
   }
 
   const cleanPrompt = taskPrompt.trim();
   const cleanText = studentText.trim();
 
   if (!cleanPrompt || !cleanText) {
-    return { error: "البيانات غير مكتملة" };
+    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
   }
   if (cleanPrompt.length > MAX_PROMPT_CHARS) {
-    return { error: "نص السؤال طويل جداً." };
+    return { error: "السؤال طويل. قصّره شوية." };
   }
   if (cleanText.length > MAX_TEXT_CHARS) {
     return { error: `الإجابة أطول من ${MAX_TEXT_CHARS} حرف.` };
@@ -144,7 +144,7 @@ function parseBody(raw: unknown): { body: GradeBody } | { error: string } {
 
   const cleanLevel = typeof level === "string" ? level.trim().toUpperCase() : "";
   if (!LEVELS.includes(cleanLevel as Level)) {
-    return { error: "المستوى غير معروف. اختار A1 أو A2 أو B1 أو B2." };
+    return { error: "اختار المستوى الأول: A1 أو A2 أو B1 أو B2." };
   }
 
   const wanted = typeof minWords === "number" && Number.isFinite(minWords) && minWords > 0
@@ -491,8 +491,8 @@ List every real mistake in corrections, with the exact original phrase, the corr
       } catch (error) {
         lastError =
           error instanceof Error && error.name === "TimeoutError"
-            ? "الذكاء الاصطناعي ما ردش في الوقت"
-            : "مشكلة اتصال بالذكاء الاصطناعي";
+            ? "التصحيح اتأخر. جرّب تاني."
+            : "مفيش اتصال بالتصحيح. جرّب تاني.";
         continue;
       }
 
@@ -525,6 +525,6 @@ List every real mistake in corrections, with the exact original phrase, the corr
     return NextResponse.json({ error: lastError }, { status: 502 });
   } catch (error) {
     console.error("Grading error:", error);
-    return NextResponse.json({ error: "حدث خطأ غير متوقع أثناء التقييم" }, { status: 500 });
+    return NextResponse.json({ error: "حصلت مشكلة. جرّب تاني." }, { status: 500 });
   }
 }

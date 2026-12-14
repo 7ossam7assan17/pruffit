@@ -52,7 +52,7 @@ export default function GraderClient() {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (wordCount < 15) {
-      setError("اكتب 15 كلمة على الأقل باللغة الألمانية عشان نقدر نقيم موضوعك بدقة.");
+      setError("اكتب ١٥ كلمة على الأقل بالألماني عشان نقدر نصحح.");
       return;
     }
     setLoading(true);
@@ -71,7 +71,7 @@ export default function GraderClient() {
         }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "حدث خطأ أثناء التصحيح");
+      if (!res.ok) throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
       setResult(data);
       saveResult({
         kind: "schreiben",
@@ -87,7 +87,7 @@ export default function GraderClient() {
         },
       });
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
     } finally {
       setLoading(false);
     }
@@ -175,7 +175,7 @@ export default function GraderClient() {
                     onClick={() => setShowModel((value) => !value)}
                     className="mt-2 text-sm text-sky-700 hover:underline"
                   >
-                    {showModel ? "اقفل نموذج الإجابة" : "شوف نموذج إجابة بعد ما تكتب"}
+                    {showModel ? "اقفل النموذج" : "شوف نموذج إجابة"}
                   </button>
                   {showModel && (
                     <p dir="ltr" className="mt-2 whitespace-pre-line text-right leading-7 text-slate-700">
@@ -228,14 +228,14 @@ export default function GraderClient() {
             disabled={loading}
             className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
           >
-            {loading ? "جاري التقييم وفق معايير جوته..." : "تقييم واختبار الموضوع"}
+            {loading ? "بنصحح..." : "صحّح موضوعي"}
           </button>
         </form>
 
         <div className="lg:col-span-6 space-y-4">
           {!result && !loading && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              اكتب موضوعك واضغط على "تقييم" لتظهر لك درجة التدريب والأخطاء المصححة هنا.
+              اكتب موضوعك واضغط «صحّح موضوعي»، وهتلاقي درجتك وأخطاءك هنا.
             </div>
           )}
 

@@ -61,11 +61,11 @@ export default function PhotoGrader() {
       const response = await fetch("/api/grade-photo", { method: "POST", body: form });
       const data = await response.json();
 
-      if (!response.ok) throw new Error(data.error || "حدث خطأ أثناء التصحيح");
+      if (!response.ok) throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
 
       setResult(data as GradeResultData);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
     } finally {
       setLoading(false);
     }

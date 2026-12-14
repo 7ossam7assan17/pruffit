@@ -288,7 +288,7 @@ export default function ModellsatzClient() {
       setSchreibenScore(Number(data.total_score) || 0);
       setSchreibenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
     } catch (err: unknown) {
-      setSchreibenError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+      setSchreibenError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
     } finally {
       setSchreibenLoading(false);
     }
@@ -338,7 +338,7 @@ export default function ModellsatzClient() {
       setSprechenScore(Number(data.total_score) || 0);
       setSprechenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
     } catch (err: unknown) {
-      setSprechenError(err instanceof Error ? err.message : "فشل الاتصال بالخادم");
+      setSprechenError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
     } finally {
       setSprechenStatus("idle");
     }
