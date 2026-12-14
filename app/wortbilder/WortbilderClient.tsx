@@ -24,7 +24,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
             <div className="min-[1025px]:hidden"><MobileMenu /></div>
             <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
           </div>
-          <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
+          <div className="hidden min-[1025px]:flex items-center gap-3 text-xs font-medium text-slate-600">
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/start" className="hover:text-blue-600">أول أسبوع</Link>
           </div>

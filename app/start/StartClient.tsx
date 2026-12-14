@@ -236,7 +236,7 @@ export default function StartClient() {
         <div className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
-          <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
+          <div className="hidden min-[1025px]:flex items-center gap-3 text-xs font-medium text-slate-600">
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
             <Link href="/grammatik" className="hover:text-blue-600">خريطة الجرامر</Link>
           </div>
