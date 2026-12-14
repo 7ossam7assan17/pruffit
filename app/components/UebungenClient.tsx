@@ -128,8 +128,7 @@ function Exercise({ row }: { row: Row }) {
                 </div>
                 {answered && (
                   <p className={`mt-2 text-sm ${correct ? "text-emerald-700" : "text-rose-700"}`}>
-                    {correct ? "صح. " : "غلط. "}
-                    {item.explanation_ar ?? ""}
+                    {item.explanation_ar || (correct ? "إجابة صح." : "إجابة غلط.")}
                   </p>
                 )}
               </li>
