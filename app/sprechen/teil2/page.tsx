@@ -1,12 +1,7 @@
-import type { Metadata } from "next";
-import Teil2Client from "./Teil2Client";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "gemeinsam planen — Teil 1 الرسمي في Goethe B1",
-  description:
-    "تدرّب على الجزء الرسمي الأول في Sprechen لـGoethe B1 (etwas gemeinsam planen): خطّط مع شريك ذكاء اصطناعي بالألماني بصوتك، أربع جولات، وتقييم على معايير جوته الأربعة بالعربي.",
-};
-
-export default function SprechenTeil2Page() {
-  return <Teil2Client />;
+// The planning page is the official Teil 1, so it lives at /sprechen/planen.
+// The old address stays alive as a redirect so existing links keep working.
+export default function SprechenTeil2Redirect() {
+  redirect("/sprechen/planen");
 }

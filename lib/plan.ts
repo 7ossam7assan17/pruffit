@@ -134,7 +134,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
     detail: teil2
       ? "خطّط مهمة مع الشريك، وردّ عليه في نفس الحوار، وفي الآخر خد تقييم بالمعايير."
       : "سجّل دقيقتين عن نفسك، واسمع نفسك، وبعدين ابعت التسجيل للمصحح.",
-    href: teil2 ? "/sprechen/teil2" : "/sprechen",
+    href: teil2 ? "/sprechen/planen" : "/sprechen",
     minutes: 20,
   };
 }

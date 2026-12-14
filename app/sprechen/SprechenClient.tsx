@@ -215,7 +215,7 @@ export default function SprechenClient() {
             <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/sprechen/teil2" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/sprechen/planen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               gemeinsam planen
             </Link>
             <Link href="/gespraech" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
@@ -245,7 +245,7 @@ export default function SprechenClient() {
             <p className="text-[11px] text-slate-500 leading-relaxed mb-3 bg-slate-50 border border-slate-200 rounded-lg p-2">
               ده تسخين للسانك قبل الامتحان: تقديم نفسك مش جزء من Goethe B1 الرسمي. الجزء الرسمي الأول في B1 هو
               التخطيط المشترك (gemeinsam planen) — موجود في{" "}
-              <Link href="/sprechen/teil2" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
+              <Link href="/sprechen/planen" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
               <Link href="/pruefer" className="text-blue-600 font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
               ترتيب الامتحان كامل.
             </p>
