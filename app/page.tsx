@@ -23,6 +23,7 @@ export default function HomePage() {
             <Link href="/lesen" className="hover:text-blue-600">محاكي القراءة</Link>
             <Link href="/sprechen" className="hover:text-blue-600">محاكي المحادثة</Link>
             <Link href="/hoeren" className="hover:text-blue-600">محاكي الاستماع</Link>
+            <Link href="/pruefung" className="hover:text-blue-600">امتحان كامل</Link>
             <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
             <Link href="/woerterbuch" className="hover:text-blue-600">القاموس</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
@@ -49,6 +50,7 @@ export default function HomePage() {
         <div className="md:hidden border-t border-slate-200">
           <div className="max-w-6xl mx-auto px-4 py-2 flex gap-4 overflow-x-auto text-xs font-medium text-slate-600 whitespace-nowrap">
             <Link href="/grader" className="hover:text-blue-600">Schreiben</Link>
+            <Link href="/pruefung" className="hover:text-blue-600">امتحان كامل</Link>
             <Link href="/lesen" className="hover:text-blue-600">Lesen</Link>
             <Link href="/hoeren" className="hover:text-blue-600">Hören</Link>
             <Link href="/sprechen" className="hover:text-blue-600">Sprechen</Link>
