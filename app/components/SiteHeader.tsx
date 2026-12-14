@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 import AuthStatus from "@/app/components/AuthStatus";
@@ -55,9 +55,28 @@ const ACCOUNT = [
 export default function SiteHeader() {
   const [openGroup, setOpenGroup] = useState<GroupKey | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const headerRef = useRef<HTMLElement | null>(null);
+
+  // A menu that stays open after a tap somewhere else feels broken, so any tap
+  // outside the header closes both menus.
+  useEffect(() => {
+    if (!openGroup && !mobileOpen) return;
+    function onPointerDown(event: MouseEvent | TouchEvent) {
+      if (!headerRef.current?.contains(event.target as Node)) {
+        setOpenGroup(null);
+        setMobileOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("touchstart", onPointerDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("touchstart", onPointerDown);
+    };
+  }, [openGroup, mobileOpen]);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <header ref={headerRef} className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
         <Link href="/" className="shrink-0 whitespace-nowrap text-xl font-bold text-blue-600">
           PrüfFit
