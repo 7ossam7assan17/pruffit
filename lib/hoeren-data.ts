@@ -343,5 +343,60 @@ export const TEXTS_TEIL3: HoerenText[] = [
   },
 ];
 
+// Goethe B1 Hören Teil 4: a talk and an interview, practice items in the exam
+// style (the official recordings are not ours to publish).
+export const TEXTS_TEIL4: HoerenText[] = [
+  {
+    id: "b1t4-1",
+    level: "B1",
+    part: 4,
+    title: "Text 10 — Vortrag: Gesund arbeiten im Büro",
+    audioSrc: "/audio/hoeren/b1-teil4-1.mp3",
+    transcript_de:
+      "Guten Abend, mein Name ist Dr. Keller, ich arbeite bei der Krankenkasse in Nürnberg. Viele von Ihnen sitzen acht Stunden am Schreibtisch, und das merkt der Körper. Wer den ganzen Tag sitzt, sollte mindestens einmal pro Stunde aufstehen, auch wenn es nur zwei Minuten sind. Wichtig ist außerdem, dass der Bildschirm auf Augenhöhe steht, sonst entstehen Nackenschmerzen. Am größten ist das Problem aber nicht im Büro, sondern auf dem Weg dorthin: Wer mit dem Auto fährt, bewegt sich oft gar nicht. Nehmen Sie deshalb für kurze Strecken das Fahrrad oder gehen Sie zu Fuß. Und noch ein Tipp: Trinken Sie Wasser statt Kaffee, zwei Liter am Tag reichen.",
+    items: [
+      {
+        id: "b1t4-1-a",
+        question: "Man soll mindestens einmal pro Stunde aufstehen.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — المتحدث قال لازم تقوم على الأقل مرة كل ساعة، حتى لو دقيقتين.",
+      },
+      {
+        id: "b1t4-1-b",
+        question: "Was empfiehlt der Vortrag für kurze Wege?",
+        options: ["a) das Auto", "b) das Fahrrad oder zu Fuß gehen", "c) den Bus"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — نصح إن المسافات القصيرة تتم بالمشى أو العجلة، مش بالعربية.",
+      },
+    ],
+  },
+  {
+    id: "b1t4-2",
+    level: "B1",
+    part: 4,
+    title: "Text 11 — Interview: Fahrrad statt Auto",
+    audioSrc: "/audio/hoeren/b1-teil4-2.mp3",
+    transcript_de:
+      "Frau Albrecht, Sie fahren seit einem Jahr mit dem Fahrrad zur Arbeit. Wie kam das? Ich wohne neun Kilometer vom Büro entfernt, und mit dem Bus habe ich jeden Morgen fünfzig Minuten gebraucht. Mit dem Rad bin ich in fünfunddreißig Minuten da, und ich spare mir das Fitnessstudio. Und wie ist es im Winter? Der erste Winter war schwer, das gebe ich zu. Ich habe mir dann gute Handschuhe und ein Licht für den Helm gekauft. Seitdem fahre ich auch bei Regen. Was sagen Ihre Kollegen? Am Anfang haben sie gelacht, aber jetzt fahren drei von ihnen auch mit dem Rad.",
+    items: [
+      {
+        id: "b1t4-2-a",
+        question: "Frau Albrecht fährt schneller mit dem Rad als mit dem Bus.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — الباص كان بياخد ٥٠ دقيقة والعجلة ٣٥ دقيقة.",
+      },
+      {
+        id: "b1t4-2-b",
+        question: "Was sagen ihre Kollegen heute?",
+        options: ["a) Sie lachen noch immer.", "b) Drei von ihnen fahren jetzt auch mit dem Rad.", "c) Sie finden das Fahrrad gefährlich."],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — في الأول ضحكوا، ودلوقتي تلاتة منهم بيروحوا بالعجلة.",
+      },
+    ],
+  },
+];
+
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
-export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_B2];
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2];
