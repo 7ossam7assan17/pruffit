@@ -1,7 +1,15 @@
-// The platform mark: one blue speech bubble with a tick inside. Deliberately
+// The platform mark: one speech bubble with a tick inside. Deliberately
 // faceless and geometric — a study platform for exam candidates, not a toy.
 // Inline SVG so it stays sharp at every size and needs no network request.
-export default function Mark({ className = "" }: { className?: string }) {
+export default function Mark({
+  className = "",
+  variant = "blue",
+}: {
+  className?: string;
+  variant?: "blue" | "white";
+}) {
+  const bubble = variant === "white" ? "#ffffff" : "currentColor";
+  const tick = variant === "white" ? "#2563eb" : "#ffffff";
   return (
     <svg
       viewBox="0 0 48 48"
@@ -13,11 +21,11 @@ export default function Mark({ className = "" }: { className?: string }) {
     >
       <path
         d="M12 5h24a7 7 0 0 1 7 7v15a7 7 0 0 1-7 7H25.5L15 43v-9h-3a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7Z"
-        fill="currentColor"
+        fill={bubble}
       />
       <path
         d="M16.5 20.5 22 26l10-11"
-        stroke="#fff"
+        stroke={tick}
         strokeWidth="3.6"
         strokeLinecap="round"
         strokeLinejoin="round"
