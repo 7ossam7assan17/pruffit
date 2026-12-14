@@ -23,11 +23,11 @@ export default function HomePage() {
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
           محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
         </h1>
-        <div className="mt-8 relative">
+        <div className="mt-6 hidden md:flex justify-end">
+          <Mark className="w-12" />
+        </div>
+        <div className="mt-8">
           <SloganBand />
-          <span className="pointer-events-none absolute inset-y-0 right-5 hidden md:flex items-center">
-            <Mark variant="white" className="w-12" />
-          </span>
         </div>
         <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link
