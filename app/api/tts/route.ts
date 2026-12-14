@@ -144,7 +144,7 @@ export async function POST(request: Request) {
   if (text.length <= CACHE_MAX_CHARS) {
     const cached = await readCache(cacheKey);
     if (cached) {
-      void recordEvent("cached");
+      await recordEvent("cached");
       return new NextResponse(new Uint8Array(cached), {
         status: 200,
         headers: { "Content-Type": "audio/wav", "Cache-Control": "public, max-age=86400" },
@@ -202,7 +202,7 @@ export async function POST(request: Request) {
         // Quota is the expensive failure: stop at once instead of paying for
         // another model that will answer exactly the same way.
         if (response.status === 429) {
-          void recordEvent("quota");
+          await recordEvent("quota");
           return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
         }
         // Only a missing or rejected model is worth another try.
@@ -222,8 +222,8 @@ export async function POST(request: Request) {
       }
 
       const wav = pcmToWav(Buffer.from(base64, "base64"));
-      if (text.length <= CACHE_MAX_CHARS) void writeCache(cacheKey, text.length, wav.toString("base64"));
-      void recordEvent("ok");
+      if (text.length <= CACHE_MAX_CHARS) await writeCache(cacheKey, text.length, wav.toString("base64"));
+      await recordEvent("ok");
       return new NextResponse(new Uint8Array(wav), {
         status: 200,
         headers: {
@@ -236,7 +236,7 @@ export async function POST(request: Request) {
     }
   }
 
-  void recordEvent("fail");
+  await recordEvent("fail");
   // Provider details stay in the server log; the browser only gets a clean line.
   console.error("[tts] all models failed", lastDetail || "no provider response");
   return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
