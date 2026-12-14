@@ -32,6 +32,7 @@ export default function HomePage() {
             <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
             <Link href="/gespraech" className="hover:text-blue-600">دروس المحادثة</Link>
             <Link href="/pruefer" className="hover:text-blue-600">ممتحن Sprechen</Link>
+            <Link href="/tagesaufgabe" className="hover:text-blue-600">تحدي اليوم</Link>
             <a href="#pricing" className="hover:text-blue-600">الباقات</a>
           </nav>
           <div className="flex items-center gap-4 min-w-0 overflow-x-auto whitespace-nowrap">
@@ -60,6 +61,7 @@ export default function HomePage() {
             <Link href="/einstufung" className="hover:text-blue-600">تحديد المستوى</Link>
             <Link href="/gespraech" className="hover:text-blue-600">دروس المحادثة</Link>
             <Link href="/pruefer" className="hover:text-blue-600">ممتحن Sprechen</Link>
+            <Link href="/tagesaufgabe" className="hover:text-blue-600">تحدي اليوم</Link>
           </div>
         </div>
       </header>
