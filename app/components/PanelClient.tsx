@@ -90,6 +90,8 @@ export default function PanelClient() {
   const [draft, setDraft] = useState<ExerciseRow>(emptyDraft);
   const [payloadText, setPayloadText] = useState(JSON.stringify(TEMPLATES.hoeren, null, 2));
   const [status, setStatus] = useState("");
+  const [views, setViews] = useState<{ path: string; count: number }[]>([]);
+  const [viewsTotal, setViewsTotal] = useState(0);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
@@ -136,6 +138,35 @@ export default function PanelClient() {
           return;
         }
         setRows((data ?? []) as ExerciseRow[]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [allowed]);
+
+  useEffect(() => {
+    if (!allowed) return;
+    const sb = supabase();
+    if (!sb) return;
+    let active = true;
+    const since = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
+    sb.from("pageviews")
+      .select("path")
+      .gte("ts", since)
+      .limit(5000)
+      .then(({ data }) => {
+        if (!active || !data) return;
+        const counts = new Map<string, number>();
+        for (const row of data as { path: string }[]) {
+          counts.set(row.path, (counts.get(row.path) ?? 0) + 1);
+        }
+        setViewsTotal(data.length);
+        setViews(
+          [...counts.entries()]
+            .map(([path, count]) => ({ path, count }))
+            .sort((a, b) => b.count - a.count)
+            .slice(0, 8),
+        );
       });
     return () => {
       active = false;
@@ -322,6 +353,26 @@ export default function PanelClient() {
           ))}
         </aside>
 
+        <div className="space-y-6">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+          <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر ٧ أيام</h2>
+          <p className="mt-1 text-sm text-slate-500">
+            {viewsTotal > 0 ? `${viewsTotal} زيارة` : "مفيش زيارات مسجّلة لسه."}
+          </p>
+          {views.length > 0 && (
+            <ul className="mt-3 space-y-1 text-sm">
+              {views.map((row) => (
+                <li key={row.path} className="flex items-center justify-between gap-3">
+                  <span dir="ltr" className="truncate text-slate-700">
+                    {row.path}
+                  </span>
+                  <span className="text-slate-500">{row.count}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block text-sm">
@@ -423,6 +474,7 @@ export default function PanelClient() {
             {status && <span className="text-sm text-slate-600">{status}</span>}
           </div>
         </section>
+        </div>
       </div>
     </main>
   );
