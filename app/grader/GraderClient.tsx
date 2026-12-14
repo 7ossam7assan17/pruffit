@@ -192,7 +192,7 @@ export default function GraderClient() {
               value={studentText}
               onChange={(e) => setStudentText(e.target.value)}
               className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
-              placeholder="Liebe Sara, ich hoffe, es geht dir gut..."
+              placeholder="Liebe/r …, ich hoffe, es geht dir gut ..."
             />
           </div>
 
