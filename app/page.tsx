@@ -46,7 +46,7 @@ export default function HomePage() {
             href="#pricing"
             className="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold px-7 py-3.5 rounded-xl transition"
           >
-            عرض باقات الاشتراك
+            عرض الباقات
           </a>
         </div>
       </section>
@@ -57,8 +57,7 @@ export default function HomePage() {
             {LEIL_FIRST_MENTION} — {LEIL_WHAT_AR}
           </p>
           <p className="mt-2 text-sm leading-7 text-slate-700">
-            أهلاً بيك. لو دي أول مرة، ابدأ من «أول أسبوع»: امتحان مستوى ٢٠ سؤال في ١٠ دقايق، وبعده خطة أسبوع
-            مبنية على أضعف ٣ نقاط عندك، وكل نقطة مربوطة بعقدة في خريطة الجرامر.
+            أول مرة هنا؟ ابدأ من «أول أسبوع»: امتحان مستوى ٢٠ سؤال في ١٠ دقايق، وبعده خطة أسبوع على أضعف ٣ حاجات عندك، وكل واحدة مربوطة بعقدة في خريطة الجرامر.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Link
@@ -102,25 +101,25 @@ export default function HomePage() {
       <section id="features" className="bg-white py-16 border-y border-slate-200">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">
-            ليه تتدرب معنا بدل ملفات الـ PDF؟
+            ليه تتدرب هنا بدل ما تنزّل ملفات؟
           </h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">تقييم وفق معايير جوته الـ 4</h3>
+              <h3 className="font-bold text-lg mb-2">تصحيح على ٤ معايير زي جوته</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                لا نكتفي بالإملاء؛ نقيم إتمام المهمة، ترابط الأفكار، المفردات، والقواعد مع درجة من 100.
+                مش إملاء وبس. بنقيس إتمام المهمة، ترابط الكلام، المفردات، والقواعد — ودرجة من ١٠٠.
               </p>
             </div>
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">نسخة ألمانية محسّنة لمستواك</h3>
+              <h3 className="font-bold text-lg mb-2">نسخة ألمانية أحسن من نصك</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                بعد كل تصحيح تحصل على إعادة صياغة احترافية لنصك تناسب مستوى B1 أو B2 لتتعلم الأسلوب الصحيح.
+                بعد كل تصحيح بتاخد نصك معاد صياغته على مستوى B1 أو B2، عشان تشوف الأسلوب الصح.
               </p>
             </div>
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">توفير الوقت وتكلفة الكورسات</h3>
+              <h3 className="font-bold text-lg mb-2">أرخص وأسرع من كورس</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                صحح عشرات الموضوعات في أي وقت من موبايلك بدون انتظار مدرس أو إعادة دفع رسوم الامتحان.
+                صحح مواضيع كتير في أي وقت من موبايلك، من غير ما تستنى مدرس ولا تدفع تاني.
               </p>
             </div>
           </div>
@@ -128,12 +127,12 @@ export default function HomePage() {
       </section>
 
       <section id="how" className="max-w-5xl mx-auto px-4 py-16">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">كيف تعمل المنصة؟</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">بتشتغل إزاي؟</h2>
         <div className="grid md:grid-cols-3 gap-6 text-center">
           {[
-            { n: "1", t: "اختر مستواك والمهمة", d: "حدد B1 أو B2 واختر موضوع امتحان جاهز أو اكتب سؤالك." },
-            { n: "2", t: "اكتب موضوعك بالألماني", d: "اكتب الإيميل أو الرأي كما في قاعة الامتحان تماماً." },
-            { n: "3", t: "استلم التقرير في ثوانٍ", d: "شاهد درجتك المتوقعة، أخطاءك، والشرح المبسط بالعربي." },
+            { n: "1", t: "اختار مستواك والمهمة", d: "B1 أو B2، وبعدها موضوع جاهز أو سؤالك." },
+            { n: "2", t: "اكتب بالألماني", d: "اكتب الإيميل أو الرأي زي ما هتكتبه في الامتحان بالظبط." },
+            { n: "3", t: "شوف نتيجتك في ثواني", d: "درجتك، أخطاءك، والشرح بالعربي." },
           ].map((s) => (
             <div key={s.n} className="p-6 bg-white rounded-2xl border border-slate-200">
               <div className="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mx-auto mb-3">
@@ -148,19 +147,19 @@ export default function HomePage() {
 
       <section id="pricing" className="bg-white py-16 border-t border-slate-200">
         <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">باقات الاشتراك</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">الباقات</h2>
           <p className="text-center text-sm text-slate-600 mb-2">
-            الاشتراك حاليًا بكود تفعيل: بتشتري الكود وتفعّله من صفحة «تفعيل كود».
+            الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود».
           </p>
           <div className="mx-auto mb-10 max-w-md rounded-xl bg-amber-50 p-4 text-center text-sm text-amber-900">
-            <p className="font-semibold">طريقة الدفع</p>
+            <p className="font-semibold">إزاي تدفع</p>
             <p className="mt-2">
               عنوان إنستاباي: <span dir="ltr" className="font-mono font-bold">hos1718@instapay</span>
             </p>
             <p>
               رقم المحفظة: <span dir="ltr" className="font-mono font-bold">01027806877</span>
             </p>
-            <p className="mt-2">بعد التحويل ابعت صورة التحويل على واتساب وهنبعتلك كود التفعيل.</p>
+            <p className="mt-2">بعد التحويل، ابعت صورة التحويل على واتساب وهنبعتلك الكود.</p>
             <a
               href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
               target="_blank"
@@ -172,14 +171,14 @@ export default function HomePage() {
           </div>
           <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
-              <h3 className="font-bold text-lg">التجربة المجانية</h3>
-              <p className="text-3xl font-extrabold my-4">0 ج.م</p>
+              <h3 className="font-bold text-lg">المجاني</h3>
+              <p className="text-3xl font-extrabold my-4">0 جنيه</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                <li>• جزء قراءة ونص استماع كل يوم</li>
+                <li>• جزء قراءة ونص استماع في اليوم</li>
                 <li>• تصحيح كتابة واحد في اليوم</li>
               </ul>
               <Link href="/lesen" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
-                ابدأ مجاناً
+                ابدأ مجانًا
               </Link>
             </div>
 
@@ -190,14 +189,14 @@ export default function HomePage() {
                   plan.best ? "border-2 border-blue-600 bg-blue-50/30" : "border border-slate-200"
                 }`}
               >
-                {plan.best && <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلباً</span>}
+                {plan.best && <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلبًا</span>}
                 <h3 className="font-bold text-lg">{plan.nameAr}</h3>
                 <p className="text-3xl font-extrabold my-4">
-                  {plan.priceEGP} ج.م{" "}
+                  {plan.priceEGP} جنيه{" "}
                   <span className="text-sm font-normal text-slate-500">/ {plan.days} يوم</span>
                 </p>
                 <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                  <li>• كل الأقسام الأربعة بلا حدود يومية</li>
+                  <li>• الأقسام الأربعة من غير حد يومي</li>
                   <li>• امتحان كامل بالوقت</li>
                   <li>{plan.noteAr}</li>
                 </ul>
@@ -224,7 +223,7 @@ export default function HomePage() {
             >
               كلّمنا على واتساب
             </a>{" "}
-            وبنبعتلك طريقة التحويل والكود، والكود بيتفعّل من صفحة «تفعيل كود».
+            وبنبعتلك طريقة التحويل والكود، والكود بيتفعّل من صفحة «فعّل الكود».
           </p>
         </div>
       </section>
