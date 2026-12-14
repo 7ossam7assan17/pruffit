@@ -63,8 +63,12 @@ const HOEREN_MINUTES = 10;
 const SPRECHEN_SECONDS = 120;
 const MAX_PLAYS = 2;
 
-const SPRECHEN_TASK =
-  "Teil 1: Sich vorstellen. Stellen Sie sich bitte vor. Sie können über folgende Punkte sprechen: Name, Alter, Herkunft und Wohnort, Beruf, Sprachen, Familie, Hobbys und warum Sie Deutsch lernen.";
+// Teil 1 of the official paper, per level: B1 plans something together with the
+// partner, B2 holds a short talk. "Sich vorstellen" is not a B1 part.
+const SPRECHEN_TASK: Record<Level, string> = {
+  B1: "Teil 1: Etwas gemeinsam planen. Sie möchten mit Ihrem Partner für die Klasse ein Abschiedsfest organisieren. Machen Sie Vorschläge zu Ort, Termin und Essen, und reagieren Sie auf die Vorschläge Ihres Partners.",
+  B2: "Teil 1: Kurzvortrag. Halten Sie einen kurzen Vortrag zum Thema „Arbeiten im Homeoffice — Chance oder Risiko?“: Einleitung, Situation, Argumente mit Beispielen, eigene Meinung und Schluss.",
+};
 
 function fmt(seconds: number): string {
   const m = Math.floor(Math.max(0, seconds) / 60);
@@ -327,7 +331,7 @@ export default function ModellsatzClient() {
       const form = new FormData();
       form.append("audio", wav, "sprechen.wav");
       form.append("level", level);
-      form.append("taskPrompt", SPRECHEN_TASK);
+      form.append("taskPrompt", SPRECHEN_TASK[level]);
       const response = await fetch("/api/sprechen", { method: "POST", body: form });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "فشل التقييم");
@@ -723,7 +727,7 @@ export default function ModellsatzClient() {
               سجّل إجابتك في دقيقتين. لو الوقت خلص قبل ما تسلّم، التسجيل بيتوقف وبيتبعت لوحده.
             </p>
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4">
-              {SPRECHEN_TASK}
+              {SPRECHEN_TASK[level]}
             </div>
             {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mb-3">{sprechenError}</p>}
             {sprechenScore !== null ? (
