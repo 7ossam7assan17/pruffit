@@ -1,0 +1,160 @@
+// The living sentence map: the student drags the parts of a sentence into place,
+// the sentence rebuilds as the finger moves, and the case of a phrase changes the
+// moment it lands in a different slot — with the reason in Arabic underneath.
+// Only two scenarios so far, both taken straight from the grammar map.
+
+export type Rolle = "subjekt" | "verb" | "objekt" | "pp" | "zeit" | "art";
+
+export interface Chip {
+  id: string;
+  text: string;
+  rolle: Rolle;
+  /** Why this chip reads the way it does, shown once it is placed. */
+  grundAr?: string;
+  /** The case it carries, for the badge under the sentence. */
+  fall?: "Nominativ" | "Akkusativ" | "Dativ";
+}
+
+export interface Scenario {
+  id: string;
+  titelAr: string;
+  titelDe: string;
+  kurzAr: string;
+  slots: { id: string; labelAr: string }[];
+  chips: Chip[];
+  /** Arabic note per placed chip id, added under the sentence. */
+  hinweise: Record<string, string>;
+}
+
+const WECHSEL: Scenario = {
+  id: "wechsel",
+  titelAr: "حروف الجر المزدوجة",
+  titelDe: "Wechselpräpositionen",
+  kurzAr:
+    "نفس الفعل ونفس حرف الجر، والحالة بتتغير حسب المعنى: حركة ناحية حاجة (Wohin?) بتاخد Akkusativ، ومكان ثابت (Wo?) بياخد Dativ. اسحب الجزء الأخير وشوف الجملة بتتغير.",
+  slots: [
+    { id: "s1", labelAr: "الفاعل" },
+    { id: "s2", labelAr: "الفعل" },
+    { id: "s3", labelAr: "المفعول" },
+    { id: "s4", labelAr: "المكان / الاتجاه" },
+  ],
+  chips: [
+    { id: "w-ich", text: "Ich", rolle: "subjekt", fall: "Nominativ" },
+    { id: "w-haenge", text: "hänge", rolle: "verb" },
+    { id: "w-bild", text: "das Bild", rolle: "objekt", fall: "Akkusativ" },
+    {
+      id: "w-akk",
+      text: "an die Wand",
+      rolle: "pp",
+      fall: "Akkusativ",
+      grundAr: "حركة ناحية الحيطة (Wohin?) → Akkusativ، فالمؤنث بيبقى die Wand.",
+    },
+    {
+      id: "w-dat",
+      text: "an der Wand",
+      rolle: "pp",
+      fall: "Dativ",
+      grundAr: "مكان ثابت (Wo?) → Dativ، فالمؤنث بيبقى der Wand.",
+    },
+  ],
+  hinweise: {
+    "w-akk": "الفعل hängen هنا معناه إنك بتحط الصورة على الحيطة (حركة)، فبناخد Akkusativ: an die Wand.",
+    "w-dat": "نفس الفعل، بس المعنى إن الصورة معلّقة على الحيطة (مكان ثابت)، فبناخد Dativ: an der Wand.",
+  },
+};
+
+const TEKAMOLO: Scenario = {
+  id: "tekomolo",
+  titelAr: "ترتيب الجملة",
+  titelDe: "Satzstellung (TeKaMoLo)",
+  kurzAr:
+    "الفعل في المكان التاني دايماً، وبعده الترتيب المحايد: الزمن، ثم السبب، ثم الطريقة، ثم المكان. اسحب الأجزاء وغيّر الترتيب، وشوف الجملة والتفسير بيتغيروا معاك.",
+  slots: [
+    { id: "t1", labelAr: "١" },
+    { id: "t2", labelAr: "٢" },
+    { id: "t3", labelAr: "٣" },
+    { id: "t4", labelAr: "٤" },
+    { id: "t5", labelAr: "٥" },
+  ],
+  chips: [
+    { id: "k-ich", text: "Ich", rolle: "subjekt" },
+    { id: "k-fahre", text: "fahre", rolle: "verb" },
+    { id: "k-morgen", text: "morgen", rolle: "zeit" },
+    { id: "k-bus", text: "mit dem Bus", rolle: "art" },
+    { id: "k-berlin", text: "nach Berlin", rolle: "pp" },
+  ],
+  hinweise: {},
+};
+
+export const SCENARIOS: Scenario[] = [WECHSEL, TEKAMOLO];
+
+const ROLLE_AR: Record<Rolle, string> = {
+  subjekt: "فاعل",
+  verb: "فعل",
+  objekt: "مفعول",
+  pp: "مكان",
+  zeit: "زمن",
+  art: "طريقة",
+};
+
+export function rolleAr(rolle: Rolle): string {
+  return ROLLE_AR[rolle];
+}
+
+export function chipById(scenario: Scenario, id: string | null): Chip | null {
+  if (!id) return null;
+  return scenario.chips.find((chip) => chip.id === id) ?? null;
+}
+
+export interface OrderVerdict {
+  ok: boolean;
+  notes: string[];
+}
+
+// What the current order actually says, read off the placed chips only.
+export function judgeOrder(scenario: Scenario, placed: (string | null)[]): OrderVerdict {
+  const chips = placed.map((id) => chipById(scenario, id)).filter((chip): chip is Chip => Boolean(chip));
+  const notes: string[] = [];
+
+  if (chips.length === 0) return { ok: false, notes: [] };
+
+  if (scenario.id === "wechsel") {
+    const pp = chips.find((chip) => chip.rolle === "pp");
+    const verbIndex = placed.findIndex((id) => chipById(scenario, id)?.rolle === "verb");
+    if (verbIndex !== 1) {
+      notes.push("في الجملة الرئيسية الفعل لازم يبقى في المكان التاني.");
+    }
+    if (!pp) {
+      notes.push("ناقص جزء المكان: من غيره الجملة مش كاملة.");
+    }
+    return { ok: notes.length === 0, notes };
+  }
+
+  const verbIndex = placed.findIndex((id) => chipById(scenario, id)?.rolle === "verb");
+  if (verbIndex !== 1) notes.push("الفعل مش في المكان التاني، وده مش مسموح في الجملة الرئيسية.");
+
+  const order = chips.map((chip) => chip.rolle);
+  const positions: Record<string, number> = {};
+  order.forEach((rolle, index) => {
+    if (positions[rolle] === undefined) positions[rolle] = index;
+  });
+  const te = positions["zeit"];
+  const ka = positions["objekt"];
+  const mo = positions["art"];
+  const lo = positions["pp"];
+
+  if (te !== undefined && mo !== undefined && te > mo) {
+    notes.push("الزمن جه بعد الطريقة: الترتيب المحايد بيحط الزمن قبل الطريقة.");
+  }
+  if (mo !== undefined && lo !== undefined && mo > lo) {
+    notes.push("الطريقة جه بعد المكان: الترتيب المحايد بيحط الطريقة قبل المكان.");
+  }
+  if (te !== undefined && lo !== undefined && te > lo) {
+    notes.push("الزمن جه بعد المكان: الترتيب المحايد بيبدأ بالزمن.");
+  }
+  if (ka !== undefined && te !== undefined && ka < te) {
+    notes.push("السبب قبل الزمن مش الترتيب المحايد، بس ممكن لو عايز تركّز على السبب.");
+  }
+
+  return { ok: notes.length === 0, notes };
+}
