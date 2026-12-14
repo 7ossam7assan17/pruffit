@@ -171,39 +171,40 @@ set search_path = public
 as $$
 declare
   uid uuid := auth.uid();
-  row public.access_codes;
+  entry public.access_codes%rowtype;
   base timestamptz;
 begin
   if uid is null then
     return jsonb_build_object('ok', false, 'reason', 'signed_out');
   end if;
 
-  select * into row from public.access_codes
-  where upper(code) = upper(trim(p_code))
+  select * into entry
+  from public.access_codes c
+  where upper(c.code) = upper(btrim(p_code))
   for update;
 
-  if not found then
+  if entry.code is null then
     return jsonb_build_object('ok', false, 'reason', 'not_found');
   end if;
-  if row.expires_at is not null and row.expires_at < now() then
+  if entry.expires_at is not null and entry.expires_at < now() then
     return jsonb_build_object('ok', false, 'reason', 'code_expired');
   end if;
-  if row.used_count >= row.max_uses then
+  if entry.used_count >= entry.max_uses then
     return jsonb_build_object('ok', false, 'reason', 'code_used');
   end if;
 
-  select max(expires_at) into base
-  from public.subscriptions
-  where user_id = uid and status = 'active' and expires_at > now();
+  select max(s.expires_at) into base
+  from public.subscriptions s
+  where s.user_id = uid and s.status = 'active' and s.expires_at > now();
 
   base := coalesce(base, now());
 
   insert into public.subscriptions (user_id, plan, starts_at, expires_at, status, source)
-  values (uid, row.plan, now(), base + make_interval(days => row.duration_days), 'active', 'code');
+  values (uid, entry.plan, now(), base + make_interval(days => entry.duration_days), 'active', 'code');
 
-  update public.access_codes set used_count = used_count + 1 where code = row.code;
+  update public.access_codes set used_count = used_count + 1 where code = entry.code;
 
-  return jsonb_build_object('ok', true, 'plan', row.plan, 'expiresAt', base + make_interval(days => row.duration_days));
+  return jsonb_build_object('ok', true, 'plan', entry.plan, 'expiresAt', base + make_interval(days => entry.duration_days));
 end;
 $$;
 

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
-import { createCodes } from "@/lib/access";
+import { createCodes, listCodes, type CodeRow } from "@/lib/access";
 import { PLANS } from "@/lib/plans";
 
 // Authoring panel. The gate is the database, not this component: the row in
@@ -96,6 +96,9 @@ export default function PanelClient() {
   const [codeCount, setCodeCount] = useState(5);
   const [codeDays, setCodeDays] = useState(PLANS[0].days);
   const [generated, setGenerated] = useState<string[]>([]);
+  const [codeUses, setCodeUses] = useState(1);
+  const [codeRows, setCodeRows] = useState<CodeRow[]>([]);
+  const [copied, setCopied] = useState("");
   const [codeMessage, setCodeMessage] = useState("");
   const [views, setViews] = useState<{ path: string; count: number }[]>([]);
   const [viewsTotal, setViewsTotal] = useState(0);
@@ -179,6 +182,22 @@ export default function PanelClient() {
       active = false;
     };
   }, [allowed]);
+
+  useEffect(() => {
+    if (!allowed) return;
+    void listCodes().then(setCodeRows);
+  }, [allowed, generated]);
+
+  async function copy(text: string, label: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(label);
+      window.setTimeout(() => setCopied(""), 1500);
+    } catch {
+      setCopied("المتصفح منع النسخ — حدد النص بإيدك.");
+      window.setTimeout(() => setCopied(""), 2500);
+    }
+  }
 
   const grouped = useMemo(() => {
     const map = new Map<string, ExerciseRow[]>();
@@ -363,7 +382,7 @@ export default function PanelClient() {
         <div className="space-y-6">
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
           <h2 className="text-lg font-semibold text-slate-900">أكواد التفعيل</h2>
-          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <label className="block text-sm">
               <span className="text-slate-600">الباقة</span>
               <select
@@ -377,7 +396,7 @@ export default function PanelClient() {
               >
                 {PLANS.map((plan) => (
                   <option key={plan.id} value={plan.id}>
-                    {plan.nameAr}
+                    {plan.nameAr} — {plan.priceEGP} جنيه / {plan.days} يوم
                   </option>
                 ))}
               </select>
@@ -385,29 +404,38 @@ export default function PanelClient() {
             <label className="block text-sm">
               <span className="text-slate-600">عدد الأكواد</span>
               <input
-                type="number"
-                min={1}
-                max={100}
+                type="text"
+                inputMode="numeric"
                 value={codeCount}
-                onChange={(event) => setCodeCount(Number(event.target.value))}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+                onChange={(event) => setCodeCount(Number(event.target.value.replace(/\D/g, "")) || 1)}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
               />
             </label>
             <label className="block text-sm">
               <span className="text-slate-600">المدة (يوم)</span>
               <input
-                type="number"
-                min={1}
+                type="text"
+                inputMode="numeric"
                 value={codeDays}
-                onChange={(event) => setCodeDays(Number(event.target.value))}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+                onChange={(event) => setCodeDays(Number(event.target.value.replace(/\D/g, "")) || 0)}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
+              />
+            </label>
+            <label className="block text-sm">
+              <span className="text-slate-600">استخدامات لكل كود</span>
+              <input
+                type="text"
+                inputMode="numeric"
+                value={codeUses}
+                onChange={(event) => setCodeUses(Number(event.target.value.replace(/\D/g, "")) || 1)}
+                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
               />
             </label>
           </div>
           <button
             onClick={async () => {
               setCodeMessage("");
-              const result = await createCodes(codePlan, codeCount, codeDays, 1);
+              const result = await createCodes(codePlan, codeCount, codeDays, codeUses);
               if (!result.ok) {
                 setCodeMessage(`مش قادر أولّد: ${result.reason ?? "خطأ"}`);
                 return;
@@ -420,14 +448,68 @@ export default function PanelClient() {
             ولّد أكواد
           </button>
           {codeMessage && <p className="mt-2 text-sm text-slate-600">{codeMessage}</p>}
+          {codeRows.length > 0 && (
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-right text-xs">
+                <thead className="text-slate-500">
+                  <tr>
+                    <th className="p-2">الكود</th>
+                    <th className="p-2">الباقة</th>
+                    <th className="p-2">اتعمل</th>
+                    <th className="p-2">الاستخدام</th>
+                    <th className="p-2">مين فعّله</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {codeRows.slice(0, 30).map((row) => (
+                    <tr key={row.code} className="border-t border-slate-100">
+                      <td dir="ltr" className="p-2 font-mono">{row.code}</td>
+                      <td className="p-2">{row.plan}</td>
+                      <td className="p-2 text-slate-500">{new Date(row.createdAt).toLocaleDateString("ar-EG")}</td>
+                      <td className="p-2">
+                        {row.usedCount}/{row.maxUses}
+                      </td>
+                      <td className="p-2 text-slate-600">
+                        {row.redemptions.length === 0
+                          ? "لسه"
+                          : row.redemptions
+                              .map((r) => `${r.email ?? "—"} (${new Date(r.at).toLocaleDateString("ar-EG")})`)
+                              .join("، ")}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+
           {generated.length > 0 && (
             <div className="mt-3 rounded-xl bg-slate-50 p-3">
               <p className="text-xs text-slate-500">انسخهم دلوقتي — مش هيتعرضوا تاني في الصفحة دي.</p>
               <ul dir="ltr" className="mt-2 space-y-1 font-mono text-sm text-slate-800">
                 {generated.map((code) => (
-                  <li key={code}>{code}</li>
+                  <li key={code} className="flex items-center justify-between gap-2">
+                    <span>{code}</span>
+                    <button
+                      onClick={() => void copy(code, code)}
+                      className="rounded-lg border border-slate-300 px-2 py-0.5 text-xs font-sans text-slate-700"
+                    >
+                      نسخ
+                    </button>
+                  </li>
                 ))}
               </ul>
+              <button
+                onClick={() => void copy(generated.join("\n"), "all")}
+                className="mt-2 rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white"
+              >
+                انسخ الكل
+              </button>
+              {copied && (
+                <p className="mt-2 text-xs text-emerald-700">
+                  {copied === "all" ? "اتنسخوا كلهم." : `اتنسخ ${copied}.`}
+                </p>
+              )}
             </div>
           )}
         </section>

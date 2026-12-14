@@ -82,3 +82,48 @@ export function reasonAr(reason?: string | null): string {
   if (!reason) return "";
   return REASON_AR[reason] ?? "حصلت مشكلة، جرّب تاني.";
 }
+
+export interface CodeRow {
+  code: string;
+  plan: string;
+  durationDays: number;
+  maxUses: number;
+  usedCount: number;
+  createdAt: string;
+  redemptions: { email: string | null; at: string }[];
+}
+
+export async function listCodes(): Promise<CodeRow[]> {
+  const sb = supabase();
+  if (!sb) return [];
+  const { data: codes } = await sb
+    .from("access_codes")
+    .select("code,plan,duration_days,max_uses,used_count,created_at")
+    .order("created_at", { ascending: false })
+    .limit(200);
+  if (!codes) return [];
+  const { data: redemptions } = await sb
+    .from("code_redemptions")
+    .select("code,email,redeemed_at")
+    .order("redeemed_at", { ascending: false })
+    .limit(500);
+
+  const byCode = new Map<string, { email: string | null; at: string }[]>();
+  for (const row of (redemptions ?? []) as { code: string; email: string | null; redeemed_at: string }[]) {
+    const list = byCode.get(row.code) ?? [];
+    list.push({ email: row.email, at: row.redeemed_at });
+    byCode.set(row.code, list);
+  }
+
+  return (codes as { code: string; plan: string; duration_days: number; max_uses: number; used_count: number; created_at: string }[]).map(
+    (row) => ({
+      code: row.code,
+      plan: row.plan,
+      durationDays: row.duration_days,
+      maxUses: row.max_uses,
+      usedCount: row.used_count,
+      createdAt: row.created_at,
+      redemptions: byCode.get(row.code) ?? [],
+    }),
+  );
+}
