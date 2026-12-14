@@ -213,6 +213,21 @@ export default function StartClient() {
 
   const simulationDone = results.some((result) => result.kind === "full-exam");
 
+  // The simulation is read with the same 80% threshold as the placement test, so
+  // the two numbers can be compared instead of each using its own yardstick.
+  const simulation = useMemo(() => {
+    const exam = results.filter((result) => result.kind === "full-exam");
+    if (exam.length === 0) return null;
+    const latest = exam.reduce((newest, item) => (item.createdAt > newest.createdAt ? item : newest), exam[0]);
+    const sameAttempt = exam.filter((item) => Math.abs(item.createdAt - latest.createdAt) < 30 * 60 * 1000);
+    const scored = sameAttempt.filter((item) => item.maxScore > 0);
+    if (scored.length === 0) return null;
+    const avg = Math.round(
+      scored.reduce((sum, item) => sum + (item.score / item.maxScore) * 100, 0) / scored.length,
+    );
+    return { band: latest.level, avg, sections: scored.length, qualifies: avg >= BAND_THRESHOLD_PCT };
+  }, [results]);
+
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="border-b border-slate-200 bg-white">
@@ -507,10 +522,29 @@ export default function StartClient() {
               <p className="mt-1 text-sm text-slate-700">
                 امتحان كامل بالوقت من غير أي مساعدة. نتيجته بتدخل «تقدمي» وبتعيد بناء الخطة على أضعف الأقسام الجديدة.
               </p>
-              {simulationDone ? (
-                <p className="mt-2 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
-                  عندك محاكاة مسجلة، والخطة فوق مبنية على أضعف أقسامك فيها.
-                </p>
+              {simulationDone && simulation ? (
+                <div className="mt-2 space-y-2">
+                  <p className="rounded-xl bg-slate-50 p-3 text-sm text-slate-800">
+                    آخر محاكاة (<span dir="ltr">{simulation.band}</span>): متوسط{" "}
+                    <span dir="ltr" className="font-bold">{simulation.avg}%</span> على{" "}
+                    <span dir="ltr">{simulation.sections}</span> أقسام —{" "}
+                    {simulation.qualifies ? (
+                      <span className="font-semibold text-emerald-700">
+                        عدّت عتبة {BAND_THRESHOLD_PCT}٪، فالمحاكاة بتدعم مستوى {simulation.band}.
+                      </span>
+                    ) : (
+                      <span className="font-semibold text-amber-700">
+                        أقل من عتبة {BAND_THRESHOLD_PCT}٪، فمستواك فضل من امتحان المستوى.
+                      </span>
+                    )}
+                  </p>
+                  <p className="text-xs text-slate-500">
+                    علامة النجاح في كل جزء (٦٠ من ١٠٠) هي علامة جوته الرسمية؛ العتبة {BAND_THRESHOLD_PCT}٪ بتاعة تصنيف المستوى بس.
+                  </p>
+                  <p className="rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
+                    الخطة فوق مبنية على أضعف أقسامك في المحاكاة.
+                  </p>
+                </div>
               ) : (
                 <Link href="/pruefung" className="mt-3 block rounded-xl bg-slate-900 py-2.5 text-center text-sm font-semibold text-white">
                   ابدأ المحاكاة الكاملة
