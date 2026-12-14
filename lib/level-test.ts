@@ -8,12 +8,13 @@ export type TestLevel = "A2" | "B1" | "B2";
 export interface LevelQuestion {
   id: string;
   level: TestLevel;
+  group: GroupId;
   prompt: string;
   options: string[];
   correctIndex: number;
-  /** Arabic tag the weakness list is built from. */
+  /** The sub-point inside the group (Arabic); the weakness list is built from it. */
   tag: string;
-  /** The grammar-map node this tag points at. */
+  /** The grammar-map node this sub-point points at. */
   knoten: string;
 }
 
@@ -35,18 +36,6 @@ export const GROUPS: GroupDef[] = [
   { id: "verben", ar: "الأفعال", de: "Verben" },
 ];
 
-export interface LevelQuestion {
-  id: string;
-  level: TestLevel;
-  group: GroupId;
-  prompt: string;
-  options: string[];
-  correctIndex: number;
-  /** The sub-point inside the group (Arabic). */
-  tag: string;
-  /** The grammar-map node this sub-point points at. */
-  knoten: string;
-}
 
 export const LEVEL_QUESTIONS: LevelQuestion[] = [
   // Zeiten — 4
