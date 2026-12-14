@@ -34,9 +34,12 @@ export const SCHREIBEN_PART_MINUTES: Record<PaperLevel, number[]> = {
   B1: [20, 20, 20],
   B2: [50, 25],
 };
+// Goethe gives an approximate clock per task for Sprechen (B1: 3+3+2, B2: 4+5
+// minutes, bfu.goethe.de Modellsatz pages), so these are the official figures,
+// not our own division.
 export const SPRECHEN_PART_MINUTES: Record<PaperLevel, number[]> = {
-  B1: [3, 7, 5],
-  B2: [8, 7],
+  B1: [3, 3, 2],
+  B2: [4, 5],
 };
 
 export interface ReadingPartGroup {
@@ -130,21 +133,22 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
   B1: [
     {
       key: "b1-s1",
-      titleAr: "الجزء 1 — تقديم نفسك",
-      titleDe: "Teil 1 — Sich vorstellen",
-      noteAr: "بتقدم نفسك في دقيقة ونص: الاسم، المكان، الشغل أو الدراسة، الهوايات.",
+      titleAr: "الجزء 1 — التخطيط المشترك",
+      titleDe: "Teil 1 — Gemeinsam etwas planen",
+      noteAr:
+        "بتخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: بتقترح، وبتاخد رأيه، وبتوصلوا لقرار مع بعض. (تقديم نفسك مش جزء رسمي في B1.)",
       examiner_de: [
-        "Guten Tag. Wie heißen Sie?",
-        "Woher kommen Sie?",
-        "Was machen Sie beruflich oder was studieren Sie?",
-        "Was machen Sie gern in Ihrer Freizeit?",
+        "Wir möchten für unseren Deutschkurs etwas planen. Wann und wo sollen wir uns treffen?",
+        "Was sollen wir mitbringen, und wer kümmert sich um was?",
+        "Was meinen Sie zu meinem Vorschlag?",
+        "Sind Sie damit einverstanden, oder haben Sie eine andere Idee?",
       ],
     },
     {
       key: "b1-s2",
       titleAr: "الجزء 2 — عرض موضوع",
-      titleDe: "Teil 2 — Etwas präsentieren",
-      noteAr: "بتختار موضوع وتقدم عنه عرض قصير، وبعدها بتجاوب على سؤالين.",
+      titleDe: "Teil 2 — Ein Thema präsentieren",
+      noteAr: "بتختار موضوع وتقدم عنه عرض قصير في حوالي ٣ دقايق، وبعدها بتجاوب على أسئلة.",
       examiner_de: [
         "Präsentieren Sie bitte Ihr Thema. Wie heißt Ihr Thema?",
         "Warum haben Sie dieses Thema gewählt?",
@@ -154,9 +158,9 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
     },
     {
       key: "b1-s3",
-      titleAr: "الجزء 3 — رد فعل ومناقشة",
-      titleDe: "Teil 3 — Feedback geben",
-      noteAr: "بتسمع عرض زميلك وبتديه ملاحظة، وبعدها بتجاوب على سؤال.",
+      titleAr: "الجزء 3 — عن موضوع زميلك",
+      titleDe: "Teil 3 — Über das Thema der Partnerin sprechen",
+      noteAr: "بتتكلم عن موضوع زميلك في حوالي دقيقتين: بتقول رأيك، وبتدّي ملاحظة، وبتجاوب على أسئلته.",
       examiner_de: [
         "Was hat Ihnen am Vortrag Ihrer Partnerin gefallen?",
         "Was würden Sie anders machen?",
@@ -169,7 +173,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       key: "b2-s1",
       titleAr: "الجزء 1 — عرض قصير",
       titleDe: "Teil 1 — Kurzvortrag",
-      noteAr: "عرض من ٤ دقايق عن موضوع من قايمة، بترتيب ثابت: مقدمة، خبرات، بلدك، إيجابيات وسلبيات، خاتمة.",
+      noteAr: "عرض في حوالي ٤ دقايق عن موضوع من قايمة، بترتيب ثابت: مقدمة، خبرات، بلدك، إيجابيات وسلبيات، خاتمة، وبعدها بتتكلم مع زميلك عن موضوعك.",
       examiner_de: [
         "Stellen Sie Ihr Thema kurz vor.",
         "Welche Erfahrungen haben Sie mit diesem Thema gemacht?",
@@ -182,7 +186,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       key: "b2-s2",
       titleAr: "الجزء 2 — مناقشة مع الشريك",
       titleDe: "Teil 2 — Diskussion",
-      noteAr: "مناقشة مع زميل: بتتفق وبتختلف وبتدعم رأيك بأمثلة.",
+      noteAr: "مناقشة مع زميل في حوالي ٥ دقايق: بتتفق وبتختلف وبتدعم رأيك بأمثلة.",
       examiner_de: [
         "Was denken Sie über diesen Vorschlag?",
         "Stimmen Sie zu oder nicht? Warum?",

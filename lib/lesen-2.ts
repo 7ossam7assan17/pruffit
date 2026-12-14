@@ -209,7 +209,7 @@ h) Möbelhaus „Eiche“: Lieferung und Aufbau von Möbeln, auch am Wochenende.
     part: 4,
     title: "B1 · Teil 4 — نص 1 من 1 — تعليقات عن الهاتف في المدرسة",
     instruction_ar:
-      "اقرأ التعليقات ثم اقرر: هل التعليق مؤيد (Ja) أم معارض (Nein) للهاتف في المدرسة؟",
+      "اقرأ التعليقات ثم اقرر لكل جملة: هل رأي صاحب التعليق مطابق للجملة (Ja) أم مخالف لها (Nein)؟",
     passage: `a) Sibel: Handys gehören nicht in die Schule. In der Pause sehe ich nur Köpfe, die auf Bildschirme schauen. Früher haben wir Fußball gespielt oder Karten. Man kann den Eltern ja eine Nummer im Sekretariat geben, dann ist jeder erreichbar.
 
 b) Karim: Ich verstehe die Aufregung nicht. Mein Sohn nutzt sein Handy im Unterricht für Wörterbücher und für Aufgaben. Verbote lösen kein Problem, sie verschieben es nur. Besser wäre: klare Regeln und ein Fach „Medien“.

@@ -55,7 +55,7 @@ export const SCENARIOS: GespraechScenario[] = [
     ],
     openingDe:
       "Hallo, kommen Sie rein. Das ist die Wohnung — 48 Quadratmeter, zwei Zimmer. Haben Sie die Anzeige gelesen?",
-    tipsAr: ["اسأل عن الكاولتي والنبيّن كوستن", "قول شغلك ومدة السكن", "اسأل عن ميعاد الدخول"],
+    tipsAr: ["اسأل عن التأمين (Kaution) والمصاريف الإضافية (Nebenkosten)", "قول شغلك ومدة السكن", "اسأل عن ميعاد الدخول"],
   },
   {
     id: "bewerbungsgespraech",
