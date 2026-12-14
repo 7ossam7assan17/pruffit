@@ -8,7 +8,7 @@ export const READING_EXTRA: ReadingPart[] = [
     id: "x-b1-teil2-fahrrad",
     level: "B1",
     part: 2,
-    title: "B1 · Teil 2 — نص إضافي 1 — مقال عن الدراجة بدل العربية في بلدة صغيرة",
+    title: "مقال عن الدراجة بدل العربية في بلدة صغيرة",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
     passage: `Fahrrad statt Auto: Wie eine Kleinstadt sich verändert hat
@@ -69,7 +69,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
     id: "x-b1-teil4-homeoffice",
     level: "B1",
     part: 4,
-    title: "B1 · Teil 4 — نص إضافي 1 — آراء أربعة أشخاص عن الشغل من البيت",
+    title: "آراء أربعة أشخاص عن الشغل من البيت",
     instruction_ar:
       "اقرأ آراء الأشخاص الأربعة، ثم اقرر لكل جملة: هل يوافق عليها أحد الأشخاص (Ja) أم لا يوافق عليها أحد (Nein)؟ النص تدريب على نمط الامتحان.",
     passage: `Vier Meinungen: Arbeiten von zu Hause
@@ -116,7 +116,7 @@ Jonas (24, Student und Werkstudent): Ich arbeite lieber im Büro, weil ich dort 
     id: "x-b2-teil2-ehrenamt",
     level: "B2",
     part: 2,
-    title: "B2 · Teil 2 — نص إضافي 1 — مقال عن العمل التطوعي في الشركات",
+    title: "مقال عن العمل التطوعي في الشركات",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
     passage: `Wenn Firmen ihre Mitarbeiter freistellen
@@ -186,7 +186,7 @@ Fachleute warnen zudem davor, soziales Engagement als Werbemaßnahme zu planen. 
     id: "x-b2-teil4-vier-tage",
     level: "B2",
     part: 4,
-    title: "B2 · Teil 4 — نص إضافي 1 — آراء عن أسبوع العمل أربعة أيام",
+    title: "آراء عن أسبوع العمل أربعة أيام",
     instruction_ar:
       "اقرأ الآراء ثم اقرر لكل جملة: هل يوافق عليها أحد الأشخاص (Ja) أم لا يوافق عليها أحد (Nein)؟ النص تدريب على نمط الامتحان.",
     passage: `Vier Meinungen: Die Vier-Tage-Woche
