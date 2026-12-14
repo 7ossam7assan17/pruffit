@@ -6,6 +6,7 @@ import { saveResult } from "@/lib/results";
 
 import { READING_TESTS, type Question } from "@/lib/lesen-data";
 import { SectionChip } from "@/app/components/Section";
+import TapWords from "@/app/components/TapWords";
 
 export default function LesenClient() {
   const [selectedTestId, setSelectedTestId] = useState(READING_TESTS[0].id);
@@ -119,12 +120,10 @@ export default function LesenClient() {
               المستوى {currentTest.level}
             </span>
             <p className="text-sm text-slate-600 mb-4">{currentTest.instruction_ar}</p>
-            <div
-              dir="ltr"
-              className="p-5 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-line"
-            >
-              {currentTest.passage}
-            </div>
+            <TapWords
+              text={currentTest.passage}
+              className="p-5 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800"
+            />
           </div>
 
           {/* Questions */}

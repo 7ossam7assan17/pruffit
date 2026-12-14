@@ -6,6 +6,7 @@ import { saveResult } from "@/lib/results";
 
 import { ALL_ITEMS, TEXTS, type HoerenItem, type HoerenText } from "@/lib/hoeren-data";
 import { SectionChip } from "@/app/components/Section";
+import TapWords from "@/app/components/TapWords";
 
 const MAX_PLAYS = 2;
 
@@ -184,9 +185,10 @@ export default function HoerenClient() {
                 {submitted && (
                   <div className="mt-4">
                     <h3 className="text-xs font-bold text-slate-500 mb-1">النص اللي اتسمع:</h3>
-                    <p dir="ltr" className="text-sm leading-relaxed text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-4">
-                      {text.transcript_de}
-                    </p>
+                    <TapWords
+                      text={text.transcript_de}
+                      className="text-sm leading-relaxed text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-4"
+                    />
                   </div>
                 )}
               </section>

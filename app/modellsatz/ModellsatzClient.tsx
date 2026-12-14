@@ -6,6 +6,7 @@ import { toWav } from "@/lib/audio";
 import { READING_TESTS } from "@/lib/lesen-data";
 import { TEXTS } from "@/lib/hoeren-data";
 import { saveResult } from "@/lib/results";
+import TapWords from "@/app/components/TapWords";
 
 type Level = "B1" | "B2";
 type Stage = "intro" | "lesen" | "hoeren" | "schreiben" | "sprechen" | "done";
@@ -558,12 +559,10 @@ export default function ModellsatzClient() {
               <span className="text-xs text-slate-500">{lesenTest.questions.length} أسئلة</span>
             </div>
             <p className="text-sm text-slate-600 mb-3">{lesenTest.instruction_ar}</p>
-            <div
-              dir="ltr"
-              className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-line mb-4 text-left"
-            >
-              {lesenTest.passage}
-            </div>
+            <TapWords
+              text={lesenTest.passage}
+              className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4"
+            />
             <div className="space-y-4">
               {lesenTest.questions.map((question) => (
                 <div key={question.id}>
