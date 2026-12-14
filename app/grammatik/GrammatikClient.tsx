@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
 import { saveResult } from "@/lib/results";
+import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
 const STORE_KEY = "pruffit.grammatik.v1";
 
@@ -178,6 +179,7 @@ export default function GrammatikClient() {
             كل قواعد B1 وB2 اللي بتجيلك في الامتحان على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب
             عليها.
           </p>
+          <p className="mt-1 text-xs text-slate-500">{leilIntroAr()}</p>
         </div>
         <Link href="/fortschritt" className="rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
           رجوع لتقدمي
@@ -355,6 +357,7 @@ export default function GrammatikClient() {
             </div>
 
             <h3 className="mt-4 text-sm font-semibold text-slate-900">تدريبات</h3>
+            <p className="text-xs text-slate-500">الشرح والتدريبات دي من {LEIL_DE}.</p>
             <div className="mt-2 space-y-3">
               {openNode.uebungen.map((exercise) => {
                 const picked = answers[exercise.id];

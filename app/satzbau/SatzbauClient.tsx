@@ -91,6 +91,13 @@ export default function SatzbauClient() {
     const targetSlot = slotIndex !== null ? scenario.slots[slotIndex] : null;
     // A part only lands in a slot that matches what it is: "nach Berlin" is a
     // place, so it cannot sit in the time slot and produce a wrong warning.
+    if (chip && chip.korrekt === false) {
+      setReject(chip.ablehnungAr ?? `«${chip.text}» مش صح في الجملة دي.`);
+      setDrag(null);
+      setHoverSlot(null);
+      window.setTimeout(() => setReject(""), 6000);
+      return;
+    }
     if (chip && targetSlot?.rolle && targetSlot.rolle !== chip.rolle) {
       setReject(`«${chip.text}» جزء ${rolleAr(chip.rolle)} — الخانة دي ${targetSlot.labelAr}.`);
       setDrag(null);
@@ -270,7 +277,7 @@ export default function SatzbauClient() {
         {/* why the case is what it is */}
         <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
           <p className="mb-2 text-xs font-semibold text-slate-500">ليه الجملة اتكتبت كده؟</p>
-          {scenario.id === "wechsel" ? (
+          {scenario.id === "wechsel" || scenario.id === "wechsel-dat" ? (
             ppChip ? (
               <div className="space-y-2">
                 <div className="flex items-center gap-2">

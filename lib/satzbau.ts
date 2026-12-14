@@ -13,6 +13,9 @@ export interface Chip {
   grundAr?: string;
   /** The case it carries, for the badge under the sentence. */
   fall?: "Nominativ" | "Akkusativ" | "Dativ";
+  /** false when this form cannot stand in this sentence; the reason is shown. */
+  korrekt?: boolean;
+  ablehnungAr?: string;
 }
 
 export interface Scenario {
@@ -28,10 +31,10 @@ export interface Scenario {
 
 const WECHSEL: Scenario = {
   id: "wechsel",
-  titelAr: "حروف الجر المزدوجة",
-  titelDe: "Wechselpräpositionen",
+  titelAr: "حروف الجر المزدوجة — حركة",
+  titelDe: "Wechselpräpositionen + Akkusativ",
   kurzAr:
-    "نفس الفعل ونفس حرف الجر، والحالة بتتغير حسب المعنى: حركة ناحية حاجة (Wohin?) بتاخد Akkusativ، ومكان ثابت (Wo?) بياخد Dativ. اسحب الجزء الأخير وشوف الجملة بتتغير.",
+    "الفعل hängen هنا متعدي: بتحط حاجة على حاجة، وفيه حركة ناحية هدف (Wohin?). عشان كده الحالة Akkusativ: an die Wand. جرّب تسحب «an der Wand» وشوف المحرك بيرفضها وليه.",
   slots: [
     { id: "s1", labelAr: "الفاعل", labelDe: "Subjekt", rolle: "subjekt" },
     { id: "s2", labelAr: "الفعل", labelDe: "Verb", rolle: "verb" },
@@ -47,6 +50,7 @@ const WECHSEL: Scenario = {
       text: "an die Wand",
       rolle: "pp",
       fall: "Akkusativ",
+      korrekt: true,
       grundAr: "حركة ناحية الحيطة (Wohin?) → Akkusativ، فالمؤنث بيبقى die Wand.",
     },
     {
@@ -54,12 +58,50 @@ const WECHSEL: Scenario = {
       text: "an der Wand",
       rolle: "pp",
       fall: "Dativ",
-      grundAr: "مكان ثابت (Wo?) → Dativ، فالمؤنث بيبقى der Wand.",
+      korrekt: false,
+      ablehnungAr:
+        "«an der Wand» مينفعش هنا: hängen في الجملة دي متعدي (بعلّق حاجة) وفيه حركة ناحية هدف، فالصح Akkusativ — an die Wand. الـDativ بييجي مع الفعل غير المتعدي: Das Bild hängt an der Wand.",
     },
   ],
   hinweise: {
-    "w-akk": "الفعل hängen هنا معناه إنك بتحط الصورة على الحيطة (حركة)، فبناخد Akkusativ: an die Wand.",
-    "w-dat": "نفس الفعل، بس المعنى إن الصورة معلّقة على الحيطة (مكان ثابت)، فبناخد Dativ: an der Wand.",
+    "w-akk": "الفعل hängen هنا متعدي وفيه حركة ناحية الحيطة (Wohin?) → Akkusativ: an die Wand.",
+  },
+};
+
+const WECHSEL_DAT: Scenario = {
+  id: "wechsel-dat",
+  titelAr: "حروف الجر المزدوجة — مكان",
+  titelDe: "Wechselpräpositionen + Dativ",
+  kurzAr:
+    "هنا الفعل hängt غير متعدي: الصورة نفسها معلّقة على الحيطة، مفيش حركة ناحية هدف، فيه مكان ثابت (Wo?). عشان كده الحالة Dativ: an der Wand. جرّب تسحب «an die Wand» وشوف الرفض.",
+  slots: [
+    { id: "d1", labelAr: "الفاعل", labelDe: "Subjekt", rolle: "subjekt" },
+    { id: "d2", labelAr: "الفعل", labelDe: "Verb", rolle: "verb" },
+    { id: "d3", labelAr: "المكان", labelDe: "Ort", rolle: "pp" },
+  ],
+  chips: [
+    { id: "d-bild", text: "Das Bild", rolle: "subjekt", fall: "Nominativ" },
+    { id: "d-haengt", text: "hängt", rolle: "verb" },
+    {
+      id: "d-dat",
+      text: "an der Wand",
+      rolle: "pp",
+      fall: "Dativ",
+      korrekt: true,
+      grundAr: "مكان ثابت (Wo?) → Dativ، فالمؤنث بيبقى der Wand.",
+    },
+    {
+      id: "d-akk",
+      text: "an die Wand",
+      rolle: "pp",
+      fall: "Akkusativ",
+      korrekt: false,
+      ablehnungAr:
+        "«an die Wand» مينفعش هنا: hängt غير متعدي وبيوصف مكان ثابت، فالصح Dativ — an der Wand. الـAkkusativ بييجي مع الحركة: Ich hänge das Bild an die Wand.",
+    },
+  ],
+  hinweise: {
+    "d-dat": "الفعل hängt غير متعدي وبيوصف مكان ثابت (Wo?) → Dativ: an der Wand.",
   },
 };
 
@@ -86,7 +128,7 @@ const TEKAMOLO: Scenario = {
   hinweise: {},
 };
 
-export const SCENARIOS: Scenario[] = [WECHSEL, TEKAMOLO];
+export const SCENARIOS: Scenario[] = [WECHSEL, WECHSEL_DAT, TEKAMOLO];
 
 const ROLLE_AR: Record<Rolle, string> = {
   subjekt: "فاعل",
@@ -118,7 +160,7 @@ export function judgeOrder(scenario: Scenario, placed: (string | null)[]): Order
 
   if (chips.length === 0) return { ok: false, notes: [] };
 
-  if (scenario.id === "wechsel") {
+  if (scenario.id === "wechsel" || scenario.id === "wechsel-dat") {
     const pp = chips.find((chip) => chip.rolle === "pp");
     const verbIndex = placed.findIndex((id) => chipById(scenario, id)?.rolle === "verb");
     if (verbIndex !== 1) {
