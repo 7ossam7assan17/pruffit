@@ -55,6 +55,7 @@ export default function GespraechClient() {
   const [finalArmed, setFinalArmed] = useState(false);
   const [result, setResult] = useState<GespraechResult | null>(null);
   const [voiceState, setVoiceState] = useState<"idle" | "loading" | "playing">("idle");
+  const [typed, setTyped] = useState("");
 
   const historyRef = useRef<Turn[]>([]);
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -162,7 +163,14 @@ export default function GespraechClient() {
     if (recorderRef.current && recorderRef.current.state !== "inactive") recorderRef.current.stop();
   }
 
-  async function sendTurn(wav: Blob) {
+  async function sendTyped() {
+    const text = typed.trim();
+    if (!text || !scenario) return;
+    setTyped("");
+    await sendTurn(null, text);
+  }
+
+  async function sendTurn(wav: Blob | null, typedText?: string) {
     if (!scenario) return;
     const nextTurn = turnRef.current + 1;
     const action = finalArmed || nextTurn >= MAX_TURNS ? "final" : "reply";
@@ -173,7 +181,8 @@ export default function GespraechClient() {
     try {
       const form = new FormData();
       form.append("action", action);
-      form.append("audio", wav, "gespraech.wav");
+      if (wav) form.append("audio", wav, "gespraech.wav");
+      if (typedText) form.append("textDe", typedText);
       form.append("level", scenario.level);
       form.append("roleDe", scenario.roleDe);
       form.append("situationDe", scenario.situationDe);
@@ -357,6 +366,29 @@ export default function GespraechClient() {
                 >
                   {finalArmed ? "سجّل جملة الختام" : "سجّل ردك بالألماني"}
                 </button>
+              )}
+
+              {!busy && (
+                <div className="mt-2 flex gap-2">
+                  <input
+                    value={typed}
+                    onChange={(event) => setTyped(event.target.value)}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter") void sendTyped();
+                    }}
+                    dir="ltr"
+                    placeholder="…أو اكتب ردك بالألماني"
+                    className="flex-1 text-sm border border-slate-300 rounded-xl px-3 py-2.5 text-left"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => void sendTyped()}
+                    disabled={!typed.trim()}
+                    className="text-xs font-semibold bg-slate-900 disabled:opacity-40 text-white px-4 py-2.5 rounded-xl transition"
+                  >
+                    ابعت
+                  </button>
+                </div>
               )}
 
               {!finalArmed && !busy && (
