@@ -99,7 +99,7 @@ export default function HoerenClient() {
                 </span>
               </div>
               <h1 className="text-xl font-bold">
-                {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : "ثلاثة نصوص B2، كل نص تسمعه مرتين"}
+                {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص B2، كل نص تسمعه مرتين`}
               </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                 كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
