@@ -9,6 +9,7 @@ export interface HoerenItem {
 
 export interface HoerenText {
   id: string;
+  level: "B1" | "B2";
   title: string;
   audioSrc: string;
   transcript_de: string;
@@ -18,6 +19,7 @@ export interface HoerenText {
 // Goethe B1 Hören Teil 1: five short texts, each played twice, two items per text.
 export const TEXTS: HoerenText[] = [
   {
+    level: "B1",
     id: "t1",
     title: "Text 1 — Ansage am Bahnhof",
     audioSrc: "/audio/hoeren/b1-teil1-1.mp3",
@@ -41,6 +43,7 @@ export const TEXTS: HoerenText[] = [
     ],
   },
   {
+    level: "B1",
     id: "t2",
     title: "Text 2 — Gespräch in der Sprachschule",
     audioSrc: "/audio/hoeren/b1-teil1-2.mp3",
@@ -64,6 +67,7 @@ export const TEXTS: HoerenText[] = [
     ],
   },
   {
+    level: "B1",
     id: "t3",
     title: "Text 3 — Ansage im Geschäft",
     audioSrc: "/audio/hoeren/b1-teil1-3.mp3",
@@ -87,6 +91,7 @@ export const TEXTS: HoerenText[] = [
     ],
   },
   {
+    level: "B1",
     id: "t4",
     title: "Text 4 — Nachricht auf dem Anrufbeantworter",
     audioSrc: "/audio/hoeren/b1-teil1-4.mp3",
@@ -110,6 +115,7 @@ export const TEXTS: HoerenText[] = [
     ],
   },
   {
+    level: "B1",
     id: "t5",
     title: "Text 5 — Verkehrsmeldung im Radio",
     audioSrc: "/audio/hoeren/b1-teil1-5.mp3",
@@ -135,3 +141,88 @@ export const TEXTS: HoerenText[] = [
 ];
 
 export const ALL_ITEMS = TEXTS.flatMap((text) => text.items);
+
+// B2 listening practice: three short texts in the style of the exam's short
+// items. The official B2 Hören has its own part structure, so these are
+// labelled as practice texts, not as a reproduction of a specific Teil.
+export const TEXTS_B2: HoerenText[] = [
+  {
+    id: "b2-1",
+    level: "B2",
+    title: "Text 1 — Ansage im Fitnessstudio",
+    audioSrc: "/audio/hoeren/b2-1.mp3",
+    transcript_de:
+      "Liebe Mitglieder, ab dem ersten Oktober ändern sich unsere Öffnungszeiten: Wir öffnen montags bis freitags bereits um sechs Uhr und schließen erst um dreiundzwanzig Uhr. Am Wochenende bleibt es bei neun bis zwanzig Uhr. Außerdem ist der Kursraum am Samstag wegen Renovierung geschlossen; die Yoga-Kurse finden stattdessen im Raum zwei im ersten Stock statt.",
+    items: [
+      {
+        id: "b2-1-a",
+        question: "Am Wochenende öffnet das Studio schon um sechs Uhr.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — في الويك إند المواعيد زي ما هي: من ٩ لـ٢٠. الساعة ٦ دي في أيام الأسبوع بس.",
+      },
+      {
+        id: "b2-1-b",
+        question: "Wo finden die Yoga-Kurse am Samstag statt?",
+        options: ["a) im Kursraum", "b) im Raum zwei im ersten Stock", "c) im Garten"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الإعلان قال إن قاعة الكورسات مقفولة للترميم واليوجا هتكون في أوضة ٢ الدور الأول.",
+      },
+    ],
+  },
+  {
+    id: "b2-2",
+    level: "B2",
+    title: "Text 2 — Radiobeitrag über das Fahrradfahren",
+    audioSrc: "/audio/hoeren/b2-2.mp3",
+    transcript_de:
+      "Immer mehr Menschen in deutschen Städten fahren Fahrrad, nicht nur in der Freizeit, sondern auch zur Arbeit. Eine neue Studie zeigt: Wer mit dem Rad pendelt, ist im Durchschnitt zufriedener mit seinem Arbeitsweg als Autofahrer. Kritiker weisen jedoch darauf hin, dass viele Städte noch keine sicheren Radwege haben. Die Stadt Freiburg hat deshalb beschlossen, bis 2030 jede Hauptstraße mit einem geschützten Radstreifen auszustatten.",
+    items: [
+      {
+        id: "b2-2-a",
+        question: "Laut der Studie sind Radfahrer zufriedener mit dem Arbeitsweg als Autofahrer.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — الدراسة بتقول إن راكب العجلة في المتوسط أكثر رضا عن طريقه للشغل من سواق العربية.",
+      },
+      {
+        id: "b2-2-b",
+        question: "Was hat die Stadt Freiburg beschlossen?",
+        options: [
+          "a) Autos aus der Innenstadt zu verbannen",
+          "b) bis 2030 geschützte Radstreifen an Hauptstraßen zu bauen",
+          "c) den Nahverkehr kostenlos zu machen",
+        ],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — فرايبورج قررت تعمل حارات عجل محمية في كل شارع رئيسي لحد ٢٠٣٠.",
+      },
+    ],
+  },
+  {
+    id: "b2-3",
+    level: "B2",
+    title: "Text 3 — Gespräch im Büro",
+    audioSrc: "/audio/hoeren/b2-3.mp3",
+    transcript_de:
+      "Frau Sommer: Herr Yilmaz, haben Sie die Unterlagen für das Meeting morgen vorbereitet? Herr Yilmaz: Die Präsentation ist fertig, aber die Zahlen von der Buchhaltung fehlen noch. Frau Sommer: Dann rufen Sie dort bitte heute noch an. Und verschieben Sie das Gespräch mit dem Kunden auf Donnerstag, wir schaffen das morgen nicht.",
+    items: [
+      {
+        id: "b2-3-a",
+        question: "Die Präsentation ist noch nicht fertig.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — العرض جاهز، الناقص بس أرقام المحاسبة.",
+      },
+      {
+        id: "b2-3-b",
+        question: "Was soll Herr Yilmaz mit dem Kundengespräch machen?",
+        options: ["a) absagen", "b) auf Donnerstag verschieben", "c) heute führen"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — مدام الصبح مش هيكفي، تتأجل للخميس.",
+      },
+    ],
+  },
+];
+
+// The page and the drill both read this: B1 first, then B2.
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_B2];

@@ -4,13 +4,14 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
-import { ALL_ITEMS, TEXTS, type HoerenItem, type HoerenText } from "@/lib/hoeren-data";
+import { ALL_TEXTS, type HoerenItem, type HoerenText } from "@/lib/hoeren-data";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 
 const MAX_PLAYS = 2;
 
 export default function HoerenClient() {
+  const [level, setLevel] = useState<"B1" | "B2">("B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [plays, setPlays] = useState<Record<string, number>>({});
@@ -18,8 +19,10 @@ export default function HoerenClient() {
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
 
   const answered = Object.keys(answers).length;
-  const correctCount = ALL_ITEMS.filter((item) => answers[item.id] === item.correctIndex).length;
-  const total = ALL_ITEMS.length;
+  const texts = ALL_TEXTS.filter((text) => text.level === level);
+  const items = texts.flatMap((text) => text.items);
+  const correctCount = items.filter((item) => answers[item.id] === item.correctIndex).length;
+  const total = items.length;
   const scorePct = Math.round((correctCount / total) * 100);
 
   function play(textId: string) {
@@ -73,13 +76,39 @@ export default function HoerenClient() {
         <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md mb-2">
-                Goethe B1 – Hören Teil 1
-              </span>
-              <h1 className="text-xl font-bold">خمسة نصوص قصيرة، كل نص تسمعه مرتين</h1>
+              <div className="flex items-center gap-2 mb-2">
+                {(["B1", "B2"] as const).map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    onClick={() => {
+                      setLevel(option);
+                      reset();
+                    }}
+                    className={`text-xs font-bold px-3 py-1 rounded-md border transition ${
+                      level === option
+                        ? "bg-violet-600 border-violet-600 text-white"
+                        : "bg-white border-slate-300 text-slate-600 hover:border-violet-300"
+                    }`}
+                  >
+                    {option}
+                  </button>
+                ))}
+                <span className="text-[10px] text-slate-400">
+                  {level === "B1" ? "Goethe B1 – Hören Teil 1" : "تدريب استماع B2"}
+                </span>
+              </div>
+              <h1 className="text-xl font-bold">
+                {level === "B1" ? "خمسة نصوص قصيرة، كل نص تسمعه مرتين" : "ثلاثة نصوص B2، كل نص تسمعه مرتين"}
+              </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                 كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
               </p>
+              {level === "B2" && (
+                <p className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
+                  دي نصوص تدريب بنمط امتحان B2، مش نسخة من جزء رسمي بعينه — امتحان B2 الرسمي له ترتيب أجزاء خاص بيه.
+                </p>
+              )}
             </div>
             <div className="text-sm text-slate-500">
               اتجاوبت {answered} من {total}
@@ -106,7 +135,7 @@ export default function HoerenClient() {
         )}
 
         <div className="space-y-5">
-          {TEXTS.map((text) => {
+          {texts.map((text) => {
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id];
             return (
@@ -204,11 +233,11 @@ export default function HoerenClient() {
               saveResult({
                 kind: "hoeren",
                 section: "hoeren",
-                level: "B1",
-                score: ALL_ITEMS.filter((item) => answers[item.id] === item.correctIndex).length,
-                maxScore: ALL_ITEMS.length,
+                level,
+                score: items.filter((item) => answers[item.id] === item.correctIndex).length,
+                maxScore: items.length,
                 detail: {
-                  wrong: ALL_ITEMS.filter((item) => answers[item.id] !== item.correctIndex).map((item) => ({
+                  wrong: items.filter((item) => answers[item.id] !== item.correctIndex).map((item) => ({
                     id: item.id,
                     chosen: answers[item.id] ?? null,
                     correct: item.correctIndex,
