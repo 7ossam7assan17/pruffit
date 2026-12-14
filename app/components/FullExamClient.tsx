@@ -306,6 +306,109 @@ export default function FullExamClient() {
     }
   }
 
+  const [examinerSpeaking, setExaminerSpeaking] = useState(false);
+  const [hasPending, setHasPending] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    setHasPending(Boolean(window.localStorage.getItem("pruffit-exam-pending")));
+  }, []);
+
+  function speakExaminer(part: { examiner_de: string[] }) {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setSpeakingNote("المتصفح ده مش بيدعم النطق. اقرا أسئلة الممتحن ورد عليها بصوت عالي.");
+      return;
+    }
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const voice = synth.getVoices().find((item) => item.lang.startsWith("de"));
+    part.examiner_de.forEach((line, index) => {
+      const utterance = new SpeechSynthesisUtterance(line);
+      utterance.lang = "de-DE";
+      utterance.rate = 0.95;
+      if (voice) utterance.voice = voice;
+      if (index === part.examiner_de.length - 1) {
+        utterance.onend = () => setExaminerSpeaking(false);
+      }
+      synth.speak(utterance);
+    });
+    setExaminerSpeaking(true);
+  }
+
+  function stopExaminer() {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+    setExaminerSpeaking(false);
+  }
+
+  // A student whose microphone is blocked (or who runs out of time) must be able
+  // to finish the rest of the simulation and come back to the speaking part
+  // later, without losing the sections already done.
+  const PENDING_KEY = "pruffit-exam-pending";
+
+  function savePendingSpeaking() {
+    if (typeof window === "undefined") return;
+    const pending = {
+      level,
+      model,
+      lesenAnswers,
+      hoerenAnswers,
+      essays,
+      results,
+      sprechenScores,
+      sprechenIdx,
+      savedAt: Date.now(),
+    };
+    window.localStorage.setItem(PENDING_KEY, JSON.stringify(pending));
+  }
+
+  function postponeSpeaking() {
+    savePendingSpeaking();
+    setHasPending(true);
+    setResults((list) => [
+      ...list.filter((item) => item.key !== "sprechen"),
+      {
+        key: "sprechen",
+        points: null,
+        detail: "المحادثة مؤجلة",
+        note: "تقدر ترجعها في أي وقت من صفحة الامتحان من غير ما تخسر باقي الأقسام",
+      },
+    ]);
+    setStage("report");
+  }
+
+  function resumePendingSpeaking() {
+    if (typeof window === "undefined") return;
+    const raw = window.localStorage.getItem(PENDING_KEY);
+    if (!raw) return;
+    try {
+      const pending = JSON.parse(raw) as {
+        level: ExamLevel;
+        model: ModelId;
+        lesenAnswers: Record<string, number>;
+        hoerenAnswers: Record<string, number>;
+        essays: Record<string, string>;
+        results: ModuleResult[];
+        sprechenScores: Record<string, number | null>;
+        sprechenIdx: number;
+      };
+      setLevel(pending.level);
+      setModel(pending.model);
+      setLesenAnswers(pending.lesenAnswers ?? {});
+      setHoerenAnswers(pending.hoerenAnswers ?? {});
+      setEssays(pending.essays ?? {});
+      setResults(pending.results ?? []);
+      setSprechenScores(pending.sprechenScores ?? {});
+      setSprechenIdx(pending.sprechenIdx ?? 0);
+      setStage("sprechen");
+    } catch {
+      window.localStorage.removeItem(PENDING_KEY);
+    }
+  }
+
+  function clearPending() {
+    if (typeof window !== "undefined") window.localStorage.removeItem(PENDING_KEY);
+  }
+
   async function startRecording(part: { key: string; titleDe: string; noteAr: string }) {
     setSpeakingNote("");
     try {
@@ -364,6 +467,8 @@ export default function FullExamClient() {
   }
 
   function finishSpeaking() {
+    clearPending();
+    setHasPending(false);
     const scores = sprechenParts
       .map((part) => sprechenScores[part.key])
       .filter((value): value is number => typeof value === "number");
@@ -470,6 +575,19 @@ export default function FullExamClient() {
                 شوف الباقات
               </Link>
             </p>
+          )}
+          {hasPending && (
+            <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-3">
+              <p className="text-sm text-amber-900">
+                عندك محاكاة مؤجلة: الأقسام اللي خلصتها محفوظة، وناقص جزء المحادثة بس.
+              </p>
+              <button
+                onClick={resumePendingSpeaking}
+                className="mt-2 w-full rounded-lg bg-amber-600 py-2 font-semibold text-white"
+              >
+                رجّع المحادثة
+              </button>
+            </div>
           )}
           <button
             onClick={() => void start()}
@@ -762,6 +880,37 @@ export default function FullExamClient() {
                 {sprechenPart.titleDe}
               </p>
               <p className="mt-2 text-sm text-slate-700">{sprechenPart.noteAr}</p>
+              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-sm font-semibold text-slate-800">الممتحن الافتراضي</p>
+                  {!examinerSpeaking ? (
+                    <button
+                      onClick={() => speakExaminer(sprechenPart)}
+                      className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white"
+                    >
+                      اسمع أسئلة الممتحن
+                    </button>
+                  ) : (
+                    <button
+                      onClick={stopExaminer}
+                      className="rounded-lg bg-rose-600 px-3 py-1.5 text-xs font-semibold text-white"
+                    >
+                      وقّف الممتحن
+                    </button>
+                  )}
+                </div>
+                <ul className="mt-2 list-disc pr-5 text-sm text-slate-700">
+                  {sprechenPart.examiner_de.map((line) => (
+                    <li key={line} dir="ltr" className="text-right">
+                      {line}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-1 text-xs text-slate-500">
+                  الممتحن بيسأل والأسئلة مكتوبة قدامك، وردّك بيتسجل بعدها. لو المتصفح مش بينطق ألماني، اقرا
+                  الأسئلة ورد عليها بصوت عالي.
+                </p>
+              </div>
               <div className="mt-4 flex flex-wrap gap-2">
                 {!speaking ? (
                   <button
@@ -786,6 +935,12 @@ export default function FullExamClient() {
                   className="rounded-xl border border-slate-300 px-4 py-2 text-slate-700"
                 >
                   عدّي الجزء ده
+                </button>
+                <button
+                  onClick={postponeSpeaking}
+                  className="rounded-xl border border-amber-400 bg-amber-50 px-4 py-2 font-semibold text-amber-900"
+                >
+                  أجّل المحادثة
                 </button>
               </div>
               {typeof sprechenScores[sprechenPart.key] === "number" && (
@@ -883,6 +1038,14 @@ export default function FullExamClient() {
             <p className="mt-2 text-xs text-slate-500">
               دي نسبة الإجابات الصح في الورقة دي، مش نقاط جوته الرسمية. النتيجة تقدير تدريب، مش درجة رسمية.
             </p>
+            {results.some((item) => item.key === "sprechen" && item.detail === "المحادثة مؤجلة") && (
+              <button
+                onClick={resumePendingSpeaking}
+                className="mt-3 w-full rounded-xl bg-amber-600 py-3 font-semibold text-white"
+              >
+                كمّل المحادثة دلوقتي
+              </button>
+            )}
             <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           </div>
 

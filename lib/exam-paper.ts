@@ -63,6 +63,9 @@ export interface SpeakingPart {
   titleAr: string;
   titleDe: string;
   noteAr: string;
+  // What the virtual examiner asks in this part, in German. The browser reads
+  // them aloud, so the student practises answering a person, not a screen.
+  examiner_de: string[];
 }
 
 function readingPool(level: PaperLevel, model: PaperModel): ReadingPart[] {
@@ -134,18 +137,35 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 1 — تقديم نفسك",
       titleDe: "Teil 1 — Sich vorstellen",
       noteAr: "بتقدم نفسك في دقيقة ونص: الاسم، المكان، الشغل أو الدراسة، الهوايات.",
+      examiner_de: [
+        "Guten Tag. Wie heißen Sie?",
+        "Woher kommen Sie?",
+        "Was machen Sie beruflich oder was studieren Sie?",
+        "Was machen Sie gern in Ihrer Freizeit?",
+      ],
     },
     {
       key: "b1-s2",
       titleAr: "الجزء 2 — عرض موضوع",
       titleDe: "Teil 2 — Etwas präsentieren",
       noteAr: "بتختار موضوع وتقدم عنه عرض قصير، وبعدها بتجاوب على سؤالين.",
+      examiner_de: [
+        "Präsentieren Sie bitte Ihr Thema. Wie heißt Ihr Thema?",
+        "Warum haben Sie dieses Thema gewählt?",
+        "Welche Erfahrungen haben Sie damit?",
+        "Was ist in Ihrem Land typisch für dieses Thema?",
+      ],
     },
     {
       key: "b1-s3",
       titleAr: "الجزء 3 — رد فعل ومناقشة",
       titleDe: "Teil 3 — Feedback geben",
       noteAr: "بتسمع عرض زميلك وبتديه ملاحظة، وبعدها بتجاوب على سؤال.",
+      examiner_de: [
+        "Was hat Ihnen am Vortrag Ihrer Partnerin gefallen?",
+        "Was würden Sie anders machen?",
+        "Haben Sie noch eine Frage an Ihre Partnerin?",
+      ],
     },
   ],
   B2: [
@@ -154,12 +174,24 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 1 — عرض قصير",
       titleDe: "Teil 1 — Kurzvortrag",
       noteAr: "عرض من ٤ دقايق عن موضوع من قايمة، بترتيب ثابت: مقدمة، خبرات، بلدك، إيجابيات وسلبيات، خاتمة.",
+      examiner_de: [
+        "Stellen Sie Ihr Thema kurz vor.",
+        "Welche Erfahrungen haben Sie mit diesem Thema gemacht?",
+        "Wie ist die Situation in Ihrem Heimatland?",
+        "Welche Vor- und Nachteile sehen Sie?",
+        "Wie ist Ihre Meinung dazu?",
+      ],
     },
     {
       key: "b2-s2",
       titleAr: "الجزء 2 — مناقشة مع الشريك",
       titleDe: "Teil 2 — Diskussion",
       noteAr: "مناقشة مع زميل: بتتفق وبتختلف وبتدعم رأيك بأمثلة.",
+      examiner_de: [
+        "Was denken Sie über diesen Vorschlag?",
+        "Stimmen Sie zu oder nicht? Warum?",
+        "Welche Lösung schlagen Sie vor?",
+      ],
     },
   ],
 };
