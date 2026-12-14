@@ -5,9 +5,12 @@ import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
 import { READING_TESTS, type Question, type ReadingPart } from "@/lib/lesen-data";
+import { READING_EXTRA } from "@/lib/lesen-extra";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 
+
+const ALL_TESTS: ReadingPart[] = [...READING_TESTS, ...READING_EXTRA];
 
 // Two tests can share a part (B1 Teil 1 has two texts), so the tab says which
 // one it is instead of repeating the same name twice.
@@ -23,17 +26,17 @@ function labelFor(test: ReadingPart, all: ReadingPart[]): string {
 }
 
 export default function LesenClient() {
-  const [selectedTestId, setSelectedTestId] = useState(READING_TESTS[0].id);
+  const [selectedTestId, setSelectedTestId] = useState(ALL_TESTS[0].id);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(20 * 60);
 
-  const currentTest = READING_TESTS.find((t) => t.id === selectedTestId) || READING_TESTS[0];
+  const currentTest = ALL_TESTS.find((t) => t.id === selectedTestId) || ALL_TESTS[0];
 
   // The weekly plan deep-links a specific test with #<testId>.
   useEffect(() => {
     const id = window.location.hash.replace("#", "");
-    if (id && READING_TESTS.some((test) => test.id === id)) {
+    if (id && ALL_TESTS.some((test) => test.id === id)) {
       setSelectedTestId(id);
       setAnswers({});
       setSubmitted(false);
@@ -112,7 +115,7 @@ export default function LesenClient() {
       <div className="max-w-6xl mx-auto px-4 mt-6">
         {/* Test Switcher */}
         <div className="flex flex-wrap gap-2 mb-6">
-          {READING_TESTS.map((t) => (
+          {ALL_TESTS.map((t) => (
             <button
               key={t.id}
               onClick={() => handleSelectTest(t.id)}
@@ -122,7 +125,7 @@ export default function LesenClient() {
                   : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
               }`}
             >
-              {labelFor(t, READING_TESTS)}
+              {labelFor(t, ALL_TESTS)}
             </button>
           ))}
         </div>
