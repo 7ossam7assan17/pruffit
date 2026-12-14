@@ -4,6 +4,7 @@ import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
 import Mascot from "@/app/components/Mascot";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
+import { PLANS } from "@/lib/plans";
 
 export const metadata: Metadata = {
   title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
@@ -172,48 +173,59 @@ export default function HomePage() {
       <section id="pricing" className="bg-white py-16 border-t border-slate-200">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">باقات الاشتراك</h2>
-          <p className="text-center text-sm text-slate-600 mb-10">
-            الدفع متاح عبر البطاقات البنكية، فودافون كاش، وإنستا باي
+          <p className="text-center text-sm text-slate-600 mb-2">
+            الاشتراك حاليًا بكود تفعيل: بتشتري الكود وتفعّله من صفحة «تفعيل كود».
+          </p>
+          <p className="text-center text-xs text-slate-500 mb-10">
+            الدفع بالكارت مش متاح دلوقتي. الأكواد بتتسلّم يدويًا عن طريق فودافون كاش أو إنستا باي.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">التجربة المجانية</h3>
               <p className="text-3xl font-extrabold my-4">0 ج.م</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                <li>• تصحيح موضوعين Schreiben بالـ AI</li>
-                <li>• نموذج امتحان قراءة مجاني</li>
+                <li>• جزء قراءة ونص استماع كل يوم</li>
+                <li>• تصحيح كتابة واحد في اليوم</li>
               </ul>
               <Link href="/lesen" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
                 ابدأ مجاناً
               </Link>
             </div>
 
-            <div className="p-6 rounded-2xl border-2 border-blue-600 bg-blue-50/30 flex flex-col">
-              <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلباً</span>
-              <h3 className="font-bold text-lg">الباقة الشهرية</h3>
-              <p className="text-3xl font-extrabold my-4">200 ج.م <span className="text-sm font-normal text-slate-500">/ شهر</span></p>
-              <ul className="text-sm text-slate-700 space-y-2 mb-6 flex-1">
-                <li>• تصحيح غير محدود لـ Schreiben</li>
-                <li>• جميع نماذج Lesen و Hören</li>
-                <li>• تتبع تطور مستواك</li>
-              </ul>
-              <Link href="/grader" className="text-center py-2.5 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700">
-                اشترك الآن
-              </Link>
-            </div>
-
-            <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
-              <h3 className="font-bold text-lg">باقة المعسكر (3 شهور)</h3>
-              <p className="text-3xl font-extrabold my-4">490 ج.م <span className="text-sm font-normal text-slate-500">/ 3 شهور</span></p>
-              <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                <li>• كل مزايا الباقة الشهرية بخصم 18%</li>
-                <li>• مثالية للاستعداد لموعد امتحان قريب</li>
-              </ul>
-              <Link href="/grader" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
-                اختر باقة المعسكر
-              </Link>
-            </div>
+            {PLANS.map((plan) => (
+              <div
+                key={plan.id}
+                className={`p-6 rounded-2xl flex flex-col ${
+                  plan.best ? "border-2 border-blue-600 bg-blue-50/30" : "border border-slate-200"
+                }`}
+              >
+                {plan.best && <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلباً</span>}
+                <h3 className="font-bold text-lg">{plan.nameAr}</h3>
+                <p className="text-3xl font-extrabold my-4">
+                  {plan.priceEGP} ج.م{" "}
+                  <span className="text-sm font-normal text-slate-500">/ {plan.days} يوم</span>
+                </p>
+                <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
+                  <li>• كل الأقسام الأربعة بلا حدود يومية</li>
+                  <li>• امتحان كامل بالوقت</li>
+                  <li>{plan.noteAr}</li>
+                </ul>
+                <Link
+                  href="/einloesen"
+                  className={`text-center py-2.5 rounded-xl font-semibold ${
+                    plan.best
+                      ? "bg-blue-600 text-white hover:bg-blue-700"
+                      : "border border-slate-300 hover:bg-slate-50"
+                  }`}
+                >
+                  عندي كود — فعّله
+                </Link>
+              </div>
+            ))}
           </div>
+          <p className="text-center text-xs text-slate-500 mt-8">
+            عايز كود؟ بنبعت طريقة الدفع والتسليم على واتساب، والكود بيتفعّل من صفحة «تفعيل كود».
+          </p>
         </div>
       </section>
     </main>
