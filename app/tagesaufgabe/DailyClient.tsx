@@ -2,29 +2,28 @@
 
 import MobileMenu from "@/app/components/MobileMenu";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 
 import { saveResult } from "@/lib/results";
-import { completeToday, dailyTask, isDoneToday, readStreak, type Streak } from "@/lib/daily";
+import { completeToday, dailyTask, isDoneToday, readStreak, type DailyTask, type Streak } from "@/lib/daily";
 import Mascot from "@/app/components/Mascot";
 
 export default function DailyClient() {
-  const task = useMemo(() => dailyTask(), []);
+  // The task belongs to the learner's own calendar day, so it is chosen in the
+  // browser: the server's clock and time zone are not the learner's midnight.
+  const [task, setTask] = useState<DailyTask | null>(null);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [streak, setStreak] = useState<Streak>({ count: 0, best: 0, lastDate: "" });
 
   useEffect(() => {
     setStreak(readStreak());
+    setTask(dailyTask());
   }, []);
 
-  const correct = task.questions.filter((question) => answers[question.id] === question.correctIndex).length;
-  const answered = Object.keys(answers).length;
-  const total = task.questions.length;
-  const doneToday = isDoneToday(streak);
-
   function submit() {
+    if (!task) return;
     setSubmitted(true);
     const score = task.questions.filter((question) => answers[question.id] === question.correctIndex).length;
     setStreak(completeToday());
@@ -37,6 +36,19 @@ export default function DailyClient() {
       detail: { testId: task.testId, daily: true, date: task.date },
     });
   }
+
+  if (!task) {
+    return (
+      <main dir="rtl" className="min-h-screen bg-slate-50 pb-16">
+        <div className="max-w-3xl mx-auto px-4 mt-10 text-sm text-slate-500">بنحضّر تحدي النهاردة…</div>
+      </main>
+    );
+  }
+
+  const correct = task.questions.filter((question) => answers[question.id] === question.correctIndex).length;
+  const answered = Object.keys(answers).length;
+  const total = task.questions.length;
+  const doneToday = isDoneToday(streak);
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
