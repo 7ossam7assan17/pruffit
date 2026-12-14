@@ -14,6 +14,7 @@ const LINKS: { href: string; label: string }[] = [
   { href: "/pruefung", label: "امتحان كامل بالوقت" },
   { href: "/modellsatz", label: "تدريب بالوقت" },
   { href: "/fortschritt", label: "تقدمي" },
+  { href: "/wortbilder", label: "بطاقات الكلمات بالصور" },
   { href: "/karten", label: "بطاقاتي" },
   { href: "/plan", label: "خطة الأسبوع" },
   { href: "/fehler", label: "خريطة الأخطاء" },
