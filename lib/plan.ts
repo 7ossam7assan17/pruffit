@@ -32,6 +32,7 @@ const SECTION_AR: Record<PlanSection, string> = {
   hoeren: "Hören — الاستماع",
   schreiben: "Schreiben — الكتابة",
   sprechen: "Sprechen — المحادثة",
+  grammatik: "Grammatik — القواعد",
 };
 
 // German and Arabic kept apart so the Arabic sentence keeps its direction.
@@ -40,6 +41,7 @@ export const SECTION_DE: Record<PlanSection, string> = {
   hoeren: "Hören",
   schreiben: "Schreiben",
   sprechen: "Sprechen",
+  grammatik: "Grammatik",
 };
 
 export const SECTION_NAME_AR: Record<PlanSection, string> = {
@@ -47,6 +49,7 @@ export const SECTION_NAME_AR: Record<PlanSection, string> = {
   hoeren: "الاستماع",
   schreiben: "الكتابة",
   sprechen: "المحادثة",
+  grammatik: "القواعد",
 };
 
 function isoDay(date: Date): string {

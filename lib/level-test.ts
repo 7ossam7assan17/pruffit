@@ -349,14 +349,11 @@ export function judgeLevel(answers: Record<string, number>): LevelVerdict {
   }));
 
   let level: TestLevel = "A2";
-  let reasonAr = `جاوبت ${perLevel.A2.correct} من ${perLevel.A2.total} في أسئلة A2 و${perLevel.B1.correct} من ${perLevel.B1.total} في B1، فمستوى البداية A2.`;
-  if (perLevel.B1.correct >= 3 && perLevel.B2.correct >= 2) {
-    level = "B2";
-    reasonAr = `جاوبت ${perLevel.B2.correct} من ${perLevel.B2.total} في أسئلة B2 و${perLevel.B1.correct} من ${perLevel.B1.total} في B1، فمستوى البداية B2.`;
-  } else if (perLevel.B1.correct >= 2) {
-    level = "B1";
-    reasonAr = `جاوبت ${perLevel.B1.correct} من ${perLevel.B1.total} في أسئلة B1، فمستوى البداية B1.`;
-  }
+  if (perLevel.B1.correct >= 3 && perLevel.B2.correct >= 2) level = "B2";
+  else if (perLevel.B1.correct >= 2) level = "B1";
+  // The sentence never carries the counts itself: the card shows the three bands
+  // as separate LTR chips, so the numbers always add up to the total.
+  const reasonAr = `أعلى شريحة جاوبتها بشكل كافٍ هي ${level}، فمستوى البداية ${level}.`;
 
   // A group only counts as a weakness when it has enough answers behind it and
   // is not already perfect.

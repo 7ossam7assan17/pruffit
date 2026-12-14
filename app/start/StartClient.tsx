@@ -320,7 +320,24 @@ export default function StartClient() {
                   <p className="mt-1">الامتحان اتحسب من إجاباتك المسجلة، مفيش رقم متألّف.</p>
                 </div>
               </div>
-              <p className="mt-3 rounded-xl bg-slate-50 p-3 text-sm leading-7 text-slate-700">
+              <div className="mt-3 flex flex-wrap gap-2">
+                {(["A2", "B1", "B2"] as const).map((band) => {
+                  const stat =
+                    verdict?.perLevel?.[band] ??
+                    (stored as { perLevel?: Record<string, { correct: number; total: number }> }).perLevel?.[band];
+                  return (
+                    <span key={band} className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                      <span dir="ltr">
+                        {band} {stat ? `${stat.correct}/${stat.total}` : "—"}
+                      </span>
+                    </span>
+                  );
+                })}
+                <span className="rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-semibold text-white">
+                  المجموع <span dir="ltr">{verdict?.correct ?? stored.correct ?? 0}/{verdict?.total ?? stored.total ?? 20}</span>
+                </span>
+              </div>
+              <p className="mt-2 rounded-xl bg-slate-50 p-3 text-sm leading-7 text-slate-700">
                 {verdict?.reasonAr ?? stored.reasonAr ?? "النتيجة محفوظة من امتحان المستوى اللي عملته."}
               </p>
             </section>
