@@ -610,6 +610,95 @@ export function WortIcon({ icon, className }: Props) {
           <path d="M36 26 Q30 38 36 50 M84 26 Q90 38 84 50" fill="none" stroke="#b91c1c" strokeWidth="3.5" strokeLinecap="round" />
         </Svg>
       );
+    case "sonne":
+      return (
+        <Svg className={className} label="شمس">
+          <circle cx="60" cy="58" r="22" fill="#fde047" stroke="#b45309" strokeWidth="3" />
+          <path d="M60 18 V30 M60 86 V98 M20 58 H32 M88 58 H100 M32 30 L40 38 M88 78 L80 70 M88 38 L80 46 M32 86 L40 78" stroke="#b45309" strokeWidth="3.5" strokeLinecap="round" />
+        </Svg>
+      );
+    case "regen":
+      return (
+        <Svg className={className} label="مطر">
+          <path d="M32 52 Q32 32 52 32 Q60 20 76 26 Q94 30 92 52 Z" fill="#cbd5e1" stroke="#334155" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M42 62 L36 82 M60 62 L54 82 M78 62 L72 82" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "schnee":
+      return (
+        <Svg className={className} label="تلج">
+          <path d="M60 22 V94 M26 40 L94 78 M94 40 L26 78" stroke="#0284c7" strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M60 34 L50 24 M60 34 L70 24 M60 82 L50 92 M60 82 L70 92" stroke="#0284c7" strokeWidth="3" strokeLinecap="round" />
+        </Svg>
+      );
+    case "wind":
+      return (
+        <Svg className={className} label="ريح">
+          <path d="M20 46 H74 Q88 46 88 34 Q88 24 78 24" fill="none" stroke="#0e7490" strokeWidth="4" strokeLinecap="round" />
+          <path d="M20 66 H84 Q96 66 96 78 Q96 88 86 88" fill="none" stroke="#0e7490" strokeWidth="4" strokeLinecap="round" />
+          <path d="M20 56 H60" stroke="#0e7490" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "wolke":
+      return (
+        <Svg className={className} label="سحابة">
+          <path d="M28 76 Q16 76 16 62 Q16 48 32 48 Q36 28 58 28 Q80 28 84 50 Q100 52 100 64 Q100 76 86 76 Z" fill="#e2e8f0" stroke="#475569" strokeWidth="3" strokeLinejoin="round" />
+        </Svg>
+      );
+    case "gewitter":
+      return (
+        <Svg className={className} label="عاصفة">
+          <path d="M30 56 Q30 36 50 36 Q58 24 74 30 Q92 34 90 56 Z" fill="#94a3b8" stroke="#334155" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M64 60 L48 82 H62 L54 98 L80 70 H66 Z" fill="#facc15" stroke="#b45309" strokeWidth="2.5" strokeLinejoin="round" />
+        </Svg>
+      );
+    case "thermometer":
+      return (
+        <Svg className={className} label="حرارة">
+          <rect x="52" y="18" width="16" height="56" rx="8" fill="#fff" stroke="#b91c1c" strokeWidth="3" />
+          <circle cx="60" cy="82" r="14" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <path d="M60 46 V80" stroke="#b91c1c" strokeWidth="6" strokeLinecap="round" />
+          <path d="M76 30 H88 M76 44 H88 M76 58 H88" stroke="#475569" strokeWidth="3" strokeLinecap="round" />
+        </Svg>
+      );
+    case "nebel":
+      return (
+        <Svg className={className} label="شبورة">
+          <path d="M18 40 H102 M26 56 H94 M18 72 H102 M32 88 H88" stroke="#64748b" strokeWidth="5" strokeLinecap="round" />
+        </Svg>
+      );
+    case "sport":
+      return (
+        <Svg className={className} label="رياضة">
+          <circle cx="60" cy="28" r="10" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <path d="M60 38 V64 M60 46 L40 56 M60 46 L80 56 M60 64 L44 92 M60 64 L76 92" stroke="#b91c1c" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "ball":
+      return (
+        <Svg className={className} label="كورة">
+          <circle cx="60" cy="60" r="34" fill="#fff" stroke="#334155" strokeWidth="3" />
+          <path d="M60 40 L72 50 L68 66 H52 L48 50 Z" fill="#334155" />
+          <path d="M60 26 V40 M34 44 L48 50 M86 44 L72 50 M44 88 L52 66 M76 88 L68 66" stroke="#334155" strokeWidth="2.5" />
+        </Svg>
+      );
+    case "schwimmen":
+      return (
+        <Svg className={className} label="سباحة">
+          <path d="M12 70 Q28 58 44 70 T76 70 T108 70" fill="none" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+          <path d="M12 86 Q28 74 44 86 T76 86 T108 86" fill="none" stroke="#7dd3fc" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="44" cy="42" r="9" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <path d="M50 50 L74 40 M52 58 L78 54" stroke="#b91c1c" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "hantel":
+      return (
+        <Svg className={className} label="حديد">
+          <rect x="42" y="52" width="36" height="14" rx="4" fill="#94a3b8" stroke="#334155" strokeWidth="3" />
+          <rect x="24" y="40" width="16" height="38" rx="4" fill="#cbd5e1" stroke="#334155" strokeWidth="3" />
+          <rect x="80" y="40" width="16" height="38" rx="4" fill="#cbd5e1" stroke="#334155" strokeWidth="3" />
+        </Svg>
+      );
     default:
       return (
         <Svg className={className} label="كلمة">
