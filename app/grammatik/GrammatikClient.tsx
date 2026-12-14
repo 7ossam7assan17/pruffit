@@ -44,15 +44,38 @@ function nodeStyle(score: Score | undefined, groupColor: string): { fill: string
   return { fill: "#fee2e2", stroke: "#dc2626", text: "#7f1d1d" };
 }
 
-const ISLAND_W = 310;
-const GAP_X = 28;
-const GAP_Y = 24;
+// A grammar name must be readable in full: wrap it over two lines inside the
+// pill instead of cutting it with an ellipsis.
+function wrapLabel(label: string): string[] {
+  if (label.length <= 20) return [label];
+  const words = label.split(" ");
+  if (words.length > 1) {
+    let best: string[] | null = null;
+    let bestDiff = Number.POSITIVE_INFINITY;
+    for (let i = 1; i < words.length; i += 1) {
+      const first = words.slice(0, i).join(" ");
+      const second = words.slice(i).join(" ");
+      const diff = Math.abs(first.length - second.length);
+      if (Math.max(first.length, second.length) <= 21 && diff < bestDiff) {
+        bestDiff = diff;
+        best = [first, second];
+      }
+    }
+    if (best) return best;
+  }
+  const cut = Math.ceil(label.length / 2);
+  return [`${label.slice(0, cut)}-`, label.slice(cut)];
+}
+
+const ISLAND_W = 330;
+const GAP_X = 40;
+const GAP_Y = 32;
 const MARGIN = 24;
-const PILL_W = 136;
-const PILL_H = 46;
+const PILL_W = 152;
+const PILL_H = 62;
 const COLS_PER_ISLAND = 2;
 const HEADER_H = 58;
-const PILL_GAP = 10;
+const PILL_GAP = 12;
 const PAD_BOTTOM = 18;
 
 export default function GrammatikClient() {
@@ -184,6 +207,9 @@ export default function GrammatikClient() {
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
               <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" strokeWidth="1" />
             </pattern>
+            <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#0f172a" floodOpacity="0.10" />
+            </filter>
           </defs>
           <rect width={layout.width} height={layout.height} fill="url(#grid)" opacity="0.5" />
           {layout.islands.map(({ group, x, y, height, width, pillWidth, nodes }) => (
@@ -193,13 +219,19 @@ export default function GrammatikClient() {
                 y={y}
                 width={width}
                 height={height}
-                rx={24}
+                rx={22}
                 fill="#ffffff"
                 stroke={group.farbe}
-                strokeOpacity={0.4}
+                strokeOpacity={0.45}
                 strokeWidth={2}
+                filter="url(#cardShadow)"
               />
-              <rect x={x} y={y} width={width} height={6} rx={3} fill={group.farbe} opacity={0.85} />
+              <path
+                d={`M ${x + 22} ${y} H ${x + width - 22} A 22 22 0 0 1 ${x + width} ${y + 22} V ${y + 30} H ${x} V ${y + 22} A 22 22 0 0 1 ${x + 22} ${y} Z`}
+                fill={group.farbe}
+                opacity={0.1}
+              />
+              <rect x={x} y={y} width={width} height={5} rx={2.5} fill={group.farbe} />
               {/* Inside an RTL document SVG text-anchor flips, so the Arabic title
                   anchors at the card's right edge with "start" and the German one
                   is pinned LTR at the left. */}
@@ -243,18 +275,27 @@ export default function GrammatikClient() {
                       stroke={style.stroke}
                       strokeWidth={2}
                     />
+                    {wrapLabel(node.labelDe).map((line, lineIndex, lines) => (
+                      <text
+                        key={line}
+                        x={nx + pillWidth / 2}
+                        y={ny + (lines.length === 1 ? 24 : 20 + lineIndex * 15)}
+                        textAnchor="middle"
+                        fontSize={12.5}
+                        fontWeight={700}
+                        fill={style.text}
+                        direction="ltr"
+                      >
+                        {line}
+                      </text>
+                    ))}
                     <text
                       x={nx + pillWidth / 2}
-                      y={ny + 20}
+                      y={ny + (wrapLabel(node.labelDe).length === 1 ? 45 : 53)}
                       textAnchor="middle"
-                      fontSize={13}
-                      fontWeight={700}
-                      fill={style.text}
-                      direction="ltr"
+                      fontSize={11.5}
+                      fill="#64748b"
                     >
-                      {node.labelDe.length > 19 ? `${node.labelDe.slice(0, 18)}…` : node.labelDe}
-                    </text>
-                    <text x={nx + PILL_W / 2} y={ny + 36} textAnchor="middle" fontSize={11.5} fill="#64748b">
                       {node.labelAr}
                     </text>
                   </g>

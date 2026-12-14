@@ -259,7 +259,7 @@ export const KNOTEN: GrammatikKnoten[] = [
   },
   {
     id: "hauptsatz",
-    labelDe: "Hauptsatz (Verb Position 2)",
+    labelDe: "Hauptsatz: Verb Position 2",
     labelAr: "الجملة الرئيسية",
     gruppe: "wortstellung",
     level: "B1",
@@ -293,7 +293,7 @@ export const KNOTEN: GrammatikKnoten[] = [
   },
   {
     id: "tekomolo",
-    labelDe: "Satzstellung: Zeit–Grund–Art–Ort",
+    labelDe: "Satzstellung (TeKaMoLo)",
     labelAr: "ترتيب التفاصيل",
     gruppe: "wortstellung",
     level: "B2",
