@@ -56,7 +56,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
           ))}
         </div>
 
-        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-4 grid grid-cols-1 gap-3 min-[361px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
           {shown.map((wort) => (
             <article key={wort.id} className="rounded-2xl border border-slate-200 bg-white p-3">
               <div className="rounded-xl bg-slate-50 p-2">
@@ -75,12 +75,14 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
               </p>
               <p className="text-sm text-slate-700">{wort.arabisch}</p>
               <p className="text-[11px] text-slate-500">
-                {wort.plural ? (
-                  <>
-                    الجمع: <span dir="ltr">{wort.plural}</span> ·{" "}
-                  </>
-                ) : null}
-                <span dir="ltr">{wort.niveau}</span>
+                <span className="whitespace-nowrap">
+                  {wort.plural ? (
+                    <>
+                      الجمع: <span dir="ltr">{wort.plural}</span> ·{" "}
+                    </>
+                  ) : null}
+                  <span dir="ltr">{wort.niveau}</span>
+                </span>
               </p>
               <p dir="ltr" className="mt-2 text-right text-xs leading-6 text-slate-700">{wort.beispiel}</p>
               <p className="text-[11px] leading-5 text-slate-500">{wort.beispielAr}</p>
