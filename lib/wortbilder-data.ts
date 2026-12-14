@@ -1,4 +1,22 @@
-export type Thema = "wohnen" | "arbeit" | "gesundheit" | "reisen" | "amt" | "einkaufen" | "schule" | "alltag";
+import { WORTBILDER_EXTRA } from "./wortbilder-extra";
+
+export type Thema =
+  | "wohnen"
+  | "arbeit"
+  | "gesundheit"
+  | "reisen"
+  | "amt"
+  | "einkaufen"
+  | "schule"
+  | "alltag"
+  | "essen"
+  | "verkehr"
+  | "bank"
+  | "telefon"
+  | "wetter"
+  | "sport"
+  | "familie"
+  | "beruf";
 
 export interface Wortbild {
   id: string;
@@ -22,6 +40,14 @@ export const THEMEN: { id: Thema; ar: string; de: string }[] = [
   { id: "einkaufen", ar: "الشراء", de: "Einkaufen" },
   { id: "schule", ar: "الدراسة", de: "Schule & Kurs" },
   { id: "alltag", ar: "الحياة اليومية", de: "Alltag" },
+  { id: "essen", ar: "الأكل والمطعم", de: "Essen" },
+  { id: "verkehr", ar: "المواصلات", de: "Verkehr" },
+  { id: "bank", ar: "البنك والبريد", de: "Bank & Post" },
+  { id: "telefon", ar: "الهاتف والإنترنت", de: "Telefon & Internet" },
+  { id: "wetter", ar: "الطقس", de: "Wetter" },
+  { id: "sport", ar: "الرياضة والترفيه", de: "Sport & Freizeit" },
+  { id: "familie", ar: "الأسرة والأطفال", de: "Familie & Kinder" },
+  { id: "beruf", ar: "العمل والتقديم", de: "Arbeit & Bewerbung" },
 ];
 
 export const WORTBILDER: Wortbild[] = [
@@ -105,3 +131,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "muell", wort: "Müll", artikel: "der", arabisch: "زبالة", niveau: "A2", thema: "alltag", icon: "muell", beispiel: "Der Müll wird dienstags abgeholt.", beispielAr: "الزبالة بتتلم يوم الثلاثاء." },
   { id: "nachbarin", wort: "Nachbarin", artikel: "die", plural: "Nachbarinnen", arabisch: "جارة", niveau: "A2", thema: "alltag", icon: "person", beispiel: "Meine Nachbarin gießt die Blumen.", beispielAr: "جارتي بتسقي الزرع." },
 ];
+
+// The first eight themes plus the eight exam themes. Both files share one type,
+// so the deck and the filters treat them the same way.
+export const ALL_WORTBILDER: Wortbild[] = [...WORTBILDER, ...WORTBILDER_EXTRA];

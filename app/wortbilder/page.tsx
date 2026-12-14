@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import WortbilderClient from "./WortbilderClient";
-import { WORTBILDER } from "@/lib/wortbilder-data";
+import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 export const metadata: Metadata = {
   title: "بطاقات الكلمات بالصور | PrüfFit",
@@ -9,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function WortbilderPage() {
-  return <WortbilderClient words={WORTBILDER} />;
+  return <WortbilderClient words={ALL_WORTBILDER} />;
 }
