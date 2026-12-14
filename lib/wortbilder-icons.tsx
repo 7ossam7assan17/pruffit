@@ -419,6 +419,197 @@ export function WortIcon({ icon, className }: Props) {
           <path d="M50 58 V86 M60 58 V86 M70 58 V86" stroke="#94a3b8" strokeWidth="3" strokeLinecap="round" />
         </Svg>
       );
+    case "brot":
+      return (
+        <Svg className={className} label="عيش">
+          <path d="M22 62 Q22 34 60 34 Q98 34 98 62 Q98 84 60 84 Q22 84 22 62 Z" fill="#fde68a" stroke="#b45309" strokeWidth="3" />
+          <path d="M40 46 L34 58 M56 44 L50 58 M72 44 L66 58" stroke="#b45309" strokeWidth="3" strokeLinecap="round" />
+        </Svg>
+      );
+    case "essen":
+      return (
+        <Svg className={className} label="أكل">
+          <circle cx="60" cy="62" r="34" fill="#f8fafc" stroke="#475569" strokeWidth="3" />
+          <circle cx="60" cy="62" r="20" fill="#fcd34d" stroke="#b45309" strokeWidth="2.5" />
+          <path d="M28 22 V44 M36 22 V44 M32 44 V96" stroke="#475569" strokeWidth="3" strokeLinecap="round" />
+        </Svg>
+      );
+    case "fleisch":
+      return (
+        <Svg className={className} label="لحمة">
+          <path d="M34 74 Q22 56 38 42 Q56 26 78 38 Q96 50 88 70 Q78 88 56 84 Q40 82 34 74 Z" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <circle cx="62" cy="58" r="12" fill="#fecaca" stroke="#b91c1c" strokeWidth="2.5" />
+        </Svg>
+      );
+    case "gemuese":
+      return (
+        <Svg className={className} label="خضار">
+          <path d="M60 30 V52" stroke="#15803d" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="60" cy="66" r="24" fill="#bbf7d0" stroke="#15803d" strokeWidth="3" />
+          <path d="M40 40 Q52 26 60 30 Q68 26 80 40" fill="#86efac" stroke="#15803d" strokeWidth="3" />
+        </Svg>
+      );
+    case "obst":
+      return (
+        <Svg className={className} label="فاكهة">
+          <circle cx="48" cy="66" r="22" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <circle cx="76" cy="70" r="18" fill="#fcd34d" stroke="#b45309" strokeWidth="3" />
+          <path d="M60 30 Q68 20 78 22" stroke="#15803d" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "getraenk":
+      return (
+        <Svg className={className} label="مشروب">
+          <path d="M40 28 H80 L74 92 H46 Z" fill="#bae6fd" stroke="#0369a1" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M46 52 H74" stroke="#0369a1" strokeWidth="3" />
+          <path d="M76 40 L92 26" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "speisekarte":
+      return (
+        <Svg className={className} label="قائمة الأكل">
+          <rect x="30" y="22" width="60" height="76" rx="6" fill="#fff" stroke="#475569" strokeWidth="3" />
+          <path d="M42 40 H78 M42 54 H78 M42 68 H64" stroke="#94a3b8" strokeWidth="3" strokeLinecap="round" />
+          <path d="M30 22 H90" stroke="#b45309" strokeWidth="6" />
+        </Svg>
+      );
+    case "zug":
+      return (
+        <Svg className={className} label="قطر">
+          <rect x="26" y="30" width="68" height="52" rx="10" fill="#dbeafe" stroke="#1d4ed8" strokeWidth="3" />
+          <rect x="36" y="40" width="20" height="16" rx="3" fill="#fff" stroke="#1d4ed8" strokeWidth="2.5" />
+          <rect x="64" y="40" width="20" height="16" rx="3" fill="#fff" stroke="#1d4ed8" strokeWidth="2.5" />
+          <path d="M34 92 L44 82 M86 92 L76 82" stroke="#1d4ed8" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "bus":
+      return (
+        <Svg className={className} label="أتوبيس">
+          <rect x="20" y="30" width="80" height="46" rx="8" fill="#fef3c7" stroke="#b45309" strokeWidth="3" />
+          <rect x="30" y="38" width="24" height="16" rx="3" fill="#fff" stroke="#b45309" strokeWidth="2.5" />
+          <rect x="62" y="38" width="26" height="16" rx="3" fill="#fff" stroke="#b45309" strokeWidth="2.5" />
+          <circle cx="38" cy="82" r="8" fill="#334155" />
+          <circle cx="82" cy="82" r="8" fill="#334155" />
+        </Svg>
+      );
+    case "fahrrad":
+      return (
+        <Svg className={className} label="عجلة">
+          <circle cx="36" cy="72" r="18" fill="none" stroke="#334155" strokeWidth="3.5" />
+          <circle cx="84" cy="72" r="18" fill="none" stroke="#334155" strokeWidth="3.5" />
+          <path d="M36 72 L56 40 H76 L84 72 M56 40 L64 72 H36" stroke="#0f766e" strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M76 40 H86" stroke="#0f766e" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "haltestelle":
+      return (
+        <Svg className={className} label="موقف">
+          <path d="M60 18 V44" stroke="#475569" strokeWidth="4" />
+          <circle cx="60" cy="16" r="7" fill="#facc15" stroke="#b45309" strokeWidth="2.5" />
+          <rect x="30" y="44" width="60" height="30" rx="6" fill="#e2e8f0" stroke="#475569" strokeWidth="3" />
+          <path d="M46 74 V94 M74 74 V94" stroke="#475569" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "tankstelle":
+      return (
+        <Svg className={className} label="محطة بنزين">
+          <rect x="26" y="30" width="46" height="60" rx="6" fill="#fee2e2" stroke="#b91c1c" strokeWidth="3" />
+          <rect x="36" y="40" width="26" height="18" rx="3" fill="#fff" stroke="#b91c1c" strokeWidth="2.5" />
+          <path d="M78 40 Q92 40 92 56 V82 Q92 92 82 92" stroke="#334155" strokeWidth="4" fill="none" strokeLinecap="round" />
+        </Svg>
+      );
+    case "bank":
+      return (
+        <Svg className={className} label="بنك">
+          <path d="M20 44 L60 22 L100 44 Z" fill="#e2e8f0" stroke="#334155" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M30 44 V78 M48 44 V78 M72 44 V78 M90 44 V78" stroke="#334155" strokeWidth="4" />
+          <rect x="22" y="78" width="76" height="10" rx="3" fill="#cbd5e1" stroke="#334155" strokeWidth="3" />
+        </Svg>
+      );
+    case "geldautomat":
+      return (
+        <Svg className={className} label="ماكينة صراف">
+          <rect x="28" y="20" width="64" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" strokeWidth="3" />
+          <rect x="38" y="30" width="44" height="22" rx="3" fill="#fff" stroke="#1d4ed8" strokeWidth="2.5" />
+          <rect x="38" y="60" width="44" height="8" rx="2" fill="#93c5fd" />
+          <rect x="38" y="74" width="26" height="12" rx="2" fill="#fff" stroke="#1d4ed8" strokeWidth="2.5" />
+        </Svg>
+      );
+    case "brief":
+      return (
+        <Svg className={className} label="خطاب">
+          <rect x="20" y="32" width="80" height="56" rx="6" fill="#fff" stroke="#475569" strokeWidth="3" />
+          <path d="M20 38 L60 64 L100 38" fill="none" stroke="#475569" strokeWidth="3" strokeLinejoin="round" />
+        </Svg>
+      );
+    case "briefmarke":
+      return (
+        <Svg className={className} label="طابع بريد">
+          <path d="M30 28 H90 V92 H30 Z" fill="#fef9c3" stroke="#b45309" strokeWidth="3" strokeDasharray="6 4" />
+          <circle cx="60" cy="58" r="16" fill="#fde68a" stroke="#b45309" strokeWidth="2.5" />
+        </Svg>
+      );
+    case "post":
+      return (
+        <Svg className={className} label="البريد">
+          <rect x="22" y="36" width="60" height="44" rx="6" fill="#fef3c7" stroke="#b45309" strokeWidth="3" />
+          <path d="M22 42 L52 62 L82 42" fill="none" stroke="#b45309" strokeWidth="3" />
+          <path d="M86 56 H104 M96 46 V66" stroke="#b45309" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "telefon":
+      return (
+        <Svg className={className} label="تليفون">
+          <path d="M34 26 Q46 26 50 40 Q52 48 44 54 Q52 70 66 76 Q72 68 80 70 Q94 74 94 86 Q94 96 82 96 Q50 94 32 68 Q22 52 24 34 Q26 26 34 26 Z" fill="#bbf7d0" stroke="#15803d" strokeWidth="3" />
+        </Svg>
+      );
+    case "computer":
+      return (
+        <Svg className={className} label="كمبيوتر">
+          <rect x="20" y="28" width="80" height="48" rx="5" fill="#e2e8f0" stroke="#334155" strokeWidth="3" />
+          <rect x="28" y="36" width="64" height="32" rx="2" fill="#fff" stroke="#334155" strokeWidth="2" />
+          <path d="M44 88 H76" stroke="#334155" strokeWidth="4" strokeLinecap="round" />
+        </Svg>
+      );
+    case "wifi":
+      return (
+        <Svg className={className} label="إنترنت">
+          <path d="M26 52 Q60 22 94 52" fill="none" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+          <path d="M38 66 Q60 46 82 66" fill="none" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="60" cy="84" r="7" fill="#0369a1" />
+        </Svg>
+      );
+    case "schloss":
+      return (
+        <Svg className={className} label="قفل">
+          <rect x="30" y="52" width="60" height="42" rx="8" fill="#fde68a" stroke="#b45309" strokeWidth="3" />
+          <path d="M42 52 V40 Q42 22 60 22 Q78 22 78 40 V52" fill="none" stroke="#b45309" strokeWidth="4" />
+          <circle cx="60" cy="72" r="6" fill="#b45309" />
+        </Svg>
+      );
+    case "app":
+      return (
+        <Svg className={className} label="تطبيق">
+          <rect x="36" y="18" width="48" height="84" rx="10" fill="#e0e7ff" stroke="#4338ca" strokeWidth="3" />
+          <rect x="46" y="34" width="28" height="10" rx="3" fill="#fff" stroke="#4338ca" strokeWidth="2.5" />
+          <rect x="46" y="52" width="28" height="10" rx="3" fill="#fff" stroke="#4338ca" strokeWidth="2.5" />
+          <circle cx="60" cy="88" r="4" fill="#4338ca" />
+        </Svg>
+      );
+    case "ladegeraet":
+      return (
+        <Svg className={className} label="شاحن">
+          <path d="M62 20 L40 60 H58 L52 96 L82 50 H62 Z" fill="#fde68a" stroke="#b45309" strokeWidth="3" strokeLinejoin="round" />
+        </Svg>
+      );
+    case "antenne":
+      return (
+        <Svg className={className} label="شبكة">
+          <path d="M60 40 V92" stroke="#334155" strokeWidth="4" />
+          <circle cx="60" cy="34" r="8" fill="#fca5a5" stroke="#b91c1c" strokeWidth="3" />
+          <path d="M36 26 Q30 38 36 50 M84 26 Q90 38 84 50" fill="none" stroke="#b91c1c" strokeWidth="3.5" strokeLinecap="round" />
+        </Svg>
+      );
     default:
       return (
         <Svg className={className} label="كلمة">
