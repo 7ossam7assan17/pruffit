@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { createHash } from "node:crypto";
+import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
@@ -24,15 +25,14 @@ function overLimit(ip: string): boolean {
 // Usage counters and a small cache, both in Supabase so they survive a cold
 // start. Every call here is best-effort: audio must still work when the
 // database is unreachable.
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 const CACHE_MAX_CHARS = 200;
 
 function restHeaders(): Record<string, string> | null {
   if (!SUPABASE_URL || !SUPABASE_KEY) return null;
+  // The publishable key is accepted in the apikey header only; sending it as a
+  // bearer token is rejected and would silently disable the cache.
   return {
     apikey: SUPABASE_KEY,
-    Authorization: `Bearer ${SUPABASE_KEY}`,
     "Content-Type": "application/json",
   };
 }
