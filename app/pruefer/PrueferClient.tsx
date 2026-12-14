@@ -54,6 +54,7 @@ type Status = "idle" | "recording" | "processing" | "submitting";
 export default function PrueferClient() {
   const [level, setLevel] = useState<PrueferLevel | null>(null);
   const [phaseIndex, setPhaseIndex] = useState(0);
+  const [taskOverride, setTaskOverride] = useState<string | null>(null);
   const [history, setHistory] = useState<Turn[]>([]);
   const [status, setStatus] = useState<Status>("idle");
   const [seconds, setSeconds] = useState(0);
@@ -107,6 +108,7 @@ export default function PrueferClient() {
     historyRef.current = [opening];
     setLevel(next);
     setPhaseIndex(0);
+    setTaskOverride(null);
     setHistory([opening]);
     setTurns(0);
     setResult(null);
@@ -128,6 +130,7 @@ export default function PrueferClient() {
     historyRef.current = updated;
     setHistory(updated);
     setPhaseIndex(phaseIndex + 1);
+    setTaskOverride(null);
     setFinalArmed(false);
     speak(marker.text);
   }
@@ -137,6 +140,7 @@ export default function PrueferClient() {
     historyRef.current = [];
     setLevel(null);
     setPhaseIndex(0);
+    setTaskOverride(null);
     setHistory([]);
     setTurns(0);
     setResult(null);
@@ -208,7 +212,7 @@ export default function PrueferClient() {
       if (typedText) form.append("textDe", typedText);
       form.append("level", config.level);
       form.append("roleDe", phase.examinerRoleDe);
-      form.append("situationDe", phase.taskDe);
+      form.append("situationDe", taskOverride ?? phase.taskDe);
       form.append("openingDe", phase.openingDe);
       form.append("goalsDe", JSON.stringify(phase.goalsDe));
       form.append("history", JSON.stringify(historyRef.current));
@@ -319,8 +323,22 @@ export default function PrueferClient() {
                 </button>
               </div>
               <p dir="ltr" className="text-xs text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-3 text-left leading-relaxed">
-                {phase.taskDe}
+                {taskOverride ?? phase.taskDe}
               </p>
+              {phase.altTopicsDe && phase.altTopicsDe.length > 0 && (
+                <select
+                  value={taskOverride ?? ""}
+                  onChange={(e) => setTaskOverride(e.target.value || null)}
+                  className="mt-2 w-full text-xs border border-slate-200 rounded-lg px-2 py-2 bg-white"
+                >
+                  <option value="">الموضوع الأساسي</option>
+                  {phase.altTopicsDe.map((topic, index) => (
+                    <option key={topic} value={topic}>
+                      موضوع تاني {index + 1}
+                    </option>
+                  ))}
+                </select>
+              )}
               <div className="flex items-center gap-3 mt-3">
                 <span className="text-[10px] text-slate-400">مرحلة {phaseIndex + 1} من {config?.phases.length}</span>
                 <span className="text-[10px] text-slate-400">≈ {phase.minutes} دقيقة</span>

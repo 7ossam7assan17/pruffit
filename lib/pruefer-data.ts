@@ -16,6 +16,8 @@ export interface PrueferPhase {
   goalsDe: string[];
   openingDe: string;
   tipsAr: string[];
+  /** Other topics for the same part, so practice is not one fixed prompt. */
+  altTopicsDe?: string[];
 }
 
 export interface PrueferLevelConfig {
@@ -107,6 +109,11 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
         openingDe:
           "Guten Tag. Ihr Vortrag zum Thema „Arbeiten im Homeoffice“ — bitte beginnen Sie mit der Einleitung.",
         tipsAr: ["ابدأ بهيكل واضح", "ادّي مثال لكل حجة", "في الأسئلة جاوب بجملة مباشرة الأول"],
+        altTopicsDe: [
+          "Halten Sie einen kurzen Vortrag (ca. 4 Minuten) zum Thema „Ehrenamt — Zeit, die sich lohnt?“. Struktur: Einleitung, Situation, Argumente mit Beispielen, eigene Meinung, Schluss.",
+          "Halten Sie einen kurzen Vortrag (ca. 4 Minuten) zum Thema „Soziale Medien im Beruf — nützlich oder ablenkend?“. Struktur: Einleitung, Situation, Argumente mit Beispielen, eigene Meinung, Schluss.",
+          "Halten Sie einen kurzen Vortrag (ca. 4 Minuten) zum Thema „Leben in der Großstadt oder auf dem Land?“. Struktur: Einleitung, Situation, Argumente mit Beispielen, eigene Meinung, Schluss.",
+        ],
       },
       {
         id: "b2-teil2",
@@ -126,6 +133,11 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
         openingDe:
           "Ich fange an: Ich finde, Homeoffice sollte Pflicht sein — das ist gut für Familien und für die Umwelt. Was sagen Sie dazu?",
         tipsAr: ["اعترف بنقطة الخصم بعدين رد", "استخدم: Das sehe ich anders, weil …", "اطلب توضيح لو الكلام عام"],
+        altTopicsDe: [
+          "Diskutieren Sie die Frage: „Sollten Studierende für ihr Studium bezahlen?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf die Gegenargumente ein.",
+          "Diskutieren Sie die Frage: „Ist es sinnvoll, Autos aus den Innenstädten zu verbannen?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf die Gegenargumente ein.",
+          "Diskutieren Sie die Frage: „Sollten Kinder schon in der Grundschule programmieren lernen?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf die Gegenargumente ein.",
+        ],
       },
     ],
   },
