@@ -1,5 +1,7 @@
 "use client";
 
+import MobileMenu from "@/app/components/MobileMenu";
+
 import { useMemo, useState } from "react";
 import Link from "next/link";
 
@@ -18,7 +20,10 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
-          <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
+          <div className="flex items-center gap-2">
+            <div className="min-[361px]:hidden"><MobileMenu /></div>
+            <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
+          </div>
           <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/start" className="hover:text-blue-600">أول أسبوع</Link>
