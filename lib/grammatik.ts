@@ -65,7 +65,7 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Sie arbeitet seit zwei Jahren in Berlin.", ar: "هي بتشتغل في برلين من سنتين." },
     ],
     uebungen: [
-      u("praesens-1", "Er ___ jeden Tag mit dem Rad zur Arbeit.", ["fährt", "fahrt", "fährst"], 0, "الضمير er بياخد (fährt) بدون t إضافية."),
+      u("praesens-1", "Er ___ jeden Tag mit dem Rad zur Arbeit.", ["fährt", "fahrt", "fährst"], 0, "مع er الفعل بياخد -t: er fährt."),
       u("praesens-2", "Du ___ sehr gut Deutsch.", ["spricht", "sprichst", "sprechen"], 1, "مع du الفعل بياخد st: du sprichst."),
       u("praesens-3", "Wir ___ am Wochenende oft zu Hause.", ["bleibt", "bleiben", "bleibst"], 1, "مع wir الفعل بيبقى زي المصدر: wir bleiben."),
     ],
@@ -79,12 +79,12 @@ export const KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الماضي اللي بنحكيه في الكلام. haben أو sein + التصريف التاني (Partizip II) في آخر الجملة. sein مع الحركة وتغير الحالة.",
     beispiele: [
       { de: "Ich habe gestern einen Film gesehen.", ar: "أنا شفت فيلم امبارح." },
-      { de: "Sie ist nach München gefahren.", ar: "هي سافرت ميونخ." },
+      { de: "Sie ist nach München gefahren.", ar: "هي سافرت لميونخ." },
     ],
     uebungen: [
-      u("perfekt-1", "Ich ___ gestern im Kino gewesen.", ["habe", "bin", "war"], 1, "مع gewesen (فعل sein) بنستخدم sein: ich bin gewesen."),
+      u("perfekt-1", "Ich ___ gestern im Kino gewesen.", ["habe", "bin", "werde"], 1, "مع gewesen (فعل sein) بنستخدم sein: ich bin gewesen."),
       u("perfekt-2", "Er ___ die Rechnung schon bezahlt.", ["hat", "ist", "wird"], 0, "bezahlen مش فعل حركة، فبياخد haben."),
-      u("perfekt-3", "Wir ___ letztes Jahr nach Wien gefahren.", ["haben", "sind", "waren"], 1, "fahren حركة من مكان لمكان، فبتاخد sein."),
+      u("perfekt-3", "Wir ___ letztes Jahr nach Wien gefahren.", ["haben", "sind", "werden"], 1, "fahren حركة من مكان لمكان، فبتاخد sein."),
     ],
   },
   {
@@ -129,13 +129,13 @@ export const KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "حاجة حصلت قبل حاجة تانية في الماضي. hatte/war + Partizip II، وغالباً مع nachdem.",
     beispiele: [
-      { de: "Nachdem er gegessen hatte, ging er schlafen.", ar: "بعد ما كان خلص أكل، راح ينام." },
+      { de: "Nachdem er gegessen hatte, ging er schlafen.", ar: "بعد ما خلص أكل، راح ينام." },
       { de: "Sie war schon gegangen, als ich ankam.", ar: "هي كانت مشيت خلاص لما وصلت." },
     ],
     uebungen: [
-      u("plusquam-1", "Nachdem er ___, ging er schlafen.", ["aß", "gegessen hatte", "isst"], 1, "قبل النوم كان خلص الأكل، فبنستخدم hatte + Partizip."),
-      u("plusquam-2", "Der Zug ___ schon abgefahren, als wir ankamen.", ["war", "ist", "hat"], 0, "abfahren حركة، فبتاخد war في الماضي الأسبق."),
-      u("plusquam-3", "Ich ___ das Buch vorher gelesen.", ["hatte", "habe", "war"], 0, "lesen بياخد hatte: ich hatte gelesen."),
+      u("plusquam-1", "Nachdem er ___, ging er schlafen.", ["essen", "gegessen hatte", "isst"], 1, "الحدث الأقدم بياخد hatte + Partizip II: gegessen hatte."),
+      u("plusquam-2", "Der Zug ___ schon abgefahren, als wir ankamen.", ["war", "wird", "hat"], 0, "abfahren حركة، فبتاخد war في الماضي الأسبق."),
+      u("plusquam-3", "Ich ___ das Buch vorher gelesen.", ["hatte", "bin", "wird"], 0, "lesen بياخد hatte: ich hatte gelesen."),
     ],
   },
   {
@@ -212,7 +212,7 @@ export const KNOTEN: GrammatikKnoten[] = [
     labelAr: "حروف الجر المزدوجة",
     gruppe: "praepositionen",
     level: "B1",
-    kurz_ar: "in, an, auf, über, unter, vor, hinter, neben, zwischen: Akkusativ لو فيه حركة (Wohin؟)، وDativ لو مكان ثابت (Wo؟).",
+    kurz_ar: "تسعة حروف جر بتاخد الحالتين: in, an, auf, über, unter, vor, hinter, neben, zwischen. مع الحركة (Wohin?) بناخد Akkusativ، ومع المكان الثابت (Wo?) بناخد Dativ.",
     beispiele: [
       { de: "Ich hänge das Bild an die Wand.", ar: "أنا بعلّق الصورة على الحيطة (حركة)." },
       { de: "Das Bild hängt an der Wand.", ar: "الصورة معلّقة على الحيطة (مكان)." },
@@ -287,7 +287,7 @@ export const KNOTEN: GrammatikKnoten[] = [
     ],
     uebungen: [
       u("nebensatz-1", "Ich bleibe zu Hause, weil ich krank ___.", ["bin", "habe", "sein"], 0, "في الجملة الثانوية الفعل آخر حاجة: krank bin."),
-      u("nebensatz-2", "Er sagt, dass er keine Zeit ___.", ["hat", "habe", "ist"], 0, "dass + الفعل في الآخر: hat."),
+      u("nebensatz-2", "Er sagt, dass er keine Zeit ___.", ["hat", "haben", "ist"], 0, "dass + الفعل في الآخر: hat."),
       u("nebensatz-3", "Obwohl es ___, gingen wir spazieren.", ["regnete", "regnen", "geregnet"], 0, "obwohl + الفعل في الآخر: regnete."),
     ],
   },
@@ -297,10 +297,10 @@ export const KNOTEN: GrammatikKnoten[] = [
     labelAr: "ترتيب التفاصيل",
     gruppe: "wortstellung",
     level: "B2",
-    kurz_ar: "ترتيب التفاصيل: الزمن، بعدين السبب، بعدين الطريقة، بعدين المكان. مش قاعدة مقدسة لكن الأكثر شيوعاً.",
+    kurz_ar: "ترتيب التفاصيل: الزمن (Te)، بعدين السبب (Ka)، بعدين الطريقة (Mo)، بعدين المكان (Lo). ده الترتيب المحايد؛ ممكن تغيّره لو عايز تركّز على حاجة، بس ده الأكثر شيوعاً.",
     beispiele: [
       { de: "Sie fährt jeden Morgen mit dem Bus zur Arbeit.", ar: "هي بتروح الشغل كل صباح بالباص." },
-      { de: "Ich gehe heute wegen des Termins schnell ins Büro.", ar: "أنا رايح النهاردة بسرعة المكتب بسبب الميعاد." },
+      { de: "Ich gehe heute wegen des Termins schnell ins Büro.", ar: "النهاردة رايح المكتب بسرعة بسبب الميعاد." },
     ],
     uebungen: [
       u("tekomolo-1", "Sie fährt ___ zur Arbeit.", ["jeden Morgen mit dem Bus", "mit dem Bus jeden Morgen", "zur Arbeit jeden Morgen"], 0, "الزمن قبل الطريقة: jeden Morgen mit dem Bus."),
@@ -337,9 +337,9 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Ich rufe dich später an.", ar: "هتصل بيك بعدين." },
     ],
     uebungen: [
-      u("trennbar-1", "Er ___ heute früh ___ .", ["steht … auf", "aufsteht … —", "steht … an"], 0, "aufstehen بينفصل: steht … auf."),
-      u("trennbar-2", "Ich ___ dich später ___ .", ["rufe … an", "anrufe … —", "rufe … auf"], 0, "anrufen: rufe … an."),
-      u("trennbar-3", "Wir ___ am Samstag ___ .", ["kaufen … ein", "einkaufen … —", "kaufen … aus"], 0, "einkaufen: kaufen … ein."),
+      u("trennbar-1", "Er ___ heute früh auf.", ["steht", "aufsteht", "aufstehen"], 0, "aufstehen بينفصل: steht في المكان التاني وauf في الآخر."),
+      u("trennbar-2", "Ich ___ dich später an.", ["rufe", "anrufe", "anrief"], 0, "anrufen: rufe في المكان التاني وan في الآخر."),
+      u("trennbar-3", "Wir ___ am Samstag ein.", ["kaufen", "einkaufen", "kauften"], 0, "einkaufen: kaufen في المكان التاني وein في الآخر."),
     ],
   },
   {
@@ -354,9 +354,9 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Die Prüfung wird morgen korrigiert.", ar: "الامتحان هيتصحح بكرة." },
     ],
     uebungen: [
-      u("passiv-1", "Das Haus ___ 1990 gebaut.", ["wurde", "wird", "ist"], 0, "ماضي مبني للمجهول: wurde gebaut."),
-      u("passiv-2", "Die Prüfung ___ morgen korrigiert.", ["wird", "wurde", "hat"], 0, "مستقبل/حاضر: wird korrigiert."),
-      u("passiv-3", "Hier ___ nicht geraucht.", ["wird", "werden", "ist"], 0, "مع المفرد: wird nicht geraucht."),
+      u("passiv-1", "Das Haus ___ 1990 gebaut.", ["wurde", "wird", "hat"], 0, "ماضي مبني للمجهول: wurde gebaut."),
+      u("passiv-2", "Die Prüfung ___ morgen korrigiert.", ["wird", "werden", "hat"], 0, "المضارع المبني للمجهول: wird korrigiert."),
+      u("passiv-3", "Hier ___ nicht geraucht.", ["wird", "werden", "hat"], 0, "الفاعل مش معروف والفعل مفرد: wird nicht geraucht."),
     ],
   },
   {
@@ -371,8 +371,8 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Könnten Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" },
     ],
     uebungen: [
-      u("konj2-1", "Wenn ich Zeit ___ , würde ich mehr lesen.", ["habe", "hätte", "hatte"], 1, "شرط غير حقيقي: hätte."),
-      u("konj2-2", "Ich ___ gern nach Berlin fahren.", ["würde", "werde", "wurde"], 0, "würde + مصدر."),
+      u("konj2-1", "Wenn ich Zeit ___, würde ich mehr lesen.", ["habe", "hätte", "haben"], 1, "شرط غير حقيقي: hätte."),
+      u("konj2-2", "Ich ___ gern nach Berlin fahren.", ["würde", "bin", "wurde"], 0, "würde + مصدر."),
       u("konj2-3", "Wenn ich du ___, würde ich das nicht machen.", ["wäre", "bin", "war"], 0, "wäre هي صيغة sein في الشرط."),
     ],
   },
@@ -405,7 +405,7 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Sie nimmt an dem Kurs teil.", ar: "هي بتشارك في الكورس." },
     ],
     uebungen: [
-      u("verbprep-1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "über"], 0, "sich freuen auf + Akk (ترقّب حاجة جاية)."),
+      u("verbprep-1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "von"], 0, "sich freuen auf + Akk (ترقّب حاجة جاية)."),
       u("verbprep-2", "Wir warten ___ den Bus.", ["auf", "für", "an"], 0, "warten auf + Akk."),
       u("verbprep-3", "Er nimmt ___ Wettbewerb teil.", ["am", "im", "an der"], 0, "teilnehmen an + Dativ: am Wettbewerb."),
     ],
@@ -423,7 +423,7 @@ export const KNOTEN: GrammatikKnoten[] = [
     ],
     uebungen: [
       u("weil-1", "Es regnet, ___ bleibe ich zu Hause.", ["deshalb", "weil", "obwohl"], 0, "النتيجة بعد الجملة: deshalb + فعل."),
-      u("weil-2", "Ich bleibe zu Hause, ___ es regnet.", ["weil", "deshalb", "denn"], 0, "السبب: weil والفعل آخر الجملة."),
+      u("weil-2", "Ich bleibe zu Hause, ___ es regnet.", ["weil", "deshalb", "trotzdem"], 0, "السبب: weil والفعل آخر الجملة."),
       u("weil-3", "Er ist müde, ___ geht er früh ins Bett.", ["deshalb", "weil", "dass"], 0, "النتيجة: deshalb."),
     ],
   },
@@ -439,9 +439,9 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Es regnet. Trotzdem gehe ich spazieren.", ar: "بتمطر. ومع ذلك هتمشى." },
     ],
     uebungen: [
-      u("obwohl-1", "___ es regnet, gehe ich spazieren.", ["Obwohl", "Trotzdem", "Weil"], 0, "obwohl + فعل في الآخر."),
-      u("obwohl-2", "Es regnet. ___ gehe ich spazieren.", ["Trotzdem", "Obwohl", "Deshalb"], 0, "trotzdem + فعل تاني."),
-      u("obwohl-3", "___ ich müde war, habe ich weitergearbeitet.", ["Obwohl", "Trotzdem", "Damit"], 0, "obwohl للتناقض مع جملة ثانوية."),
+      u("obwohl-1", "___ es regnet, gehe ich spazieren.", ["Obwohl", "Trotzdem", "Deshalb"], 0, "obwohl + فعل في الآخر."),
+      u("obwohl-2", "Es regnet. ___ gehe ich spazieren.", ["Trotzdem", "Obwohl", "Weil"], 0, "trotzdem + فعل في المكان التاني."),
+      u("obwohl-3", "___ ich müde war, habe ich weitergearbeitet.", ["Obwohl", "Trotzdem", "Deshalb"], 0, "obwohl للتناقض مع جملة ثانوية."),
     ],
   },
   {
@@ -457,7 +457,7 @@ export const KNOTEN: GrammatikKnoten[] = [
     ],
     uebungen: [
       u("umzu-1", "Ich lerne Deutsch, ___ in Deutschland zu studieren.", ["um", "damit", "weil"], 0, "الفاعل واحد: um … zu."),
-      u("umzu-2", "Ich spreche langsam, ___ du mich verstehst.", ["damit", "um", "dass"], 0, "فاعلين مختلفين: damit."),
+      u("umzu-2", "Ich spreche langsam, ___ du mich verstehst.", ["damit", "um", "um zu"], 0, "فاعلين مختلفين: damit."),
       u("umzu-3", "Sie steht früh auf, ___ pünktlich zu sein.", ["um", "damit", "deshalb"], 0, "الفاعل واحد: um … zu."),
     ],
   },
@@ -490,7 +490,7 @@ export const KNOTEN: GrammatikKnoten[] = [
       { de: "Wenn es regnet, bleibe ich zu Hause.", ar: "لو بتمطر بقعد في البيت." },
     ],
     uebungen: [
-      u("wennals-1", "___ ich klein war, wohnten wir in Kairo.", ["Als", "Wenn", "Wann"], 0, "حاجة واحدة في الماضي: als."),
+      u("wennals-1", "___ ich gestern ankam, war niemand da.", ["Als", "Wenn", "Wann"], 0, "حاجة واحدة حصلت مرة في الماضي: als."),
       u("wennals-2", "___ es morgen regnet, bleiben wir zu Hause.", ["Wenn", "Als", "Wann"], 0, "شرط في المستقبل: wenn."),
       u("wennals-3", "Jedes Mal, ___ ich ihn sehe, lacht er.", ["wenn", "als", "wann"], 0, "تكرار: wenn."),
     ],

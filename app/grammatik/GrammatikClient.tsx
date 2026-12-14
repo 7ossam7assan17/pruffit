@@ -85,6 +85,9 @@ export default function GrammatikClient() {
 
   useEffect(() => {
     setScores(readScores());
+    // A plan task links straight to the node it wants drilled: ?knoten=<id>
+    const wanted = new URLSearchParams(window.location.search).get("knoten");
+    if (wanted && KNOTEN.some((node) => node.id === wanted)) setOpenId(wanted);
   }, []);
 
   const [narrow, setNarrow] = useState(false);
@@ -318,7 +321,12 @@ export default function GrammatikClient() {
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-xs font-semibold" style={{ color: openGroup?.farbe }}>
-                  {openGroup?.titelAr} · {openNode.level}
+                  {openGroup?.titelAr} · <span dir="ltr">{openNode.level}</span>
+                  {scores[openNode.id] && scores[openNode.id].total > 0 && (
+                    <span className="mr-2 font-normal text-slate-500">
+                      نتيجتك: <span dir="ltr">{scores[openNode.id].correct}/{scores[openNode.id].total}</span>
+                    </span>
+                  )}
                 </p>
                 <h2 className="mt-1 text-xl font-bold text-slate-900">{openNode.labelAr}</h2>
                 <p dir="ltr" className="text-sm text-slate-500">
@@ -353,14 +361,14 @@ export default function GrammatikClient() {
                 const answered = picked !== undefined;
                 return (
                   <div key={exercise.id} className="rounded-xl border border-slate-200 p-3">
-                    <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
+                    <p dir="ltr" className="text-right text-sm font-semibold leading-6 text-slate-800">
                       {exercise.frage}
                     </p>
                     <div className="mt-2 space-y-1">
                       {exercise.options.map((option, index) => {
                         const isPicked = picked === index;
                         const isCorrect = index === exercise.correctIndex;
-                        const base = "block w-full rounded-lg border px-3 py-1.5 text-right text-sm";
+                        const base = "block w-full rounded-lg border px-3 py-2 text-right text-sm leading-6";
                         const cls = !answered
                           ? "border-slate-200 hover:bg-slate-50"
                           : isCorrect
