@@ -165,7 +165,7 @@ export default function HoerenClient() {
                       disabled={used >= MAX_PLAYS || isMissing}
                       className="px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                     >
-                      شغّل التسجيل ({used}/{MAX_PLAYS})
+                      {isMissing ? "الصوت مش متاح" : `شغّل التسجيل (${used}/${MAX_PLAYS})`}
                     </button>
                   </div>
                 </div>
