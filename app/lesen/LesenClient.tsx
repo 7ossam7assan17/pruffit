@@ -209,7 +209,8 @@ export default function LesenClient() {
                 <div>
                   <span className="text-xs text-slate-500 block">نتيجتك في القسم</span>
                   <span className="text-2xl font-extrabold">
-                    {correctCount} / {totalQ} ({scorePct}%)
+                    {correctCount} / {totalQ}
+                    {totalQ >= 5 ? ` (${scorePct}%)` : ""}
                   </span>
                 </div>
                 <button

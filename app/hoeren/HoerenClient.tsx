@@ -186,7 +186,8 @@ export default function HoerenClient() {
             <div>
               <span className="text-xs text-slate-500 block">نتيجتك في القسم</span>
               <span dir="ltr" className="text-2xl font-extrabold">
-                {correctCount} / {total} ({scorePct}%)
+                {correctCount} / {total}
+                {total >= 5 ? ` (${scorePct}%)` : ""}
               </span>
             </div>
             <button
