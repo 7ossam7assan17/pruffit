@@ -83,6 +83,7 @@ export default function FullExamClient() {
   const [hoerenIdx, setHoerenIdx] = useState(0);
   const hoerenGroup = hoerenGroups[hoerenIdx] ?? hoerenGroups[0];
   const hoerenItemTotal = hoerenGroups.reduce((sum, group) => sum + group.itemCount, 0);
+  const hoerenPendingTotal = hoerenGroups.reduce((sum, group) => sum + group.pendingItems, 0);
 
   const schreibenTasks = useMemo<SchreibenTask[]>(
     () => writingTasksAll(level, model),
@@ -680,7 +681,10 @@ export default function FullExamClient() {
             كل نص بيتشغّل مرتين بالكتير، زي الامتحان. وقت الاستماع كله {MODULE_MINUTES.hoeren} دقيقة.
           </p>
           <p className="text-xs text-slate-500">
-            إجمالي الاستماع في الامتحان ده {hoerenItemTotal} سؤال على 4 أجزاء. الورقة الرسمية 30 سؤال.
+            إجمالي الاستماع في الامتحان ده {hoerenItemTotal} سؤال على 4 أجزاء.
+            {hoerenPendingTotal > 0
+              ? ` وفيه ${hoerenPendingTotal} سؤال كمان مكتوبين بس مستنيين التسجيل، مش محسوبين في الدرجة.`
+              : " الورقة الرسمية 30 سؤال."}
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
@@ -693,7 +697,8 @@ export default function FullExamClient() {
           {hoerenGroup.unavailable.length > 0 && (
             <div className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
               <p className="font-semibold">
-                الجزء {hoerenGroup.part} ناقصه {hoerenGroup.unavailable.length} ملف صوت لسه ما اتسجلش:
+                الجزء {hoerenGroup.part} ناقصه {hoerenGroup.unavailable.length} ملف صوت و{hoerenGroup.pendingItems}{" "}
+                سؤال لسه ما اتسجلوش:
               </p>
               <ul className="mt-1 list-disc pr-5">
                 {hoerenGroup.unavailable.map((text) => (

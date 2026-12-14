@@ -55,6 +55,9 @@ export interface ListeningPartGroup {
   // screen as "not available" instead of disappearing, so a student never
   // thinks the part was fully covered.
   unavailable: { id: string; title: string }[];
+  // Items that exist in the paper but cannot be answered until the recording
+  // is uploaded. Shown, never scored.
+  pendingItems: number;
   missing?: string;
 }
 
@@ -103,13 +106,14 @@ export function listeningGroups(level: PaperLevel, model: PaperModel): Listening
     const all = pool.filter((text) => text.part === part);
     const playable = all.filter((text) => text.audioSrc && !text.audioPending);
     const itemCount = playable.reduce((sum, text) => sum + text.items.length, 0);
-    const unavailable = all
-      .filter((text) => !text.audioSrc || text.audioPending)
-      .map((text) => ({ id: text.id, title: text.title }));
+    const pendingTexts = all.filter((text) => !text.audioSrc || text.audioPending);
+    const unavailable = pendingTexts.map((text) => ({ id: text.id, title: text.title }));
+    const pendingItems = pendingTexts.reduce((sum, text) => sum + text.items.length, 0);
     return {
       part,
       texts: playable,
       itemCount,
+      pendingItems,
       unavailable,
       missing:
         playable.length === 0

@@ -1,3 +1,4 @@
+import { TEXTS_B2_FULL } from "./hoeren-b2-extra";
 // Listening exercises, shared by the Hören page and the timed mock exam.
 export interface HoerenItem {
   id: string;
@@ -207,6 +208,13 @@ export const TEXTS_B2: HoerenText[] = [
         ],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — فرايبورج قررت تعمل حارات عجل محمية في كل شارع رئيسي لحد ٢٠٣٠.",
+      },
+      {
+        id: "b2-2-c",
+        question: "Worauf weisen Kritiker hin?",
+        options: ["a) auf fehlende sichere Radwege", "b) auf zu hohe Preise für Fahrräder", "c) auf zu wenige Parkplätze"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النقاد بيقولوا إن مدن كتير لسه مافيهاش مسارات عجل آمنة.",
       },
     ],
   },
@@ -488,6 +496,48 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — نصح إنه يلتزم لمدة نص سنة، وبعدها يراجع بصراحة إذا كان لسه مناسب.",
       },
+      {
+        id: "b2-4-c",
+        question: "Was ist laut Vortrag entscheidend für ein Ehrenamt?",
+        options: ["a) die Menge der freien Stunden", "b) die Regelmäßigkeit", "c) die Bezahlung"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — المهم الانتظام مش عدد الساعات الفاضية.",
+      },
+      {
+        id: "b2-4-d",
+        question: "Wie oft nennt der Redner als Beispiel?",
+        options: ["a) einmal pro Woche zwei Stunden", "b) jeden Tag eine Stunde", "c) einmal im Monat fünf Stunden"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — مرة في الأسبوع ساعتين في جمعية، وده مش بيتحس كعبء.",
+      },
+      {
+        id: "b2-4-e",
+        question: "Wann wird das Engagement schwierig?",
+        options: ["a) wenn es zu oft ist", "b) wenn es unverbindlich bleibt", "c) wenn es im Verein stattfindet"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — من غير ميعاد ثابت بيتأجل على طول.",
+      },
+      {
+        id: "b2-4-f",
+        question: "Was berichten Menschen, die sich regelmäßig engagieren?",
+        options: ["a) dass sie weniger Freizeit haben", "b) dass sie ihre Zeit besser einteilen als vorher", "c) dass sie mehr Geld brauchen"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الاستطلاعات بتقول إنهم بقوا ينظموا وقتهم أحسن من الأول.",
+      },
+      {
+        id: "b2-4-g",
+        question: "Für wie lange empfiehlt der Redner eine Verpflichtung?",
+        options: ["a) für ein halbes Jahr", "b) für ein Jahr", "c) für drei Monate"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — نص سنة، وبعدها يراجع بصراحة.",
+      },
+      {
+        id: "b2-4-h",
+        question: "Was soll man nach diesem Zeitraum tun?",
+        options: ["a) sofort aufhören", "b) ehrlich prüfen, ob es noch passt", "c) mehr Stunden übernehmen"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — يراجع بصدق إذا كان لسه مناسب لوقته.",
+      },
     ],
   },
   {
@@ -517,12 +567,19 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — تقليل البلاستيك محتاج عمالة أكتر في الأول، فالحساب بيظبط لما العملاء يزيدوا.",
       },
+      {
+        id: "b2-5-c",
+        question: "Bei welchen Produkten ist das Selbstabfüllen schwierig?",
+        options: ["a) bei Nüssen und Müsli", "b) bei Fleisch und Milchprodukten", "c) bei Getränken"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — اللحمة والألبان فيها قواعد نظافة صارمة.",
+      },
     ],
   },
 ];
 
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
-export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2, ...TEXTS_B2_EXTRA];
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2, ...TEXTS_B2_EXTRA, ...TEXTS_B2_FULL];
 
 // The B2 practice texts are grouped by the official part number, but the array
 // keeps them in the order they were written, so sort for display.
