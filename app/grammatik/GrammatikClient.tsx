@@ -1,0 +1,394 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+
+import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
+import { saveResult } from "@/lib/results";
+
+const STORE_KEY = "pruffit.grammatik.v1";
+
+interface Score {
+  correct: number;
+  total: number;
+}
+
+type Scores = Record<string, Score>;
+
+function readScores(): Scores {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(STORE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Scores;
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeScores(scores: Scores): void {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(STORE_KEY, JSON.stringify(scores));
+}
+
+// The colour of a node is the student's own accuracy on its exercises: nothing
+// is invented, and an untouched node stays neutral instead of looking passed.
+function nodeStyle(score: Score | undefined, groupColor: string): { fill: string; stroke: string; text: string } {
+  if (!score || score.total === 0) {
+    return { fill: "#f8fafc", stroke: "#cbd5e1", text: "#0f172a" };
+  }
+  const ratio = score.correct / score.total;
+  if (ratio >= 0.7) return { fill: "#dcfce7", stroke: "#16a34a", text: "#14532d" };
+  if (ratio >= 0.4) return { fill: "#fef3c7", stroke: "#d97706", text: "#78350f" };
+  return { fill: "#fee2e2", stroke: "#dc2626", text: "#7f1d1d" };
+}
+
+// A grammar name must be readable in full: wrap it over two lines inside the
+// pill instead of cutting it with an ellipsis.
+function wrapLabel(label: string): string[] {
+  if (label.length <= 20) return [label];
+  const words = label.split(" ");
+  if (words.length > 1) {
+    let best: string[] | null = null;
+    let bestDiff = Number.POSITIVE_INFINITY;
+    for (let i = 1; i < words.length; i += 1) {
+      const first = words.slice(0, i).join(" ");
+      const second = words.slice(i).join(" ");
+      const diff = Math.abs(first.length - second.length);
+      if (Math.max(first.length, second.length) <= 21 && diff < bestDiff) {
+        bestDiff = diff;
+        best = [first, second];
+      }
+    }
+    if (best) return best;
+  }
+  const cut = Math.ceil(label.length / 2);
+  return [`${label.slice(0, cut)}-`, label.slice(cut)];
+}
+
+const ISLAND_W = 330;
+const GAP_X = 40;
+const GAP_Y = 32;
+const MARGIN = 24;
+const PILL_W = 152;
+const PILL_H = 62;
+const COLS_PER_ISLAND = 2;
+const HEADER_H = 58;
+const PILL_GAP = 12;
+const PAD_BOTTOM = 18;
+
+export default function GrammatikClient() {
+  const [scores, setScores] = useState<Scores>({});
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [answers, setAnswers] = useState<Record<string, number>>({});
+
+  useEffect(() => {
+    setScores(readScores());
+  }, []);
+
+  const [narrow, setNarrow] = useState(false);
+
+  useEffect(() => {
+    const check = () => setNarrow(window.innerWidth < 640);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
+
+  const layout = useMemo(() => {
+    // Three columns on a laptop, one column of wide cards on a phone, so the map
+    // stays readable instead of shrinking to unreadable pills.
+    const columnCount = narrow ? 1 : 3;
+    const islandWidth = narrow ? 340 : ISLAND_W;
+    const pillWidth = narrow ? 150 : PILL_W;
+    const columns: number[][] = Array.from({ length: columnCount }, () => []);
+    GRUPPEN.forEach((_, index) => columns[index % columnCount].push(index));
+
+    let maxColumnHeight = 0;
+    const islands = columns.flatMap((groupIndexes, columnIndex) => {
+      let y = MARGIN;
+      const placed = groupIndexes.map((groupIndex) => {
+        const group = GRUPPEN[groupIndex];
+        const nodes = KNOTEN.filter((node) => node.gruppe === group.id);
+        const rows = Math.ceil(nodes.length / COLS_PER_ISLAND);
+        const height = HEADER_H + rows * (PILL_H + PILL_GAP) + PAD_BOTTOM;
+        const x = MARGIN + columnIndex * (islandWidth + GAP_X);
+        const positioned = nodes.map((node, nodeIndex) => ({
+          node,
+          x:
+            x +
+            (islandWidth - COLS_PER_ISLAND * pillWidth - (COLS_PER_ISLAND - 1) * PILL_GAP) / 2 +
+            (nodeIndex % COLS_PER_ISLAND) * (pillWidth + PILL_GAP),
+          y: y + HEADER_H + Math.floor(nodeIndex / COLS_PER_ISLAND) * (PILL_H + PILL_GAP),
+        }));
+        const island = { group, x, y, height, width: islandWidth, pillWidth, nodes: positioned };
+        y += height + GAP_Y;
+        return island;
+      });
+      maxColumnHeight = Math.max(maxColumnHeight, y - GAP_Y - MARGIN);
+      return placed;
+    });
+
+    const width = MARGIN * 2 + columnCount * islandWidth + (columnCount - 1) * GAP_X;
+    const height = MARGIN * 2 + maxColumnHeight;
+    return { islands, width, height };
+  }, [narrow]);
+
+  const openNode = KNOTEN.find((node) => node.id === openId) ?? null;
+  const openGroup = openNode ? GRUPPEN.find((group) => group.id === openNode.gruppe) : undefined;
+
+  function answer(node: GrammatikKnoten, exerciseId: string, optionIndex: number, correctIndex: number) {
+    if (answers[exerciseId] !== undefined) return;
+    setAnswers((prev) => ({ ...prev, [exerciseId]: optionIndex }));
+    const next = { ...scores };
+    const current = next[node.id] ?? { correct: 0, total: 0 };
+    next[node.id] = {
+      correct: current.correct + (optionIndex === correctIndex ? 1 : 0),
+      total: current.total + 1,
+    };
+    setScores(next);
+    writeScores(next);
+    if (next[node.id].total >= node.uebungen.length) {
+      saveResult({
+        kind: "grammatik",
+        section: "lesen",
+        level: node.level === "B2" ? "B2" : "B1",
+        score: Math.round((next[node.id].correct / next[node.id].total) * 100),
+        maxScore: 100,
+        detail: { node: node.id },
+      });
+    }
+  }
+
+  function openNodePanel(node: GrammatikKnoten) {
+    setOpenId(node.id);
+    setAnswers({});
+  }
+
+  return (
+    <main dir="rtl" className="mx-auto max-w-6xl px-4 py-8">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-bold text-slate-900">خريطة الجرامر</h1>
+          <p className="mt-1 text-sm text-slate-600">
+            كل قواعد B1 وB2 اللي بتجيلك في الامتحان على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب
+            عليها.
+          </p>
+        </div>
+        <Link href="/fortschritt" className="rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
+          رجوع لتقدمي
+        </Link>
+      </div>
+
+      <div className="mt-4 flex flex-wrap gap-3 text-xs text-slate-600">
+        <span className="flex items-center gap-1">
+          <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لسه ما جربتهاش
+        </span>
+        <span className="flex items-center gap-1">
+          <span className="inline-block h-3 w-3 rounded-full border border-rose-600 bg-rose-100" /> تحت ٤٠٪
+        </span>
+        <span className="flex items-center gap-1">
+          <span className="inline-block h-3 w-3 rounded-full border border-amber-600 bg-amber-100" /> ٤٠–٧٠٪
+        </span>
+        <span className="flex items-center gap-1">
+          <span className="inline-block h-3 w-3 rounded-full border border-green-600 bg-green-100" /> ٧٠٪ وفوق
+        </span>
+      </div>
+
+      <div className="mt-5 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-slate-100 p-2">
+        <svg
+          viewBox={`0 0 ${layout.width} ${layout.height}`}
+          className="h-auto w-full"
+          role="img"
+          aria-label="خريطة قواعد الألماني"
+        >
+          <defs>
+            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+              <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" strokeWidth="1" />
+            </pattern>
+            <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#0f172a" floodOpacity="0.10" />
+            </filter>
+          </defs>
+          <rect width={layout.width} height={layout.height} fill="url(#grid)" opacity="0.5" />
+          {layout.islands.map(({ group, x, y, height, width, pillWidth, nodes }) => (
+            <g key={group.id}>
+              <rect
+                x={x}
+                y={y}
+                width={width}
+                height={height}
+                rx={22}
+                fill="#ffffff"
+                stroke={group.farbe}
+                strokeOpacity={0.45}
+                strokeWidth={2}
+                filter="url(#cardShadow)"
+              />
+              <path
+                d={`M ${x + 22} ${y} H ${x + width - 22} A 22 22 0 0 1 ${x + width} ${y + 22} V ${y + 30} H ${x} V ${y + 22} A 22 22 0 0 1 ${x + 22} ${y} Z`}
+                fill={group.farbe}
+                opacity={0.1}
+              />
+              <rect x={x} y={y} width={width} height={5} rx={2.5} fill={group.farbe} />
+              {/* Inside an RTL document SVG text-anchor flips, so the Arabic title
+                  anchors at the card's right edge with "start" and the German one
+                  is pinned LTR at the left. */}
+              <text
+                x={x + width - 16}
+                y={y + 36}
+                textAnchor="start"
+                fontSize={18}
+                fontWeight={700}
+                fill={group.farbe}
+              >
+                {group.titelAr}
+              </text>
+              <text
+                x={x + 16}
+                y={y + 36}
+                textAnchor="start"
+                direction="ltr"
+                fontSize={13}
+                fill="#94a3b8"
+              >
+                {group.titelDe}
+              </text>
+              {nodes.map(({ node, x: nx, y: ny }) => {
+                const style = nodeStyle(scores[node.id], group.farbe);
+                return (
+                  <g
+                    key={node.id}
+                    onClick={() => openNodePanel(node)}
+                    className="cursor-pointer"
+                    role="button"
+                    aria-label={`${node.labelAr} — ${node.labelDe}`}
+                  >
+                    <rect
+                      x={nx}
+                      y={ny}
+                      width={pillWidth}
+                      height={PILL_H}
+                      rx={PILL_H / 2}
+                      fill={style.fill}
+                      stroke={style.stroke}
+                      strokeWidth={2}
+                    />
+                    {wrapLabel(node.labelDe).map((line, lineIndex, lines) => (
+                      <text
+                        key={line}
+                        x={nx + pillWidth / 2}
+                        y={ny + (lines.length === 1 ? 24 : 20 + lineIndex * 15)}
+                        textAnchor="middle"
+                        fontSize={12.5}
+                        fontWeight={700}
+                        fill={style.text}
+                        direction="ltr"
+                      >
+                        {line}
+                      </text>
+                    ))}
+                    <text
+                      x={nx + pillWidth / 2}
+                      y={ny + (wrapLabel(node.labelDe).length === 1 ? 45 : 53)}
+                      textAnchor="middle"
+                      fontSize={11.5}
+                      fill="#64748b"
+                    >
+                      {node.labelAr}
+                    </text>
+                  </g>
+                );
+              })}
+            </g>
+          ))}
+        </svg>
+      </div>
+
+      {openNode && (
+        <div
+          className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:items-center sm:justify-start"
+          onClick={() => setOpenId(null)}
+        >
+          <div
+            className="max-h-[88vh] w-full overflow-y-auto rounded-t-3xl bg-white p-5 sm:mr-6 sm:max-w-md sm:rounded-3xl"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold" style={{ color: openGroup?.farbe }}>
+                  {openGroup?.titelAr} · {openNode.level}
+                </p>
+                <h2 className="mt-1 text-xl font-bold text-slate-900">{openNode.labelAr}</h2>
+                <p dir="ltr" className="text-sm text-slate-500">
+                  {openNode.labelDe}
+                </p>
+              </div>
+              <button
+                onClick={() => setOpenId(null)}
+                className="rounded-full border border-slate-200 px-3 py-1 text-sm text-slate-600"
+              >
+                إغلاق
+              </button>
+            </div>
+
+            <p className="mt-3 text-sm leading-7 text-slate-700">{openNode.kurz_ar}</p>
+
+            <div className="mt-3 space-y-2">
+              {openNode.beispiele.map((example) => (
+                <div key={example.de} className="rounded-xl bg-slate-50 p-3">
+                  <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
+                    {example.de}
+                  </p>
+                  <p className="mt-1 text-xs text-slate-600">{example.ar}</p>
+                </div>
+              ))}
+            </div>
+
+            <h3 className="mt-4 text-sm font-semibold text-slate-900">تدريبات</h3>
+            <div className="mt-2 space-y-3">
+              {openNode.uebungen.map((exercise) => {
+                const picked = answers[exercise.id];
+                const answered = picked !== undefined;
+                return (
+                  <div key={exercise.id} className="rounded-xl border border-slate-200 p-3">
+                    <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
+                      {exercise.frage}
+                    </p>
+                    <div className="mt-2 space-y-1">
+                      {exercise.options.map((option, index) => {
+                        const isPicked = picked === index;
+                        const isCorrect = index === exercise.correctIndex;
+                        const base = "block w-full rounded-lg border px-3 py-1.5 text-right text-sm";
+                        const cls = !answered
+                          ? "border-slate-200 hover:bg-slate-50"
+                          : isCorrect
+                            ? "border-green-500 bg-green-50"
+                            : isPicked
+                              ? "border-rose-500 bg-rose-50"
+                              : "border-slate-200 text-slate-500";
+                        return (
+                          <button
+                            key={option}
+                            onClick={() => answer(openNode, exercise.id, index, exercise.correctIndex)}
+                            className={`${base} ${cls}`}
+                          >
+                            <span dir="ltr">{option}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                    {answered && (
+                      <p className="mt-2 text-xs text-slate-600">{exercise.erklaerung_ar}</p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+    </main>
+  );
+}
