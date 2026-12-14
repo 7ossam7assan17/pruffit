@@ -283,7 +283,7 @@ export default function Teil2Client() {
         <section className="lg:col-span-7 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md mb-3">
-              Goethe B1 – Teil 1 الرسمي: gemeinsam planen
+              زي Goethe B1 – Teil 1: gemeinsam planen
             </span>
             <h1 className="text-xl font-bold mb-3">خطّطوا مع بعض (Etwas gemeinsam planen)</h1>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">

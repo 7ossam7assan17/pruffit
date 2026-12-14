@@ -22,7 +22,7 @@ export const READING_TESTS: ReadingPart[] = [
     id: "b1-teil1",
     level: "B1",
     part: 1,
-    title: "Goethe B1 – Lesen Teil 1 (مدونة عن السفر والعمل)",
+    title: "نمط Goethe B1 – Lesen Teil 1 (مدونة عن السفر والعمل)",
     instruction_ar: "اقرأ النص التالي ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة:",
     passage: `Mein Jahr als Au-pair in München
 
@@ -59,7 +59,7 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
     id: "b2-teil2",
     level: "B2",
     part: 2,
-    title: "Goethe B2 – Lesen Teil 2 (مقال عن العمل عن بُعد)",
+    title: "نمط Goethe B2 – Lesen Teil 2 (مقال عن العمل عن بُعد)",
     instruction_ar: "اقرأ المقال التالي واختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `Die Zukunft des Arbeitens: Flexibilität oder Isolation?
 
@@ -129,7 +129,7 @@ Experten empfehlen daher das sogenannte hybride Modell: Zwei bis drei Tage im B�
     id: "b1-teil1b",
     level: "B1",
     part: 1,
-    title: "Goethe B1 – Lesen Teil 1 (نص عن السكن والشغل)",
+    title: "نمط Goethe B1 – Lesen Teil 1 (نص عن السكن والشغل)",
     instruction_ar: "اقرأ النص التالي ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة:",
     passage: `Endlich in Leipzig
 
@@ -168,7 +168,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
     id: "b1-teil2",
     level: "B1",
     part: 2,
-    title: "Goethe B1 – Lesen Teil 2 (إعلانان: مكتبة وفريق دراجات)",
+    title: "نمط Goethe B1 – Lesen Teil 2 (إعلانان: مكتبة وفريق دراجات)",
     instruction_ar: "اقرأ النصين التاليين ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `Text A — Stadtbibliothek Mühlheim
 
@@ -232,7 +232,7 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
     id: "b1-teil3",
     level: "B1",
     part: 3,
-    title: "Goethe B1 – Lesen Teil 3 (إعلانات: اختار الإعلان المناسب)",
+    title: "نمط Goethe B1 – Lesen Teil 3 (إعلانات: اختار الإعلان المناسب)",
     instruction_ar: "اقرأ الإعلانات الثلاثة، ثم اختر الإعلان (a أو b أو c) المناسب لكل موقف:",
     passage: `Anzeige A — Sprachcafé im Kulturhaus
 
@@ -301,7 +301,7 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
     id: "b2-teil1",
     level: "B2",
     part: 1,
-    title: "Goethe B2 – Lesen Teil 1 (مقال عن العمل التطوعي)",
+    title: "نمط Goethe B2 – Lesen Teil 1 (مقال عن العمل التطوعي)",
     instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `Ehrenamt: Zwischen Engagement und Überforderung
 
@@ -363,7 +363,7 @@ Experten empfehlen deshalb, Ehrenamt klar von bezahlter Arbeit zu trennen: feste
     id: "b2-teil1b",
     level: "B2",
     part: 1,
-    title: "Goethe B2 – Lesen Teil 1 (مقال عن الذكاء الاصطناعي)",
+    title: "نمط Goethe B2 – Lesen Teil 1 (مقال عن الذكاء الاصطناعي)",
     instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `KI im Alltag: Helfer oder Kontrolleur?
 
@@ -432,7 +432,7 @@ Fachleute raten deshalb zu klaren Regeln: Der Mensch muss die letzte Entscheidun
     id: "b1-teil4",
     level: "B1",
     part: 4,
-    title: "Goethe B1 – Lesen Teil 4 (تعليقات: اختار التعليق المناسب)",
+    title: "نمط Goethe B1 – Lesen Teil 4 (تعليقات: اختار التعليق المناسب)",
     instruction_ar:
       "اقرأ التعليقات الأربعة (a–d) وبعدين اختار لكل موقف التعليق اللي يناسبه. أكتر من موقف ممكن يناسبهم نفس التعليق.",
     passage: `Vier Leserinnen und Leser schreiben zum Thema „Supermärkte am Sonntag öffnen?“
@@ -500,7 +500,7 @@ d) Das Problem ist doch nicht der Sonntag, sondern der Abend. Ich komme um zwanz
     id: "b1-teil5",
     level: "B1",
     part: 5,
-    title: "Goethe B1 – Lesen Teil 5 (تعليمات: اختار الإجابة الصح)",
+    title: "نمط Goethe B1 – Lesen Teil 5 (تعليمات: اختار الإجابة الصح)",
     instruction_ar: "اقرأ التعليمات التالية ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `Informationen für Teilnehmerinnen und Teilnehmer des Abendkurses
 

@@ -95,7 +95,7 @@ export default function HoerenClient() {
                   </button>
                 ))}
                 <span className="text-[10px] text-slate-400">
-                  {level === "B1" ? "Goethe B1 – Hören Teil 1" : "تدريب استماع B2 — أجزاء 1 و2 و4"}
+                  {level === "B1" ? "نمط Goethe B1 – Hören Teil 1" : "تدريب استماع B2 — أجزاء 1 و2 و4"}
                 </span>
               </div>
               <h1 className="text-xl font-bold">
