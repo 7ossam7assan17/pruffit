@@ -37,6 +37,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "أدوات",
     links: [
       { href: "/grammatik", label: "خريطة الجرامر" },
+      { href: "/satzbau", label: "خريطة الجملة الحية" },
       { href: "/wortbilder", label: "بطاقات الكلمات" },
       { href: "/woerterbuch", label: "القاموس" },
       { href: "/fehler", label: "خريطة الأخطاء" },
