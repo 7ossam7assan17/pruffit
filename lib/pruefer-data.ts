@@ -72,7 +72,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
         id: "b1-teil3",
         titleAr: "Teil 3 — أسئلة على الموضوع",
         titleDe: "Über ein Thema sprechen",
-        minutes: 3,
+        minutes: 2,
         examinerRoleDe:
           "Du bist der Prüfer beim Goethe-Zertifikat B1, Teil 3. Du stellst Rückfragen zur Präsentation des Kandidaten und hakst nach, wenn die Antwort ausweicht oder zu kurz ist. Du darfst auch eine andere Meinung vertreten und freundlich widersprechen.",
         taskDe:
