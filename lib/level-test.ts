@@ -17,11 +17,43 @@ export interface LevelQuestion {
   knoten: string;
 }
 
+export type GroupId = "zeiten" | "kasus" | "praepositionen" | "wortstellung" | "verben";
+
+export interface GroupDef {
+  id: GroupId;
+  ar: string;
+  de: string;
+}
+
+// Five big groups, four questions each: a weakness is only reported for a group
+// with at least three answers behind it, never for a single question.
+export const GROUPS: GroupDef[] = [
+  { id: "zeiten", ar: "الأزمنة", de: "Zeiten" },
+  { id: "kasus", ar: "الحالات", de: "Kasus" },
+  { id: "praepositionen", ar: "حروف الجر", de: "Präpositionen" },
+  { id: "wortstellung", ar: "ترتيب الجملة", de: "Wortstellung" },
+  { id: "verben", ar: "الأفعال", de: "Verben" },
+];
+
+export interface LevelQuestion {
+  id: string;
+  level: TestLevel;
+  group: GroupId;
+  prompt: string;
+  options: string[];
+  correctIndex: number;
+  /** The sub-point inside the group (Arabic). */
+  tag: string;
+  /** The grammar-map node this sub-point points at. */
+  knoten: string;
+}
+
 export const LEVEL_QUESTIONS: LevelQuestion[] = [
-  // A2 — seven
+  // Zeiten — 4
   {
-    id: "a2-perfekt",
+    id: "z-perfekt",
     level: "A2",
+    group: "zeiten",
     prompt: "Gestern ___ ich einen Film gesehen.",
     options: ["habe", "war", "werde", "bin"],
     correctIndex: 0,
@@ -29,8 +61,83 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = [
     knoten: "perfekt",
   },
   {
-    id: "a2-dativprep",
+    id: "z-praeteritum",
     level: "A2",
+    group: "zeiten",
+    prompt: "Als Kind ___ ich oft im See.",
+    options: ["schwamm", "schwimme", "geschwommen", "schwimmen"],
+    correctIndex: 0,
+    tag: "الماضي البسيط (Präteritum)",
+    knoten: "praeteritum",
+  },
+  {
+    id: "z-futur",
+    level: "B1",
+    group: "zeiten",
+    prompt: "Nächste Woche ___ wir umziehen.",
+    options: ["werden", "sind", "haben", "wird"],
+    correctIndex: 0,
+    tag: "المستقبل (Futur I)",
+    knoten: "futur1",
+  },
+  {
+    id: "z-plusquam",
+    level: "B2",
+    group: "zeiten",
+    prompt: "Nachdem er ___, ging er schlafen.",
+    options: ["gegessen hatte", "essen", "isst", "gegessen hat"],
+    correctIndex: 0,
+    tag: "الماضي الأسبق (Plusquamperfekt)",
+    knoten: "plusquamperfekt",
+  },
+
+  // Kasus — 4
+  {
+    id: "k-nominativ",
+    level: "A2",
+    group: "kasus",
+    prompt: "___ Mann dort ist mein Lehrer.",
+    options: ["Der", "Den", "Dem", "Des"],
+    correctIndex: 0,
+    tag: "حالة الفاعل (Nominativ)",
+    knoten: "nominativ",
+  },
+  {
+    id: "k-akkusativ",
+    level: "A2",
+    group: "kasus",
+    prompt: "Ich sehe ___ Hund jeden Tag.",
+    options: ["den", "der", "dem", "des"],
+    correctIndex: 0,
+    tag: "حالة المفعول (Akkusativ)",
+    knoten: "akkusativ",
+  },
+  {
+    id: "k-dativ",
+    level: "B1",
+    group: "kasus",
+    prompt: "Ich helfe ___ Frau.",
+    options: ["der", "die", "den", "dem"],
+    correctIndex: 0,
+    tag: "المفعول غير المباشر (Dativ)",
+    knoten: "dativ",
+  },
+  {
+    id: "k-genitiv",
+    level: "B2",
+    group: "kasus",
+    prompt: "Trotz ___ Regens gingen wir spazieren.",
+    options: ["des", "dem", "der", "den"],
+    correctIndex: 0,
+    tag: "الملكية (Genitiv)",
+    knoten: "genitiv",
+  },
+
+  // Präpositionen — 4
+  {
+    id: "p-dativ",
+    level: "A2",
+    group: "praepositionen",
     prompt: "Ich fahre ___ dem Bus zur Arbeit.",
     options: ["mit", "in", "auf", "bei"],
     correctIndex: 0,
@@ -38,91 +145,41 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = [
     knoten: "dativpraepositionen",
   },
   {
-    id: "a2-dativpron",
+    id: "p-wechsel-akk",
     level: "A2",
-    prompt: "Kannst du ___ das Buch geben?",
-    options: ["mir", "mich", "ich", "mein"],
-    correctIndex: 0,
-    tag: "حالة المفعول غير المباشر (Dativ)",
-    knoten: "dativ",
-  },
-  {
-    id: "a2-wechsel",
-    level: "A2",
+    group: "praepositionen",
     prompt: "Ich hänge das Bild ___ Wand.",
     options: ["an die", "an der", "auf dem", "an dem"],
     correctIndex: 0,
-    tag: "حروف الجر المزدوجة",
+    tag: "حروف الجر المزدوجة + حركة",
     knoten: "wechselpraepositionen",
   },
   {
-    id: "a2-modal",
-    level: "A2",
-    prompt: "Du ___ heute länger arbeiten.",
-    options: ["musst", "müsst", "musstest", "müssen"],
+    id: "p-wechsel-dat",
+    level: "B1",
+    group: "praepositionen",
+    prompt: "Die Katze liegt ___ Sofa.",
+    options: ["auf dem", "auf das", "auf den", "auf der"],
     correctIndex: 0,
-    tag: "الأفعال المساعدة (Modalverben)",
-    knoten: "modalverben",
+    tag: "حروف الجر المزدوجة + مكان",
+    knoten: "wechselpraepositionen",
   },
   {
-    id: "a2-trennbar",
-    level: "A2",
-    prompt: "Er ___ heute früh auf.",
-    options: ["steht", "aufsteht", "aufstehen", "ansteht"],
+    id: "p-temporal",
+    level: "B1",
+    group: "praepositionen",
+    prompt: "Der Kurs beginnt ___ neun Uhr.",
+    options: ["um", "am", "in", "an"],
     correctIndex: 0,
-    tag: "الأفعال المنفصلة",
-    knoten: "trennbareverben",
-  },
-  {
-    id: "a2-komparativ",
-    level: "A2",
-    prompt: "Sie ist ___ als ich.",
-    options: ["älter", "alt", "am ältesten", "alte"],
-    correctIndex: 0,
-    tag: "المقارنة (Komparativ)",
-    knoten: "nominativ",
+    tag: "حروف الجر الزمنية",
+    knoten: "temporalepraepositionen",
   },
 
-  // B1 — seven
+  // Wortstellung — 4
   {
-    id: "b1-nebensatz",
+    id: "w-hauptsatz",
     level: "B1",
-    prompt: "Ich bleibe zu Hause, weil ich krank ___.",
-    options: ["bin", "habe", "sein", "ist"],
-    correctIndex: 0,
-    tag: "الجملة الثانوية (Nebensatz)",
-    knoten: "nebensatz",
-  },
-  {
-    id: "b1-relativ",
-    level: "B1",
-    prompt: "Das ist der Mann, ___ ich gestern getroffen habe.",
-    options: ["den", "der", "dem", "dessen"],
-    correctIndex: 0,
-    tag: "الجملة الوصفية (Relativsatz)",
-    knoten: "relativsatz",
-  },
-  {
-    id: "b1-obwohl",
-    level: "B1",
-    prompt: "___ es regnete, gingen wir spazieren.",
-    options: ["Obwohl", "Trotzdem", "Deshalb", "Weil"],
-    correctIndex: 0,
-    tag: "التناقض (obwohl / trotzdem)",
-    knoten: "obwohl-trotzdem",
-  },
-  {
-    id: "b1-verbprep",
-    level: "B1",
-    prompt: "Ich interessiere mich ___ Politik.",
-    options: ["für", "an", "auf", "über"],
-    correctIndex: 0,
-    tag: "أفعال بحروف جر",
-    knoten: "verbenmitpraeposition",
-  },
-  {
-    id: "b1-hauptsatz",
-    level: "B1",
+    group: "wortstellung",
     prompt: "Morgen ___ nach Berlin.",
     options: ["fahre ich", "ich fahre", "ich nach Berlin fahre", "fahren ich"],
     correctIndex: 0,
@@ -130,28 +187,61 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = [
     knoten: "hauptsatz",
   },
   {
-    id: "b1-dativ",
+    id: "w-nebensatz",
     level: "B1",
-    prompt: "Ich helfe ___ Frau.",
-    options: ["der", "die", "den", "dem"],
+    group: "wortstellung",
+    prompt: "Ich bleibe zu Hause, weil ich krank ___.",
+    options: ["bin", "habe", "sein", "ist"],
     correctIndex: 0,
-    tag: "حالة المفعول غير المباشر (Dativ)",
-    knoten: "dativ",
+    tag: "الجملة الثانوية (Nebensatz)",
+    knoten: "nebensatz",
   },
   {
-    id: "b1-umzu",
+    id: "w-obwohl",
     level: "B1",
-    prompt: "Ich spreche langsam, ___ du mich verstehst.",
-    options: ["damit", "um", "um zu", "deshalb"],
+    group: "wortstellung",
+    prompt: "___ es regnete, gingen wir spazieren.",
+    options: ["Obwohl", "Trotzdem", "Deshalb", "Weil"],
     correctIndex: 0,
-    tag: "الهدف (um … zu / damit)",
-    knoten: "umzu-damit",
+    tag: "التناقض (obwohl / trotzdem)",
+    knoten: "obwohl-trotzdem",
+  },
+  {
+    id: "w-tekomolo",
+    level: "B2",
+    group: "wortstellung",
+    prompt: "Er kommt ___.",
+    options: ["heute mit dem Zug aus Hamburg", "aus Hamburg heute mit dem Zug", "mit dem Zug heute aus Hamburg", "heute aus Hamburg mit dem Zug"],
+    correctIndex: 0,
+    tag: "ترتيب التفاصيل (TeKaMoLo)",
+    knoten: "tekomolo",
   },
 
-  // B2 — six
+  // Verben — 4
   {
-    id: "b2-passiv",
+    id: "v-modal",
+    level: "A2",
+    group: "verben",
+    prompt: "Du ___ heute länger arbeiten.",
+    options: ["musst", "müsst", "musstest", "müssen"],
+    correctIndex: 0,
+    tag: "الأفعال المساعدة (Modalverben)",
+    knoten: "modalverben",
+  },
+  {
+    id: "v-trennbar",
+    level: "A2",
+    group: "verben",
+    prompt: "Er ___ heute früh auf.",
+    options: ["steht", "aufsteht", "aufstehen", "ansteht"],
+    correctIndex: 0,
+    tag: "الأفعال المنفصلة",
+    knoten: "trennbareverben",
+  },
+  {
+    id: "v-passiv",
     level: "B2",
+    group: "verben",
     prompt: "Das Haus ___ 1990 gebaut.",
     options: ["wurde", "wird", "hat", "werden"],
     correctIndex: 0,
@@ -159,49 +249,14 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = [
     knoten: "passiv",
   },
   {
-    id: "b2-konjunktiv",
+    id: "v-konjunktiv",
     level: "B2",
+    group: "verben",
     prompt: "Wenn ich Zeit ___, würde ich mehr lesen.",
     options: ["hätte", "habe", "haben", "hat"],
     correctIndex: 0,
     tag: "صيغة الشرط (Konjunktiv II)",
     knoten: "konjunktiv2",
-  },
-  {
-    id: "b2-genitiv",
-    level: "B2",
-    prompt: "Trotz ___ Regens gingen wir spazieren.",
-    options: ["des", "dem", "der", "den"],
-    correctIndex: 0,
-    tag: "حالة الملكية (Genitiv)",
-    knoten: "genitiv",
-  },
-  {
-    id: "b2-plusquam",
-    level: "B2",
-    prompt: "Nachdem er ___, ging er schlafen.",
-    options: ["gegessen hatte", "essen", "isst", "gegessen hat"],
-    correctIndex: 0,
-    tag: "الماضي الأسبق (Plusquamperfekt)",
-    knoten: "plusquamperfekt",
-  },
-  {
-    id: "b2-relativ",
-    level: "B2",
-    prompt: "Die Maßnahme, ___ die Regierung beschlossen hat, ist umstritten.",
-    options: ["die", "der", "den", "das"],
-    correctIndex: 0,
-    tag: "الجملة الوصفية (Relativsatz)",
-    knoten: "relativsatz",
-  },
-  {
-    id: "b2-tekomolo",
-    level: "B2",
-    prompt: "Er kommt ___.",
-    options: ["heute mit dem Zug aus Hamburg", "aus Hamburg heute mit dem Zug", "mit dem Zug heute aus Hamburg", "heute aus Hamburg mit dem Zug"],
-    correctIndex: 0,
-    tag: "ترتيب التفاصيل (TeKaMoLo)",
-    knoten: "tekomolo",
   },
 ];
 
@@ -211,7 +266,7 @@ export const WRITING_TASK = {
   minWords: 30,
 };
 
-export interface WeakSpot {
+export interface SubPoint {
   tag: string;
   knoten: string;
   correct: number;
@@ -219,23 +274,43 @@ export interface WeakSpot {
   pct: number;
 }
 
+export interface GroupStat {
+  id: GroupId;
+  ar: string;
+  de: string;
+  correct: number;
+  total: number;
+  pct: number | null;
+  /** At least three answers behind it: below that a percentage would be noise. */
+  measured: boolean;
+  subPoints: SubPoint[];
+}
+
 export interface LevelVerdict {
   level: TestLevel;
   correct: number;
   total: number;
   perLevel: Record<TestLevel, { correct: number; total: number }>;
-  weakSpots: WeakSpot[];
+  groups: GroupStat[];
+  weakestGroup: GroupStat | null;
+  weakSpots: SubPoint[];
   reasonAr: string;
 }
 
-// The level is the highest band answered well enough, read off the counts.
+export const MIN_EVIDENCE = 3;
+
+// The level is the highest band answered well enough; the weakness is the group
+// with the lowest measured score, and the plan follows that group.
 export function judgeLevel(answers: Record<string, number>): LevelVerdict {
   const perLevel: Record<TestLevel, { correct: number; total: number }> = {
     A2: { correct: 0, total: 0 },
     B1: { correct: 0, total: 0 },
     B2: { correct: 0, total: 0 },
   };
-  const byTag = new Map<string, WeakSpot>();
+  const groupMap = new Map<GroupId, GroupStat>();
+  for (const def of GROUPS) {
+    groupMap.set(def.id, { id: def.id, ar: def.ar, de: def.de, correct: 0, total: 0, pct: null, measured: false, subPoints: [] });
+  }
   let correct = 0;
 
   for (const question of LEVEL_QUESTIONS) {
@@ -246,34 +321,54 @@ export function judgeLevel(answers: Record<string, number>): LevelVerdict {
       perLevel[question.level].correct += 1;
       correct += 1;
     }
-    const spot = byTag.get(question.tag) ?? {
-      tag: question.tag,
-      knoten: question.knoten,
-      correct: 0,
-      total: 0,
-      pct: 0,
-    };
-    spot.total += 1;
-    if (isCorrect) spot.correct += 1;
-    byTag.set(question.tag, spot);
+    const group = groupMap.get(question.group);
+    if (!group) continue;
+    group.total += 1;
+    if (isCorrect) group.correct += 1;
+    const sub = group.subPoints.find((point) => point.tag === question.tag);
+    if (sub) {
+      sub.total += 1;
+      if (isCorrect) sub.correct += 1;
+      sub.pct = Math.round((sub.correct / sub.total) * 100);
+    } else {
+      group.subPoints.push({
+        tag: question.tag,
+        knoten: question.knoten,
+        correct: isCorrect ? 1 : 0,
+        total: 1,
+        pct: isCorrect ? 100 : 0,
+      });
+    }
   }
+
+  const groups = [...groupMap.values()].map((group) => ({
+    ...group,
+    pct: group.total > 0 ? Math.round((group.correct / group.total) * 100) : null,
+    measured: group.total >= MIN_EVIDENCE,
+    subPoints: [...group.subPoints].sort((a, b) => a.pct - b.pct),
+  }));
 
   let level: TestLevel = "A2";
-  let reasonAr = "أجوبتك في مستوى A2 — هنبدأ من الأساسيات ونبني عليها.";
-  if (perLevel.B1.correct >= 5 && perLevel.B2.correct >= 4) {
+  let reasonAr = `جاوبت ${perLevel.A2.correct} من ${perLevel.A2.total} في أسئلة A2 و${perLevel.B1.correct} من ${perLevel.B1.total} في B1، فمستوى البداية A2.`;
+  if (perLevel.B1.correct >= 3 && perLevel.B2.correct >= 2) {
     level = "B2";
     reasonAr = `جاوبت ${perLevel.B2.correct} من ${perLevel.B2.total} في أسئلة B2 و${perLevel.B1.correct} من ${perLevel.B1.total} في B1، فمستوى البداية B2.`;
-  } else if (perLevel.B1.correct >= 4) {
+  } else if (perLevel.B1.correct >= 2) {
     level = "B1";
     reasonAr = `جاوبت ${perLevel.B1.correct} من ${perLevel.B1.total} في أسئلة B1، فمستوى البداية B1.`;
-  } else {
-    reasonAr = `جاوبت ${perLevel.A2.correct} من ${perLevel.A2.total} في أسئلة A2 و${perLevel.B1.correct} من ${perLevel.B1.total} في B1، فمستوى البداية A2.`;
   }
 
-  const weakSpots = [...byTag.values()]
-    .map((spot) => ({ ...spot, pct: spot.total > 0 ? Math.round((spot.correct / spot.total) * 100) : 0 }))
-    .sort((a, b) => a.pct - b.pct || a.tag.localeCompare(b.tag))
-    .slice(0, 3);
+  // A group only counts as a weakness when it has enough answers behind it and
+  // is not already perfect.
+  const measuredGroups = groups.filter((group) => group.measured && group.pct !== null);
+  const weakestGroup =
+    measuredGroups
+      .filter((group) => (group.pct ?? 100) < 100)
+      .sort((a, b) => (a.pct ?? 100) - (b.pct ?? 100))[0] ?? null;
 
-  return { level, correct, total: LEVEL_QUESTIONS.length, perLevel, weakSpots, reasonAr };
+  const weakSpots = weakestGroup
+    ? weakestGroup.subPoints.filter((point) => point.pct < 100).slice(0, 3)
+    : [];
+
+  return { level, correct, total: LEVEL_QUESTIONS.length, perLevel, groups, weakestGroup, weakSpots, reasonAr };
 }

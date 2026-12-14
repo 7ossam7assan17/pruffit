@@ -6,7 +6,7 @@ import Link from "next/link";
 import { allResults, syncResults, type SavedResult } from "@/lib/results";
 import { allCards, dueCards } from "@/lib/cards";
 import { allStudy, logStudy, syncStudy, dayKey, type StudyEntry } from "@/lib/study-log";
-import { LEVEL_QUESTIONS, WRITING_TASK, judgeLevel, type LevelVerdict, type WeakSpot } from "@/lib/level-test";
+import { LEVEL_QUESTIONS, WRITING_TASK, judgeLevel, type GroupStat, type LevelVerdict, type SubPoint } from "@/lib/level-test";
 import { buildPlanFromWeakSpots, type FirstWeekDay } from "@/lib/first-week";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
@@ -18,7 +18,9 @@ interface LevelDetail {
   level?: string;
   correct?: number;
   total?: number;
-  weakSpots?: WeakSpot[];
+  weakSpots?: SubPoint[];
+  groups?: GroupStat[];
+  weakestGroupId?: string | null;
   reasonAr?: string;
 }
 
@@ -75,7 +77,9 @@ export default function StartClient() {
   }, [study]);
 
   const stored = (levelEntry?.detail ?? {}) as LevelDetail;
-  const weakSpots: WeakSpot[] = verdict?.weakSpots ?? stored.weakSpots ?? [];
+  const weakSpots: SubPoint[] = verdict?.weakSpots ?? stored.weakSpots ?? [];
+  const groups: GroupStat[] = verdict?.groups ?? stored.groups ?? [];
+  const weakestGroup = groups.find((group) => group.id === (verdict?.weakestGroup?.id ?? stored.weakestGroupId)) ?? null;
   const level = verdict?.level ?? (stored.level as LevelVerdict["level"] | undefined) ?? null;
 
   useEffect(() => {
@@ -115,6 +119,8 @@ export default function StartClient() {
         correct: result.correct,
         total: result.total,
         weakSpots: result.weakSpots,
+        groups: result.groups,
+        weakestGroupId: result.weakestGroup?.id ?? null,
         reasonAr: result.reasonAr,
         perLevel: result.perLevel,
       },
@@ -170,8 +176,20 @@ export default function StartClient() {
   }
 
   const week: FirstWeekDay[] = useMemo(
-    () => (ready && (step === "plan" || step === "result") ? buildPlanFromWeakSpots({ weakSpots, results, dueCount: due }) : []),
-    [ready, step, weakSpots, results, due],
+    () =>
+      ready && (step === "plan" || step === "result")
+        ? buildPlanFromWeakSpots({
+            weakSpots,
+            group: verdict?.weakestGroup
+              ? { ar: verdict.weakestGroup.ar, correct: verdict.weakestGroup.correct, total: verdict.weakestGroup.total, pct: verdict.weakestGroup.pct ?? 0 }
+              : weakestGroup
+                ? { ar: weakestGroup.ar, correct: weakestGroup.correct, total: weakestGroup.total, pct: weakestGroup.pct ?? 0 }
+                : null,
+            results,
+            dueCount: due,
+          })
+        : [],
+    [ready, step, weakSpots, results, due, verdict, weakestGroup],
   );
 
   const todayKey = dayKey();
@@ -308,23 +326,62 @@ export default function StartClient() {
             </section>
 
             <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
-              <h2 className="font-bold">أضعف ٣ نقاط عندك</h2>
-              <p className="mt-1 text-xs text-slate-500">مرتبة من الأقل للأعلى، وكل واحدة مربوطة بعقدة في خريطة الجرامر.</p>
+              <h2 className="font-bold">نتيجتك في كل مجموعة</h2>
+              <p className="mt-1 text-xs text-slate-500">
+                كل مجموعة فيها ٤ أسئلة. النسبة بتتحسب لما يبقى فيه ٣ إجابات على الأقل، وأقل من كده بتتكتب «لسه محتاجة قياس».
+              </p>
               <div className="mt-3 space-y-2">
-                {weakSpots.length === 0 && <p className="text-sm text-slate-500">مفيش نقاط ضعف مسجلة.</p>}
-                {weakSpots.map((spot) => (
-                  <Link
-                    key={spot.tag}
-                    href={`/grammatik?knoten=${spot.knoten}`}
-                    className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 hover:border-blue-400"
-                  >
-                    <span className="text-sm font-semibold text-slate-800">{spot.tag}</span>
-                    <span className="text-xs text-slate-600">
-                      <span dir="ltr">{spot.correct}/{spot.total}</span> · <span dir="ltr">{spot.pct}%</span>
-                    </span>
-                  </Link>
-                ))}
+                {groups.map((group) => {
+                  const isWeakest = weakestGroup?.id === group.id;
+                  return (
+                    <div
+                      key={group.id}
+                      className={`flex items-center justify-between gap-3 rounded-xl border px-3 py-2 ${
+                        isWeakest ? "border-rose-300 bg-rose-50" : "border-slate-200 bg-slate-50"
+                      }`}
+                    >
+                      <span className="text-sm font-semibold text-slate-800">
+                        {group.ar} <span dir="ltr" className="text-xs font-normal text-slate-500">{group.de}</span>
+                      </span>
+                      <span className="text-xs text-slate-600">
+                        {group.measured && group.pct !== null ? (
+                          <>
+                            <span dir="ltr" className="font-bold">{group.correct}/{group.total}</span> ·{" "}
+                            <span dir="ltr" className="font-bold">{group.pct}%</span>
+                          </>
+                        ) : (
+                          <span className="text-amber-700">لسه محتاجة قياس</span>
+                        )}
+                      </span>
+                    </div>
+                  );
+                })}
               </div>
+
+              {weakestGroup ? (
+                <div className="mt-3 rounded-xl bg-slate-900 p-3 text-white">
+                  <p className="text-sm font-bold">
+                    أضعف مجموعة: {weakestGroup.ar} (<span dir="ltr">{weakestGroup.pct}%</span>)
+                  </p>
+                  <p className="mt-1 text-xs text-slate-300">الخطة بتبدأ من هنا، والنقاط الفرعية جواها:</p>
+                  <div className="mt-2 space-y-1">
+                    {weakSpots.map((spot) => (
+                      <Link
+                        key={spot.tag}
+                        href={`/grammatik?knoten=${spot.knoten}`}
+                        className="flex items-center justify-between gap-2 rounded-lg bg-white/10 px-2 py-1.5 text-xs hover:bg-white/20"
+                      >
+                        <span>{spot.tag}</span>
+                        <span>{spot.total >= 3 ? <span dir="ltr">{spot.correct}/{spot.total}</span> : "سؤال واحد — لسه محتاج قياس"}</span>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <p className="mt-3 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
+                  مفيش مجموعة تحت ١٠٠٪ — كل المجموعات اللي فيها إجابات كافية جاوبتها صح، فالخطة هتشتغل على الأقسام الأربعة بالتساوي.
+                </p>
+              )}
             </section>
 
             <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">

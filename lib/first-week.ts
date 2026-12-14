@@ -117,7 +117,7 @@ export function buildFirstWeek(input: {
 // weak spots become the spine, one grammar node a day, plus one real practice
 // task. As soon as a full simulation exists, the practice tasks follow the
 // weakest exam sections instead — the plan is rebuilt, never rewritten by hand.
-import type { WeakSpot } from "./level-test";
+import type { SubPoint } from "./level-test";
 import { sectionPriority } from "./plan";
 
 const PRACTICE: Record<string, { title: string; detail: string; href: string; minutes: number }> = {
@@ -156,7 +156,8 @@ function dayIso(date: Date): string {
 }
 
 export function buildPlanFromWeakSpots(input: {
-  weakSpots: WeakSpot[];
+  weakSpots: SubPoint[];
+  group?: { ar: string; correct: number; total: number; pct: number } | null;
   results: SavedResult[];
   dueCount: number;
   start?: Date;
@@ -177,7 +178,9 @@ export function buildPlanFromWeakSpots(input: {
         id: `grammatik-${knoten.id}-${dayIso(date)}`,
         kind: "grammatik",
         title: `جرامر ١٠ دقايق: ${knoten.labelAr}`,
-        detail: `نقطة ضعفك «${spot.tag}» (${spot.pct}% في امتحان المستوى) — عقدة ${knoten.labelDe} في الخريطة.`,
+        detail: input.group
+          ? `نقطة ضعفك «${spot.tag}» من مجموعة «${input.group.ar}» — جاوبت فيها ${input.group.correct} من ${input.group.total} في امتحان المستوى. عقدة ${knoten.labelDe} في الخريطة.`
+          : `نقطة ضعفك «${spot.tag}» — عقدة ${knoten.labelDe} في الخريطة.`,
         href: `/grammatik?knoten=${knoten.id}`,
         minutes: 10,
         knotenId: knoten.id,
