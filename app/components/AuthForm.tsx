@@ -77,6 +77,30 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
     }
   }
 
+  async function sendReset() {
+    const sb = supabase();
+    if (!sb) {
+      setError("الحسابات مش متظبطة على الموقع دلوقتي.");
+      return;
+    }
+    if (!email.trim()) {
+      setError("اكتب إيميلك الأول عشان نبعتلك لينك.");
+      return;
+    }
+    setLoading(true);
+    setError("");
+    setNotice("");
+    const { error: resetError } = await sb.auth.resetPasswordForEmail(email.trim(), {
+      redirectTo: `${window.location.origin}/passwort-neu`,
+    });
+    setLoading(false);
+    if (resetError) {
+      setError(resetError.message);
+      return;
+    }
+    setNotice("بعتنالك لينك على الإيميل. افتحه وحدد كلمة سر جديدة.");
+  }
+
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 flex flex-col">
       <header className="bg-white border-b border-slate-200">
@@ -133,6 +157,16 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
             >
               {loading ? "لحظة…" : isSignup ? "أنشئ الحساب" : "دخول"}
             </button>
+            {!isSignup && (
+              <button
+                type="button"
+                onClick={() => void sendReset()}
+                disabled={loading}
+                className="w-full text-sm text-blue-700 underline disabled:opacity-60"
+              >
+                نسيت كلمة السر؟
+              </button>
+            )}
           </form>
 
           <p className="text-sm text-slate-600 mt-4 text-center">
