@@ -212,6 +212,9 @@ export default function SprechenClient() {
             <Link href="/sprechen/teil2" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               Sprechen Teil 2
             </Link>
+            <Link href="/gespraech" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+              دروس المحادثة
+            </Link>
             <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
