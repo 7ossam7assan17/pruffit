@@ -99,7 +99,7 @@ export default function HoerenClient() {
                 </span>
               </div>
               <h1 className="text-xl font-bold">
-                {level === "B1" ? "خمسة نصوص قصيرة، كل نص تسمعه مرتين" : "ثلاثة نصوص B2، كل نص تسمعه مرتين"}
+                {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : "ثلاثة نصوص B2، كل نص تسمعه مرتين"}
               </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                 كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
@@ -141,7 +141,14 @@ export default function HoerenClient() {
             return (
               <section key={text.id} className="bg-white p-5 rounded-2xl border border-slate-200">
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                  <h2 dir="ltr" className="font-bold text-sm text-slate-800">{text.title}</h2>
+                  <h2 dir="ltr" className="font-bold text-sm text-slate-800">
+                    {text.part > 0 && (
+                      <span className="inline-block text-[9px] font-bold bg-slate-100 text-slate-500 px-1.5 py-0.5 rounded mr-1 align-middle">
+                        Teil {text.part}
+                      </span>
+                    )}
+                    {text.title}
+                  </h2>
                   <div className="flex items-center gap-2">
                     <audio
                       ref={(element) => {

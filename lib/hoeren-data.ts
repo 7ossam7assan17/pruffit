@@ -234,5 +234,59 @@ export const TEXTS_B2: HoerenText[] = [
 ];
 
 
+// Teil 2 practice: a longer announcement and a phone call, two items each.
+export const TEXTS_TEIL2: HoerenText[] = [
+  {
+    id: "b1t2-1",
+    level: "B1",
+    part: 2,
+    title: "Text 6 — Durchsage im Kaufhaus",
+    audioSrc: "/audio/hoeren/b1-teil2-1.mp3",
+    transcript_de:
+      "Liebe Kundinnen und Kunden, wir möchten Sie daran erinnern, dass unser Kaufhaus heute wegen einer Inventur bereits um achtzehn Uhr schließt. Die Kassen in der zweiten Etage schließen eine halbe Stunde früher. Wenn Sie noch etwas umtauschen möchten, gehen Sie bitte zur Information im Erdgeschoss. Ab morgen gelten außerdem wieder unsere normalen Öffnungszeiten bis zwanzig Uhr.",
+    items: [
+      {
+        id: "b1t2-1-a",
+        question: "Warum schließt das Kaufhaus heute früher?",
+        options: ["a) wegen eines Feiertags", "b) wegen einer Inventur", "c) wegen eines Stromausfalls"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الإعلان قال wegen einer Inventur، يعني جرد.",
+      },
+      {
+        id: "b1t2-1-b",
+        question: "Wo kann man heute noch etwas umtauschen?",
+        options: ["a) an der Kasse in der zweiten Etage", "b) bei der Information im Erdgeschoss", "c) gar nicht mehr"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — الاستبدال في مكتب الاستعلامات في الدور الأرضي، والكاشير بتاع الدور التاني بيقفل بدري.",
+      },
+    ],
+  },
+  {
+    id: "b1t2-2",
+    level: "B1",
+    part: 2,
+    title: "Text 7 — Telefonat mit dem Friseur",
+    audioSrc: "/audio/hoeren/b1-teil2-2.mp3",
+    transcript_de:
+      "Friseursalon Schnipp Schnapp, guten Tag. Kundin: Hallo, ich möchte einen Termin für einen Haarschnitt machen. Haben Sie diese Woche noch etwas frei? Friseur: Donnerstag um zehn Uhr wäre möglich, aber nur bei meiner Kollegin. Kundin: Donnerstag passt mir nicht, ich arbeite vormittags. Friseur: Dann Samstag um neun Uhr? Da ist es noch ruhig. Kundin: Ja, das nehme ich. Und was kostet ein Haarschnitt bei Ihnen? Friseur: Fünfundzwanzig Euro, Waschen inklusive.",
+    items: [
+      {
+        id: "b1t2-2-a",
+        question: "Warum nimmt die Kundin den Donnerstagstermin nicht?",
+        options: ["a) Sie arbeitet vormittags.", "b) Der Termin ist zu teuer.", "c) Sie ist an dem Tag verreist."],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — قالت إنها بتشتغل الصبح فالخميس مش مناسب.",
+      },
+      {
+        id: "b1t2-2-b",
+        question: "Was kostet der Haarschnitt?",
+        options: ["a) 15 Euro ohne Waschen", "b) 25 Euro mit Waschen", "c) 30 Euro mit Waschen"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — ٢٥ يورو والغسيل داخل في السعر (Waschen inklusive).",
+      },
+    ],
+  },
+];
+
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
-export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_B2];
+export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_B2];
