@@ -51,13 +51,10 @@ export interface ListeningPartGroup {
   part: number;
   texts: HoerenText[];
   itemCount: number;
-  // Texts that exist in the paper but have no audio yet. They stay on the
-  // screen as "not available" instead of disappearing, so a student never
-  // thinks the part was fully covered.
-  unavailable: { id: string; title: string }[];
-  // Items that exist in the paper but cannot be answered until the recording
-  // is uploaded. Shown, never scored.
-  pendingItems: number;
+  // Texts whose recording is not uploaded yet. The browser reads them with the
+  // device's German voice instead, so they are scored like any other text and
+  // this list only drives the "we read it to you" note on screen.
+  voiceOnly: string[];
   missing?: string;
 }
 
@@ -103,22 +100,17 @@ function listeningPool(level: PaperLevel, model: PaperModel): HoerenText[] {
 export function listeningGroups(level: PaperLevel, model: PaperModel): ListeningPartGroup[] {
   const pool = listeningPool(level, model);
   return [1, 2, 3, 4].map((part) => {
-    const all = pool.filter((text) => text.part === part);
-    const playable = all.filter((text) => text.audioSrc && !text.audioPending);
-    const itemCount = playable.reduce((sum, text) => sum + text.items.length, 0);
-    const pendingTexts = all.filter((text) => !text.audioSrc || text.audioPending);
-    const unavailable = pendingTexts.map((text) => ({ id: text.id, title: text.title }));
-    const pendingItems = pendingTexts.reduce((sum, text) => sum + text.items.length, 0);
+    const texts = pool.filter((text) => text.part === part);
+    const itemCount = texts.reduce((sum, text) => sum + text.items.length, 0);
+    const voiceOnly = texts
+      .filter((text) => !text.audioSrc || text.audioPending)
+      .map((text) => text.id);
     return {
       part,
-      texts: playable,
+      texts,
       itemCount,
-      pendingItems,
-      unavailable,
-      missing:
-        playable.length === 0
-          ? `الجزء ${part} مش متاح في النموذج ده لحد ما يتسجل صوته${unavailable.length ? ` (${unavailable.length} ملف)` : ""}`
-          : undefined,
+      voiceOnly,
+      missing: texts.length === 0 ? `الجزء ${part} مش موجود في النموذج ده` : undefined,
     };
   });
 }

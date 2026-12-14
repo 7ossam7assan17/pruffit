@@ -83,7 +83,11 @@ export default function FullExamClient() {
   const [hoerenIdx, setHoerenIdx] = useState(0);
   const hoerenGroup = hoerenGroups[hoerenIdx] ?? hoerenGroups[0];
   const hoerenItemTotal = hoerenGroups.reduce((sum, group) => sum + group.itemCount, 0);
-  const hoerenPendingTotal = hoerenGroups.reduce((sum, group) => sum + group.pendingItems, 0);
+  const hoerenVoiceTotal = hoerenGroups.reduce(
+    (sum, group) =>
+      sum + group.texts.filter((text) => group.voiceOnly.includes(text.id)).reduce((n, text) => n + text.items.length, 0),
+    0,
+  );
 
   const schreibenTasks = useMemo<SchreibenTask[]>(
     () => writingTasksAll(level, model),
@@ -306,6 +310,42 @@ export default function FullExamClient() {
     if (typeof window === "undefined") return;
     setHasPending(Boolean(window.localStorage.getItem("pruffit-exam-pending")));
   }, []);
+
+  const [germanVoice, setGermanVoice] = useState<"unknown" | "ok" | "none">("unknown");
+
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setGermanVoice("none");
+      return;
+    }
+    const synth = window.speechSynthesis;
+    const check = () => {
+      const voices = synth.getVoices();
+      if (voices.length === 0) return;
+      setGermanVoice(voices.some((voice) => voice.lang.toLowerCase().startsWith("de")) ? "ok" : "none");
+    };
+    check();
+    synth.addEventListener("voiceschanged", check);
+    return () => synth.removeEventListener("voiceschanged", check);
+  }, []);
+
+  // A text whose recording is not uploaded yet is read by the device's German
+  // voice, so the listening part still runs as listening: two plays, no
+  // transcript on screen.
+  function speakListening(text: HoerenText, rate: number) {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const used = plays[text.id] ?? 0;
+    if (used >= 2) return;
+    setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const utterance = new SpeechSynthesisUtterance(text.transcript_de);
+    utterance.lang = "de-DE";
+    utterance.rate = rate;
+    const german = synth.getVoices().find((voice) => voice.lang.toLowerCase().startsWith("de"));
+    if (german) utterance.voice = german;
+    synth.speak(utterance);
+  }
 
   function speakExaminer(part: { examiner_de: string[] }) {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
@@ -695,8 +735,8 @@ export default function FullExamClient() {
           </p>
           <p className="text-xs text-slate-500">
             إجمالي الاستماع في الامتحان ده {hoerenItemTotal} سؤال على 4 أجزاء.
-            {hoerenPendingTotal > 0
-              ? ` وفيه ${hoerenPendingTotal} سؤال كمان مكتوبين بس مستنيين التسجيل، مش محسوبين في الدرجة.`
+            {hoerenVoiceTotal > 0
+              ? ` وفيه ${hoerenVoiceTotal} سؤال فيهم التسجيل لسه مش مرفوع، فبنقراهم بصوت الجهاز وبيتحسبوا في الدرجة زي الباقي.`
               : " الورقة الرسمية 30 سؤال."}
           </p>
           {timeUp && (
@@ -707,21 +747,11 @@ export default function FullExamClient() {
           {hoerenGroup.missing && (
             <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">{hoerenGroup.missing}</p>
           )}
-          {hoerenGroup.unavailable.length > 0 && (
-            <div className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
-              <p className="font-semibold">
-                الجزء {hoerenGroup.part} ناقصه {hoerenGroup.unavailable.length} ملف صوت و{hoerenGroup.pendingItems}{" "}
-                سؤال لسه ما اتسجلوش:
-              </p>
-              <ul className="mt-1 list-disc pr-5">
-                {hoerenGroup.unavailable.map((text) => (
-                  <li key={text.id} dir="ltr" className="text-right">
-                    {text.title}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-1">الملفات دي مش داخلة في حساب الدرجة لحد ما تتسجل.</p>
-            </div>
+          {hoerenGroup.texts.some((text) => hoerenGroup.voiceOnly.includes(text.id)) && (
+            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+              تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني (عادي أو ببطء، مرتين بالكتير زي
+              الامتحان). الصوت ده مش تسجيل جوته.
+            </p>
           )}
           {hoerenGroup.texts.map((text) => {
             const used = plays[text.id] ?? 0;
@@ -731,19 +761,45 @@ export default function FullExamClient() {
                   <p dir="ltr" className="text-right font-semibold text-slate-800">
                     {text.title}
                   </p>
-                  <button
-                    onClick={() => {
-                      const audio = audioRefs.current[text.id];
-                      if (!audio || used >= 2) return;
-                      audio.currentTime = 0;
-                      void audio.play();
-                      setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
-                    }}
-                    disabled={used >= 2 || audioMissing[text.id]}
-                    className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
-                  >
-                    {audioMissing[text.id] ? "الصوت مش متاح" : `شغّل (${used}/2)`}
-                  </button>
+                  {hoerenGroup.voiceOnly.includes(text.id) || audioMissing[text.id] ? (
+                    germanVoice === "none" ? (
+                      <span className="text-xs text-slate-500">جهازك مفيهوش صوت ألماني</span>
+                    ) : (
+                      <span className="flex items-center gap-2">
+                        <button
+                          onClick={() => speakListening(text, 1)}
+                          disabled={used >= 2}
+                          className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
+                        >
+                          اسمع النص
+                        </button>
+                        <button
+                          onClick={() => speakListening(text, 0.85)}
+                          disabled={used >= 2}
+                          className="rounded-lg border border-indigo-300 bg-white px-3 py-1.5 text-xs font-semibold text-indigo-700 disabled:bg-slate-200 disabled:text-slate-500"
+                        >
+                          اسمعه ببطء
+                        </button>
+                        <span dir="ltr" className="text-[11px] text-slate-500">
+                          {used}/2
+                        </span>
+                      </span>
+                    )
+                  ) : (
+                    <button
+                      onClick={() => {
+                        const audio = audioRefs.current[text.id];
+                        if (!audio || used >= 2) return;
+                        audio.currentTime = 0;
+                        void audio.play();
+                        setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
+                      }}
+                      disabled={used >= 2}
+                      className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
+                    >
+                      {`شغّل (${used}/2)`}
+                    </button>
+                  )}
                   <audio
                     ref={(element) => {
                       audioRefs.current[text.id] = element;
@@ -754,12 +810,6 @@ export default function FullExamClient() {
                     className="hidden"
                   />
                 </div>
-                {audioMissing[text.id] && (
-                  <p className="mt-2 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">
-                    ملف الصوت للنص ده لسه مش مرفوع على الموقع. الأسئلة موجودة تحته وبتتحسب في الدرجة، بس مش هتقدر
-                    تسمعه دلوقتي.
-                  </p>
-                )}
                 {text.items.map((item) => (
                   <div key={item.id} className="mt-3">
                     <p dir="ltr" className="text-right text-sm font-medium text-slate-800">

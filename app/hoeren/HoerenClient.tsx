@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
@@ -16,10 +16,35 @@ export default function HoerenClient() {
   const [submitted, setSubmitted] = useState(false);
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [missing, setMissing] = useState<Record<string, boolean>>({});
+  const [voicePlays, setVoicePlays] = useState<Record<string, number>>({});
+  const [germanVoice, setGermanVoice] = useState<"unknown" | "ok" | "none">("unknown");
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
+
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setGermanVoice("none");
+      return;
+    }
+    const synth = window.speechSynthesis;
+    const check = () => {
+      const voices = synth.getVoices();
+      // An empty list means the browser has not loaded them yet, not that the
+      // device has no German voice, so only an empty German subset of a
+      // non-empty list counts as "none".
+      if (voices.length === 0) return;
+      setGermanVoice(voices.some((voice) => voice.lang.toLowerCase().startsWith("de")) ? "ok" : "none");
+    };
+    check();
+    synth.addEventListener("voiceschanged", check);
+    return () => {
+      synth.removeEventListener("voiceschanged", check);
+      synth.cancel();
+    };
+  }, []);
 
   const answered = Object.keys(answers).length;
   const texts = textsForLevel(level);
+  const b2Parts = Array.from(new Set(textsForLevel("B2").map((text) => text.part))).sort((a, b) => a - b);
   const items = texts.flatMap((text) => text.items);
   const correctCount = items.filter((item) => answers[item.id] === item.correctIndex).length;
   const total = items.length;
@@ -37,10 +62,30 @@ export default function HoerenClient() {
     void audio.play().catch(() => setMissing((prev) => ({ ...prev, [textId]: true })));
   }
 
+  // Texts whose recording is not uploaded yet are read by the device's own
+  // German voice, so the section still works as a listening exercise: the
+  // transcript stays hidden until the answers are submitted.
+  function speak(text: HoerenText, rate: number) {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const used = voicePlays[text.id] ?? 0;
+    if (used >= MAX_PLAYS) return;
+    setVoicePlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const utterance = new SpeechSynthesisUtterance(text.transcript_de);
+    utterance.lang = "de-DE";
+    utterance.rate = rate;
+    const german = synth.getVoices().find((voice) => voice.lang.toLowerCase().startsWith("de"));
+    if (german) utterance.voice = german;
+    synth.speak(utterance);
+  }
+
   function reset() {
     setAnswers({});
     setSubmitted(false);
     setPlays({});
+    setVoicePlays({});
+    if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
     Object.values(audioRefs.current).forEach((audio) => {
       if (audio) {
         audio.pause();
@@ -95,7 +140,9 @@ export default function HoerenClient() {
                   </button>
                 ))}
                 <span className="text-[10px] text-slate-400">
-                  {level === "B1" ? "نمط Goethe B1 – Hören Teil 1" : "تدريب استماع B2 — أجزاء 1 و2 و4"}
+                  {level === "B1"
+                    ? "نمط Goethe B1 – Hören Teil 1"
+                    : `تدريب استماع B2 — أجزاء ${b2Parts.join(" و")}`}
                 </span>
               </div>
               <h1 className="text-xl font-bold">
@@ -106,7 +153,7 @@ export default function HoerenClient() {
               </p>
               {level === "B2" && (
                 <p className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
-                  النصوص دي من تأليفنا على نمط أجزاء B2 الأربعة، مش تسجيلات جوته الرسمية. الجزء 3 (حوار بين أكتر من شخص) لسه مش موجود.
+                  النصوص دي من تأليفنا على نمط امتحان B2، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>
               )}
             </div>
@@ -138,6 +185,7 @@ export default function HoerenClient() {
           {texts.map((text) => {
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id] || Boolean(text.audioPending);
+            const voiceUsed = voicePlays[text.id] ?? 0;
             return (
               <section key={text.id} className="bg-white p-5 rounded-2xl border border-slate-200">
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
@@ -159,20 +207,48 @@ export default function HoerenClient() {
                       onError={() => setMissing((prev) => ({ ...prev, [text.id]: true }))}
                       className="hidden"
                     />
-                    <button
-                      type="button"
-                      onClick={() => play(text.id)}
-                      disabled={used >= MAX_PLAYS || isMissing}
-                      className="px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
-                    >
-                      {isMissing ? "الصوت مش متاح" : `شغّل التسجيل (${used}/${MAX_PLAYS})`}
-                    </button>
+                    {isMissing ? (
+                      germanVoice === "none" ? (
+                        <span className="text-xs text-slate-500">جهازك مفيهوش صوت ألماني</span>
+                      ) : (
+                        <div className="flex items-center gap-2">
+                          <button
+                            type="button"
+                            onClick={() => speak(text, 1)}
+                            disabled={voiceUsed >= MAX_PLAYS}
+                            className="px-3 py-2 rounded-xl text-xs font-semibold border transition bg-violet-600 text-white border-violet-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                          >
+                            اسمع النص
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => speak(text, 0.85)}
+                            disabled={voiceUsed >= MAX_PLAYS}
+                            className="px-3 py-2 rounded-xl text-xs font-semibold border transition bg-white text-violet-700 border-violet-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                          >
+                            اسمعه ببطء
+                          </button>
+                          <span dir="ltr" className="text-[11px] text-slate-500">{voiceUsed}/{MAX_PLAYS}</span>
+                        </div>
+                      )
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => play(text.id)}
+                        disabled={used >= MAX_PLAYS}
+                        className="px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                      >
+                        {`شغّل التسجيل (${used}/${MAX_PLAYS})`}
+                      </button>
+                    )}
                   </div>
                 </div>
 
                 {isMissing && (
-                  <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-3 mb-4">
-                    الملف الصوتي للنص ده لسه مش مرفوع على الموقع ({text.audioSrc})، فالتشغيل مش هيعمل حاجة دلوقتي. الأسئلة موجودة تحت ويمكن حلّها.
+                  <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-3 mb-4 leading-relaxed">
+                    {germanVoice === "none"
+                      ? "جهازك مفيهوش صوت ألماني — اقرا النص دلوقتي، والصوت هيتظبط على جهاز تاني."
+                      : "تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني: اسمع عادي أو ببطء، بحد أقصى مرتين زي الامتحان. الصوت ده مش تسجيل جوته، والنص مش بيظهر غير بعد ما تعتمد إجاباتك."}
                   </p>
                 )}
 
