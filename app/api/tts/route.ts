@@ -122,11 +122,7 @@ export async function POST(request: Request) {
     }
   }
 
-  // The detail field is temporary: it lets us tell "model not found" apart from
-  // "quota exceeded" without dashboard access. Remove once the provider side is
-  // settled.
-  return NextResponse.json(
-    { error: "Speech is unavailable right now.", detail: lastDetail || "no provider response" },
-    { status: 502 },
-  );
+  // Provider details stay in the server log; the browser only gets a clean line.
+  console.error("[tts] all models failed", lastDetail || "no provider response");
+  return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
 }
