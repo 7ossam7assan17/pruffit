@@ -176,9 +176,24 @@ export default function HomePage() {
           <p className="text-center text-sm text-slate-600 mb-2">
             الاشتراك حاليًا بكود تفعيل: بتشتري الكود وتفعّله من صفحة «تفعيل كود».
           </p>
-          <p className="text-center text-xs text-slate-500 mb-10">
-            التحويل بإنستاباي أو محفظة، وبعد التحويل بيوصلك كود التفعيل.
-          </p>
+          <div className="mx-auto mb-10 max-w-md rounded-xl bg-amber-50 p-4 text-center text-sm text-amber-900">
+            <p className="font-semibold">طريقة الدفع</p>
+            <p className="mt-2">
+              عنوان إنستاباي: <span dir="ltr" className="font-mono font-bold">hos1718@instapay</span>
+            </p>
+            <p>
+              رقم المحفظة: <span dir="ltr" className="font-mono font-bold">01027806877</span>
+            </p>
+            <p className="mt-2">بعد التحويل ابعت صورة التحويل على واتساب وهنبعتلك كود التفعيل.</p>
+            <a
+              href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 font-semibold text-white hover:bg-emerald-700"
+            >
+              واتساب 01027806877
+            </a>
+          </div>
           <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">التجربة المجانية</h3>
