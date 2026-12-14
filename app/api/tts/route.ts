@@ -54,9 +54,18 @@ export async function POST(request: Request) {
   }
 
   let text = "";
+  let speakers: { name: string; voice: string }[] = [];
   try {
-    const body = (await request.json()) as { text?: unknown };
+    const body = (await request.json()) as { text?: unknown; speakers?: unknown };
     text = typeof body.text === "string" ? body.text.trim() : "";
+    if (Array.isArray(body.speakers)) {
+      speakers = body.speakers
+        .filter((item): item is { name: string; voice: string } => {
+          const value = item as { name?: unknown; voice?: unknown };
+          return typeof value?.name === "string" && typeof value?.voice === "string";
+        })
+        .slice(0, 2);
+    }
   } catch {
     return NextResponse.json({ error: "Bad request." }, { status: 400 });
   }
@@ -78,14 +87,27 @@ export async function POST(request: Request) {
               {
                 parts: [
                   {
-                    text: `Sprich den folgenden deutschen Satz freundlich, deutlich und in normalem Tempo, wie ein Prüfer in der Goethe-Prüfung. Nur den Satz sprechen, nichts hinzufügen:\n${text}`,
+                    text:
+                      speakers.length === 2
+                        ? `Lies den folgenden deutschen Dialog zwischen ${speakers[0].name} und ${speakers[1].name} deutlich und in normalem Tempo vor. Jede Zeile gehört der genannten Person. Nur den Dialog sprechen, nichts hinzufügen:\n${text}`
+                        : `Sprich den folgenden deutschen Satz freundlich, deutlich und in normalem Tempo, wie ein Prüfer in der Goethe-Prüfung. Nur den Satz sprechen, nichts hinzufügen:\n${text}`,
                   },
                 ],
               },
             ],
             generationConfig: {
               responseModalities: ["AUDIO"],
-              speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: "Kore" } } },
+              speechConfig:
+                speakers.length === 2
+                  ? {
+                      multiSpeakerVoiceConfig: {
+                        speakerVoiceConfigs: speakers.map((speaker) => ({
+                          speaker: speaker.name,
+                          voiceConfig: { prebuiltVoiceConfig: { voiceName: speaker.voice } },
+                        })),
+                      },
+                    }
+                  : { voiceConfig: { prebuiltVoiceConfig: { voiceName: "Kore" } } },
             },
           }),
         },
