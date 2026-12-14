@@ -23,7 +23,7 @@ export default function HomePage() {
         <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
           محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
         </h1>
-        <div className="mt-6 hidden md:flex justify-end">
+        <div className="mt-6 hidden md:flex justify-start">
           <Mark className="w-12" />
         </div>
         <div className="mt-8">
