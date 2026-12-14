@@ -13,6 +13,10 @@ export interface HoerenText {
   part: number;
   title: string;
   audioSrc: string;
+  // The text is written and its questions exist, but the recording is not on
+  // the site yet. Kept explicit so every screen can say so instead of offering
+  // a play button that does nothing.
+  audioPending?: boolean;
   transcript_de: string;
   items: HoerenItem[];
 }

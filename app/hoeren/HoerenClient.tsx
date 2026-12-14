@@ -137,7 +137,7 @@ export default function HoerenClient() {
         <div className="space-y-5">
           {texts.map((text) => {
             const used = plays[text.id] ?? 0;
-            const isMissing = missing[text.id];
+            const isMissing = missing[text.id] || Boolean(text.audioPending);
             return (
               <section key={text.id} className="bg-white p-5 rounded-2xl border border-slate-200">
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-4">

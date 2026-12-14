@@ -98,10 +98,10 @@ export function listeningGroups(level: PaperLevel, model: PaperModel): Listening
   const pool = listeningPool(level, model);
   return [1, 2, 3, 4].map((part) => {
     const all = pool.filter((text) => text.part === part);
-    const playable = all.filter((text) => text.audioSrc);
+    const playable = all.filter((text) => text.audioSrc && !text.audioPending);
     const itemCount = playable.reduce((sum, text) => sum + text.items.length, 0);
     const unavailable = all
-      .filter((text) => !text.audioSrc)
+      .filter((text) => !text.audioSrc || text.audioPending)
       .map((text) => ({ id: text.id, title: text.title }));
     return {
       part,

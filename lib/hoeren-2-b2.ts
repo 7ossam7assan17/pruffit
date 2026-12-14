@@ -114,6 +114,7 @@ export const HOEREN_B2_2: HoerenText[] = [
     part: 1,
     title: "Durchsage in der Universität",
     audioSrc: "/audio/hoeren/m2-b2-5.mp3",
+    audioPending: true,
     transcript_de:
       "Achtung, eine Mitteilung für die Studierenden der Vorlesung „Einführung in die Statistik“: Die Vorlesung am Dienstag findet nicht im Hörsaal 3 statt, sondern im Gebäude C, Raum 201. Der Übungstermin am Donnerstag bleibt unverändert. Außerdem wird die Zwischenklausur vom 15. auf den 22. Januar verschoben; der Stoff bleibt derselbe. Die Anmeldung im System ist bis Freitag verlängert worden.",
     items: [
@@ -139,6 +140,7 @@ export const HOEREN_B2_2: HoerenText[] = [
     part: 2,
     title: "Interview: Angehörige pflegen",
     audioSrc: "/audio/hoeren/m2-b2-6.mp3",
+    audioPending: true,
     transcript_de:
       "Moderatorin: Frau Kessler, Sie beraten Familien, in denen ein Elternteil pflegebedürftig wird. Was ist der häufigste Fehler? Frau Kessler: Dass man zu lange wartet. Viele sagen: „Es geht ja noch.“ Dann kommt ein Sturz, und plötzlich muss alles in drei Tagen entschieden werden. Moderatorin: Was empfehlen Sie? Frau Kessler: Ein Gespräch, bevor es dringend ist: Wer kann was übernehmen, und was kostet das? Viele wissen nicht, dass sie Anspruch auf Pflegegeld haben, und dass man Pflegezeiten auf die Rente anrechnen lassen kann. Moderatorin: Und wer übernimmt die Pflege meistens? Frau Kessler: Noch immer zu drei Vierteln Frauen, und zwar meistens die Töchter. Das ist ein gesellschaftliches Problem, nicht nur ein familiäres.",
     items: [
@@ -164,6 +166,7 @@ export const HOEREN_B2_2: HoerenText[] = [
     part: 3,
     title: "Gespräch: Umzug in eine kleinere Wohnung",
     audioSrc: "/audio/hoeren/m2-b2-7.mp3",
+    audioPending: true,
     transcript_de:
       "Mitbewohner: Ich finde, wir sollten in eine kleinere Wohnung ziehen. Wir zahlen für drei Zimmer, und zwei davon stehen halb leer. Mitbewohnerin: Das klingt vernünftig, aber hast du an das Arbeitszimmer gedacht? Seit ich zwei Tage zu Hause arbeite, brauche ich einen Raum mit einer Tür, die ich schließen kann. Mitbewohner: Dann suchen wir eine Wohnung mit zwei großen Zimmern statt drei kleinen. Das ist oft sogar günstiger. Mitbewohnerin: Und der Balkon? Den nutze ich im Sommer jeden Tag. Mitbewohner: Ein kleiner Balkon reicht. Wichtig ist mir die Nähe zur S-Bahn, sonst fahre ich jeden Tag vierzig Minuten länger.",
     items: [
@@ -193,6 +196,7 @@ export const HOEREN_B2_2: HoerenText[] = [
     part: 4,
     title: "Vortrag: Zeitmanagement im Studium",
     audioSrc: "/audio/hoeren/m2-b2-8.mp3",
+    audioPending: true,
     transcript_de:
       "Guten Tag, mein Name ist Professorin Albrecht. Ich höre jedes Semester denselben Satz: „Ich habe keine Zeit.“ Die meisten Studierenden haben mehr Zeit, als sie denken – sie ist nur nicht sichtbar. Mein Rat: Führen Sie zwei Wochen lang ein einfaches Protokoll. Nicht, um sich zu bestrafen, sondern um zu sehen, wo die Stunden hingehen. Die zweite Regel betrifft die Aufgaben: Zerlegen Sie eine Hausarbeit in Schritte von höchstens neunzig Minuten. Wer „Hausarbeit schreiben“ auf dem Zettel hat, fängt nicht an. Wer „drei Quellen suchen“ auf dem Zettel hat, fängt sofort an. Und die dritte Regel: Planen Sie den Tag zu siebzig Prozent. Ein voller Plan scheitert an der ersten Störung, und dann geben viele ganz auf.",
     items: [

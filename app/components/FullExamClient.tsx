@@ -102,6 +102,7 @@ export default function FullExamClient() {
   const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
   const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
   const [plays, setPlays] = useState<Record<string, number>>({});
+  const [audioMissing, setAudioMissing] = useState<Record<string, boolean>>({});
   const [essays, setEssays] = useState<Record<string, string>>({});
   const [speaking, setSpeaking] = useState(false);
   const [speakingNote, setSpeakingNote] = useState("");
@@ -599,10 +600,10 @@ export default function FullExamClient() {
                       void audio.play();
                       setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
                     }}
-                    disabled={used >= 2}
+                    disabled={used >= 2 || audioMissing[text.id]}
                     className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
                   >
-                    شغّل ({used}/2)
+                    {audioMissing[text.id] ? "الصوت مش متاح" : `شغّل (${used}/2)`}
                   </button>
                   <audio
                     ref={(element) => {
@@ -610,9 +611,16 @@ export default function FullExamClient() {
                     }}
                     src={text.audioSrc}
                     preload="none"
+                    onError={() => setAudioMissing((prev) => ({ ...prev, [text.id]: true }))}
                     className="hidden"
                   />
                 </div>
+                {audioMissing[text.id] && (
+                  <p className="mt-2 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">
+                    ملف الصوت للنص ده لسه مش مرفوع على الموقع. الأسئلة موجودة تحته وبتتحسب في الدرجة، بس مش هتقدر
+                    تسمعه دلوقتي.
+                  </p>
+                )}
                 {text.items.map((item) => (
                   <div key={item.id} className="mt-3">
                     <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
