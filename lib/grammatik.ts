@@ -1,3 +1,5 @@
+import { spreadOptions } from "./option-order";
+
 // The grammar map: every structure that shows up in the B1/B2 exam, grouped the
 // way a student thinks about them. Each node carries a short Arabic
 // explanation, German examples, and three exercises that drive its colour.
@@ -52,7 +54,7 @@ const u = (
   erklaerung_ar: string,
 ): GrammatikUebung => ({ id, frage, options, correctIndex, erklaerung_ar });
 
-export const KNOTEN: GrammatikKnoten[] = [
+const RAW_KNOTEN: GrammatikKnoten[] = [
   {
     id: "praesens",
     labelDe: "Präsens",
@@ -496,3 +498,11 @@ export const KNOTEN: GrammatikKnoten[] = [
     ],
   },
 ];
+
+// The drills were written with the right form first, so the answer positions are
+// spread here: tapping the first option must not be a winning strategy.
+export const KNOTEN: GrammatikKnoten[] = RAW_KNOTEN.map((knoten) => ({
+  ...knoten,
+  uebungen: knoten.uebungen ? spreadOptions(knoten.uebungen) : knoten.uebungen,
+}));
+
