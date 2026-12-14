@@ -9,6 +9,8 @@ import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
 import { SectionChip } from "@/app/components/Section";
 
+import { tasksFor, type SchreibenTask } from "@/lib/schreiben-data";
+
 const SAMPLE_PROMPTS: Record<string, string> = {
   B1: "Sie waren letzte Woche auf einer Geburtstagsparty von Ihrem Freund Lukas. Schreiben Sie eine E-Mail an eine andere Freundin (Sara): Beschreiben Sie die Party, erklären Sie, was Ihnen am besten gefallen hat, und schlagen Sie ein Treffen vor.",
   B2: "Schreiben Sie einen Forumsbeitrag zum Thema 'Homeoffice – Vor- und Nachteile'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance.",
@@ -21,6 +23,8 @@ export default function GraderClient() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [result, setResult] = useState<GradeResultData | null>(null);
+  const [taskId, setTaskId] = useState("");
+  const [showModel, setShowModel] = useState(false);
 
   // The weekly plan deep-links a level with #b1 or #b2.
   useEffect(() => {
@@ -102,6 +106,8 @@ export default function GraderClient() {
               onChange={(e) => {
                 const lvl = e.target.value as "A1" | "A2" | "B1" | "B2";
                 setLevel(lvl);
+                setTaskId("");
+                setShowModel(false);
                 if (SAMPLE_PROMPTS[lvl]) setTaskPrompt(SAMPLE_PROMPTS[lvl]);
               }}
               className="border border-slate-300 rounded-lg px-3 py-1.5 text-sm font-semibold bg-slate-50"
@@ -111,6 +117,56 @@ export default function GraderClient() {
               <option value="B1">المستوى B1</option>
               <option value="B2">المستوى B2</option>
             </select>
+          </div>
+
+          <div>
+            <label className="block text-sm font-semibold mb-1.5">مهمة جاهزة على نمط الامتحان:</label>
+            <select
+              value={taskId}
+              onChange={(e) => {
+                const id = e.target.value;
+                setTaskId(id);
+                setShowModel(false);
+                const picked = tasksFor(level).find((task) => task.id === id);
+                if (picked) setTaskPrompt(picked.task_de);
+              }}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-slate-50"
+            >
+              <option value="">سؤال من عندي</option>
+              {tasksFor(level).map((task) => (
+                <option key={task.id} value={task.id}>
+                  {task.title}
+                </option>
+              ))}
+            </select>
+            {(() => {
+              const picked = tasksFor(level).find((task) => task.id === taskId);
+              if (!picked) return null;
+              return (
+                <div className="mt-2 rounded-xl bg-slate-50 p-3 text-sm">
+                  <p className="font-semibold text-slate-700">
+                    المهمة لازم تغطي ({picked.minWords} كلمة على الأقل):
+                  </p>
+                  <ul className="mt-1 list-disc pr-5 text-slate-600">
+                    {picked.points_ar.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                  <button
+                    type="button"
+                    onClick={() => setShowModel((value) => !value)}
+                    className="mt-2 text-sm text-sky-700 hover:underline"
+                  >
+                    {showModel ? "اقفل نموذج الإجابة" : "شوف نموذج إجابة بعد ما تكتب"}
+                  </button>
+                  {showModel && (
+                    <p dir="ltr" className="mt-2 whitespace-pre-line text-right leading-7 text-slate-700">
+                      {picked.model_de}
+                    </p>
+                  )}
+                </div>
+              );
+            })()}
           </div>
 
           <div>
