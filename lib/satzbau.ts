@@ -60,7 +60,7 @@ const WECHSEL: Scenario = {
       id: "w-dat",
       text: "an der Wand",
       rolle: "pp",
-      etikettAr: "اتجاه",
+      etikettAr: "مكان (Dativ)",
       fall: "Dativ",
       korrekt: false,
       ablehnungAr:
@@ -98,6 +98,7 @@ const WECHSEL_DAT: Scenario = {
       id: "d-akk",
       text: "an die Wand",
       rolle: "pp",
+      etikettAr: "اتجاه (Akkusativ)",
       fall: "Akkusativ",
       korrekt: false,
       ablehnungAr:
