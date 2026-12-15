@@ -50,8 +50,14 @@ function saveStored(value: Stored) {
   }
 }
 
+// Arabic month names with Latin digits, the way the rest of the site writes
+// numbers: two digit systems on one screen read as a mistake.
 function arabicDate(date: Date): string {
-  return new Intl.DateTimeFormat("ar-EG", { day: "numeric", month: "long", year: "numeric" }).format(date);
+  return new Intl.DateTimeFormat("ar-EG-u-nu-latn", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  }).format(date);
 }
 
 export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
