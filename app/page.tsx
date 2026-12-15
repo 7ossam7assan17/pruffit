@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import type { Metadata } from "next";
@@ -34,32 +35,36 @@ export default function HomePage() {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
       <SiteHeader />
 
-      <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
-        <p className="text-sm font-normal text-slate-500">امتحان Goethe-Zertifikat</p>
-        <h1 className="mt-2 text-2xl font-bold leading-9 text-slate-900 sm:text-3xl sm:leading-10">
-          امتحان جوته B1 — ابدأ بسؤال حقيقي
+      <section className="mx-auto max-w-3xl px-4 pt-6 sm:pt-10">
+        <Image
+          src="/report-shot.png"
+          alt="تقرير امتحان تجريبي: القراءة 30/100، الاستماع 17/100، والمتوسط 24/100"
+          width={1480}
+          height={550}
+          priority
+          sizes="(max-width: 768px) 100vw, 768px"
+          className="w-full rounded-lg border border-slate-200"
+        />
+        <h1 className="mt-5 text-2xl font-bold leading-9 text-slate-900 sm:text-3xl sm:leading-10">
+          بعد كل امتحان: نقاطك في كل جزء وأضعف نقطة
         </h1>
-
-        <div className="mt-6">
-          <HomeQuestion items={SAMPLE_ITEMS} />
-        </div>
-
-        <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <div className="mt-4">
           <Link
-            href="/lesen"
-            className="w-full rounded-lg bg-blue-700 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 sm:w-auto"
+            href="/pruefung"
+            className="inline-block w-full rounded-lg bg-blue-700 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 sm:w-auto"
           >
             ابدأ تدريب مجاني
           </Link>
-          <Link href="/pruefung" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
-            الامتحان الكامل بالوقت
-          </Link>
-          <Link href="/grader" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
-            تصحيح Schreiben
-          </Link>
-          <a href="#pricing" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
-            الباقات
-          </a>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 pt-10">
+        <h2 className="text-base font-bold text-slate-900">جرّب سؤال من الامتحان دلوقتي</h2>
+        <p className="mt-1 text-sm font-normal leading-7 text-slate-600">
+          سؤال حقيقي من بنك القراءة، بيتصحح على الصفحه بالشرح — من غير تسجيل.
+        </p>
+        <div className="mt-3">
+          <HomeQuestion items={SAMPLE_ITEMS} />
         </div>
       </section>
 
