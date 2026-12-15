@@ -9,6 +9,7 @@ import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { READING_TESTS } from "@/lib/lesen-data";
+import { ALL_ITEMS } from "@/lib/hoeren-data";
 
 export const metadata: Metadata = {
   title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
@@ -19,6 +20,8 @@ export const metadata: Metadata = {
 // The numbers below are the report of a real full exam taken inside the site
 // (model 1, B1): reading 9/30, listening 5/30, writing and speaking not graded.
 const SCORE = 24;
+const READING_COUNT = READING_TESTS.flatMap((test) => test.questions).length;
+const HOEREN_COUNT = ALL_ITEMS.length;
 const TARGET = 60;
 
 const PARTS = [
@@ -53,45 +56,78 @@ export default function HomePage() {
 
   return (
     <main dir="rtl" className="home-design bg-white text-[var(--ink)]">
-      {/* 1 — the score, on a dark ground */}
-      <section className="hd-hero pb-16 sm:pb-20">
+      {/* 1 — the first screen introduces the product. No score, no report,
+          no dashboard: the visitor has answered nothing yet. */}
+      <section className="hd-hero pb-14 sm:pb-16">
         <SiteHeader dark />
-        <div className="hd-wrap pt-12 sm:pt-16">
-          <p className="hd-wordmark text-[11px] font-normal text-white/50">PRÜFFIT</p>
-          <h1 className="hd-h1 mt-4">PrüfFit</h1>
-          <p className="hd-lead mt-3 max-w-md">جاهز للامتحان.</p>
+        <div className="hd-wrap pt-14 sm:pt-20">
+          <p className="hd-wordmark text-[11px] font-normal text-white/70">PRÜFFIT</p>
+          <h1 className="hd-h1 mt-5 max-w-2xl">اتدرّب على امتحان جوته <span dir="ltr">B1</span> بنفس شكل الامتحان.</h1>
+          <p className="hd-lead mt-4 max-w-xl">
+            قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
+          </p>
+          <Link href="/lesen" className="hd-btn mt-8">
+            ابدأ التدريب
+          </Link>
+        </div>
+      </section>
 
-          <div className="mt-10 grid gap-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
-            <Gauge score={SCORE} target={TARGET} parts={PARTS} />
-            <div>
-              <p className="text-lg font-bold text-white sm:text-xl">
-                فاضل <span dir="ltr">{gap}</span> درجة للخط.
-              </p>
-              <p className="hd-small mt-2 max-w-sm !text-white/55">
-                الرقم ده من تقرير امتحان كامل جوه المنصه: القراءة <span dir="ltr">30</span>، الاستماع{" "}
-                <span dir="ltr">17</span>. الكتابة والمحادثة بيتصححوا في الامتحان الكامل.
-              </p>
-              <Link href="/pruefung" className="hd-btn mt-6 w-full sm:w-auto">
-                ابدأ امتحان كامل
-              </Link>
-              <p className="mt-3 text-xs font-normal text-white/40">
-                من غير تسجيل. التصحيح على السيرفر، ودرجتك بتتحفظ على جهازك.
-              </p>
-            </div>
-          </div>
+      {/* 1b — proof, quiet: real counts from the content, no invented logos */}
+      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-5">
+        <div className="hd-wrap">
+          <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 text-[0.8125rem] font-normal text-[var(--muted)]">
+            <li>
+              <span className="font-bold text-[var(--ink)]" dir="ltr">{READING_COUNT}</span> سؤال قراءة
+            </li>
+            <li>
+              <span className="font-bold text-[var(--ink)]" dir="ltr">{HOEREN_COUNT}</span> سؤال استماع
+            </li>
+            <li>
+              <span className="font-bold text-[var(--ink)]" dir="ltr">4</span> أجزاء بنفس ترتيب جوته
+            </li>
+            <li className="text-[var(--muted)]">منصة تدريب مستقلة، مش تابعة لمعهد جوته.</li>
+          </ul>
+        </div>
+      </section>
 
-          <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-white/10 pt-6 sm:grid-cols-4">
+      {/* 2 — what is inside: the four parts, one row */}
+      <section className="bg-white py-14 sm:py-16">
+        <div className="hd-wrap">
+          <h2 className="hd-h2">الامتحان أربع أجزاء، وحد نجاح واحد</h2>
+          <p className="hd-body mt-2 max-w-xl">
+            ترتيب جوته الرسمي: كل جزء لوحده من <span dir="ltr">100</span>، والنجاح <span dir="ltr">60</span> في كل جزء.
+          </p>
+          <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {PARTS_ALL.map((part) => (
-              <li key={part.de} className="flex items-center gap-2">
-                <Icon name={part.icon} className="h-5 w-5 shrink-0 text-white/45" />
-                <span className="text-sm font-normal text-white/75">
-                  <span dir="ltr">{part.de}</span>
-                  <span className="mx-1 text-white/25">·</span>
-                  <span className="text-xs text-white/45">{part.note}</span>
-                </span>
+              <li key={part.de} className="hd-card p-4">
+                <Icon name={part.icon} className="h-6 w-6 text-[var(--accent)]" strokeWidth={1.4} />
+                <p className="mt-3 text-sm font-bold">
+                  <span dir="ltr">{part.de}</span> — {part.ar}
+                </p>
+                <p className="mt-1 text-xs font-normal text-[var(--muted)]">{part.note}</p>
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* 3 — the full exam and its report, explained rather than shown as a score */}
+      <section className="bg-[var(--surface-2)] py-14 sm:py-20">
+        <div className="hd-wrap grid gap-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
+          <Gauge score={SCORE} target={TARGET} parts={PARTS} />
+          <div>
+            <h2 className="hd-h2">امتحان كامل، وتقرير بيقولك انت فين</h2>
+            <p className="hd-body mt-3 max-w-md">
+              بعد الامتحان بتطلع درجة PrüfFit من <span dir="ltr">100</span> وخط النجاح <span dir="ltr">60</span>،
+              وكل جزء لوحده، والفجوة بينك وبين الخط بالظبط. الصورة اللي جنبك من امتحان حقيقي جوه المنصة.
+            </p>
+            <Link href="/pruefung" className="hd-btn mt-6">
+              ابدأ امتحان كامل
+            </Link>
+            <p className="mt-3 text-xs font-normal text-[var(--muted)]">
+              من غير تسجيل. التصحيح على السيرفر، ودرجتك بتتحفظ على جهازك.
+            </p>
+          </div>
         </div>
       </section>
 
