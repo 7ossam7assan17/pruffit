@@ -61,34 +61,34 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
       </div>
 
       <div className="mt-3 overflow-x-auto">
-        <table className="w-full min-w-[34rem] text-right text-sm">
+        <table className="w-full min-w-[21rem] text-right text-xs sm:text-sm">
           <thead>
             <tr className="text-xs text-slate-500">
-              <th className="pb-2 font-normal">تاريخ الامتحان</th>
-              <th className="pb-2 font-normal">آخر ميعاد للتسجيل</th>
-              <th className="pb-2 font-normal">المكان</th>
-              <th className="pb-2 font-normal">باقي كام يوم</th>
+              <th className="pb-2 pl-2 font-normal">تاريخ الامتحان</th>
+              <th className="pb-2 pl-2 font-normal">آخر ميعاد للتسجيل</th>
+              <th className="pb-2 pl-2 font-normal">المكان</th>
+              <th className="pb-2 pl-2 font-normal">باقي كام يوم</th>
             </tr>
           </thead>
           <tbody>
             {dates.map((item) => {
               return (
                 <tr key={`${item.level}-${item.date}-${item.location}`} className="border-t border-slate-100">
-                  <td className="py-2">
+                  <td className="py-2 pl-2">
                     <div className="font-semibold text-slate-900">{item.dateLabel}</div>
                     <div className="text-xs text-slate-500">{item.weekday}</div>
                   </td>
-                  <td className="py-2">
+                  <td className="py-2 pl-2">
                     <span className="text-slate-700">{item.bookToLabel}</span>
                     <BookStatus bookTo={item.bookTo} />
                   </td>
-                  <td className="py-2">
+                  <td className="py-2 pl-2">
                     <span dir="ltr" className="text-slate-700">{item.location}</span>
                     {LOCATION_AR[item.location] && (
                       <div className="text-xs text-slate-500">{LOCATION_AR[item.location]}</div>
                     )}
                   </td>
-                  <td className="py-2"><DaysLeft date={item.date} /></td>
+                  <td className="py-2 pl-2"><DaysLeft date={item.date} /></td>
                 </tr>
               );
             })}
