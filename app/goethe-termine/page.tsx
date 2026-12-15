@@ -155,9 +155,9 @@ export default function GoetheTerminePage() {
       </div>
 
       <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-7 text-amber-900">
-        <strong>الرسوم:</strong> امتحان <span dir="ltr" lang="de">B1</span> بـ
+        <strong>رسوم امتحان <span dir="ltr" lang="de">B1</span> جوته:</strong>
         <span dir="ltr"> {b1.length ? fmtPrice(b1[0].price) : "—"} </span> جنيه، و
-        <span dir="ltr" lang="de">B2</span> بـ
+        <strong>رسوم امتحان <span dir="ltr" lang="de">B2</span> جوته:</strong>
         <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (زي ما منشور في بيانات
         المعهد، والرسوم ممكن تتغير).
         <div className="mt-1 text-xs text-amber-800">
