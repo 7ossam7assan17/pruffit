@@ -1,12 +1,12 @@
 import Link from "next/link";
 import FoundingOffer from "@/app/components/FoundingOffer";
-import Image from "next/image";
 import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
-import SloganBand from "@/app/components/SloganBand";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
-import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
+import { LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
+import HomeQuestion from "@/app/components/HomeQuestion";
+import { READING_TESTS } from "@/lib/lesen-data";
 import SiteHeader from "@/app/components/SiteHeader";
 
 export const metadata: Metadata = {
@@ -15,46 +15,55 @@ export const metadata: Metadata = {
     "منصة عربية للتدريب على جوته B1 و B2: تصحيح Schreiben فوري، قراءة واستماع بالوقت، محادثة بالصوت مع ممتحن، خطة أسبوع، وخريطة أخطاء — كلها من نتايجك الحقيقية.",
 };
 
+// One real B1 reading item for the front page, answers stripped: the key is
+// fetched after the visitor picks, through the same route every page uses.
+const SAMPLE = READING_TESTS.find((test) => test.level === "B1" && test.part === 1) ?? READING_TESTS[0];
+const SAMPLE_QUESTION = {
+  id: SAMPLE.questions[0].id,
+  level: SAMPLE.level,
+  text: SAMPLE.questions[0].text,
+  options: SAMPLE.questions[0].options,
+};
+
 export default function HomePage() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
       <SiteHeader />
 
-      <section className="hero-wash max-w-5xl mx-auto px-4 pt-10 pb-20">
-        <div className="flex justify-center">
-          <Image
-            src="/hero-student.png"
-            alt="طالبة على PrüfFit"
-            width={592}
-            height={592}
-            priority
-            className="h-36 w-36 md:h-52 md:w-52 object-contain"
+      <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
+        <p className="text-sm font-normal text-slate-500">امتحان Goethe-Zertifikat</p>
+        <h1 className="mt-2 text-2xl font-bold leading-9 text-slate-900 sm:text-3xl sm:leading-10">
+          B1: أربع أجزاء، والنجاح ٦٠٪ في كل جزء
+        </h1>
+        <p className="mt-3 text-sm font-normal leading-7 text-slate-600 sm:text-base sm:leading-8">
+          القراءة ٦٥ دقيقة، الاستماع ٤٠، الكتابة ٦٠، والمحادثة ١٥. تدرّب على الأربعة بالوقت، وبعد كل تدريب
+          تشوف أخطاءك والشرح بالعربي.
+        </p>
+
+        <div className="mt-6">
+          <HomeQuestion
+            id={SAMPLE_QUESTION.id}
+            level={SAMPLE_QUESTION.level}
+            text={SAMPLE_QUESTION.text}
+            options={SAMPLE_QUESTION.options}
           />
         </div>
-        <h1 className="mt-4 text-center text-2xl md:text-3xl font-extrabold text-slate-900">
-          محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
-        </h1>
-        <div className="mt-8">
-          <SloganBand />
-        </div>
-        <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
+
+        <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
           <Link
-            href="/modellsatz"
-            className="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"
+            href="/lesen"
+            className="w-full rounded-lg bg-blue-700 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 sm:w-auto"
           >
-            تدريب بالوقت على ترتيب الامتحان
+            ابدأ تدريب مجاني
           </Link>
-          <Link
-            href="/grader"
-            className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition"
-          >
-            ابدأ تصحيح Schreiben مجاناً
+          <Link href="/pruefung" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
+            الامتحان الكامل بالوقت
           </Link>
-          <a
-            href="#pricing"
-            className="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold px-7 py-3.5 rounded-xl transition"
-          >
-            عرض الباقات
+          <Link href="/grader" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
+            تصحيح Schreiben
+          </Link>
+          <a href="#pricing" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
+            الباقات
           </a>
         </div>
       </section>
