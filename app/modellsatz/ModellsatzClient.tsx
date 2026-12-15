@@ -5,8 +5,6 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { toWav } from "@/lib/audio";
-import { READING_TESTS } from "@/lib/lesen-data";
-import { textsForLevel } from "@/lib/hoeren-data";
 import { saveResult } from "@/lib/results";
 import TapWords from "@/app/components/TapWords";
 
@@ -20,6 +18,29 @@ interface SectionScore {
   max: number;
   detail?: string;
 }
+
+export interface PublicTest {
+  id: string;
+  level: "B1" | "B2";
+  part: number;
+  title: string;
+  instruction_ar: string;
+  passage: string;
+  questions: { id: string; text: string; options: string[] }[];
+}
+
+export interface PublicText {
+  id: string;
+  level: "B1" | "B2";
+  part: number;
+  title: string;
+  audioSrc: string;
+  audioPending?: boolean;
+  transcript_de: string;
+  items: { id: string; question: string; options: string[] }[];
+}
+
+type KeyEntry = { correctIndex: number; why: string };
 
 interface WrongItem {
   question: string;
@@ -76,18 +97,24 @@ function fmt(seconds: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export default function ModellsatzClient() {
+export default function ModellsatzClient({
+  lesenTests,
+  hoerenTexts: hoerenTextsByLevel,
+}: {
+  lesenTests: PublicTest[];
+  hoerenTexts: Record<"B1" | "B2", PublicText[]>;
+}) {
   const [level, setLevel] = useState<Level>("B1");
   const [stage, setStage] = useState<Stage>("intro");
   const [secondsLeft, setSecondsLeft] = useState(0);
 
   const lesenTest = useMemo(
-    () => READING_TESTS.find((test) => test.level === level) ?? READING_TESTS[0],
-    [level],
+    () => lesenTests.find((test) => test.level === level) ?? lesenTests[0],
+    [lesenTests, level],
   );
   // B1 uses the five Teil 1 texts; B2 uses its three practice texts, so the
   // drill covers all four sections at both levels.
-  const hoerenTexts = textsForLevel(level);
+  const hoerenTexts = hoerenTextsByLevel[level];
 
   const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
   const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
@@ -111,9 +138,66 @@ export default function ModellsatzClient() {
   const [finalScores, setFinalScores] = useState<SectionScore[]>([]);
   const [wrongItems, setWrongItems] = useState<WrongItem[]>([]);
 
-  const lesenCorrect = lesenTest.questions.filter((q) => lesenAnswers[q.id] === q.correctIndex).length;
   const hoerenItems = hoerenTexts.flatMap((text) => text.items);
-  const hoerenCorrect = hoerenItems.filter((item) => hoerenAnswers[item.id] === item.correctIndex).length;
+  const keyRef = useRef<Record<string, KeyEntry>>({});
+  const [scoring, setScoring] = useState(false);
+
+  function countCorrect(items: { id: string }[], answers: Record<string, number>, key: Record<string, KeyEntry>): number {
+    return items.filter((item) => key[item.id] && answers[item.id] === key[item.id].correctIndex).length;
+  }
+
+  async function ensureKey(): Promise<Record<string, KeyEntry>> {
+    if (Object.keys(keyRef.current).length) return keyRef.current;
+    const merged: Record<string, KeyEntry> = {};
+    const jobs: { kind: "lesen" | "hoeren"; answers: { id: string; choice: number }[] }[] = [
+      {
+        kind: "lesen",
+        answers: lesenTest.questions
+          .filter((q) => lesenAnswers[q.id] !== undefined)
+          .map((q) => ({ id: q.id, choice: lesenAnswers[q.id] })),
+      },
+      {
+        kind: "hoeren",
+        answers: hoerenItems
+          .filter((item) => hoerenAnswers[item.id] !== undefined)
+          .map((item) => ({ id: item.id, choice: hoerenAnswers[item.id] })),
+      },
+    ];
+    for (const job of jobs) {
+      if (!job.answers.length) continue;
+      try {
+        const response = await fetch("/api/pruefen", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(job),
+        });
+        const data = await response.json().catch(() => null);
+        if (data?.key) Object.assign(merged, data.key as Record<string, KeyEntry>);
+      } catch {
+        // a failed key only means no per-question review; the score still lands
+      }
+    }
+    keyRef.current = merged;
+    return merged;
+  }
+
+  async function scoreNow() {
+    if (scoring) return;
+    setScoring(true);
+    const key = await ensureKey();
+    setScoring(false);
+    finish(
+      buildScores(
+        countCorrect(lesenTest.questions, lesenAnswers, key),
+        lesenTest.questions.length,
+        countCorrect(hoerenItems, hoerenAnswers, key),
+        hoerenItems.length,
+        schreibenScore,
+        sprechenScore,
+      ),
+      collectWrong(key),
+    );
+  }
 
   const totalItems = lesenTest.questions.length + hoerenItems.length;
 
@@ -174,10 +258,7 @@ export default function ModellsatzClient() {
           else if (stage === "schreiben") goToSprechen();
           else if (stage === "sprechen") {
             if (recorderRef.current && recorderRef.current.state !== "inactive") recorderRef.current.stop();
-            finish(
-              buildScores(lesenCorrect, lesenTest.questions.length, hoerenCorrect, hoerenItems.length, schreibenScore, sprechenScore),
-              collectWrong(),
-            );
+            void scoreNow();
           }
           return 0;
         }
@@ -191,10 +272,7 @@ export default function ModellsatzClient() {
     goToSchreiben,
     goToSprechen,
     finish,
-    lesenCorrect,
-    lesenTest.questions.length,
-    hoerenCorrect,
-    hoerenItems.length,
+    scoreNow,
     schreibenScore,
     sprechenScore,
   ]);
@@ -245,25 +323,29 @@ export default function ModellsatzClient() {
     return sections;
   }
 
-  function collectWrong(): WrongItem[] {
+  function collectWrong(key: Record<string, KeyEntry>): WrongItem[] {
     const wrong: WrongItem[] = [];
     for (const question of lesenTest.questions) {
-      if (lesenAnswers[question.id] !== question.correctIndex) {
+      const found = key[question.id];
+      if (!found) continue;
+      if (lesenAnswers[question.id] !== found.correctIndex) {
         wrong.push({
           question: question.text,
           chosen: lesenAnswers[question.id] === undefined ? "بدون إجابة" : question.options[lesenAnswers[question.id]] ?? "—",
-          correct: question.options[question.correctIndex],
-          why: question.explanation_ar,
+          correct: question.options[found.correctIndex],
+          why: found.why,
         });
       }
     }
     for (const item of hoerenItems) {
-      if (hoerenAnswers[item.id] !== item.correctIndex) {
+      const found = key[item.id];
+      if (!found) continue;
+      if (hoerenAnswers[item.id] !== found.correctIndex) {
         wrong.push({
           question: item.question,
           chosen: hoerenAnswers[item.id] === undefined ? "بدون إجابة" : item.options[hoerenAnswers[item.id]] ?? "—",
-          correct: item.options[item.correctIndex],
-          why: item.explanation_ar,
+          correct: item.options[found.correctIndex],
+          why: found.why,
         });
       }
     }
@@ -758,12 +840,7 @@ export default function ModellsatzClient() {
               )}
               <button
                 type="button"
-                onClick={() =>
-                  finish(
-                    buildScores(lesenCorrect, lesenTest.questions.length, hoerenCorrect, hoerenItems.length, schreibenScore, sprechenScore),
-                    collectWrong(),
-                  )
-                }
+                onClick={() => void scoreNow()}
                 className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
               >
                 شوف النتيجة
