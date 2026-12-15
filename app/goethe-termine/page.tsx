@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cacheLife } from "next/cache";
 
 import {
   GOETHE_B1_URL,
@@ -11,6 +12,7 @@ import {
   GOETHE_SOURCE_URL,
   type GoetheDate,
 } from "@/lib/goethe-dates";
+import { readGoetheStore } from "@/lib/goethe-store";
 import DaysLeft from "./DaysLeft";
 import { BookStatus, OpenCount } from "./LiveStatus";
 
@@ -114,11 +116,63 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
   );
 }
 
-export default function GoetheTerminePage() {
-  // Dates are filtered against the day the institute's data was read, so the
-  // list holds only exams that were still ahead at that point. The live
-  // countdown and the open/closed state are computed on the device.
-  const upcoming = GOETHE_DATES.filter((item) => item.date >= GOETHE_READ_AT);
+// The daily cron at /api/goethe/refresh writes the newest read of the institute's
+// data to Supabase. The page serves that read and revalidates often enough that a
+// refresh shows up quickly, without ever going to the institute on a page view.
+async function loadDates() {
+  "use cache";
+  cacheLife({ stale: 30, revalidate: 60, expire: 3600 });
+  const stored = await readGoetheStore();
+  const age = (value: string) => Math.max(0, Math.round((Date.now() - new Date(value).getTime()) / 86400000));
+  if (stored) {
+    return {
+      dates: stored.payload,
+      fetchedAt: stored.fetched_at,
+      ageDays: age(stored.fetched_at),
+      ok: stored.source_ok,
+      note: stored.note,
+      fallback: false,
+    };
+  }
+  const bundled = `${GOETHE_READ_AT}T00:00:00Z`;
+  return {
+    dates: GOETHE_DATES,
+    fetchedAt: bundled,
+    ageDays: age(bundled),
+    ok: true,
+    note: null,
+    fallback: true,
+  };
+}
+
+function cairoIso(value: string): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Cairo",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date(value));
+}
+
+function arabicDay(value: string): string {
+  return new Intl.DateTimeFormat("ar-EG", {
+    timeZone: "Africa/Cairo",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  }).format(new Date(value));
+}
+
+export default async function GoetheTerminePage() {
+  const data = await loadDates();
+  const readIso = cairoIso(data.fetchedAt);
+  const ageDays = data.ageDays;
+  const stale = ageDays >= 3;
+  const updatedLabel = arabicDay(data.fetchedAt);
+  // Dates are filtered against the day the stored read was made, so the list holds
+  // only exams that were still ahead at that point. The live countdown and the
+  // open/closed state are computed on the device.
+  const upcoming = data.dates.filter((item) => item.date >= readIso);
   const b1 = upcoming.filter((item) => item.level === "B1");
   const b2 = upcoming.filter((item) => item.level === "B2");
 
@@ -141,7 +195,7 @@ export default function GoetheTerminePage() {
 
       <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
         <span className="rounded-full bg-slate-900 px-3 py-1 font-semibold text-white">
-          آخر تحديث: {GOETHE_READ_AT_LABEL}
+          آخر تحديث: {updatedLabel}
         </span>
         <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
           المواعيد القادمة المنشورة: <span dir="ltr">{upcoming.length}</span>
@@ -153,6 +207,14 @@ export default function GoetheTerminePage() {
           </a>
         </span>
       </div>
+
+      {(!data.ok || stale) && (
+        <div className="mt-3 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm leading-7 text-red-900">
+          {data.ok
+            ? `المواعيد اللي تحت آخر تحديث ناجح ليها كان يوم ${updatedLabel} (${ageDays} يوم). المعهد بيغير المواعيد، فاتأكد من صفحته قبل ما تحجز.`
+            : `آخر محاولة تحديث للمواعيد فشلت، واللي معروض هو آخر نسخة ناجحة من يوم ${updatedLabel}. اتأكد من صفحة المعهد قبل ما تحجز.`}
+        </div>
+      )}
 
       <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-7 text-amber-900">
         <strong>رسوم امتحان <span dir="ltr" lang="de">B1</span> جوته:</strong>
