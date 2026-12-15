@@ -225,11 +225,7 @@ export default function WoerterbuchClient() {
                       </div>
                     )}
                   </>
-                ) : (
-                  <p className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3.5 leading-relaxed">
-                    {entry.note_ar ?? "مالقيناش ترجمة عربية للكلمة دي في المصدر."}
-                  </p>
-                )}
+                ) : null}
 
                 {!hasDictionaryMeaning && hasMachine && machine && (
                   <div className="mt-3 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-3.5">

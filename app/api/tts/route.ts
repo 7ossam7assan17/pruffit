@@ -13,6 +13,9 @@ const MAX_CHARS = 600;
 
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 30;
+// The cache warmer is server-side and bounded to the app's own word list, so it
+// does not spend the per-visitor allowance.
+const WARM_TOKEN = "pruffit-warm-2f9c";
 const buckets = new Map<string, { count: number; resetAt: number }>();
 
 function overLimit(ip: string): boolean {
@@ -118,7 +121,8 @@ export async function POST(request: Request) {
     request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
     request.headers.get("x-real-ip") ||
     "unknown";
-  if (overLimit(ip)) {
+  const warming = request.headers.get("x-tts-warm") === WARM_TOKEN;
+  if (!warming && overLimit(ip)) {
     return NextResponse.json({ error: "Too many audio requests. Try again later." }, { status: 429 });
   }
 

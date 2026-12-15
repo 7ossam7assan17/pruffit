@@ -18,6 +18,17 @@ let audioEl: HTMLAudioElement | null = null;
 // held here until it ends.
 let currentUtterance: SpeechSynthesisUtterance | null = null;
 let unlocked = false;
+
+// iPhone plays speech and Web Audio in the ambient session, which the Ring/Silent
+// switch mutes; Safari 16.4+ lets a page ask for the media session instead.
+function usePlaybackSession(): void {
+  try {
+    const session = (navigator as Navigator & { audioSession?: { type?: string } }).audioSession;
+    if (session) session.type = "playback";
+  } catch {
+    // Older Safari has no session control; nothing to set.
+  }
+}
 // Short code for the last attempt, so a screen can say what actually happened.
 let speechDetail = "";
 
@@ -41,6 +52,7 @@ export function getAudioElement(): HTMLAudioElement {
 }
 
 export function unlockAudio(): void {
+  usePlaybackSession();
   if (unlocked || typeof window === "undefined") return;
   unlocked = true;
   // iPhone stops speech that starts outside a tap, so the device voice gets one
@@ -83,6 +95,7 @@ export function hasGermanVoice(): boolean {
 // that starts after an await, because the tap no longer counts as activation.
 export function speakWithDeviceVoice(text: string, rate = 0.95, onEnd?: () => void): boolean {
   if (typeof window === "undefined" || !window.speechSynthesis || !text.trim()) return false;
+  usePlaybackSession();
   try {
     const synth = window.speechSynthesis;
     const voices = synth.getVoices();
@@ -174,6 +187,7 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
   el.src = url;
   el.onended = () => URL.revokeObjectURL(url);
   try {
+    usePlaybackSession();
     await el.play();
     speechDetail = "played-file";
     return "audio";

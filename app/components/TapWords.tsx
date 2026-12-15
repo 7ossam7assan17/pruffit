@@ -138,7 +138,6 @@ export default function TapWords({
                 </p>
               )}
 
-              {entry?.note_ar && <p className="text-[11px] text-slate-500 mt-1">{entry.note_ar}</p>}
               {machine?.example_de && (
                 <div dir="ltr" className="mt-2 text-left text-[11px] text-slate-600 bg-slate-50 rounded-lg p-2">
                   <p>{machine.example_de}</p>
