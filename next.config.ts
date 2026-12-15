@@ -17,6 +17,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   /* config options here */
+  // الشيت بيتحط جوه الـHTML بدل ملف خارجي: أول رسم مبقاش مستني رحلة شبكة
+  experimental: { inlineCss: true },
   cacheComponents: !cfBuild,
   partialPrefetching: !cfBuild,
   async headers() {
