@@ -234,7 +234,7 @@ export default function FortschrittClient() {
                   </span>
                 </div>
                 <div className="flex-1">
-                  <p className="font-bold mb-1">تقدير الجاهزية (من تدريبك)</p>
+                  <p className="font-bold mb-1">درجة PrüfFit (تقدير من تدريبك)</p>
                   <p className="text-xs text-slate-500 leading-relaxed">
                     محسوبة من {results.length} محاولة تدريب مسجلة عندك: كل قسم بوزن متساوي (٢٥٪)، والأقسام اللي عندك
                     فيها نتايج بس هي اللي داخلة في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة

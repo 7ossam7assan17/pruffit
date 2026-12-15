@@ -1311,8 +1311,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
             <p>
-              المتوسط: <span className="font-mono">{average === null ? "—" : `${average}/100`}</span> — حد النجاح
-              الرسمي ٦٠ من ١٠٠ في كل جزء على حدة.
+              درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — دي
+              متوسط أجزائك، وحد النجاح الرسمي ٦٠ من ١٠٠ في كل جزء على حدة.
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
