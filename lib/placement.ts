@@ -6,7 +6,7 @@ import { spreadOptions } from "./option-order";
 
 export type PlacementLevel = "A1" | "A2" | "B1" | "B2";
 export const LEVELS: PlacementLevel[] = ["A1", "A2", "B1", "B2"];
-export const MAX_QUESTIONS = 10;
+export const MAX_QUESTIONS = 15;
 export const TIME_LIMIT_SECONDS = 10 * 60;
 
 export interface PlacementQuestion {
@@ -99,6 +99,8 @@ export interface PlacementVerdict {
   total: number;
   correct: number;
   enoughData: boolean;
+  /** The topics behind the wrong answers, weakest first. */
+  weakTopics: { topic: string; level: PlacementLevel }[];
 }
 
 // The verdict is the highest level where at least two questions were asked and
@@ -116,10 +118,24 @@ export function judge(answers: AnsweredQuestion[]): PlacementVerdict {
     if (answer.correct) perLevel[answer.level].correct += 1;
   }
 
+  // A band counts only when at least three of its questions were asked and 70%
+  // of them were right. The level is the highest band that clears it while every
+  // band below it is at least half right, so one lucky streak cannot lift a
+  // beginner two levels.
+  const passes = (band: PlacementLevel) => {
+    const stat = perLevel[band];
+    return stat.asked >= 3 && stat.correct / stat.asked >= 0.7;
+  };
+  const atLeastHalf = (band: PlacementLevel) => {
+    const stat = perLevel[band];
+    return stat.asked === 0 || stat.correct / stat.asked >= 0.5;
+  };
+
   let level: PlacementLevel = "A1";
   for (const candidate of [...LEVELS].reverse()) {
-    const stat = perLevel[candidate];
-    if (stat.asked >= 2 && stat.correct / stat.asked >= 0.6) {
+    if (!passes(candidate)) continue;
+    const lower = LEVELS.slice(0, LEVELS.indexOf(candidate));
+    if (lower.every(atLeastHalf)) {
       level = candidate;
       break;
     }
@@ -127,7 +143,15 @@ export function judge(answers: AnsweredQuestion[]): PlacementVerdict {
 
   const total = answers.length;
   const correct = answers.filter((answer) => answer.correct).length;
-  return { level, perLevel, total, correct, enoughData: total >= 6 };
+  const weakTopics: { topic: string; level: PlacementLevel }[] = [];
+  for (const answer of answers) {
+    if (answer.correct) continue;
+    const question = questionById(answer.id);
+    if (!question) continue;
+    if (weakTopics.some((item) => item.topic === question.topic)) continue;
+    weakTopics.push({ topic: question.topic, level: question.level });
+  }
+  return { level, perLevel, total, correct, enoughData: total >= 8, weakTopics };
 }
 
 export const LEVEL_AR: Record<PlacementLevel, string> = {

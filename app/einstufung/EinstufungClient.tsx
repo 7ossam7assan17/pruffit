@@ -20,6 +20,7 @@ import {
   type PlacementVerdict,
 } from "@/lib/placement";
 import Mark from "@/app/components/Mark";
+import ShareResult from "./ShareResult";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
 const STORAGE_KEY = "pruffit.placement.v1";
@@ -173,11 +174,12 @@ export default function EinstufungClient() {
                 <h1 className="text-xl font-bold mb-2">امتحان تحديد المستوى</h1>
                 <p className="text-xs text-slate-500 mb-2">{leilIntroAr()}</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-3">
-                  عشرة أسئلة في عشر دقايق. السؤال اللي بعده بيتحدد من إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما
-                  نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع يقولك تبدأ منين.
+                  خمسة عشر سؤال من A1 لـB2 في عشر دقايق، من غير تسجيل ومن غير إيميل. السؤال اللي بعده بيتحدد من
+                  إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع
+                  يقولك تبدأ منين وإيه اللي ناقصك.
                 </p>
                 <ul className="text-xs text-slate-500 space-y-1 mb-4">
-                  <li>• عشرة أسئلة بالظبط، أو عشر دقايق، أيهما أقرب.</li>
+                  <li>• خمسة عشر سؤال بالظبط، أو عشر دقايق، أيهما أقرب.</li>
                   <li>• مفيش شرح أثناء الأسئلة، وفي الآخر بتشوف كل سؤال وإجابته الصح.</li>
                   <li>• الحكم على أساس إجاباتك نفسها، مش على تخمين.</li>
                 </ul>
@@ -247,12 +249,16 @@ export default function EinstufungClient() {
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
                 جاوبت صح <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
-                <span dir="ltr" className="font-bold">{verdict.total}</span>. الحكم هو أعلى مستوى جاوبت فيه
-                سؤالين على الأقل بنسبة ٦٠٪ أو أكتر.
+                <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة جاوبت فيها
+                <span dir="ltr" className="font-bold"> 3 </span> أسئلة على الأقل بنسبة
+                <span dir="ltr" className="font-bold"> 70٪ </span> أو أكتر، وكل درجة تحتها نصها صح على الأقل.
                 {!verdict.enoughData && " عدد الأسئلة قليل، فخد الرقم ده كبداية مش حكم نهائي."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
-                <Link href="/plan" className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition">
+                <Link href="/preise" className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition">
+                  ابدأ من مستواك ({verdict.level}) — شوف الباقة
+                </Link>
+                <Link href="/plan" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
                   ابدأ خطة الأسبوع
                 </Link>
                 <Link href="/modellsatz" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
@@ -267,6 +273,32 @@ export default function EinstufungClient() {
                 </button>
               </div>
             </div>
+
+            <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
+              <h2 className="font-bold mb-3">إيه اللي ناقصك بالظبط</h2>
+              {verdict.weakTopics.length ? (
+                <ul className="space-y-2">
+                  {verdict.weakTopics.map((item) => (
+                    <li key={item.topic} className="flex items-center justify-between gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                      <span className="text-sm text-slate-800">{item.topic}</span>
+                      <span dir="ltr" className="text-[11px] font-bold text-slate-500">{item.level}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="text-sm text-slate-600">مفيش غلطات في الأسئلة اللي جاتلك — جرّب الاختبار تاني عشان نشوف أعمق.</p>
+              )}
+              <p className="text-[11px] text-slate-400 mt-2">
+                النقط دي جاية من الأسئلة اللي غلطت فيها بس، كل نقطة جنبها مستوى السؤال.
+              </p>
+            </div>
+
+            <ShareResult
+              level={verdict.level}
+              levelAr={LEVEL_AR[verdict.level]}
+              correct={verdict.correct}
+              total={verdict.total}
+            />
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
               <h2 className="font-bold mb-3">إجاباتك مستوى بمستوى</h2>

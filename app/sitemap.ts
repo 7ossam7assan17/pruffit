@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "",
     "/pruefung",
+    "/einstufung",
     "/lesen",
     "/hoeren",
     "/grader",
