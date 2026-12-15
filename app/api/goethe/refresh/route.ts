@@ -30,7 +30,11 @@ export async function GET(request: Request) {
     return NextResponse.json({ ok: true, stored, count: dates.length, fetched_at: fetchedAt, readAt });
   } catch (error) {
     const message = error instanceof Error ? error.message : "unknown error";
-    if (previous) {
+    // The institute blocks requests that do not come from a real browser, so a
+    // 403 here says nothing about the dates themselves. That case leaves the
+    // stored read untouched instead of marking it failed.
+    const blocked = message.includes("403");
+    if (previous && !blocked) {
       await writeGoetheStore({
         payload: previous.payload,
         fetched_at: previous.fetched_at,
@@ -38,6 +42,9 @@ export async function GET(request: Request) {
         note: message.slice(0, 200),
       });
     }
-    return NextResponse.json({ ok: false, error: message, kept: previous ? previous.payload.length : 0 }, { status: 502 });
+    return NextResponse.json(
+      { ok: false, blocked, error: message, kept: previous ? previous.payload.length : 0 },
+      { status: blocked ? 200 : 502 },
+    );
   }
 }
