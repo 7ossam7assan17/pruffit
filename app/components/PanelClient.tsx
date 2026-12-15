@@ -553,8 +553,8 @@ export default function PanelClient() {
             <ul className="mt-3 space-y-1 text-sm">
               {views.map((row) => (
                 <li key={row.path} className="flex items-center justify-between gap-3">
-                  <span dir="ltr" className="truncate text-slate-700">
-                    {row.path}
+                  <span className="truncate text-slate-700">
+                    {row.path === "/" ? "الرئيسية" : row.path}
                   </span>
                   <span className="text-slate-500">{row.count}</span>
                 </li>

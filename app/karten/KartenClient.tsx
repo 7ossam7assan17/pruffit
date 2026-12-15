@@ -88,7 +88,7 @@ export default function KartenClient() {
             <div className="flex items-center gap-3">
             <AuthStatus />
             <span className="text-xs font-medium bg-amber-50 text-amber-700 px-3 py-1 rounded-full">
-            بطاقاتي (Wiederholung)
+            بطاقاتي — للمراجعة
             </span>
             </div>
           </div>
