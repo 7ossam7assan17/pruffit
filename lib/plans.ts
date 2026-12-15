@@ -1,5 +1,5 @@
-// Every price, duration and free limit lives here. Change a number in this file
-// and the pricing page, the panel and the server checks all follow.
+// Published plan prices and duration. Transfers are confirmed manually;
+// these prices do not automatically charge a customer.
 
 export type PlanId = "monthly" | "quarterly" | "yearly";
 
@@ -11,6 +11,7 @@ export interface Plan {
   days: number;
   noteAr: string;
   best?: boolean;
+  foundingOffer?: { priceEGP: number; accountLimit: number };
 }
 
 export const PLANS: Plan[] = [
@@ -27,8 +28,9 @@ export const PLANS: Plan[] = [
     nameAr: "٣ شهور",
     nameDe: "Drei Monate",
     priceEGP: 449,
+    foundingOffer: { priceEGP: 299, accountLimit: 100 },
     days: 90,
-    noteAr: "توفير ١٤٨ جنيه عن الشهري.",
+    noteAr: "",
     best: true,
   },
   {
@@ -40,6 +42,22 @@ export const PLANS: Plan[] = [
     noteAr: "توفير ١٬١٨٩ جنيه عن الشهري.",
   },
 ];
+
+// Only this plan is currently offered. Keep the other plans for existing
+// subscriptions and activation codes.
+export const SUBSCRIPTION_PLAN = PLANS.find((plan) => plan.id === "quarterly")!;
+
+export const MANUAL_PAYMENT = {
+  instaPay: "hos1718@instapay",
+  wallet: "01027806877",
+  whatsapp: "https://wa.me/201027806877",
+  explanation: "الدفع بتحويل إنستاباي أو فودافون كاش، والسعر بيتأكد على واتساب قبل التحويل، وبعده بتاخد كود تفعيل.",
+} as const;
+
+export const SUBSCRIPTION_FEATURES = [
+  "الامتحان الكامل بالوقت وتقرير نهائي",
+  "تصحيح الكتابة وتقييم المحادثة",
+] as const;
 
 // What a visitor without a subscription may do each day. Only schreiben and
 // fullExam are enforced by the server today; reading and listening are open,

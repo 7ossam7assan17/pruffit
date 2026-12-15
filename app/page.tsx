@@ -1,10 +1,11 @@
 import Link from "next/link";
+import FoundingOffer from "@/app/components/FoundingOffer";
 import Image from "next/image";
 import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
-import { PLANS } from "@/lib/plans";
+import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
 import SiteHeader from "@/app/components/SiteHeader";
 
@@ -158,24 +159,10 @@ export default function HomePage() {
           <p className="text-center text-sm text-slate-600 mb-2">
             الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود».
           </p>
-          <div className="mx-auto mb-10 max-w-md rounded-xl bg-amber-50 p-4 text-center text-sm text-amber-900">
-            <p className="font-semibold">إزاي تشترك في ٣ خطوات</p>
-            <p className="mt-2">
-              ١. حوّل على إنستاباي <span dir="ltr" className="font-mono font-bold">hos1718@instapay</span> — أو المحفظة{" "}
-              <span dir="ltr" className="font-mono font-bold">01027806877</span>.
-            </p>
-            <p>٢. ابعت صورة التحويل على واتساب، ومعاها إيميل حسابك هنا.</p>
-            <p>٣. هنبعتلك كود التفعيل — بنرد عادةً في نفس اليوم — وتفعّله من صفحة «فعّل الكود».</p>
-            <a
-              href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 font-semibold text-white hover:bg-emerald-700"
-            >
-              واتساب 01027806877
-            </a>
-          </div>
-          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <p className="mb-6 text-center text-sm text-slate-600">
+            {MANUAL_PAYMENT.explanation}
+          </p>
+          <div className="grid gap-6 sm:grid-cols-2">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">المجاني</h3>
               <p className="text-3xl font-extrabold my-4">٠ جنيه</p>
@@ -188,23 +175,22 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {PLANS.map((plan) => (
+            {[SUBSCRIPTION_PLAN].map((plan) => (
               <div
                 key={plan.id}
                 className={`p-6 rounded-2xl flex flex-col ${
                   plan.best ? "border-2 border-blue-600 bg-blue-50/30" : "border border-slate-200"
                 }`}
               >
-                {plan.best && <span className="text-xs font-bold text-blue-600 mb-1">الأكثر طلبًا</span>}
+
                 <h3 className="font-bold text-lg">{plan.nameAr}</h3>
                 <p className="text-3xl font-extrabold my-4">
                   {plan.priceEGP} جنيه{" "}
-                  <span className="text-sm font-normal text-slate-500">/ {plan.days} يوم</span>
+                  <span className="text-sm font-normal text-slate-500">/ {plan.nameAr}</span>
                 </p>
+                <FoundingOffer plan={plan} />
                 <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                  <li>• امتحان كامل بالوقت وتقرير نهائي</li>
-                  <li>• تصحيح ومحادثة من غير حد يومي</li>
-                  <li>{plan.noteAr}</li>
+                  {SUBSCRIPTION_FEATURES.map((feature) => <li key={feature}>• {feature}</li>)}
                 </ul>
                 <Link
                   href="/einloesen"
@@ -214,23 +200,11 @@ export default function HomePage() {
                       : "border border-slate-300 hover:bg-slate-50"
                   }`}
                 >
-                  عندي كود — فعّله
+                  فعّل اشتراكك
                 </Link>
               </div>
             ))}
           </div>
-          <p className="text-center text-xs text-slate-500 mt-8">
-            عايز كود؟{" "}
-            <a
-              href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-emerald-700 underline"
-            >
-              كلّمنا على واتساب
-            </a>{" "}
-            وبنبعتلك طريقة التحويل والكود، والكود بيتفعّل من صفحة «فعّل الكود».
-          </p>
         </div>
       </section>
     </main>

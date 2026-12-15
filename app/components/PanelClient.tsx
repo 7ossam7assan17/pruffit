@@ -5,6 +5,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { createCodes, listCodes, type CodeRow } from "@/lib/access";
 import { PLANS } from "@/lib/plans";
+import FoundingOfferCounter from "./FoundingOfferCounter";
 
 // Authoring panel. The gate is the database, not this component: the row in
 // public.authors is what lets a signed-in account read drafts and write at all.
@@ -410,6 +411,7 @@ export default function PanelClient() {
         </aside>
 
         <div className="space-y-6">
+        <FoundingOfferCounter />
         <section className="rounded-2xl border border-slate-200 bg-white p-5">
           <h2 className="text-lg font-semibold text-slate-900">أكواد التفعيل</h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

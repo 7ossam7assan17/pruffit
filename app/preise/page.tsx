@@ -4,7 +4,7 @@ import PreiseClient from "@/app/components/PreiseClient";
 export const metadata: Metadata = {
   title: "الباقات والأسعار",
   description:
-    "باقات PrüfFit: مجاني محدود، شهري، ثلاثة شهور، وسنوي. الأسعار بالجنيه المصري، والتفعيل بكود من غير كارت.",
+    "باقات PrüfFit: تدريب مجاني، واشتراك لمدة ٣ شهور. الأسعار بالجنيه المصري، والتفعيل بكود.",
 };
 
 export default function PreisePage() {
