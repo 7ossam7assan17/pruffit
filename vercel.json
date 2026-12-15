@@ -3,6 +3,10 @@
     {
       "path": "/api/goethe/refresh",
       "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/backup",
+      "schedule": "0 3 * * *"
     }
   ]
 }
