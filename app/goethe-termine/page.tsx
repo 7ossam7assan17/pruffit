@@ -75,13 +75,11 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
               return (
                 <tr key={`${item.level}-${item.date}-${item.location}`} className="border-t border-slate-100">
                   <td className="py-2">
-                    <div className="font-semibold text-slate-900">
-                      <span dir="ltr">{item.dateLabel}</span>
-                    </div>
+                    <div className="font-semibold text-slate-900">{item.dateLabel}</div>
                     <div className="text-xs text-slate-500">{item.weekday}</div>
                   </td>
                   <td className="py-2">
-                    <span dir="ltr" className="text-slate-700">{item.bookToLabel}</span>
+                    <span className="text-slate-700">{item.bookToLabel}</span>
                     <BookStatus bookTo={item.bookTo} />
                   </td>
                   <td className="py-2">
