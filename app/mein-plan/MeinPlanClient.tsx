@@ -359,7 +359,7 @@ function PlanRow({
           </span>
           <span className="text-[10px] text-slate-400">{KIND_META[item.kind].de}</span>
         </div>
-        <p dir="ltr" className={`mt-1 text-sm font-semibold ${done ? "text-emerald-900 line-through" : "text-slate-900"}`}>
+        <p dir="auto" className={`mt-1 text-sm font-semibold ${done ? "text-emerald-900 line-through" : "text-slate-900"}`}>
           {item.title}
         </p>
         <p className="mt-0.5 text-xs leading-5 text-slate-600">{item.detail}</p>
