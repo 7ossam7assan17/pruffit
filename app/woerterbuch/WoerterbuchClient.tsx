@@ -5,7 +5,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useState } from "react";
 import Link from "next/link";
 import { addCorrections } from "@/lib/cards";
-import { speakWithDeviceVoice } from "@/lib/speech";
+import { lastSpeechDetail, speakGerman, unlockAudio } from "@/lib/speech";
 
 interface Entry {
   word: string;
@@ -28,6 +28,14 @@ interface Machine {
 
 const SUGGESTIONS = ["Termin", "Wohnung", "Bewerbung", "Verspätung", "Behörde", "Krankenkasse"];
 
+// One short Arabic line, only when a tap did not play the file.
+const REASONS: Record<string, string> = {
+  quota: "خدمة الصوت مشغولة دلوقتي",
+  network: "مفيش اتصال بالسيرفر",
+  refused: "المتصفح رفض تشغيل الملف",
+  "empty-text": "مفيش نص",
+};
+
 export default function WoerterbuchClient() {
   const [query, setQuery] = useState("");
   const [entry, setEntry] = useState<Entry | null>(null);
@@ -35,7 +43,8 @@ export default function WoerterbuchClient() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState<string | null>(null);
-  const [voiceState, setVoiceState] = useState<"idle" | "speaking" | "failed">("idle");
+  const [voiceState, setVoiceState] = useState<"idle" | "loading" | "failed">("idle");
+  const [voiceNote, setVoiceNote] = useState("");
 
   async function search(term: string) {
     const value = term.trim();
@@ -74,14 +83,24 @@ export default function WoerterbuchClient() {
     setSaved(current.word);
   }
 
-  // Speak straight from the tap with the device voice: no await, no network and
-  // no audio graph in between, because that is the only shape iPhone Safari
-  // always plays.
-  function play() {
+  // The audio file is the path that is known to make sound on iPhone, so the
+  // element is primed inside the tap and the file plays as soon as it arrives.
+  // The device voice is only the fallback, and a failed tap says why.
+  async function play() {
     if (!entry) return;
+    unlockAudio();
+    setVoiceState("loading");
+    setVoiceNote("");
     const text = `${entry.article ? `${entry.article} ` : ""}${entry.word}`;
-    const started = speakWithDeviceVoice(text, 0.9, () => setVoiceState("idle"));
-    setVoiceState(started ? "speaking" : "failed");
+    const outcome = await speakGerman(text);
+    setVoiceState(outcome === "failed" ? "failed" : "idle");
+    if (outcome === "audio") return;
+    const why = REASONS[lastSpeechDetail()] ?? "سبب مش معروف";
+    setVoiceNote(
+      outcome === "browser" || outcome === "unavailable"
+        ? `الملف ماشتغلش (${why})، فنطقناها بصوت الجهاز.`
+        : `مفيش صوت: ${why}، والجهاز مفيهوش صوت ألماني ننطق بيه.`,
+    );
   }
 
   const hasDictionaryMeaning = Boolean(entry?.found);
@@ -183,18 +202,16 @@ export default function WoerterbuchClient() {
                 </div>
                 <button
                   type="button"
-                  onClick={play}
-                  disabled={voiceState === "speaking"}
+                  onClick={() => void play()}
+                  disabled={voiceState === "loading"}
                   className="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
                 >
-                  {voiceState === "speaking" ? "بيتكلم…" : "🔊 اسمع"}
+                  {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
                 </button>
               </div>
-              {voiceState === "failed" && (
-                <p className="mt-2 text-[11px] leading-5 text-amber-800">
-                  الجهاز ده مفيهوش صوت ألماني، فمش بننطق الكلمة بلكنة تانية. الكلمة مكتوبة فوق تقدر تقراها.
-                </p>
-              )}
+              {voiceNote ? (
+                <p className="mt-2 text-[11px] leading-5 text-amber-800">{voiceNote}</p>
+              ) : null}
 
               <div className="mt-5 border-t border-slate-100 pt-4">
                 {hasDictionaryMeaning ? (

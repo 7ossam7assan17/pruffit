@@ -14,12 +14,16 @@ const SILENT_WAV =
   "data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIA=";
 
 let audioEl: HTMLAudioElement | null = null;
-let audioCtx: AudioContext | null = null;
-let currentSource: AudioBufferSourceNode | null = null;
 // iOS stops speech whose utterance was garbage collected, so the live one is
 // held here until it ends.
 let currentUtterance: SpeechSynthesisUtterance | null = null;
 let unlocked = false;
+// Short code for the last attempt, so a screen can say what actually happened.
+let speechDetail = "";
+
+export function lastSpeechDetail(): string {
+  return speechDetail;
+}
 
 export function getAudioElement(): HTMLAudioElement {
   if (!audioEl) {
@@ -36,60 +40,7 @@ export function getAudioElement(): HTMLAudioElement {
   return audioEl;
 }
 
-function audioContext(): AudioContext | null {
-  if (typeof window === "undefined") return null;
-  const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-  if (!Ctor) return null;
-  if (!audioCtx) {
-    try {
-      audioCtx = new Ctor();
-    } catch {
-      return null;
-    }
-  }
-  return audioCtx;
-}
-
-// A running AudioContext stays unlocked for the visit, so the sound that arrives
-// after the network round trip still plays on iOS without another tap.
-async function playThroughContext(bytes: ArrayBuffer): Promise<boolean> {
-  const context = audioContext();
-  if (!context) return false;
-  try {
-    if (context.state === "suspended") await context.resume();
-    if (context.state !== "running") return false;
-    const buffer = await context.decodeAudioData(bytes.slice(0));
-    stopSource();
-    const source = context.createBufferSource();
-    source.buffer = buffer;
-    source.connect(context.destination);
-    source.onended = () => {
-      if (currentSource === source) currentSource = null;
-    };
-    currentSource = source;
-    source.start();
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-function stopSource(): void {
-  if (currentSource) {
-    try {
-      currentSource.stop();
-    } catch {
-      // already finished
-    }
-    currentSource = null;
-  }
-}
-
-// Call synchronously inside a tap handler, before any await, so iOS marks the
-// element as user-activated and later programmatic play() calls are allowed.
 export function unlockAudio(): void {
-  const context = audioContext();
-  if (context && context.state === "suspended") void context.resume();
   if (unlocked || typeof window === "undefined") return;
   unlocked = true;
   // iPhone stops speech that starts outside a tap, so the device voice gets one
@@ -174,13 +125,18 @@ let ttsDownUntil = 0;
 const TTS_RETRY_MS = 10 * 60 * 1000;
 
 export async function speakGerman(text: string): Promise<SpeakOutcome> {
-  if (!text.trim()) return "failed";
+  if (!text.trim()) {
+    speechDetail = "empty-text";
+    return "failed";
+  }
   const el = getAudioElement();
 
   if (Date.now() < ttsDownUntil) {
-    return browserVoice(text) ? "unavailable" : "failed";
+    speechDetail = "quota";
+    return browserVoice(text) ? "browser" : "failed";
   }
 
+  let blob: Blob;
   try {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), 4000);
@@ -200,33 +156,34 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
     if (!response.ok) {
       if (response.status === 429 || response.status === 502) {
         ttsDownUntil = Date.now() + TTS_RETRY_MS;
-        browserVoice(text);
-        return "unavailable";
+        speechDetail = "quota";
+        return browserVoice(text) ? "browser" : "failed";
       }
       throw new Error("tts failed");
     }
-    const blob = await response.blob();
+    blob = await response.blob();
     if (blob.size < 1000) throw new Error("empty audio");
-    const url = URL.createObjectURL(blob);
-    el.src = url;
-    el.onended = () => URL.revokeObjectURL(url);
-    try {
-      await el.play();
-      return "audio";
-    } catch {
-      // A refused play() is the iPhone case; try the audio graph once, then the
-      // device voice, so a tap always ends in sound or a visible message.
-      const bytes = await blob.arrayBuffer();
-      if (await playThroughContext(bytes)) return "audio";
-      throw new Error("playback refused");
-    }
   } catch {
+    speechDetail = "network";
+    return browserVoice(text) ? "browser" : "failed";
+  }
+
+  // The audio element is the path that is known to make sound on iPhone: the
+  // tap primed it in unlockAudio() before this await.
+  const url = URL.createObjectURL(blob);
+  el.src = url;
+  el.onended = () => URL.revokeObjectURL(url);
+  try {
+    await el.play();
+    speechDetail = "played-file";
+    return "audio";
+  } catch {
+    speechDetail = "refused";
     return browserVoice(text) ? "browser" : "failed";
   }
 }
 
 export function stopSpeaking(): void {
-  stopSource();
   try {
     getAudioElement().pause();
   } catch {
