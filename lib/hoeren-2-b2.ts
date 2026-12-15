@@ -114,6 +114,7 @@ export const HOEREN_B2_2: HoerenText[] = [
     part: 1,
     title: "Durchsage in der Universität",
     audioSrc: "/audio/hoeren/m2-b2-5.mp3",
+    audioPending: true,
     transcript_de:
       "Achtung, eine Mitteilung für die Studierenden der Vorlesung „Einführung in die Statistik“: Die Vorlesung am Dienstag findet nicht im Hörsaal 3 statt, sondern im Gebäude C, Raum 201. Der Übungstermin am Donnerstag bleibt unverändert. Außerdem wird die Zwischenklausur vom 15. auf den 22. Januar verschoben; der Stoff bleibt derselbe. Die Anmeldung im System ist bis Freitag verlängert worden.",
     items: [

@@ -1,4 +1,6 @@
-// B2 practice texts. audioPending stays set until that recording is ready.
+// B2 Hören texts written to complete the official paper. Their recordings are
+// not on the site yet, so every one carries audioPending and the exam says so
+// instead of offering a play button that does nothing.
 import type { HoerenText } from "./hoeren-data";
 
 export const TEXTS_B2_FULL: HoerenText[] = [
@@ -8,6 +10,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 1,
     title: "Durchsage am Flughafen",
     audioSrc: "/audio/hoeren/b2-6.mp3",
+    audioPending: true,
     transcript_de:
       "Sehr geehrte Fluggäste, der Flug LH 2043 nach Wien startet heute nicht von Gate B12, sondern von Gate A7. Der Abflug verschiebt sich um zwanzig Minuten auf 14:40 Uhr. Passagiere mit Anschlussflügen wenden sich bitte an den Schalter der Fluggesellschaft neben Gate A7. Wir bitten um Ihr Verständnis.",
     items: [
@@ -33,6 +36,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 1,
     title: "Nachricht auf dem Anrufbeantworter",
     audioSrc: "/audio/hoeren/b2-7.mp3",
+    audioPending: true,
     transcript_de:
       "Guten Tag, hier ist Brandt von der Hausverwaltung. Es geht um die Wohnung in der Lindenstraße 14. Der Besichtigungstermin am Mittwoch muss leider ausfallen, weil der Mieter krank ist. Wir bieten Ihnen stattdessen Freitag um siebzehn Uhr oder Samstag um elf Uhr an. Bitte bringen Sie die letzten drei Gehaltsnachweise mit. Rufen Sie mich bis Donnerstag zurück.",
     items: [
