@@ -34,14 +34,12 @@ const SAMPLE_ITEMS = [1, 2, 3]
 const REPORT_PARTS: ReportPart[] = [
   { key: "lesen", de: "Lesen", ar: "القراءة", points: 30, detail: "9 من 30 صح" },
   { key: "hoeren", de: "Hören", ar: "الاستماع", points: 17, detail: "5 من 30 صح" },
-  { key: "schreiben", de: "Schreiben", ar: "الكتابة", points: null, detail: "مش متصحح" },
-  { key: "sprechen", de: "Sprechen", ar: "المحادثة", points: null, detail: "مش متصحح" },
 ];
 
 export default function HomePage() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
-      <SiteHeader />
+      <SiteHeader quietBrand />
 
       <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
         <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">PrüfFit</h1>
@@ -58,20 +56,13 @@ export default function HomePage() {
           >
             ابدأ امتحان كامل
           </Link>
-          <div className="flex items-center gap-3">
-            <Link href="/zertifikat" aria-label="شهادة PrüfFit" className="block w-14 shrink-0">
-              <span className="flex h-18 w-14 flex-col items-center justify-between rounded border border-slate-300 bg-white px-1 py-1.5">
-                <span className="text-[7px] font-bold leading-none text-slate-500">PrüfFit</span>
-                <span className="block h-px w-6 bg-slate-200" />
-                <span className="text-[7px] font-normal leading-none text-slate-400">شهادة</span>
-                <span className="rounded-sm bg-slate-100 px-1 py-0.5 text-[7px] font-normal leading-none text-slate-500">مقفولة</span>
-              </span>
-            </Link>
-            <p className="text-xs font-normal leading-5 text-slate-600">
-              وصل ٦٠ في الأربعه وخد{" "}
-              <Link href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</Link>.
-            </p>
-          </div>
+          <Link
+            href="/zertifikat"
+            className="block w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 sm:w-56"
+          >
+            <span className="block text-sm font-bold text-slate-900">شهادة PrüfFit</span>
+            <span className="mt-0.5 block text-xs font-normal text-slate-500">بتتفتح عند ٦٠ في الأجزاء الأربعة</span>
+          </Link>
         </div>
       </section>
 

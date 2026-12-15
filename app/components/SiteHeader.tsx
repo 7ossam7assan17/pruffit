@@ -12,7 +12,7 @@ import { NAV_GROUPS } from "@/lib/nav";
 const GROUPS = NAV_GROUPS.filter((group) => group.key !== "account");
 const ACCOUNT = NAV_GROUPS.find((group) => group.key === "account")?.links ?? [];
 
-export default function SiteHeader() {
+export default function SiteHeader({ quietBrand = false }: { quietBrand?: boolean } = {}) {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const headerRef = useRef<HTMLElement | null>(null);
@@ -38,7 +38,10 @@ export default function SiteHeader() {
   return (
     <header ref={headerRef} className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
-        <Link href="/" className="shrink-0 whitespace-nowrap text-xl font-bold text-blue-600">
+        <Link
+          href="/"
+          className={`shrink-0 whitespace-nowrap font-bold ${quietBrand ? "text-sm text-slate-400" : "text-xl text-blue-600"}`}
+        >
           PrüfFit
         </Link>
 
