@@ -1,0 +1,156 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+
+import { ALL_WORTBILDER, THEMEN, type Wortbild } from "@/lib/wortbilder-data";
+import { wordSlug } from "@/lib/word-slug";
+import WordAudio from "./WordAudio";
+
+const BASE = "https://pruffit.vercel.app";
+
+interface PageProps {
+  params: Promise<{ slug: string }>;
+}
+
+function fullWord(wort: Wortbild): string {
+  return `${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort}`;
+}
+
+function topicName(id: Wortbild["thema"]): string {
+  return THEMEN.find((item) => item.id === id)?.de ?? id;
+}
+
+// Every word page is a real page: the word, its forms, the meaning, the example
+// with its translation, the picture and the pronunciation clip.
+function bySlug(slug: string): { wort: Wortbild; topicWords: Wortbild[]; index: number } | null {
+  const wort = ALL_WORTBILDER.find((item) => wordSlug(item.wort) === slug);
+  if (!wort) return null;
+  const topicWords = ALL_WORTBILDER.filter((item) => item.thema === wort.thema);
+  return { wort, topicWords, index: topicWords.findIndex((item) => item.id === wort.id) };
+}
+
+export function generateStaticParams() {
+  return ALL_WORTBILDER.map((wort) => ({ slug: wordSlug(wort.wort) }));
+}
+
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const found = bySlug(slug);
+  if (!found) return { title: "الكلمة مش موجودة" };
+  const { wort } = found;
+  const title = `معنى ${wort.wort} بالعربي — ${fullWord(wort)}`;
+  const description = `${wort.arabisch}. ${fullWord(wort)}${
+    wort.plural ? ` (الجمع: ${wort.plural})` : ""
+  } — ${wort.beispiel} ${wort.beispielAr}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: `${BASE}/wort/${slug}` },
+    openGraph: {
+      title,
+      description,
+      url: `${BASE}/wort/${slug}`,
+      type: "article",
+    },
+  };
+}
+
+export default async function WortPage({ params }: PageProps) {
+  const { slug } = await params;
+  const found = bySlug(slug);
+  if (!found) notFound();
+  const { wort, topicWords, index } = found;
+  const previous = index > 0 ? topicWords[index - 1] : null;
+  const next = index < topicWords.length - 1 ? topicWords[index + 1] : null;
+  const topic = THEMEN.find((item) => item.id === wort.thema);
+
+  return (
+    <main dir="rtl" className="mx-auto max-w-2xl px-4 py-8">
+      <nav className="text-xs text-slate-500">
+        <Link href="/wortbilder" className="hover:text-blue-700">بطاقات الكلمات</Link>
+        <span className="mx-1">·</span>
+        <Link href={`/wortbilder?thema=${wort.thema}`} className="hover:text-blue-700">
+          {topic?.ar ?? wort.thema}
+        </Link>
+      </nav>
+
+      <article className="mt-4 rounded-2xl border border-slate-200 bg-white p-5">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <h1 className="text-3xl font-bold text-slate-900">
+              <span dir="ltr" lang="de">{fullWord(wort)}</span>
+            </h1>
+            <p className="mt-1 text-lg text-slate-700">{wort.arabisch}</p>
+          </div>
+          <div className="rounded-xl bg-slate-50 p-2">
+            <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
+          </div>
+        </div>
+
+        <dl className="mt-4 grid gap-2 text-sm text-slate-700">
+          <div className="flex flex-wrap gap-x-2">
+            <dt className="text-slate-500">الأداة:</dt>
+            <dd dir="ltr" lang="de">{wort.artikel ?? "—"}</dd>
+          </div>
+          <div className="flex flex-wrap gap-x-2">
+            <dt className="text-slate-500">الجمع:</dt>
+            <dd dir="ltr" lang="de">{wort.plural ?? "—"}</dd>
+          </div>
+          <div className="flex flex-wrap gap-x-2">
+            <dt className="text-slate-500">المستوى:</dt>
+            <dd dir="ltr">{wort.niveau}</dd>
+          </div>
+          <div className="flex flex-wrap gap-x-2">
+            <dt className="text-slate-500">الموضوع:</dt>
+            <dd>{topic?.ar ?? wort.thema} ({topicName(wort.thema)})</dd>
+          </div>
+        </dl>
+
+        <WordAudio text={fullWord(wort)} />
+
+        <div className="mt-5 rounded-xl bg-slate-50 p-4">
+          <p className="text-xs font-semibold text-slate-500">مثال</p>
+          <p dir="ltr" lang="de" className="mt-1 text-sm leading-6 text-slate-800">{wort.beispiel}</p>
+          <p className="mt-1 text-sm text-slate-600">{wort.beispielAr}</p>
+        </div>
+
+        <div className="mt-4 flex flex-wrap gap-2 text-sm">
+          <Link href={`/woerterbuch?q=${encodeURIComponent(wort.wort)}`} className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+            دوّر عليها في القاموس
+          </Link>
+          <Link href={`/wortbilder?thema=${wort.thema}`} className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+            كل كلمات الموضوع
+          </Link>
+        </div>
+      </article>
+
+      <nav className="mt-4 flex items-center justify-between gap-3 text-sm">
+        {previous ? (
+          <Link href={`/wort/${wordSlug(previous.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
+            ← <span dir="ltr" lang="de">{previous.wort}</span>
+          </Link>
+        ) : <span />}
+        {next ? (
+          <Link href={`/wort/${wordSlug(next.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
+            <span dir="ltr" lang="de">{next.wort}</span> →
+          </Link>
+        ) : <span />}
+      </nav>
+
+      <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
+        <h2 className="text-sm font-semibold text-slate-700">كلمات تانية في نفس الموضوع</h2>
+        <ul className="mt-2 flex flex-wrap gap-2 text-sm">
+          {topicWords.filter((item) => item.id !== wort.id).slice(0, 12).map((item) => (
+            <li key={item.id}>
+              <Link href={`/wort/${wordSlug(item.wort)}`} dir="ltr" lang="de" className="rounded-lg bg-slate-50 px-2.5 py-1 text-slate-700 hover:bg-blue-50 hover:text-blue-700">
+                {item.wort}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </main>
+  );
+}

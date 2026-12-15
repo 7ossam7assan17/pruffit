@@ -58,8 +58,9 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
 
   useEffect(() => {
     try {
+      const asked = new URLSearchParams(window.location.search).get("thema");
       const saved = window.localStorage.getItem(STORED_THEME);
-      const theme = THEMEN.find((item) => item.id === saved);
+      const theme = THEMEN.find((item) => item.id === (asked ?? saved));
       if (theme) setThema(theme.id);
     } catch { /* Browsing without storage still works. */ }
   }, []);

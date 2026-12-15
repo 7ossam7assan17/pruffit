@@ -2,7 +2,7 @@
 
 import MobileMenu from "@/app/components/MobileMenu";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { addCorrections } from "@/lib/cards";
 import { lastSpeechDetail, speakGerman, unlockAudio } from "@/lib/speech";
@@ -48,6 +48,13 @@ export default function WoerterbuchClient() {
   const [voiceState, setVoiceState] = useState<"idle" | "loading" | "failed">("idle");
   const [voiceNote, setVoiceNote] = useState("");
   const [limitNote, setLimitNote] = useState("");
+
+  // A word page links here with ?q=, so the search runs on arrival.
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get("q");
+    if (asked) void search(asked);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   async function search(term: string) {
     const value = term.trim();
