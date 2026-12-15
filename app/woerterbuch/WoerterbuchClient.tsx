@@ -5,7 +5,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useState } from "react";
 import Link from "next/link";
 import { addCorrections } from "@/lib/cards";
-import { speakGerman, unlockAudio } from "@/lib/speech";
+import { speakWithDeviceVoice } from "@/lib/speech";
 
 interface Entry {
   word: string;
@@ -35,7 +35,7 @@ export default function WoerterbuchClient() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState<string | null>(null);
-  const [voiceState, setVoiceState] = useState<"idle" | "loading" | "failed">("idle");
+  const [voiceState, setVoiceState] = useState<"idle" | "speaking" | "failed">("idle");
 
   async function search(term: string) {
     const value = term.trim();
@@ -74,12 +74,14 @@ export default function WoerterbuchClient() {
     setSaved(current.word);
   }
 
-  async function play() {
+  // Speak straight from the tap with the device voice: no await, no network and
+  // no audio graph in between, because that is the only shape iPhone Safari
+  // always plays.
+  function play() {
     if (!entry) return;
-    unlockAudio();
-    setVoiceState("loading");
-    const outcome = await speakGerman(entry.word);
-    setVoiceState(outcome === "failed" ? "failed" : "idle");
+    const text = `${entry.article ? `${entry.article} ` : ""}${entry.word}`;
+    const started = speakWithDeviceVoice(text, 0.9, () => setVoiceState("idle"));
+    setVoiceState(started ? "speaking" : "failed");
   }
 
   const hasDictionaryMeaning = Boolean(entry?.found);
@@ -181,13 +183,18 @@ export default function WoerterbuchClient() {
                 </div>
                 <button
                   type="button"
-                  onClick={() => void play()}
-                  disabled={voiceState === "loading"}
+                  onClick={play}
+                  disabled={voiceState === "speaking"}
                   className="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
                 >
-                  {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
+                  {voiceState === "speaking" ? "بيتكلم…" : "🔊 اسمع"}
                 </button>
               </div>
+              {voiceState === "failed" && (
+                <p className="mt-2 text-[11px] leading-5 text-amber-800">
+                  الجهاز ده مفيهوش صوت ألماني، فمش بننطق الكلمة بلكنة تانية. الكلمة مكتوبة فوق تقدر تقراها.
+                </p>
+              )}
 
               <div className="mt-5 border-t border-slate-100 pt-4">
                 {hasDictionaryMeaning ? (

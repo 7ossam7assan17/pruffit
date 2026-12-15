@@ -134,10 +134,14 @@ export function speakWithDeviceVoice(text: string, rate = 0.95, onEnd?: () => vo
   if (typeof window === "undefined" || !window.speechSynthesis || !text.trim()) return false;
   try {
     const synth = window.speechSynthesis;
+    const voices = synth.getVoices();
+    const voice = bestGermanVoice(voices);
+    // Only refuse when the device has voices but none of them is German. An
+    // empty list means the list has not loaded yet, and lang still picks German.
+    if (!voice && voices.length > 0) return false;
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = "de-DE";
     utterance.rate = rate;
-    const voice = bestGermanVoice(synth.getVoices());
     if (voice) utterance.voice = voice;
     // Safari leaves the synth paused after a call interruption.
     synth.resume();
@@ -203,15 +207,19 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
     }
     const blob = await response.blob();
     if (blob.size < 1000) throw new Error("empty audio");
-    // The AudioContext path is the one that survives iOS: it was unlocked by the
-    // tap and keeps playing after the fetch resolves.
-    const bytes = await blob.arrayBuffer();
-    if (await playThroughContext(bytes)) return "audio";
     const url = URL.createObjectURL(blob);
     el.src = url;
     el.onended = () => URL.revokeObjectURL(url);
-    await el.play();
-    return "audio";
+    try {
+      await el.play();
+      return "audio";
+    } catch {
+      // A refused play() is the iPhone case; try the audio graph once, then the
+      // device voice, so a tap always ends in sound or a visible message.
+      const bytes = await blob.arrayBuffer();
+      if (await playThroughContext(bytes)) return "audio";
+      throw new Error("playback refused");
+    }
   } catch {
     return browserVoice(text) ? "browser" : "failed";
   }
