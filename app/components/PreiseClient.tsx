@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import FoundingOffer from "@/app/components/FoundingOffer";
+import TransferInstructions from "@/app/components/TransferInstructions";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { myAccess, type Access } from "@/lib/access";
 
@@ -22,7 +23,7 @@ export default function PreiseClient() {
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
       <h1 className="text-2xl font-bold text-slate-900">الباقات</h1>
       <p className="mt-2 text-slate-600">
-        مجانًا: تصحيح كتابة واحد كل يوم، وتدريب مفتوح على القراءة والاستماع.
+        مجانًا ومن غير حساب: القاموس، بطاقات الكلمات بالصور، الاستماع، القراءة، الجرامر، بناء الجملة، وتصحيح كتابة واحد كل يوم.
       </p>
 
       <p className="mt-2 text-sm text-slate-600">
@@ -41,9 +42,9 @@ export default function PreiseClient() {
           <h2 className="text-lg font-semibold text-slate-900">مجاني</h2>
           <p className="mt-1 text-2xl font-bold text-slate-900">٠ جنيه</p>
           <ul className="mt-3 space-y-1 text-sm text-slate-600">
+            <li>القاموس وبطاقات الكلمات بالصور</li>
+            <li>الاستماع والقراءة والجرامر وبناء الجملة من غير حد</li>
             <li>تصحيح كتابة واحد كل يوم</li>
-            <li>تدريب مفتوح على القراءة والاستماع</li>
-            <li>الامتحان الكامل للمشتركين</li>
           </ul>
         </section>
 
@@ -76,6 +77,8 @@ export default function PreiseClient() {
       <p className="mt-4 text-xs text-slate-500">
         الأسعار بالجنيه المصري. الاشتراك بيتفعّل على حسابك ومش بيتجدد تلقائيًا.
       </p>
+
+      <TransferInstructions />
     </main>
   );
 }

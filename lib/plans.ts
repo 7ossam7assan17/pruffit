@@ -55,16 +55,16 @@ export const MANUAL_PAYMENT = {
 } as const;
 
 export const SUBSCRIPTION_FEATURES = [
-  "الامتحان الكامل بالوقت وتقرير نهائي",
-  "تصحيح الكتابة وتقييم المحادثة",
+  "نموذجي الامتحان الكامل بالوقت (B1 وB2) وتقرير نهائي",
+  "تصحيح الكتابة من غير حد يومي",
 ] as const;
 
 // What a visitor without a subscription may do each day. Only schreiben and
 // fullExam are enforced by the server today; reading and listening are open,
 // and the pricing copy says so.
 export const FREE_LIMITS = {
-  lesen: 1,
-  hoeren: 1,
+  lesen: 999,
+  hoeren: 999,
   schreiben: 1,
   fullExam: 0,
 } as const;

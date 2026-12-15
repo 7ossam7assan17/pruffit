@@ -124,8 +124,8 @@ export function speakWithDeviceVoice(text: string, rate = 0.95, onEnd?: () => vo
   }
 }
 
-function browserVoice(text: string): boolean {
-  return speakWithDeviceVoice(text, 0.95);
+function browserVoice(text: string, onDone?: () => void): boolean {
+  return speakWithDeviceVoice(text, 0.95, onDone);
 }
 
 export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
@@ -137,16 +137,18 @@ export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
 let ttsDownUntil = 0;
 const TTS_RETRY_MS = 10 * 60 * 1000;
 
-export async function speakGerman(text: string): Promise<SpeakOutcome> {
+export async function speakGerman(text: string, onDone?: () => void): Promise<SpeakOutcome> {
   if (!text.trim()) {
     speechDetail = "empty-text";
     return "failed";
   }
+  // One voice at a time: a new request stops whatever is still playing.
+  stopSpeaking();
   const el = getAudioElement();
 
   if (Date.now() < ttsDownUntil) {
     speechDetail = "quota";
-    return browserVoice(text) ? "browser" : "failed";
+    return browserVoice(text, onDone) ? "browser" : "failed";
   }
 
   let blob: Blob;
@@ -170,7 +172,7 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
       if (response.status === 429 || response.status === 502) {
         ttsDownUntil = Date.now() + TTS_RETRY_MS;
         speechDetail = "quota";
-        return browserVoice(text) ? "browser" : "failed";
+        return browserVoice(text, onDone) ? "browser" : "failed";
       }
       throw new Error("tts failed");
     }
@@ -178,14 +180,17 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
     if (blob.size < 1000) throw new Error("empty audio");
   } catch {
     speechDetail = "network";
-    return browserVoice(text) ? "browser" : "failed";
+    return browserVoice(text, onDone) ? "browser" : "failed";
   }
 
   // The audio element is the path that is known to make sound on iPhone: the
   // tap primed it in unlockAudio() before this await.
   const url = URL.createObjectURL(blob);
   el.src = url;
-  el.onended = () => URL.revokeObjectURL(url);
+  el.onended = () => {
+    URL.revokeObjectURL(url);
+    onDone?.();
+  };
   try {
     usePlaybackSession();
     await el.play();
@@ -193,7 +198,7 @@ export async function speakGerman(text: string): Promise<SpeakOutcome> {
     return "audio";
   } catch {
     speechDetail = "refused";
-    return browserVoice(text) ? "browser" : "failed";
+    return browserVoice(text, onDone) ? "browser" : "failed";
   }
 }
 

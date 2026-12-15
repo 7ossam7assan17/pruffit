@@ -9,6 +9,8 @@ import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 import PhotoGrader from "./PhotoGrader";
 import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
+import { consumeDeviceLimit } from "@/lib/limits";
+import LimitNote from "@/app/components/LimitNote";
 import { SectionChip } from "@/app/components/Section";
 
 import { type SchreibenTask } from "@/lib/schreiben-data";
@@ -38,6 +40,7 @@ export default function GraderClient() {
   const [result, setResult] = useState<GradeResultData | null>(null);
   const [taskId, setTaskId] = useState("");
   const [showModel, setShowModel] = useState(false);
+  const [limitNote, setLimitNote] = useState("");
 
   // The weekly plan deep-links a level with #b1 or #b2.
   useEffect(() => {
@@ -56,6 +59,14 @@ export default function GraderClient() {
       setError("اكتب ١٥ كلمة على الأقل بالألماني عشان نقدر نصحح.");
       return;
     }
+    // Anonymous visitors are counted on the device; a signed-in account is
+    // counted by the server, so this never double-counts one correction.
+    const gate = await consumeDeviceLimit("schreiben");
+    if (!gate.allowed) {
+      setLimitNote(gate.message ?? "");
+      return;
+    }
+    setLimitNote("");
     setLoading(true);
     setError("");
     setLimitHit(false);
@@ -226,6 +237,7 @@ export default function GraderClient() {
             بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
           </p>
 
+          {limitNote ? <LimitNote text={limitNote} /> : null}
           {error && (
             <div className="rounded-lg bg-red-50 p-3">
               <p className="text-sm text-red-600">{error}</p>

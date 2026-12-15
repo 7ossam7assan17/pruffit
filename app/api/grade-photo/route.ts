@@ -201,8 +201,42 @@ const RESPONSE_SCHEMA = {
   ],
 };
 
+
+// Same database rule as the text grader: one free correction a day, unlimited
+// on a paid plan. The decision is the database's, never the browser's.
+async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?: string }> {
+  const auth = req.headers.get("authorization") ?? "";
+  if (!auth.toLowerCase().startsWith("bearer ")) return { allowed: true };
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://wbaiiuzizeoqputlfpqz.supabase.co";
+  const key =
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "sb_publishable_9qpWAuOgjAXz3JepbpZ3Lw_bU8XTOr6";
+  try {
+    const response = await fetch(`${url}/rest/v1/rpc/consume_usage`, {
+      method: "POST",
+      headers: { apikey: key, Authorization: auth, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_kind: "schreiben" }),
+    });
+    if (!response.ok) return { allowed: true };
+    const data = (await response.json()) as { allowed?: boolean };
+    if (data.allowed === false) {
+      return {
+        allowed: false,
+        message:
+          "خلص حدك المجاني النهاردة: ٣ تصحيحات في اليوم. بيتجدد بعد نص الليل بتوقيت القاهرة، والاشتراك بيفتحه من غير حد.",
+      };
+    }
+    return { allowed: true };
+  } catch {
+    return { allowed: true };
+  }
+}
+
 export async function POST(req: Request) {
   try {
+    const usage = await usageAllowed(req);
+    if (!usage.allowed) {
+      return NextResponse.json({ error: usage.message, limit: true }, { status: 403 });
+    }
     const limited = checkRateLimit(clientIp(req));
     if (limited) {
       return NextResponse.json({ error: limited }, { status: 429 });

@@ -16,7 +16,7 @@ export interface Access {
 const FREE: Access = {
   signedIn: false,
   plan: "free",
-  limits: { lesen: 1, hoeren: 1, schreiben: 1, fullExam: 0 },
+  limits: { lesen: 999, hoeren: 999, schreiben: 1, fullExam: 0 },
   used: {},
 };
 

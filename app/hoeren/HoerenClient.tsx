@@ -1,6 +1,8 @@
 "use client";
 
 import MobileMenu from "@/app/components/MobileMenu";
+import LimitNote from "@/app/components/LimitNote";
+import { consumeLimit } from "@/lib/limits";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -20,6 +22,7 @@ export default function HoerenClient() {
   const [missing, setMissing] = useState<Record<string, boolean>>({});
   const [voicePlays, setVoicePlays] = useState<Record<string, number>>({});
   const [germanVoice, setGermanVoice] = useState<"unknown" | "ok" | "none">("unknown");
+  const [limitNote, setLimitNote] = useState("");
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
 
   useEffect(() => {
@@ -52,12 +55,22 @@ export default function HoerenClient() {
   const total = items.length;
   const scorePct = Math.round((correctCount / total) * 100);
 
-  function play(textId: string) {
+  async function play(textId: string) {
     const audio = audioRefs.current[textId];
     if (!audio) return;
 
     const used = plays[textId] ?? 0;
     if (used >= MAX_PLAYS) return;
+
+    // The first play of a text is what counts against the daily allowance.
+    if (used === 0) {
+      const gate = await consumeLimit("hoeren");
+      if (!gate.allowed) {
+        setLimitNote(gate.message ?? "");
+        return;
+      }
+      setLimitNote("");
+    }
 
     setPlays((prev) => ({ ...prev, [textId]: (prev[textId] ?? 0) + 1 }));
     audio.currentTime = 0;
@@ -253,7 +266,7 @@ export default function HoerenClient() {
                     ) : (
                       <button
                         type="button"
-                        onClick={() => play(text.id)}
+                        onClick={() => void play(text.id)}
                         disabled={used >= MAX_PLAYS}
                         className="px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                       >
@@ -271,6 +284,7 @@ export default function HoerenClient() {
                   </p>
                 )}
 
+                {limitNote ? <LimitNote text={limitNote} /> : null}
                 <div className="space-y-4">
                   {text.items.map((item) => {
                     const selected = answers[item.id];

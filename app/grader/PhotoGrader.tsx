@@ -1,6 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { consumeDeviceLimit } from "@/lib/limits";
+import LimitNote from "@/app/components/LimitNote";
 import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 
 const SAMPLE_PROMPTS: Record<string, string> = {
@@ -15,6 +17,7 @@ export default function PhotoGrader() {
   const [file, setFile] = useState<File | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [limitNote, setLimitNote] = useState("");
   const [result, setResult] = useState<GradeResultData | null>(null);
   const inputRef = useRef<HTMLInputElement | null>(null);
 
@@ -47,6 +50,12 @@ export default function PhotoGrader() {
       setError("اختار صورة لكتابتك الأول.");
       return;
     }
+    const gate = await consumeDeviceLimit("schreiben");
+    if (!gate.allowed) {
+      setLimitNote(gate.message ?? "");
+      return;
+    }
+    setLimitNote("");
 
     setLoading(true);
     setError("");
@@ -130,6 +139,7 @@ export default function PhotoGrader() {
             )}
           </div>
 
+          {limitNote ? <LimitNote text={limitNote} /> : null}
           {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
 
           <button

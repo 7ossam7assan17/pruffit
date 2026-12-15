@@ -367,7 +367,11 @@ async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?:
     if (!response.ok) return { allowed: true };
     const data = (await response.json()) as { allowed?: boolean };
     if (data.allowed === false) {
-      return { allowed: false, message: "وصلت لحد التصحيح المجاني النهاردة. الاشتراك بيفتحه من غير حد." };
+      return {
+        allowed: false,
+        message:
+          "خلص حدك المجاني النهاردة: ٣ تصحيحات في اليوم. بيتجدد بعد نص الليل بتوقيت القاهرة، والاشتراك بيفتحه من غير حد.",
+      };
     }
     return { allowed: true };
   } catch {

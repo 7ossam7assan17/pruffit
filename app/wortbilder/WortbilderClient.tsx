@@ -7,10 +7,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { THEMEN, type Thema, type Wortbild } from "@/lib/wortbilder-data";
-import { hasGermanVoice, speakWithDeviceVoice } from "@/lib/speech";
+import { speakGerman, unlockAudio } from "@/lib/speech";
+import { consumeLimit } from "@/lib/limits";
+import LimitNote from "@/app/components/LimitNote";
 const STORED_THEME = "pruffit-wortbilder-theme";
 const PAGE_SIZE = 36;
-const SPEECH_RATE = 0.9;
 
 function SpeakerIcon() {
   return (
@@ -25,28 +26,16 @@ function SpeakerIcon() {
 export default function WortbilderClient({ words }: { words: Wortbild[] }) {
   const [thema, setThema] = useState<Thema | "alle">("alle");
   const [visible, setVisible] = useState(PAGE_SIZE);
-  const [voice, setVoice] = useState(false);
   const [speaking, setSpeaking] = useState<string | null>(null);
+  const [limitNote, setLimitNote] = useState("");
 
-  // The buttons only appear when the device actually has a German voice, so a
-  // phone without one never plays the word in a foreign accent.
-  useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const synth = window.speechSynthesis;
-    const load = () => setVoice(hasGermanVoice());
-    load();
-    synth.addEventListener("voiceschanged", load);
-    return () => {
-      synth.removeEventListener("voiceschanged", load);
-      synth.cancel();
-    };
-  }, []);
-
-  // One card speaks at a time: a new tap cancels whatever is still running.
-  function speak(key: string, text: string) {
-    if (!voice) return;
+  // The clip plays from the cached audio file, exactly like the dictionary, so
+  // the card still speaks with the iPhone ring switch on. The device voice is
+  // only the fallback inside speakGerman.
+  async function speak(key: string, text: string) {
+    unlockAudio();
     setSpeaking(key);
-    speakWithDeviceVoice(text, SPEECH_RATE, () => setSpeaking((current) => (current === key ? null : current)));
+    await speakGerman(text, () => setSpeaking((current) => (current === key ? null : current)));
   }
 
   function speakButton(key: string, text: string, label: string) {
@@ -54,7 +43,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
     return (
       <button
         type="button"
-        onClick={() => speak(key, text)}
+        onClick={() => void speak(key, text)}
         aria-label={label}
         title={label}
         aria-pressed={active}
@@ -75,13 +64,23 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
     } catch { /* Browsing without storage still works. */ }
   }, []);
 
-  function selectTheme(theme: Thema | "alle") {
+  async function selectTheme(theme: Thema | "alle") {
+    // Switching to a topic counts against the daily allowance; the plain "all
+    // words" list stays open.
+    if (theme !== "alle" && theme !== thema) {
+      const gate = await consumeLimit("wortbilder");
+      if (!gate.allowed) {
+        setLimitNote(gate.message ?? "");
+        return;
+      }
+    }
+    setLimitNote("");
     setThema(theme);
     setVisible(PAGE_SIZE);
     try { window.localStorage.setItem(STORED_THEME, theme); } catch { /* No storage. */ }
   }
 
-  function onTabKey(event: KeyboardEvent<HTMLButtonElement>, index: number) {
+  async function onTabKey(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     const count = THEMEN.length;
     const next = event.key === "ArrowLeft" ? (index + 1) % count
       : event.key === "ArrowRight" ? (index - 1 + count) % count
@@ -90,7 +89,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
       : -1;
     if (next < 0) return;
     event.preventDefault();
-    selectTheme(THEMEN[next].id);
+    await selectTheme(THEMEN[next].id);
     document.getElementById(`wortbilder-tab-${THEMEN[next].id}`)?.focus();
   }
 
@@ -126,7 +125,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
           <h2 id="wortbilder-themes" className="font-semibold">اختار موضوع</h2>
           <button
             type="button"
-            onClick={() => selectTheme("alle")}
+            onClick={() => void selectTheme("alle")}
             aria-pressed={thema === "alle"}
             className={`min-h-11 rounded-xl border px-3 text-xs font-semibold ${
               thema === "alle" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
@@ -145,8 +144,8 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
               tabIndex={item.id === thema || (thema === "alle" && index === 0) ? 0 : -1}
               aria-selected={thema === item.id}
               aria-controls="wortbilder-panel"
-              onClick={() => selectTheme(item.id)}
-              onKeyDown={(event) => onTabKey(event, index)}
+              onClick={() => void selectTheme(item.id)}
+              onKeyDown={(event) => void onTabKey(event, index)}
               className={`min-h-11 min-w-0 break-words rounded-xl border px-1.5 py-2 text-center text-xs font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
                 thema === item.id ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
               }`}
@@ -156,6 +155,8 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
             </button>
           ))}
         </div>
+
+        {limitNote ? <LimitNote text={limitNote} /> : null}
 
         <section
           id="wortbilder-panel"
@@ -171,13 +172,11 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                 <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={80} height={80} loading="lazy" unoptimized className="mx-auto h-20 w-20" />
               </div>
               <div className="mt-2 flex items-center gap-1.5">
-                {voice
-                  ? speakButton(
-                      `${wort.id}:wort`,
-                      `${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort}`,
-                      "اسمع الكلمة",
-                    )
-                  : null}
+                {speakButton(
+                  `${wort.id}:wort`,
+                  `${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort}`,
+                  "اسمع الكلمة",
+                )}
                 <p
                   dir="ltr"
                   lang="de"
@@ -200,7 +199,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                 <span dir="ltr">{wort.niveau}</span>
               </p>
               <div className="mt-2 flex items-start gap-1.5">
-                {voice ? speakButton(`${wort.id}:satz`, wort.beispiel, "اسمع الجملة") : null}
+                {speakButton(`${wort.id}:satz`, wort.beispiel, "اسمع الجملة")}
                 <p dir="ltr" lang="de" className="min-w-0 flex-1 text-right text-xs leading-6 text-slate-700">{wort.beispiel}</p>
               </div>
               <p className="text-[11px] leading-5 text-slate-500">{wort.beispielAr}</p>

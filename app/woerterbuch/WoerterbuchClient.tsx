@@ -6,6 +6,8 @@ import { useState } from "react";
 import Link from "next/link";
 import { addCorrections } from "@/lib/cards";
 import { lastSpeechDetail, speakGerman, unlockAudio } from "@/lib/speech";
+import { consumeLimit } from "@/lib/limits";
+import LimitNote from "@/app/components/LimitNote";
 
 interface Entry {
   word: string;
@@ -45,10 +47,17 @@ export default function WoerterbuchClient() {
   const [saved, setSaved] = useState<string | null>(null);
   const [voiceState, setVoiceState] = useState<"idle" | "loading" | "failed">("idle");
   const [voiceNote, setVoiceNote] = useState("");
+  const [limitNote, setLimitNote] = useState("");
 
   async function search(term: string) {
     const value = term.trim();
     if (!value) return;
+    const gate = await consumeLimit("woerterbuch");
+    if (!gate.allowed) {
+      setLimitNote(gate.message ?? "");
+      return;
+    }
+    setLimitNote("");
     setLoading(true);
     setError("");
     setSaved(null);
@@ -209,6 +218,7 @@ export default function WoerterbuchClient() {
                   {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
                 </button>
               </div>
+              {limitNote ? <LimitNote text={limitNote} /> : null}
               {voiceNote ? (
                 <p className="mt-2 text-[11px] leading-5 text-amber-800">{voiceNote}</p>
               ) : null}
