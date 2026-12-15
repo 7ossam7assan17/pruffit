@@ -57,7 +57,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
                       <span dir="ltr">{part.points}</span> / 100
                     </>
                   ) : (
-                    part.detail
+                    <span className="text-slate-400">—</span>
                   )}
                 </span>
               </div>
