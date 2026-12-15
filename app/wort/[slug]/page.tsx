@@ -129,12 +129,12 @@ export default async function WortPage({ params }: PageProps) {
       <nav className="mt-4 flex items-center justify-between gap-3 text-sm">
         {previous ? (
           <Link href={`/wort/${wordSlug(previous.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
-            ← <span dir="ltr" lang="de">{previous.wort}</span>
+            السابق: <span dir="ltr" lang="de">{previous.wort}</span>
           </Link>
         ) : <span />}
         {next ? (
           <Link href={`/wort/${wordSlug(next.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
-            <span dir="ltr" lang="de">{next.wort}</span> →
+            التالي: <span dir="ltr" lang="de">{next.wort}</span>
           </Link>
         ) : <span />}
       </nav>
