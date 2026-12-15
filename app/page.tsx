@@ -1,8 +1,8 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
 import SloganBand from "@/app/components/SloganBand";
-import Mark from "@/app/components/Mark";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { PLANS } from "@/lib/plans";
 import { LEIL_DE, LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
@@ -19,15 +19,22 @@ export default function HomePage() {
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
       <SiteHeader />
 
-      <section className="hero-wash max-w-5xl mx-auto px-4 pt-14 pb-20">
-        <h1 className="text-center text-2xl md:text-3xl font-extrabold text-slate-900">
+      <section className="hero-wash max-w-5xl mx-auto px-4 pt-10 pb-20">
+        <div className="flex justify-center">
+          <Image
+            src="/hero-student.png"
+            alt="طالبة على PrüfFit"
+            width={592}
+            height={592}
+            priority
+            className="h-36 w-36 md:h-52 md:w-52 object-contain"
+          />
+        </div>
+        <h1 className="mt-4 text-center text-2xl md:text-3xl font-extrabold text-slate-900">
           محدش بيسمعك؟ إحنا هنسمعك وهنعلمك.
         </h1>
-        <div className="mt-8 relative">
+        <div className="mt-8">
           <SloganBand />
-          <span className="pointer-events-none absolute inset-y-0 right-5 hidden md:flex items-center">
-            <Mark variant="white" className="w-12" />
-          </span>
         </div>
         <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link
