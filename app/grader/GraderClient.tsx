@@ -34,6 +34,7 @@ export default function GraderClient() {
   const [studentText, setStudentText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [limitHit, setLimitHit] = useState(false);
   const [result, setResult] = useState<GradeResultData | null>(null);
   const [taskId, setTaskId] = useState("");
   const [showModel, setShowModel] = useState(false);
@@ -57,6 +58,7 @@ export default function GraderClient() {
     }
     setLoading(true);
     setError("");
+    setLimitHit(false);
     setResult(null);
 
     try {
@@ -71,7 +73,10 @@ export default function GraderClient() {
         }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
+      if (!res.ok) {
+        if (data?.limit) setLimitHit(true);
+        throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
+      }
       setResult(data);
       saveResult({
         kind: "schreiben",
@@ -221,7 +226,19 @@ export default function GraderClient() {
             بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
           </p>
 
-          {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
+          {error && (
+            <div className="rounded-lg bg-red-50 p-3">
+              <p className="text-sm text-red-600">{error}</p>
+              {limitHit && (
+                <Link
+                  href="/preise"
+                  className="mt-2 inline-block rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+                >
+                  شوف الباقات
+                </Link>
+              )}
+            </div>
+          )}
 
           <button
             type="submit"

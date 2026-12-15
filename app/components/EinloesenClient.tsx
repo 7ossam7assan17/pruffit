@@ -99,7 +99,14 @@ export default function EinloesenClient() {
         <p>
           رقم المحفظة: <span dir="ltr" className="font-mono font-bold">01027806877</span>
         </p>
-        <p className="mt-2">بعد التحويل ابعت صورة التحويل على واتساب وهنبعتلك كود التفعيل.</p>
+        <p className="mt-2">حوّل، وابعت صورة التحويل على واتساب مع إيميل حسابك، وهنبعتلك الكود — بنرد عادةً في نفس اليوم.</p>
+        <p className="mt-2">
+          التفاصيل كاملة في{" "}
+          <Link href="/preise" className="font-semibold underline">
+            صفحة الباقات
+          </Link>
+          .
+        </p>
         <a
           href="https://wa.me/201027806877?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20Pr%C3%BCfFit%20%E2%80%94%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%D8%9F"
           target="_blank"
