@@ -766,12 +766,21 @@ export default function FullExamClient() {
               </button>
             </div>
           )}
-          <button
-            onClick={() => void start()}
-            className="mt-5 w-full rounded-xl bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700"
-          >
-            ابدأ الامتحان
-          </button>
+          {access && access.plan === "free" ? (
+            <Link
+              href="/preise"
+              className="mt-5 block w-full rounded-xl bg-blue-600 py-3 text-center font-semibold text-white hover:bg-blue-700"
+            >
+              الامتحان الكامل مع الاشتراك — شوف الباقات
+            </Link>
+          ) : (
+            <button
+              onClick={() => void start()}
+              className="mt-5 w-full rounded-xl bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700"
+            >
+              ابدأ الامتحان
+            </button>
+          )}
         </section>
       )}
 

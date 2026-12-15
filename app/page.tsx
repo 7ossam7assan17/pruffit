@@ -171,7 +171,7 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">المجاني</h3>
-              <p className="text-3xl font-extrabold my-4">0 جنيه</p>
+              <p className="text-3xl font-extrabold my-4">٠ جنيه</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
                 <li>• جزء قراءة ونص استماع في اليوم</li>
                 <li>• تصحيح كتابة واحد في اليوم</li>
