@@ -149,47 +149,56 @@ export default function HomePage() {
             الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». {MANUAL_PAYMENT.explanation}
           </p>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            <div className="hd-card flex flex-col p-6">
+          <div className="mt-8 grid items-start gap-5 sm:grid-cols-[0.78fr_1.22fr]">
+            <div className="hd-plan-quiet p-5">
               <div className="flex items-center gap-2">
-                <Icon name="wallet" className="h-5 w-5 text-[var(--muted)]" />
-                <h3 className="text-base font-bold">مجاني</h3>
+                <Icon name="wallet" className="h-4 w-4 text-[var(--muted)]" />
+                <h3 className="text-sm font-normal text-[var(--muted)]">مجاني</h3>
               </div>
-              <p className="mt-3 text-2xl font-bold">من غير اشتراك</p>
-              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal text-[var(--muted)]">
+              <p className="mt-2 text-lg font-bold text-[var(--muted)]">من غير اشتراك</p>
+              <ul className="mt-3 space-y-1.5 text-[0.8125rem] font-normal leading-relaxed text-[var(--muted)]">
                 <li>٣ تصحيحات كتابة كل يوم</li>
                 <li>القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>
                 <li>القراءة والجرامر وبناء الجملة من غير حد</li>
               </ul>
               <Link
                 href="/lesen"
-                className="mt-6 rounded-[0.625rem] border border-[var(--line)] py-2.5 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
+                className="mt-5 block rounded-[0.625rem] border border-[var(--line)] py-2 text-center text-[0.8125rem] font-normal text-[var(--muted)] transition hover:border-[var(--ink)] hover:text-[var(--ink)]"
               >
                 ابدأ مجانًا
               </Link>
             </div>
 
             {[SUBSCRIPTION_PLAN].map((plan) => (
-              <div key={plan.id} className="hd-card flex flex-col p-6 ring-1 ring-[var(--accent)]/25">
-                <div className="flex items-center gap-2">
-                  <Icon name="seal" className="h-5 w-5 text-[var(--gold)]" />
-                  <h3 className="text-base font-bold">{plan.nameAr}</h3>
+              <div key={plan.id} className="hd-plan-strong p-6 sm:p-7">
+                <div className="flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-2">
+                    <Icon name="seal" className="h-5 w-5 text-[var(--gold)]" />
+                    <h3 className="text-base font-bold text-white">{plan.nameAr}</h3>
+                  </div>
+                  <span className="rounded-md border border-[var(--gold)]/40 px-2.5 py-1 text-[11px] font-normal text-[var(--gold-soft)]">
+                    الباقة الكاملة
+                  </span>
                 </div>
-                <p className="mt-3 text-2xl font-bold">
+
+                <p className="mt-4 text-[2rem] font-bold leading-none text-white">
                   <span dir="ltr">{plan.priceEGP}</span> جنيه
-                  <span className="text-sm font-normal text-[var(--muted)]"> / {plan.nameAr}</span>
+                  <span className="text-sm font-normal text-white/45"> / {plan.nameAr}</span>
                 </p>
+
                 <div className="mt-3">
                   <FoundingOffer plan={plan} />
                 </div>
-                <ul className="mt-4 flex-1 space-y-2 text-sm font-normal text-[var(--muted)]">
+
+                <ul className="mt-4 space-y-2 text-sm font-normal text-white/70">
                   {SUBSCRIPTION_FEATURES.map((feature) => (
                     <li key={feature} className="flex items-start gap-2">
-                      <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--accent)]" strokeWidth={2} />
+                      <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
                       {feature}
                     </li>
                   ))}
                 </ul>
+
                 <Link href="/einloesen" className="hd-btn mt-6 w-full">
                   فعّل اشتراكك
                 </Link>

@@ -15,7 +15,9 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         <div className="min-w-0">
           <p className="text-[11px] font-normal tracking-[0.28em] text-[var(--gold-soft)]">PRÜFFIT</p>
           <h3 className="mt-2 text-2xl font-bold text-white">شهادة PrüfFit</h3>
-          <p className="mt-1 text-sm font-normal text-white/60">جاهزية امتحان جوته B1</p>
+          <p className="mt-1 text-sm font-normal text-white/60">
+            جاهزية امتحان جوته <span dir="ltr">B1</span>
+          </p>
         </div>
 
         <span className="relative flex h-16 w-16 shrink-0 items-center justify-center">

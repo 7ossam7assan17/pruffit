@@ -1,23 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Cairo, Geist, Geist_Mono } from "next/font/google";
+import { Cairo, Geist } from "next/font/google";
 import "./globals.css";
 import SiteFooter from "./components/SiteFooter";
 import PageviewBeacon from "./components/PageviewBeacon";
 
+// Latin text only. Not preloaded: the Arabic hero text is what paints first,
+// so the Cairo file gets the bandwidth and this one arrives right after.
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  preload: false,
+  display: "swap",
 });
 
 // Arabic body font. Geist has no Arabic glyphs, so Arabic text falls back to Cairo.
 const cairo = Cairo({
   variable: "--font-cairo",
   subsets: ["arabic"],
+  display: "swap",
 });
 
 const siteDescription =
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="ar"
       dir="rtl"
-      className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${cairo.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}
