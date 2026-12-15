@@ -56,6 +56,7 @@ export default function EinstufungClient() {
   const [verdict, setVerdict] = useState<PlacementVerdict | null>(null);
   const [stored, setStored] = useState<StoredPlacement | null>(null);
   const finished = useRef(false);
+  const attemptSeed = useRef("0");
 
   useEffect(() => {
     setStored(readStored());
@@ -106,7 +107,8 @@ export default function EinstufungClient() {
   function start() {
     finished.current = false;
     // The test opens at A1 and climbs: a beginner must meet A1 questions, not A2.
-    const first = nextQuestion([], "A1");
+    attemptSeed.current = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const first = nextQuestion([], "A1", attemptSeed.current);
     setAsked(first ? [first.id] : []);
     setAnswers([]);
     setLevel(first?.level ?? "A1");
@@ -124,7 +126,7 @@ export default function EinstufungClient() {
     const nextLevelWanted = nextLevel(current.level, isCorrect);
     setLevel(nextLevelWanted);
 
-    const following = nextQuestion([...asked, current.id], nextLevelWanted);
+    const following = nextQuestion([...asked, current.id], nextLevelWanted, attemptSeed.current);
     if (!following || nextAnswers.length >= MAX_QUESTIONS) {
       finish(nextAnswers);
       return;
@@ -344,6 +346,7 @@ export default function EinstufungClient() {
                       <p dir="ltr" className="text-sm text-slate-800 mb-1">{question.prompt}</p>
                       <p dir="ltr" className="text-xs font-bold text-emerald-700">{options.options[options.correctIndex]}</p>
                       <p className="text-[10px] text-slate-400 mt-1">{question.topic}</p>
+                      <p className="text-[11px] text-slate-600 mt-1 leading-5">{question.explanationAr}</p>
                     </li>
                   );
                 })}

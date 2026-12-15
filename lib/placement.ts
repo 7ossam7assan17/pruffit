@@ -1,4 +1,8 @@
 import { spreadOptions } from "./option-order";
+import { BANK_A1 } from "./placement/a1";
+import { BANK_A2 } from "./placement/a2";
+import { BANK_B1 } from "./placement/b1";
+import { BANK_B2 } from "./placement/b2";
 
 // A ten-minute placement test: a small bank per level, an adaptive walk up and
 // down it, and a verdict read off the answers actually given. No model call and
@@ -9,6 +13,8 @@ export const LEVELS: PlacementLevel[] = ["A1", "A2", "B1", "B2"];
 export const MAX_QUESTIONS = 15;
 export const TIME_LIMIT_SECONDS = 10 * 60;
 
+export type PlacementSkill = "grammatik" | "wortschatz" | "lesen";
+
 export interface PlacementQuestion {
   id: string;
   level: PlacementLevel;
@@ -16,41 +22,14 @@ export interface PlacementQuestion {
   options: string[];
   correctIndex: number;
   topic: string;
+  skill: PlacementSkill;
+  /** Why the other options are wrong, in one short Arabic sentence. */
+  explanationAr: string;
 }
 
-const RAW_QUESTIONS: PlacementQuestion[] = [
-  // A1
-  { id: "a1-1", level: "A1", prompt: "Ich ___ aus Ägypten.", options: ["komme", "kommt", "kommen", "kommst"], correctIndex: 0, topic: "تصريف الفعل" },
-  { id: "a1-2", level: "A1", prompt: "Das ist ___ Buch.", options: ["ein", "eine", "einen", "einem"], correctIndex: 0, topic: "أدوات النكرة" },
-  { id: "a1-3", level: "A1", prompt: "___ heißt du?", options: ["Wie", "Wo", "Was", "Wer"], correctIndex: 0, topic: "أدوات السؤال" },
-  { id: "a1-4", level: "A1", prompt: "Ich habe zwei ___.", options: ["Kinder", "Kind", "Kindes", "Kindern"], correctIndex: 0, topic: "الجمع" },
-  { id: "a1-5", level: "A1", prompt: "Wir ___ am Montag in Berlin.", options: ["sind", "ist", "bin", "seid"], correctIndex: 0, topic: "فعل sein" },
-  { id: "a1-6", level: "A1", prompt: "Das Gegenteil von „groß“ ist ___.", options: ["klein", "lang", "alt", "neu"], correctIndex: 0, topic: "المفردات" },
-
-  // A2
-  { id: "a2-1", level: "A2", prompt: "Gestern ___ ich einen Film gesehen.", options: ["habe", "bin", "war", "hatte"], correctIndex: 0, topic: "الماضي التام" },
-  { id: "a2-2", level: "A2", prompt: "Ich fahre ___ dem Bus zur Arbeit.", options: ["mit", "in", "auf", "bei"], correctIndex: 0, topic: "حروف الجر" },
-  { id: "a2-3", level: "A2", prompt: "Kannst du ___ das Buch geben?", options: ["mir", "mich", "ich", "mein"], correctIndex: 0, topic: "الضمائر" },
-  { id: "a2-4", level: "A2", prompt: "Sie ist ___ als ich.", options: ["älter", "alt", "am ältesten", "alte"], correctIndex: 0, topic: "المقارنة" },
-  { id: "a2-5", level: "A2", prompt: "Wenn ich Zeit ___, komme ich mit.", options: ["habe", "hat", "haben", "hätte"], correctIndex: 0, topic: "الجمل الشرطية" },
-  { id: "a2-6", level: "A2", prompt: "Er wohnt ___ Berlin.", options: ["in", "nach", "zu", "bei"], correctIndex: 0, topic: "حروف الجر" },
-
-  // B1
-  { id: "b1-1", level: "B1", prompt: "Ich interessiere mich ___ Politik.", options: ["für", "an", "auf", "über"], correctIndex: 0, topic: "حروف الجر مع الأفعال" },
-  { id: "b1-2", level: "B1", prompt: "Obwohl es regnete, ___ wir spazieren.", options: ["gingen", "gehen", "gegangen", "ging"], correctIndex: 0, topic: "الروابط" },
-  { id: "b1-3", level: "B1", prompt: "Das ist der Mann, ___ ich gestern getroffen habe.", options: ["den", "der", "dem", "dessen"], correctIndex: 0, topic: "الجملة الوصلية" },
-  { id: "b1-4", level: "B1", prompt: "Ich lasse mein Auto ___.", options: ["reparieren", "repariert", "repariere", "zu reparieren"], correctIndex: 0, topic: "lassen" },
-  { id: "b1-5", level: "B1", prompt: "Sie hat sich ___ die Prüfung vorbereitet.", options: ["auf", "für", "an", "über"], correctIndex: 0, topic: "حروف الجر مع الأفعال" },
-  { id: "b1-6", level: "B1", prompt: "Er tut so, ___ er alles wüsste.", options: ["als", "wie", "wenn", "dass"], correctIndex: 0, topic: "als / wie" },
-
-  // B2
-  { id: "b2-1", level: "B2", prompt: "Es wäre besser, ___ wir früher anfangen.", options: ["wenn", "dass", "als", "ob"], correctIndex: 0, topic: "Konjunktiv II" },
-  { id: "b2-2", level: "B2", prompt: "Die Maßnahme, ___ die Regierung beschlossen hat, ist umstritten.", options: ["die", "der", "den", "das"], correctIndex: 0, topic: "الجملة الوصلية" },
-  { id: "b2-3", level: "B2", prompt: "Er hätte das ___ können.", options: ["machen", "gemacht", "macht", "mache"], correctIndex: 0, topic: "الأفعال الشرطية" },
-  { id: "b2-4", level: "B2", prompt: "Je mehr ich lerne, ___ besser verstehe ich.", options: ["desto", "umso mehr", "wie", "so"], correctIndex: 0, topic: "je … desto" },
-  { id: "b2-5", level: "B2", prompt: "Trotz ___ Regens gingen wir spazieren.", options: ["des", "dem", "der", "den"], correctIndex: 0, topic: "حروف الجر + Genitiv" },
-  { id: "b2-6", level: "B2", prompt: "Er ist nicht so erfahren, ___ er behauptet.", options: ["wie", "als", "dass", "ob"], correctIndex: 0, topic: "als / wie" },
-];
+// Forty questions per level, spread over grammar, vocabulary and short reading,
+// so a repeat attempt never meets the same fifteen.
+const RAW_QUESTIONS: PlacementQuestion[] = [...BANK_A1, ...BANK_A2, ...BANK_B1, ...BANK_B2];
 
 // The answer positions are spread so "always the first option" is not a strategy.
 export const QUESTIONS: PlacementQuestion[] = spreadOptions(RAW_QUESTIONS);
@@ -68,14 +47,45 @@ export function questionById(id: string): PlacementQuestion | undefined {
 
 // Picks the next question at the requested level, then widens the search to the
 // nearest levels so a short bank never ends the test early.
-export function nextQuestion(askedIds: string[], level: PlacementLevel): PlacementQuestion | null {
+// A small deterministic PRNG, seeded by the attempt, so two runs of the same
+// test pick different questions while a re-render never changes the pick.
+function attemptRandom(seed: string, salt: string): number {
+  let value = 2166136261;
+  const text = seed + "|" + salt;
+  for (let i = 0; i < text.length; i += 1) {
+    value ^= text.charCodeAt(i);
+    value = Math.imul(value, 16777619) >>> 0;
+  }
+  return value / 4294967296;
+}
+
+function pickUnasked(pool: PlacementQuestion[], asked: Set<string>, seed: string, salt: string): PlacementQuestion | null {
+  const open = pool.filter((question) => !asked.has(question.id));
+  if (!open.length) return null;
+  const index = Math.floor(attemptRandom(seed, salt) * open.length) % open.length;
+  return open[index];
+}
+
+// The level walk stays fixed (right climbs, wrong drops); only the question
+// inside that level is drawn at random, and nothing repeats inside one attempt.
+export function nextQuestion(
+  askedIds: string[],
+  level: PlacementLevel,
+  seed = "default",
+): PlacementQuestion | null {
   const asked = new Set(askedIds);
   const start = LEVELS.indexOf(level);
   for (const distance of [0, 1, 2, 3]) {
     for (const direction of distance === 0 ? [0] : [-1, 1]) {
       const index = start + direction * distance;
       if (index < 0 || index >= LEVELS.length) continue;
-      const candidate = QUESTIONS.find((question) => question.level === LEVELS[index] && !asked.has(question.id));
+      const band = LEVELS[index];
+      const candidate = pickUnasked(
+        QUESTIONS.filter((question) => question.level === band),
+        asked,
+        seed,
+        band + ":" + askedIds.length,
+      );
       if (candidate) return candidate;
     }
   }
