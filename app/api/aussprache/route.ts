@@ -147,6 +147,7 @@ Do all of the following:
     let sawText = false;
 
     for (const model of MODELS) {
+      for (let attempt = 0; attempt < 2; attempt += 1) {
       const response = await fetch(
         `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
         {
@@ -159,8 +160,8 @@ Do all of the following:
             generationConfig: {
               responseMimeType: "application/json",
               responseSchema: SCHEMA,
-              temperature: 0.2,
-              maxOutputTokens: 900,
+              temperature: attempt === 0 ? 0.2 : 0.7,
+              maxOutputTokens: 1600,
             },
           }),
         },
@@ -169,10 +170,10 @@ Do all of the following:
       const data = await response.json();
       if (!response.ok) {
         lastError = `خطأ من جوجل (${response.status}): ${data?.error?.message || "غير معروف"}`;
-        continue;
+        break;
       }
       const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!rawText) continue;
+      if (!rawText) break;
       sawText = true;
       const parsed = parseModelJson(rawText);
       if (!parsed) {
@@ -199,6 +200,7 @@ Do all of the following:
         words,
         verdict_ar: asString(root.verdict_ar),
       });
+      }
     }
 
     // No text at all usually means the clip held no speech (a muted mic, a
