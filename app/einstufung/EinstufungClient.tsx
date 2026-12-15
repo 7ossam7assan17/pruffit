@@ -24,6 +24,17 @@ import { recordWrong } from "@/lib/fehlerheft";
 import ShareResult from "./ShareResult";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
+export interface PublicPlacementQuestion {
+  id: string;
+  level: PlacementLevel;
+  prompt: string;
+  options: string[];
+  topic: string;
+  skill: "grammatik" | "wortschatz" | "lesen";
+}
+
+type KeyEntry = { correctIndex: number; why: string };
+
 const STORAGE_KEY = "pruffit.placement.v1";
 
 interface StoredPlacement {
@@ -48,7 +59,7 @@ function readStored(): StoredPlacement | null {
 
 type Stage = "intro" | "question" | "done";
 
-export default function EinstufungClient() {
+export default function EinstufungClient({ bank }: { bank: PublicPlacementQuestion[] }) {
   const [stage, setStage] = useState<Stage>("intro");
   const [asked, setAsked] = useState<string[]>([]);
   const [answers, setAnswers] = useState<AnsweredQuestion[]>([]);
@@ -64,16 +75,34 @@ export default function EinstufungClient() {
   }, []);
 
   const currentId = asked[asked.length - 1];
-  const current = useMemo(() => (currentId ? questionById(currentId) ?? null : null), [currentId]);
-  const view = useMemo(() => (current ? presented(current) : null), [current]);
+  const current = useMemo(
+    () => (currentId ? bank.find((question) => question.id === currentId) ?? null : null),
+    [currentId, bank],
+  );
+  const view = useMemo(() => (current ? presented(current.options, current.id) : null), [current]);
+
+  const [review, setReview] = useState<Record<string, KeyEntry>>({});
+  const [sending, setSending] = useState(false);
 
   const finish = useCallback(
     (finalAnswers: AnsweredQuestion[]) => {
       if (finished.current) return;
       finished.current = true;
-      const result = judge(finalAnswers);
+      const result = judge(finalAnswers, bank);
       setVerdict(result);
       setStage("done");
+      if (finalAnswers.length > 0) {
+        void fetch("/api/einstufung", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ op: "review", answers: finalAnswers.map((answer) => ({ id: answer.id })) }),
+        })
+          .then((response) => (response.ok ? response.json() : null))
+          .then((data) => {
+            if (data?.key) setReview(data.key as Record<string, KeyEntry>);
+          })
+          .catch(() => undefined);
+      }
       if (typeof window !== "undefined") {
         try {
           window.localStorage.setItem(
@@ -90,7 +119,7 @@ export default function EinstufungClient() {
         }
       }
     },
-    [],
+    [bank],
   );
 
   // One clock for the whole attempt: ten minutes, then the test closes itself
@@ -109,7 +138,7 @@ export default function EinstufungClient() {
     finished.current = false;
     // The test opens at A1 and climbs: a beginner must meet A1 questions, not A2.
     attemptSeed.current = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
-    const first = nextQuestion([], "A1", attemptSeed.current);
+    const first = nextQuestion(bank, [], "A1", attemptSeed.current);
     setAsked(first ? [first.id] : []);
     setAnswers([]);
     setLevel(first?.level ?? "A1");
@@ -118,28 +147,54 @@ export default function EinstufungClient() {
     setStage("question");
   }
 
-  function answer(choiceIndex: number) {
-    if (!current || !view) return;
-    const isCorrect = choiceIndex === view.correctIndex;
-    if (!isCorrect) {
+  async function answer(choiceIndex: number) {
+    if (!current || !view || sending) return;
+    setSending(true);
+    let correct = false;
+    let correctIndex = -1;
+    let why = "";
+    try {
+      const response = await fetch("/api/einstufung", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ op: "score", id: current.id, choice: choiceIndex }),
+      });
+      const data = await response.json().catch(() => null);
+      if (!response.ok || typeof data?.correct !== "boolean") {
+        setSending(false);
+        setStage("done");
+        finish(answers);
+        return;
+      }
+      correct = data.correct;
+      correctIndex = typeof data.correctIndex === "number" ? data.correctIndex : -1;
+      why = typeof data.why === "string" ? data.why : "";
+    } catch {
+      setSending(false);
+      finish(answers);
+      return;
+    }
+    setSending(false);
+
+    if (!correct) {
       recordWrong({
         skill: current.skill,
         level: current.level,
         question: current.prompt,
         options: view.options,
         chosen: choiceIndex,
-        correct: view.correctIndex,
-        why: current.explanationAr,
+        correct: correctIndex,
+        why,
         source: "اختبار تحديد المستوى",
       });
     }
-    const nextAnswers = [...answers, { id: current.id, level: current.level, correct: isCorrect }];
+    const nextAnswers = [...answers, { id: current.id, level: current.level, correct }];
     setAnswers(nextAnswers);
 
-    const nextLevelWanted = nextLevel(current.level, isCorrect);
+    const nextLevelWanted = nextLevel(current.level, correct);
     setLevel(nextLevelWanted);
 
-    const following = nextQuestion([...asked, current.id], nextLevelWanted, attemptSeed.current);
+    const following = nextQuestion(bank, [...asked, current.id], nextLevelWanted, attemptSeed.current);
     if (!following || nextAnswers.length >= MAX_QUESTIONS) {
       finish(nextAnswers);
       return;
@@ -345,9 +400,10 @@ export default function EinstufungClient() {
               <h2 className="font-bold mb-3">الأسئلة اللي جاتلك</h2>
               <ul className="space-y-2">
                 {answers.map((answer, index) => {
-                  const question = questionById(answer.id);
+                  const question = bank.find((item) => item.id === answer.id);
                   if (!question) return null;
-                  const options = presented(question);
+                  const options = presented(question.options, question.id);
+                  const found = review[answer.id];
                   return (
                     <li key={answer.id} className="bg-slate-50 rounded-xl p-3">
                       <div className="flex items-center justify-between mb-1">
@@ -357,9 +413,11 @@ export default function EinstufungClient() {
                         </span>
                       </div>
                       <p dir="ltr" className="text-sm text-slate-800 mb-1">{question.prompt}</p>
-                      <p dir="ltr" className="text-xs font-bold text-emerald-700">{options.options[options.correctIndex]}</p>
+                      <p dir="ltr" className="text-xs font-bold text-emerald-700">
+                        {found ? options.options[found.correctIndex] : "—"}
+                      </p>
                       <p className="text-[10px] text-slate-400 mt-1">{question.topic}</p>
-                      <p className="text-[11px] text-slate-600 mt-1 leading-5">{question.explanationAr}</p>
+                      <p className="text-[11px] text-slate-600 mt-1 leading-5">{found?.why ?? ""}</p>
                     </li>
                   );
                 })}

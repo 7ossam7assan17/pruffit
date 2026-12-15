@@ -1,8 +1,3 @@
-import { spreadOptions } from "./option-order";
-import { BANK_A1 } from "./placement/a1";
-import { BANK_A2 } from "./placement/a2";
-import { BANK_B1 } from "./placement/b1";
-import { BANK_B2 } from "./placement/b2";
 
 // A ten-minute placement test: a small bank per level, an adaptive walk up and
 // down it, and a verdict read off the answers actually given. No model call and
@@ -27,13 +22,12 @@ export interface PlacementQuestion {
   explanationAr: string;
 }
 
-// Forty questions per level, spread over grammar, vocabulary and short reading,
-// so a repeat attempt never meets the same fifteen.
-const RAW_QUESTIONS: PlacementQuestion[] = [...BANK_A1, ...BANK_A2, ...BANK_B1, ...BANK_B2];
+// The bank itself lives in lib/placement-bank.ts, which only the server imports:
+// everything here is pure logic that works on whatever bank it is handed.
 
-// The answer positions are spread so "always the first option" is not a strategy.
-export const QUESTIONS: PlacementQuestion[] = spreadOptions(RAW_QUESTIONS);
 
+// What the browser is allowed to hold: the question without its answer.
+export type BankQuestion = Pick<PlacementQuestion, "id" | "level" | "prompt" | "options" | "topic" | "skill">;
 
 export interface AnsweredQuestion {
   id: string;
@@ -41,8 +35,8 @@ export interface AnsweredQuestion {
   correct: boolean;
 }
 
-export function questionById(id: string): PlacementQuestion | undefined {
-  return QUESTIONS.find((question) => question.id === id);
+export function questionById(bank: BankQuestion[], id: string): BankQuestion | undefined {
+  return bank.find((question) => question.id === id);
 }
 
 // Picks the next question at the requested level, then widens the search to the
@@ -59,7 +53,7 @@ function attemptRandom(seed: string, salt: string): number {
   return value / 4294967296;
 }
 
-function pickUnasked(pool: PlacementQuestion[], asked: Set<string>, seed: string, salt: string): PlacementQuestion | null {
+function pickUnasked(pool: BankQuestion[], asked: Set<string>, seed: string, salt: string): BankQuestion | null {
   const open = pool.filter((question) => !asked.has(question.id));
   if (!open.length) return null;
   const index = Math.floor(attemptRandom(seed, salt) * open.length) % open.length;
@@ -69,10 +63,11 @@ function pickUnasked(pool: PlacementQuestion[], asked: Set<string>, seed: string
 // The level walk stays fixed (right climbs, wrong drops); only the question
 // inside that level is drawn at random, and nothing repeats inside one attempt.
 export function nextQuestion(
+  bank: BankQuestion[],
   askedIds: string[],
   level: PlacementLevel,
   seed = "default",
-): PlacementQuestion | null {
+): BankQuestion | null {
   const asked = new Set(askedIds);
   const start = LEVELS.indexOf(level);
   for (const distance of [0, 1, 2, 3]) {
@@ -81,7 +76,7 @@ export function nextQuestion(
       if (index < 0 || index >= LEVELS.length) continue;
       const band = LEVELS[index];
       const candidate = pickUnasked(
-        QUESTIONS.filter((question) => question.level === band),
+        bank.filter((question) => question.level === band),
         asked,
         seed,
         band + ":" + askedIds.length,
@@ -115,7 +110,7 @@ export interface PlacementVerdict {
 
 // The verdict is the highest level where at least two questions were asked and
 // at least 60% were right. With nothing at that bar, A1 is the honest answer.
-export function judge(answers: AnsweredQuestion[]): PlacementVerdict {
+export function judge(answers: AnsweredQuestion[], bank: BankQuestion[]): PlacementVerdict {
   const perLevel = {
     A1: { asked: 0, correct: 0 },
     A2: { asked: 0, correct: 0 },
@@ -156,7 +151,7 @@ export function judge(answers: AnsweredQuestion[]): PlacementVerdict {
   const weakTopics: { topic: string; level: PlacementLevel }[] = [];
   for (const answer of answers) {
     if (answer.correct) continue;
-    const question = questionById(answer.id);
+    const question = questionById(bank, answer.id);
     if (!question) continue;
     if (weakTopics.some((item) => item.topic === question.topic)) continue;
     weakTopics.push({ topic: question.topic, level: question.level });
@@ -179,7 +174,26 @@ function seedFrom(text: string): number {
 
 // The bank keeps the right answer first for readability in the source; the test
 // shuffles the options per question, always the same way for the same question.
-export function presented(question: PlacementQuestion): { options: string[]; correctIndex: number } {
+// The same shuffle runs here and on the server, so the answer the learner
+// picked can be mapped back without shipping the key.
+export function presented(optionsIn: string[], seedId: string): { options: string[] } {
+  const order = optionsIn.map((text, index) => ({ text, index }));
+  let state = seedFrom(seedId);
+  const rand = () => {
+    state = (state * 1103515245 + 12345) & 0x7fffffff;
+    return state / 0x7fffffff;
+  };
+  for (let i = order.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rand() * (i + 1));
+    const swap = order[i];
+    order[i] = order[j];
+    order[j] = swap;
+  }
+  return { options: order.map((item) => item.text) };
+}
+
+// Server-side only: the shuffled options plus where the right answer landed.
+export function presentedKey(question: PlacementQuestion): { options: string[]; correctIndex: number } {
   const order = question.options.map((text, index) => ({ text, index }));
   let state = seedFrom(question.id);
   const rand = () => {
