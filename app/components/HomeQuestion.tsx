@@ -1,62 +1,139 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
-// A real reading item on the front page: answer it, then see the verdict and the
-// reason. The key comes from the server after the answer, like everywhere else.
+// The front page is the exercise: a real reading item first, then two more, then
+// a short verdict with the part that went wrong. Keys come from the server after
+// each answer, like every other exercise on the site, and nothing needs an
+// account.
 
-export default function HomeQuestion({
-  id,
-  level,
-  text,
-  options,
-}: {
+export interface HomeItem {
   id: string;
   level: string;
+  part: number;
   text: string;
   options: string[];
-}) {
+}
+
+interface Answer {
+  choice: number;
+  correct: boolean;
+  correctIndex: number;
+  why: string;
+}
+
+export default function HomeQuestion({ items }: { items: HomeItem[] }) {
+  const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const [result, setResult] = useState<{ correct: boolean; correctIndex: number; why: string } | null>(null);
+  const [answers, setAnswers] = useState<Record<string, Answer>>({});
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [finished, setFinished] = useState(false);
+
+  const item = items[index];
+  const answered = item ? answers[item.id] : undefined;
+  const correctCount = Object.values(answers).filter((entry) => entry.correct).length;
 
   async function check() {
-    if (picked === null || loading) return;
+    if (!item || picked === null || loading) return;
     setLoading(true);
     setError(null);
     try {
       const response = await fetch("/api/pruefen", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ kind: "lesen", answers: [{ id, choice: picked }] }),
+        body: JSON.stringify({ kind: "lesen", answers: [{ id: item.id, choice: picked }] }),
       });
       const data = await response.json().catch(() => null);
-      const entry = data?.key?.[id];
+      const entry = data?.key?.[item.id];
       if (!response.ok || !entry) {
         setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
         setLoading(false);
         return;
       }
-      setResult({ correct: picked === entry.correctIndex, correctIndex: entry.correctIndex, why: entry.why });
+      setAnswers((current) => ({
+        ...current,
+        [item.id]: {
+          choice: picked,
+          correct: picked === entry.correctIndex,
+          correctIndex: entry.correctIndex,
+          why: entry.why,
+        },
+      }));
     } catch {
       setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
     }
     setLoading(false);
   }
 
+  function next() {
+    setPicked(null);
+    setError(null);
+    if (index + 1 >= items.length) {
+      setFinished(true);
+      return;
+    }
+    setIndex(index + 1);
+  }
+
+  if (finished) {
+    const wrong = items.filter((entry) => answers[entry.id] && !answers[entry.id].correct);
+    const weakest = wrong[0];
+    return (
+      <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-5">
+        <p className="text-sm font-normal text-slate-500">نتيجة سريعة</p>
+        <p className="mt-1 text-2xl font-bold text-slate-900">
+          <span dir="ltr">{correctCount}</span> من <span dir="ltr">{items.length}</span>
+        </p>
+        <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
+          {correctCount === items.length
+            ? "كله صح. جرّب ورقة كاملة بالوقت وشوف الفرق."
+            : weakest
+              ? `أضعف نقطة: الجزء ${weakest.part} — ${weakest.text.slice(0, 60)}…`
+              : ""}
+        </p>
+        <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
+          ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي ١٥ سؤال بيدور على مستواك من A1 لـB2.
+        </p>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <Link href="/signup" className="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-800">
+            اعمل حسابك وكمّل
+          </Link>
+          <Link href="/einstufung" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
+            اختبار المستوى الكامل
+          </Link>
+          <button
+            type="button"
+            onClick={() => {
+              setAnswers({});
+              setIndex(0);
+              setPicked(null);
+              setFinished(false);
+            }}
+            className="text-sm font-normal text-slate-600 underline hover:text-blue-700"
+          >
+            جرّب تاني
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-5">
       <div className="flex items-center justify-between gap-2">
-        <span className="text-xs font-normal text-slate-500">سؤال حقيقي من القراءة</span>
-        <span dir="ltr" className="text-xs font-normal text-slate-500">{level}</span>
+        <span className="text-xs font-normal text-slate-500">
+          سؤال حقيقي من القراءة — <span dir="ltr">{index + 1}</span> من <span dir="ltr">{items.length}</span>
+        </span>
+        <span dir="ltr" className="text-xs font-normal text-slate-500">{item.level}</span>
       </div>
-      <p dir="ltr" className="mt-3 text-sm font-bold leading-7 text-slate-900">{text}</p>
+      <p dir="ltr" className="mt-3 text-sm font-bold leading-7 text-slate-900">{item.text}</p>
       <div className="mt-3 space-y-2">
-        {options.map((option, index) => {
-          const isPicked = picked === index;
-          const isRight = result ? result.correctIndex === index : false;
-          const tone = result
+        {item.options.map((option, optionIndex) => {
+          const isPicked = picked === optionIndex;
+          const isRight = answered ? answered.correctIndex === optionIndex : false;
+          const tone = answered
             ? isRight
               ? "border-emerald-600 bg-emerald-50 text-emerald-900"
               : isPicked
@@ -69,8 +146,8 @@ export default function HomeQuestion({
             <button
               key={option}
               type="button"
-              disabled={result !== null}
-              onClick={() => setPicked(index)}
+              disabled={Boolean(answered)}
+              onClick={() => setPicked(optionIndex)}
               className={`block w-full rounded-lg border px-3 py-2.5 text-right text-sm font-normal transition ${tone}`}
             >
               <span dir="ltr">{option}</span>
@@ -79,29 +156,30 @@ export default function HomeQuestion({
         })}
       </div>
 
-      {!result && (
+      {error && <p className="mt-2 text-xs text-rose-700">{error}</p>}
+
+      {!answered ? (
         <button
           type="button"
           onClick={() => void check()}
           disabled={picked === null || loading}
           className="mt-3 w-full rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-800 disabled:bg-slate-300 sm:w-auto"
         >
-          {loading ? "بنصحح…" : "شوف نتيجتك"}
+          {loading ? "بنصحح…" : "شوف التصحيح"}
         </button>
-      )}
-
-      {error && <p className="mt-2 text-xs text-rose-700">{error}</p>}
-
-      {result && (
+      ) : (
         <div className="mt-3 rounded-lg bg-slate-50 p-3">
-          <p className={`text-sm font-bold ${result.correct ? "text-emerald-700" : "text-rose-700"}`}>
-            {result.correct ? "صح." : "غلط."}
+          <p className={`text-sm font-bold ${answered.correct ? "text-emerald-700" : "text-rose-700"}`}>
+            {answered.correct ? "صح." : "غلط."}
           </p>
-          <p className="mt-1 text-xs leading-6 text-slate-700">{result.why}</p>
-          <p className="mt-2 text-xs font-normal text-slate-500">
-            ده سؤال واحد من ٣٠ في ورقة القراءة.{" "}
-            <a href="/lesen" className="font-bold text-blue-700 underline">جرّب ورقة كاملة بالوقت</a>
-          </p>
+          <p className="mt-1 text-xs leading-6 text-slate-700">{answered.why}</p>
+          <button
+            type="button"
+            onClick={next}
+            className="mt-3 w-full rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-800 sm:w-auto"
+          >
+            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل ٣ أسئله وشوف مستواك" : "السؤال اللي بعده"}
+          </button>
         </div>
       )}
     </div>

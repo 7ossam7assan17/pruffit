@@ -15,15 +15,18 @@ export const metadata: Metadata = {
     "منصة عربية للتدريب على جوته B1 و B2: تصحيح Schreiben فوري، قراءة واستماع بالوقت، محادثة بالصوت مع ممتحن، خطة أسبوع، وخريطة أخطاء — كلها من نتايجك الحقيقية.",
 };
 
-// One real B1 reading item for the front page, answers stripped: the key is
-// fetched after the visitor picks, through the same route every page uses.
-const SAMPLE = READING_TESTS.find((test) => test.level === "B1" && test.part === 1) ?? READING_TESTS[0];
-const SAMPLE_QUESTION = {
-  id: SAMPLE.questions[0].id,
-  level: SAMPLE.level,
-  text: SAMPLE.questions[0].text,
-  options: SAMPLE.questions[0].options,
-};
+// Three real B1 reading items for the front page, answers stripped: the key is
+// fetched after each answer, through the same route every page uses.
+const SAMPLE_ITEMS = [1, 2, 3]
+  .map((part) => READING_TESTS.find((test) => test.level === "B1" && test.part === part))
+  .filter((test): test is NonNullable<typeof test> => Boolean(test))
+  .map((test) => ({
+    id: test.questions[0].id,
+    level: test.level,
+    part: test.part,
+    text: test.questions[0].text,
+    options: test.questions[0].options,
+  }));
 
 export default function HomePage() {
   return (
@@ -33,20 +36,11 @@ export default function HomePage() {
       <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
         <p className="text-sm font-normal text-slate-500">امتحان Goethe-Zertifikat</p>
         <h1 className="mt-2 text-2xl font-bold leading-9 text-slate-900 sm:text-3xl sm:leading-10">
-          B1: أربع أجزاء، والنجاح ٦٠٪ في كل جزء
+          امتحان جوته B1 — ابدأ بسؤال حقيقي
         </h1>
-        <p className="mt-3 text-sm font-normal leading-7 text-slate-600 sm:text-base sm:leading-8">
-          القراءة ٦٥ دقيقة، الاستماع ٤٠، الكتابة ٦٠، والمحادثة ١٥. تدرّب على الأربعة بالوقت، وبعد كل تدريب
-          تشوف أخطاءك والشرح بالعربي.
-        </p>
 
         <div className="mt-6">
-          <HomeQuestion
-            id={SAMPLE_QUESTION.id}
-            level={SAMPLE_QUESTION.level}
-            text={SAMPLE_QUESTION.text}
-            options={SAMPLE_QUESTION.options}
-          />
+          <HomeQuestion items={SAMPLE_ITEMS} />
         </div>
 
         <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -65,6 +59,46 @@ export default function HomePage() {
           <a href="#pricing" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
             الباقات
           </a>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 pb-2">
+        <h2 className="text-base font-bold text-slate-900">أرقام الامتحان</h2>
+        <dl className="mt-2 divide-y divide-slate-200 border-y border-slate-200 text-sm">
+          {[
+            { de: "Lesen", ar: "القراءة", minutes: "٦٥ دقيقة" },
+            { de: "Hören", ar: "الاستماع", minutes: "٤٠ دقيقة" },
+            { de: "Schreiben", ar: "الكتابة", minutes: "٦٠ دقيقة" },
+            { de: "Sprechen", ar: "المحادثة", minutes: "١٥ دقيقة" },
+          ].map((part) => (
+            <div key={part.de} className="flex items-center justify-between gap-3 py-2">
+              <dt className="font-normal text-slate-700">
+                <span dir="ltr">{part.de}</span> — {part.ar}
+              </dt>
+              <dd className="font-normal text-slate-500">{part.minutes}</dd>
+            </div>
+          ))}
+          <div className="flex items-center justify-between gap-3 py-2">
+            <dt className="font-normal text-slate-700">النجاح</dt>
+            <dd className="font-normal text-slate-500">٦٠ من ١٠٠ في كل جزء</dd>
+          </div>
+        </dl>
+        <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
+          الأرقام من ترتيب جوته الرسمي للامتحان. PrüfFit منصة تدريب مستقلة، مش تابعة لمعهد جوته.
+        </p>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 py-6">
+        <h2 className="text-base font-bold text-slate-900">وبعد ما تتدرب</h2>
+        <div className="mt-2 divide-y divide-slate-200 border-y border-slate-200">
+          <Link href="/mein-plan" className="flex items-center justify-between gap-3 py-3 hover:text-blue-700">
+            <span className="text-sm font-normal text-slate-700">خطة يومية على موعد امتحانك + دفتر الأخطاء</span>
+            <span className="text-sm font-normal text-slate-400">←</span>
+          </Link>
+          <Link href="/fehlerheft" className="flex items-center justify-between gap-3 py-3 hover:text-blue-700">
+            <span className="text-sm font-normal text-slate-700">دفتر الأخطاء: كل سؤال غلطت فيه بيتسجل لوحده</span>
+            <span className="text-sm font-normal text-slate-400">←</span>
+          </Link>
         </div>
       </section>
 
