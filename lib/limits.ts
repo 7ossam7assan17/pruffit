@@ -133,6 +133,22 @@ export async function consumeLimit(kind: LimitKind): Promise<LimitResult> {
       // A backend hiccup must never look like a wall to the student.
     }
   }
+  // Anonymous: the count lives on the server against this device's cookie, so
+  // clearing the browser's storage no longer resets it.
+  const device = deviceId();
+  if (sb && device) {
+    try {
+      const { data, error } = await sb.rpc("consume_device_usage", { p_device: device, p_kind: kind, p_limit: limit });
+      const row = Array.isArray(data) ? data[0] : data;
+      if (!error && row) {
+        const used = typeof row.used === "number" ? row.used : 0;
+        const cap = typeof row.cap === "number" ? row.cap : limit;
+        return { allowed: row.allowed !== false, used, limit: cap, message: row.allowed === false ? limitMessage(kind, cap) : undefined };
+      }
+    } catch {
+      // fall through to the device counter
+    }
+  }
   const used = bumpDevice(kind);
   return { allowed: used <= limit, used, limit, message: used > limit ? limitMessage(kind, limit) : undefined };
 }
