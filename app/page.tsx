@@ -59,11 +59,14 @@ export default function HomePage() {
             ابدأ امتحان كامل
           </Link>
           <div className="flex items-center gap-3">
-            <div className="relative w-16 shrink-0 rounded border border-dashed border-slate-300 bg-white px-1.5 py-2 text-center">
-              <p className="text-[8px] font-normal leading-tight text-slate-400">PrüfFit</p>
-              <p className="mt-0.5 text-[7px] font-normal leading-tight text-slate-400">شهادة جاهزية</p>
-              <span className="absolute inset-x-0 bottom-1 mx-auto block h-0.5 w-6 bg-slate-200" />
-            </div>
+            <Link href="/zertifikat" aria-label="شهادة PrüfFit" className="block w-14 shrink-0">
+              <span className="flex h-18 w-14 flex-col items-center justify-between rounded border border-slate-300 bg-white px-1 py-1.5">
+                <span className="text-[7px] font-bold leading-none text-slate-500">PrüfFit</span>
+                <span className="block h-px w-6 bg-slate-200" />
+                <span className="text-[7px] font-normal leading-none text-slate-400">شهادة</span>
+                <span className="rounded-sm bg-slate-100 px-1 py-0.5 text-[7px] font-normal leading-none text-slate-500">مقفولة</span>
+              </span>
+            </Link>
             <p className="text-xs font-normal leading-5 text-slate-600">
               وصل ٦٠ في الأربعه وخد{" "}
               <Link href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</Link>.
@@ -94,8 +97,8 @@ export default function HomePage() {
           </p>
           <div className="grid gap-6 sm:grid-cols-2">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
-              <h3 className="font-bold text-lg">المجاني</h3>
-              <p className="text-3xl font-extrabold my-4">مجاني</p>
+              <h3 className="font-bold text-lg">مجاني</h3>
+              <p className="text-2xl font-bold my-4">من غير اشتراك</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
                 <li>• ٣ تصحيحات كتابة كل يوم</li>
                 <li>• القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>
