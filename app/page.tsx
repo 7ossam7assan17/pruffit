@@ -42,13 +42,11 @@ const SAMPLE_ITEMS = [1, 2, 3]
     testId: test.id,
   }));
 
-const FEATURES: { icon: IconName; de: string; ar: string; note: string }[] = [
+const PARTS_ALL: { icon: IconName; de: string; ar: string; note: string }[] = [
   { icon: "book", de: "Lesen", ar: "القراءة", note: "٦٥ دقيقة" },
   { icon: "headphones", de: "Hören", ar: "الاستماع", note: "٤٠ دقيقة" },
   { icon: "pen", de: "Schreiben", ar: "الكتابة", note: "٦٠ دقيقة" },
   { icon: "mic", de: "Sprechen", ar: "المحادثة", note: "١٥ دقيقة" },
-  { icon: "target", de: "PrüfFit", ar: "درجة من ١٠٠", note: "الخط ٦٠" },
-  { icon: "seal", de: "Zertifikat", ar: "شهادة PrüfFit", note: "٦٠ في الأربعة" },
 ];
 
 export default function HomePage() {
@@ -82,6 +80,19 @@ export default function HomePage() {
               </p>
             </div>
           </div>
+
+          <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-white/10 pt-6 sm:grid-cols-4">
+            {PARTS_ALL.map((part) => (
+              <li key={part.de} className="flex items-center gap-2.5">
+                <Icon name={part.icon} className="h-5 w-5 shrink-0 text-white/45" />
+                <span className="text-sm font-normal text-white/75">
+                  <span dir="ltr">{part.de}</span>
+                  <span className="mx-1 text-white/25">·</span>
+                  <span className="text-xs text-white/45">{part.note}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -127,27 +138,6 @@ export default function HomePage() {
             </ul>
           </div>
           <HomeQuestion items={SAMPLE_ITEMS} />
-        </div>
-      </section>
-
-      {/* 4 — what the four parts are */}
-      <section className="bg-[var(--surface)] py-16 sm:py-20">
-        <div className="hd-wrap">
-          <h2 className="hd-h2">أربع أجزاء، وحد نجاح واحد</h2>
-          <p className="hd-body mt-2 max-w-lg">
-            ترتيب جوته الرسمي للامتحان: كل جزء لوحده من ١٠٠، والنجاح ٦٠ في كل جزء.
-          </p>
-          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
-            {FEATURES.map((item) => (
-              <div key={item.de} className="hd-card p-4">
-                <Icon name={item.icon} className="h-6 w-6 text-[var(--accent)]" />
-                <p className="mt-3 text-sm font-bold text-[var(--ink)]">
-                  <span dir="ltr">{item.de}</span> — {item.ar}
-                </p>
-                <p className="mt-1 text-xs font-normal text-[var(--muted)]">{item.note}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 

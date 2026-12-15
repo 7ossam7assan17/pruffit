@@ -77,17 +77,12 @@ export default function Gauge({
             strokeLinecap="round"
             opacity={0.9}
           />
-          <text
-            x={point(target, 34).x}
-            y={point(target, 34).y}
-            fill="#ffffff"
-            fontSize="13"
-            fontWeight="700"
-            textAnchor="middle"
-            dominantBaseline="middle"
-          >
-            {target}
-          </text>
+          <g transform={`translate(${point(target, 38).x}, ${point(target, 38).y})`}>
+            <rect x={-13} y={-9} width={26} height={18} rx={4} fill="#0a1220" stroke="#ffffff" strokeOpacity={0.35} />
+            <text fill="#ffffff" fontSize="11" fontWeight="700" textAnchor="middle" dominantBaseline="middle">
+              {target}
+            </text>
+          </g>
 
           {/* part scores as small ticks on the same ring */}
           {parts.map((part) =>
