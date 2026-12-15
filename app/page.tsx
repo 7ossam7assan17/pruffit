@@ -215,7 +215,7 @@ export default function HomePage() {
             </div>
 
             {[SUBSCRIPTION_PLAN].map((plan) => (
-              <div key={plan.id} className="hd-plan-strong relative p-6 sm:p-8">
+              <div key={plan.id} className="hd-plan-strong relative p-6 text-white sm:p-8">
                 <span className="hd-badge">الباقة الكاملة</span>
                 <h3 className="text-base font-bold text-white">باقة PrüfFit</h3>
                 <FoundingOffer plan={plan} />
@@ -223,7 +223,17 @@ export default function HomePage() {
                   {SUBSCRIPTION_FEATURES.map((feature) => (
                     <li key={feature} className="flex items-start gap-2">
                       <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
-                      {feature}
+                      <span>
+                        {feature.split(/(B1|B2)/g).map((chunk, i) =>
+                          chunk === "B1" || chunk === "B2" ? (
+                            <bdi key={i} dir="ltr">
+                              {chunk}
+                            </bdi>
+                          ) : (
+                            <span key={i}>{chunk}</span>
+                          ),
+                        )}
+                      </span>
                     </li>
                   ))}
                 </ul>
