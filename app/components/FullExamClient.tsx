@@ -6,22 +6,15 @@ import Link from "next/link";
 import type { ReadingPart } from "@/lib/lesen-data";
 import type { HoerenText } from "@/lib/hoeren-data";
 import type { SchreibenTask } from "@/lib/schreiben-data";
+import type { ModelId } from "@/lib/exam-papers";
 import {
   MODEL_LABEL_AR,
-  listeningTexts,
-  listeningTotal,
-  writingTask,
-  type ModelId,
-} from "@/lib/exam-papers";
-import {
+  MODULE_MINUTES,
+  SCHREIBEN_PART_MINUTES,
   SPEAKING_PARTS,
   SPRECHEN_PART_MINUTES,
-  SCHREIBEN_PART_MINUTES,
-  MODULE_MINUTES,
-  listeningGroups,
-  readingGroups,
   writingTasksAll,
-} from "@/lib/exam-paper";
+} from "@/lib/exam-plan";
 import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/full-exam";
 import { saveResult } from "@/lib/results";
 import { recordWrong } from "@/lib/fehlerheft";
