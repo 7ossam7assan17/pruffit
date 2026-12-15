@@ -8,6 +8,7 @@ import { syncCardsQuietly } from "@/lib/cards-sync";
 export default function AuthStatus() {
   const [email, setEmail] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
+  const [author, setAuthor] = useState(false);
 
   useEffect(() => {
     const sb = supabase();
@@ -22,11 +23,21 @@ export default function AuthStatus() {
       if (!active) return;
       setEmail(data.session?.user.email ?? null);
       setReady(true);
+      if (data.session) {
+        void sb
+          .rpc("is_author")
+          .then(({ data: flag }) => {
+            if (active) setAuthor(flag === true);
+          });
+      }
     });
 
     const { data: subscription } = sb.auth.onAuthStateChange((event, session) => {
       setEmail(session?.user.email ?? null);
-      if (event === "SIGNED_IN") void syncCardsQuietly();
+      if (event === "SIGNED_IN") {
+        void syncCardsQuietly();
+        void sb.rpc("is_author").then(({ data: flag }) => setAuthor(flag === true));
+      }
     });
 
     return () => {
@@ -50,6 +61,11 @@ export default function AuthStatus() {
         <span className="text-xs text-slate-600 max-w-[10rem] truncate" title={email}>
           {email}
         </span>
+        {author && (
+          <Link href="/panel" className="text-xs font-semibold text-blue-700 hover:underline">
+            اللوحة
+          </Link>
+        )}
         <button
           type="button"
           onClick={signOut}

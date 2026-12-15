@@ -121,7 +121,16 @@ export default function KartenClient() {
 
         {ready && total === 0 && (
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-            لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-blue-600 underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-blue-600 underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.
+            <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-blue-600 underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-blue-600 underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
+            <p className="mt-4 rounded-xl bg-blue-50 p-3 text-sm text-blue-900">
+              عندك النهاردة مجانًا: تصحيح كتابة واحد + جزء قراءة + نص استماع.
+            </p>
+            <Link
+              href="/preise"
+              className="mt-3 inline-block rounded-xl border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50"
+            >
+              شوف الباقات
+            </Link>
           </div>
         )}
 
