@@ -6,6 +6,8 @@ import { useEffect, useMemo, useState, type KeyboardEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
+import { wordSlug } from "@/lib/word-slug";
+
 import { THEMEN, type Thema, type Wortbild } from "@/lib/wortbilder-data";
 import { speakGerman, unlockAudio } from "@/lib/speech";
 import { consumeLimit } from "@/lib/limits";
@@ -198,6 +200,9 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                   </span>
                 ) : null}
                 <span dir="ltr">{wort.niveau}</span>
+                <Link href={`/wort/${wordSlug(wort.wort)}`} className="font-semibold text-blue-700 underline">
+                  صحح نطقك
+                </Link>
               </p>
               <div className="mt-2 flex items-start gap-1.5">
                 {speakButton(`${wort.id}:satz`, wort.beispiel, "اسمع الجملة")}
