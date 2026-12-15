@@ -206,6 +206,7 @@ export default function Aussprache({
               }`}
             >
               نطقك <span dir="ltr">{result.score}%</span>
+              <span className="text-[10px] font-normal"> (تقدير)</span>
             </span>
             <span className="text-[11px] text-slate-500">
               <span dir="ltr">{result.words.filter((word) => word.ok).length}</span> من{" "}
@@ -214,6 +215,9 @@ export default function Aussprache({
           </div>
 
           {result.verdict_ar && <p className="mt-2 text-xs leading-6 text-slate-700">{result.verdict_ar}</p>}
+          <p className="mt-1 text-[10px] leading-5 text-slate-500">
+            التقدير ده من اللي الـAI سمعه في تسجيلك، مش تقييم رسمي من جوته.
+          </p>
 
           {result.words.length > 0 && (
             <ul className="mt-2 flex flex-wrap gap-1.5">
