@@ -32,8 +32,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
         <div>
           <p className="text-sm font-normal text-slate-500">درجة PrüfFit</p>
           <p className="mt-1 text-4xl font-bold leading-none text-slate-900">
-            <span dir="ltr">{score}</span>
-            <span className="text-base font-normal text-slate-400"> / 100</span>
+            <span dir="ltr">{score} / 100</span>
           </p>
         </div>
         <p className="text-sm font-normal text-slate-600">
@@ -53,9 +52,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
                 </span>
                 <span className="font-normal text-slate-500">
                   {scored ? (
-                    <>
-                      <span dir="ltr">{part.points}</span> / 100
-                    </>
+                    <span dir="ltr">{part.points} / 100</span>
                   ) : (
                     <span className="text-slate-400">—</span>
                   )}
@@ -78,9 +75,9 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
         })}
       </div>
 
-      <div className="mt-4 flex items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs font-normal text-slate-500">
-        <span>الخط الرأسي = حد النجاح ٦٠</span>
+      <div className="mt-4 flex flex-col gap-1 border-t border-slate-100 pt-3 text-xs font-normal text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
         <span>ده تقرير حقيقي من امتحان كامل جوه المنصه</span>
+        <span>الخط الرأسي = حد النجاح ٦٠</span>
       </div>
     </div>
   );
