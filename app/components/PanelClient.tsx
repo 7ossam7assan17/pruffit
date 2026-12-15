@@ -497,7 +497,7 @@ export default function PanelClient() {
                     <tr key={row.code} className="border-t border-slate-100">
                       <td dir="ltr" className="p-2 font-mono">{row.code}</td>
                       <td className="p-2">{planLabel(row.plan)}</td>
-                      <td className="p-2 text-slate-500">{new Date(row.createdAt).toLocaleDateString("ar-EG")}</td>
+                      <td className="p-2 text-slate-500">{new Date(row.createdAt).toLocaleDateString("ar-EG-u-nu-latn")}</td>
                       <td className="p-2">
                         {row.usedCount}/{row.maxUses}
                       </td>
@@ -505,7 +505,7 @@ export default function PanelClient() {
                         {row.redemptions.length === 0
                           ? "لسه"
                           : row.redemptions
-                              .map((r) => `${r.email ?? "—"} (${new Date(r.at).toLocaleDateString("ar-EG")})`)
+                              .map((r) => `${r.email ?? "—"} (${new Date(r.at).toLocaleDateString("ar-EG-u-nu-latn")})`)
                               .join("، ")}
                       </td>
                     </tr>

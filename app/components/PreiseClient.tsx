@@ -33,7 +33,7 @@ export default function PreiseClient() {
       {subscribed && (
         <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
           اشتراكك شغّال: باقة {access?.plan}
-          {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG")}` : ""}.
+          {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
         </p>
       )}
 

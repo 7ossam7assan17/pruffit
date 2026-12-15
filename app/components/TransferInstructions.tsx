@@ -4,7 +4,7 @@ import { useState } from "react";
 import { MANUAL_PAYMENT, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import FoundingOffer from "./FoundingOffer";
 
-const number = new Intl.NumberFormat("ar-EG");
+const number = new Intl.NumberFormat("ar-EG-u-nu-latn");
 
 export default function TransferInstructions() {
   const plan = SUBSCRIPTION_PLAN;

@@ -4,7 +4,7 @@ import { type FormEvent, useEffect, useState } from "react";
 import { SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { supabase } from "@/lib/supabase";
 
-const number = new Intl.NumberFormat("ar-EG");
+const number = new Intl.NumberFormat("ar-EG-u-nu-latn");
 
 export default function FoundingOfferCounter() {
   const offer = SUBSCRIPTION_PLAN.foundingOffer!;

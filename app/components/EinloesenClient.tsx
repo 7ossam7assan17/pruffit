@@ -36,7 +36,7 @@ export default function EinloesenClient() {
     }
     setMessage(
       `اتفعّل. باقتك ${result.plan}` +
-        (result.expiresAt ? ` لحد ${new Date(result.expiresAt).toLocaleDateString("ar-EG")}` : "") +
+        (result.expiresAt ? ` لحد ${new Date(result.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : "") +
         ".",
     );
     setCode("");

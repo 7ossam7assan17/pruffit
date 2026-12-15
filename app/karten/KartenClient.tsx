@@ -278,7 +278,7 @@ export default function KartenClient() {
                 <li key={card.id} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2 flex items-center justify-between gap-4">
                   <span dir="ltr" className="text-slate-700 truncate">{card.wrong}</span>
                   <span className="text-slate-400 shrink-0">
-                    {card.dueAt <= Date.now() ? "مستحقة" : new Date(card.dueAt).toLocaleDateString("ar-EG")}
+                    {card.dueAt <= Date.now() ? "مستحقة" : new Date(card.dueAt).toLocaleDateString("ar-EG-u-nu-latn")}
                   </span>
                 </li>
               ))}

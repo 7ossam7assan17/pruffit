@@ -155,7 +155,7 @@ function cairoIso(value: string): string {
 }
 
 function arabicDay(value: string): string {
-  return new Intl.DateTimeFormat("ar-EG", {
+  return new Intl.DateTimeFormat("ar-EG-u-nu-latn", {
     timeZone: "Africa/Cairo",
     day: "numeric",
     month: "long",
