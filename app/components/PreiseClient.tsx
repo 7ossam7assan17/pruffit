@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { FREE_LIMITS, LIMIT_LABELS_AR, PLANS } from "@/lib/plans";
+import { PLANS } from "@/lib/plans";
 import { myAccess, type Access } from "@/lib/access";
 
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
@@ -21,8 +21,8 @@ export default function PreiseClient() {
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
       <h1 className="text-2xl font-bold text-slate-900">الباقات</h1>
       <p className="mt-2 text-slate-600">
-        النسخة المجانية بتديك جرعة صغيرة كل يوم. الاشتراك بيفتح كل حاجة: كل النصوص، وامتحانات كاملة بالوقت،
-        وتصحيح من غير حدود يومية.
+        مجانًا: تصحيح كتابة واحد كل يوم، وتدريب مفتوح على القراءة والاستماع. الاشتراك بيفتح الامتحان الكامل
+        بالوقت، والتصحيح والمحادثة من غير حد يومي.
       </p>
 
       {subscribed && (
@@ -37,9 +37,8 @@ export default function PreiseClient() {
           <h2 className="text-lg font-semibold text-slate-900">مجاني</h2>
           <p className="mt-1 text-2xl font-bold text-slate-900">٠ جنيه</p>
           <ul className="mt-3 space-y-1 text-sm text-slate-600">
-            <li>{FREE_LIMITS.lesen} {LIMIT_LABELS_AR.lesen} في اليوم</li>
-            <li>{FREE_LIMITS.hoeren} {LIMIT_LABELS_AR.hoeren} في اليوم</li>
-            <li>{FREE_LIMITS.schreiben} {LIMIT_LABELS_AR.schreiben} في اليوم</li>
+            <li>تصحيح كتابة واحد كل يوم</li>
+            <li>تدريب مفتوح على القراءة والاستماع</li>
             <li>الامتحان الكامل للمشتركين</li>
           </ul>
         </section>

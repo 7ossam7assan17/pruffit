@@ -173,8 +173,8 @@ export default function HomePage() {
               <h3 className="font-bold text-lg">المجاني</h3>
               <p className="text-3xl font-extrabold my-4">٠ جنيه</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                <li>• جزء قراءة ونص استماع في اليوم</li>
-                <li>• تصحيح كتابة واحد في اليوم</li>
+                <li>• تصحيح كتابة واحد كل يوم</li>
+                <li>• تدريب مفتوح على القراءة والاستماع</li>
               </ul>
               <Link href="/lesen" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
                 ابدأ مجانًا

@@ -41,7 +41,9 @@ export const PLANS: Plan[] = [
   },
 ];
 
-// What a visitor without a subscription may do each day.
+// What a visitor without a subscription may do each day. Only schreiben and
+// fullExam are enforced by the server today; reading and listening are open,
+// and the pricing copy says so.
 export const FREE_LIMITS = {
   lesen: 1,
   hoeren: 1,
