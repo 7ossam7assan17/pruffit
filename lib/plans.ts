@@ -47,11 +47,15 @@ export const PLANS: Plan[] = [
 // subscriptions and activation codes.
 export const SUBSCRIPTION_PLAN = PLANS.find((plan) => plan.id === "quarterly")!;
 
+// The one place the payment number lives. Change WALLET_NUMBER and the wallet
+// line, the copy button and the WhatsApp link all follow it.
+const WALLET_NUMBER = "01027806877";
+const WALLET_INTERNATIONAL = `2${WALLET_NUMBER.replace(/^0/, "")}`;
+
 export const MANUAL_PAYMENT = {
-  instaPay: "hos1718@instapay",
-  wallet: "01027806877",
-  whatsapp: "https://wa.me/201027806877",
-  explanation: "الدفع بتحويل إنستاباي أو فودافون كاش، والسعر بيتأكد على واتساب قبل التحويل، وبعده بتاخد كود تفعيل.",
+  wallet: WALLET_NUMBER,
+  whatsapp: `https://wa.me/${WALLET_INTERNATIONAL}`,
+  explanation: "الدفع بتحويل فودافون كاش، والسعر بيتأكد على واتساب قبل التحويل، وبعده بتاخد كود تفعيل.",
 } as const;
 
 export const SUBSCRIPTION_FEATURES = [

@@ -123,7 +123,7 @@ export default function KartenClient() {
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
             <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-blue-600 underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-blue-600 underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
             <p className="mt-4 rounded-xl bg-blue-50 p-3 text-sm text-blue-900">
-              عندك النهاردة مجانًا: تصحيح كتابة واحد + جزء قراءة + نص استماع.
+              عندك النهاردة مجانًا: ٣ تصحيحات كتابة + قراءة من غير حد + نصين استماع.
             </p>
             <Link
               href="/preise"

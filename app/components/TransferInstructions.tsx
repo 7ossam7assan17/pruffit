@@ -31,16 +31,8 @@ export default function TransferInstructions() {
           ابعت على واتساب إيميل حسابك والباقة اللي عايزها، واستنى تأكيد السعر والميعاد قبل أي تحويل.
         </li>
         <li>
-          حوّل المبلغ على إنستاباي أو فودافون كاش:
+          حوّل المبلغ على فودافون كاش على الرقم ده:
           <span className="mt-2 flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => void copy(MANUAL_PAYMENT.instaPay, "insta")}
-              className="inline-flex items-center gap-2 rounded-lg border border-amber-300 bg-white px-3 py-1.5 font-mono text-xs font-bold text-amber-900"
-            >
-              إنستاباي <span dir="ltr">{MANUAL_PAYMENT.instaPay}</span>
-              <span className="font-sans font-normal">{copied === "insta" ? "اتنسخ" : "انسخ"}</span>
-            </button>
             <button
               type="button"
               onClick={() => void copy(MANUAL_PAYMENT.wallet, "wallet")}
