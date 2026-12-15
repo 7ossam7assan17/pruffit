@@ -83,6 +83,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
 
   const [review, setReview] = useState<Record<string, KeyEntry>>({});
   const [sending, setSending] = useState(false);
+  const choicesRef = useRef<Record<string, number>>({});
 
   const finish = useCallback(
     (finalAnswers: AnsweredQuestion[]) => {
@@ -176,6 +177,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
     }
     setSending(false);
 
+    choicesRef.current[current.id] = choiceIndex;
     if (!correct) {
       recordWrong({
         skill: current.skill,
