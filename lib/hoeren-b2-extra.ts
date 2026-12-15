@@ -1,6 +1,5 @@
-// B2 Hören texts written to complete the official paper. Their recordings are
-// not on the site yet, so every one carries audioPending and the exam says so
-// instead of offering a play button that does nothing.
+// B2 Hören texts written to complete the official paper. Every text here has
+// its own recording in public/audio/hoeren.
 import type { HoerenText } from "./hoeren-data";
 
 export const TEXTS_B2_FULL: HoerenText[] = [
@@ -10,7 +9,6 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 1,
     title: "Durchsage am Flughafen",
     audioSrc: "/audio/hoeren/b2-6.mp3",
-    audioPending: true,
     transcript_de:
       "Sehr geehrte Fluggäste, der Flug LH 2043 nach Wien startet heute nicht von Gate B12, sondern von Gate A7. Der Abflug verschiebt sich um zwanzig Minuten auf 14:40 Uhr. Passagiere mit Anschlussflügen wenden sich bitte an den Schalter der Fluggesellschaft neben Gate A7. Wir bitten um Ihr Verständnis.",
     items: [
@@ -36,7 +34,6 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 1,
     title: "Nachricht auf dem Anrufbeantworter",
     audioSrc: "/audio/hoeren/b2-7.mp3",
-    audioPending: true,
     transcript_de:
       "Guten Tag, hier ist Brandt von der Hausverwaltung. Es geht um die Wohnung in der Lindenstraße 14. Der Besichtigungstermin am Mittwoch muss leider ausfallen, weil der Mieter krank ist. Wir bieten Ihnen stattdessen Freitag um siebzehn Uhr oder Samstag um elf Uhr an. Bitte bringen Sie die letzten drei Gehaltsnachweise mit. Rufen Sie mich bis Donnerstag zurück.",
     items: [
@@ -62,7 +59,6 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 1,
     title: "Ansage im Museum",
     audioSrc: "/audio/hoeren/b2-8.mp3",
-    audioPending: true,
     transcript_de:
       "Liebe Besucherinnen und Besucher, wegen einer Sonderausstellung schließt die Sammlung des 19. Jahrhunderts heute bereits um 16 Uhr. Die Ausstellung „Licht und Schatten“ im Neubau bleibt bis 20 Uhr geöffnet. Ihre Eintrittskarte gilt für beide Häuser. Führungen finden heute nur um 11 und um 14 Uhr statt.",
     items: [
@@ -88,7 +84,6 @@ export const TEXTS_B2_FULL: HoerenText[] = [
     part: 3,
     title: "Diskussion: Homeoffice oder Büro?",
     audioSrc: "/audio/hoeren/b2-9.mp3",
-    audioPending: true,
     transcript_de:
       "Moderator: Frau Klein, Sie leiten ein Software-Unternehmen. Wie haben Sie die Rückkehr ins Büro geregelt? Frau Klein: Bei uns muss niemand kommen. Wer möchte, arbeitet zwei Tage im Büro, die anderen Tage zu Hause. Entscheidend ist, dass die Teams ihre gemeinsamen Tage selbst festlegen, sonst sitzen alle allein im Großraumbüro. Herr Roth: Ich sehe das anders. In meiner Abteilung hat die Qualität gelitten, weil neue Kolleginnen niemanden fragen konnten. Junge Leute lernen durch Zuhören. Deshalb halte ich mindestens drei gemeinsame Tage für notwendig. Frau Klein: Man kann nicht alle über einen Kamm scheren. Wer neu anfängt, braucht Nähe, das stimmt. Erfahrene Leute brauchen eher Ruhe für konzentrierte Arbeit. Wir lösen das mit Patenschaften statt mit Anwesenheitspflicht. Herr Roth: Patenschaften klingen gut, kosten aber Zeit. Und die Kosten für die Büros zahlen wir weiter, auch wenn die Hälfte der Plätze leer bleibt. Das lässt sich den Eigentümern schwer erklären. Moderator: Frau Klein, was sagen Sie dazu? Frau Klein: Wir haben die Fläche tatsächlich verkleinert und Arbeitsplätze geteilt. Das war am Anfang unbequem, aber es funktioniert.",
     items: [
