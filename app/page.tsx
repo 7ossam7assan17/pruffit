@@ -195,8 +195,8 @@ export default function HomePage() {
                   <span className="text-sm font-normal text-slate-500">/ {plan.days} يوم</span>
                 </p>
                 <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                  <li>• الأقسام الأربعة من غير حد يومي</li>
-                  <li>• امتحان كامل بالوقت</li>
+                  <li>• امتحان كامل بالوقت وتقرير نهائي</li>
+                  <li>• تصحيح ومحادثة من غير حد يومي</li>
                   <li>{plan.noteAr}</li>
                 </ul>
                 <Link

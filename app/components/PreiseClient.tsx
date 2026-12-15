@@ -62,9 +62,9 @@ export default function PreiseClient() {
             <p className="text-xs text-slate-500">{plan.days} يوم</p>
             <p className="mt-3 text-sm text-slate-600">{plan.noteAr}</p>
             <ul className="mt-3 space-y-1 text-sm text-slate-600">
-              <li>كل نصوص القراءة والاستماع</li>
-              <li>امتحانات كاملة بالوقت وتقرير</li>
+              <li>الامتحان الكامل بالوقت وتقرير نهائي</li>
               <li>تصحيح كتابة ومحادثة من غير حد يومي</li>
+              <li>كل الأقسام من غير قيود</li>
             </ul>
             <Link
               href="/einloesen"
