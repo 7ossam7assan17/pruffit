@@ -217,7 +217,7 @@ export default function HomePage() {
             {[SUBSCRIPTION_PLAN].map((plan) => (
               <div key={plan.id} className="hd-plan-strong relative p-6 sm:p-8">
                 <span className="hd-badge">الباقة الكاملة</span>
-                <h3 className="text-base font-bold text-white">{plan.nameAr}</h3>
+                <h3 className="text-base font-bold text-white">باقة PrüfFit</h3>
                 <FoundingOffer plan={plan} />
                 <ul className="mt-5 space-y-2 text-sm font-normal text-white/70">
                   {SUBSCRIPTION_FEATURES.map((feature) => (
