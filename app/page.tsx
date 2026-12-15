@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import AuthStatus from "@/app/components/AuthStatus";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
-import { LEIL_FIRST_MENTION, LEIL_WHAT_AR } from "@/lib/persona";
 import HomeQuestion from "@/app/components/HomeQuestion";
 import { READING_TESTS } from "@/lib/lesen-data";
 import SiteHeader from "@/app/components/SiteHeader";
@@ -26,6 +25,8 @@ const SAMPLE_ITEMS = [1, 2, 3]
     part: test.part,
     text: test.questions[0].text,
     options: test.questions[0].options,
+    topicAr: /\(([^)]+)\)/.exec(test.title)?.[1] ?? test.title,
+    testId: test.id,
   }));
 
 export default function HomePage() {
@@ -93,37 +94,12 @@ export default function HomePage() {
         <div className="mt-2 divide-y divide-slate-200 border-y border-slate-200">
           <Link href="/mein-plan" className="flex items-center justify-between gap-3 py-3 hover:text-blue-700">
             <span className="text-sm font-normal text-slate-700">خطة يومية على موعد امتحانك + دفتر الأخطاء</span>
-            <span className="text-sm font-normal text-slate-400">←</span>
+            <span className="text-sm font-normal text-slate-400">›</span>
           </Link>
           <Link href="/fehlerheft" className="flex items-center justify-between gap-3 py-3 hover:text-blue-700">
             <span className="text-sm font-normal text-slate-700">دفتر الأخطاء: كل سؤال غلطت فيه بيتسجل لوحده</span>
-            <span className="text-sm font-normal text-slate-400">←</span>
+            <span className="text-sm font-normal text-slate-400">›</span>
           </Link>
-        </div>
-      </section>
-
-      <section className="max-w-5xl mx-auto px-4 pb-4">
-        <div className="rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-5">
-          <p className="text-sm font-bold text-slate-900">
-            {LEIL_FIRST_MENTION} — {LEIL_WHAT_AR}
-          </p>
-          <p className="mt-2 text-sm leading-7 text-slate-700">
-            أول مرة هنا؟ ابدأ من «أول أسبوع»: امتحان مستوى ٢٠ سؤال في ١٠ دقايق، وبعده خطة أسبوع على أضعف ٣ حاجات عندك، وكل واحدة مربوطة بعقدة في خريطة الجرامر.
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <Link
-              href="/start"
-              className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
-            >
-              ابدأ أول أسبوع
-            </Link>
-            <Link
-              href="/grammatik"
-              className="rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800"
-            >
-              خريطة الجرامر
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -149,53 +125,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="features" className="bg-white py-16 border-y border-slate-200">
-        <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">
-            ليه تتدرب هنا بدل ما تنزّل ملفات؟
-          </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">تصحيح على ٤ معايير زي جوته</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                مش إملاء وبس. بنقيس إتمام المهمة، ترابط الكلام، المفردات، والقواعد — ودرجة من ١٠٠.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">نسخة ألمانية أحسن من نصك</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                بعد كل تصحيح بتاخد نصك معاد صياغته على مستوى B1 أو B2، عشان تشوف الأسلوب الصح.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100">
-              <h3 className="font-bold text-lg mb-2">أرخص وأسرع من كورس</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                صحح مواضيع كتير في أي وقت من موبايلك، من غير ما تستنى مدرس ولا تدفع تاني.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="how" className="max-w-5xl mx-auto px-4 py-16">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">بتشتغل إزاي؟</h2>
-        <div className="grid md:grid-cols-3 gap-6 text-center">
-          {[
-            { n: "1", t: "اختار مستواك والمهمة", d: "B1 أو B2، وبعدها موضوع جاهز أو سؤالك." },
-            { n: "2", t: "اكتب بالألماني", d: "اكتب الإيميل أو الرأي زي ما هتكتبه في الامتحان بالظبط." },
-            { n: "3", t: "شوف نتيجتك في ثواني", d: "درجتك، أخطاءك، والشرح بالعربي." },
-          ].map((s) => (
-            <div key={s.n} className="p-6 bg-white rounded-2xl border border-slate-200">
-              <div className="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mx-auto mb-3">
-                {s.n}
-              </div>
-              <h3 className="font-bold mb-2">{s.t}</h3>
-              <p className="text-sm text-slate-600">{s.d}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
       <section id="pricing" className="bg-white py-16 border-t border-slate-200">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">الباقات</h2>
@@ -208,7 +137,7 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-2">
             <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
               <h3 className="font-bold text-lg">المجاني</h3>
-              <p className="text-3xl font-extrabold my-4">٠ جنيه</p>
+              <p className="text-3xl font-extrabold my-4">مجاني</p>
               <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
                 <li>• ٣ تصحيحات كتابة كل يوم</li>
                 <li>• القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>

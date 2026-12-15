@@ -14,6 +14,8 @@ export interface HomeItem {
   part: number;
   text: string;
   options: string[];
+  topicAr: string;
+  testId: string;
 }
 
 interface Answer {
@@ -86,13 +88,18 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
         <p className="mt-1 text-2xl font-bold text-slate-900">
           <span dir="ltr">{correctCount}</span> من <span dir="ltr">{items.length}</span>
         </p>
-        <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
-          {correctCount === items.length
-            ? "كله صح. جرّب ورقة كاملة بالوقت وشوف الفرق."
-            : weakest
-              ? `أضعف نقطة: الجزء ${weakest.part} — ${weakest.text.slice(0, 60)}…`
-              : ""}
-        </p>
+        {correctCount === items.length ? (
+          <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
+            كله صح. جرّب ورقة كاملة بالوقت وشوف الفرق.
+          </p>
+        ) : weakest ? (
+          <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
+            أضعف نقطة: الجزء <span dir="ltr">{weakest.part}</span> — {weakest.topicAr}.{" "}
+            <Link href={`/lesen#${weakest.testId}`} className="font-bold text-blue-700 underline">
+              افتح الجزء ده
+            </Link>
+          </p>
+        ) : null}
         <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
           ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي ١٥ سؤال بيدور على مستواك من A1 لـB2.
         </p>
