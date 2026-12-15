@@ -154,8 +154,11 @@ export async function POST(request: Request) {
   }
   if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS);
 
+  // The version is part of the key: audio cached before the text-only prompt
+  // carried the instruction in the file, so it must never be served again.
+  const CACHE_VERSION = "text-only-1";
   const cacheKey = createHash("sha256")
-    .update(text + "|" + speakers.map((speaker) => `${speaker.name}:${speaker.voice}`).join(","))
+    .update(CACHE_VERSION + "|" + text + "|" + speakers.map((speaker) => `${speaker.name}:${speaker.voice}`).join(","))
     .digest("hex");
 
   // A repeated sentence is the common case: serve it from the database and never
@@ -180,10 +183,10 @@ export async function POST(request: Request) {
     const timeout = Math.floor(remaining / (attempts.length - index));
     const modern = model === "gemini-3.8-flash-tts";
     const singleVoice = voice ?? "Kore";
+    // Never wrap the text in an instruction: the voice reads whatever it is
+    // given, and a wrapper ends up inside the audio. Style is carried by
+    // speechMetadata instead, and the model only ever sees the words to say.
     const style = "Deutsch (Deutschland), natürliche Sprechgeschwindigkeit wie in einer B2-Prüfung, ohne Musik.";
-    const prompt = speakers.length === 2
-      ? `Lies diesen deutschen Dialog vor. Nur den Dialog sprechen:\n${text}`
-      : `Lies nur den folgenden deutschen Text ruhig und deutlich vor. Lies keine Anweisungen vor:\n${text}`;
     const voiceConfig = (name: string) => modern ? { voice: name } : { prebuiltVoiceConfig: { voiceName: name } };
     try {
       const response = await fetch(
@@ -193,9 +196,9 @@ export async function POST(request: Request) {
           headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
           signal: AbortSignal.timeout(timeout),
           body: JSON.stringify({
-            contents: [{ role: "user", parts: [modern && voice
+            contents: [{ role: "user", parts: [modern
               ? { text, speechMetadata: { style } }
-              : { text: prompt }] }],
+              : { text }] }],
             generationConfig: {
               responseModalities: ["AUDIO"],
               speechConfig: speakers.length === 2 ? {
