@@ -1,0 +1,13 @@
+import type { Metadata } from "next";
+
+import ZertifikatClient from "./ZertifikatClient";
+
+export const metadata: Metadata = {
+  title: "شهادة PrüfFit",
+  description:
+    "شهادة PrüfFit لجاهزية امتحان جوته B1: بتطلع لما توصل ٦٠ من ١٠٠ في الأجزاء الأربعة. تقدير جاهزية من منصة تدريب مستقلة، مش شهادة رسمية من معهد جوته.",
+};
+
+export default function ZertifikatPage() {
+  return <ZertifikatClient />;
+}

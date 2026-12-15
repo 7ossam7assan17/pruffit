@@ -51,13 +51,24 @@ export default function HomePage() {
           <HomeReport score={24} parts={REPORT_PARTS} />
         </div>
 
-        <div className="mt-5">
+        <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href="/pruefung"
             className="inline-block w-full rounded-lg bg-blue-700 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 sm:w-auto"
           >
             ابدأ امتحان كامل
           </Link>
+          <div className="flex items-center gap-3">
+            <div className="relative w-16 shrink-0 rounded border border-dashed border-slate-300 bg-white px-1.5 py-2 text-center">
+              <p className="text-[8px] font-normal leading-tight text-slate-400">PrüfFit</p>
+              <p className="mt-0.5 text-[7px] font-normal leading-tight text-slate-400">شهادة جاهزية</p>
+              <span className="absolute inset-x-0 bottom-1 mx-auto block h-0.5 w-6 bg-slate-200" />
+            </div>
+            <p className="text-xs font-normal leading-5 text-slate-600">
+              وصل ٦٠ في الأربعه وخد{" "}
+              <Link href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</Link>.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -75,7 +86,8 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">الباقات</h2>
           <p className="text-center text-sm text-slate-600 mb-2">
-            الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود».
+            الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». الشهادة والامتحانات الكاملة
+            بتتفتح مع الاشتراك.
           </p>
           <p className="mb-6 text-center text-sm text-slate-600">
             {MANUAL_PAYMENT.explanation}

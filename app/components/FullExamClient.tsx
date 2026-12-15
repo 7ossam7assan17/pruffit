@@ -1314,6 +1314,10 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — دي
               متوسط أجزائك، وحد النجاح الرسمي ٦٠ من ١٠٠ في كل جزء على حدة.
             </p>
+            <p className="mt-2 text-xs text-slate-500">
+              وصل ٦٠ في الأجزاء الأربعة وهتفتح{" "}
+              <a href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</a>.
+            </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
                 الورقة الرسمية فيها ٣٠ سؤال في القراءة و٣٠ في الاستماع. الأرقام فوق هي اللي متاح على المنصة

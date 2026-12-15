@@ -240,6 +240,12 @@ export default function FortschrittClient() {
                     فيها نتايج بس هي اللي داخلة في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة
                     الامتحان الحقيقي.
                   </p>
+                  <Link
+                    href="/zertifikat"
+                    className="mt-2 inline-block text-xs font-bold text-blue-700 underline"
+                  >
+                    شهادة PrüfFit — بتتفتح عند ٦٠ في الأجزاء الأربعة
+                  </Link>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">
                       الرقم ده تقريبي دلوقتي لأن محاولاتك أقل من {MIN_ATTEMPTS}. كتر المحاولات يخليه أدق.
