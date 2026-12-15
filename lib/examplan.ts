@@ -144,13 +144,17 @@ export function balanceDay(
   level: PlanLevel,
   today: Date,
   isDone: (date: string, key: string) => boolean,
+  since?: string,
   lookBack = 2,
 ): BalancedDay {
   const todayNum = dayNumber(today);
   const fresh = planForDay(pools, level, todayNum);
   const carried: { item: PlanItem; from: string }[] = [];
+  const sinceNum = since ? dayNumber(parseDateKey(since) ?? today) : todayNum;
 
   for (let back = 1; back <= lookBack; back += 1) {
+    // Nothing is "behind" before the plan started: a first visit has no gap.
+    if (todayNum - back < sinceNum) break;
     const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() - back);
     const key = dateKey(date);
     for (const item of planForDay(pools, level, todayNum - back)) {

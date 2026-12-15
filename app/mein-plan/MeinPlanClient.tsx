@@ -21,6 +21,7 @@ const KEY = "pruffit.examplan.v1";
 interface Stored {
   examDate?: string;
   level: PlanLevel;
+  startedAt?: string;
   done: Record<string, true>;
 }
 
@@ -32,6 +33,7 @@ function readStored(): Stored {
     const parsed = JSON.parse(raw) as Partial<Stored>;
     return {
       examDate: typeof parsed.examDate === "string" ? parsed.examDate : undefined,
+      startedAt: typeof parsed.startedAt === "string" ? parsed.startedAt : undefined,
       level: parsed.level === "B2" ? "B2" : "B1",
       done: parsed.done && typeof parsed.done === "object" ? (parsed.done as Record<string, true>) : {},
     };
@@ -61,6 +63,10 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
 
   useEffect(() => {
     const value = readStored();
+    if (!value.startedAt) {
+      value.startedAt = dateKey(new Date());
+      saveStored(value);
+    }
     setStored(value);
     setDraftDate(value.examDate ?? "");
     setDraftLevel(value.level);
@@ -77,8 +83,8 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   );
 
   const day = useMemo(
-    () => balanceDay(pools, level, today, isDone),
-    [pools, level, today, isDone],
+    () => balanceDay(pools, level, today, isDone, stored.startedAt),
+    [pools, level, today, isDone, stored.startedAt],
   );
 
   const remaining = stored.examDate ? daysLeft(stored.examDate, today) : null;
@@ -102,7 +108,12 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   }
 
   function saveExamDate() {
-    const next: Stored = { ...stored, examDate: draftDate || undefined, level: draftLevel };
+    const next: Stored = {
+      ...stored,
+      examDate: draftDate || undefined,
+      level: draftLevel,
+      startedAt: stored.startedAt ?? dateKey(new Date()),
+    };
     setStored(next);
     saveStored(next);
   }
