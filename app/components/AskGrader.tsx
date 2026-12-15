@@ -64,24 +64,24 @@ export default function AskGrader({
           value={question}
           onChange={(event) => setQuestion(event.target.value)}
           placeholder="مثال: ليه بنقول bin gegangen مش habe gegangen؟"
-          className="w-full border border-slate-300 rounded-xl px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none"
+          className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none"
         />
         <button
           type="submit"
           disabled={loading}
-          className="w-full bg-slate-900 hover:bg-slate-800 disabled:bg-slate-400 text-white text-sm font-semibold py-2.5 rounded-xl transition"
+          className="min-h-11 w-full bg-slate-900 hover:bg-slate-800 disabled:bg-slate-200 disabled:text-slate-600 text-sm font-semibold py-2 rounded-xl transition"
         >
           {loading ? "بيسأل…" : "اسأل"}
         </button>
       </form>
 
-      {error && <p className="text-sm text-red-600 bg-red-50 p-2.5 rounded-lg mt-2">{error}</p>}
+      {error && <p className="text-sm text-red-600 bg-red-50 p-2 rounded-lg mt-2">{error}</p>}
 
       {answer && (
-        <div className="mt-3 space-y-2">
+        <div className="mt-4 space-y-2">
           <p className="text-sm text-slate-800 leading-relaxed whitespace-pre-line">{answer.answer_ar}</p>
           {answer.example_de && (
-            <p dir="ltr" className="text-sm text-slate-700 bg-white border border-slate-200 rounded-lg p-2.5">
+            <p dir="ltr" className="text-sm text-slate-700 bg-white border border-slate-200 rounded-lg p-2">
               {answer.example_de}
             </p>
           )}

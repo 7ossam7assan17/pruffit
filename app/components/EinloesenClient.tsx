@@ -47,8 +47,8 @@ export default function EinloesenClient() {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">فعّل اشتراكك</h1>
-        <p className="mt-3 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
-        <Link href="/login" className="mt-5 inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
+        <p className="mt-4 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
+        <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
           تسجيل الدخول
         </Link>
         <TransferInstructions />
@@ -64,7 +64,7 @@ export default function EinloesenClient() {
       </p>
 
       {access && access.plan !== "free" && (
-        <p className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
+        <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
           عندك اشتراك شغّال دلوقتي ({access.plan}). الكود الجديد بيضيف المدة على نهاية الاشتراك الحالي.
         </p>
       )}
@@ -77,14 +77,14 @@ export default function EinloesenClient() {
             value={code}
             onChange={(event) => setCode(event.target.value)}
             placeholder="PF-XXXX-XXXX"
-            className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 font-mono"
+            className="mt-2 w-full rounded-xl border border-slate-300 px-4 py-2 font-mono"
           />
         </label>
-        {message && <p className="rounded-lg bg-slate-50 p-3 text-sm text-slate-800">{message}</p>}
+        {message && <p className="rounded-lg bg-slate-50 p-4 text-sm text-slate-800">{message}</p>}
         <button
           type="submit"
           disabled={busy}
-          className="w-full rounded-xl bg-blue-600 py-3 font-semibold text-white disabled:opacity-60"
+          className="w-full rounded-xl bg-blue-600 py-4 font-semibold text-white disabled:opacity-60"
         >
           {busy ? "بنفعّل…" : "فعّل الكود"}
         </button>

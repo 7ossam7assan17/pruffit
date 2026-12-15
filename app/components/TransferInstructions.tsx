@@ -26,7 +26,7 @@ export default function TransferInstructions() {
         الاشتراك: {number.format(plan.priceEGP)} جنيه / {plan.nameAr}
       </h2>
       <FoundingOffer plan={plan} />
-      <ol className="mt-3 list-decimal space-y-2 pr-5">
+      <ol className="mt-4 list-decimal space-y-2 pr-6">
         <li>
           ابعت على واتساب إيميل حسابك والباقة اللي عايزها، واستنى تأكيد السعر والميعاد قبل أي تحويل.
         </li>
@@ -36,7 +36,7 @@ export default function TransferInstructions() {
             <button
               type="button"
               onClick={() => void copy(MANUAL_PAYMENT.wallet, "wallet")}
-              className="inline-flex items-center gap-2 rounded-lg border border-amber-300 bg-white px-3 py-1.5 font-mono text-xs font-bold text-amber-900"
+              className="inline-flex items-center gap-2 rounded-lg border border-amber-300 bg-white px-4 py-2 font-mono text-xs font-bold text-amber-900"
             >
               فودافون كاش <span dir="ltr">{MANUAL_PAYMENT.wallet}</span>
               <span className="font-sans font-normal">{copied === "wallet" ? "اتنسخ" : "انسخ"}</span>
@@ -50,7 +50,7 @@ export default function TransferInstructions() {
           هيرجعلك كود تفعيل على واتساب. افتح «فعّل اشتراكك» وسجّل الدخول بنفس الإيميل وحط الكود، والامتحانات الكاملة هتفتح على حسابك فورًا.
         </li>
       </ol>
-      <a href={MANUAL_PAYMENT.whatsapp} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 font-semibold text-white hover:bg-emerald-700">
+      <a href={MANUAL_PAYMENT.whatsapp} target="_blank" rel="noopener noreferrer" className="min-h-11 mt-4 inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 font-semibold text-white hover:bg-emerald-700">
         واتساب <span dir="ltr">{MANUAL_PAYMENT.wallet}</span>
       </a>
       <p className="mt-2 text-xs">

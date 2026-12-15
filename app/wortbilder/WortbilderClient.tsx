@@ -109,7 +109,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
             <div className="min-[1025px]:hidden"><MobileMenu /></div>
             <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
           </div>
-          <div className="hidden min-[1025px]:flex items-center gap-3 text-xs font-medium text-slate-600">
+          <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
             <Link href="/start" className="hover:text-blue-600">أول أسبوع</Link>
           </div>
@@ -118,19 +118,19 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
 
       <div className="mx-auto max-w-5xl px-4 pt-6">
         <h1 className="text-2xl font-bold">بطاقات الكلمات بالصور</h1>
-        <p className="mt-1 text-sm text-slate-600">
+        <p className="mt-2 text-sm text-slate-600">
           <span dir="ltr" className="font-semibold">{words.length}</span> كلمة من مفردات الامتحان، مقسمة على{" "}
           <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها رسمة توضحها، والمعنى بالعربي، وجملة ألمانية صحيحة
           وترجمتها. الرسمات دي اتعملت للمنصة، مش صور من الإنترنت.
         </p>
 
-        <div className="mt-4 flex items-center justify-between gap-3">
+        <div className="mt-4 flex items-center justify-between gap-4">
           <h2 id="wortbilder-themes" className="font-semibold">اختار موضوع</h2>
           <button
             type="button"
             onClick={() => void selectTheme("alle")}
             aria-pressed={thema === "alle"}
-            className={`min-h-11 rounded-xl border px-3 text-xs font-semibold ${
+            className={`min-h-11 rounded-xl border px-4 text-xs font-semibold ${
               thema === "alle" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
             }`}
           >
@@ -149,12 +149,12 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
               aria-controls="wortbilder-panel"
               onClick={() => void selectTheme(item.id)}
               onKeyDown={(event) => void onTabKey(event, index)}
-              className={`min-h-11 min-w-0 break-words rounded-xl border px-1.5 py-2 text-center text-xs font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
+              className={`min-h-11 min-w-0 break-words rounded-xl border px-2 py-2 text-center text-xs font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
                 thema === item.id ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
               }`}
             >
               {item.ar}
-              <span dir="ltr" lang="de" className="mt-0.5 block text-[10px] leading-tight font-normal opacity-85">{item.de}</span>
+              <span dir="ltr" lang="de" className="mt-2 block text-xs leading-tight font-normal opacity-85">{item.de}</span>
             </button>
           ))}
         </div>
@@ -168,13 +168,13 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
           aria-label={thema === "alle" ? "كل الكلمات" : undefined}
           className="mt-4"
         >
-        <div className="grid grid-cols-1 gap-3 min-[361px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 min-[361px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
           {shown.slice(0, visible).map((wort) => (
-            <article key={wort.id} className="rounded-2xl border border-slate-200 bg-white p-3">
+            <article key={wort.id} className="rounded-2xl border border-slate-200 bg-white p-4">
               <div className="rounded-xl bg-slate-50 p-2">
                 <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={80} height={80} loading="lazy" unoptimized className="mx-auto h-20 w-20" />
               </div>
-              <div className="mt-2 flex items-center gap-1.5">
+              <div className="mt-2 flex items-center gap-2">
                 {speakButton(
                   `${wort.id}:wort`,
                   `${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort}`,
@@ -185,7 +185,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                   lang="de"
                   style={{ hyphens: "auto", WebkitHyphens: "auto" } as React.CSSProperties}
                   className={`min-w-0 flex-1 break-words text-right font-bold text-slate-900 ${
-                    wort.wort.length > 13 ? "text-[13px] leading-5" : "text-base"
+                    wort.wort.length > 13 ? "text-sm leading-5" : "text-base"
                   }`}
                 >
                   {wort.artikel ? `${wort.artikel} ` : ""}
@@ -193,7 +193,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                 </p>
               </div>
               <p className="text-sm text-slate-700">{wort.arabisch}</p>
-              <p className="mt-0.5 flex flex-wrap items-baseline gap-x-2 text-[11px] leading-5 text-slate-500">
+              <p className="mt-2 flex flex-wrap items-baseline gap-x-2 text-xs leading-5 text-slate-500">
                 {wort.plural ? (
                   <span className="break-words">
                     الجمع: <span dir="ltr">{wort.plural}</span>
@@ -204,11 +204,11 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                   صحح نطقك
                 </Link>
               </p>
-              <div className="mt-2 flex items-start gap-1.5">
+              <div className="mt-2 flex items-start gap-2">
                 {speakButton(`${wort.id}:satz`, wort.beispiel, "اسمع الجملة")}
                 <p dir="ltr" lang="de" className="min-w-0 flex-1 text-right text-xs leading-6 text-slate-700">{wort.beispiel}</p>
               </div>
-              <p className="text-[11px] leading-5 text-slate-500">{wort.beispielAr}</p>
+              <p className="text-xs leading-5 text-slate-500">{wort.beispielAr}</p>
             </article>
           ))}
         </div>

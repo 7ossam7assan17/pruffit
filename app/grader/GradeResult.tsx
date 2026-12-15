@@ -56,12 +56,12 @@ export default function GradeResultPanel({
       <div className="flex items-center justify-between border-b border-slate-100 pb-4">
         <div>
           <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
-          <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
+          <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
             {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
           </span>
         </div>
         <span
-          className={`px-4 py-1.5 rounded-full text-sm font-bold ${
+          className={`min-h-11 min-h-11 px-4 py-2 rounded-full text-sm font-bold ${
             result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
           }`}
         >
@@ -81,11 +81,11 @@ export default function GradeResultPanel({
         </div>
       )}
 
-      <div className="space-y-3">
+      <div className="space-y-4">
         <h2 className="font-bold text-sm text-slate-700">تقييم المعايير الأربعة:</h2>
         {Object.entries(result.criteria).map(([key, item]) => (
-          <div key={key} className="bg-slate-50 p-3 rounded-xl">
-            <div className="flex justify-between text-sm font-semibold mb-1">
+          <div key={key} className="bg-slate-50 p-4 rounded-xl">
+            <div className="flex justify-between text-sm font-semibold mb-2">
               <span>{CRITERIA_LABELS[key] || key}</span>
               <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
             </div>
@@ -95,13 +95,13 @@ export default function GradeResultPanel({
       </div>
 
       {result.corrections?.length > 0 && (
-        <div className="space-y-2.5">
+        <div className="space-y-2">
           <h2 className="font-bold text-sm text-slate-700">الأخطاء والتصحيح:</h2>
           {result.corrections.map((correction, index) => (
-            <div key={index} className="p-3 rounded-xl border border-slate-200 text-sm space-y-1">
+            <div key={index} className="p-4 rounded-xl border border-slate-200 text-sm space-y-2">
               <div dir="ltr" className="text-red-600 line-through">{correction.original}</div>
               <div dir="ltr" className="text-emerald-700 font-semibold">{correction.corrected}</div>
-              <p className="text-xs text-slate-600 pt-1">{correction.explanation_ar}</p>
+              <p className="text-xs text-slate-600 pt-2">{correction.explanation_ar}</p>
             </div>
           ))}
         </div>
@@ -124,7 +124,7 @@ export default function GradeResultPanel({
       )}
 
       {result.summary_advice_ar && (
-        <div className="p-3.5 rounded-xl bg-slate-100 text-xs text-slate-700 leading-relaxed">
+        <div className="p-4.5 rounded-xl bg-slate-100 text-xs text-slate-700 leading-relaxed">
           <strong>نصيحة سريعة:</strong> {result.summary_advice_ar}
         </div>
       )}

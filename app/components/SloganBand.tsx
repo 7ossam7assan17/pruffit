@@ -6,12 +6,12 @@ export default function SloganBand({ compact = false }: { compact?: boolean }) {
   return (
     <div
       className={`rounded-3xl bg-blue-600 text-center shadow-sm ${
-        compact ? "px-5 py-6 md:px-8 md:py-7" : "px-6 py-8 md:px-12 md:py-10"
+        compact ? "px-6 py-6 md:px-8 md:py-8" : "px-6 py-8 md:px-12 md:py-10"
       }`}
     >
       <p
         className={`font-bold text-white leading-relaxed ${
-          compact ? "text-sm md:text-base" : "text-base md:text-xl"
+          compact ? "text-sm md:text-base" : "text-base md:text-lg"
         }`}
       >
         {SUB}

@@ -52,17 +52,17 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
           امتحان <span dir="ltr" lang="de">{level}</span>
         </h2>
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="rounded-full bg-slate-100 px-2 py-1 text-slate-700">
+          <span className="rounded-full bg-slate-100 px-2 py-2 text-slate-700">
             الرسوم <span dir="ltr">{fmtPrice(price)}</span> جنيه
           </span>
-          <span className="rounded-full bg-slate-100 px-2 py-1 text-slate-700">
+          <span className="rounded-full bg-slate-100 px-2 py-2 text-slate-700">
             المواعيد المنشورة: <span dir="ltr">{dates.length}</span>
           </span>
           <OpenCount bookTos={dates.map((item) => item.bookTo)} />
         </div>
       </div>
 
-      <div className="mt-3 overflow-x-auto">
+      <div className="mt-4 overflow-x-auto">
         <table className="w-full min-w-[21rem] text-right text-xs sm:text-sm">
           <thead>
             <tr className="text-xs text-slate-500">
@@ -98,16 +98,16 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
         </table>
       </div>
 
-      <div className="mt-3 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap gap-2">
         <Link
           href="/plan"
-          className="rounded-xl bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800"
+          className="min-h-11 rounded-xl bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800"
         >
           ابدأ خطة من دلوقتي
         </Link>
         <Link
           href="/pruefung"
-          className="rounded-xl border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50"
+          className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50"
         >
           امتحان تجريبي كامل بالوقت
         </Link>
@@ -180,11 +180,11 @@ export default async function GoetheTerminePage() {
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-8">
       <nav className="text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">الرئيسية</Link>
-        <span className="mx-1">·</span>
+        <span className="mx-2">·</span>
         <Link href="/pruefung" className="hover:text-blue-700">امتحان كامل</Link>
       </nav>
 
-      <h1 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
+      <h1 className="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">
         مواعيد امتحان جوته في مصر ورسومه
       </h1>
       <p className="mt-2 text-sm leading-7 text-slate-700">
@@ -193,14 +193,14 @@ export default async function GoetheTerminePage() {
         آخر قراءة ليها.
       </p>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
-        <span className="rounded-full bg-slate-900 px-3 py-1 font-semibold text-white">
+      <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
+        <span className="rounded-full bg-slate-900 px-4 py-2 font-semibold text-white">
           آخر تحديث: {updatedLabel}
         </span>
-        <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
+        <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">
           المواعيد القادمة المنشورة: <span dir="ltr">{upcoming.length}</span>
         </span>
-        <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
+        <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">
           المصدر:{" "}
           <a href={GOETHE_SOURCE_URL} target="_blank" rel="noreferrer" className="underline">
             معهد جوته القاهرة
@@ -209,7 +209,7 @@ export default async function GoetheTerminePage() {
       </div>
 
       {(!data.ok || stale) && (
-        <div className="mt-3 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm leading-7 text-red-900">
+        <div className="mt-4 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm leading-7 text-red-900">
           {data.ok
             ? `المواعيد اللي تحت آخر تحديث ناجح ليها كان يوم ${updatedLabel} (${ageDays} يوم). المعهد بيغير المواعيد، فاتأكد من صفحته قبل ما تحجز.`
             : `آخر محاولة تحديث للمواعيد فشلت، واللي معروض هو آخر نسخة ناجحة من يوم ${updatedLabel}. اتأكد من صفحة المعهد قبل ما تحجز.`}
@@ -222,7 +222,7 @@ export default async function GoetheTerminePage() {
         <strong>رسوم امتحان <span dir="ltr" lang="de">B2</span> جوته:</strong>
         <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (زي ما منشور في بيانات
         المعهد، والرسوم ممكن تتغير).
-        <div className="mt-1 text-xs text-amber-800">
+        <div className="mt-2 text-xs text-amber-800">
           المواعيد والرسوم بتيجي من المعهد وبتتغير. اتأكد من صفحة المعهد الرسمية قبل ما تحوّل فلوس أو
           تحجز.
         </div>
@@ -236,7 +236,7 @@ export default async function GoetheTerminePage() {
 
       <section className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700">
         <h2 className="text-base font-bold text-slate-900">المصادر وإيه اللي متأكدين منه</h2>
-        <ul className="mt-2 list-disc space-y-1 pr-5">
+        <ul className="mt-2 list-disc space-y-2 pr-6">
           <li>
             المواعيد والرسوم ومواعيد قفل التسجيل من{" "}
             <a href={GOETHE_SOURCE_URL} target="_blank" rel="noreferrer" className="underline">

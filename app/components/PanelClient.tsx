@@ -335,10 +335,10 @@ export default function PanelClient() {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
-        <p className="mt-3 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
+        <p className="mt-4 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
         <Link
           href="/login"
-          className="mt-6 inline-flex rounded-xl bg-slate-900 px-5 py-3 text-white hover:bg-slate-800"
+          className="mt-6 inline-flex rounded-xl bg-slate-900 px-6 py-4 text-white hover:bg-slate-800"
         >
           تسجيل الدخول
         </Link>
@@ -350,7 +350,7 @@ export default function PanelClient() {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
-        <p className="mt-3 text-slate-600">
+        <p className="mt-4 text-slate-600">
           الحساب <span dir="ltr">{email}</span> مسجّل، بس مش من ضمن حسابات التأليف.
         </p>
       </main>
@@ -359,16 +359,16 @@ export default function PanelClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-6xl px-4 py-10">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-2 text-sm text-slate-500">
             التمارين بتتحفظ في قاعدة البيانات. المنشور بس اللي بيظهر للناس.
           </p>
         </div>
         <button
           onClick={startNew}
-          className="rounded-xl bg-slate-900 px-4 py-2 text-white hover:bg-slate-800"
+          className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-white hover:bg-slate-800"
         >
           تمرين جديد
         </button>
@@ -382,11 +382,11 @@ export default function PanelClient() {
             </p>
           )}
           {grouped.map(([key, list]) => (
-            <div key={key} className="rounded-2xl border border-slate-200 bg-white p-3">
-              <div dir="ltr" className="px-1 pb-2 text-xs font-semibold text-slate-500">
+            <div key={key} className="rounded-2xl border border-slate-200 bg-white p-4">
+              <div dir="ltr" className="px-2 pb-2 text-xs font-semibold text-slate-500">
                 {key}
               </div>
-              <ul className="space-y-1">
+              <ul className="space-y-2">
                 {list.map((row) => (
                   <li key={row.id}>
                     <button
@@ -412,9 +412,9 @@ export default function PanelClient() {
 
         <div className="space-y-6">
         <FoundingOfferCounter />
-        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">أكواد التفعيل</h2>
-          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <label className="block text-sm">
               <span className="text-slate-600">الباقة</span>
               <select
@@ -424,7 +424,7 @@ export default function PanelClient() {
                   setCodePlan(event.target.value);
                   if (plan) setCodeDays(plan.days);
                 }}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-2 py-2"
               >
                 {PLANS.map((plan) => (
                   <option key={plan.id} value={plan.id}>
@@ -440,7 +440,7 @@ export default function PanelClient() {
                 inputMode="numeric"
                 value={codeCount}
                 onChange={(event) => setCodeCount(Number(event.target.value.replace(/\D/g, "")) || 1)}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2 text-center"
               />
             </label>
             <label className="block text-sm">
@@ -450,7 +450,7 @@ export default function PanelClient() {
                 inputMode="numeric"
                 value={codeDays}
                 onChange={(event) => setCodeDays(Number(event.target.value.replace(/\D/g, "")) || 0)}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2 text-center"
               />
             </label>
             <label className="block text-sm">
@@ -460,7 +460,7 @@ export default function PanelClient() {
                 inputMode="numeric"
                 value={codeUses}
                 onChange={(event) => setCodeUses(Number(event.target.value.replace(/\D/g, "")) || 1)}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-center"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2 text-center"
               />
             </label>
           </div>
@@ -475,7 +475,7 @@ export default function PanelClient() {
               setGenerated(result.codes ?? []);
               setCodeMessage(`اتولّد ${result.codes?.length ?? 0} كود.`);
             }}
-            className="mt-3 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
+            className="mt-4 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
           >
             ولّد أكواد
           </button>
@@ -516,15 +516,15 @@ export default function PanelClient() {
           )}
 
           {generated.length > 0 && (
-            <div className="mt-3 rounded-xl bg-slate-50 p-3">
+            <div className="mt-4 rounded-xl bg-slate-50 p-4">
               <p className="text-xs text-slate-500">انسخهم دلوقتي — مش هيتعرضوا تاني في الصفحة دي.</p>
-              <ul dir="ltr" className="mt-2 space-y-1 font-mono text-sm text-slate-800">
+              <ul dir="ltr" className="mt-2 space-y-2 font-mono text-sm text-slate-800">
                 {generated.map((code) => (
                   <li key={code} className="flex items-center justify-between gap-2">
                     <span>{code}</span>
                     <button
                       onClick={() => void copy(code, code)}
-                      className="rounded-lg border border-slate-300 px-2 py-0.5 text-xs font-sans text-slate-700"
+                      className="rounded-lg border border-slate-300 px-2 py-2 text-xs font-sans text-slate-700"
                     >
                       نسخ
                     </button>
@@ -533,7 +533,7 @@ export default function PanelClient() {
               </ul>
               <button
                 onClick={() => void copy(generated.join("\n"), "all")}
-                className="mt-2 rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white"
+                className="mt-2 rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white"
               >
                 انسخ الكل
               </button>
@@ -546,15 +546,15 @@ export default function PanelClient() {
           )}
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر ٧ أيام</h2>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-2 text-sm text-slate-500">
             {viewsTotal > 0 ? `${viewsTotal} زيارة` : "مفيش زيارات مسجّلة لسه."}
           </p>
           {views.length > 0 && (
-            <ul className="mt-3 space-y-1 text-sm">
+            <ul className="mt-4 space-y-2 text-sm">
               {views.map((row) => (
-                <li key={row.path} className="flex items-center justify-between gap-3">
+                <li key={row.path} className="flex items-center justify-between gap-4">
                   <span className="truncate text-slate-700">
                     {row.path === "/" ? "الرئيسية" : row.path}
                   </span>
@@ -565,26 +565,26 @@ export default function PanelClient() {
           )}
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">الصوت — النهاردة</h2>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-2 text-sm text-slate-500">
             {audioStats
               ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الكاش، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`
               : "مفيش بيانات لسه."}
           </p>
-          <p className="mt-1 text-xs text-slate-400">
+          <p className="mt-2 text-xs text-slate-400">
             كل طلب للمزوّد بياكل من حصة المفتاح، والكاش بيوفّر الطلبات المتكررة.
           </p>
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block text-sm">
               <span className="text-slate-600">المستوى</span>
               <select
                 value={draft.level}
                 onChange={(e) => setDraft((d) => ({ ...d, level: e.target.value as Level }))}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2"
               >
                 {LEVELS.map((level) => (
                   <option key={level} value={level}>
@@ -598,7 +598,7 @@ export default function PanelClient() {
               <select
                 value={draft.section}
                 onChange={(e) => setSection(e.target.value as SectionKey)}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2"
               >
                 {SECTIONS.map((section) => (
                   <option key={section.key} value={section.key}>
@@ -614,7 +614,7 @@ export default function PanelClient() {
                 min={0}
                 value={draft.part}
                 onChange={(e) => setDraft((d) => ({ ...d, part: Number(e.target.value) }))}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2"
               />
             </label>
             <label className="block text-sm">
@@ -624,7 +624,7 @@ export default function PanelClient() {
                 min={0}
                 value={draft.position}
                 onChange={(e) => setDraft((d) => ({ ...d, position: Number(e.target.value) }))}
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2"
               />
             </label>
             <label className="block text-sm sm:col-span-2">
@@ -633,7 +633,7 @@ export default function PanelClient() {
                 value={draft.title}
                 onChange={(e) => setDraft((d) => ({ ...d, title: e.target.value }))}
                 dir="ltr"
-                className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
+                className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2"
               />
             </label>
           </div>
@@ -646,11 +646,11 @@ export default function PanelClient() {
               dir="ltr"
               rows={16}
               spellCheck={false}
-              className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-xs leading-5"
+              className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-2 font-mono text-xs leading-5"
             />
           </label>
 
-          <div className="mt-4 flex flex-wrap items-center gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-4">
             <label className="flex items-center gap-2 text-sm text-slate-700">
               <input
                 type="checkbox"
@@ -662,7 +662,7 @@ export default function PanelClient() {
             <button
               onClick={save}
               disabled={busy}
-              className="rounded-xl bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700 disabled:opacity-50"
+              className="min-h-11 rounded-xl bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700 disabled:opacity-50"
             >
               {draft.id ? "حفظ التعديل" : "إضافة"}
             </button>
@@ -670,7 +670,7 @@ export default function PanelClient() {
               <button
                 onClick={remove}
                 disabled={busy}
-                className="rounded-xl border border-rose-200 px-4 py-2 text-rose-700 hover:bg-rose-50 disabled:opacity-50"
+                className="min-h-11 rounded-xl border border-rose-200 px-4 py-2 text-rose-700 hover:bg-rose-50 disabled:opacity-50"
               >
                 مسح
               </button>

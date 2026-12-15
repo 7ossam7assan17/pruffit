@@ -19,7 +19,7 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
   const offer = plan.foundingOffer;
   if (!offer) {
     return (
-      <p className="mt-4 flex items-baseline gap-2.5">
+      <p className="mt-4 flex items-baseline gap-2">
         <span className="text-[2.5rem] font-bold leading-none tabular-nums">
           <bdi dir="ltr">{plan.priceEGP}</bdi>
         </span>
@@ -32,7 +32,7 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
   if (ended) {
     return (
       <div className="mt-4">
-        <p className="flex items-baseline gap-2.5">
+        <p className="flex items-baseline gap-2">
           <span className="text-[2.5rem] font-bold leading-none tabular-nums">
             <bdi dir="ltr">{plan.priceEGP}</bdi>
           </span>
@@ -45,7 +45,7 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
 
   return (
     <div className="mt-4">
-      <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+      <p className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
         <span className="text-[2.5rem] font-bold leading-none tabular-nums">
           <bdi dir="ltr">{offer.priceEGP}</bdi>
         </span>

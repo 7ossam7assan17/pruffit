@@ -125,17 +125,17 @@ export default function WoerterbuchClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <div className="flex items-center gap-3">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
+          <div className="flex items-center gap-4">
+            <span className="inline-flex items-center gap-2 text-xs font-semibold min-h-11 min-h-11 px-4 py-2 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
               قاموس · Wörterbuch
             </span>
-            <Link href="/karten" className="inline-flex min-h-6 items-center px-1 text-[11px] font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
+            <Link href="/karten" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
               بطاقاتي
             </Link>
-            <Link href="/fortschritt" className="inline-flex min-h-6 items-center px-1 text-[11px] font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
+            <Link href="/fortschritt" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
               تقدمي
             </Link>
           </div>
@@ -143,8 +143,8 @@ export default function WoerterbuchClient() {
       </header>
 
       <div className="max-w-3xl mx-auto px-4 mt-8">
-        <h1 className="text-xl font-bold mb-1">القاموس</h1>
-        <p className="text-sm text-slate-600 mb-5 leading-relaxed">
+        <h1 className="text-lg font-bold mb-2">القاموس</h1>
+        <p className="text-sm text-slate-600 mb-6 leading-relaxed">
           بحث ألماني ↔ عربي. المعنى الأساسي من ويكشنري الألماني (de.wiktionary.org) ومكتوب تحت كل كلمة. لو المصدر مفيهوش
           ترجمة عربية، بنعرض ترجمة آلية في بلوك منفصل ومكتوب عليها إنها آلية، عشان تفرق بين الاتنين دايماً.
         </p>
@@ -160,18 +160,18 @@ export default function WoerterbuchClient() {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="اكتب كلمة بالألماني أو بالعربي…"
-            className="flex-1 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none bg-white"
+            className="flex-1 border border-slate-300 rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none bg-white"
           />
           <button
             type="submit"
             disabled={loading}
-            className="bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold px-6 py-3 rounded-xl transition"
+            className="bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold px-6 py-4 rounded-xl transition"
           >
             {loading ? "بيدوّر…" : "دوّر"}
           </button>
         </form>
 
-        <div className="flex flex-wrap gap-2 mt-3">
+        <div className="flex flex-wrap gap-2 mt-4">
           {SUGGESTIONS.map((word) => (
             <button
               key={word}
@@ -180,37 +180,37 @@ export default function WoerterbuchClient() {
                 setQuery(word);
                 void search(word);
               }}
-              className="text-xs px-3 py-1.5 rounded-full border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-700 transition"
+              className="text-xs min-h-11 min-h-11 px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-700 transition"
             >
               {word}
             </button>
           ))}
         </div>
 
-        {error && <p className="mt-4 text-sm text-red-600 bg-red-50 p-3 rounded-xl">{error}</p>}
+        {error && <p className="mt-4 text-sm text-red-600 bg-red-50 p-4 rounded-xl">{error}</p>}
 
         {entry && (
           <div className="mt-6 bg-white border border-slate-200 rounded-2xl overflow-hidden card-soft animate-rise">
-            <div className="p-5 md:p-6">
+            <div className="p-6 md:p-6">
               <div className="flex items-start justify-between gap-4">
                 <div className="min-w-0">
-                  <p dir="ltr" className="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight break-words">
+                  <p dir="ltr" className="text-3xl md:text-[2.5rem] font-extrabold text-slate-900 leading-tight break-words">
                     {entry.article && <span className="text-blue-600">{entry.article} </span>}
                     {entry.word}
                   </p>
-                  <div className="flex flex-wrap items-center gap-2 mt-2.5 text-xs text-slate-600">
+                  <div className="flex flex-wrap items-center gap-2 mt-2 text-xs text-slate-600">
                     {entry.article && (
-                      <span className="bg-slate-100 rounded-md px-2 py-0.5">
+                      <span className="bg-slate-100 rounded-md px-2 py-2">
                         <span dir="ltr">{entry.article}</span>
                       </span>
                     )}
                     {entry.plural && (
-                      <span className="bg-slate-100 rounded-md px-2 py-0.5">
+                      <span className="bg-slate-100 rounded-md px-2 py-2">
                         Plural: <span dir="ltr" className="font-semibold">{entry.plural}</span>
                       </span>
                     )}
                     {entry.ipa && (
-                      <span dir="ltr" className="bg-slate-100 rounded-md px-2 py-0.5 text-slate-500">
+                      <span dir="ltr" className="bg-slate-100 rounded-md px-2 py-2 text-slate-500">
                         [{entry.ipa}]
                       </span>
                     )}
@@ -220,24 +220,24 @@ export default function WoerterbuchClient() {
                   type="button"
                   onClick={() => void play()}
                   disabled={voiceState === "loading"}
-                  className="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
+                  className="shrink-0 inline-flex items-center gap-2 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 min-h-11 min-h-11 px-4 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
                 >
                   {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
                 </button>
               </div>
               {limitNote ? <LimitNote text={limitNote} /> : null}
               {voiceNote ? (
-                <p className="mt-2 text-[11px] leading-5 text-amber-800">{voiceNote}</p>
+                <p className="mt-2 text-xs leading-5 text-amber-800">{voiceNote}</p>
               ) : null}
 
-              <div className="mt-5 border-t border-slate-100 pt-4">
+              <div className="mt-6 border-t border-slate-100 pt-4">
                 {hasDictionaryMeaning ? (
                   <>
-                    <p className="text-xs font-semibold text-slate-500 mb-1">المعنى بالعربي · من القاموس</p>
-                    <p className="text-xl font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>
+                    <p className="text-xs font-semibold text-slate-500 mb-2">المعنى بالعربي · من القاموس</p>
+                    <p className="text-lg font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>
                     {entry.examples.length > 0 && (
-                      <div className="mt-4 bg-slate-50 rounded-xl p-3.5">
-                        <p className="text-xs font-semibold text-slate-600 mb-1">مثال من المصدر</p>
+                      <div className="mt-4 bg-slate-50 rounded-xl p-4.5">
+                        <p className="text-xs font-semibold text-slate-600 mb-2">مثال من المصدر</p>
                         <p dir="ltr" className="text-sm text-slate-800 leading-relaxed">{entry.examples[0].de}</p>
                       </div>
                     )}
@@ -245,15 +245,15 @@ export default function WoerterbuchClient() {
                 ) : null}
 
                 {!hasDictionaryMeaning && hasMachine && machine && (
-                  <div className="mt-3 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-3.5">
-                    <p className="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-500 bg-white border border-slate-200 rounded-full px-2.5 py-0.5 mb-2">
+                  <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-4.5">
+                    <p className="inline-flex items-center gap-2 text-xs font-bold text-slate-500 bg-white border border-slate-200 rounded-full px-2 py-2 mb-2">
                       ترجمة آلية · مش من القاموس
                     </p>
                     <p className="text-lg font-bold text-slate-800 leading-snug">{machine.meanings.join(" ، ")}</p>
                     {machine.example_de && (
-                      <div className="mt-2.5">
+                      <div className="mt-2">
                         <p dir="ltr" className="text-sm text-slate-700">{machine.example_de}</p>
-                        <p className="text-xs text-slate-500 mt-0.5">{machine.example_ar}</p>
+                        <p className="text-xs text-slate-500 mt-2">{machine.example_ar}</p>
                       </div>
                     )}
                   </div>
@@ -261,16 +261,16 @@ export default function WoerterbuchClient() {
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-50 border-t border-slate-100 px-5 md:px-6 py-3">
+            <div className="flex flex-wrap items-center justify-between gap-4 bg-slate-50 border-t border-slate-100 px-6 md:px-6 py-4">
               <button
                 type="button"
                 onClick={() => saveWord(entry, machine)}
                 disabled={!hasDictionaryMeaning && !hasMachine}
-                className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-300 text-white px-4 py-2 rounded-lg transition"
+                className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-300 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
               >
                 {saved === entry.word ? "اتضافت لبطاقاتك ✓" : "ضيفها لبطاقات المراجعة"}
               </button>
-              <div className="flex items-center gap-3 text-xs text-slate-400">
+              <div className="flex items-center gap-4 text-xs text-slate-400">
                 {saved === entry.word && (
                   <Link href="/karten" className="text-blue-600 underline">
                     افتح بطاقاتي

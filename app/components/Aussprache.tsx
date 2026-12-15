@@ -140,21 +140,21 @@ export default function Aussprache({
   const wrong = result?.words.filter((word) => !word.ok) ?? [];
 
   return (
-    <div className={`rounded-xl border border-slate-200 bg-white ${compact ? "p-3" : "p-4"}`}>
+    <div className={`rounded-xl border border-slate-200 bg-white ${compact ? "p-4" : "p-4"}`}>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="text-xs font-bold text-slate-700">{labelAr}</p>
         <button
           type="button"
           onClick={() => void hear()}
-          className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-50"
+          className="rounded-lg border border-slate-300 px-2 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
         >
           {speaking ? "بيتكلم…" : "اسمع الصح"}
         </button>
       </div>
 
-      <p dir="ltr" className="mt-1 text-sm font-semibold text-slate-900">{activeTarget}</p>
+      <p dir="ltr" className="mt-2 text-sm font-semibold text-slate-900">{activeTarget}</p>
 
-      <p className="mt-2 text-[11px] leading-5 text-slate-500">
+      <p className="mt-2 text-xs leading-5 text-slate-500">
         قبل ما تسجل: المتصفح هيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، ٢٠ ثانية بحد أقصى.
       </p>
 
@@ -194,10 +194,10 @@ export default function Aussprache({
       {error && <p className="mt-2 text-xs text-red-600">{error}</p>}
 
       {result && (
-        <div className="mt-3 rounded-xl bg-slate-50 p-3">
+        <div className="mt-4 rounded-xl bg-slate-50 p-4">
           <div className="flex flex-wrap items-center gap-2">
             <span
-              className={`rounded-full px-3 py-1 text-sm font-bold ${
+              className={`rounded-full px-4 py-2 text-sm font-bold ${
                 result.score >= 80
                   ? "bg-emerald-100 text-emerald-800"
                   : result.score >= 50
@@ -206,25 +206,25 @@ export default function Aussprache({
               }`}
             >
               نطقك <span dir="ltr">{result.score}%</span>
-              <span className="text-[10px] font-normal"> (تقدير)</span>
+              <span className="text-xs font-normal"> (تقدير)</span>
             </span>
-            <span className="text-[11px] text-slate-500">
+            <span className="text-xs text-slate-500">
               <span dir="ltr">{result.words.filter((word) => word.ok).length}</span> من{" "}
               <span dir="ltr">{result.words.length}</span> كلمة صح
             </span>
           </div>
 
           {result.verdict_ar && <p className="mt-2 text-xs leading-6 text-slate-700">{result.verdict_ar}</p>}
-          <p className="mt-1 text-[10px] leading-5 text-slate-500">
+          <p className="mt-2 text-xs leading-5 text-slate-500">
             التقدير ده من اللي الـAI سمعه في تسجيلك، مش تقييم رسمي من جوته.
           </p>
 
           {result.words.length > 0 && (
-            <ul className="mt-2 flex flex-wrap gap-1.5">
+            <ul className="mt-2 flex flex-wrap gap-2">
               {result.words.map((word, index) => (
                 <li
                   key={`${word.target}-${index}`}
-                  className={`rounded-lg px-2 py-1 text-[11px] font-semibold ${
+                  className={`rounded-lg px-2 py-2 text-xs font-semibold ${
                     word.ok ? "bg-emerald-50 text-emerald-800 ring-1 ring-emerald-200" : "bg-rose-50 text-rose-800 ring-1 ring-rose-200"
                   }`}
                 >
@@ -238,9 +238,9 @@ export default function Aussprache({
           )}
 
           {wrong.length > 0 && (
-            <div className="mt-2 space-y-1">
+            <div className="mt-2 space-y-2">
               {wrong.map((word, index) => (
-                <p key={`${word.target}-tip-${index}`} className="text-[11px] leading-5 text-slate-600">
+                <p key={`${word.target}-tip-${index}`} className="text-xs leading-5 text-slate-600">
                   <span dir="ltr" className="font-bold text-slate-900">{word.target}</span>
                   {word.heard ? (
                     <span className="text-slate-500"> — طلعت <span dir="ltr">{word.heard}</span></span>
@@ -256,7 +256,7 @@ export default function Aussprache({
                   setRepeatTarget(wrong.map((word) => word.target).join(" "));
                   setResult(null);
                 }}
-                className="mt-1 min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white hover:bg-slate-800"
+                className="mt-2 min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white hover:bg-slate-800"
               >
                 عيد اللي غلط بس
               </button>

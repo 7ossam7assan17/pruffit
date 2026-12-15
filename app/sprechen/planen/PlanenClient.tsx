@@ -262,22 +262,22 @@ export default function Teil2Client() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">
+            <span className="text-xs font-medium bg-emerald-50 text-emerald-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             gemeinsam planen — Teil 1 الرسمي
             </span>
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/sprechen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               Sprechen Teil 1
             </Link>
-            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
@@ -287,10 +287,10 @@ export default function Teil2Client() {
       <div className="max-w-5xl mx-auto px-4 mt-8 grid lg:grid-cols-12 gap-6">
         <section className="lg:col-span-7 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md mb-3">
+            <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2 py-2 rounded-md mb-4">
               زي Goethe B1 – Teil 1: gemeinsam planen
             </span>
-            <h1 className="text-xl font-bold mb-3">خطّطوا مع بعض (Etwas gemeinsam planen)</h1>
+            <h1 className="text-lg font-bold mb-4">خطّطوا مع بعض (Etwas gemeinsam planen)</h1>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
               الشريك في الامتحان بيسألك ويقترح، وإنت بتردّ وتقترح. هنا الشريك ذكاء اصطناعي: بيكلّمك بالألماني بصوت، وبيردّ على اللي إنت قلته بالظبط. أربع جولات وبعدها التقييم.
             </p>
@@ -303,7 +303,7 @@ export default function Teil2Client() {
               <p className="text-sm font-semibold mb-2">النقاط اللي المفروض تتفقوا عليها:</p>
               <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {KEYWORDS.map((item) => (
-                  <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-3 py-2">
+                  <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2">
                     <span dir="ltr" className="font-semibold text-slate-800">{item.de}</span>
                     <span className="text-slate-500"> — {item.ar}</span>
                   </li>
@@ -316,7 +316,7 @@ export default function Teil2Client() {
             <div className="flex items-center justify-between mb-4">
               <h2 className="font-bold">المحادثة</h2>
               {started && (
-                <span className="text-xs font-medium bg-slate-100 px-3 py-1 rounded-full">
+                <span className="text-xs font-medium bg-slate-100 min-h-11 min-h-11 px-4 py-2 rounded-full">
                   الجولة {Math.min(turn + (result ? 0 : 1), MAX_TURNS)} من {MAX_TURNS}
                 </span>
               )}
@@ -326,24 +326,24 @@ export default function Teil2Client() {
               <button
                 type="button"
                 onClick={startConversation}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 ابدأ المحادثة
               </button>
             )}
 
             {started && (
-              <div className="space-y-3">
+              <div className="space-y-4">
                 {history.map((item, index) => (
                   <div
                     key={index}
                     className={
                       item.role === "partner"
-                        ? "p-3.5 rounded-xl bg-blue-50/70 border border-blue-100"
-                        : "p-3.5 rounded-xl bg-slate-50 border border-slate-200"
+                        ? "p-4.5 rounded-xl bg-blue-50/70 border border-blue-100"
+                        : "p-4.5 rounded-xl bg-slate-50 border border-slate-200"
                     }
                   >
-                    <div className="flex items-center justify-between mb-1">
+                    <div className="flex items-center justify-between mb-2">
                       <span className="text-xs font-bold text-slate-500">
                         {item.role === "partner" ? "الشريك" : "إجابتك"}
                       </span>
@@ -363,7 +363,7 @@ export default function Teil2Client() {
                 ))}
                 {busy && <p className="text-sm text-slate-500">لحظة…</p>}
                 {voiceError && (
-                  <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-3 leading-relaxed">
+                  <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-4 leading-relaxed">
                     {voiceError}
                   </p>
                 )}
@@ -376,7 +376,7 @@ export default function Teil2Client() {
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <div className="flex items-center justify-between mb-4">
               <h2 className="font-bold">دورك</h2>
-              <span dir="ltr" className="text-xs font-mono bg-slate-100 px-3 py-1 rounded-full font-bold">
+              <span dir="ltr" className="text-xs font-mono bg-slate-100 min-h-11 min-h-11 px-4 py-2 rounded-full font-bold">
                 {minutes}:{secs} / 00:45
               </span>
             </div>
@@ -387,7 +387,7 @@ export default function Teil2Client() {
               <button
                 type="button"
                 onClick={startRecording}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 سجّل ردّك
               </button>
@@ -397,27 +397,27 @@ export default function Teil2Client() {
               <button
                 type="button"
                 onClick={stopRecording}
-                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3.5 rounded-xl transition"
+                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 وقّف التسجيل
               </button>
             )}
 
-            {busy && <p className="text-sm text-slate-500 text-center py-3">بنجهز رد الشريك…</p>}
+            {busy && <p className="text-sm text-slate-500 text-center py-4">بنجهز رد الشريك…</p>}
 
             {result && (
               <button
                 type="button"
                 onClick={restart}
-                className="w-full bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+                className="w-full bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
                 ابدأ محادثة جديدة
               </button>
             )}
 
-            {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mt-3">{error}</p>}
+            {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-4">{error}</p>}
 
-            <p className="text-xs text-slate-500 mt-3 leading-relaxed">
+            <p className="text-xs text-slate-500 mt-4 leading-relaxed">
               سجّل ٢٠–٤٥ ثانية في كل جولة: اقترح، ووافق أو اعترض، واسأل سؤال.
             </p>
           </div>
@@ -427,12 +427,12 @@ export default function Teil2Client() {
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
                   <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
-                  <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
+                  <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
                 </div>
                 <span
-                  className={`px-4 py-1.5 rounded-full text-sm font-bold ${
+                  className={`min-h-11 min-h-11 px-4 py-2 rounded-full text-sm font-bold ${
                     result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
                   }`}
                 >
@@ -440,11 +440,11 @@ export default function Teil2Client() {
                 </span>
               </div>
 
-              <div className="space-y-3">
+              <div className="space-y-4">
                 <h2 className="font-bold text-sm text-slate-700">تقييم المعايير الأربعة:</h2>
                 {Object.entries(result.criteria).map(([key, item]) => (
-                  <div key={key} className="bg-slate-50 p-3 rounded-xl">
-                    <div className="flex justify-between text-sm font-semibold mb-1">
+                  <div key={key} className="bg-slate-50 p-4 rounded-xl">
+                    <div className="flex justify-between text-sm font-semibold mb-2">
                       <span>{CRITERIA_LABELS[key] || key}</span>
                       <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
                     </div>
@@ -456,27 +456,27 @@ export default function Teil2Client() {
               {result.cooperation_ar && (
                 <div>
                   <h2 className="font-bold text-sm text-slate-700 mb-2">التعاون والتفاعل:</h2>
-                  <p className="p-3.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-sm text-slate-700 leading-relaxed">
+                  <p className="p-4.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-sm text-slate-700 leading-relaxed">
                     {result.cooperation_ar}
                   </p>
                 </div>
               )}
 
               {result.corrections?.length > 0 && (
-                <div className="space-y-2.5">
+                <div className="space-y-2">
                   <h2 className="font-bold text-sm text-slate-700">الأخطاء والتصحيح:</h2>
                   {result.corrections.map((correction, index) => (
-                    <div key={index} className="p-3 rounded-xl border border-slate-200 text-sm space-y-1">
+                    <div key={index} className="p-4 rounded-xl border border-slate-200 text-sm space-y-2">
                       <div dir="ltr" className="text-red-600 line-through">{correction.original}</div>
                       <div dir="ltr" className="text-emerald-700 font-semibold">{correction.corrected}</div>
-                      <p className="text-xs text-slate-600 pt-1">{correction.explanation_ar}</p>
+                      <p className="text-xs text-slate-600 pt-2">{correction.explanation_ar}</p>
                     </div>
                   ))}
                 </div>
               )}
 
               {result.feedback_ar && (
-                <div className="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
+                <div className="p-4.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
                   {result.feedback_ar}
                 </div>
               )}

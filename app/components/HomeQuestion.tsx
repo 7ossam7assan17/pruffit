@@ -83,9 +83,9 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
     const wrong = items.filter((entry) => answers[entry.id] && !answers[entry.id].correct);
     const weakest = wrong[0];
     return (
-      <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-5">
+      <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-6">
         <p className="text-sm font-normal text-slate-500">نتيجة سريعة</p>
-        <p className="mt-1 text-2xl font-bold text-slate-900">
+        <p className="mt-2 text-2xl font-bold text-slate-900">
           <span dir="ltr">{correctCount}</span> من <span dir="ltr">{items.length}</span>
         </p>
         {correctCount === items.length ? (
@@ -104,7 +104,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي ١٥ سؤال بيدور على مستواك من A1 لـB2.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <Link href="/signup" className="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-800">
+          <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-blue-700 px-6 py-2 text-sm font-bold text-white hover:bg-blue-800">
             اعمل حسابك وكمّل
           </Link>
           <Link href="/einstufung" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
@@ -128,15 +128,15 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
   }
 
   return (
-    <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-5">
+    <div className="rounded-lg border border-slate-200 bg-white p-4 text-right sm:p-6">
       <div className="flex items-center justify-between gap-2">
         <span className="text-xs font-normal text-slate-500">
           سؤال حقيقي من القراءة — <span dir="ltr">{index + 1}</span> من <span dir="ltr">{items.length}</span>
         </span>
         <span dir="ltr" className="text-xs font-normal text-slate-500">{item.level}</span>
       </div>
-      <p dir="ltr" className="mt-3 text-sm font-bold leading-7 text-slate-900">{item.text}</p>
-      <div className="mt-3 space-y-2">
+      <p dir="ltr" className="mt-4 text-sm font-bold leading-7 text-slate-900">{item.text}</p>
+      <div className="mt-4 space-y-2">
         {item.options.map((option, optionIndex) => {
           const isPicked = picked === optionIndex;
           const isRight = answered ? answered.correctIndex === optionIndex : false;
@@ -155,7 +155,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
               type="button"
               disabled={Boolean(answered)}
               onClick={() => setPicked(optionIndex)}
-              className={`block w-full rounded-lg border px-3 py-2.5 text-right text-sm font-normal transition ${tone}`}
+              className={`block min-h-11 w-full rounded-lg border px-4 py-2 text-right text-sm font-normal transition ${tone}`}
             >
               <span dir="ltr">{option}</span>
             </button>
@@ -170,20 +170,20 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           type="button"
           onClick={() => void check()}
           disabled={picked === null || loading}
-          className="mt-3 w-full rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-800 disabled:bg-slate-300 sm:w-auto"
+          className="mt-4 min-h-11 w-full rounded-lg bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800 disabled:bg-slate-200 disabled:text-slate-600 sm:w-auto"
         >
           {loading ? "بنصحح…" : "شوف التصحيح"}
         </button>
       ) : (
-        <div className="mt-3 rounded-lg bg-slate-50 p-3">
+        <div className="mt-4 rounded-lg bg-slate-50 p-4">
           <p className={`text-sm font-bold ${answered.correct ? "text-emerald-700" : "text-rose-700"}`}>
             {answered.correct ? "صح." : "غلط."}
           </p>
-          <p className="mt-1 text-xs leading-6 text-slate-700">{answered.why}</p>
+          <p className="mt-2 text-xs leading-6 text-slate-700">{answered.why}</p>
           <button
             type="button"
             onClick={next}
-            className="mt-3 w-full rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-800 sm:w-auto"
+            className="mt-4 min-h-11 w-full rounded-lg bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800 sm:w-auto"
           >
             {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل ٣ أسئله وشوف مستواك" : "السؤال اللي بعده"}
           </button>

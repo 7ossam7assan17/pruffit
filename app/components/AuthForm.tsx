@@ -106,10 +106,10 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 flex flex-col">
       <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <Link href="/karten" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
             بطاقاتي
           </Link>
         </div>
@@ -117,46 +117,46 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
       <div className="flex-1 flex items-start justify-center px-4 py-10">
         <div className="w-full max-w-md bg-white p-6 rounded-2xl border border-slate-200">
-          <h1 className="text-xl font-bold mb-1">{isSignup ? "حساب جديد" : "تسجيل الدخول"}</h1>
-          <p className="text-sm text-slate-600 mb-5 leading-relaxed">
+          <h1 className="text-lg font-bold mb-2">{isSignup ? "حساب جديد" : "تسجيل الدخول"}</h1>
+          <p className="text-sm text-slate-600 mb-6 leading-relaxed">
             {isSignup
               ? "حسابك بيحفظ بطاقاتك، فتفتح من أي موبايل أو كمبيوتر."
               : "ادخل عشان تلاقي بطاقاتك على أي جهاز."}
           </p>
 
-          <form onSubmit={submit} className="space-y-3">
+          <form onSubmit={submit} className="space-y-4">
             <div>
-              <label className="block text-sm font-semibold mb-1.5">الإيميل</label>
+              <label className="block text-sm font-semibold mb-2">الإيميل</label>
               <input
                 type="email"
                 dir="ltr"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
-                className="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
                 placeholder="you@example.com"
                 autoComplete="email"
               />
             </div>
             <div>
-              <label className="block text-sm font-semibold mb-1.5">كلمة السر</label>
+              <label className="block text-sm font-semibold mb-2">كلمة السر</label>
               <input
                 type="password"
                 dir="ltr"
                 value={password}
                 onChange={(event) => setPassword(event.target.value)}
-                className="w-full border border-slate-300 rounded-xl px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
                 placeholder="٦ حروف على الأقل"
                 autoComplete={isSignup ? "new-password" : "current-password"}
               />
             </div>
 
-            {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
-            {notice && <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg">{notice}</p>}
+            {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg">{error}</p>}
+            {notice && <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg">{notice}</p>}
 
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-slate-200 disabled:text-slate-600 font-semibold py-4 rounded-xl transition"
             >
               {loading ? "لحظة…" : isSignup ? "اعمل الحساب" : "ادخل"}
             </button>

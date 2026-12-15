@@ -78,9 +78,9 @@ export default function AuthStatus() {
   }
 
   return (
-    <div className="flex items-center gap-3 text-xs font-semibold">
-      <Link href="/login" className="text-slate-600 hover:text-blue-600">دخول</Link>
-      <Link href="/signup" className="text-blue-600 hover:text-blue-700">حساب جديد</Link>
+    <div className="flex items-center gap-4 text-xs font-semibold">
+      <Link href="/login" className="flex min-h-11 items-center px-2 text-slate-600 hover:text-blue-600">دخول</Link>
+      <Link href="/signup" className="flex min-h-11 items-center px-2 text-blue-600 hover:text-blue-700">حساب جديد</Link>
     </div>
   );
 }

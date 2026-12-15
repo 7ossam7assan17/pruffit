@@ -112,8 +112,8 @@ export default function ResetPasswordClient() {
 
       {(phase === "expired" || phase === "error") && (
         <div className="mt-4 space-y-4">
-          <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">{message}</p>
-          <Link href="/login" className="inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
+          <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{message}</p>
+          <Link href="/login" className="min-h-11 inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
             رجوع لتسجيل الدخول
           </Link>
         </div>
@@ -129,7 +129,7 @@ export default function ResetPasswordClient() {
               onChange={(event) => setPassword(event.target.value)}
               disabled={phase !== "ready"}
               autoComplete="new-password"
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2"
+              className="mt-2 w-full rounded-xl border border-slate-300 px-4 py-2"
             />
           </label>
           <label className="block text-sm">
@@ -140,7 +140,7 @@ export default function ResetPasswordClient() {
               onChange={(event) => setConfirm(event.target.value)}
               disabled={phase !== "ready"}
               autoComplete="new-password"
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2"
+              className="mt-2 w-full rounded-xl border border-slate-300 px-4 py-2"
             />
           </label>
           {message && (
@@ -149,7 +149,7 @@ export default function ResetPasswordClient() {
           <button
             type="submit"
             disabled={phase !== "ready"}
-            className="w-full rounded-xl bg-blue-600 py-3 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-blue-600 py-4 font-semibold text-white disabled:opacity-60"
           >
             {phase === "saving" ? "بنحفظ…" : "احفظ كلمة السر"}
           </button>

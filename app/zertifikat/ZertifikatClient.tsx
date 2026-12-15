@@ -55,7 +55,7 @@ export default function ZertifikatClient() {
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">شهادة PrüfFit</span>
+          <span className="rounded-full bg-blue-50 px-4 py-2 text-xs font-medium text-blue-700">شهادة PrüfFit</span>
         </div>
       </header>
 
@@ -66,20 +66,20 @@ export default function ZertifikatClient() {
           <>
             <div className="rounded-lg border border-slate-200 bg-white p-6 print:border-slate-400">
               <p className="text-xs font-normal text-slate-500">PrüfFit</p>
-              <h1 className="mt-1 text-xl font-bold text-slate-900">شهادة جاهزية امتحان جوته B1</h1>
-              <p className="mt-3 text-sm font-normal text-slate-600">الاسم: <span className="font-bold text-slate-900">{name}</span></p>
-              <p className="mt-1 text-sm font-normal text-slate-600">التاريخ: {today}</p>
+              <h1 className="mt-2 text-lg font-bold text-slate-900">شهادة جاهزية امتحان جوته B1</h1>
+              <p className="mt-4 text-sm font-normal text-slate-600">الاسم: <span className="font-bold text-slate-900">{name}</span></p>
+              <p className="mt-2 text-sm font-normal text-slate-600">التاريخ: {today}</p>
 
-              <dl className="mt-5 divide-y divide-slate-200 border-y border-slate-200">
+              <dl className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
                 {PARTS.map((part) => (
-                  <div key={part.key} className="flex items-center justify-between gap-3 py-2 text-sm">
+                  <div key={part.key} className="flex items-center justify-between gap-4 py-2 text-sm">
                     <dt className="font-normal text-slate-700"><span dir="ltr">{part.de}</span> — {part.ar}</dt>
                     <dd className="font-normal text-slate-700">
                       {typeof values[part.key] === "number" ? <span dir="ltr">{values[part.key]} / 100</span> : "—"}
                     </dd>
                   </div>
                 ))}
-                <div className="flex items-center justify-between gap-3 py-2 text-sm">
+                <div className="flex items-center justify-between gap-4 py-2 text-sm">
                   <dt className="font-bold text-slate-900">درجة PrüfFit</dt>
                   <dd className="font-bold text-slate-900">{total === null ? "—" : <span dir="ltr">{total} / 100</span>}</dd>
                 </div>
@@ -94,21 +94,21 @@ export default function ZertifikatClient() {
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="mt-4 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-800 print:hidden"
+                  className="mt-4 rounded-lg bg-blue-700 px-6 py-2 text-sm font-bold text-white hover:bg-blue-800 print:hidden"
                 >
                   نزّلها PDF
                 </button>
               ) : (
-                <div className="mt-4 rounded-lg bg-slate-50 p-3 print:hidden">
+                <div className="mt-4 rounded-lg bg-slate-50 p-4 print:hidden">
                   <p className="text-sm font-bold text-slate-900">الشهادة لسه مقفولة</p>
-                  <p className="mt-1 text-xs leading-6 text-slate-600">
+                  <p className="mt-2 text-xs leading-6 text-slate-600">
                     محتاجة ٦٠ من ١٠٠ في الأجزاء الأربعة. الناقص:{" "}
                     {PARTS.filter((part) => (values[part.key] ?? 0) < PASS)
                       .map((part) => part.ar)
                       .join("، ")}
                     .
                   </p>
-                  <div className="mt-2 flex flex-wrap gap-3 text-sm">
+                  <div className="mt-2 flex flex-wrap gap-4 text-sm">
                     <Link href="/lesen" className="font-bold text-blue-700 underline">القراءة</Link>
                     <Link href="/hoeren" className="font-bold text-blue-700 underline">الاستماع</Link>
                     <Link href="/grader" className="font-bold text-blue-700 underline">الكتابة</Link>
@@ -118,7 +118,7 @@ export default function ZertifikatClient() {
               )}
             </div>
 
-            <p className="mt-3 text-center text-xs text-slate-500 print:hidden">
+            <p className="mt-4 text-center text-xs text-slate-500 print:hidden">
               عايز تعرف ناقصك كام؟ صفحة <Link href="/fortschritt" className="font-bold text-blue-700 underline">تقدمي</Link> فيها درجة PrüfFit وكل جزء.
             </p>
           </>

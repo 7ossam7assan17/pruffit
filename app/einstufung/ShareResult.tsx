@@ -122,15 +122,15 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
 
   return (
     <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-      <h2 className="font-bold mb-1">شارك نتيجتك</h2>
-      <p className="text-xs text-slate-500 mb-3">
+      <h2 className="font-bold mb-2">شارك نتيجتك</h2>
+      <p className="text-xs text-slate-500 mb-4">
         صورة فيها مستواك واسم الموقع، أو لينك بيفتح نفس النتيجة.
       </p>
       <div className="flex flex-wrap gap-2">
         <button
           type="button"
           onClick={shareImage}
-          className="text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-white px-4 py-2 rounded-lg transition"
+          className="min-h-11 text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
         >
           شاركها كصورة
         </button>
@@ -138,19 +138,19 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
           href={whatsapp}
           target="_blank"
           rel="noreferrer"
-          className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg transition"
+          className="min-h-11 text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
         >
           واتساب
         </a>
         <button
           type="button"
           onClick={copyLink}
-          className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition"
+          className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
         >
           انسخ لينك النتيجة
         </button>
       </div>
-      {note && <p className="text-[11px] text-slate-500 mt-2 break-all">{note}</p>}
+      {note && <p className="text-xs text-slate-500 mt-2 break-all">{note}</p>}
       <canvas ref={canvasRef} className="hidden" />
     </div>
   );

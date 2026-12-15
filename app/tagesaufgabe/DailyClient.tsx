@@ -53,15 +53,15 @@ export default function DailyClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-amber-50 text-amber-700 px-3 py-1 rounded-full">تحدي اليوم</span>
+            <span className="text-xs font-medium bg-amber-50 text-amber-700 min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/plan" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطة الأسبوع</Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">تقدمي</Link>
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطة الأسبوع</Link>
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">تقدمي</Link>
           </div>
         </div>
       </header>
@@ -70,29 +70,29 @@ export default function DailyClient() {
         <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <p className="text-xs text-slate-500 mb-1">{task.date}</p>
-              <h1 className="text-xl font-bold mb-1">تحدي اليوم</h1>
+              <p className="text-xs text-slate-500 mb-2">{task.date}</p>
+              <h1 className="text-lg font-bold mb-2">تحدي اليوم</h1>
               <p className="text-sm text-slate-600 leading-relaxed">
                 أربع أسئلة من نص قراءة حقيقي. بيتغير كل يوم، والستريك بيزيد لما تحله كل يوم.
               </p>
             </div>
             <div className="text-center shrink-0">
               <div className="text-3xl font-extrabold text-amber-500">{streak.count}</div>
-              <div className="text-[10px] text-slate-500">يوم ورا يوم</div>
-              <div className="text-[10px] text-slate-400 mt-1">أفضل: {streak.best}</div>
+              <div className="text-xs text-slate-500">يوم ورا يوم</div>
+              <div className="text-xs text-slate-400 mt-2">أفضل: {streak.best}</div>
             </div>
           </div>
           {doneToday && (
-            <p className="text-xs text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-2 mt-3">
+            <p className="text-xs text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-2 mt-4">
               خلصت تحدي النهارده ✓ — تعال بكرة تكمّل الستريك.
             </p>
           )}
         </div>
 
         <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-          <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center justify-between mb-4">
             <h2 dir="ltr" className="text-sm font-bold text-slate-800 text-left">{task.title}</h2>
-            <span dir="ltr" className="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">{task.level}</span>
+            <span dir="ltr" className="text-xs font-bold bg-slate-100 text-slate-600 px-2 py-2 rounded-full">{task.level}</span>
           </div>
 
           <div className="space-y-4">
@@ -114,7 +114,7 @@ export default function DailyClient() {
                         disabled={submitted}
                         onClick={() => setAnswers((prev) => ({ ...prev, [question.id]: index }))}
                         dir="ltr"
-                        className={`w-full text-left px-4 py-2.5 rounded-xl border text-sm transition ${style}`}
+                        className={`w-full text-left min-h-11 min-h-11 px-4 py-2 rounded-xl border text-sm transition ${style}`}
                       >
                         {option}
                       </button>
@@ -122,7 +122,7 @@ export default function DailyClient() {
                   })}
                 </div>
                 {submitted && (
-                  <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{question.explanation_ar}</p>
+                  <p className="text-xs text-slate-600 mt-2 leading-relaxed">{question.explanation_ar}</p>
                 )}
               </div>
             ))}
@@ -133,21 +133,21 @@ export default function DailyClient() {
               type="button"
               onClick={submit}
               disabled={answered < total}
-              className="w-full mt-4 bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white font-semibold py-3 rounded-xl transition"
+              className="w-full mt-4 bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white font-semibold py-4 rounded-xl transition"
             >
               {answered < total ? `جاوب ${total - answered} كمان` : "اعتمد الإجابات"}
             </button>
           ) : (
-            <div className="mt-4 space-y-3">
+            <div className="mt-4 space-y-4">
               <div className="bg-slate-50 rounded-xl p-4 text-center">
-                <p className="text-xs text-slate-500 mb-1">نتيجة النهارده</p>
+                <p className="text-xs text-slate-500 mb-2">نتيجة النهارده</p>
                 <p dir="ltr" className="text-2xl font-extrabold">{correct} / {total}</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-2">
-                <Link href="/plan" className="flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-xl transition">
+                <Link href="/plan" className="min-h-11 flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-xl transition">
                   خطة الأسبوع
                 </Link>
-                <Link href="/lesen" className="flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 font-semibold py-2.5 rounded-xl transition">
+                <Link href="/lesen" className="min-h-11 flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 font-semibold py-2 rounded-xl transition">
                   نص تاني من Lesen
                 </Link>
               </div>
@@ -155,7 +155,7 @@ export default function DailyClient() {
           )}
         </div>
 
-        <div className="bg-white border border-slate-200 rounded-2xl p-5 card-soft flex items-center gap-4">
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft flex items-center gap-4">
           <Mark className="w-14 shrink-0" />
           <p className="text-xs text-slate-600 leading-relaxed">
             التحدي بياخد من نصوص القراءة الموجودة، مش أسئلة مخترعة. الستريك بيتحفظ على جهازك، وبيتصفّر لو فوّت يوم.

@@ -81,35 +81,35 @@ export default function KartenClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-4">
             <AuthStatus />
-            <span className="text-xs font-medium bg-amber-50 text-amber-700 px-3 py-1 rounded-full">
+            <span className="text-xs font-medium bg-amber-50 text-amber-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             بطاقاتي — للمراجعة
             </span>
             </div>
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
         </div>
       </header>
 
-      <div className="max-w-3xl mx-auto px-4 mt-8 space-y-5">
+      <div className="max-w-3xl mx-auto px-4 mt-8 space-y-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200">
-          <h1 className="text-xl font-bold mb-2">بطاقاتي</h1>
+          <h1 className="text-lg font-bold mb-2">بطاقاتي</h1>
           <p className="text-sm text-slate-600 leading-relaxed">
             كل خطأ بيتصحح في أي مصحح على الموقع بيتحفظ هنا لوحده. راجع البطاقات المستحقة، اكتب الجملة الصح، وبعدها قيّم نفسك: سهلة ولا صعبة.
           </p>
-          <div className="flex flex-wrap gap-3 mt-4">
+          <div className="flex flex-wrap gap-4 mt-4">
             <span className="text-sm bg-slate-100 rounded-xl px-4 py-2">
               إجمالي البطاقات: <strong>{total}</strong>
             </span>
@@ -122,12 +122,12 @@ export default function KartenClient() {
         {ready && total === 0 && (
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
             <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-blue-600 underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-blue-600 underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
-            <p className="mt-4 rounded-xl bg-blue-50 p-3 text-sm text-blue-900">
+            <p className="mt-4 rounded-xl bg-blue-50 p-4 text-sm text-blue-900">
               عندك النهاردة مجانًا: ٣ تصحيحات كتابة + قراءة من غير حد + نصين استماع.
             </p>
             <Link
               href="/preise"
-              className="mt-3 inline-block rounded-xl border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50"
+              className="min-h-11 mt-4 inline-block rounded-xl border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50"
             >
               شوف الباقات
             </Link>
@@ -136,7 +136,7 @@ export default function KartenClient() {
 
         {ready && total > 0 && due === 0 && !finished && (
           <div className="bg-white p-8 rounded-2xl border border-slate-200 text-center">
-            <p className="text-slate-700 font-semibold mb-1">مفيش بطاقات مستحقة النهاردة.</p>
+            <p className="text-slate-700 font-semibold mb-2">مفيش بطاقات مستحقة النهاردة.</p>
             <p className="text-sm text-slate-500">أقرب مراجعة جاية بكرة أو بعد كام يوم حسب تقييمك.</p>
             <button
               type="button"
@@ -173,14 +173,14 @@ export default function KartenClient() {
                     rows={3}
                     value={attempt}
                     onChange={(event) => setAttempt(event.target.value)}
-                    className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                    className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
                     placeholder="Schreib die richtige Version…"
                   />
                 </div>
                 <button
                   type="button"
                   onClick={reveal}
-                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
                 >
                   شوف الإجابة
                 </button>
@@ -188,7 +188,7 @@ export default function KartenClient() {
             )}
 
             {revealed && (
-              <div className="space-y-3">
+              <div className="space-y-4">
                 <div>
                   <h2 className="text-sm font-semibold text-slate-700 mb-2">الجملة الصح:</h2>
                   <p dir="ltr" className="p-4 rounded-xl bg-emerald-50 border border-emerald-100 text-slate-800 text-sm">
@@ -203,7 +203,7 @@ export default function KartenClient() {
                 )}
 
                 {current.note && (
-                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 leading-relaxed">
+                  <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 leading-relaxed">
                     <strong>الشرح:</strong> {current.note}
                   </div>
                 )}
@@ -212,14 +212,14 @@ export default function KartenClient() {
                   <button
                     type="button"
                     onClick={() => rate("easy")}
-                    className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-xl transition"
+                    className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 rounded-xl transition"
                   >
                     سهلة
                   </button>
                   <button
                     type="button"
                     onClick={() => rate("hard")}
-                    className="flex-1 bg-amber-500 hover:bg-amber-600 text-white font-semibold py-3 rounded-xl transition"
+                    className="flex-1 bg-amber-500 hover:bg-amber-600 text-white font-semibold py-4 rounded-xl transition"
                   >
                     صعبة
                   </button>
@@ -233,7 +233,7 @@ export default function KartenClient() {
         )}
 
         {finished && (
-          <div className="bg-white p-8 rounded-2xl border border-slate-200 text-center space-y-3">
+          <div className="bg-white p-8 rounded-2xl border border-slate-200 text-center space-y-4">
             <p className="text-lg font-bold text-emerald-700">خلصت بطاقات النهاردة 🎉</p>
             <p className="text-sm text-slate-600">
               إجمالي البطاقات عندك: {allCards().length}. ارجع بكرة تلاقي اللي مستحق.
@@ -242,13 +242,13 @@ export default function KartenClient() {
               <button
                 type="button"
                 onClick={restart}
-                className="px-4 py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50 text-sm"
+                className="min-h-11 min-h-11 min-h-11 px-4 py-2 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50 text-sm"
               >
                 تحديث
               </button>
               <Link
                 href="/grader"
-                className="px-4 py-2.5 rounded-xl bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700"
+                className="min-h-11 min-h-11 min-h-11 px-4 py-2 rounded-xl bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700"
               >
                 صحح موضوع جديد
               </Link>
@@ -257,8 +257,8 @@ export default function KartenClient() {
         )}
 
         {ready && total > 0 && (
-          <div className="bg-white p-5 rounded-2xl border border-slate-200">
-            <div className="flex items-center justify-between mb-3">
+          <div className="bg-white p-6 rounded-2xl border border-slate-200">
+            <div className="flex items-center justify-between mb-4">
               <h2 className="font-bold text-sm text-slate-700">كل البطاقات</h2>
               <button
                 type="button"
@@ -275,7 +275,7 @@ export default function KartenClient() {
             </div>
             <ul className="space-y-2">
               {cards.slice(0, 20).map((card) => (
-                <li key={card.id} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 flex items-center justify-between gap-3">
+                <li key={card.id} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2 flex items-center justify-between gap-4">
                   <span dir="ltr" className="text-slate-700 truncate">{card.wrong}</span>
                   <span className="text-slate-400 shrink-0">
                     {card.dueAt <= Date.now() ? "مستحقة" : new Date(card.dueAt).toLocaleDateString("ar-EG")}

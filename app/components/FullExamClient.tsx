@@ -716,23 +716,23 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
   return (
     <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8">
-      <div className="mb-4 flex items-center justify-between gap-3">
+      <div className="mb-4 flex items-center justify-between gap-4">
         <Link href="/" className="font-bold text-blue-600 text-lg">
           PrüfFit
         </Link>
         {stage !== "intro" ? (
           <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
         ) : (
-          <Link href="/" className="inline-flex min-h-6 items-center px-1 text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600">
             رجوع للصفحة الرئيسية
           </Link>
         )}
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="text-2xl font-bold text-slate-900">امتحان كامل بالوقت</h1>
         {stage !== "intro" && stage !== "report" && (
           <span
-            className={`rounded-full px-4 py-1.5 font-mono text-sm text-white ${
+            className={`rounded-full px-4 py-2 font-mono text-sm text-white ${
               timeUp ? "bg-rose-600" : "bg-slate-900"
             }`}
             dir="ltr"
@@ -750,7 +750,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       </div>
 
       {stage === "intro" && (
-        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-6">
           <div className="flex flex-wrap gap-2">
             {(["1", "2"] as const).map((option) => (
               <button
@@ -781,7 +781,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           </div>
           <ol className="mt-4 space-y-2 text-sm text-slate-700">
             {plan.modules.map((module, index) => (
-              <li key={module.key} className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-2">
+              <li key={module.key} className="flex items-center justify-between rounded-xl bg-slate-50 px-4 py-2">
                 <span>
                   {index + 1}. {module.titleAr} <span dir="ltr" className="text-slate-500">({module.titleDe})</span>
                 </span>
@@ -789,7 +789,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               </li>
             ))}
           </ol>
-          <p className="mt-3 text-sm text-slate-600">
+          <p className="mt-4 text-sm text-slate-600">
             أوقات الأجزاء دي أوقات جوته الرسمية: القراءة 5 أجزاء، كل جزء بوقته، والاستماع{" "}
             {MODULE_MINUTES.hoeren} دقيقة على بعض، والكتابة {MODULE_MINUTES.schreiben[level]} دقيقة، والمحادثة{" "}
             {MODULE_MINUTES.sprechen} دقيقة. تقسيم الدقايق جوه الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
@@ -798,13 +798,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           </p>
           <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           {access && access.plan === "free" && (
-            <p className="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="mt-4 rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
               الامتحان الكامل للمشتركين. من غير اشتراك تقدر تتدرب على كل جزء لوحده من صفحات القراءة والاستماع
               والكتابة.
             </p>
           )}
           {locked && (
-            <p className="mt-3 rounded-xl bg-rose-50 p-3 text-sm text-rose-900">
+            <p className="mt-4 rounded-xl bg-rose-50 p-4 text-sm text-rose-900">
               {locked}{" "}
               <Link href="/preise" className="underline">
                 شوف الباقات
@@ -812,13 +812,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </p>
           )}
           {hasPending && (
-            <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-3">
+            <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4">
               <p className="text-sm text-amber-900">
                 عندك محاكاة مؤجلة: الأقسام اللي خلصتها محفوظة، وناقص جزء المحادثة بس.
               </p>
               <button
                 onClick={resumePendingSpeaking}
-                className="mt-2 w-full rounded-lg bg-amber-600 py-2 font-semibold text-white"
+                className="min-h-11 mt-2 w-full rounded-lg bg-amber-600 py-2 font-semibold text-white"
               >
                 رجّع المحادثة
               </button>
@@ -827,14 +827,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           {access && access.plan === "free" ? (
             <Link
               href="/preise"
-              className="mt-5 block w-full rounded-xl bg-blue-600 py-3 text-center font-semibold text-white hover:bg-blue-700"
+              className="mt-6 block w-full rounded-xl bg-blue-600 py-4 text-center font-semibold text-white hover:bg-blue-700"
             >
               الامتحان الكامل مع الاشتراك — شوف الباقات
             </Link>
           ) : (
             <button
               onClick={() => void start()}
-              className="mt-5 w-full rounded-xl bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700"
+              className="mt-6 w-full rounded-xl bg-blue-600 py-4 font-semibold text-white hover:bg-blue-700"
             >
               ابدأ الامتحان
             </button>
@@ -877,17 +877,17 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             إجمالي القراءة في الامتحان ده {lesenItemTotal} سؤال على 5 أجزاء. الورقة الرسمية 30 سؤال.
           </p>
           {lesenGroup.missing && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">{lesenGroup.missing}</p>
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{lesenGroup.missing}</p>
           )}
           {lesenGroup.texts.map((text) => (
             <div key={text.id} className="space-y-4">
-              <div className="rounded-2xl border border-slate-200 bg-white p-5">
+              <div className="rounded-2xl border border-slate-200 bg-white p-6">
                 <p className="text-sm text-slate-600">{text.instruction_ar}</p>
                 {/* No word lookup, no hints: the simulation must give the student
                     nothing the real exam would not give. */}
                 <p
                   dir="ltr"
-                  className="mt-3 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-800"
+                  className="mt-4 whitespace-pre-line rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-800"
                 >
                   {text.passage}
                 </p>
@@ -902,7 +902,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                       <button
                         key={index}
                         onClick={() => setLesenAnswers((prev) => ({ ...prev, [question.id]: index }))}
-                        className={`block w-full rounded-lg border px-3 py-2 text-right text-sm ${
+                        className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${
                           lesenAnswers[question.id] === index
                             ? "border-blue-500 bg-blue-50"
                             : "border-slate-200 hover:bg-slate-50"
@@ -926,7 +926,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               void scoreLesen();
               setStage("hoeren");
             }}
-            className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white"
+            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {lesenIdx < lesenGroups.length - 1
               ? `خلصت الجزء ${lesenGroup.part} — التالي: الجزء ${lesenGroup.part + 1}`
@@ -953,15 +953,15 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               : " الورقة الرسمية 30 سؤال."}
           </p>
           {timeUp && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
               خلص وقت الجزء ده. كمّل للجزء اللي بعده.
             </p>
           )}
           {hoerenGroup.missing && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">{hoerenGroup.missing}</p>
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{hoerenGroup.missing}</p>
           )}
           {hoerenGroup.texts.some((text) => hoerenGroup.voiceOnly.includes(text.id)) && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
               تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني (عادي أو ببطء، مرتين بالكتير زي
               الامتحان). الصوت ده مش تسجيل جوته.
             </p>
@@ -982,18 +982,18 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                         <button
                           onClick={() => speakListening(text, 1)}
                           disabled={used >= 2}
-                          className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
+                          className="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white disabled:bg-slate-200 disabled:text-slate-600"
                         >
                           اسمع النص
                         </button>
                         <button
                           onClick={() => speakListening(text, 0.85)}
                           disabled={used >= 2}
-                          className="rounded-lg border border-indigo-300 bg-white px-3 py-1.5 text-xs font-semibold text-indigo-700 disabled:bg-slate-200 disabled:text-slate-500"
+                          className="rounded-lg border border-indigo-300 bg-white px-4 py-2 text-xs font-semibold text-indigo-700 disabled:bg-slate-200 disabled:text-slate-500"
                         >
                           اسمعه ببطء
                         </button>
-                        <span dir="ltr" className="text-[11px] text-slate-500">
+                        <span dir="ltr" className="text-xs text-slate-500">
                           {used}/2
                         </span>
                       </span>
@@ -1008,7 +1008,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                         setPlays((prev) => ({ ...prev, [text.id]: (prev[text.id] ?? 0) + 1 }));
                       }}
                       disabled={used >= 2}
-                      className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white disabled:bg-slate-300"
+                      className="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white disabled:bg-slate-200 disabled:text-slate-600"
                     >
                       {`شغّل (${used}/2)`}
                     </button>
@@ -1024,16 +1024,16 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   />
                 </div>
                 {text.items.map((item) => (
-                  <div key={item.id} className="mt-3">
+                  <div key={item.id} className="mt-4">
                     <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
                       {item.question}
                     </p>
-                    <div className="mt-1 space-y-1">
+                    <div className="mt-2 space-y-2">
                       {item.options.map((option, index) => (
                         <button
                           key={index}
                           onClick={() => setHoerenAnswers((prev) => ({ ...prev, [item.id]: index }))}
-                          className={`block w-full rounded-lg border px-3 py-1.5 text-right text-sm ${
+                          className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${
                             hoerenAnswers[item.id] === index
                               ? "border-blue-500 bg-blue-50"
                               : "border-slate-200 hover:bg-slate-50"
@@ -1058,7 +1058,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               void scoreHoeren();
               setStage("schreiben");
             }}
-            className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white"
+            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {hoerenIdx < hoerenGroups.length - 1
               ? `خلصت الجزء ${hoerenGroup.part} — التالي: الجزء ${hoerenGroup.part + 1}`
@@ -1080,16 +1080,16 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             الكتابة في الامتحان ده {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "٣ مهام" : "مهمتين"}.
           </p>
           {timeUp && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
               خلص وقت المهمة دي. كمّل للمهمة اللي بعدها.
             </p>
           )}
           {schreibenTask ? (
-            <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6">
               <p dir="ltr" className="text-right leading-7 text-slate-800">
                 {schreibenTask.task_de}
               </p>
-              <ul className="mt-3 list-disc pr-5 text-sm text-slate-600">
+              <ul className="mt-4 list-disc pr-6 text-sm text-slate-600">
                 {schreibenTask.points_ar.map((point) => (
                   <li key={point}>{point}</li>
                 ))}
@@ -1102,10 +1102,10 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                 onChange={(event) =>
                   setEssays((prev) => ({ ...prev, [schreibenTask.id]: event.target.value }))
                 }
-                className="mt-3 w-full rounded-xl border border-slate-300 p-3 text-sm"
+                className="mt-4 w-full rounded-xl border border-slate-300 p-4 text-sm"
                 placeholder="Schreiben Sie hier …"
               />
-              <p className="mt-1 text-xs text-slate-500">
+              <p className="mt-2 text-xs text-slate-500">
                 {(essays[schreibenTask.id] ?? "").trim()
                   ? (essays[schreibenTask.id] ?? "").trim().split(/\s+/).length
                   : 0}{" "}
@@ -1127,7 +1127,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               void scoreSchreiben();
             }}
             disabled={Boolean(busy)}
-            className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
           >
             {busy ||
               (schreibenIdx < schreibenTasks.length - 1
@@ -1150,48 +1150,48 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             المحادثة في الامتحان ده {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "٣ أجزاء" : "جزئين"}.
           </p>
           {timeUp && (
-            <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
               خلص وقت الجزء ده. كمّل للجزء اللي بعده.
             </p>
           )}
           {sprechenPart && (
-            <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6">
               <p className="font-semibold text-slate-900">{sprechenPart.titleAr}</p>
-              <p dir="ltr" className="mt-1 text-xs text-slate-500">
+              <p dir="ltr" className="mt-2 text-xs text-slate-500">
                 {sprechenPart.titleDe}
               </p>
               <p className="mt-2 text-sm text-slate-700">{sprechenPart.noteAr}</p>
-              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-6 text-amber-900">
+              <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs leading-6 text-amber-900">
                 علشان الجزء ده يتصحح، لازم تسمح للمتصفح بالمايك لما يطلبه. لو رفضت الإذن أو مفيش مايك، تقدر تعدّي
                 الجزء، بس مش هيتحسب في التقرير.
               </p>
-              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-3">
+              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <p className="text-sm font-semibold text-slate-800">الممتحن الافتراضي</p>
                   {!examinerSpeaking ? (
                     <button
                       onClick={() => speakExaminer(sprechenPart)}
-                      className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white"
+                      className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white"
                     >
                       اسمع أسئلة الممتحن
                     </button>
                   ) : (
                     <button
                       onClick={stopExaminer}
-                      className="rounded-lg bg-rose-600 px-3 py-1.5 text-xs font-semibold text-white"
+                      className="min-h-11 rounded-lg bg-rose-600 px-4 py-2 text-xs font-semibold text-white"
                     >
                       وقّف الممتحن
                     </button>
                   )}
                 </div>
-                <ul className="mt-2 list-disc pr-5 text-sm text-slate-700">
+                <ul className="mt-2 list-disc pr-6 text-sm text-slate-700">
                   {sprechenPart.examiner_de.map((line) => (
                     <li key={line} dir="ltr" className="text-right">
                       {line}
                     </li>
                   ))}
                 </ul>
-                <p className="mt-1 text-xs text-slate-500">
+                <p className="mt-2 text-xs text-slate-500">
                   الممتحن بيسأل والأسئلة مكتوبة قدامك، وردّك بيتسجل بعدها. لو المتصفح مش بينطق ألماني، اقرا
                   الأسئلة ورد عليها بصوت عالي.
                 </p>
@@ -1208,7 +1208,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                 ) : (
                   <button
                     onClick={stopRecording}
-                    className="rounded-xl bg-rose-600 px-4 py-2 font-semibold text-white"
+                    className="min-h-11 rounded-xl bg-rose-600 px-4 py-2 font-semibold text-white"
                   >
                     وقّف وابعت
                   </button>
@@ -1223,23 +1223,23 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                 </button>
                 <button
                   onClick={postponeSpeaking}
-                  className="rounded-xl border border-amber-400 bg-amber-50 px-4 py-2 font-semibold text-amber-900"
+                  className="min-h-11 rounded-xl border border-amber-400 bg-amber-50 px-4 py-2 font-semibold text-amber-900"
                 >
                   أجّل المحادثة
                 </button>
               </div>
               {typeof sprechenScores[sprechenPart.key] === "number" && (
-                <p className="mt-3 rounded-xl bg-slate-100 p-3 text-sm text-slate-700">
+                <p className="mt-4 rounded-xl bg-slate-100 p-4 text-sm text-slate-700">
                   التسجيل اتحفظ. الدرجة هتظهر في تقرير آخر الامتحان مع باقي الأقسام.
                 </p>
               )}
               {sprechenScores[sprechenPart.key] === null && (
-                <p className="mt-3 rounded-xl bg-slate-100 p-3 text-sm text-slate-700">
+                <p className="mt-4 rounded-xl bg-slate-100 p-4 text-sm text-slate-700">
                   الجزء ده من غير تسجيل.
                 </p>
               )}
-              {busy && <p className="mt-3 text-sm text-slate-600">{busy}</p>}
-              {speakingNote && <p className="mt-3 text-sm text-rose-700">{speakingNote}</p>}
+              {busy && <p className="mt-4 text-sm text-slate-600">{busy}</p>}
+              {speakingNote && <p className="mt-4 text-sm text-rose-700">{speakingNote}</p>}
             </div>
           )}
           <button
@@ -1253,7 +1253,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               finishSpeaking();
             }}
             disabled={Boolean(busy)}
-            className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
           >
             {sprechenIdx < sprechenParts.length - 1
               ? `خلصت الجزء ${sprechenIdx + 1} — التالي: الجزء ${sprechenIdx + 2}`
@@ -1273,9 +1273,9 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             <table className="w-full text-sm">
               <thead className="bg-slate-50 text-slate-600">
                 <tr>
-                  <th className="p-3 text-right">الجزء</th>
-                  <th className="p-3 text-right">النقاط</th>
-                  <th className="p-3 text-right">النتيجة</th>
+                  <th className="p-4 text-right">الجزء</th>
+                  <th className="p-4 text-right">النقاط</th>
+                  <th className="p-4 text-right">النتيجة</th>
                 </tr>
               </thead>
               <tbody>
@@ -1284,14 +1284,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   const points = result?.points ?? null;
                   return (
                     <tr key={module.key} className="border-t border-slate-100">
-                      <td className="p-3">
+                      <td className="p-4">
                         {module.titleAr}{" "}
                         <span dir="ltr" className="text-xs text-slate-500">
                           ({module.titleDe})
                         </span>
                       </td>
-                      <td className="p-3 font-mono">{points === null ? "—" : `${points}/100`}</td>
-                      <td className="p-3">
+                      <td className="p-4 font-mono">{points === null ? "—" : `${points}/100`}</td>
+                      <td className="p-4">
                         {points === null ? (
                           <span className="text-slate-500">مش متصحح</span>
                         ) : points >= PASS_MARK ? (
@@ -1330,7 +1330,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             {results.some((item) => item.key === "sprechen" && item.detail === "المحادثة مؤجلة") && (
               <button
                 onClick={resumePendingSpeaking}
-                className="mt-3 w-full rounded-xl bg-amber-600 py-3 font-semibold text-white"
+                className="mt-4 w-full rounded-xl bg-amber-600 py-4 font-semibold text-white"
               >
                 كمّل المحادثة دلوقتي
               </button>
@@ -1339,10 +1339,10 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <button onClick={start} className="rounded-xl bg-slate-900 px-4 py-2 font-semibold text-white">
+            <button onClick={start} className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 font-semibold text-white">
               امتحان جديد
             </button>
-            <Link href="/fortschritt" className="rounded-xl border border-slate-300 px-4 py-2 text-slate-700">
+            <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-slate-700">
               شوف تقدمك
             </Link>
           </div>

@@ -61,8 +61,8 @@ export default function HomePage() {
       <section className="hd-hero pb-14 sm:pb-16">
         <SiteHeader dark />
         <div className="hd-wrap pt-14 sm:pt-20">
-          <p className="hd-wordmark text-[11px] font-normal text-white/70">PRÜFFIT</p>
-          <h1 className="hd-h1 mt-5 max-w-2xl">اتدرّب على امتحان جوته <span dir="ltr">B1</span> بنفس شكل الامتحان.</h1>
+          <p className="hd-wordmark text-xs font-normal text-white/70">PRÜFFIT</p>
+          <h1 className="hd-h1 mt-6 max-w-2xl">اتدرّب على امتحان جوته <span dir="ltr">B1</span> بنفس شكل الامتحان.</h1>
           <p className="hd-lead mt-4 max-w-xl">
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
           </p>
@@ -73,9 +73,9 @@ export default function HomePage() {
       </section>
 
       {/* 1b — proof, quiet: real counts from the content, no invented logos */}
-      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-5">
+      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-6">
         <div className="hd-wrap">
-          <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 text-[0.8125rem] font-normal text-[var(--muted)]">
+          <ul className="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-normal text-[var(--muted)]">
             <li>
               <span className="font-bold text-[var(--ink)]" dir="ltr">{READING_COUNT}</span> سؤال قراءة
             </li>
@@ -101,10 +101,10 @@ export default function HomePage() {
             {PARTS_ALL.map((part) => (
               <li key={part.de} className="hd-card p-4">
                 <Icon name={part.icon} className="h-6 w-6 text-[var(--accent)]" strokeWidth={1.4} />
-                <p className="mt-3 text-sm font-bold">
+                <p className="mt-4 text-sm font-bold">
                   <span dir="ltr">{part.de}</span> — {part.ar}
                 </p>
-                <p className="mt-1 text-xs font-normal text-[var(--muted)]">{part.note}</p>
+                <p className="mt-2 text-xs font-normal text-[var(--muted)]">{part.note}</p>
               </li>
             ))}
           </ul>
@@ -119,14 +119,14 @@ export default function HomePage() {
           </div>
           <div>
             <h2 className="hd-h2">امتحان كامل، وتقرير بيقولك انت فين</h2>
-            <p className="hd-body mt-3 max-w-md">
+            <p className="hd-body mt-4 max-w-md">
               بعد الامتحان بتطلع درجة PrüfFit من <span dir="ltr">100</span> وخط النجاح <span dir="ltr">60</span>،
               وكل جزء لوحده، والفجوة بينك وبين الخط بالظبط. الصورة اللي جنبك من امتحان حقيقي جوه المنصة.
             </p>
             <Link href="/pruefung" className="hd-btn mt-6">
               ابدأ امتحان كامل
             </Link>
-            <p className="mt-3 text-xs font-normal text-[var(--muted)]">
+            <p className="mt-4 text-xs font-normal text-[var(--muted)]">
               من غير تسجيل. التصحيح على السيرفر، ودرجتك بتتحفظ على جهازك.
             </p>
           </div>
@@ -138,14 +138,14 @@ export default function HomePage() {
         <div className="hd-wrap grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-16">
           <div>
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold-ink)]">ZERTIFIKAT</p>
-            <h2 className="hd-h2 mt-3">شهادة PrüfFit</h2>
-            <p className="hd-body mt-3 max-w-md">
+            <h2 className="hd-h2 mt-4">شهادة PrüfFit</h2>
+            <p className="hd-body mt-4 max-w-md">
               لما توصل ٦٠ في الأجزاء الأربعة، الشهادة بتتفتح باسمك وتاريخك ودرجتك في كل جزء. تقدير جاهزية من
               منصة تدريب مستقلة، ومكتوب عليها كده بالنص — مش شهادة من معهد جوته.
             </p>
             <Link
               href="/zertifikat"
-              className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[var(--accent)]"
+              className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[var(--accent)]"
             >
               شوف الشهادة
               <Icon name="check" className="h-4 w-4" strokeWidth={2} />
@@ -160,18 +160,18 @@ export default function HomePage() {
         <div className="hd-wrap grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-16">
           <div>
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
-            <h2 className="hd-h2 mt-3">سؤال من الامتحان، دلوقتي</h2>
-            <p className="hd-body mt-3 max-w-sm">
+            <h2 className="hd-h2 mt-4">سؤال من الامتحان، دلوقتي</h2>
+            <p className="hd-body mt-4 max-w-sm">
               تلات أسئلة حقيقية من بنك القراءة، بيتصححوا على الصفحه بالشرح — من غير تسجيل ومن غير ما تسيب الصفحه.
             </p>
-            <ul className="mt-6 space-y-3">
+            <ul className="mt-6 space-y-4">
               {[
                 { icon: "check" as IconName, text: "تصحيح فوري بالعربي بعد كل سؤال" },
                 { icon: "target" as IconName, text: "نتيجة سريعة وأضعف جزء عندك" },
                 { icon: "lock" as IconName, text: "مفتاح الإجابة على السيرفر، مش في المتصفح" },
               ].map((item) => (
                 <li key={item.text} className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]">
-                  <Icon name={item.icon} className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
+                  <Icon name={item.icon} className="mt-2 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
                   {item.text}
                 </li>
               ))}
@@ -193,7 +193,7 @@ export default function HomePage() {
             كل الأسعار لمدة <bdi dir="ltr">3</bdi> شهور.
           </p>
 
-          <div className="mt-6 grid items-start gap-5 sm:grid-cols-[0.82fr_1.18fr]">
+          <div className="mt-6 grid items-start gap-6 sm:grid-cols-[0.82fr_1.18fr]">
             <div className="hd-card flex h-full flex-col p-6">
               <h3 className="text-base font-bold">التدريب المجاني</h3>
               <p className="mt-2 text-sm font-normal text-[var(--muted)]">من غير اشتراك ومن غير كارت.</p>
@@ -208,7 +208,7 @@ export default function HomePage() {
               </ul>
               <Link
                 href="/lesen"
-                className="mt-6 block rounded-[0.625rem] border border-[var(--line)] py-3 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
+                className="mt-6 block rounded-[0.625rem] border border-[var(--line)] py-4 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
               >
                 ابدأ مجانًا
               </Link>
@@ -219,10 +219,10 @@ export default function HomePage() {
                 <span className="hd-badge">الباقة الكاملة</span>
                 <h3 className="text-base font-bold text-white">باقة PrüfFit</h3>
                 <FoundingOffer plan={plan} />
-                <ul className="mt-5 space-y-2 text-sm font-normal text-white/70">
+                <ul className="mt-6 space-y-2 text-sm font-normal text-white/70">
                   {SUBSCRIPTION_FEATURES.map((feature) => (
                     <li key={feature} className="flex items-start gap-2">
-                      <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
+                      <Icon name="check" className="mt-2 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
                       <span>
                         {feature.split(/(\(B1 و B2\))/g).map((chunk, i) =>
                           chunk === "(B1 و B2)" ? (

@@ -205,26 +205,26 @@ export default function SprechenClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
             <SectionChip section="sprechen" />
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/sprechen/planen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/sprechen/planen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               gemeinsam planen
             </Link>
-            <Link href="/gespraech" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/gespraech" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               دروس المحادثة
             </Link>
-            <Link href="/lesen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
@@ -238,11 +238,11 @@ export default function SprechenClient() {
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
         <section className="lg:col-span-6 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2.5 py-1 rounded-md mb-3">
+            <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2 py-2 rounded-md mb-4">
               تمرين تسخين — مش جزء رسمي
             </span>
-            <h1 className="text-xl font-bold mb-3">قدّم نفسك (Sich vorstellen)</h1>
-            <p className="text-[11px] text-slate-500 leading-relaxed mb-3 bg-slate-50 border border-slate-200 rounded-lg p-2">
+            <h1 className="text-lg font-bold mb-4">قدّم نفسك (Sich vorstellen)</h1>
+            <p className="text-xs text-slate-500 leading-relaxed mb-4 bg-slate-50 border border-slate-200 rounded-lg p-2">
               ده تسخين للسانك قبل الامتحان: تقديم نفسك مش جزء من Goethe B1 الرسمي. الجزء الرسمي الأول في B1 هو
               التخطيط المشترك (gemeinsam planen) — موجود في{" "}
               <Link href="/sprechen/planen" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
@@ -261,7 +261,7 @@ export default function SprechenClient() {
               <p className="text-sm font-semibold mb-2">النقاط اللي المفروض تتكلم عنها:</p>
               <ul className="grid grid-cols-2 gap-2">
                 {KEYWORDS.map((item) => (
-                  <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-3 py-2">
+                  <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2">
                     <span dir="ltr" className="font-semibold text-slate-800">{item.de}</span>
                     <span className="text-slate-500"> — {item.ar}</span>
                   </li>
@@ -273,7 +273,7 @@ export default function SprechenClient() {
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <div className="flex items-center justify-between mb-4">
               <h2 className="font-bold">تسجيل إجابتك</h2>
-              <span dir="ltr" className="text-xs font-mono bg-slate-100 px-3 py-1 rounded-full font-bold">
+              <span dir="ltr" className="text-xs font-mono bg-slate-100 min-h-11 min-h-11 px-4 py-2 rounded-full font-bold">
                 {minutes}:{secs} / 01:30
               </span>
             </div>
@@ -282,7 +282,7 @@ export default function SprechenClient() {
               <button
                 type="button"
                 onClick={startRecording}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 ابدأ التسجيل
               </button>
@@ -292,25 +292,25 @@ export default function SprechenClient() {
               <button
                 type="button"
                 onClick={stopRecording}
-                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3.5 rounded-xl transition"
+                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 وقّف التسجيل
               </button>
             )}
 
             {status === "processing" && (
-              <p className="text-sm text-slate-500 text-center py-3">بنجهز التسجيل…</p>
+              <p className="text-sm text-slate-500 text-center py-4">بنجهز التسجيل…</p>
             )}
 
             {(status === "ready" || status === "submitting") && audioUrl && (
-              <div className="space-y-3">
+              <div className="space-y-4">
                 <audio controls src={audioUrl} className="w-full" />
                 <div className="flex flex-col sm:flex-row gap-2">
                   <button
                     type="button"
                     onClick={submit}
                     disabled={status === "submitting"}
-                    className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+                    className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
                   >
                     {status === "submitting" ? "بنصحح..." : "قيّم إجابتي"}
                   </button>
@@ -318,7 +318,7 @@ export default function SprechenClient() {
                     type="button"
                     onClick={resetTake}
                     disabled={status === "submitting"}
-                    className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+                    className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
                   >
                     سجّل تاني
                   </button>
@@ -326,9 +326,9 @@ export default function SprechenClient() {
               </div>
             )}
 
-            {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mt-3">{error}</p>}
+            {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-4">{error}</p>}
 
-            <p className="text-xs text-slate-500 mt-3 leading-relaxed">
+            <p className="text-xs text-slate-500 mt-4 leading-relaxed">
               التسجيل بيتعمل في المتصفح، ومش بيتبعت لأي مكان غير لما تضغط "أرسل التقييم".
             </p>
           </div>
@@ -346,12 +346,12 @@ export default function SprechenClient() {
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
                   <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
-                  <span dir="ltr" className="text-4xl font-extrabold text-slate-900">
+                  <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
                 </div>
                 <span
-                  className={`px-4 py-1.5 rounded-full text-sm font-bold ${
+                  className={`min-h-11 min-h-11 px-4 py-2 rounded-full text-sm font-bold ${
                     result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
                   }`}
                 >
@@ -359,11 +359,11 @@ export default function SprechenClient() {
                 </span>
               </div>
 
-              <div className="space-y-3">
+              <div className="space-y-4">
                 <h2 className="font-bold text-sm text-slate-700">تقييم المعايير الأربعة:</h2>
                 {Object.entries(result.criteria).map(([key, item]) => (
-                  <div key={key} className="bg-slate-50 p-3 rounded-xl">
-                    <div className="flex justify-between text-sm font-semibold mb-1">
+                  <div key={key} className="bg-slate-50 p-4 rounded-xl">
+                    <div className="flex justify-between text-sm font-semibold mb-2">
                       <span>{CRITERIA_LABELS[key] || key}</span>
                       <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
                     </div>
@@ -380,20 +380,20 @@ export default function SprechenClient() {
               </div>
 
               {result.corrections?.length > 0 && (
-                <div className="space-y-2.5">
+                <div className="space-y-2">
                   <h2 className="font-bold text-sm text-slate-700">الأخطاء والتصحيح:</h2>
                   {result.corrections.map((correction, index) => (
-                    <div key={index} className="p-3 rounded-xl border border-slate-200 text-sm space-y-1">
+                    <div key={index} className="p-4 rounded-xl border border-slate-200 text-sm space-y-2">
                       <div dir="ltr" className="text-red-600 line-through">{correction.original}</div>
                       <div dir="ltr" className="text-emerald-700 font-semibold">{correction.corrected}</div>
-                      <p className="text-xs text-slate-600 pt-1">{correction.explanation_ar}</p>
+                      <p className="text-xs text-slate-600 pt-2">{correction.explanation_ar}</p>
                     </div>
                   ))}
                 </div>
               )}
 
               {result.feedback_ar && (
-                <div className="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
+                <div className="p-4.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
                   {result.feedback_ar}
                 </div>
               )}

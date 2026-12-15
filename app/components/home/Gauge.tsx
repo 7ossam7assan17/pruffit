@@ -1,10 +1,10 @@
-"use client";
-
 // The PrüfFit score as a dial: the arc fills to the score, the pass line sits at
 // 60 with its number on it, and the two part scores are marked on the same ring
 // as small ticks. Everything is SVG so it stays sharp and costs no image.
-
-import { useEffect, useState } from "react";
+//
+// The fill is a CSS animation (`.hd-arc`, see globals.css), so this renders on
+// the server and the dial still draws itself: no client component, no hydration,
+// and nothing to shift after paint.
 
 const SIZE = 260;
 const STROKE = 14;
@@ -29,13 +29,7 @@ export default function Gauge({
   target: number;
   parts: { key: string; de: string; ar: string; points: number | null; detail: string }[];
 }) {
-  const [ready, setReady] = useState(false);
-  useEffect(() => {
-    const timer = window.setTimeout(() => setReady(true), 80);
-    return () => window.clearTimeout(timer);
-  }, []);
-
-  const filled = ready ? (score / 100) * CIRC : 0;
+  const filled = (score / 100) * CIRC;
   const targetPoint = point(target);
   const targetInner = point(target, -22);
   const targetOuter = point(target, 16);
@@ -63,7 +57,8 @@ export default function Gauge({
             strokeDasharray={CIRC}
             strokeDashoffset={CIRC - filled}
             transform={`rotate(-90 ${SIZE / 2} ${SIZE / 2})`}
-            style={{ transition: "stroke-dashoffset 900ms cubic-bezier(0.22,0.61,0.36,1)" }}
+            className="hd-arc"
+            style={{ "--dash": `${CIRC}`, "--rest": `${CIRC - filled}` } as import("react").CSSProperties}
           />
 
           {/* the pass line, with its number outside the ring */}
@@ -79,7 +74,7 @@ export default function Gauge({
           />
           <g transform={`translate(${point(target, 38).x}, ${point(target, 38).y})`}>
             <rect x={-13} y={-9} width={26} height={18} rx={4} fill="#0a1220" stroke="#ffffff" strokeOpacity={0.35} />
-            <text fill="#ffffff" fontSize="11" fontWeight="700" textAnchor="middle" dominantBaseline="middle">
+            <text fill="#ffffff" fontSize="12" fontWeight="700" textAnchor="middle" dominantBaseline="middle">
               {target}
             </text>
           </g>
@@ -102,17 +97,17 @@ export default function Gauge({
         </svg>
 
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-[11px] font-normal tracking-wide text-white/55">درجة PrüfFit</span>
-          <span className="mt-1 text-5xl font-bold leading-none text-white">
+          <span className="text-xs font-normal tracking-wide text-white/55">درجة PrüfFit</span>
+          <span className="mt-2 text-[2.5rem] font-bold leading-none text-white">
             <span dir="ltr">{score}</span>
           </span>
-          <span className="mt-1 text-xs font-normal text-white/45">من ١٠٠</span>
+          <span className="mt-2 text-xs font-normal text-white/45">من ١٠٠</span>
         </div>
       </div>
 
       <div className="mt-4 flex w-full max-w-sm flex-col gap-2">
         {parts.map((part) => (
-          <div key={part.key} className="flex items-baseline justify-between gap-3 text-sm">
+          <div key={part.key} className="flex items-baseline justify-between gap-4 text-sm">
             <span className="font-normal text-white/75">
               <span dir="ltr">{part.de}</span> — {part.ar}
             </span>

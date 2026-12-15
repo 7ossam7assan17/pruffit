@@ -54,13 +54,13 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
       <div className="mt-4 flex flex-wrap justify-center gap-2">
         <Link
           href="/preise"
-          className="rounded-xl bg-blue-700 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800"
+          className="rounded-xl bg-blue-700 px-6 py-4 text-sm font-bold text-white hover:bg-blue-800"
         >
           ابدأ من مستواك ({level}) — شوف الباقة
         </Link>
         <Link
           href="/einstufung"
-          className="rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50"
+          className="rounded-xl border border-slate-300 px-6 py-4 text-sm font-semibold text-slate-800 hover:bg-slate-50"
         >
           اعمل الاختبار بنفسك
         </Link>

@@ -22,6 +22,7 @@
 }
 
 body {
+  line-height: 1.6;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), var(--font-cairo), Arial, Helvetica, sans-serif;
@@ -255,13 +256,13 @@ body {
 /* بادج واحد، طاير على الحد العلوي للكارت البطل */
 .hd-badge {
   position: absolute;
-  top: -0.75rem;
+  top: -1rem;
   inset-inline-start: 1.5rem;
   background: var(--gold);
   color: #20180a;
   font-size: 0.75rem;
   font-weight: 700;
-  padding: 0.25rem 0.65rem;
+  padding: 0.5rem 1rem;
   border-radius: 999px;
 }
 
@@ -291,4 +292,40 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .hd-arc { animation: none; }
+}
+
+/* ------------------------------------------------------------------ *
+ * Menus are <details>/<summary>: the browser opens them, no JS on the
+ * click path. The marker is removed and the ☰/× swap follows [open].
+ * ------------------------------------------------------------------ */
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+details[data-menu] > summary .menu-close { display: none; }
+details[data-menu][open] > summary .menu-open { display: none; }
+details[data-menu][open] > summary .menu-close { display: inline; }
+
+/* ------------------------------------------------------------------ *
+ * Body copy sits on 1.6 everywhere. Tailwind's text-* utilities ship a
+ * tight 1.25-1.33, which cramps Arabic; display sizes keep their own
+ * leading through .hd-h1 / .hd-h2.
+ * ------------------------------------------------------------------ */
+.text-xs,
+.text-sm,
+.text-base,
+.text-lg {
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------ *
+ * Every link in a page header or footer is a 44px touch target. The
+ * per-page headers are plain links in a row, so this is set once here
+ * instead of on each page.
+ * ------------------------------------------------------------------ */
+header a,
+header summary,
+footer a,
+footer nav a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
 }

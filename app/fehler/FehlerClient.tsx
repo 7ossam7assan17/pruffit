@@ -132,22 +132,22 @@ export default function FehlerClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-rose-50 text-rose-700 px-3 py-1 rounded-full">
+            <span className="text-xs font-medium bg-rose-50 text-rose-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             خريطة الأخطاء
             </span>
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
-            <Link href="/plan" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               خطة الأسبوع
             </Link>
-            <Link href="/karten" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي
             </Link>
           </div>
@@ -156,8 +156,8 @@ export default function FehlerClient() {
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <div>
-          <h1 className="text-xl font-bold">خريطة الأخطاء</h1>
-          <p className="text-xs text-slate-500 mt-1">
+          <h1 className="text-lg font-bold">خريطة الأخطاء</h1>
+          <p className="text-xs text-slate-500 mt-2">
             كل خطأ اتسجل عليك، متصنّف بعدد. التصنيف بقواعد لغوية على تصحيح المصحح نفسه — مش تخمين ولا أرقام مزوّقة.
           </p>
         </div>
@@ -171,7 +171,7 @@ export default function FehlerClient() {
             </p>
             <Link
               href="/grader"
-              className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition"
+              className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-xl transition"
             >
               ابدأ بموضوع Schreiben
             </Link>
@@ -182,7 +182,7 @@ export default function FehlerClient() {
               <div className="flex items-center gap-6">
                 <div className="shrink-0 text-center">
                   <div className="text-3xl font-extrabold text-slate-900">{total}</div>
-                  <div className="text-[11px] text-slate-500 mt-1">خطأ متسجل</div>
+                  <div className="text-xs text-slate-500 mt-2">خطأ متسجل</div>
                 </div>
                 <div className="flex-1 text-sm">
                   {top ? (
@@ -194,11 +194,11 @@ export default function FehlerClient() {
                       <span className="text-slate-500">{CATEGORIES[top.category].hint}.</span>
                     </p>
                   ) : null}
-                  <div className="flex flex-wrap gap-2 mt-3">
-                    <Link href="/karten" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-3 py-1.5 rounded-lg transition">
+                  <div className="flex flex-wrap gap-2 mt-4">
+                    <Link href="/karten" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                       راجع البطاقات
                     </Link>
-                    <Link href="/grader" className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-3 py-1.5 rounded-lg transition">
+                    <Link href="/grader" className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                       اكتب موضوع جديد
                     </Link>
                   </div>
@@ -207,8 +207,8 @@ export default function FehlerClient() {
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-1">أخطاؤك حسب النوع</h2>
-              <p className="text-[11px] text-slate-500 mb-4">دوس على أي نوع تشوف الأخطاء نفسها.</p>
+              <h2 className="font-bold mb-2">أخطاؤك حسب النوع</h2>
+              <p className="text-xs text-slate-500 mb-4">دوس على أي نوع تشوف الأخطاء نفسها.</p>
               <div className="space-y-2">
                 {counts.map(({ category, count }) => {
                   const isSelected = selected === category;
@@ -217,12 +217,12 @@ export default function FehlerClient() {
                       key={category}
                       type="button"
                       onClick={() => setSelected(isSelected ? null : category)}
-                      className={`w-full text-right rounded-xl px-3 py-2 transition border ${isSelected ? "bg-blue-50 border-blue-300" : "bg-slate-50 border-slate-200 hover:border-blue-200"}`}
+                      className={`w-full text-right rounded-xl px-4 py-2 transition border ${isSelected ? "bg-blue-50 border-blue-300" : "bg-slate-50 border-slate-200 hover:border-blue-200"}`}
                     >
-                      <div className="flex items-center justify-between gap-3 mb-1.5">
+                      <div className="flex items-center justify-between gap-4 mb-2">
                         <span className="text-sm font-semibold">
                           {CATEGORIES[category].ar}
-                          <span dir="ltr" className="text-[10px] font-normal text-slate-400 mr-2"> {CATEGORIES[category].de}</span>
+                          <span dir="ltr" className="text-xs font-normal text-slate-400 mr-2"> {CATEGORIES[category].de}</span>
                         </span>
                         <span dir="ltr" className="text-xs font-bold text-slate-700 shrink-0">{count}</span>
                       </div>
@@ -240,7 +240,7 @@ export default function FehlerClient() {
 
             {selected && (
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-                <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center justify-between mb-4">
                   <h2 className="font-bold">{CATEGORIES[selected].ar} — {shown.length} خطأ</h2>
                   <button type="button" onClick={() => setSelected(null)} className="text-xs text-slate-500 hover:text-blue-600">
                     اقفل
@@ -248,14 +248,14 @@ export default function FehlerClient() {
                 </div>
                 <ul className="space-y-2">
                   {shown.map((pair) => (
-                    <li key={pair.id} className="bg-slate-50 rounded-xl p-3 text-sm">
+                    <li key={pair.id} className="bg-slate-50 rounded-xl p-4 text-sm">
                       <div dir="ltr" className="flex flex-wrap items-center gap-2 font-mono text-xs">
                         <span className="text-rose-600 line-through">{pair.wrong}</span>
                         <span className="text-slate-400">→</span>
                         <span className="text-emerald-700 font-bold">{pair.right}</span>
                       </div>
-                      {pair.note && <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{pair.note}</p>}
-                      <p className="text-[10px] text-slate-400 mt-1">{SOURCE_AR[pair.source] ?? pair.source}</p>
+                      {pair.note && <p className="text-xs text-slate-600 mt-2 leading-relaxed">{pair.note}</p>}
+                      <p className="text-xs text-slate-400 mt-2">{SOURCE_AR[pair.source] ?? pair.source}</p>
                     </li>
                   ))}
                 </ul>
@@ -264,7 +264,7 @@ export default function FehlerClient() {
 
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-                <h2 className="font-bold mb-3">الأخطاء جاية من فين</h2>
+                <h2 className="font-bold mb-4">الأخطاء جاية من فين</h2>
                 <div className="space-y-2">
                   {bySource.map(([source, count]) => (
                     <div key={source} className="flex items-center justify-between bg-slate-50 rounded-xl px-4 py-2">
@@ -276,11 +276,11 @@ export default function FehlerClient() {
               </div>
 
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-                <h2 className="font-bold mb-1">أخطاء الفهم (Lesen و Hören)</h2>
-                <p className="text-[11px] text-slate-500 mb-3">دي مش أخطاء قواعد، فبتتحسب لوحدها: إجابات غلط في القراءة والاستماع.</p>
+                <h2 className="font-bold mb-2">أخطاء الفهم (Lesen و Hören)</h2>
+                <p className="text-xs text-slate-500 mb-4">دي مش أخطاء قواعد، فبتتحسب لوحدها: إجابات غلط في القراءة والاستماع.</p>
                 <div className="space-y-2">
                   {(["lesen", "hoeren"] as const).map((section) => (
-                    <div key={section} className="flex items-center gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                    <div key={section} className="flex items-center gap-4 bg-slate-50 rounded-xl px-4 py-2">
                       <SectionIcon section={section} className="w-4 h-4 text-slate-500" />
                       <span dir="ltr" className="text-sm font-semibold flex-1">{section === "lesen" ? "Lesen" : "Hören"}</span>
                       <span dir="ltr" className="text-sm font-bold">
@@ -294,7 +294,7 @@ export default function FehlerClient() {
           </>
         )}
 
-        <p className="text-[11px] text-slate-400 leading-relaxed">
+        <p className="text-xs text-slate-400 leading-relaxed">
           التصنيف بيشتغل على كل تصحيح محفوظ عندك: بيقارن اللي كتبته باللي المفروض، ويحدد نوع الغلطة (أداة، حرف جر،
           ترتيب، تصريف، إملاء…). لو الغلطة مش واضحة النوع بتتحسب «حاجات تانية» بدل ما تتخمن.
         </p>

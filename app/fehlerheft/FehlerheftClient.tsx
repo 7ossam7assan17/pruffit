@@ -93,24 +93,24 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="rounded-full bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700">دفتر الأخطاء</span>
+          <span className="rounded-full bg-indigo-50 px-4 py-2 text-xs font-medium text-indigo-700">دفتر الأخطاء</span>
         </div>
       </header>)}
 
       <div className={embedded ? "" : "mx-auto mt-6 max-w-3xl px-4"}>
         {mode === "list" && (
           <div className="space-y-4">
-            <div className="rounded-2xl border border-slate-200 bg-white p-5">
-              <h1 className="text-xl font-bold">دفتر الأخطاء</h1>
+            <div className="rounded-2xl border border-slate-200 bg-white p-6">
+              <h1 className="text-lg font-bold">دفتر الأخطاء</h1>
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 كل سؤال غلطت فيه في أي تدريب أو امتحان بيتسجل هنا لوحده، ومعاه إجابتك والإجابة الصح وسببها.
                 السؤال بيخرج من الدفتر لما تجاوب صح عليه مرتين ورا بعض.
               </p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs">
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
+                <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">
                   في الدفتر: <span dir="ltr">{entries.length}</span>
                 </span>
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-emerald-800">
+                <span className="rounded-full bg-emerald-50 px-4 py-2 text-emerald-800">
                   اتراجعوا في الجلسة دي: <span dir="ltr">{reviewedThisRun}</span>
                 </span>
               </div>
@@ -118,12 +118,12 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 <button
                   type="button"
                   onClick={startQuiz}
-                  className="mt-4 rounded-xl bg-blue-700 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800"
+                  className="mt-4 rounded-xl bg-blue-700 px-6 py-4 text-sm font-bold text-white hover:bg-blue-800"
                 >
                   راجع أخطائي
                 </button>
               ) : (
-                <p className="mt-4 rounded-xl bg-slate-50 p-3 text-sm text-slate-600">
+                <p className="mt-4 rounded-xl bg-slate-50 p-4 text-sm text-slate-600">
                   الدفتر فاضي. أول ما تغلط في سؤال في أي تدريب، هيتسجل هنا لوحده.
                 </p>
               )}
@@ -135,20 +135,20 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   <h2 className="text-base font-bold">
                     {SKILL_META[skill].ar} <span dir="ltr" className="text-xs font-normal text-slate-400">{SKILL_META[skill].de}</span>
                   </h2>
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-700" dir="ltr">{list.length}</span>
+                  <span className="rounded-full bg-slate-100 px-2 py-2 text-xs text-slate-700" dir="ltr">{list.length}</span>
                 </div>
-                <ul className="mt-3 space-y-3">
+                <ul className="mt-4 space-y-4">
                   {list.map((entry) => (
-                    <li key={entry.id} className="rounded-xl bg-slate-50 p-3">
+                    <li key={entry.id} className="rounded-xl bg-slate-50 p-4">
                       <p dir="ltr" className="text-sm font-semibold text-slate-900">{entry.question}</p>
                       <p className="mt-2 text-xs text-rose-700">
                         إجابتك: <span dir="ltr">{entry.options[entry.chosen] ?? "—"}</span>
                       </p>
-                      <p className="mt-1 text-xs font-semibold text-emerald-700">
+                      <p className="mt-2 text-xs font-semibold text-emerald-700">
                         الصح: <span dir="ltr">{entry.options[entry.correct] ?? "—"}</span>
                       </p>
                       {entry.why && <p className="mt-2 text-xs leading-6 text-slate-600">{entry.why}</p>}
-                      <p className="mt-1 text-[10px] text-slate-400">
+                      <p className="mt-2 text-xs text-slate-400">
                         {entry.source}
                         {entry.level ? ` · ${entry.level}` : ""}
                         {entry.streak > 0 ? ` · إجابات صح ورا بعض: ${entry.streak}` : ""}
@@ -173,7 +173,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
               </div>
             </div>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6">
               <p dir="ltr" className="text-base font-semibold leading-8 text-slate-900">{current.question}</p>
               <div className="mt-4 space-y-2">
                 {current.options.map((option, i) => {
@@ -193,7 +193,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                       type="button"
                       onClick={() => answer(i)}
                       disabled={picked !== null}
-                      className={`w-full rounded-xl border px-4 py-3 text-right text-sm font-medium transition ${tone}`}
+                      className={`w-full rounded-xl border px-4 py-4 text-right text-sm font-medium transition ${tone}`}
                     >
                       <span dir="ltr" className="block">{option}</span>
                     </button>
@@ -201,9 +201,9 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 })}
               </div>
               {message && (
-                <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+                <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                   {message}
-                  {current.why && <p className="mt-1 text-xs leading-6 text-amber-800">{current.why}</p>}
+                  {current.why && <p className="mt-2 text-xs leading-6 text-amber-800">{current.why}</p>}
                 </div>
               )}
               <div className="mt-4 flex flex-wrap gap-2">
@@ -211,7 +211,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   type="button"
                   onClick={next}
                   disabled={picked === null}
-                  className="rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
+                  className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
                 >
                   {index + 1 >= queue.length ? "خلصت المراجعة" : "السؤال اللي بعده"}
                 </button>
@@ -228,9 +228,9 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
         )}
 
         {mode === "quiz" && !current && (
-          <div className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6">
             <p className="text-sm text-slate-700">مفيش أسئلة في الدفتر دلوقتي.</p>
-            <button type="button" onClick={() => setMode("list")} className="mt-3 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white">
+            <button type="button" onClick={() => setMode("list")} className="mt-4 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white">
               رجوع للدفتر
             </button>
           </div>

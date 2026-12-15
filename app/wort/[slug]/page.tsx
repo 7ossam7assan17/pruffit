@@ -71,19 +71,19 @@ export default async function WortPage({ params }: PageProps) {
     <main dir="rtl" className="mx-auto max-w-2xl px-4 py-8">
       <nav className="text-xs text-slate-500">
         <Link href="/wortbilder" className="hover:text-blue-700">بطاقات الكلمات</Link>
-        <span className="mx-1">·</span>
+        <span className="mx-2">·</span>
         <Link href={`/wortbilder?thema=${wort.thema}`} className="hover:text-blue-700">
           {topic?.ar ?? wort.thema}
         </Link>
       </nav>
 
-      <article className="mt-4 rounded-2xl border border-slate-200 bg-white p-5">
-        <div className="flex items-start justify-between gap-3">
+      <article className="mt-4 rounded-2xl border border-slate-200 bg-white p-6">
+        <div className="flex items-start justify-between gap-4">
           <div>
             <h1 className="text-3xl font-bold text-slate-900">
               <span dir="ltr" lang="de">{fullWord(wort)}</span>
             </h1>
-            <p className="mt-1 text-lg text-slate-700">{wort.arabisch}</p>
+            <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
           <div className="rounded-xl bg-slate-50 p-2">
             <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
@@ -111,34 +111,34 @@ export default async function WortPage({ params }: PageProps) {
 
         <WordAudio text={fullWord(wort)} />
 
-        <div className="mt-3">
+        <div className="mt-4">
           <Aussprache target={fullWord(wort)} labelAr="نطق الكلمة" compact />
         </div>
 
-        <div className="mt-5 rounded-xl bg-slate-50 p-4">
+        <div className="mt-6 rounded-xl bg-slate-50 p-4">
           <p className="text-xs font-semibold text-slate-500">مثال</p>
-          <p dir="ltr" lang="de" className="mt-1 text-sm leading-6 text-slate-800">{wort.beispiel}</p>
-          <p className="mt-1 text-sm text-slate-600">{wort.beispielAr}</p>
+          <p dir="ltr" lang="de" className="mt-2 text-sm leading-6 text-slate-800">{wort.beispiel}</p>
+          <p className="mt-2 text-sm text-slate-600">{wort.beispielAr}</p>
         </div>
 
         <div className="mt-4 flex flex-wrap gap-2 text-sm">
-          <Link href={`/woerterbuch?q=${encodeURIComponent(wort.wort)}`} className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+          <Link href={`/woerterbuch?q=${encodeURIComponent(wort.wort)}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-blue-600 hover:text-blue-700">
             دوّر عليها في القاموس
           </Link>
-          <Link href={`/wortbilder?thema=${wort.thema}`} className="rounded-lg border border-slate-300 px-3 py-1.5 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+          <Link href={`/wortbilder?thema=${wort.thema}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-blue-600 hover:text-blue-700">
             كل كلمات الموضوع
           </Link>
         </div>
       </article>
 
-      <nav className="mt-4 flex items-center justify-between gap-3 text-sm">
+      <nav className="mt-4 flex items-center justify-between gap-4 text-sm">
         {previous ? (
-          <Link href={`/wort/${wordSlug(previous.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
+          <Link href={`/wort/${wordSlug(previous.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-blue-600">
             السابق: <span dir="ltr" lang="de">{previous.wort}</span>
           </Link>
         ) : <span />}
         {next ? (
-          <Link href={`/wort/${wordSlug(next.wort)}`} className="rounded-lg border border-slate-200 px-3 py-2 text-slate-700 hover:border-blue-600">
+          <Link href={`/wort/${wordSlug(next.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-blue-600">
             التالي: <span dir="ltr" lang="de">{next.wort}</span>
           </Link>
         ) : <span />}
@@ -149,7 +149,7 @@ export default async function WortPage({ params }: PageProps) {
         <ul className="mt-2 flex flex-wrap gap-2 text-sm">
           {topicWords.filter((item) => item.id !== wort.id).slice(0, 12).map((item) => (
             <li key={item.id}>
-              <Link href={`/wort/${wordSlug(item.wort)}`} dir="ltr" lang="de" className="rounded-lg bg-slate-50 px-2.5 py-1 text-slate-700 hover:bg-blue-50 hover:text-blue-700">
+              <Link href={`/wort/${wordSlug(item.wort)}`} dir="ltr" lang="de" className="min-h-11 rounded-lg bg-slate-50 px-2 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700">
                 {item.wort}
               </Link>
             </li>

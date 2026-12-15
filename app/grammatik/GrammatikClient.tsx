@@ -182,36 +182,36 @@ export default function GrammatikClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-6xl px-4 py-8">
-      <div className="flex flex-wrap items-end justify-between gap-3">
+      <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-slate-900">خريطة الجرامر</h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-2 text-sm text-slate-600">
             كل قواعد B1 وB2 اللي بتجيلك في الامتحان على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب
             عليها.
           </p>
-          <p className="mt-1 text-xs text-slate-500">{leilIntroAr()}</p>
+          <p className="mt-2 text-xs text-slate-500">{leilIntroAr()}</p>
         </div>
-        <Link href="/fortschritt" className="rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
+        <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
           رجوع لتقدمي
         </Link>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-3 text-xs text-slate-600">
-        <span className="flex items-center gap-1">
+      <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
+        <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لسه ما جربتهاش
         </span>
-        <span className="flex items-center gap-1">
+        <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-rose-600 bg-rose-100" /> تحت ٤٠٪
         </span>
-        <span className="flex items-center gap-1">
+        <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-amber-600 bg-amber-100" /> ٤٠–٧٠٪
         </span>
-        <span className="flex items-center gap-1">
+        <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-green-600 bg-green-100" /> ٧٠٪ وفوق
         </span>
       </div>
 
-      <div className="mt-5 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-slate-100 p-2">
+      <div className="mt-6 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-slate-100 p-2">
         <svg
           viewBox={`0 0 ${layout.width} ${layout.height}`}
           className="h-auto w-full"
@@ -327,10 +327,10 @@ export default function GrammatikClient() {
           onClick={() => setOpenId(null)}
         >
           <div
-            className="max-h-[88vh] w-full overflow-y-auto rounded-t-3xl bg-white p-5 sm:mr-6 sm:max-w-md sm:rounded-3xl"
+            className="max-h-[88vh] w-full overflow-y-auto rounded-t-3xl bg-white p-6 sm:mr-6 sm:max-w-md sm:rounded-3xl"
             onClick={(event) => event.stopPropagation()}
           >
-            <div className="flex items-start justify-between gap-3">
+            <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-xs font-semibold" style={{ color: openGroup?.farbe }}>
                   {openGroup?.titelAr} · <span dir="ltr">{openNode.level}</span>
@@ -340,48 +340,48 @@ export default function GrammatikClient() {
                     </span>
                   )}
                 </p>
-                <h2 className="mt-1 text-xl font-bold text-slate-900">{openNode.labelAr}</h2>
+                <h2 className="mt-2 text-lg font-bold text-slate-900">{openNode.labelAr}</h2>
                 <p dir="ltr" className="text-sm text-slate-500">
                   {openNode.labelDe}
                 </p>
               </div>
               <button
                 onClick={() => setOpenId(null)}
-                className="rounded-full border border-slate-200 px-3 py-1 text-sm text-slate-600"
+                className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-600"
               >
                 إغلاق
               </button>
             </div>
 
-            <p className="mt-3 text-sm leading-7 text-slate-700">{openNode.kurz_ar}</p>
+            <p className="mt-4 text-sm leading-7 text-slate-700">{openNode.kurz_ar}</p>
 
-            <div className="mt-3 space-y-2">
+            <div className="mt-4 space-y-2">
               {openNode.beispiele.map((example) => (
-                <div key={example.de} className="rounded-xl bg-slate-50 p-3">
+                <div key={example.de} className="rounded-xl bg-slate-50 p-4">
                   <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
                     {example.de}
                   </p>
-                  <p className="mt-1 text-xs text-slate-600">{example.ar}</p>
+                  <p className="mt-2 text-xs text-slate-600">{example.ar}</p>
                 </div>
               ))}
             </div>
 
             <h3 className="mt-4 text-sm font-semibold text-slate-900">تدريبات</h3>
             <p className="text-xs text-slate-500">الشرح والتدريبات دي من {LEIL_DE}.</p>
-            <div className="mt-2 space-y-3">
+            <div className="mt-2 space-y-4">
               {openNode.uebungen.map((exercise) => {
                 const picked = answers[exercise.id];
                 const answered = picked !== undefined;
                 return (
-                  <div key={exercise.id} className="rounded-xl border border-slate-200 p-3">
+                  <div key={exercise.id} className="rounded-xl border border-slate-200 p-4">
                     <p dir="ltr" className="text-right text-sm font-semibold leading-6 text-slate-800">
                       {exercise.frage}
                     </p>
-                    <div className="mt-2 space-y-1">
+                    <div className="mt-2 space-y-2">
                       {exercise.options.map((option, index) => {
                         const isPicked = picked === index;
                         const isCorrect = index === exercise.correctIndex;
-                        const base = "block w-full rounded-lg border px-3 py-2 text-right text-sm leading-6";
+                        const base = "block w-full rounded-lg border px-4 py-2 text-right text-sm leading-6";
                         const cls = !answered
                           ? "border-slate-200 hover:bg-slate-50"
                           : isCorrect

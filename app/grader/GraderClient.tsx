@@ -112,17 +112,17 @@ export default function GraderClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/sprechen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي المحادثة
             </Link>
-            <Link href="/lesen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
             <SectionChip section="schreiben" />
@@ -134,7 +134,7 @@ export default function GraderClient() {
       <div className="max-w-5xl mx-auto px-4 mt-8 grid lg:grid-cols-12 gap-6">
         <form onSubmit={handleSubmit} className="lg:col-span-6 bg-white p-6 rounded-2xl border border-slate-200 space-y-4 h-fit">
           <div className="flex items-center justify-between">
-            <h1 className="text-xl font-bold">صحح موضوعك الآن</h1>
+            <h1 className="text-lg font-bold">صحح موضوعك الآن</h1>
             <select
               value={level}
               onChange={(e) => {
@@ -144,7 +144,7 @@ export default function GraderClient() {
                 setShowModel(false);
                 if (SAMPLE_PROMPTS[lvl]) setTaskPrompt(SAMPLE_PROMPTS[lvl]);
               }}
-              className="border border-slate-300 rounded-lg px-3 py-1.5 text-sm font-semibold bg-slate-50"
+              className="border border-slate-300 rounded-lg px-4 py-2 text-sm font-semibold bg-slate-50"
             >
               <option value="A1">المستوى A1</option>
               <option value="A2">المستوى A2</option>
@@ -154,7 +154,7 @@ export default function GraderClient() {
           </div>
 
           <div>
-            <label className="block text-sm font-semibold mb-1.5">مهمة جاهزة على نمط الامتحان:</label>
+            <label className="block text-sm font-semibold mb-2">مهمة جاهزة على نمط الامتحان:</label>
             <select
               value={taskId}
               onChange={(e) => {
@@ -164,7 +164,7 @@ export default function GraderClient() {
                 const picked = tasksFor(level).find((task) => task.id === id);
                 if (picked) setTaskPrompt(picked.task_de);
               }}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-slate-50"
+              className="w-full border border-slate-300 rounded-lg px-4 py-2 text-sm bg-slate-50"
             >
               <option value="">سؤال من عندي</option>
               {tasksFor(level).map((task) => (
@@ -177,11 +177,11 @@ export default function GraderClient() {
               const picked = tasksFor(level).find((task) => task.id === taskId);
               if (!picked) return null;
               return (
-                <div className="mt-2 rounded-xl bg-slate-50 p-3 text-sm">
+                <div className="mt-2 rounded-xl bg-slate-50 p-4 text-sm">
                   <p className="font-semibold text-slate-700">
                     المهمة لازم تغطي ({picked.minWords} كلمة على الأقل):
                   </p>
-                  <ul className="mt-1 list-disc pr-5 text-slate-600">
+                  <ul className="mt-2 list-disc pr-6 text-slate-600">
                     {picked.points_ar.map((point) => (
                       <li key={point}>{point}</li>
                     ))}
@@ -204,20 +204,20 @@ export default function GraderClient() {
           </div>
 
           <div>
-            <label className="block text-sm font-semibold mb-1.5">نص السؤال (Aufgabe):</label>
+            <label className="block text-sm font-semibold mb-2">نص السؤال (Aufgabe):</label>
             <textarea
               dir="ltr"
               spellCheck={false}
               rows={3}
               value={taskPrompt}
               onChange={(e) => setTaskPrompt(e.target.value)}
-              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="اكتب سؤال الامتحان بالألمانية..."
             />
           </div>
 
           <div>
-            <div className="flex justify-between items-center mb-1.5">
+            <div className="flex justify-between items-center mb-2">
               <label className="text-sm font-semibold">إجابتك بالألمانية:</label>
               <span className="text-xs text-slate-500">{wordCount} كلمة</span>
             </div>
@@ -227,24 +227,24 @@ export default function GraderClient() {
               rows={9}
               value={studentText}
               onChange={(e) => setStudentText(e.target.value)}
-              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="Liebe/r …, ich hoffe, es geht dir gut ..."
             />
           </div>
 
-          <p className="text-[11px] leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2.5">
+          <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
             الدرجة دي <strong>تدريب</strong>، مش درجة جوته. التصحيح مبني على معايير التقييم الأربعة اللي جوته بتقيس
             بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
           </p>
 
           {limitNote ? <LimitNote text={limitNote} /> : null}
           {error && (
-            <div className="rounded-lg bg-red-50 p-3">
+            <div className="rounded-lg bg-red-50 p-4">
               <p className="text-sm text-red-600">{error}</p>
               {limitHit && (
                 <Link
                   href="/preise"
-                  className="mt-2 inline-block rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+                  className="min-h-11 mt-2 inline-block rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
                 >
                   شوف الباقات
                 </Link>
@@ -255,7 +255,7 @@ export default function GraderClient() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
           >
             {loading ? "بنصحح..." : "صحّح موضوعي"}
           </button>

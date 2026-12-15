@@ -54,32 +54,32 @@ function Exercise({ row }: { row: Row }) {
   const audio = text(row.payload, "audioSrc");
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-5">
+    <article className="rounded-2xl border border-slate-200 bg-white p-6">
       <div className="flex flex-wrap items-center gap-2 text-xs">
-        <span dir="ltr" className="rounded-full bg-slate-900 px-2 py-0.5 text-white">
+        <span dir="ltr" className="rounded-full bg-slate-900 px-2 py-2 text-white">
           {row.level}
         </span>
-        <span className="rounded-full border border-slate-200 px-2 py-0.5 text-slate-600">
+        <span className="rounded-full border border-slate-200 px-2 py-2 text-slate-600">
           {SECTION_AR[row.section] ?? row.section}
         </span>
         {row.part > 0 && (
-          <span dir="ltr" className="rounded-full border border-slate-200 px-2 py-0.5 text-slate-600">
+          <span dir="ltr" className="rounded-full border border-slate-200 px-2 py-2 text-slate-600">
             Teil {row.part}
           </span>
         )}
       </div>
-      <h2 dir="ltr" className="mt-3 text-right text-lg font-semibold text-slate-900">
+      <h2 dir="ltr" className="mt-4 text-right text-lg font-semibold text-slate-900">
         {row.title}
       </h2>
 
       {audio && (
-        <audio controls src={audio} className="mt-3 w-full">
+        <audio controls src={audio} className="mt-4 w-full">
           <track kind="captions" />
         </audio>
       )}
 
       {passage && (
-        <details className="mt-3 rounded-xl bg-slate-50 p-3">
+        <details className="mt-4 rounded-xl bg-slate-50 p-4">
           <summary className="cursor-pointer text-sm text-slate-600">النص (بعد ما تحاول)</summary>
           <p dir="ltr" className="mt-2 text-right leading-7 text-slate-700">
             {passage}
@@ -88,7 +88,7 @@ function Exercise({ row }: { row: Row }) {
       )}
 
       {task && (
-        <p dir="ltr" className="mt-3 whitespace-pre-line rounded-xl bg-amber-50 p-3 text-right leading-7 text-slate-800">
+        <p dir="ltr" className="mt-4 whitespace-pre-line rounded-xl bg-amber-50 p-4 text-right leading-7 text-slate-800">
           {task}
         </p>
       )}
@@ -119,7 +119,7 @@ function Exercise({ row }: { row: Row }) {
                       <button
                         key={optionIndex}
                         onClick={() => setPicked((prev) => ({ ...prev, [index]: optionIndex }))}
-                        className={`block w-full rounded-lg border px-3 py-2 text-right text-sm ${style}`}
+                        className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${style}`}
                       >
                         <span dir="ltr">{option}</span>
                       </button>
@@ -138,7 +138,7 @@ function Exercise({ row }: { row: Row }) {
       )}
 
       {model && (
-        <details className="mt-3 rounded-xl bg-slate-50 p-3">
+        <details className="mt-4 rounded-xl bg-slate-50 p-4">
           <summary className="cursor-pointer text-sm text-slate-600">نموذج إجابة</summary>
           <p dir="ltr" className="mt-2 whitespace-pre-line text-right leading-7 text-slate-700">
             {model}

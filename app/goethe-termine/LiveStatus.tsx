@@ -38,11 +38,11 @@ export function OpenCount({ bookTos }: { bookTos: string[] }) {
   }, []);
 
   if (today === null) {
-    return <span className="rounded-full bg-slate-100 px-2 py-1 text-slate-700">التسجيل</span>;
+    return <span className="rounded-full bg-slate-100 px-2 py-2 text-slate-700">التسجيل</span>;
   }
   const open = bookTos.filter((item) => item >= today).length;
   return (
-    <span className="rounded-full bg-emerald-50 px-2 py-1 text-emerald-800">
+    <span className="rounded-full bg-emerald-50 px-2 py-2 text-emerald-800">
       لسه مفتوح للتسجيل: <span dir="ltr">{open}</span>
     </span>
   );

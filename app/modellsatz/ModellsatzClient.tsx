@@ -459,19 +459,19 @@ export default function ModellsatzClient({
 
   const header = (
     <header className="relative bg-white border-b border-slate-200 sticky top-0 z-20">
-      <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+      <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
         <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
         {stage !== "intro" && stage !== "done" ? (
           <div className="flex items-center gap-2">
-            <span className="text-[10px] leading-tight text-slate-500 text-left">
+            <span className="text-xs leading-tight text-slate-500 text-left">
               تدريب <span dir="ltr" className="font-bold">{practiceForStage} د</span>
               <br />
               الرسمي <span dir="ltr" className="font-bold">{officialForStage} د</span>
             </span>
             <span
               dir="ltr"
-              className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${
+              className={`text-sm font-mono font-bold min-h-11 min-h-11 px-4 py-2 rounded-full ${
                 secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"
               }`}
             >
@@ -479,7 +479,7 @@ export default function ModellsatzClient({
             </span>
           </div>
         ) : (
-          <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+          <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             تدريب بالوقت — مش امتحان كامل
           </span>
         )}
@@ -493,14 +493,14 @@ export default function ModellsatzClient({
         {header}
         <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <h1 className="text-xl font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
+            <h1 className="text-lg font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               ده <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
               Sprechen، وكل قسم بيتقفل لما وقته يخلص. الأوقات هنا مضغوطة عشان تقدر تخلص في نص ساعة تقريباً،
               <span className="font-bold"> ومش أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
               الدرجة اللي في الآخر تدريب، مش درجة جوته ولا تنبؤ بنتيجتك.
             </p>
-            <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <div className="grid sm:grid-cols-2 gap-4 mb-4">
               {(["B1", "B2"] as Level[]).map((option) => (
                 <button
                   key={option}
@@ -513,15 +513,15 @@ export default function ModellsatzClient({
                   }`}
                 >
                   <span className="block text-lg">{option}</span>
-                  <span className="block text-xs font-normal text-slate-500 mt-1">
+                  <span className="block text-xs font-normal text-slate-500 mt-2">
                     {option === "B1" ? "الأقسام الأربعة كاملة" : "الأقسام الأربعة كاملة (Hören: ٣ نصوص تدريب)"}
                   </span>
                 </button>
               ))}
             </div>
-            <div className="text-xs text-slate-600 leading-relaxed bg-slate-50 rounded-xl p-3 mb-4">
+            <div className="text-xs text-slate-600 leading-relaxed bg-slate-50 rounded-xl p-4 mb-4">
               <p className="font-bold text-slate-700 mb-2">التوقيت: تدريب ↔ رسمي</p>
-              <ul className="space-y-1">
+              <ul className="space-y-2">
                 <li>• Lesen: <span dir="ltr" className="font-bold">{LESEN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].lesen} د</span> رسمي</li>
                 {level === "B1" ? (
                   <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
@@ -535,7 +535,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={start}
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
             >
               ابدأ التدريب
             </button>
@@ -555,9 +555,9 @@ export default function ModellsatzClient({
               passed ? "celebrate bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"
             }`}
           >
-            <p className="text-sm text-slate-600 mb-1">مجموع التدريب</p>
-            <p dir="ltr" className="text-5xl font-extrabold text-slate-900">
-              {total} <span className="text-xl font-normal text-slate-400">/ {totalMax}</span>
+            <p className="text-sm text-slate-600 mb-2">مجموع التدريب</p>
+            <p dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
+              {total} <span className="text-lg font-normal text-slate-400">/ {totalMax}</span>
             </p>
             <p className={`mt-2 font-bold ${passed ? "text-emerald-700" : "text-amber-700"}`}>
               {passed ? "فوق حد النجاح في التدريب 🎉" : "محتاج تحسين — جرّب تاني بعد المراجعة"}
@@ -565,8 +565,8 @@ export default function ModellsatzClient({
             <p className="text-xs text-slate-500 mt-2">{pct}% — حد النجاح في التدريب 60%.</p>
           </div>
 
-          <div className="animate-rise bg-white p-5 rounded-2xl border border-amber-200 bg-amber-50/60">
-            <p className="text-sm font-bold text-amber-900 mb-1">دي درجة تدريب، مش درجة جوته</p>
+          <div className="animate-rise bg-white p-6 rounded-2xl border border-amber-200 bg-amber-50/60">
+            <p className="text-sm font-bold text-amber-900 mb-2">دي درجة تدريب، مش درجة جوته</p>
             <p className="text-xs text-amber-900/80 leading-relaxed">
               الأوقات هنا مضغوطة، والمحتوى أقصر من الامتحان الرسمي، فالمجموع ده بيقيس تدريبك مش مستواك النهائي ومش
               تنبؤ بنتيجتك في الامتحان.
@@ -575,10 +575,10 @@ export default function ModellsatzClient({
           </div>
 
           <div className="animate-rise bg-white p-6 rounded-2xl border border-slate-200 card-soft">
-            <h2 className="font-bold mb-3">درجاتك في كل قسم</h2>
+            <h2 className="font-bold mb-4">درجاتك في كل قسم</h2>
             <div className="space-y-2">
               {finalScores.map((item) => (
-                <div key={item.key} className="flex items-center justify-between text-sm bg-slate-50 rounded-xl px-4 py-2.5">
+                <div key={item.key} className="flex items-center justify-between text-sm bg-slate-50 rounded-xl px-4 py-2">
                   <span className="font-semibold">{item.label}</span>
                   <span dir="ltr" className="text-slate-600">
                     {item.points} / {item.max} <span className="text-xs text-slate-400">({item.detail})</span>
@@ -590,14 +590,14 @@ export default function ModellsatzClient({
 
           {wrongItems.length > 0 && (
             <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <h2 className="font-bold mb-3">مراجعة الأخطاء ({wrongItems.length})</h2>
-              <div className="space-y-3">
+              <h2 className="font-bold mb-4">مراجعة الأخطاء ({wrongItems.length})</h2>
+              <div className="space-y-4">
                 {wrongItems.map((item, index) => (
-                  <div key={index} className="bg-slate-50 rounded-xl p-3 text-sm">
-                    <p className="font-semibold mb-1">{item.question}</p>
+                  <div key={index} className="bg-slate-50 rounded-xl p-4 text-sm">
+                    <p className="font-semibold mb-2">{item.question}</p>
                     <p className="text-red-600 text-xs">إجابتك: {item.chosen}</p>
                     <p className="text-emerald-700 text-xs">الصح: {item.correct}</p>
-                    <p className="text-slate-600 text-xs mt-1 leading-relaxed">{item.why}</p>
+                    <p className="text-slate-600 text-xs mt-2 leading-relaxed">{item.why}</p>
                   </div>
                 ))}
               </div>
@@ -606,30 +606,30 @@ export default function ModellsatzClient({
 
           {(schreibenCorrections.length > 0 || sprechenCorrections.length > 0) && (
             <div className="bg-white p-6 rounded-2xl border border-slate-200">
-              <h2 className="font-bold mb-3">تصحيح الكتابة والمحادثة</h2>
+              <h2 className="font-bold mb-4">تصحيح الكتابة والمحادثة</h2>
               <div className="space-y-2">
                 {[...schreibenCorrections, ...sprechenCorrections].map((item, index) => (
-                  <div key={index} className="text-sm bg-slate-50 rounded-xl p-3">
+                  <div key={index} className="text-sm bg-slate-50 rounded-xl p-4">
                     <p className="text-red-600 text-xs" dir="ltr">{item.original}</p>
                     <p className="text-emerald-700 text-xs font-semibold" dir="ltr">{item.corrected}</p>
-                    <p className="text-slate-600 text-xs mt-1">{item.explanation_ar}</p>
+                    <p className="text-slate-600 text-xs mt-2">{item.explanation_ar}</p>
                   </div>
                 ))}
               </div>
             </div>
           )}
 
-          <div className="flex flex-col sm:flex-row gap-3">
+          <div className="flex flex-col sm:flex-row gap-4">
             <button
               type="button"
               onClick={start}
-              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
             >
               تدريب تاني
             </button>
             <Link
               href="/karten"
-              className="flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+              className="flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
             >
               راجع بطاقاتك
             </Link>
@@ -645,11 +645,11 @@ export default function ModellsatzClient({
       <div className="max-w-4xl mx-auto px-4 mt-6 space-y-4">
         {stage === "lesen" && (
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <div className="flex items-center justify-between mb-3">
+            <div className="flex items-center justify-between mb-4">
               <h1 className="font-bold text-lg">القسم 1: Lesen</h1>
               <span className="text-xs text-slate-500">{lesenTest.questions.length} أسئلة</span>
             </div>
-            <p className="text-sm text-slate-600 mb-3">{lesenTest.instruction_ar}</p>
+            <p className="text-sm text-slate-600 mb-4">{lesenTest.instruction_ar}</p>
             <TapWords
               text={lesenTest.passage}
               className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4"
@@ -665,7 +665,7 @@ export default function ModellsatzClient({
                         type="button"
                         onClick={() => setLesenAnswers((prev) => ({ ...prev, [question.id]: index }))}
                         dir="ltr"
-                        className={`text-xs px-3 py-2 rounded-lg border transition ${
+                        className={`text-xs min-h-11 min-h-11 px-4 py-2 rounded-lg border transition ${
                           lesenAnswers[question.id] === index
                             ? "bg-blue-600 border-blue-600 text-white font-semibold"
                             : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
@@ -681,7 +681,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={goToHoeren}
-              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
             >
               خلّصت القراءة، التالي
             </button>
@@ -690,13 +690,13 @@ export default function ModellsatzClient({
 
         {stage === "hoeren" && (
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <h1 className="font-bold text-lg mb-3">القسم 2: Hören</h1>
+            <h1 className="font-bold text-lg mb-4">القسم 2: Hören</h1>
             <p className="text-sm text-slate-600 mb-4">
               كل نص بيتسمع مرتين بس، زي الامتحان. اسمع الأول وبعدين جاوب.
             </p>
             <div className="space-y-6">
               {hoerenTexts.map((text) => (
-                <div key={text.id} className="border-b border-slate-100 pb-5 last:border-0">
+                <div key={text.id} className="border-b border-slate-100 pb-6 last:border-0">
                   <p className="text-sm font-semibold mb-2">{text.title}</p>
                   <audio
                     ref={(element) => {
@@ -718,21 +718,21 @@ export default function ModellsatzClient({
                       void audio.play();
                     }}
                     disabled={(plays[text.id] ?? 0) >= MAX_PLAYS}
-                    className="text-xs bg-blue-50 text-blue-700 border border-blue-200 px-3 py-2 rounded-lg font-semibold disabled:bg-slate-100 disabled:text-slate-400 disabled:border-slate-200"
+                    className="text-xs bg-blue-50 text-blue-700 border border-blue-200 min-h-11 min-h-11 px-4 py-2 rounded-lg font-semibold disabled:bg-slate-100 disabled:text-slate-400 disabled:border-slate-200"
                   >
                     شغّل التسجيل ({plays[text.id] ?? 0}/{MAX_PLAYS})
                   </button>
-                  <div className="space-y-3 mt-3">
+                  <div className="space-y-4 mt-4">
                     {text.items.map((item) => (
                       <div key={item.id}>
-                        <p className="text-sm mb-1.5">{item.question}</p>
+                        <p className="text-sm mb-2">{item.question}</p>
                         <div className="flex flex-wrap gap-2">
                           {item.options.map((option, index) => (
                             <button
                               key={option}
                               type="button"
                               onClick={() => setHoerenAnswers((prev) => ({ ...prev, [item.id]: index }))}
-                              className={`text-xs px-3 py-2 rounded-lg border transition ${
+                              className={`text-xs min-h-11 min-h-11 px-4 py-2 rounded-lg border transition ${
                                 hoerenAnswers[item.id] === index
                                   ? "bg-blue-600 border-blue-600 text-white font-semibold"
                                   : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
@@ -751,7 +751,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={goToSchreiben}
-              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition"
+              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
             >
               خلّصت الاستماع، التالي
             </button>
@@ -760,9 +760,9 @@ export default function ModellsatzClient({
 
         {stage === "schreiben" && (
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <h1 className="font-bold text-lg mb-1">القسم 3: Schreiben</h1>
-            <p className="text-xs text-slate-500 mb-3">{SCHREIBEN_TASKS[level].title}</p>
-            <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-3">
+            <h1 className="font-bold text-lg mb-2">القسم 3: Schreiben</h1>
+            <p className="text-xs text-slate-500 mb-4">{SCHREIBEN_TASKS[level].title}</p>
+            <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4">
               {SCHREIBEN_TASKS[level].prompt}
             </div>
             <textarea
@@ -771,14 +771,14 @@ export default function ModellsatzClient({
               rows={10}
               dir="ltr"
               placeholder="Schreiben Sie hier…"
-              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
             />
-            <p className="text-xs text-slate-500 mt-1">
+            <p className="text-xs text-slate-500 mt-2">
               {schreibenText.trim() ? schreibenText.trim().split(/\s+/).length : 0} كلمة
             </p>
-            {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mt-2">{schreibenError}</p>}
+            {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-2">{schreibenError}</p>}
             {schreibenScore !== null && (
-              <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mt-2">
+              <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg mt-2">
                 اتصحح: {schreibenScore} / 100 — التصحيحات في آخر الامتحان.
               </p>
             )}
@@ -787,14 +787,14 @@ export default function ModellsatzClient({
                 type="button"
                 onClick={() => void submitSchreiben()}
                 disabled={schreibenLoading || schreibenScore !== null}
-                className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+                className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
               >
                 {schreibenLoading ? "بيتصحح…" : schreibenScore !== null ? "اتصحح ✓" : "صحّح وسلّم"}
               </button>
               <button
                 type="button"
                 onClick={goToSprechen}
-                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
                 التالي (Sprechen)
               </button>
@@ -804,20 +804,20 @@ export default function ModellsatzClient({
 
         {stage === "sprechen" && (
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
-            <h1 className="font-bold text-lg mb-1">القسم 4: Sprechen</h1>
-            <p className="text-sm text-slate-600 mb-3">
+            <h1 className="font-bold text-lg mb-2">القسم 4: Sprechen</h1>
+            <p className="text-sm text-slate-600 mb-4">
               سجّل إجابتك في دقيقتين. لو الوقت خلص قبل ما تسلّم، التسجيل بيتوقف وبيتبعت لوحده.
             </p>
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4">
               {SPRECHEN_TASK[level]}
             </div>
-            {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg mb-3">{sprechenError}</p>}
+            {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mb-4">{sprechenError}</p>}
             {sprechenScore !== null ? (
-              <p className="text-sm text-emerald-700 bg-emerald-50 p-3 rounded-lg mb-3">
+              <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg mb-4">
                 اتقيّم: {sprechenScore} / 100 — التقييم في آخر الامتحان.
               </p>
             ) : sprechenStatus === "submitting" ? (
-              <p className="text-sm text-slate-500 mb-3">بيتقيّم…</p>
+              <p className="text-sm text-slate-500 mb-4">بيتقيّم…</p>
             ) : null}
             <div className="flex flex-col sm:flex-row gap-2">
               {!recording ? (
@@ -825,7 +825,7 @@ export default function ModellsatzClient({
                   type="button"
                   onClick={() => void startRecording()}
                   disabled={sprechenStatus === "submitting" || sprechenScore !== null}
-                  className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+                  className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
                 >
                   ابدأ التسجيل
                 </button>
@@ -833,7 +833,7 @@ export default function ModellsatzClient({
                 <button
                   type="button"
                   onClick={stopRecording}
-                  className="flex-1 bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-xl transition"
+                  className="flex-1 bg-red-600 hover:bg-red-700 text-white font-semibold py-4 rounded-xl transition"
                 >
                   وقّف وسلّم
                 </button>
@@ -841,12 +841,12 @@ export default function ModellsatzClient({
               <button
                 type="button"
                 onClick={() => void scoreNow()}
-                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-3 rounded-xl transition"
+                className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
                 شوف النتيجة
               </button>
             </div>
-            <p className="text-xs text-slate-500 mt-3">
+            <p className="text-xs text-slate-500 mt-4">
               إجمالي أسئلة القراءة والاستماع: {totalItems}. التسجيل بيتم في المتصفح ومش بيتبعت غير لما تسلّم.
             </p>
           </div>

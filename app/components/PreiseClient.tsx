@@ -31,17 +31,17 @@ export default function PreiseClient() {
       </p>
 
       {subscribed && (
-        <p className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm text-emerald-900">
+        <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
           اشتراكك شغّال: باقة {access?.plan}
           {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG")}` : ""}.
         </p>
       )}
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <section className="rounded-2xl border border-slate-200 bg-white p-5">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">مجاني</h2>
-          <p className="mt-1 text-2xl font-bold text-slate-900">٠ جنيه</p>
-          <ul className="mt-3 space-y-1 text-sm text-slate-600">
+          <p className="mt-2 text-2xl font-bold text-slate-900">٠ جنيه</p>
+          <ul className="mt-4 space-y-2 text-sm text-slate-600">
             <li>القاموس ٢٠ بحث في اليوم</li>
             <li>بطاقات الكلمات بالصور: ٢ موضوع في اليوم</li>
             <li>الاستماع: ٢ نص في اليوم</li>
@@ -53,22 +53,22 @@ export default function PreiseClient() {
         {[SUBSCRIPTION_PLAN].map((plan) => (
           <section
             key={plan.id}
-            className={`rounded-2xl border bg-white p-5 ${
+            className={`rounded-2xl border bg-white p-6 ${
               plan.best ? "border-blue-500 ring-1 ring-blue-200" : "border-slate-200"
             }`}
           >
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-semibold text-slate-900">{plan.nameAr}</h2>
             </div>
-            <p className="mt-1 text-2xl font-bold text-slate-900">{plan.priceEGP} جنيه</p>
+            <p className="mt-2 text-2xl font-bold text-slate-900">{plan.priceEGP} جنيه</p>
             <p className="text-xs text-slate-500">لمدة {plan.nameAr}</p>
             <FoundingOffer plan={plan} />
-            <ul className="mt-3 space-y-1 text-sm text-slate-600">
+            <ul className="mt-4 space-y-2 text-sm text-slate-600">
               {SUBSCRIPTION_FEATURES.map((feature) => <li key={feature}>{feature}</li>)}
             </ul>
             <Link
               href="/einloesen"
-              className="mt-4 inline-flex w-full justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+              className="min-h-11 mt-4 inline-flex w-full justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
             >
               فعّل اشتراكك
             </Link>

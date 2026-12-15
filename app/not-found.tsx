@@ -9,14 +9,14 @@ export default function NotFound() {
       <div className="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
         <Mark className="w-12 mx-auto mb-4" />
         <h1 className="text-lg font-bold mb-2">الصفحة دي مش موجودة</h1>
-        <p className="text-sm text-slate-600 leading-relaxed mb-5">
+        <p className="text-sm text-slate-600 leading-relaxed mb-6">
           يمكن اللينك قديم أو فيه غلطة. ارجع للصفحة الرئيسية واختار القسم اللي عايزه.
         </p>
         <div className="flex flex-col sm:flex-row gap-2 justify-center">
-          <Link href="/" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-xl transition">
+          <Link href="/" className="min-h-11 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-xl transition">
             الرئيسية
           </Link>
-          <Link href="/plan" className="bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-5 py-2.5 rounded-xl transition">
+          <Link href="/plan" className="min-h-11 bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-6 py-2 rounded-xl transition">
             خطة الأسبوع
           </Link>
         </div>

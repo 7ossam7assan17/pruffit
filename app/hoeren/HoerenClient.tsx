@@ -214,23 +214,23 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
             <SectionChip section="hoeren" />
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               مصحح Schreiben
             </Link>
-            <Link href="/lesen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي القراءة
             </Link>
-            <Link href="/sprechen" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               محاكي المحادثة
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
@@ -239,7 +239,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
       <div className="max-w-5xl mx-auto px-4 mt-8">
         <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6">
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2 mb-2">
                 {(["B1", "B2"] as const).map((option) => (
@@ -250,7 +250,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                       setLevel(option);
                       reset();
                     }}
-                    className={`text-xs font-bold px-3 py-1 rounded-md border transition ${
+                    className={`text-xs font-bold min-h-11 min-h-11 px-4 py-2 rounded-md border transition ${
                       level === option
                         ? "bg-violet-600 border-violet-600 text-white"
                         : "bg-white border-slate-300 text-slate-600 hover:border-violet-300"
@@ -259,20 +259,20 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                     {option}
                   </button>
                 ))}
-                <span className="text-[10px] text-slate-400">
+                <span className="text-xs text-slate-400">
                   {level === "B1"
                     ? "نمط Goethe B1 – Hören Teil 1"
                     : `تدريب استماع B2 — أجزاء ${b2Parts.join(" و")}`}
                 </span>
               </div>
-              <h1 className="text-xl font-bold">
+              <h1 className="text-lg font-bold">
                 {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص B2، كل نص تسمعه مرتين`}
               </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                 كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
               </p>
               {level === "B2" && (
-                <p className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
+                <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
                   النصوص دي من تأليفنا على نمط امتحان B2، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>
               )}
@@ -284,7 +284,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
         </div>
 
         {submitted && (
-          <div className="bg-white p-5 rounded-2xl border border-slate-200 mb-6 flex items-center justify-between">
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6 flex items-center justify-between">
             <div>
               <span className="text-xs text-slate-500 block">نتيجتك في القسم</span>
               <span dir="ltr" className="text-2xl font-extrabold">
@@ -302,17 +302,17 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           </div>
         )}
 
-        <div className="space-y-5">
+        <div className="space-y-6">
           {texts.map((text) => {
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id] || Boolean(text.audioPending);
             const voiceUsed = voicePlays[text.id] ?? 0;
             return (
-              <section key={text.id} className="bg-white p-5 rounded-2xl border border-slate-200">
-                <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <section key={text.id} className="bg-white p-6 rounded-2xl border border-slate-200">
+                <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                   <h2 dir="ltr" className="font-bold text-sm text-slate-800">
                     {text.part > 0 && (
-                      <span className="inline-block text-[9px] font-bold bg-slate-100 text-slate-500 px-1.5 py-0.5 rounded mr-1 align-middle">
+                      <span className="inline-block text-xs font-bold bg-slate-100 text-slate-500 px-2 py-2 rounded mr-2 align-middle">
                         Teil {text.part}
                       </span>
                     )}
@@ -337,7 +337,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             type="button"
                             onClick={() => speak(text, 1)}
                             disabled={voiceUsed >= MAX_PLAYS}
-                            className="px-3 py-2 rounded-xl text-xs font-semibold border transition bg-violet-600 text-white border-violet-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                            className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition bg-violet-600 text-white border-violet-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                           >
                             اسمع النص
                           </button>
@@ -345,11 +345,11 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             type="button"
                             onClick={() => speak(text, 0.85)}
                             disabled={voiceUsed >= MAX_PLAYS}
-                            className="px-3 py-2 rounded-xl text-xs font-semibold border transition bg-white text-violet-700 border-violet-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                            className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition bg-white text-violet-700 border-violet-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                           >
                             اسمعه ببطء
                           </button>
-                          <span dir="ltr" className="text-[11px] text-slate-500">{voiceUsed}/{MAX_PLAYS}</span>
+                          <span dir="ltr" className="text-xs text-slate-500">{voiceUsed}/{MAX_PLAYS}</span>
                         </div>
                       )
                     ) : (
@@ -357,7 +357,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                         type="button"
                         onClick={() => void play(text.id)}
                         disabled={used >= MAX_PLAYS}
-                        className="px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                        className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                       >
                         {`شغّل التسجيل (${used}/${MAX_PLAYS})`}
                       </button>
@@ -366,7 +366,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                 </div>
 
                 {isMissing && (
-                  <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-3 mb-4 leading-relaxed">
+                  <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-4 mb-4 leading-relaxed">
                     {germanVoice === "none"
                       ? "جهازك مفيهوش صوت ألماني — اقرا النص دلوقتي، والصوت هيتظبط على جهاز تاني."
                       : "تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني: اسمع عادي أو ببطء، بحد أقصى مرتين زي الامتحان. الصوت ده مش تسجيل جوته، والنص مش بيظهر غير بعد ما تعتمد إجاباتك."}
@@ -399,7 +399,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                                 type="button"
                                 disabled={submitted}
                                 onClick={() => setAnswers((prev) => ({ ...prev, [item.id]: index }))}
-                                className={`w-full text-right px-4 py-2.5 rounded-xl border text-sm transition ${style}`}
+                                className={`w-full text-right min-h-11 min-h-11 px-4 py-2 rounded-xl border text-sm transition ${style}`}
                               >
                                 {option}
                               </button>
@@ -407,7 +407,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                           })}
                         </div>
                         {submitted && (
-                          <div className="mt-2 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
+                          <div className="mt-2 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
                             <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
                           </div>
                         )}
@@ -418,7 +418,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
                 {submitted && (
                   <div className="mt-4">
-                    <h3 className="text-xs font-bold text-slate-500 mb-1">النص اللي اتسمع:</h3>
+                    <h3 className="text-xs font-bold text-slate-500 mb-2">النص اللي اتسمع:</h3>
                     <TapWords
                       text={text.transcript_de}
                       className="text-sm leading-relaxed text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-4"
@@ -434,13 +434,13 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           <button
             type="button"
             onClick={() => void submitAll()}
-            className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
+            className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
           >
             {sending ? "بنصحح…" : "اعتماد الإجابات وعرض النصوص والشرح"}
           </button>
         )}
 
-        {error && <p className="mt-3 text-xs text-red-600">{error}</p>}
+        {error && <p className="mt-4 text-xs text-red-600">{error}</p>}
       </div>
     </main>
   );

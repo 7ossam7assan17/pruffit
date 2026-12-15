@@ -95,7 +95,7 @@ export default function TapWords({
               <button
                 type="button"
                 onClick={() => void look(bare)}
-                className="rounded px-0.5 -mx-0.5 hover:bg-blue-100 active:bg-blue-200 transition-colors"
+                className="rounded px-2 -mx-2 hover:bg-blue-100 active:bg-blue-200 transition-colors"
               >
                 {bare}
               </button>
@@ -106,19 +106,19 @@ export default function TapWords({
       </p>
 
       {hint && (
-        <p className="text-[10px] text-slate-400 mt-1">دوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.</p>
+        <p className="text-xs text-slate-400 mt-2">دوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.</p>
       )}
 
       {word && (
         <div className="fixed inset-x-0 bottom-0 z-50 bg-white border-t border-slate-200 shadow-[0_-8px_30px_rgba(15,23,42,0.12)] rounded-t-2xl p-4 max-h-[60vh] overflow-y-auto">
-          <div className="flex items-start justify-between gap-3 mb-2">
+          <div className="flex items-start justify-between gap-4 mb-2">
             <div dir="ltr" className="text-left">
               <p className="font-bold text-slate-900">
                 {entry?.article ? `${entry.article} ` : ""}
                 {word}
               </p>
-              {entry?.ipa && <p className="text-[11px] text-slate-400">{entry.ipa}</p>}
-              {entry?.plural && <p className="text-[11px] text-slate-400">Plural: {entry.plural}</p>}
+              {entry?.ipa && <p className="text-xs text-slate-400">{entry.ipa}</p>}
+              {entry?.plural && <p className="text-xs text-slate-400">Plural: {entry.plural}</p>}
             </div>
             <button type="button" onClick={close} className="text-xs text-slate-500 hover:text-blue-600 shrink-0">
               اقفل
@@ -139,24 +139,24 @@ export default function TapWords({
               )}
 
               {machine?.example_de && (
-                <div dir="ltr" className="mt-2 text-left text-[11px] text-slate-600 bg-slate-50 rounded-lg p-2">
+                <div dir="ltr" className="mt-2 text-left text-xs text-slate-600 bg-slate-50 rounded-lg p-2">
                   <p>{machine.example_de}</p>
                   <p className="text-slate-500">{machine.example_ar}</p>
-                  <p className="text-[9px] text-slate-400 mt-1">ترجمة آلية</p>
+                  <p className="text-xs text-slate-400 mt-2">ترجمة آلية</p>
                 </div>
               )}
               {entry?.found && (
-                <p className="text-[10px] text-slate-400 mt-2">
+                <p className="text-xs text-slate-400 mt-2">
                   المعنى من ويكشنري الألماني (de.wiktionary.org).
                 </p>
               )}
 
-              <div className="flex gap-2 mt-3">
+              <div className="flex gap-2 mt-4">
                 <button
                   type="button"
                   onClick={save}
                   disabled={!meaning || saved}
-                  className="flex-1 text-xs font-semibold bg-blue-600 disabled:bg-emerald-500 text-white py-2.5 rounded-lg transition"
+                  className="min-h-11 flex-1 text-xs font-semibold bg-blue-600 disabled:bg-emerald-500 text-white py-2 rounded-lg transition"
                 >
                   {saved ? "اتحفظت في البطاقات ✓" : "احفظ الكلمة في البطاقات"}
                 </button>

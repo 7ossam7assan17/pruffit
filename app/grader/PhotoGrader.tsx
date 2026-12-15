@@ -96,7 +96,7 @@ export default function PhotoGrader() {
                 setLevel(next);
                 if (SAMPLE_PROMPTS[next]) setTaskPrompt(SAMPLE_PROMPTS[next]);
               }}
-              className="border border-slate-300 rounded-lg px-3 py-1.5 text-sm font-semibold bg-slate-50"
+              className="border border-slate-300 rounded-lg px-4 py-2 text-sm font-semibold bg-slate-50"
             >
               <option value="A1">المستوى A1</option>
               <option value="A2">المستوى A2</option>
@@ -110,29 +110,29 @@ export default function PhotoGrader() {
           </p>
 
           <div>
-            <label className="block text-sm font-semibold mb-1.5">نص السؤال (Aufgabe):</label>
+            <label className="block text-sm font-semibold mb-2">نص السؤال (Aufgabe):</label>
             <textarea
               dir="ltr"
               rows={3}
               value={taskPrompt}
               onChange={(event) => setTaskPrompt(event.target.value)}
-              className="w-full border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="اكتب سؤال الامتحان بالألمانية..."
             />
           </div>
 
           <div>
-            <label className="block text-sm font-semibold mb-1.5">صورة الكتابة:</label>
+            <label className="block text-sm font-semibold mb-2">صورة الكتابة:</label>
             <input
               ref={inputRef}
               type="file"
               accept="image/*"
               capture="environment"
               onChange={pickImage}
-              className="block w-full text-sm text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-blue-600 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-blue-700"
+              className="block w-full text-sm text-slate-600 file:mr-4 file:rounded-lg file:border-0 file:bg-blue-600 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-blue-700"
             />
             {preview && (
-              <div className="mt-3 rounded-xl border border-slate-200 overflow-hidden">
+              <div className="mt-4 rounded-xl border border-slate-200 overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={preview} alt="معاينة الصورة" className="w-full max-h-72 object-contain bg-slate-50" />
               </div>
@@ -140,12 +140,12 @@ export default function PhotoGrader() {
           </div>
 
           {limitNote ? <LimitNote text={limitNote} /> : null}
-          {error && <p className="text-sm text-red-600 bg-red-50 p-3 rounded-lg">{error}</p>}
+          {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg">{error}</p>}
 
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-3 rounded-xl transition"
+            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
           >
             {loading ? "بنقرا الخط وبنصحح..." : "قيّم الصورة"}
           </button>

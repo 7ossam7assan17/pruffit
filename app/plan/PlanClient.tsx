@@ -108,22 +108,22 @@ export default function PlanClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+            <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             خطة الأسبوع
             </span>
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
-            <Link href="/karten" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي
             </Link>
-            <Link href="/einstufung" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/einstufung" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تحديد المستوى
             </Link>
           </div>
@@ -132,18 +132,18 @@ export default function PlanClient() {
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <div>
-          <h1 className="text-xl font-bold">خطة الأسبوع</h1>
-          <p className="text-xs text-slate-500 mt-1">
+          <h1 className="text-lg font-bold">خطة الأسبوع</h1>
+          <p className="text-xs text-slate-500 mt-2">
             سبعة أيام، تاسك واضح كل يوم. الخطة بتتولد من نتايجك المحفوظة، وبتتحدث لوحدها أول ما تعمل محاولة جديدة.
             المدد المكتوبة جنب كل تاسك تقدير مننا لحجمه، مش وقت رسمي من جوته.
-            <span className="mt-1 block text-[11px] text-slate-400">الخطة دي بيجهزها {LEIL_DE} من نتايجك.</span>
+            <span className="mt-2 block text-xs text-slate-400">الخطة دي بيجهزها {LEIL_DE} من نتايجك.</span>
           </p>
         </div>
 
         <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
-          <h2 className="font-bold mb-3">الخطة دي جاية من فين</h2>
+          <h2 className="font-bold mb-4">الخطة دي جاية من فين</h2>
           <ul className="space-y-2 text-sm">
-            <li className="bg-slate-50 rounded-xl p-3">
+            <li className="bg-slate-50 rounded-xl p-4">
               {readiness === null ? (
                 <>لسه مفيش نتايج محفوظة عندك، فالخطة دي بتغطي الأربع أقسام بالتساوي لحد أول محاولة.</>
               ) : (
@@ -153,7 +153,7 @@ export default function PlanClient() {
                 </>
               )}
             </li>
-            <li className="bg-slate-50 rounded-xl p-3">
+            <li className="bg-slate-50 rounded-xl p-4">
               الأولوية في الخطة لـ{" "}
               <span className="font-bold">
                 <span dir="ltr">{SECTION_DE[weakest]}</span> — {SECTION_NAME_AR[weakest]}
@@ -162,7 +162,7 @@ export default function PlanClient() {
                 <> — أضعف قسم عندك بمتوسط <span dir="ltr" className="font-bold">{weakestPct}%</span>.</>
               )}
             </li>
-            <li className="bg-slate-50 rounded-xl p-3">
+            <li className="bg-slate-50 rounded-xl p-4">
               {due > 0 ? (
                 <>عندك <span className="font-bold">{due}</span> بطاقة مستحقة النهارده من إجمالي {cards}، فدخلت في أيام الخطة.</>
               ) : cards > 0 ? (
@@ -191,11 +191,11 @@ export default function PlanClient() {
 
         {week.length === 0 ? (
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
-            <Mark className="w-10 mx-auto mb-3" />
+            <Mark className="w-10 mx-auto mb-4" />
             <p className="text-sm text-slate-600">بنجهز الخطة…</p>
           </div>
         ) : (
-          <div className="space-y-3">
+          <div className="space-y-4">
             {week.map((day) => {
               const dayDone = day.tasks.length > 0 && day.tasks.every((task) => done[task.id]);
               return (
@@ -203,15 +203,15 @@ export default function PlanClient() {
                   key={day.date}
                   className={`bg-white border rounded-2xl p-4 card-soft ${day.isToday ? "border-blue-300 ring-1 ring-blue-100" : "border-slate-200"}`}
                 >
-                  <div className="flex items-center justify-between mb-3">
+                  <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2">
                       <span className="font-bold text-sm">{day.weekday}</span>
                       <span dir="ltr" className="text-xs text-slate-400">{day.date.slice(5)}</span>
                       {day.isToday && (
-                        <span className="text-[10px] font-bold bg-blue-600 text-white px-2 py-0.5 rounded-full">النهارده</span>
+                        <span className="text-xs font-bold bg-blue-600 text-white px-2 py-2 rounded-full">النهارده</span>
                       )}
                     </div>
-                    {dayDone && <span className="text-[11px] font-bold text-emerald-600">خلصت اليوم ✓</span>}
+                    {dayDone && <span className="text-xs font-bold text-emerald-600">خلصت اليوم ✓</span>}
                   </div>
 
                   <div className="space-y-2">
@@ -221,32 +221,32 @@ export default function PlanClient() {
                       return (
                         <div
                           key={task.id}
-                          className={`flex items-start gap-3 rounded-xl border p-3 transition ${isDone ? "bg-emerald-50/60 border-emerald-200" : "bg-slate-50 border-slate-200"}`}
+                          className={`flex items-start gap-4 rounded-xl border p-4 transition ${isDone ? "bg-emerald-50/60 border-emerald-200" : "bg-slate-50 border-slate-200"}`}
                         >
                           <button
                             type="button"
                             onClick={() => toggle(task.id)}
                             aria-label={isDone ? "إلغاء إن التاسك خلص" : "علّم التاسك كإنه خلص"}
-                            className={`mt-0.5 w-6 h-6 shrink-0 rounded-md border flex items-center justify-center text-xs font-bold transition ${isDone ? "bg-emerald-500 border-emerald-500 text-white" : "bg-white border-slate-300 text-transparent hover:border-emerald-400"}`}
+                            className={`mt-2 w-6 h-6 shrink-0 rounded-md border flex items-center justify-center text-xs font-bold transition ${isDone ? "bg-emerald-500 border-emerald-500 text-white" : "bg-white border-slate-300 text-transparent hover:border-emerald-400"}`}
                           >
                             ✓
                           </button>
                           <div className="flex-1 min-w-0">
-                            <div className="flex items-center gap-2 flex-wrap mb-1">
-                              <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${style.chip}`}>
+                            <div className="flex items-center gap-2 flex-wrap mb-2">
+                              <span className={`inline-flex items-center gap-2 text-xs font-bold px-2 py-2 rounded-full border ${style.chip}`}>
                                 {task.kind === "lesen" || task.kind === "hoeren" || task.kind === "schreiben" || task.kind === "sprechen" ? (
                                   <SectionIcon section={task.kind as SectionKey} className="w-3 h-3" />
                                 ) : null}
                                 {style.label}
                               </span>
-                              <span className="text-[10px] text-slate-400">{task.minutes} دقيقة</span>
+                              <span className="text-xs text-slate-400">{task.minutes} دقيقة</span>
                             </div>
                             <p className={`text-sm font-semibold ${isDone ? "line-through text-slate-400" : ""}`}>{task.title}</p>
-                            <p className="text-xs text-slate-500 leading-relaxed mt-1">{task.detail}</p>
+                            <p className="text-xs text-slate-500 leading-relaxed mt-2">{task.detail}</p>
                           </div>
                           <Link
                             href={task.href}
-                            className="shrink-0 self-center text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded-lg transition"
+                            className="min-h-11 shrink-0 self-center text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
                           >
                             ابدأ
                           </Link>
@@ -260,7 +260,7 @@ export default function PlanClient() {
           </div>
         )}
 
-        <p className="text-[11px] text-slate-400 leading-relaxed">
+        <p className="text-xs text-slate-400 leading-relaxed">
           علامة ✓ بتتحفظ على الجهاز، والأسبوع بيبدأ من أول يوم تفتح فيه الصفحة. أول ما تعمل تدريب بالوقت جديد،
           الخطة بتتغير لوحدها على أساس أضعف قسم عندك.
         </p>

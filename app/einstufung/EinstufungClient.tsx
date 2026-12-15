@@ -210,28 +210,28 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
             {stage === "question" ? (
             <span
             dir="ltr"
-            className={`text-sm font-mono font-bold px-3 py-1 rounded-full ${secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"}`}
+            className={`text-sm font-mono font-bold min-h-11 min-h-11 px-4 py-2 rounded-full ${secondsLeft <= 60 ? "bg-red-50 text-red-600" : "bg-slate-100 text-slate-700"}`}
             >
             {minutes}:{seconds}
             </span>
             ) : (
-            <span className="text-xs font-medium bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full">
+            <span className="text-xs font-medium bg-indigo-50 text-indigo-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             تحديد المستوى
             </span>
             )}
           </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0 pb-0.5 text-[11px] [&_a]:text-[11px] sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/plan" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
+            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               خطة الأسبوع
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
           </div>
@@ -241,17 +241,17 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
       <div className="max-w-3xl mx-auto px-4 mt-8">
         {stage === "intro" && (
           <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
-            <div className="flex items-start gap-5">
+            <div className="flex items-start gap-6">
               <Mark className="w-10 shrink-0" />
               <div className="flex-1">
-                <h1 className="text-xl font-bold mb-2">امتحان تحديد المستوى</h1>
+                <h1 className="text-lg font-bold mb-2">امتحان تحديد المستوى</h1>
                 <p className="text-xs text-slate-500 mb-2">{leilIntroAr()}</p>
-                <p className="text-sm text-slate-600 leading-relaxed mb-3">
+                <p className="text-sm text-slate-600 leading-relaxed mb-4">
                   خمسة عشر سؤال من A1 لـB2 في عشر دقايق، من غير تسجيل ومن غير إيميل. السؤال اللي بعده بيتحدد من
                   إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع
                   يقولك تبدأ منين وإيه اللي ناقصك.
                 </p>
-                <ul className="text-xs text-slate-500 space-y-1 mb-4">
+                <ul className="text-xs text-slate-500 space-y-2 mb-4">
                   <li>• خمسة عشر سؤال بالظبط، أو عشر دقايق، أيهما أقرب.</li>
                   <li>• مفيش شرح أثناء الأسئلة، وفي الآخر بتشوف كل سؤال وإجابته الصح.</li>
                   <li>• الحكم على أساس إجاباتك نفسها، مش على تخمين.</li>
@@ -265,7 +265,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 <button
                   type="button"
                   onClick={start}
-                  className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition"
+                  className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-xl transition"
                 >
                   ابدأ الامتحان
                 </button>
@@ -290,7 +290,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <p dir="ltr" className="text-lg font-semibold leading-8 text-slate-900 mb-5">
+              <p dir="ltr" className="text-lg font-semibold leading-8 text-slate-900 mb-6">
                 {current.prompt}
               </p>
               <div className="space-y-2">
@@ -299,14 +299,14 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                     key={option}
                     type="button"
                     onClick={() => answer(index)}
-                    className="w-full text-right bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 rounded-xl px-4 py-3 text-sm font-medium transition"
+                    className="w-full text-right bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 rounded-xl px-4 py-4 text-sm font-medium transition"
                   >
                     <span dir="ltr" className="block">{option}</span>
                   </button>
                 ))}
               </div>
             </div>
-            <p className="text-[11px] text-slate-400">
+            <p className="text-xs text-slate-400">
               مفيش رجوع لسؤال فات — ده اللي بيخلي الاختبار تكيفي وسريع.
             </p>
           </div>
@@ -315,10 +315,10 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
         {stage === "done" && verdict && (
           <div className="space-y-4">
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
-              <p className="text-xs text-slate-500 mb-1">مستواك التقديري</p>
-              <div className="flex items-end gap-3 mb-2">
-                <span dir="ltr" className="text-4xl font-extrabold text-blue-600">{verdict.level}</span>
-                <span className="text-sm font-semibold text-slate-700 mb-1">{LEVEL_AR[verdict.level]}</span>
+              <p className="text-xs text-slate-500 mb-2">مستواك التقديري</p>
+              <div className="flex items-end gap-4 mb-2">
+                <span dir="ltr" className="text-[2.5rem] font-extrabold text-blue-600">{verdict.level}</span>
+                <span className="text-sm font-semibold text-slate-700 mb-2">{LEVEL_AR[verdict.level]}</span>
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
                 جاوبت صح <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
@@ -328,19 +328,19 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 {!verdict.enoughData && " عدد الأسئلة قليل، فخد الرقم ده كبداية مش حكم نهائي."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
-                <Link href="/preise" className="text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition">
+                <Link href="/preise" className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   ابدأ من مستواك ({verdict.level}) — شوف الباقة
                 </Link>
-                <Link href="/plan" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
+                <Link href="/plan" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   ابدأ خطة الأسبوع
                 </Link>
-                <Link href="/modellsatz" className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition">
+                <Link href="/modellsatz" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   تدريب بالوقت على ترتيب الامتحان
                 </Link>
                 <button
                   type="button"
                   onClick={start}
-                  className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 px-4 py-2 rounded-lg transition"
+                  className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
                 >
                   أعد الاختبار
                 </button>
@@ -348,20 +348,20 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-3">إيه اللي ناقصك بالظبط</h2>
+              <h2 className="font-bold mb-4">إيه اللي ناقصك بالظبط</h2>
               {verdict.weakTopics.length ? (
                 <ul className="space-y-2">
                   {verdict.weakTopics.slice(0, 5).map((item) => (
-                    <li key={item.topic} className="flex items-center justify-between gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                    <li key={item.topic} className="flex items-center justify-between gap-4 bg-slate-50 rounded-xl px-4 py-2">
                       <span className="text-sm text-slate-800">{item.topic}</span>
-                      <span dir="ltr" className="text-[11px] font-bold text-slate-500">{item.level}</span>
+                      <span dir="ltr" className="text-xs font-bold text-slate-500">{item.level}</span>
                     </li>
                   ))}
                 </ul>
               ) : (
                 <p className="text-sm text-slate-600">مفيش غلطات في الأسئلة اللي جاتلك — جرّب الاختبار تاني عشان نشوف أعمق.</p>
               )}
-              <p className="text-[11px] text-slate-400 mt-2">
+              <p className="text-xs text-slate-400 mt-2">
                 النقط دي جاية من الأسئلة اللي غلطت فيها بس، كل نقطة جنبها مستوى السؤال.
                 {verdict.weakTopics.length > 5 && ` فيه ${verdict.weakTopics.length - 5} نقط تانية ورا الخمسة دول.`}
               </p>
@@ -375,13 +375,13 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             />
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-3">إجاباتك مستوى بمستوى</h2>
+              <h2 className="font-bold mb-4">إجاباتك مستوى بمستوى</h2>
               <div className="space-y-2">
                 {LEVELS.map((candidate) => {
                   const stat = verdict.perLevel[candidate];
                   const pct = stat.asked > 0 ? Math.round((stat.correct / stat.asked) * 100) : 0;
                   return (
-                    <div key={candidate} className="flex items-center gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
+                    <div key={candidate} className="flex items-center gap-4 bg-slate-50 rounded-xl px-4 py-2">
                       <span dir="ltr" className="text-sm font-extrabold text-slate-700 w-8">{candidate}</span>
                       <span className="flex-1 h-2 rounded-full bg-slate-200 overflow-hidden">
                         <span
@@ -399,7 +399,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-3">الأسئلة اللي جاتلك</h2>
+              <h2 className="font-bold mb-4">الأسئلة اللي جاتلك</h2>
               <ul className="space-y-2">
                 {answers.map((answer, index) => {
                   const question = bank.find((item) => item.id === answer.id);
@@ -407,19 +407,19 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                   const options = presented(question.options, question.id);
                   const found = review[answer.id];
                   return (
-                    <li key={answer.id} className="bg-slate-50 rounded-xl p-3">
-                      <div className="flex items-center justify-between mb-1">
-                        <span className="text-[10px] font-bold text-slate-400">سؤال {index + 1} · {question.level}</span>
-                        <span className={`text-[10px] font-bold ${answer.correct ? "text-emerald-600" : "text-rose-600"}`}>
+                    <li key={answer.id} className="bg-slate-50 rounded-xl p-4">
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="text-xs font-bold text-slate-400">سؤال {index + 1} · {question.level}</span>
+                        <span className={`text-xs font-bold ${answer.correct ? "text-emerald-600" : "text-rose-600"}`}>
                           {answer.correct ? "صح" : "غلط"}
                         </span>
                       </div>
-                      <p dir="ltr" className="text-sm text-slate-800 mb-1">{question.prompt}</p>
+                      <p dir="ltr" className="text-sm text-slate-800 mb-2">{question.prompt}</p>
                       <p dir="ltr" className="text-xs font-bold text-emerald-700">
                         {found ? options.options[found.correctIndex] : "—"}
                       </p>
-                      <p className="text-[10px] text-slate-400 mt-1">{question.topic}</p>
-                      <p className="text-[11px] text-slate-600 mt-1 leading-5">{found?.why ?? ""}</p>
+                      <p className="text-xs text-slate-400 mt-2">{question.topic}</p>
+                      <p className="text-xs text-slate-600 mt-2 leading-5">{found?.why ?? ""}</p>
                     </li>
                   );
                 })}

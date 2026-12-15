@@ -146,7 +146,7 @@ export default function SatzbauClient() {
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-4">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
-          <div className="hidden min-[1025px]:flex items-center gap-3 text-xs font-medium text-slate-600">
+          <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/grammatik" className="hover:text-blue-600">خريطة الجرامر</Link>
             <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
           </div>
@@ -155,7 +155,7 @@ export default function SatzbauClient() {
 
       <div className="mx-auto max-w-4xl px-4 pt-6">
         <h1 className="text-2xl font-bold">خريطة الجملة الحية</h1>
-        <p className="mt-1 text-sm text-slate-600">
+        <p className="mt-2 text-sm text-slate-600">
           اسحب أجزاء الجملة بإيدك وحدّد مكانها. الجملة بتتبني في نفس اللحظة، والحالة بتتغير أول ما الجزء يستقر،
           وتحت الجملة مكتوب سبب التغيير بالعربي.
         </p>
@@ -165,7 +165,7 @@ export default function SatzbauClient() {
             <button
               key={item.id}
               onClick={() => setScenarioId(item.id)}
-              className={`rounded-xl border px-3 py-2 text-sm font-semibold transition ${
+              className={`rounded-xl border px-4 py-2 text-sm font-semibold transition ${
                 item.id === scenarioId
                   ? "border-blue-600 bg-blue-600 text-white"
                   : "border-slate-200 bg-white text-slate-700"
@@ -177,12 +177,12 @@ export default function SatzbauClient() {
         </div>
 
         <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-4">
             <div>
               <p className="text-sm font-bold text-slate-900">{scenario.titelAr}</p>
               <p dir="ltr" className="text-xs text-slate-500">{scenario.titelDe}</p>
             </div>
-            <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">
+            <span className="rounded-full bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-600">
               <span dir="ltr">{filled}/{scenario.slots.length}</span>
             </span>
           </div>
@@ -197,7 +197,7 @@ export default function SatzbauClient() {
           </p>
           {complete && (
             <p
-              className={`mt-2 rounded-xl px-3 py-2 text-sm ${
+              className={`mt-2 rounded-xl px-4 py-2 text-sm ${
                 verdict.ok
                   ? "bg-emerald-50 text-emerald-800"
                   : "bg-amber-50 text-amber-900"
@@ -223,9 +223,9 @@ export default function SatzbauClient() {
                     isHover ? "border-blue-500 bg-blue-50" : "border-slate-300 bg-white"
                   }`}
                 >
-                  <span className="mb-1 text-[11px] font-bold text-slate-500">
+                  <span className="mb-2 text-xs font-bold text-slate-500">
                     {slot.labelAr}
-                    {slot.labelDe && <span dir="ltr" className="mr-1 font-normal text-slate-400">{slot.labelDe}</span>}
+                    {slot.labelDe && <span dir="ltr" className="mr-2 font-normal text-slate-400">{slot.labelDe}</span>}
                   </span>
                   {chip ? (
                     <button
@@ -237,7 +237,7 @@ export default function SatzbauClient() {
                       style={{ background: color.bg, color: color.text, border: `1.5px solid ${color.border}` }}
                     >
                       <span dir="ltr">{chip.text}</span>
-                      <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
+                      <span className="mt-2 block text-xs font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
                     </button>
                   ) : (
                     <span className="text-xs text-slate-300">حط الجزء هنا</span>
@@ -249,11 +249,11 @@ export default function SatzbauClient() {
         </section>
 
         {reject && (
-          <p className="mt-2 rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-900">{reject}</p>
+          <p className="mt-2 rounded-xl bg-rose-50 px-4 py-2 text-sm text-rose-900">{reject}</p>
         )}
 
         {/* the tray */}
-        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-4">
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
           <p className="mb-2 text-xs font-semibold text-slate-500">الأجزاء — اسحبها لفوق</p>
           <div className="flex flex-wrap gap-2">
             {tray.length === 0 && <span className="text-xs text-slate-400">كل الأجزاء اتحطت.</span>}
@@ -266,11 +266,11 @@ export default function SatzbauClient() {
                   onPointerMove={moveDrag}
                   onPointerUp={endDrag}
                   onPointerCancel={endDrag}
-                  className="touch-none select-none rounded-xl px-3 py-2 text-sm font-bold shadow-sm"
+                  className="touch-none select-none rounded-xl px-4 py-2 text-sm font-bold shadow-sm"
                   style={{ background: color.bg, color: color.text, border: `1.5px solid ${color.border}` }}
                 >
                   <span dir="ltr">{chip.text}</span>
-                  <span className="mt-0.5 block text-[10px] font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
+                  <span className="mt-2 block text-xs font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
                 </button>
               );
             })}
@@ -285,7 +285,7 @@ export default function SatzbauClient() {
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <span
-                    className="rounded-full px-3 py-1 text-xs font-bold"
+                    className="rounded-full px-4 py-2 text-xs font-bold"
                     style={{ background: colorOf(ppChip).bg, color: colorOf(ppChip).text }}
                     dir="ltr"
                   >
@@ -306,9 +306,9 @@ export default function SatzbauClient() {
                 الترتيب المحايد: <span dir="ltr" className="font-semibold">Ich fahre morgen mit dem Bus nach Berlin.</span>
               </p>
               {verdict.notes.length > 0 ? (
-                <ul className="space-y-1 text-sm text-amber-900">
+                <ul className="space-y-2 text-sm text-amber-900">
                   {verdict.notes.map((note) => (
-                    <li key={note} className="rounded-lg bg-amber-50 px-3 py-2">{note}</li>
+                    <li key={note} className="rounded-lg bg-amber-50 px-4 py-2">{note}</li>
                   ))}
                 </ul>
               ) : (
@@ -329,7 +329,7 @@ export default function SatzbauClient() {
       {drag && draggedChip && (
         <div
           ref={ghostRef}
-          className="pointer-events-none fixed z-50 rounded-xl px-3 py-2 text-sm font-bold shadow-lg"
+          className="pointer-events-none fixed z-50 rounded-xl px-4 py-2 text-sm font-bold shadow-lg"
           style={{
             left: drag.originX,
             top: drag.originY,
