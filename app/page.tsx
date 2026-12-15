@@ -45,7 +45,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
         <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">PrüfFit</h1>
-        <p className="mt-2 text-base font-normal leading-7 text-slate-600">اسم ألماني، لأن الامتحان ألماني.</p>
+        <p className="mt-2 text-base font-normal leading-7 text-slate-600">جاهز للامتحان.</p>
 
         <div className="mt-6">
           <HomeReport score={24} parts={REPORT_PARTS} />
