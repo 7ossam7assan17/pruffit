@@ -54,7 +54,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
             الرسوم <span dir="ltr">{fmtPrice(price)}</span> جنيه
           </span>
           <span className="rounded-full bg-slate-100 px-2 py-1 text-slate-700">
-            <span dir="ltr">{dates.length}</span> موعد منشور
+            المواعيد المنشورة: <span dir="ltr">{dates.length}</span>
           </span>
           <OpenCount bookTos={dates.map((item) => item.bookTo)} />
         </div>
@@ -146,7 +146,7 @@ export default function GoetheTerminePage() {
           آخر تحديث: {GOETHE_READ_AT_LABEL}
         </span>
         <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
-          <span dir="ltr">{upcoming.length}</span> موعد قادم منشور
+          المواعيد القادمة المنشورة: <span dir="ltr">{upcoming.length}</span>
         </span>
         <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700">
           المصدر:{" "}

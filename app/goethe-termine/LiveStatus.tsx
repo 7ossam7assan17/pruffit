@@ -43,7 +43,7 @@ export function OpenCount({ bookTos }: { bookTos: string[] }) {
   const open = bookTos.filter((item) => item >= today).length;
   return (
     <span className="rounded-full bg-emerald-50 px-2 py-1 text-emerald-800">
-      <span dir="ltr">{open}</span> لسه مفتوح للتسجيل
+      لسه مفتوح للتسجيل: <span dir="ltr">{open}</span>
     </span>
   );
 }
