@@ -242,6 +242,12 @@ body {
   box-shadow: 0 30px 70px -50px rgb(10 18 32 / 0.85);
 }
 
+/* عرض التأسيس جوه الكارت الغامق: بياخد لون الكارت بدل الأزرق الفاتح */
+.hd-plan-strong .bg-blue-50 {
+  background: rgb(200 163 90 / 0.14) !important;
+  color: #f4e8cd !important;
+}
+
 .hd-cert {
   background:
     linear-gradient(180deg, #121c2e 0%, #0d1524 100%);

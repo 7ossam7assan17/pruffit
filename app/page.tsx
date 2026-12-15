@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import AuthStatus from "@/app/components/AuthStatus";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
 import HomeQuestion from "@/app/components/HomeQuestion";
@@ -208,21 +207,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6 — footer */}
-      <footer className="bg-[var(--ink)] py-12 text-white/60">
-        <div className="hd-wrap flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="hd-wordmark text-[11px] text-white/40">PRÜFFIT</p>
-            <p className="mt-2 text-sm font-normal">جاهز للامتحان.</p>
-          </div>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-normal">
-            <Link href="/terms" className="hover:text-white">شروط الاستخدام</Link>
-            <Link href="/privacy" className="hover:text-white">الخصوصية</Link>
-            <span className="text-white/35">منصة تدريب مستقلة، مش تابعة لمعهد جوته.</span>
-          </div>
-          <div className="sm:hidden"><AuthStatus /></div>
-        </div>
-      </footer>
     </main>
   );
 }
