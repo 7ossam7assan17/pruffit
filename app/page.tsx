@@ -181,7 +181,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5 — pricing */}
+      {/* 5 — pricing: one hero card, the free one a full card beside it */}
       <section id="pricing" className="bg-[var(--surface-2)] py-16 sm:py-20">
         <div className="hd-wrap">
           <h2 className="hd-h2">الباقات</h2>
@@ -189,48 +189,37 @@ export default function HomePage() {
             الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». {MANUAL_PAYMENT.explanation}
           </p>
 
-          <div className="mt-8 grid items-start gap-5 sm:grid-cols-[0.78fr_1.22fr]">
-            <div className="hd-plan-quiet p-5">
-              <div className="flex items-center gap-2">
-                <Icon name="wallet" className="h-4 w-4 text-[var(--muted)]" />
-                <h3 className="text-sm font-normal text-[var(--muted)]">مجاني</h3>
-              </div>
-              <p className="mt-2 text-lg font-bold text-[var(--muted)]">من غير اشتراك</p>
-              <ul className="mt-3 space-y-1.5 text-[0.8125rem] font-normal leading-relaxed text-[var(--muted)]">
-                <li>٣ تصحيحات كتابة كل يوم</li>
-                <li>القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>
+          <p className="mt-6 text-sm font-normal text-[var(--muted)]">
+            كل الأسعار لمدة <bdi dir="ltr">3</bdi> شهور.
+          </p>
+
+          <div className="mt-6 grid items-start gap-5 sm:grid-cols-[0.82fr_1.18fr]">
+            <div className="hd-card flex h-full flex-col p-6">
+              <h3 className="text-base font-bold">التدريب المجاني</h3>
+              <p className="mt-2 text-sm font-normal text-[var(--muted)]">من غير اشتراك ومن غير كارت.</p>
+              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal leading-relaxed text-[var(--muted)]">
+                <li>
+                  <bdi dir="ltr">3</bdi> تصحيحات كتابة كل يوم
+                </li>
+                <li>
+                  القاموس <bdi dir="ltr">20</bdi> بحث و<bdi dir="ltr">2</bdi> موضوع بطاقات ونصين استماع كل يوم
+                </li>
                 <li>القراءة والجرامر وبناء الجملة من غير حد</li>
               </ul>
               <Link
                 href="/lesen"
-                className="mt-5 block rounded-[0.625rem] border border-[var(--line)] py-2 text-center text-[0.8125rem] font-normal text-[var(--muted)] transition hover:border-[var(--ink)] hover:text-[var(--ink)]"
+                className="mt-6 block rounded-[0.625rem] border border-[var(--line)] py-3 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
               >
                 ابدأ مجانًا
               </Link>
             </div>
 
             {[SUBSCRIPTION_PLAN].map((plan) => (
-              <div key={plan.id} className="hd-plan-strong p-6 sm:p-7">
-                <div className="flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-2">
-                    <Icon name="seal" className="h-5 w-5 text-[var(--gold)]" />
-                    <h3 className="text-base font-bold text-white">{plan.nameAr}</h3>
-                  </div>
-                  <span className="rounded-md border border-[var(--gold)]/40 px-2.5 py-1 text-[11px] font-normal text-[var(--gold-soft)]">
-                    الباقة الكاملة
-                  </span>
-                </div>
-
-                <p className="mt-4 text-[2rem] font-bold leading-none text-white">
-                  <span dir="ltr">{plan.priceEGP}</span> جنيه
-                  <span className="text-sm font-normal text-white/45"> / {plan.nameAr}</span>
-                </p>
-
-                <div className="mt-3">
-                  <FoundingOffer plan={plan} />
-                </div>
-
-                <ul className="mt-4 space-y-2 text-sm font-normal text-white/70">
+              <div key={plan.id} className="hd-plan-strong relative p-6 sm:p-8">
+                <span className="hd-badge">الباقة الكاملة</span>
+                <h3 className="text-base font-bold text-white">{plan.nameAr}</h3>
+                <FoundingOffer plan={plan} />
+                <ul className="mt-5 space-y-2 text-sm font-normal text-white/70">
                   {SUBSCRIPTION_FEATURES.map((feature) => (
                     <li key={feature} className="flex items-start gap-2">
                       <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
@@ -238,7 +227,6 @@ export default function HomePage() {
                     </li>
                   ))}
                 </ul>
-
                 <Link href="/einloesen" className="hd-btn mt-6 w-full">
                   فعّل اشتراكك
                 </Link>

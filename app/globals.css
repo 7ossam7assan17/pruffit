@@ -252,6 +252,19 @@ body {
   box-shadow: 0 30px 70px -50px rgb(10 18 32 / 0.85);
 }
 
+/* بادج واحد، طاير على الحد العلوي للكارت البطل */
+.hd-badge {
+  position: absolute;
+  top: -0.75rem;
+  inset-inline-start: 1.5rem;
+  background: var(--gold);
+  color: #20180a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
 /* عرض التأسيس جوه الكارت الغامق: بياخد لون الكارت بدل الأزرق الفاتح */
 .hd-plan-strong .bg-blue-50 {
   background: rgb(200 163 90 / 0.14) !important;

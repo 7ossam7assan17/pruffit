@@ -4,8 +4,7 @@ import { useEffect, useState } from "react";
 import type { Plan } from "@/lib/plans";
 import { supabase } from "@/lib/supabase";
 
-const number = new Intl.NumberFormat("ar-EG");
-
+// سعر واحد كبير، والرقم القديم مشطوب جنبه، والمدة مش هنا (فوق الكروت مرة واحدة).
 export default function FoundingOffer({ plan }: { plan: Plan }) {
   const [used, setUsed] = useState<number | null>(null);
   useEffect(() => {
@@ -18,18 +17,46 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
   }, []);
 
   const offer = plan.foundingOffer;
-  if (!offer) return null;
+  if (!offer) {
+    return (
+      <p className="mt-4 flex items-baseline gap-2.5">
+        <span className="text-[2.5rem] font-bold leading-none tabular-nums">
+          <bdi dir="ltr">{plan.priceEGP}</bdi>
+        </span>
+        <span className="text-sm opacity-70">جنيه</span>
+      </p>
+    );
+  }
   const ended = used !== null && used >= offer.accountLimit;
 
+  if (ended) {
+    return (
+      <div className="mt-4">
+        <p className="flex items-baseline gap-2.5">
+          <span className="text-[2.5rem] font-bold leading-none tabular-nums">
+            <bdi dir="ltr">{plan.priceEGP}</bdi>
+          </span>
+          <span className="text-sm opacity-70">جنيه</span>
+        </p>
+        <p className="mt-2 text-xs opacity-60">العرض التأسيسي خلص.</p>
+      </div>
+    );
+  }
+
   return (
-    <div className="mb-3 mt-2 rounded-xl bg-blue-50 p-3 text-sm text-blue-900">
-      <p className="font-bold">
-        {ended ? "العرض التأسيسي خلص" : `عرض تأسيسي: ${number.format(offer.priceEGP)} جنيه / ${plan.nameAr}`}
+    <div className="mt-4">
+      <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <span className="text-[2.5rem] font-bold leading-none tabular-nums">
+          <bdi dir="ltr">{offer.priceEGP}</bdi>
+        </span>
+        <span className="text-sm opacity-70">جنيه</span>
+        <span className="text-sm line-through opacity-45 tabular-nums">
+          <bdi dir="ltr">{plan.priceEGP}</bdi>
+        </span>
       </p>
-      <p>
-        {ended
-          ? `السعر دلوقتي ${number.format(plan.priceEGP)} جنيه / ${plan.nameAr}.`
-          : `لأول ${number.format(offer.accountLimit)} حساب يشتركوا بس. بعدها ${number.format(plan.priceEGP)} جنيه / ${plan.nameAr}.`}
+      <p className="mt-2 text-xs opacity-60">
+        عرض تأسيسي لأول <bdi dir="ltr">{offer.accountLimit}</bdi> حساب، وبعدها{" "}
+        <bdi dir="ltr">{plan.priceEGP}</bdi> جنيه.
       </p>
     </div>
   );
