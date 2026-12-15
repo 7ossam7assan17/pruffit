@@ -82,7 +82,7 @@ export default function HomePage() {
 
           <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-white/10 pt-6 sm:grid-cols-4">
             {PARTS_ALL.map((part) => (
-              <li key={part.de} className="flex items-center gap-2.5">
+              <li key={part.de} className="flex items-center gap-2">
                 <Icon name={part.icon} className="h-5 w-5 shrink-0 text-white/45" />
                 <span className="text-sm font-normal text-white/75">
                   <span dir="ltr">{part.de}</span>
@@ -99,13 +99,16 @@ export default function HomePage() {
       <section className="bg-[var(--surface)] py-16 sm:py-20">
         <div className="hd-wrap grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-16">
           <div>
-            <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold)]">ZERTIFIKAT</p>
+            <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold-ink)]">ZERTIFIKAT</p>
             <h2 className="hd-h2 mt-3">شهادة PrüfFit</h2>
             <p className="hd-body mt-3 max-w-md">
               لما توصل ٦٠ في الأجزاء الأربعة، الشهادة بتتفتح باسمك وتاريخك ودرجتك في كل جزء. تقدير جاهزية من
               منصة تدريب مستقلة، ومكتوب عليها كده بالنص — مش شهادة من معهد جوته.
             </p>
-            <Link href="/zertifikat" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[var(--accent)]">
+            <Link
+              href="/zertifikat"
+              className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[var(--accent)]"
+            >
               شوف الشهادة
               <Icon name="check" className="h-4 w-4" strokeWidth={2} />
             </Link>
@@ -129,7 +132,7 @@ export default function HomePage() {
                 { icon: "target" as IconName, text: "نتيجة سريعة وأضعف جزء عندك" },
                 { icon: "lock" as IconName, text: "مفتاح الإجابة على السيرفر، مش في المتصفح" },
               ].map((item) => (
-                <li key={item.text} className="flex items-start gap-2.5 text-sm font-normal text-[var(--muted)]">
+                <li key={item.text} className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]">
                   <Icon name={item.icon} className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
                   {item.text}
                 </li>

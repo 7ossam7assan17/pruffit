@@ -118,9 +118,10 @@ body {
   --surface-2: #f7f8fa;
   --line: #e6e8ec;
   --muted: #5b6472;
-  --accent: #2f6bff;
+  --accent: #2558d6;
   --accent-ink: #0a1220;
   --gold: #c8a35a;
+  --gold-ink: #86642b;
   --gold-soft: #e8d6a8;
 
   --t-1: 0.75rem;
@@ -148,6 +149,8 @@ body {
   padding-inline: var(--s-3);
 }
 
+.hd-hero header a:first-of-type { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
 .hd-hero {
   background:
     radial-gradient(120% 90% at 85% -10%, rgb(47 107 255 / 0.28), transparent 60%),
@@ -174,7 +177,7 @@ body {
 
 .hd-lead {
   font-size: var(--t-4);
-  line-height: 1.7;
+  line-height: 1.6;
   color: rgb(255 255 255 / 0.72);
   font-weight: 400;
 }
@@ -187,14 +190,14 @@ body {
 
 .hd-body {
   font-size: var(--t-3);
-  line-height: 1.8;
+  line-height: 1.6;
   color: var(--muted);
   font-weight: 400;
 }
 
 .hd-small {
   font-size: var(--t-2);
-  line-height: 1.7;
+  line-height: 1.6;
   color: var(--muted);
 }
 
@@ -207,12 +210,12 @@ body {
   color: #fff;
   font-size: var(--t-3);
   font-weight: 700;
-  padding: 0.875rem 1.5rem;
+  padding: 1rem 1.5rem;
   border-radius: 0.625rem;
   transition: transform 160ms ease, background 160ms ease;
 }
 
-.hd-btn:hover { background: #235ae0; }
+.hd-btn:hover { background: #1e4ab8; }
 .hd-btn:active { transform: translateY(1px); }
 
 .hd-card {
