@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/woerterbuch",
     "/wortbilder",
     "/preise",
+    "/goethe-termine",
     "/einloesen",
     "/terms",
     "/privacy",
