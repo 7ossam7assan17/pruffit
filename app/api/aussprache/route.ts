@@ -142,6 +142,7 @@ Do all of the following:
 4. verdict_ar: one short encouraging sentence in Egyptian Arabic.`;
 
     let lastError = "لم يتم استلام رد من الذكاء الاصطناعي";
+    let sawText = false;
 
     for (const model of MODELS) {
       const response = await fetch(
@@ -170,6 +171,7 @@ Do all of the following:
       }
       const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
       if (!rawText) continue;
+      sawText = true;
       const parsed = parseModelJson(rawText);
       if (!parsed) {
         lastError = "رد غير صالح من الذكاء الاصطناعي";
@@ -197,7 +199,16 @@ Do all of the following:
       });
     }
 
-    return NextResponse.json({ error: lastError }, { status: 502 });
+    // No text at all usually means the clip held no speech (a muted mic, a
+    // room with no sound), so say that instead of blaming the provider.
+    return NextResponse.json(
+      {
+        error: sawText
+          ? lastError
+          : "مسمعناش كلام في التسجيل — اتأكد إن المايك شغال واقرا النص بصوت واضح وجرّب تاني.",
+      },
+      { status: sawText ? 502 : 422 },
+    );
   } catch (error) {
     console.error("Aussprache error:", error);
     return NextResponse.json({ error: "حدث خطأ غير متوقع أثناء تصحيح النطق" }, { status: 500 });
