@@ -224,8 +224,8 @@ export default function HomePage() {
                     <li key={feature} className="flex items-start gap-2">
                       <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
                       <span>
-                        {feature.split(/(B1|B2)/g).map((chunk, i) =>
-                          chunk === "B1" || chunk === "B2" ? (
+                        {feature.split(/(\(B1 و B2\))/g).map((chunk, i) =>
+                          chunk === "(B1 و B2)" ? (
                             <bdi key={i} dir="ltr">
                               {chunk}
                             </bdi>
