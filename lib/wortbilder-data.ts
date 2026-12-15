@@ -1,3 +1,7 @@
+import { WORTBILDER_STADT, WORTBILDER_UMWELT, WORTBILDER_MEDIEN } from "./wortbilder-stadt-umwelt-medien";
+import { WORTBILDER_HAUSHALT, WORTBILDER_KOERPER } from "./wortbilder-haushalt-koerper";
+import { WORTBILDER_NATUR, WORTBILDER_TIERE } from "./wortbilder-natur-tiere";
+import { WORTBILDER_KLEIDUNG } from "./wortbilder-kleidung";
 import { WORTBILDER_EXTRA } from "./wortbilder-extra";
 
 export type Thema =
@@ -16,7 +20,15 @@ export type Thema =
   | "wetter"
   | "sport"
   | "familie"
-  | "beruf";
+  | "beruf"
+  | "kleidung"
+  | "natur"
+  | "tiere"
+  | "haushalt"
+  | "koerper"
+  | "stadt"
+  | "umwelt"
+  | "medien";
 
 export interface Wortbild {
   id: string;
@@ -24,7 +36,7 @@ export interface Wortbild {
   artikel?: "der" | "die" | "das";
   plural?: string;
   arabisch: string;
-  niveau: "A2" | "B1" | "B2";
+  niveau: "A1" | "A2" | "B1" | "B2";
   thema: Thema;
   icon: string;
   beispiel: string;
@@ -48,6 +60,14 @@ export const THEMEN: { id: Thema; ar: string; de: string }[] = [
   { id: "sport", ar: "الرياضة والترفيه", de: "Sport & Freizeit" },
   { id: "familie", ar: "الأسرة والأطفال", de: "Familie & Kinder" },
   { id: "beruf", ar: "العمل والتقديم", de: "Arbeit & Bewerbung" },
+  { id: "kleidung", ar: "الهدوم", de: "Kleidung" },
+  { id: "natur", ar: "الطبيعة", de: "Natur" },
+  { id: "tiere", ar: "الحيوانات", de: "Tiere" },
+  { id: "haushalt", ar: "أدوات البيت", de: "Haushalt" },
+  { id: "koerper", ar: "الجسم", de: "Körper" },
+  { id: "stadt", ar: "المدينة", de: "Stadt" },
+  { id: "umwelt", ar: "البيئة", de: "Umwelt" },
+  { id: "medien", ar: "الإعلام", de: "Medien" },
 ];
 
 export const WORTBILDER: Wortbild[] = [
@@ -134,4 +154,137 @@ export const WORTBILDER: Wortbild[] = [
 
 // The first eight themes plus the eight exam themes. Both files share one type,
 // so the deck and the filters treat them the same way.
-export const ALL_WORTBILDER: Wortbild[] = [...WORTBILDER, ...WORTBILDER_EXTRA];
+
+// The first 200 cards used to share 94 generic icons, so different words showed
+// the same picture. Each of these words now has its own drawing in
+// public/wortbilder/w-<id>.svg; the map keeps the theme files untouched.
+const LEGACY_ART: Record<string, string> = {
+  "abteilung": "w-abteilung",
+  "adresse": "w-adresse",
+  "angebot": "w-angebot",
+  "anmeldung": "w-anmeldung",
+  "anschreiben": "w-anschreiben",
+  "antrag": "w-antrag",
+  "arbeitgeber": "w-arbeitgeber",
+  "arbeitszeit": "w-arbeitszeit",
+  "aufenthaltserlaubnis": "w-aufenthaltserlaubnis",
+  "ausflug": "w-ausflug",
+  "ausweis": "w-ausweis",
+  "bankkarte": "w-bankkarte",
+  "baustelle": "w-baustelle",
+  "behoerde": "w-behoerde",
+  "bescheid": "w-bescheid",
+  "bescheinigung": "w-bescheinigung",
+  "besprechung": "w-besprechung",
+  "bestellung": "w-bestellung",
+  "besuch": "w-besuch",
+  "bewerbung": "w-bewerbung",
+  "brief": "w-brief",
+  "datenvolumen": "w-datenvolumen",
+  "dauerauftrag": "w-dauerauftrag",
+  "ehefrau": "w-ehefrau",
+  "ehemann": "w-ehemann",
+  "eintritt": "w-eintritt",
+  "eltern": "w-eltern",
+  "erfahrung": "w-erfahrung",
+  "erziehung": "w-erziehung",
+  "fahrplan": "w-fahrplan",
+  "feierabend": "w-feierabend",
+  "fieber": "w-fieber",
+  "flughafen": "w-flughafen",
+  "fortbildung": "w-fortbildung",
+  "frist": "w-frist",
+  "fuehrerschein": "w-fuehrerschein",
+  "gebuehr": "w-gebuehr",
+  "gebuehr-bank": "w-gebuehr-bank",
+  "gehalt": "w-gehalt",
+  "genehmigung": "w-genehmigung",
+  "gepaeckband": "w-gepaeckband",
+  "geschwister": "w-geschwister",
+  "glatteis": "w-glatteis",
+  "grad": "w-grad",
+  "grammatik-wort": "w-grammatik-wort",
+  "grenze": "w-grenze",
+  "grosseltern": "w-grosseltern",
+  "hausaufgabe": "w-hausaufgabe",
+  "hitzewelle": "w-hitzewelle",
+  "hotline": "w-hotline",
+  "husten": "w-husten",
+  "iban": "w-iban",
+  "kaese": "w-kaese",
+  "kassenbon": "w-kassenbon",
+  "kassenbon-kurz": "w-kassenbon-kurz",
+  "kaution": "w-kaution",
+  "kita-platz": "w-kita-platz",
+  "kochrezept": "w-kochrezept",
+  "kollege": "w-kollege",
+  "konzert": "w-konzert",
+  "krankenkasse": "w-krankenkasse",
+  "krankmeldung": "w-krankmeldung",
+  "krankschreibung": "w-krankschreibung",
+  "kuendigung": "w-kuendigung",
+  "kurs": "w-kurs",
+  "kursgebuehr": "w-kursgebuehr",
+  "lebenslauf": "w-lebenslauf",
+  "lehrbuch": "w-lehrbuch",
+  "lehrer": "w-lehrer",
+  "lieferdienst": "w-lieferdienst",
+  "lieferung": "w-lieferung",
+  "mannschaft": "w-mannschaft",
+  "meldebescheinigung": "w-meldebescheinigung",
+  "miete": "w-miete",
+  "mitglied": "w-mitglied",
+  "nachbar": "w-nachbar",
+  "nachbarin": "w-nachbarin",
+  "nachricht": "w-nachricht",
+  "nebenkosten": "w-nebenkosten",
+  "paeckchen": "w-paeckchen",
+  "praktikum": "w-praktikum",
+  "probezeit": "w-probezeit",
+  "rabatt": "w-rabatt",
+  "reise": "w-reise",
+  "reisebuero": "w-reisebuero",
+  "reisefuehrer": "w-reisefuehrer",
+  "restaurant": "w-restaurant",
+  "schicht": "w-schicht",
+  "sohn": "w-sohn",
+  "sonderangebot": "w-sonderangebot",
+  "sperrmuell": "w-sperrmuell",
+  "sprachnachricht": "w-sprachnachricht",
+  "sprechstunde": "w-sprechstunde",
+  "stau": "w-stau",
+  "stelle": "w-stelle",
+  "stunde": "w-stunde",
+  "tarif": "w-tarif",
+  "teilnehmer": "w-teilnehmer",
+  "teilzeit": "w-teilzeit",
+  "termin": "w-termin",
+  "tochter": "w-tochter",
+  "trinkgeld": "w-trinkgeld",
+  "ueberstunden": "w-ueberstunden",
+  "ueberweisung": "w-ueberweisung",
+  "umleitung": "w-umleitung",
+  "umtausch-verkauf": "w-umtausch-verkauf",
+  "untersuchung": "w-untersuchung",
+  "verabredung": "w-verabredung",
+  "verein": "w-verein",
+  "verkehr": "w-verkehr",
+  "vermieter": "w-vermieter",
+  "verspaetung": "w-verspaetung",
+  "vertrag": "w-vertrag",
+  "vollzeit": "w-vollzeit",
+  "vorstellungsgespraech": "w-vorstellungsgespraech",
+  "wetterbericht": "w-wetterbericht",
+  "wiederholung": "w-wiederholung",
+  "wohngemeinschaft": "w-wohngemeinschaft",
+  "wortschatz": "w-wortschatz",
+  "zeugnis": "w-zeugnis",
+  "zeugnis-arbeit": "w-zeugnis-arbeit",
+  "zimmer": "w-zimmer",
+  "zutat": "w-zutat",
+};
+
+const withLegacyArt = (list: Wortbild[]): Wortbild[] =>
+  list.map((wort) => (LEGACY_ART[wort.id] ? { ...wort, icon: LEGACY_ART[wort.id] } : wort));
+
+export const ALL_WORTBILDER: Wortbild[] = withLegacyArt([...WORTBILDER, ...WORTBILDER_EXTRA, ...WORTBILDER_KLEIDUNG, ...WORTBILDER_NATUR, ...WORTBILDER_TIERE, ...WORTBILDER_HAUSHALT, ...WORTBILDER_KOERPER, ...WORTBILDER_STADT, ...WORTBILDER_UMWELT, ...WORTBILDER_MEDIEN]);

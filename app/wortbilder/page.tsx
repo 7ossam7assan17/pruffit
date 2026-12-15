@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import WortbilderClient from "./WortbilderClient";
-import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
+import { ALL_WORTBILDER, THEMEN } from "@/lib/wortbilder-data";
 
 export const metadata: Metadata = {
   title: "بطاقات الكلمات بالصور | PrüfFit",
   description:
-    "مفردات امتحان جوته اللي بتتكرر، ٢٠٠ كلمة مقسمة على ١٦ موضوع، كل كلمة برسمة توضحها ومعناها بالعربي وجملة ألمانية صحيحة وترجمتها.",
+    `مفردات ألماني بالصور: ${ALL_WORTBILDER.length} كلمة في ${THEMEN.length} موضوع، مع شرح عربي وجمل ألماني مترجمة.`,
 };
 
 export default function WortbilderPage() {
