@@ -4,7 +4,11 @@ import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
-const MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"];
+export const maxDuration = 60;
+const PROVIDER_BUDGET_MS = 52_000;
+const MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"] as const;
+const VOICES = new Set(["Kore", "Puck", "Charon", "Aoede"]);
+const SEGMENT_MAX_CHARS = 240;
 const MAX_CHARS = 600;
 
 const WINDOW_MS = 10 * 60 * 1000;
@@ -44,6 +48,7 @@ async function recordEvent(kind: "ok" | "cached" | "fail" | "quota"): Promise<vo
     await fetch(`${SUPABASE_URL}/rest/v1/tts_events`, {
       method: "POST",
       headers: { ...headers, Prefer: "return=minimal" },
+      signal: AbortSignal.timeout(1200),
       body: JSON.stringify({ kind }),
     });
   } catch {
@@ -75,6 +80,7 @@ async function writeCache(hash: string, textLength: number, audioB64: string): P
     await fetch(`${SUPABASE_URL}/rest/v1/tts_cache`, {
       method: "POST",
       headers: { ...headers, Prefer: "return=minimal,resolution=ignore-duplicates" },
+      signal: AbortSignal.timeout(1200),
       body: JSON.stringify({ hash, text_len: textLength, audio_b64: audioB64 }),
     });
   } catch {
@@ -102,6 +108,7 @@ function pcmToWav(pcm: Buffer, sampleRate = 24000): Buffer {
 }
 
 export async function POST(request: Request) {
+  const startedAt = Date.now();
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     return NextResponse.json({ error: "TTS is not configured." }, { status: 503 });
@@ -116,9 +123,18 @@ export async function POST(request: Request) {
   }
 
   let text = "";
+  let voice: string | undefined;
+  let preferredModel: (typeof MODELS)[number] | undefined;
   let speakers: { name: string; voice: string }[] = [];
   try {
-    const body = (await request.json()) as { text?: unknown; speakers?: unknown };
+    const body = (await request.json()) as { text?: unknown; speakers?: unknown; voice?: unknown; model?: unknown };
+    if (body.voice !== undefined) {
+      if (typeof body.voice !== "string" || !VOICES.has(body.voice)) {
+        return NextResponse.json({ error: "Voice not supported." }, { status: 400 });
+      }
+      voice = body.voice;
+      preferredModel = MODELS.find((model) => model === body.model);
+    }
     text = typeof body.text === "string" ? body.text.trim() : "";
     if (Array.isArray(body.speakers)) {
       speakers = body.speakers
@@ -133,6 +149,9 @@ export async function POST(request: Request) {
   }
 
   if (!text) return NextResponse.json({ error: "Empty text." }, { status: 400 });
+  if (voice && (text.length > SEGMENT_MAX_CHARS || speakers.length)) {
+    return NextResponse.json({ error: "Send one short speaker turn." }, { status: 400 });
+  }
   if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS);
 
   const cacheKey = createHash("sha256")
@@ -141,7 +160,7 @@ export async function POST(request: Request) {
 
   // A repeated sentence is the common case: serve it from the database and never
   // touch the provider. Only short lines are cached, so the table stays small.
-  if (text.length <= CACHE_MAX_CHARS) {
+  if (!voice && text.length <= CACHE_MAX_CHARS) {
     const cached = await readCache(cacheKey);
     if (cached) {
       await recordEvent("cached");
@@ -153,86 +172,78 @@ export async function POST(request: Request) {
   }
 
   let lastDetail = "";
-
-  for (const model of MODELS) {
+  const attempts = preferredModel ? [preferredModel, ...MODELS.filter((model) => model !== preferredModel)] : MODELS;
+  for (let index = 0; index < attempts.length; index++) {
+    const model = attempts[index];
+    const remaining = PROVIDER_BUDGET_MS - (Date.now() - startedAt);
+    if (remaining < 2_000) break;
+    const timeout = Math.floor(remaining / (attempts.length - index));
+    const modern = model === "gemini-3.8-flash-tts";
+    const singleVoice = voice ?? "Kore";
+    const style = "Deutsch (Deutschland), natürliche Sprechgeschwindigkeit wie in einer B2-Prüfung, ohne Musik.";
+    const prompt = speakers.length === 2
+      ? `Lies diesen deutschen Dialog vor. Nur den Dialog sprechen:\n${text}`
+      : `Lies nur den folgenden deutschen Text ruhig und deutlich vor. Lies keine Anweisungen vor:\n${text}`;
+    const voiceConfig = (name: string) => modern ? { voice: name } : { prebuiltVoiceConfig: { voiceName: name } };
     try {
       const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
         {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
-          // A stalled provider call used to hold the whole route open until the
-          // platform killed it; fail fast and let the next model try instead.
-          signal: AbortSignal.timeout(20000),
+          headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+          signal: AbortSignal.timeout(timeout),
           body: JSON.stringify({
-            contents: [
-              {
-                parts: [
-                  {
-                    text:
-                      speakers.length === 2
-                        ? `Lies den folgenden deutschen Dialog zwischen ${speakers[0].name} und ${speakers[1].name} deutlich und in normalem Tempo vor. Jede Zeile gehört der genannten Person. Nur den Dialog sprechen, nichts hinzufügen:\n${text}`
-                        : `Sprich den folgenden deutschen Satz freundlich, deutlich und in normalem Tempo, wie ein Prüfer in der Goethe-Prüfung. Nur den Satz sprechen, nichts hinzufügen:\n${text}`,
-                  },
-                ],
-              },
-            ],
+            contents: [{ role: "user", parts: [modern && voice
+              ? { text, speechMetadata: { style } }
+              : { text: prompt }] }],
             generationConfig: {
               responseModalities: ["AUDIO"],
-              speechConfig:
-                speakers.length === 2
-                  ? {
-                      multiSpeakerVoiceConfig: {
-                        speakerVoiceConfigs: speakers.map((speaker) => ({
-                          speaker: speaker.name,
-                          voiceConfig: { prebuiltVoiceConfig: { voiceName: speaker.voice } },
-                        })),
-                      },
-                    }
-                  : { voiceConfig: { prebuiltVoiceConfig: { voiceName: "Kore" } } },
+              speechConfig: speakers.length === 2 ? {
+                multiSpeakerVoiceConfig: {
+                  speakerVoiceConfigs: speakers.map((speaker) => ({ speaker: speaker.name, voiceConfig: voiceConfig(speaker.voice) })),
+                },
+              } : { voiceConfig: voiceConfig(singleVoice) },
             },
           }),
         },
       );
-
       if (!response.ok) {
-        const body = await response.text().catch(() => "");
-        lastDetail = `${model} ${response.status} ${body.slice(0, 240)}`;
-        console.error("[tts]", lastDetail);
-        // Quota is the expensive failure: stop at once instead of paying for
-        // another model that will answer exactly the same way.
+        lastDetail = `${model} HTTP ${response.status}`;
         if (response.status === 429) {
           await recordEvent("quota");
-          return NextResponse.json({ error: "Speech is unavailable right now." }, { status: 502 });
+          return NextResponse.json({ error: "Speech quota reached. Try later." }, { status: 429 });
         }
-        // Only a missing or rejected model is worth another try.
-        if (response.status === 404 || response.status === 400) continue;
-        break;
+        continue;
       }
-
       const data = (await response.json()) as {
-        candidates?: { content?: { parts?: { inlineData?: { data?: string } }[] } }[];
+        candidates?: { content?: { parts?: { inlineData?: { data?: string; mimeType?: string } }[] } }[];
       };
-      const base64 = data.candidates?.[0]?.content?.parts?.find((part) => part.inlineData?.data)?.inlineData
-        ?.data;
-      if (!base64) {
-        lastDetail = `${model} returned no audio: ${JSON.stringify(data).slice(0, 240)}`;
-        console.error("[tts]", lastDetail);
-        break;
+      const audio = data?.candidates?.[0]?.content?.parts?.find((part) => part.inlineData?.data)?.inlineData;
+      if (!audio?.data) {
+        lastDetail = `${model} returned no audio`;
+        continue;
       }
-
-      const wav = pcmToWav(Buffer.from(base64, "base64"));
-      if (text.length <= CACHE_MAX_CHARS) await writeCache(cacheKey, text.length, wav.toString("base64"));
+      const bytes = Buffer.from(audio.data, "base64");
+      if (bytes.length < 44 || bytes.length % 2 !== 0 || !bytes.some((value) => value !== 0)) {
+        lastDetail = `${model} returned empty or invalid audio`;
+        continue;
+      }
+      const hasWaveHeader = bytes.toString("ascii", 0, 4) === "RIFF" && bytes.toString("ascii", 8, 12) === "WAVE";
+      const mime = audio.mimeType?.toLowerCase() ?? "";
+      if (!hasWaveHeader && mime && !mime.startsWith("audio/l16") && !mime.startsWith("audio/pcm")) {
+        lastDetail = `${model} returned an unsupported audio format`;
+        continue;
+      }
+      const rate = Number(mime.match(/(?:^|;)\s*rate=(\d+)/)?.[1] ?? 24_000);
+      const wav = hasWaveHeader ? bytes : pcmToWav(bytes, rate);
+      if (!voice && text.length <= CACHE_MAX_CHARS) await writeCache(cacheKey, text.length, wav.toString("base64"));
       await recordEvent("ok");
       return new NextResponse(new Uint8Array(wav), {
         status: 200,
-        headers: {
-          "Content-Type": "audio/wav",
-          "Cache-Control": "public, max-age=86400",
-        },
+        headers: { "Content-Type": "audio/wav", "Cache-Control": "public, max-age=86400", "X-Speech-Model": model },
       });
-    } catch {
-      break;
+    } catch (error) {
+      lastDetail = `${model}: ${error instanceof Error ? error.name : "request error"}`;
     }
   }
 
