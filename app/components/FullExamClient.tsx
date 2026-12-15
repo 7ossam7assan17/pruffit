@@ -1103,6 +1103,10 @@ export default function FullExamClient() {
                 {sprechenPart.titleDe}
               </p>
               <p className="mt-2 text-sm text-slate-700">{sprechenPart.noteAr}</p>
+              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-6 text-amber-900">
+                علشان الجزء ده يتصحح، لازم تسمح للمتصفح بالمايك لما يطلبه. لو رفضت الإذن أو مفيش مايك، تقدر تعدّي
+                الجزء، بس مش هيتحسب في التقرير.
+              </p>
               <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <p className="text-sm font-semibold text-slate-800">الممتحن الافتراضي</p>
