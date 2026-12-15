@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import FullExamClient from "@/app/components/FullExamClient";
+
+import FullExamClient, { type ExamPapers } from "@/app/components/FullExamClient";
+import { listeningGroups, readingGroups } from "@/lib/exam-paper";
+import type { ExamLevel } from "@/lib/full-exam";
+import type { ModelId } from "@/lib/exam-papers";
 
 export const metadata: Metadata = {
   title: "امتحان كامل بالوقت",
@@ -7,6 +11,35 @@ export const metadata: Metadata = {
     "امتحان تجريبي كامل بترتيب جوته: قراءة ثم استماع ثم كتابة ثم محادثة، بمؤقت واحد متواصل وتقرير نهائي بنقاط كل جزء وحد النجاح.",
 };
 
+// The answer key stays on the server: every paper is built here and stripped of
+// its answers before it reaches the browser, which asks for the key per section.
+function stripAnswers<T>(value: T): T {
+  if (Array.isArray(value)) return value.map((item) => stripAnswers(item)) as T;
+  if (value && typeof value === "object") {
+    const source = value as Record<string, unknown>;
+    const out: Record<string, unknown> = {};
+    for (const [key, item] of Object.entries(source)) {
+      if (key === "correctIndex" || key === "explanation_ar") continue;
+      out[key] = stripAnswers(item);
+    }
+    return out as T;
+  }
+  return value;
+}
+
+function buildPapers(): ExamPapers {
+  const papers: ExamPapers = {};
+  for (const level of ["B1", "B2"] as ExamLevel[]) {
+    for (const model of ["1", "2"] as ModelId[]) {
+      papers[`${level}-${model}`] = stripAnswers({
+        lesen: readingGroups(level, model),
+        hoeren: listeningGroups(level, model),
+      });
+    }
+  }
+  return papers;
+}
+
 export default function PruefungPage() {
-  return <FullExamClient />;
+  return <FullExamClient papers={buildPapers()} />;
 }

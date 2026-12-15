@@ -86,7 +86,21 @@ interface SavedSession {
   deadline: number;
 }
 
-export default function FullExamClient() {
+// What the server hands over: the same papers, with every correctIndex and
+// explanation_ar removed. The types keep their shape, the data does not.
+export type ExamPapers = Partial<
+  Record<
+    string,
+    {
+      lesen: ReturnType<typeof import("@/lib/exam-paper").readingGroups>;
+      hoeren: ReturnType<typeof import("@/lib/exam-paper").listeningGroups>;
+    }
+  >
+>;
+
+type KeyEntry = { correctIndex: number; why: string };
+
+export default function FullExamClient({ papers }: { papers: ExamPapers }) {
   const [level, setLevel] = useState<ExamLevel>("B1");
   const [model, setModel] = useState<ModelId>("1");
   const [stage, setStage] = useState<Stage>("intro");
@@ -94,12 +108,12 @@ export default function FullExamClient() {
   const [running, setRunning] = useState(false);
   const [timeUp, setTimeUp] = useState(false);
 
-  const lesenGroups = useMemo(() => readingGroups(level, model), [level, model]);
+  const lesenGroups = useMemo(() => papers[`${level}-${model}`]?.lesen ?? [], [papers, level, model]);
   const [lesenIdx, setLesenIdx] = useState(0);
   const lesenGroup = lesenGroups[lesenIdx] ?? lesenGroups[0];
   const lesenItemTotal = lesenGroups.reduce((sum, group) => sum + group.itemCount, 0);
 
-  const hoerenGroups = useMemo(() => listeningGroups(level, model), [level, model]);
+  const hoerenGroups = useMemo(() => papers[`${level}-${model}`]?.hoeren ?? [], [papers, level, model]);
   const [hoerenIdx, setHoerenIdx] = useState(0);
   const hoerenGroup = hoerenGroups[hoerenIdx] ?? hoerenGroups[0];
   const hoerenItemTotal = hoerenGroups.reduce((sum, group) => sum + group.itemCount, 0);
@@ -295,23 +309,43 @@ export default function FullExamClient() {
     setStage("lesen");
   }
 
-  function scoreLesen() {
+  async function fetchKey(kind: "lesen" | "hoeren", answers: Record<string, number>, ids: string[]): Promise<Record<string, KeyEntry>> {
+    const payload = ids
+      .filter((id) => answers[id] !== undefined)
+      .map((id) => ({ id, choice: answers[id] }));
+    if (payload.length === 0) return {};
+    try {
+      const response = await fetch("/api/pruefen", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kind, answers: payload }),
+      });
+      const data = await response.json().catch(() => null);
+      return (data?.key as Record<string, KeyEntry>) ?? {};
+    } catch {
+      return {};
+    }
+  }
+
+  async function scoreLesen() {
     const items = lesenGroups.flatMap((group) => group.texts.flatMap((text) => text.questions));
+    const key = await fetchKey("lesen", lesenAnswers, items.map((item) => item.id));
     items.forEach((item) => {
       const chosen = lesenAnswers[item.id];
-      if (chosen === undefined || chosen === item.correctIndex) return;
+      const found = key[item.id];
+      if (chosen === undefined || !found || chosen === found.correctIndex) return;
       recordWrong({
         skill: "lesen",
         level: level.toUpperCase(),
         question: item.text,
         options: item.options,
         chosen,
-        correct: item.correctIndex,
-        why: item.explanation_ar,
+        correct: found.correctIndex,
+        why: found.why,
         source: "امتحان كامل — القراءة",
       });
     });
-    const correct = items.filter((item) => lesenAnswers[item.id] === item.correctIndex).length;
+    const correct = items.filter((item) => key[item.id] && lesenAnswers[item.id] === key[item.id].correctIndex).length;
     const points = Math.round((correct / items.length) * 100);
     const emptyParts = lesenGroups.filter((group) => group.itemCount === 0).map((group) => group.part);
     setResults((list) => [
@@ -328,23 +362,25 @@ export default function FullExamClient() {
     ]);
   }
 
-  function scoreHoeren() {
+  async function scoreHoeren() {
     const items = hoerenGroups.flatMap((group) => group.texts.flatMap((text) => text.items));
+    const key = await fetchKey("hoeren", hoerenAnswers, items.map((item) => item.id));
     items.forEach((item) => {
       const chosen = hoerenAnswers[item.id];
-      if (chosen === undefined || chosen === item.correctIndex) return;
+      const found = key[item.id];
+      if (chosen === undefined || !found || chosen === found.correctIndex) return;
       recordWrong({
         skill: "hoeren",
         level: level.toUpperCase(),
         question: item.question,
         options: item.options,
         chosen,
-        correct: item.correctIndex,
-        why: item.explanation_ar,
+        correct: found.correctIndex,
+        why: found.why,
         source: "امتحان كامل — الاستماع",
       });
     });
-    const correct = items.filter((item) => hoerenAnswers[item.id] === item.correctIndex).length;
+    const correct = items.filter((item) => key[item.id] && hoerenAnswers[item.id] === key[item.id].correctIndex).length;
     const points = items.length ? Math.round((correct / items.length) * 100) : 0;
     const emptyParts = hoerenGroups.filter((group) => group.itemCount === 0).map((group) => group.part);
     setResults((list) => [
@@ -894,7 +930,7 @@ export default function FullExamClient() {
                 if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
                 return;
               }
-              scoreLesen();
+              void scoreLesen();
               setStage("hoeren");
             }}
             className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white"
@@ -1026,7 +1062,7 @@ export default function FullExamClient() {
                 if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
                 return;
               }
-              scoreHoeren();
+              void scoreHoeren();
               setStage("schreiben");
             }}
             className="w-full rounded-xl bg-slate-900 py-3 font-semibold text-white"
