@@ -114,7 +114,9 @@ export default function HomePage() {
       {/* 3 — the full exam and its report, explained rather than shown as a score */}
       <section className="bg-[var(--surface-2)] py-14 sm:py-20">
         <div className="hd-wrap grid gap-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
-          <Gauge score={SCORE} target={TARGET} parts={PARTS} />
+          <div className="hd-dial-panel p-6">
+            <Gauge score={SCORE} target={TARGET} parts={PARTS} />
+          </div>
           <div>
             <h2 className="hd-h2">امتحان كامل، وتقرير بيقولك انت فين</h2>
             <p className="hd-body mt-3 max-w-md">

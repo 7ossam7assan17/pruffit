@@ -230,6 +230,13 @@ body {
   border: 0;
 }
 
+/* القرص غامق دايماً: نصوصه بيضا، فلازم يفضل على أرضية غامقه */
+.hd-dial-panel {
+  background: var(--ink);
+  border-radius: 0.875rem;
+  justify-self: center;
+}
+
 .hd-plan-quiet {
   background: transparent;
   border: 1px solid var(--line);
