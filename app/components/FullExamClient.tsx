@@ -665,7 +665,7 @@ export default function FullExamClient() {
         {stage !== "intro" ? (
           <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
         ) : (
-          <Link href="/" className="text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/" className="inline-flex min-h-6 items-center px-1 text-xs font-medium text-slate-600 hover:text-blue-600">
             رجوع للصفحة الرئيسية
           </Link>
         )}

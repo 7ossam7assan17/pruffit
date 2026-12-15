@@ -1,6 +1,7 @@
 "use client";
 
 import { supabase } from "./supabase";
+import { deviceId } from "./device";
 
 // The free daily allowances, set by the owner on 15 Dec 2026. Signed-in users
 // are counted by the database, anonymous visitors by this device; both reset at
@@ -73,6 +74,22 @@ export async function consumeDeviceLimit(kind: LimitKind): Promise<LimitResult> 
       if (data.session) return { allowed: true, used: 0, limit };
     } catch {
       // Treat an unreadable session as anonymous.
+    }
+  }
+  // Anonymous: the count lives on the server against this device's cookie, so
+  // clearing the browser's storage no longer resets it.
+  const device = deviceId();
+  if (sb && device) {
+    try {
+      const { data, error } = await sb.rpc("consume_device_usage", { p_device: device, p_kind: kind, p_limit: limit });
+      const row = Array.isArray(data) ? data[0] : data;
+      if (!error && row) {
+        const used = typeof row.used === "number" ? row.used : 0;
+        const cap = typeof row.cap === "number" ? row.cap : limit;
+        return { allowed: row.allowed !== false, used, limit: cap, message: row.allowed === false ? limitMessage(kind, cap) : undefined };
+      }
+    } catch {
+      // fall through to the device counter
     }
   }
   const used = bumpDevice(kind);

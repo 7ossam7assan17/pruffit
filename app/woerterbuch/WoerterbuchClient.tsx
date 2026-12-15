@@ -132,10 +132,10 @@ export default function WoerterbuchClient() {
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
               قاموس · Wörterbuch
             </span>
-            <Link href="/karten" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/karten" className="inline-flex min-h-6 items-center px-1 text-[11px] font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
               بطاقاتي
             </Link>
-            <Link href="/fortschritt" className="text-[11px] sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="inline-flex min-h-6 items-center px-1 text-[11px] font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
               تقدمي
             </Link>
           </div>

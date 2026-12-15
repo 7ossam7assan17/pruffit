@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { consumeServerUsage } from "@/lib/server-usage";
 import {
   PASS_MARK,
   asRecord,
@@ -252,6 +253,12 @@ export async function POST(req: Request) {
     const limited = checkRateLimit(clientIp(req));
     if (limited) {
       return NextResponse.json({ error: limited }, { status: 429 });
+    }
+    // The per-IP window above is short; this is the daily cap per device, counted
+    // on the server so a script cannot spend the AI quota with no counter.
+    const usage = await consumeServerUsage(req, "sprechen-teil2", 40);
+    if (!usage.allowed) {
+      return NextResponse.json({ error: "خلص حدك المجاني النهاردة. بيتجدد بعد نص الليل بتوقيت القاهرة." }, { status: 429 });
     }
 
     let form: FormData;
