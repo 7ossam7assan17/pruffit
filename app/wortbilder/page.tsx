@@ -3,7 +3,7 @@ import WortbilderClient from "./WortbilderClient";
 import { ALL_WORTBILDER, THEMEN } from "@/lib/wortbilder-data";
 
 export const metadata: Metadata = {
-  title: "بطاقات الكلمات بالصور | PrüfFit",
+  title: "بطاقات الكلمات بالصور",
   description:
     `مفردات ألماني بالصور: ${ALL_WORTBILDER.length} كلمة في ${THEMEN.length} موضوع، مع شرح عربي وجمل ألماني مترجمة.`,
 };
