@@ -20,6 +20,7 @@ import {
   type PlacementVerdict,
 } from "@/lib/placement";
 import Mark from "@/app/components/Mark";
+import { recordWrong } from "@/lib/fehlerheft";
 import ShareResult from "./ShareResult";
 import { LEIL_DE, leilIntroAr } from "@/lib/persona";
 
@@ -120,6 +121,18 @@ export default function EinstufungClient() {
   function answer(choiceIndex: number) {
     if (!current || !view) return;
     const isCorrect = choiceIndex === view.correctIndex;
+    if (!isCorrect) {
+      recordWrong({
+        skill: current.skill,
+        level: current.level,
+        question: current.prompt,
+        options: view.options,
+        chosen: choiceIndex,
+        correct: view.correctIndex,
+        why: current.explanationAr,
+        source: "اختبار تحديد المستوى",
+      });
+    }
     const nextAnswers = [...answers, { id: current.id, level: current.level, correct: isCorrect }];
     setAnswers(nextAnswers);
 

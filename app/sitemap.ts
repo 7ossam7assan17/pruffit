@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/gespraech",
     "/pruefer",
     "/plan",
+    "/mein-plan",
+    "/fehlerheft",
     "/tagesaufgabe",
     "/karten",
     "/woerterbuch",

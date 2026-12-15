@@ -24,6 +24,7 @@ import {
 } from "@/lib/exam-paper";
 import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/full-exam";
 import { saveResult } from "@/lib/results";
+import { recordWrong } from "@/lib/fehlerheft";
 import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
 import { toWav } from "@/lib/audio";
 
@@ -296,6 +297,20 @@ export default function FullExamClient() {
 
   function scoreLesen() {
     const items = lesenGroups.flatMap((group) => group.texts.flatMap((text) => text.questions));
+    items.forEach((item) => {
+      const chosen = lesenAnswers[item.id];
+      if (chosen === undefined || chosen === item.correctIndex) return;
+      recordWrong({
+        skill: "lesen",
+        level: level.toUpperCase(),
+        question: item.text,
+        options: item.options,
+        chosen,
+        correct: item.correctIndex,
+        why: item.explanation_ar,
+        source: "امتحان كامل — القراءة",
+      });
+    });
     const correct = items.filter((item) => lesenAnswers[item.id] === item.correctIndex).length;
     const points = Math.round((correct / items.length) * 100);
     const emptyParts = lesenGroups.filter((group) => group.itemCount === 0).map((group) => group.part);
@@ -315,6 +330,20 @@ export default function FullExamClient() {
 
   function scoreHoeren() {
     const items = hoerenGroups.flatMap((group) => group.texts.flatMap((text) => text.items));
+    items.forEach((item) => {
+      const chosen = hoerenAnswers[item.id];
+      if (chosen === undefined || chosen === item.correctIndex) return;
+      recordWrong({
+        skill: "hoeren",
+        level: level.toUpperCase(),
+        question: item.question,
+        options: item.options,
+        chosen,
+        correct: item.correctIndex,
+        why: item.explanation_ar,
+        source: "امتحان كامل — الاستماع",
+      });
+    });
     const correct = items.filter((item) => hoerenAnswers[item.id] === item.correctIndex).length;
     const points = items.length ? Math.round((correct / items.length) * 100) : 0;
     const emptyParts = hoerenGroups.filter((group) => group.itemCount === 0).map((group) => group.part);

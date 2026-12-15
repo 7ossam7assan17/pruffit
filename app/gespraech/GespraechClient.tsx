@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 import { toWav } from "@/lib/audio";
+import Aussprache from "@/app/components/Aussprache";
 import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
@@ -357,6 +358,13 @@ export default function GespraechClient() {
                 </p>
               )}
             </div>
+
+            <Aussprache
+              target={
+                [...history].reverse().find((item) => item.role === "partner")?.text || scenario.openingDe
+              }
+              labelAr="نطق جملة من الحوار — اقراها بصوتك"
+            />
 
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft">
               <div className="flex items-center justify-between text-xs text-slate-500 mb-3">

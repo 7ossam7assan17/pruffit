@@ -11,6 +11,7 @@ import { saveResult } from "@/lib/results";
 import { ALL_TEXTS, type HoerenItem, type HoerenText, textsForLevel } from "@/lib/hoeren-data";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
+import { recordWrong } from "@/lib/fehlerheft";
 
 const MAX_PLAYS = 2;
 
@@ -346,6 +347,20 @@ export default function HoerenClient() {
             type="button"
             onClick={() => {
               setSubmitted(true);
+              items.forEach((item) => {
+                const chosen = answers[item.id];
+                if (chosen === undefined || chosen === item.correctIndex) return;
+                recordWrong({
+                  skill: "hoeren",
+                  level,
+                  question: item.question,
+                  options: item.options,
+                  chosen,
+                  correct: item.correctIndex,
+                  why: item.explanation_ar,
+                  source: `تدريب الاستماع — ${level}`,
+                });
+              });
               saveResult({
                 kind: "hoeren",
                 section: "hoeren",

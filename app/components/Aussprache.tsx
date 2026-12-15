@@ -1,0 +1,269 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
+import { toWav } from "@/lib/audio";
+import { speakGerman } from "@/lib/speech";
+
+// Read the word or the sentence out loud and hear back which words came out
+// wrong. The recording goes to the same provider the conversation lessons use,
+// and only the words that were wrong come back for a second try.
+
+interface WordCheck {
+  target: string;
+  heard: string;
+  ok: boolean;
+  tip_ar: string;
+}
+
+interface Result {
+  transcript_de: string;
+  score: number;
+  words: WordCheck[];
+  verdict_ar: string;
+}
+
+const MAX_SECONDS = 20;
+
+export default function Aussprache({
+  target,
+  labelAr = "نطقك",
+  compact = false,
+}: {
+  target: string;
+  labelAr?: string;
+  compact?: boolean;
+}) {
+  const [status, setStatus] = useState<"idle" | "recording" | "processing">("idle");
+  const [seconds, setSeconds] = useState(0);
+  const [result, setResult] = useState<Result | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [repeatTarget, setRepeatTarget] = useState<string | null>(null);
+  const [speaking, setSpeaking] = useState(false);
+
+  const recorderRef = useRef<MediaRecorder | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+  const timerRef = useRef<number | null>(null);
+
+  const activeTarget = repeatTarget ?? target;
+
+  useEffect(() => {
+    setResult(null);
+    setRepeatTarget(null);
+    setError(null);
+  }, [target]);
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current) window.clearInterval(timerRef.current);
+      recorderRef.current?.stream.getTracks().forEach((track) => track.stop());
+    };
+  }, []);
+
+  async function start() {
+    setError(null);
+    setResult(null);
+    if (typeof window === "undefined" || !navigator.mediaDevices?.getUserMedia) {
+      setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
+      return;
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
+      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
+      chunksRef.current = [];
+      recorder.ondataavailable = (event) => {
+        if (event.data.size > 0) chunksRef.current.push(event.data);
+      };
+      recorder.onstop = () => {
+        stream.getTracks().forEach((track) => track.stop());
+        void submit(new Blob(chunksRef.current, { type: recorder.mimeType || "audio/webm" }));
+      };
+      recorder.start();
+      recorderRef.current = recorder;
+      setSeconds(0);
+      setStatus("recording");
+      timerRef.current = window.setInterval(() => {
+        setSeconds((value) => {
+          if (value + 1 >= MAX_SECONDS) {
+            stop();
+            return MAX_SECONDS;
+          }
+          return value + 1;
+        });
+      }, 1000);
+    } catch {
+      setError("مفيش إذن للمايك. اسمح للمتصفح بالمايك وجرّب تاني.");
+    }
+  }
+
+  function stop() {
+    if (timerRef.current) {
+      window.clearInterval(timerRef.current);
+      timerRef.current = null;
+    }
+    const recorder = recorderRef.current;
+    if (recorder && recorder.state !== "inactive") {
+      setStatus("processing");
+      recorder.stop();
+    }
+  }
+
+  async function submit(blob: Blob) {
+    try {
+      const wav = await toWav(blob);
+      const form = new FormData();
+      form.append("target", activeTarget);
+      form.append("audio", wav, "aussprache.wav");
+      const response = await fetch("/api/aussprache", { method: "POST", body: form });
+      const data = await response.json().catch(() => null);
+      if (!response.ok || !data || typeof data.score !== "number") {
+        setError(data?.error || "مش عارفين نسمع التسجيل. جرّب تاني.");
+        setStatus("idle");
+        return;
+      }
+      setResult(data as Result);
+      setStatus("idle");
+    } catch {
+      setError("التسجيل مش وصل. جرّب تاني.");
+      setStatus("idle");
+    }
+  }
+
+  async function hear() {
+    if (speaking) return;
+    setSpeaking(true);
+    await speakGerman(activeTarget, () => setSpeaking(false));
+    setSpeaking(false);
+  }
+
+  const wrong = result?.words.filter((word) => !word.ok) ?? [];
+
+  return (
+    <div className={`rounded-xl border border-slate-200 bg-white ${compact ? "p-3" : "p-4"}`}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-xs font-bold text-slate-700">{labelAr}</p>
+        <button
+          type="button"
+          onClick={() => void hear()}
+          className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-50"
+        >
+          {speaking ? "بيتكلم…" : "اسمع الصح"}
+        </button>
+      </div>
+
+      <p dir="ltr" className="mt-1 text-sm font-semibold text-slate-900">{activeTarget}</p>
+
+      <p className="mt-2 text-[11px] leading-5 text-slate-500">
+        قبل ما تسجل: المتصفح هيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، ٢٠ ثانية بحد أقصى.
+      </p>
+
+      <div className="mt-2 flex flex-wrap gap-2">
+        {status === "recording" ? (
+          <button
+            type="button"
+            onClick={stop}
+            className="min-h-11 rounded-xl bg-red-600 px-4 text-sm font-bold text-white hover:bg-red-700"
+          >
+            وقّف ({MAX_SECONDS - seconds} ثانية)
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={() => void start()}
+            disabled={status === "processing"}
+            className="min-h-11 rounded-xl bg-blue-700 px-4 text-sm font-bold text-white hover:bg-blue-800 disabled:opacity-50"
+          >
+            {status === "processing" ? "بنسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط بس" : "سجّل نطقك"}
+          </button>
+        )}
+        {repeatTarget && (
+          <button
+            type="button"
+            onClick={() => {
+              setRepeatTarget(null);
+              setResult(null);
+            }}
+            className="min-h-11 rounded-xl border border-slate-300 px-4 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+          >
+            ارجع للنص كامل
+          </button>
+        )}
+      </div>
+
+      {error && <p className="mt-2 text-xs text-red-600">{error}</p>}
+
+      {result && (
+        <div className="mt-3 rounded-xl bg-slate-50 p-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className={`rounded-full px-3 py-1 text-sm font-bold ${
+                result.score >= 80
+                  ? "bg-emerald-100 text-emerald-800"
+                  : result.score >= 50
+                    ? "bg-amber-100 text-amber-800"
+                    : "bg-rose-100 text-rose-800"
+              }`}
+            >
+              نطقك <span dir="ltr">{result.score}%</span>
+            </span>
+            <span className="text-[11px] text-slate-500">
+              <span dir="ltr">{result.words.filter((word) => word.ok).length}</span> من{" "}
+              <span dir="ltr">{result.words.length}</span> كلمة صح
+            </span>
+          </div>
+
+          {result.verdict_ar && <p className="mt-2 text-xs leading-6 text-slate-700">{result.verdict_ar}</p>}
+
+          {result.words.length > 0 && (
+            <ul className="mt-2 flex flex-wrap gap-1.5">
+              {result.words.map((word, index) => (
+                <li
+                  key={`${word.target}-${index}`}
+                  className={`rounded-lg px-2 py-1 text-[11px] font-semibold ${
+                    word.ok ? "bg-emerald-50 text-emerald-800 ring-1 ring-emerald-200" : "bg-rose-50 text-rose-800 ring-1 ring-rose-200"
+                  }`}
+                >
+                  <span dir="ltr">{word.target}</span>
+                  {!word.ok && word.heard && (
+                    <span className="text-rose-600"> ← <span dir="ltr">{word.heard}</span></span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
+
+          {wrong.length > 0 && (
+            <div className="mt-2 space-y-1">
+              {wrong.map((word, index) => (
+                <p key={`${word.target}-tip-${index}`} className="text-[11px] leading-5 text-slate-600">
+                  <span dir="ltr" className="font-bold text-slate-900">{word.target}</span>
+                  {word.heard ? (
+                    <span className="text-slate-500"> — طلعت <span dir="ltr">{word.heard}</span></span>
+                  ) : (
+                    <span className="text-slate-500"> — مطلعتهاش خالص</span>
+                  )}
+                  {word.tip_ar ? ` · ${word.tip_ar}` : ""}
+                </p>
+              ))}
+              <button
+                type="button"
+                onClick={() => {
+                  setRepeatTarget(wrong.map((word) => word.target).join(" "));
+                  setResult(null);
+                }}
+                className="mt-1 min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white hover:bg-slate-800"
+              >
+                عيد اللي غلط بس
+              </button>
+            </div>
+          )}
+
+          {wrong.length === 0 && (
+            <p className="mt-2 text-xs font-semibold text-emerald-700">كل الكلمات طلعت صح. جرّب جملة أطول بعدين.</p>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}

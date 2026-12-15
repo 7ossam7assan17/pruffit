@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 
 import { ALL_WORTBILDER, THEMEN, type Wortbild } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
+import Aussprache from "@/app/components/Aussprache";
 import WordAudio from "./WordAudio";
 
 const BASE = "https://pruffit.vercel.app";
@@ -109,6 +110,10 @@ export default async function WortPage({ params }: PageProps) {
         </dl>
 
         <WordAudio text={fullWord(wort)} />
+
+        <div className="mt-3">
+          <Aussprache target={fullWord(wort)} labelAr="نطق الكلمة" compact />
+        </div>
 
         <div className="mt-5 rounded-xl bg-slate-50 p-4">
           <p className="text-xs font-semibold text-slate-500">مثال</p>

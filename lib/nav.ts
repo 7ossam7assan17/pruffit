@@ -48,6 +48,7 @@ export const NAV_GROUPS: NavGroup[] = [
     key: "account",
     label: "حسابي",
     links: [
+      { href: "/mein-plan", label: "خطتي ودفتر الأخطاء" },
       { href: "/fortschritt", label: "تقدمي" },
       { href: "/plan", label: "خطة الأسبوع" },
     ],

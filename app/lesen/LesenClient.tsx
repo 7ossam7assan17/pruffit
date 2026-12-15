@@ -10,6 +10,7 @@ import { READING_TESTS, type Question, type ReadingPart } from "@/lib/lesen-data
 import { READING_EXTRA } from "@/lib/lesen-extra";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
+import { recordWrong } from "@/lib/fehlerheft";
 
 
 const ALL_TESTS: ReadingPart[] = [...READING_TESTS, ...READING_EXTRA];
@@ -77,6 +78,20 @@ export default function LesenClient() {
 
   function submit() {
     setSubmitted(true);
+    currentTest.questions.forEach((q) => {
+      const chosen = answers[q.id];
+      if (chosen === undefined || chosen === q.correctIndex) return;
+      recordWrong({
+        skill: "lesen",
+        level: currentTest.level,
+        question: q.text,
+        options: q.options,
+        chosen,
+        correct: q.correctIndex,
+        why: q.explanation_ar,
+        source: `تدريب القراءة — ${currentTest.title}`,
+      });
+    });
     const right = currentTest.questions.filter((q) => answers[q.id] === q.correctIndex).length;
     saveResult({
       kind: "lesen",
