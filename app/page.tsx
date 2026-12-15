@@ -1,21 +1,34 @@
-import Link from "next/link";
-import FoundingOffer from "@/app/components/FoundingOffer";
 import type { Metadata } from "next";
+import Link from "next/link";
+
 import AuthStatus from "@/app/components/AuthStatus";
-import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
-import HomeQuestion from "@/app/components/HomeQuestion";
-import HomeReport, { type ReportPart } from "@/app/components/HomeReport";
-import { READING_TESTS } from "@/lib/lesen-data";
+import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
+import HomeQuestion from "@/app/components/HomeQuestion";
+import Gauge from "@/app/components/home/Gauge";
+import CertificateCard from "@/app/components/home/CertificateCard";
+import Icon, { type IconName } from "@/app/components/home/Icons";
+import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
+import { READING_TESTS } from "@/lib/lesen-data";
 
 export const metadata: Metadata = {
-  title: "PrüfFit — تدريب امتحان جوته B1 و B2 بالعربي",
+  title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
   description:
-    "منصة عربية للتدريب على جوته B1 و B2: تصحيح Schreiben فوري، قراءة واستماع بالوقت، محادثة بالصوت مع ممتحن، خطة أسبوع، وخريطة أخطاء — كلها من نتايجك الحقيقية.",
+    "درجة PrüfFit من ١٠٠ تقولك انت جاهز لامتحان جوته B1 ولا لأ، وخط النجاح ٦٠. امتحان كامل بالوقت، تقرير بنقاط كل جزء، وشهادة PrüfFit لما تعدّي الأربعة.",
 };
 
-// Three real B1 reading items for the front page, answers stripped: the key is
-// fetched after each answer, through the same route every page uses.
+// The numbers below are the report of a real full exam taken inside the site
+// (model 1, B1): reading 9/30, listening 5/30, writing and speaking not graded.
+const SCORE = 24;
+const TARGET = 60;
+
+const PARTS = [
+  { key: "lesen", de: "Lesen", ar: "القراءة", points: 30, detail: "9 من 30 صح" },
+  { key: "hoeren", de: "Hören", ar: "الاستماع", points: 17, detail: "5 من 30 صح" },
+];
+
+// Three real B1 reading items for the practice block, answers stripped: the key
+// is fetched after each answer, through the same route every page uses.
 const SAMPLE_ITEMS = [1, 2, 3]
   .map((part) => READING_TESTS.find((test) => test.level === "B1" && test.part === part))
   .filter((test): test is NonNullable<typeof test> => Boolean(test))
@@ -29,102 +42,165 @@ const SAMPLE_ITEMS = [1, 2, 3]
     testId: test.id,
   }));
 
-// The numbers below are the report of a real full exam taken inside the site
-// (model 1, B1): reading 9/30, listening 5/30, writing and speaking not graded.
-const REPORT_PARTS: ReportPart[] = [
-  { key: "lesen", de: "Lesen", ar: "القراءة", points: 30, detail: "9 من 30 صح" },
-  { key: "hoeren", de: "Hören", ar: "الاستماع", points: 17, detail: "5 من 30 صح" },
+const FEATURES: { icon: IconName; de: string; ar: string; note: string }[] = [
+  { icon: "book", de: "Lesen", ar: "القراءة", note: "٦٥ دقيقة" },
+  { icon: "headphones", de: "Hören", ar: "الاستماع", note: "٤٠ دقيقة" },
+  { icon: "pen", de: "Schreiben", ar: "الكتابة", note: "٦٠ دقيقة" },
+  { icon: "mic", de: "Sprechen", ar: "المحادثة", note: "١٥ دقيقة" },
+  { icon: "target", de: "PrüfFit", ar: "درجة من ١٠٠", note: "الخط ٦٠" },
+  { icon: "seal", de: "Zertifikat", ar: "شهادة PrüfFit", note: "٦٠ في الأربعة" },
 ];
 
 export default function HomePage() {
+  const gap = Math.max(0, TARGET - SCORE);
+
   return (
-    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900">
-      <SiteHeader quietBrand />
+    <main dir="rtl" className="home-design bg-white text-[var(--ink)]">
+      {/* 1 — the score, on a dark ground */}
+      <section className="hd-hero pb-16 sm:pb-20">
+        <SiteHeader dark />
+        <div className="hd-wrap pt-12 sm:pt-16">
+          <p className="hd-wordmark text-[11px] font-normal text-white/50">PRÜFFIT</p>
+          <h1 className="hd-h1 mt-4">PrüfFit</h1>
+          <p className="hd-lead mt-3 max-w-md">جاهز للامتحان.</p>
 
-      <section className="mx-auto max-w-3xl px-4 pt-8 sm:pt-12">
-        <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-5xl">PrüfFit</h1>
-        <p className="mt-2 text-base font-normal leading-7 text-slate-600">جاهز للامتحان.</p>
-
-        <div className="mt-6">
-          <HomeReport score={24} parts={REPORT_PARTS} />
-        </div>
-
-        <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <Link
-            href="/pruefung"
-            className="inline-block w-full rounded-lg bg-blue-700 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 sm:w-auto"
-          >
-            ابدأ امتحان كامل
-          </Link>
-          <Link
-            href="/zertifikat"
-            className="block w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 sm:w-56"
-          >
-            <span className="block text-sm font-bold text-slate-900">شهادة PrüfFit</span>
-            <span className="mt-0.5 block text-xs font-normal text-slate-500">بتتفتح عند ٦٠ في الأجزاء الأربعة</span>
-          </Link>
+          <div className="mt-10 grid gap-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
+            <Gauge score={SCORE} target={TARGET} parts={PARTS} />
+            <div>
+              <p className="text-lg font-bold text-white sm:text-xl">
+                فاضل <span dir="ltr">{gap}</span> درجة للخط.
+              </p>
+              <p className="hd-small mt-2 max-w-sm !text-white/55">
+                الرقم ده من تقرير امتحان كامل جوه المنصه: القراءة <span dir="ltr">30</span>، الاستماع{" "}
+                <span dir="ltr">17</span>. الكتابة والمحادثة بيتصححوا في الامتحان الكامل.
+              </p>
+              <Link href="/pruefung" className="hd-btn mt-6 w-full sm:w-auto">
+                ابدأ امتحان كامل
+              </Link>
+              <p className="mt-3 text-xs font-normal text-white/40">
+                من غير تسجيل. التصحيح على السيرفر، ودرجتك بتتحفظ على جهازك.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-3xl px-4 pt-10">
-        <h2 className="text-base font-bold text-slate-900">جرّب سؤال من الامتحان دلوقتي</h2>
-        <p className="mt-1 text-sm font-normal leading-7 text-slate-600">
-          سؤال حقيقي من بنك القراءة، بيتصحح على الصفحه بالشرح — من غير تسجيل.
-        </p>
-        <div className="mt-3">
+      {/* 2 — the certificate */}
+      <section className="bg-[var(--surface)] py-16 sm:py-20">
+        <div className="hd-wrap grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-16">
+          <div>
+            <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold)]">ZERTIFIKAT</p>
+            <h2 className="hd-h2 mt-3">شهادة PrüfFit</h2>
+            <p className="hd-body mt-3 max-w-md">
+              لما توصل ٦٠ في الأجزاء الأربعة، الشهادة بتتفتح باسمك وتاريخك ودرجتك في كل جزء. تقدير جاهزية من
+              منصة تدريب مستقلة، ومكتوب عليها كده بالنص — مش شهادة من معهد جوته.
+            </p>
+            <Link href="/zertifikat" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[var(--accent)]">
+              شوف الشهادة
+              <Icon name="check" className="h-4 w-4" strokeWidth={2} />
+            </Link>
+          </div>
+          <CertificateCard />
+        </div>
+      </section>
+
+      {/* 3 — practice now */}
+      <section className="bg-[var(--surface-2)] py-16 sm:py-20">
+        <div className="hd-wrap grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-16">
+          <div>
+            <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
+            <h2 className="hd-h2 mt-3">سؤال من الامتحان، دلوقتي</h2>
+            <p className="hd-body mt-3 max-w-sm">
+              تلات أسئلة حقيقية من بنك القراءة، بيتصححوا على الصفحه بالشرح — من غير تسجيل ومن غير ما تسيب الصفحه.
+            </p>
+            <ul className="mt-6 space-y-3">
+              {[
+                { icon: "check" as IconName, text: "تصحيح فوري بالعربي بعد كل سؤال" },
+                { icon: "target" as IconName, text: "نتيجة سريعة وأضعف جزء عندك" },
+                { icon: "lock" as IconName, text: "مفتاح الإجابة على السيرفر، مش في المتصفح" },
+              ].map((item) => (
+                <li key={item.text} className="flex items-start gap-2.5 text-sm font-normal text-[var(--muted)]">
+                  <Icon name={item.icon} className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
+                  {item.text}
+                </li>
+              ))}
+            </ul>
+          </div>
           <HomeQuestion items={SAMPLE_ITEMS} />
         </div>
       </section>
 
-      <section id="pricing" className="bg-white py-16 border-t border-slate-200">
-        <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">الباقات</h2>
-          <p className="text-center text-sm text-slate-600 mb-2">
-            الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». الشهادة والامتحانات الكاملة
-            بتتفتح مع الاشتراك.
+      {/* 4 — what the four parts are */}
+      <section className="bg-[var(--surface)] py-16 sm:py-20">
+        <div className="hd-wrap">
+          <h2 className="hd-h2">أربع أجزاء، وحد نجاح واحد</h2>
+          <p className="hd-body mt-2 max-w-lg">
+            ترتيب جوته الرسمي للامتحان: كل جزء لوحده من ١٠٠، والنجاح ٦٠ في كل جزء.
           </p>
-          <p className="mb-6 text-center text-sm text-slate-600">
-            {MANUAL_PAYMENT.explanation}
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
+            {FEATURES.map((item) => (
+              <div key={item.de} className="hd-card p-4">
+                <Icon name={item.icon} className="h-6 w-6 text-[var(--accent)]" />
+                <p className="mt-3 text-sm font-bold text-[var(--ink)]">
+                  <span dir="ltr">{item.de}</span> — {item.ar}
+                </p>
+                <p className="mt-1 text-xs font-normal text-[var(--muted)]">{item.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5 — pricing */}
+      <section id="pricing" className="bg-[var(--surface-2)] py-16 sm:py-20">
+        <div className="hd-wrap">
+          <h2 className="hd-h2">الباقات</h2>
+          <p className="hd-body mt-2 max-w-lg">
+            الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». {MANUAL_PAYMENT.explanation}
           </p>
-          <div className="grid gap-6 sm:grid-cols-2">
-            <div className="p-6 rounded-2xl border border-slate-200 flex flex-col">
-              <h3 className="font-bold text-lg">مجاني</h3>
-              <p className="text-2xl font-bold my-4">من غير اشتراك</p>
-              <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                <li>• ٣ تصحيحات كتابة كل يوم</li>
-                <li>• القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>
-                <li>• القراءة والجرامر وبناء الجملة من غير حد</li>
+
+          <div className="mt-8 grid gap-5 sm:grid-cols-2">
+            <div className="hd-card flex flex-col p-6">
+              <div className="flex items-center gap-2">
+                <Icon name="wallet" className="h-5 w-5 text-[var(--muted)]" />
+                <h3 className="text-base font-bold">مجاني</h3>
+              </div>
+              <p className="mt-3 text-2xl font-bold">من غير اشتراك</p>
+              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal text-[var(--muted)]">
+                <li>٣ تصحيحات كتابة كل يوم</li>
+                <li>القاموس ٢٠ بحث و٢ موضوع بطاقات ونصين استماع كل يوم</li>
+                <li>القراءة والجرامر وبناء الجملة من غير حد</li>
               </ul>
-              <Link href="/lesen" className="text-center py-2.5 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">
+              <Link
+                href="/lesen"
+                className="mt-6 rounded-[0.625rem] border border-[var(--line)] py-2.5 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
+              >
                 ابدأ مجانًا
               </Link>
             </div>
 
             {[SUBSCRIPTION_PLAN].map((plan) => (
-              <div
-                key={plan.id}
-                className={`p-6 rounded-2xl flex flex-col ${
-                  plan.best ? "border-2 border-blue-600 bg-blue-50/30" : "border border-slate-200"
-                }`}
-              >
-
-                <h3 className="font-bold text-lg">{plan.nameAr}</h3>
-                <p className="text-3xl font-extrabold my-4">
-                  {plan.priceEGP} جنيه{" "}
-                  <span className="text-sm font-normal text-slate-500">/ {plan.nameAr}</span>
+              <div key={plan.id} className="hd-card flex flex-col p-6 ring-1 ring-[var(--accent)]/25">
+                <div className="flex items-center gap-2">
+                  <Icon name="seal" className="h-5 w-5 text-[var(--gold)]" />
+                  <h3 className="text-base font-bold">{plan.nameAr}</h3>
+                </div>
+                <p className="mt-3 text-2xl font-bold">
+                  <span dir="ltr">{plan.priceEGP}</span> جنيه
+                  <span className="text-sm font-normal text-[var(--muted)]"> / {plan.nameAr}</span>
                 </p>
-                <FoundingOffer plan={plan} />
-                <ul className="text-sm text-slate-600 space-y-2 mb-6 flex-1">
-                  {SUBSCRIPTION_FEATURES.map((feature) => <li key={feature}>• {feature}</li>)}
+                <div className="mt-3">
+                  <FoundingOffer plan={plan} />
+                </div>
+                <ul className="mt-4 flex-1 space-y-2 text-sm font-normal text-[var(--muted)]">
+                  {SUBSCRIPTION_FEATURES.map((feature) => (
+                    <li key={feature} className="flex items-start gap-2">
+                      <Icon name="check" className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--accent)]" strokeWidth={2} />
+                      {feature}
+                    </li>
+                  ))}
                 </ul>
-                <Link
-                  href="/einloesen"
-                  className={`text-center py-2.5 rounded-xl font-semibold ${
-                    plan.best
-                      ? "bg-blue-600 text-white hover:bg-blue-700"
-                      : "border border-slate-300 hover:bg-slate-50"
-                  }`}
-                >
+                <Link href="/einloesen" className="hd-btn mt-6 w-full">
                   فعّل اشتراكك
                 </Link>
               </div>
@@ -132,6 +208,22 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* 6 — footer */}
+      <footer className="bg-[var(--ink)] py-12 text-white/60">
+        <div className="hd-wrap flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="hd-wordmark text-[11px] text-white/40">PRÜFFIT</p>
+            <p className="mt-2 text-sm font-normal">جاهز للامتحان.</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-normal">
+            <Link href="/terms" className="hover:text-white">شروط الاستخدام</Link>
+            <Link href="/privacy" className="hover:text-white">الخصوصية</Link>
+            <span className="text-white/35">منصة تدريب مستقلة، مش تابعة لمعهد جوته.</span>
+          </div>
+          <div className="sm:hidden"><AuthStatus /></div>
+        </div>
+      </footer>
     </main>
   );
 }

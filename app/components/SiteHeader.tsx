@@ -12,7 +12,13 @@ import { NAV_GROUPS } from "@/lib/nav";
 const GROUPS = NAV_GROUPS.filter((group) => group.key !== "account");
 const ACCOUNT = NAV_GROUPS.find((group) => group.key === "account")?.links ?? [];
 
-export default function SiteHeader({ quietBrand = false }: { quietBrand?: boolean } = {}) {
+export default function SiteHeader({
+  quietBrand = false,
+  dark = false,
+}: {
+  quietBrand?: boolean;
+  dark?: boolean;
+} = {}) {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const headerRef = useRef<HTMLElement | null>(null);
@@ -36,11 +42,22 @@ export default function SiteHeader({ quietBrand = false }: { quietBrand?: boolea
   }, [openGroup, mobileOpen]);
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <header
+      ref={headerRef}
+      className={`sticky top-0 z-30 backdrop-blur ${
+        dark ? "border-b border-white/10 bg-[#0a1220]/70" : "border-b border-slate-200 bg-white/90"
+      }`}
+    >
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
         <Link
           href="/"
-          className={`shrink-0 whitespace-nowrap font-bold ${quietBrand ? "text-sm text-slate-400" : "text-xl text-blue-600"}`}
+          className={`shrink-0 whitespace-nowrap font-bold ${
+            dark
+              ? "text-sm tracking-[0.28em] text-white"
+              : quietBrand
+                ? "text-sm text-slate-400"
+                : "text-xl text-blue-600"
+          }`}
         >
           PrüfFit
         </Link>
