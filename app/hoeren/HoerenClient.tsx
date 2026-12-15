@@ -8,17 +8,45 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
-import { ALL_TEXTS, type HoerenItem, type HoerenText, textsForLevel } from "@/lib/hoeren-data";
+export interface PublicHoerenItem {
+  id: string;
+  question: string;
+  options: string[];
+}
+
+export interface PublicHoerenText {
+  id: string;
+  level: "B1" | "B2";
+  part: number;
+  title: string;
+  audioSrc: string;
+  audioPending?: boolean;
+  transcript_de: string;
+  items: PublicHoerenItem[];
+}
+
+type KeyEntry = { correctIndex: number; why: string };
+
+function textsForLevel(all: PublicHoerenText[], level: "B1" | "B2"): PublicHoerenText[] {
+  return all
+    .filter((text) => text.level === level)
+    .map((text, index) => ({ text, index }))
+    .sort((a, b) => a.text.part - b.text.part || a.index - b.index)
+    .map((entry) => entry.text);
+}
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
 
 const MAX_PLAYS = 2;
 
-export default function HoerenClient() {
+export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenText[] }) {
   const [level, setLevel] = useState<"B1" | "B2">("B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [key, setKey] = useState<Record<string, KeyEntry>>({});
+  const [error, setError] = useState<string | null>(null);
+  const [sending, setSending] = useState(false);
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [missing, setMissing] = useState<Record<string, boolean>>({});
   const [voicePlays, setVoicePlays] = useState<Record<string, number>>({});
@@ -49,10 +77,70 @@ export default function HoerenClient() {
   }, []);
 
   const answered = Object.keys(answers).length;
-  const texts = textsForLevel(level);
-  const b2Parts = Array.from(new Set(textsForLevel("B2").map((text) => text.part))).sort((a, b) => a - b);
+  const texts = textsForLevel(allTexts, level);
+  const b2Parts = Array.from(new Set(textsForLevel(allTexts, "B2").map((text) => text.part))).sort((a, b) => a - b);
   const items = texts.flatMap((text) => text.items);
-  const correctCount = items.filter((item) => answers[item.id] === item.correctIndex).length;
+  const correctCount = items.filter((item) => key[item.id] && answers[item.id] === key[item.id].correctIndex).length;
+
+  async function submitAll() {
+    if (sending || submitted) return;
+    setSending(true);
+    setError(null);
+    const payload = items
+      .filter((item) => answers[item.id] !== undefined)
+      .map((item) => ({ id: item.id, choice: answers[item.id] }));
+    try {
+      const response = await fetch("/api/pruefen", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kind: "hoeren", answers: payload }),
+      });
+      const data = await response.json().catch(() => null);
+      if (!response.ok || !data?.key) {
+        setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
+        setSending(false);
+        return;
+      }
+      const received = data.key as Record<string, KeyEntry>;
+      setKey(received);
+      setSubmitted(true);
+      setSending(false);
+      items.forEach((item) => {
+        const chosen = answers[item.id];
+        const found = received[item.id];
+        if (chosen === undefined || !found || chosen === found.correctIndex) return;
+        recordWrong({
+          skill: "hoeren",
+          level,
+          question: item.question,
+          options: item.options,
+          chosen,
+          correct: found.correctIndex,
+          why: found.why,
+          source: `تدريب الاستماع — ${level}`,
+        });
+      });
+      saveResult({
+        kind: "hoeren",
+        section: "hoeren",
+        level,
+        score: items.filter((item) => received[item.id] && answers[item.id] === received[item.id].correctIndex).length,
+        maxScore: items.length,
+        detail: {
+          wrong: items
+            .filter((item) => received[item.id] && answers[item.id] !== received[item.id].correctIndex)
+            .map((item) => ({
+              id: item.id,
+              chosen: answers[item.id] ?? null,
+              correct: received[item.id].correctIndex,
+            })),
+        },
+      });
+    } catch {
+      setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setSending(false);
+    }
+  }
   const total = items.length;
   const scorePct = Math.round((correctCount / total) * 100);
 
@@ -81,7 +169,7 @@ export default function HoerenClient() {
   // Texts whose recording is not uploaded yet are read by the device's own
   // German voice, so the section still works as a listening exercise: the
   // transcript stays hidden until the answers are submitted.
-  function speak(text: HoerenText, rate: number) {
+  function speak(text: PublicHoerenText, rate: number) {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
     const used = voicePlays[text.id] ?? 0;
     if (used >= MAX_PLAYS) return;
@@ -297,7 +385,7 @@ export default function HoerenClient() {
                         <div className="space-y-2">
                           {item.options.map((option, index) => {
                             const isSelected = selected === index;
-                            const isCorrect = index === item.correctIndex;
+                            const isCorrect = key[item.id]?.correctIndex === index;
                             let style = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
                             if (!submitted && isSelected) style = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
                             else if (submitted) {
@@ -320,7 +408,7 @@ export default function HoerenClient() {
                         </div>
                         {submitted && (
                           <div className="mt-2 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
-                            <strong>الشرح:</strong> {item.explanation_ar}
+                            <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
                           </div>
                         )}
                       </div>
@@ -345,42 +433,14 @@ export default function HoerenClient() {
         {!submitted && (
           <button
             type="button"
-            onClick={() => {
-              setSubmitted(true);
-              items.forEach((item) => {
-                const chosen = answers[item.id];
-                if (chosen === undefined || chosen === item.correctIndex) return;
-                recordWrong({
-                  skill: "hoeren",
-                  level,
-                  question: item.question,
-                  options: item.options,
-                  chosen,
-                  correct: item.correctIndex,
-                  why: item.explanation_ar,
-                  source: `تدريب الاستماع — ${level}`,
-                });
-              });
-              saveResult({
-                kind: "hoeren",
-                section: "hoeren",
-                level,
-                score: items.filter((item) => answers[item.id] === item.correctIndex).length,
-                maxScore: items.length,
-                detail: {
-                  wrong: items.filter((item) => answers[item.id] !== item.correctIndex).map((item) => ({
-                    id: item.id,
-                    chosen: answers[item.id] ?? null,
-                    correct: item.correctIndex,
-                  })),
-                },
-              });
-            }}
+            onClick={() => void submitAll()}
             className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl transition"
           >
-            اعتماد الإجابات وعرض النصوص والشرح
+            {sending ? "بنصحح…" : "اعتماد الإجابات وعرض النصوص والشرح"}
           </button>
         )}
+
+        {error && <p className="mt-3 text-xs text-red-600">{error}</p>}
       </div>
     </main>
   );

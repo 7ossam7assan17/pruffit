@@ -6,38 +6,56 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
-import { READING_TESTS, type Question, type ReadingPart } from "@/lib/lesen-data";
-import { READING_EXTRA } from "@/lib/lesen-extra";
+
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
 
 
-const ALL_TESTS: ReadingPart[] = [...READING_TESTS, ...READING_EXTRA];
+export interface PublicQuestion {
+  id: string;
+  text: string;
+  options: string[];
+}
 
-const EXTRA_IDS = new Set(READING_EXTRA.map((test) => test.id));
+export interface PublicTest {
+  id: string;
+  level: "B1" | "B2";
+  part: number;
+  title: string;
+  instruction_ar: string;
+  passage: string;
+  questions: PublicQuestion[];
+}
+
+type KeyEntry = { correctIndex: number; why: string };
 
 // One place builds every label. Extras are marked as extra, and the part list
 // numbers them separately, so no label can carry two different counters.
-function topicOf(test: ReadingPart): string {
+function topicOf(test: PublicTest): string {
   return test.title
     .replace(/^(Goethe\s+)?B[12]\s*[–-]\s*Lesen\s+Teil\s*\d+\s*/i, "")
     .replace(/^\(([^)]*)\)$/, "$1")
     .trim();
 }
 
-function labelFor(test: ReadingPart): string {
-  const kind = EXTRA_IDS.has(test.id) ? "إضافي — " : "";
+function labelFor(test: PublicTest, extraIds: Set<string>): string {
+  const kind = extraIds.has(test.id) ? "إضافي — " : "";
   return `${test.level} · Teil ${test.part} — ${kind}${topicOf(test)}`;
 }
 
-export default function LesenClient() {
-  const [selectedTestId, setSelectedTestId] = useState(ALL_TESTS[0].id);
+export default function LesenClient({ tests }: { tests: PublicTest[] }) {
+  const [selectedTestId, setSelectedTestId] = useState(tests[0].id);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [key, setKey] = useState<Record<string, KeyEntry>>({});
+  const [error, setError] = useState<string | null>(null);
+  const [sending, setSending] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(20 * 60);
 
-  const currentTest = ALL_TESTS.find((t) => t.id === selectedTestId) || ALL_TESTS[0];
+  const currentTest = tests.find((t) => t.id === selectedTestId) || tests[0];
+  const ALL_TESTS = tests;
+  const EXTRA_IDS = new Set(tests.filter((test) => test.id.startsWith("extra") || test.title.includes("إضافي")).map((test) => test.id));
 
   const partsOfLevel = [...new Set(ALL_TESTS.filter((t) => t.level === currentTest.level).map((t) => t.part))].sort(
     (a, b) => a - b,
@@ -73,40 +91,73 @@ export default function LesenClient() {
   }
 
   const correctCount = currentTest.questions.filter(
-    (q) => answers[q.id] === q.correctIndex
+    (q) => key[q.id] && answers[q.id] === key[q.id].correctIndex
   ).length;
 
-  function submit() {
-    setSubmitted(true);
-    currentTest.questions.forEach((q) => {
-      const chosen = answers[q.id];
-      if (chosen === undefined || chosen === q.correctIndex) return;
-      recordWrong({
-        skill: "lesen",
-        level: currentTest.level,
-        question: q.text,
-        options: q.options,
-        chosen,
-        correct: q.correctIndex,
-        why: q.explanation_ar,
-        source: `تدريب القراءة — ${currentTest.title}`,
+  async function submit() {
+    if (sending || submitted) return;
+    setSending(true);
+    setError(null);
+    const payload = currentTest.questions
+      .filter((q) => answers[q.id] !== undefined)
+      .map((q) => ({ id: q.id, choice: answers[q.id] }));
+    try {
+      const response = await fetch("/api/pruefen", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kind: "lesen", answers: payload }),
       });
-    });
-    const right = currentTest.questions.filter((q) => answers[q.id] === q.correctIndex).length;
-    saveResult({
-      kind: "lesen",
-      section: "lesen",
-      level: currentTest.level,
-      score: right,
-      maxScore: currentTest.questions.length,
-      detail: {
-        testId: currentTest.id,
-        title: currentTest.title,
-        wrong: currentTest.questions
-          .filter((q) => answers[q.id] !== q.correctIndex)
-          .map((q) => ({ id: q.id, text: q.text, chosen: answers[q.id] ?? null, correct: q.correctIndex })),
-      },
-    });
+      const data = await response.json().catch(() => null);
+      if (!response.ok || !data?.key) {
+        setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
+        setSending(false);
+        return;
+      }
+      const received = data.key as Record<string, KeyEntry>;
+      setKey(received);
+      setSubmitted(true);
+      setSending(false);
+      const right = currentTest.questions.filter(
+        (q) => received[q.id] && answers[q.id] === received[q.id].correctIndex,
+      ).length;
+      currentTest.questions.forEach((q) => {
+        const chosen = answers[q.id];
+        const found = received[q.id];
+        if (chosen === undefined || !found || chosen === found.correctIndex) return;
+        recordWrong({
+          skill: "lesen",
+          level: currentTest.level,
+          question: q.text,
+          options: q.options,
+          chosen,
+          correct: found.correctIndex,
+          why: found.why,
+          source: `تدريب القراءة — ${currentTest.title}`,
+        });
+      });
+      saveResult({
+        kind: "lesen",
+        section: "lesen",
+        level: currentTest.level,
+        score: right,
+        maxScore: currentTest.questions.length,
+        detail: {
+          testId: currentTest.id,
+          title: currentTest.title,
+          wrong: currentTest.questions
+            .filter((q) => received[q.id] && answers[q.id] !== received[q.id].correctIndex)
+            .map((q) => ({
+              id: q.id,
+              text: q.text,
+              chosen: answers[q.id] ?? null,
+              correct: received[q.id].correctIndex,
+            })),
+        },
+      });
+    } catch {
+      setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setSending(false);
+    }
   }
   const totalQ = currentTest.questions.length;
   const scorePct = Math.round((correctCount / totalQ) * 100);
@@ -247,7 +298,7 @@ export default function LesenClient() {
                   <div className="space-y-2">
                     {q.options.map((opt, idx) => {
                       const isSelected = userAns === idx;
-                      const isCorrect = idx === q.correctIndex;
+                      const isCorrect = key[q.id]?.correctIndex === idx;
                       let btnStyle = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
                       if (!submitted && isSelected) {
                         btnStyle = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
@@ -272,7 +323,7 @@ export default function LesenClient() {
 
                   {submitted && (
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
-                      <strong>الشرح:</strong> {q.explanation_ar}
+                      <strong>الشرح:</strong> {key[q.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
                     </div>
                   )}
                 </div>

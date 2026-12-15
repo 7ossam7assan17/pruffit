@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import LesenClient from "./LesenClient";
+
+import { READING_TESTS } from "@/lib/lesen-data";
+import { READING_EXTRA } from "@/lib/lesen-extra";
+
+import LesenClient, { type PublicTest } from "./LesenClient";
 
 export const metadata: Metadata = {
   title: "محاكي القراءة (Lesen) — نصوص B1 و B2 بالوقت",
@@ -7,6 +11,24 @@ export const metadata: Metadata = {
     "نصوص قراءة بنمط امتحان جوته B1 و B2 مع وقت محدد وشرح عربي لكل إجابة، ودوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.",
 };
 
+// The answer key stays on the server: the browser gets the passage, the
+// questions and the options, and asks for the key after it answers.
+function publicTests(): PublicTest[] {
+  return [...READING_TESTS, ...READING_EXTRA].map((test) => ({
+    id: test.id,
+    level: test.level,
+    part: test.part,
+    title: test.title,
+    instruction_ar: test.instruction_ar,
+    passage: test.passage,
+    questions: test.questions.map((question) => ({
+      id: question.id,
+      text: question.text,
+      options: question.options,
+    })),
+  }));
+}
+
 export default function LesenPage() {
-  return <LesenClient />;
+  return <LesenClient tests={publicTests()} />;
 }
