@@ -105,10 +105,11 @@ export default function EinstufungClient() {
 
   function start() {
     finished.current = false;
-    const first = nextQuestion([], "A2");
+    // The test opens at A1 and climbs: a beginner must meet A1 questions, not A2.
+    const first = nextQuestion([], "A1");
     setAsked(first ? [first.id] : []);
     setAnswers([]);
-    setLevel(first?.level ?? "A2");
+    setLevel(first?.level ?? "A1");
     setSecondsLeft(TIME_LIMIT_SECONDS);
     setVerdict(null);
     setStage("question");
@@ -278,7 +279,7 @@ export default function EinstufungClient() {
               <h2 className="font-bold mb-3">إيه اللي ناقصك بالظبط</h2>
               {verdict.weakTopics.length ? (
                 <ul className="space-y-2">
-                  {verdict.weakTopics.map((item) => (
+                  {verdict.weakTopics.slice(0, 5).map((item) => (
                     <li key={item.topic} className="flex items-center justify-between gap-3 bg-slate-50 rounded-xl px-4 py-2.5">
                       <span className="text-sm text-slate-800">{item.topic}</span>
                       <span dir="ltr" className="text-[11px] font-bold text-slate-500">{item.level}</span>
@@ -290,6 +291,7 @@ export default function EinstufungClient() {
               )}
               <p className="text-[11px] text-slate-400 mt-2">
                 النقط دي جاية من الأسئلة اللي غلطت فيها بس، كل نقطة جنبها مستوى السؤال.
+                {verdict.weakTopics.length > 5 && ` فيه ${verdict.weakTopics.length - 5} نقط تانية ورا الخمسة دول.`}
               </p>
             </div>
 
