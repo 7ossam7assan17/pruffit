@@ -329,3 +329,11 @@ footer nav a {
   align-items: center;
   min-height: 2.75rem;
 }
+
+/* A 12px horizontal bleed on /goethe-termine widened the page on a 390 phone
+   (scrollWidth 402). Nothing visible lives in that strip, so the document is
+   clipped horizontally instead of growing a scrollbar. */
+html,
+body {
+  overflow-x: clip;
+}
