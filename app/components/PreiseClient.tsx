@@ -64,7 +64,19 @@ export default function PreiseClient() {
             <p className="text-xs text-slate-500">لمدة {plan.nameAr}</p>
             <FoundingOffer plan={plan} />
             <ul className="mt-4 space-y-2 text-sm text-slate-600">
-              {SUBSCRIPTION_FEATURES.map((feature) => <li key={feature}>{feature}</li>)}
+              {SUBSCRIPTION_FEATURES.map((feature) => (
+                <li key={feature}>
+                  {/* B1/B2 are Latin runs inside an Arabic sentence: isolated so the
+                      brackets around them keep their Arabic direction. */}
+                  {feature.split(/(B1|B2)/g).map((chunk, i) =>
+                    chunk === "B1" || chunk === "B2" ? (
+                      <bdi key={i} dir="ltr">{chunk}</bdi>
+                    ) : (
+                      <span key={i}>{chunk}</span>
+                    ),
+                  )}
+                </li>
+              ))}
             </ul>
             <Link
               href="/einloesen"
