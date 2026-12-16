@@ -717,13 +717,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
   return (
     <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8">
       <div className="mb-4 flex items-center justify-between gap-4">
-        <Link href="/" className="font-bold text-blue-600 text-lg">
+        <Link href="/" className="inline-flex min-h-11 items-center font-bold text-blue-600 text-lg">
           PrüfFit
         </Link>
         {stage !== "intro" ? (
           <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
         ) : (
-          <Link href="/" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/" className="inline-flex min-h-11 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600">
             رجوع للصفحة الرئيسية
           </Link>
         )}
@@ -756,7 +756,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               <button
                 key={option}
                 onClick={() => setModel(option)}
-                className={`rounded-xl border px-4 py-2 text-sm font-semibold ${
+                className={`min-h-11 rounded-xl border px-4 py-2 text-sm font-semibold ${
                   model === option
                     ? "border-blue-600 bg-blue-600 text-white"
                     : "border-slate-200 text-slate-700"
@@ -771,7 +771,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               <button
                 key={option}
                 onClick={() => setLevel(option)}
-                className={`rounded-xl border px-4 py-2 text-sm font-semibold ${
+                className={`min-h-11 rounded-xl border px-4 py-2 text-sm font-semibold ${
                   level === option ? "border-slate-900 bg-slate-900 text-white" : "border-slate-200 text-slate-700"
                 }`}
               >
