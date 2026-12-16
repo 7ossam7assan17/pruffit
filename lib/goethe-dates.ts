@@ -8,7 +8,7 @@ export const GOETHE_SOURCE_URL = "https://www.goethe.de/ins/eg/de/sta/kai/prf/pr
 export const GOETHE_B1_URL = "https://www.goethe.de/ins/eg/de/sta/kai/prf/gzb1.html";
 export const GOETHE_B2_URL = "https://www.goethe.de/ins/eg/de/sta/kai/prf/gzb2.html";
 export const GOETHE_READ_AT = "2026-12-15";
-export const GOETHE_READ_AT_LABEL = "١٥ ديسمبر ٢٠٢٦";
+export const GOETHE_READ_AT_LABEL = "15 ديسمبر 2026";
 
 export interface GoetheDate {
   level: string;

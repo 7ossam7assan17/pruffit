@@ -23,7 +23,7 @@ export default function PreiseClient() {
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
       <h1 className="text-2xl font-bold text-slate-900">الباقات</h1>
       <p className="mt-2 text-slate-600">
-        مجانًا ومن غير حساب: القاموس (٢٠ بحث في اليوم)، بطاقات الكلمات بالصور (٢ موضوع)، الاستماع (٢ نص)، القراءة والجرامر وبناء الجملة من غير حد، و٣ تصحيحات كتابة في اليوم.
+        مجانًا ومن غير حساب: القاموس (20 بحث في اليوم)، بطاقات الكلمات بالصور (2 موضوع)، الاستماع (2 نص)، القراءة والجرامر وبناء الجملة من غير حد، و3 تصحيحات كتابة في اليوم.
       </p>
 
       <p className="mt-2 text-sm text-slate-600">
@@ -40,13 +40,13 @@ export default function PreiseClient() {
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">مجاني</h2>
-          <p className="mt-2 text-2xl font-bold text-slate-900">٠ جنيه</p>
+          <p className="mt-2 text-2xl font-bold text-slate-900">0 جنيه</p>
           <ul className="mt-4 space-y-2 text-sm text-slate-600">
-            <li>القاموس ٢٠ بحث في اليوم</li>
-            <li>بطاقات الكلمات بالصور: ٢ موضوع في اليوم</li>
-            <li>الاستماع: ٢ نص في اليوم</li>
+            <li>القاموس 20 بحث في اليوم</li>
+            <li>بطاقات الكلمات بالصور: 2 موضوع في اليوم</li>
+            <li>الاستماع: 2 نص في اليوم</li>
             <li>القراءة والجرامر وبناء الجملة من غير حد</li>
-            <li>٣ تصحيحات كتابة كل يوم</li>
+            <li>3 تصحيحات كتابة كل يوم</li>
           </ul>
         </section>
 

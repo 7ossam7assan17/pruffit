@@ -101,7 +101,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           </p>
         ) : null}
         <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
-          ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي ١٥ سؤال بيدور على مستواك من A1 لـB2.
+          ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي 15 سؤال بيدور على مستواك من A1 لـB2.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
           <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-blue-700 px-6 py-2 text-sm font-bold text-white hover:bg-blue-800">
@@ -185,7 +185,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
             onClick={next}
             className="mt-4 min-h-11 w-full rounded-lg bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800 sm:w-auto"
           >
-            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل ٣ أسئله وشوف مستواك" : "السؤال اللي بعده"}
+            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل 3 أسئله وشوف مستواك" : "السؤال اللي بعده"}
           </button>
         </div>
       )}

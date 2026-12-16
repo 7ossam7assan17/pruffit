@@ -25,7 +25,7 @@ export const PLANS: Plan[] = [
   },
   {
     id: "quarterly",
-    nameAr: "٣ شهور",
+    nameAr: "3 شهور",
     nameDe: "Drei Monate",
     priceEGP: 449,
     foundingOffer: { priceEGP: 299, accountLimit: 100 },
@@ -39,7 +39,7 @@ export const PLANS: Plan[] = [
     nameDe: "Jährlich",
     priceEGP: 1199,
     days: 365,
-    noteAr: "توفير ١٬١٨٩ جنيه عن الشهري.",
+    noteAr: "توفير 1,189 جنيه عن الشهري.",
   },
 ];
 

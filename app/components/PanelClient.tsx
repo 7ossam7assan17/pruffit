@@ -547,7 +547,7 @@ export default function PanelClient() {
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6">
-          <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر ٧ أيام</h2>
+          <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر 7 أيام</h2>
           <p className="mt-2 text-sm text-slate-500">
             {viewsTotal > 0 ? `${viewsTotal} زيارة` : "مفيش زيارات مسجّلة لسه."}
           </p>

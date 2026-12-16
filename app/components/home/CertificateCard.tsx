@@ -33,12 +33,12 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         <span>التاريخ</span>
         <span className="text-left text-white/80">يوم ما تعدّي</span>
         <span>درجة PrüfFit</span>
-        <span className="text-left text-white/80">٦٠ من ١٠٠ أو أكتر</span>
+        <span className="text-left text-white/80">60 من 100 أو أكتر</span>
       </div>
 
       <div className="mt-6 flex items-center justify-between gap-4">
         <p className="text-sm font-normal text-white/70">
-          بتتفتح عند ٦٠ في الأجزاء الأربعة
+          بتتفتح عند 60 في الأجزاء الأربعة
         </p>
         <span className="inline-flex items-center gap-2 rounded-md border border-white/15 px-2 py-2 text-xs font-normal text-white/60">
           <Icon name="lock" className="h-3.5 w-3.5" strokeWidth={1.4} />

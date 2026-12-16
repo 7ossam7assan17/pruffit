@@ -12,7 +12,7 @@ const AR_ERRORS: Record<string, string> = {
   "Invalid login credentials": "الإيميل أو كلمة السر غلط.",
   "Email not confirmed": "لازم تأكد الإيميل الأول من الرسالة اللي بعتناها.",
   "User already registered": "الإيميل ده عليه حساب بالفعل. جرّب تسجيل الدخول.",
-  "Password should be at least 6 characters": "كلمة السر لازم تكون ٦ حروف على الأقل.",
+  "Password should be at least 6 characters": "كلمة السر لازم تكون 6 حروف على الأقل.",
 };
 
 function arabicError(message: string): string {
@@ -40,7 +40,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       return;
     }
     if (!email.trim() || password.length < 6) {
-      setError("اكتب إيميل صحيح وكلمة سر ٦ حروف على الأقل.");
+      setError("اكتب إيميل صحيح وكلمة سر 6 حروف على الأقل.");
       return;
     }
 
@@ -145,7 +145,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
                 value={password}
                 onChange={(event) => setPassword(event.target.value)}
                 className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
-                placeholder="٦ حروف على الأقل"
+                placeholder="6 حروف على الأقل"
                 autoComplete={isSignup ? "new-password" : "current-password"}
               />
             </div>

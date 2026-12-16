@@ -349,7 +349,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         detail: `${correct} من ${items.length} صح`,
         note:
           items.length !== 30
-            ? `الورقة الرسمية ٣٠ سؤال؛ دي ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} مش موجودة)` : ""}`
+            ? `الورقة الرسمية 30 سؤال؛ دي ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} مش موجودة)` : ""}`
             : undefined,
       },
     ]);
@@ -384,7 +384,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         detail: items.length ? `${correct} من ${items.length} صح` : "مفيش نص متاح",
         note:
           emptyParts.length || items.length !== 30
-            ? `الورقة الرسمية ٣٠ سؤال على ٤ أجزاء؛ الامتحان ده ${items.length} سؤال${
+            ? `الورقة الرسمية 30 سؤال على 4 أجزاء؛ الامتحان ده ${items.length} سؤال${
                 emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} ناقصة)` : ""
               }`
             : undefined,
@@ -432,7 +432,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       for (const [index, task] of schreibenTasks.entries()) {
         const text = (essays[task.id] ?? "").trim();
         if (text.split(/\s+/).filter(Boolean).length < 20) {
-          notes.push(`المهمة ${index + 1} فاضية أو أقل من ٢٠ كلمة`);
+          notes.push(`المهمة ${index + 1} فاضية أو أقل من 20 كلمة`);
           continue;
         }
         try {
@@ -794,7 +794,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             {MODULE_MINUTES.hoeren} دقيقة على بعض، والكتابة {MODULE_MINUTES.schreiben[level]} دقيقة، والمحادثة{" "}
             {MODULE_MINUTES.sprechen} دقيقة. تقسيم الدقايق جوه الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
             الرسمي، ومش منشور في مصدر جوته. القراءة والاستماع بيتصححوا لوحدهم، والكتابة والمحادثة بيصححهم Frau Leil على
-            معايير جوته. النجاح في كل جزء لوحده من ٦٠ من ١٠٠ — ودي علامة جوته الرسمية.
+            معايير جوته. النجاح في كل جزء لوحده من 60 من 100 — ودي علامة جوته الرسمية.
           </p>
           <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           {access && access.plan === "free" && (
@@ -1077,7 +1077,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            الكتابة في الامتحان ده {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "٣ مهام" : "مهمتين"}.
+            الكتابة في الامتحان ده {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "3 مهام" : "مهمتين"}.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
@@ -1147,7 +1147,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            المحادثة في الامتحان ده {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "٣ أجزاء" : "جزئين"}.
+            المحادثة في الامتحان ده {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "3 أجزاء" : "جزئين"}.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
@@ -1312,15 +1312,15 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           <div className="rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
             <p>
               درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — دي
-              متوسط أجزائك، وحد النجاح الرسمي ٦٠ من ١٠٠ في كل جزء على حدة.
+              متوسط أجزائك، وحد النجاح الرسمي 60 من 100 في كل جزء على حدة.
             </p>
             <p className="mt-2 text-xs text-slate-500">
-              وصل ٦٠ في الأجزاء الأربعة وهتفتح{" "}
+              وصل 60 في الأجزاء الأربعة وهتفتح{" "}
               <a href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</a>.
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
-                الورقة الرسمية فيها ٣٠ سؤال في القراءة و٣٠ في الاستماع. الأرقام فوق هي اللي متاح على المنصة
+                الورقة الرسمية فيها 30 سؤال في القراءة و30 في الاستماع. الأرقام فوق هي اللي متاح على المنصة
                 النهاردة، والباقي متسجل على الجزء اللي ناقصه محتوى. النتيجة تقدير تدريب، مش درجة رسمية.
               </p>
             )}

@@ -14,7 +14,7 @@ import { ALL_ITEMS } from "@/lib/hoeren-data";
 export const metadata: Metadata = {
   title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
   description:
-    "درجة PrüfFit من ١٠٠ تقولك انت جاهز لامتحان جوته B1 ولا لأ، وخط النجاح ٦٠. امتحان كامل بالوقت، تقرير بنقاط كل جزء، وشهادة PrüfFit لما تعدّي الأربعة.",
+    "درجة PrüfFit من 100 تقولك انت جاهز لامتحان جوته B1 ولا لأ، وخط النجاح 60. امتحان كامل بالوقت، تقرير بنقاط كل جزء، وشهادة PrüfFit لما تعدّي الأربعة.",
 };
 
 // The numbers below are the report of a real full exam taken inside the site
@@ -45,10 +45,10 @@ const SAMPLE_ITEMS = [1, 2, 3]
   }));
 
 const PARTS_ALL: { icon: IconName; de: string; ar: string; note: string }[] = [
-  { icon: "book", de: "Lesen", ar: "القراءة", note: "٦٥ دقيقة" },
-  { icon: "headphones", de: "Hören", ar: "الاستماع", note: "٤٠ دقيقة" },
-  { icon: "pen", de: "Schreiben", ar: "الكتابة", note: "٦٠ دقيقة" },
-  { icon: "mic", de: "Sprechen", ar: "المحادثة", note: "١٥ دقيقة" },
+  { icon: "book", de: "Lesen", ar: "القراءة", note: "65 دقيقة" },
+  { icon: "headphones", de: "Hören", ar: "الاستماع", note: "40 دقيقة" },
+  { icon: "pen", de: "Schreiben", ar: "الكتابة", note: "60 دقيقة" },
+  { icon: "mic", de: "Sprechen", ar: "المحادثة", note: "15 دقيقة" },
 ];
 
 export default function HomePage() {
@@ -140,7 +140,7 @@ export default function HomePage() {
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold-ink)]">ZERTIFIKAT</p>
             <h2 className="hd-h2 mt-4">شهادة PrüfFit</h2>
             <p className="hd-body mt-4 max-w-md">
-              لما توصل ٦٠ في الأجزاء الأربعة، الشهادة بتتفتح باسمك وتاريخك ودرجتك في كل جزء. تقدير جاهزية من
+              لما توصل 60 في الأجزاء الأربعة، الشهادة بتتفتح باسمك وتاريخك ودرجتك في كل جزء. تقدير جاهزية من
               منصة تدريب مستقلة، ومكتوب عليها كده بالنص — مش شهادة من معهد جوته.
             </p>
             <Link

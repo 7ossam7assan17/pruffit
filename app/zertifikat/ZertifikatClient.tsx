@@ -87,7 +87,7 @@ export default function ZertifikatClient() {
 
               <p className="mt-4 text-xs font-normal leading-6 text-slate-500">
                 دي شهادة تقدير جاهزية من PrüfFit، منصة تدريب مستقلة. مش شهادة رسمية من معهد جوته ومش بديل عن
-                امتحان Goethe-Zertifikat، والدرجات جاية من تدريباتك على المنصة. حد النجاح هنا ٦٠ من ١٠٠ في كل جزء.
+                امتحان Goethe-Zertifikat، والدرجات جاية من تدريباتك على المنصة. حد النجاح هنا 60 من 100 في كل جزء.
               </p>
 
               {complete ? (
@@ -102,7 +102,7 @@ export default function ZertifikatClient() {
                 <div className="mt-4 rounded-lg bg-slate-50 p-4 print:hidden">
                   <p className="text-sm font-bold text-slate-900">الشهادة لسه مقفولة</p>
                   <p className="mt-2 text-xs leading-6 text-slate-600">
-                    محتاجة ٦٠ من ١٠٠ في الأجزاء الأربعة. الناقص:{" "}
+                    محتاجة 60 من 100 في الأجزاء الأربعة. الناقص:{" "}
                     {PARTS.filter((part) => (values[part.key] ?? 0) < PASS)
                       .map((part) => part.ar)
                       .join("، ")}

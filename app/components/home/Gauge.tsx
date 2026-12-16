@@ -101,7 +101,7 @@ export default function Gauge({
           <span className="mt-2 text-[2.5rem] font-bold leading-none text-white">
             <span dir="ltr">{score}</span>
           </span>
-          <span className="mt-2 text-xs font-normal text-white/45">من ١٠٠</span>
+          <span className="mt-2 text-xs font-normal text-white/45">من 100</span>
         </div>
       </div>
 

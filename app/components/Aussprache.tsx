@@ -155,7 +155,7 @@ export default function Aussprache({
       <p dir="ltr" className="mt-2 text-sm font-semibold text-slate-900">{activeTarget}</p>
 
       <p className="mt-2 text-xs leading-5 text-slate-500">
-        قبل ما تسجل: المتصفح هيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، ٢٠ ثانية بحد أقصى.
+        قبل ما تسجل: المتصفح هيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، 20 ثانية بحد أقصى.
       </p>
 
       <div className="mt-2 flex flex-wrap gap-2">

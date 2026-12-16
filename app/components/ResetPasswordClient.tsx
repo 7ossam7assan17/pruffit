@@ -82,7 +82,7 @@ export default function ResetPasswordClient() {
     const sb = supabase();
     if (!sb) return;
     if (password.length < 6) {
-      setMessage("كلمة السر لازم تكون ٦ حروف على الأقل.");
+      setMessage("كلمة السر لازم تكون 6 حروف على الأقل.");
       return;
     }
     if (password !== confirm) {

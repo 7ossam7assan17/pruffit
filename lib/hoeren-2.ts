@@ -49,7 +49,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Was kostet ein Stück Kuchen?",
         options: ["a) 2,20 Euro", "b) 3,20 Euro", "c) 4,00 Euro"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — قطعة الكيكة بـ٣٫٢٠ يورو.",
+        explanation_ar: "الإجابة (b) — قطعة الكيكة بـ٣.٢٠ يورو.",
       },
     ],
   },

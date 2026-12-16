@@ -730,7 +730,7 @@ h) Datenschutz
         text: "28. § 13",
         options: ["a", "b", "c", "d", "e", "f", "g", "h"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١٫٥٠ يورو في الأسبوع بحد ١٥)، وده Rückgabe und Mahngebühren.",
+        explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١.٥٠ يورو في الأسبوع بحد ١٥)، وده Rückgabe und Mahngebühren.",
       },
       {
         id: "b2t5-q3",

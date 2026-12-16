@@ -77,7 +77,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
 
       <div className="mt-4 flex flex-col gap-2 border-t border-slate-100 pt-4 text-xs font-normal text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
         <span>الكتابة والمحادثة بيتصححوا في الامتحان الكامل</span>
-        <span>الخط الرأسي = حد النجاح ٦٠</span>
+        <span>الخط الرأسي = حد النجاح 60</span>
       </div>
     </div>
   );
