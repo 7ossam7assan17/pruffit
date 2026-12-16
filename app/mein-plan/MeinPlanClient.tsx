@@ -347,7 +347,7 @@ function PlanRow({
         aria-pressed={done}
         aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
         className={`mt-2 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border text-xs font-bold ${
-          done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-400 bg-white text-transparent"
+          done ? "border-emerald-700 bg-emerald-700 text-white" : "border-slate-400 bg-white text-transparent"
         }`}
       >
         ✓

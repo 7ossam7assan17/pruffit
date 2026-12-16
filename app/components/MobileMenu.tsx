@@ -19,7 +19,7 @@ export default function MobileMenu() {
         <div className="mx-auto max-w-5xl px-4 py-4">
           {NAV_GROUPS.map((group) => (
             <div key={group.key} className="mb-4 last:mb-0">
-              <p className="mb-2 text-xs font-bold text-slate-400">{group.label}</p>
+              <p className="mb-2 text-xs font-bold text-slate-500">{group.label}</p>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-0 text-sm leading-[1.6] text-slate-700">
                 {group.links.map((link) => (
                   <li key={link.href}>

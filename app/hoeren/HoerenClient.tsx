@@ -389,7 +389,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             let style = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
                             if (!submitted && isSelected) style = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
                             else if (submitted) {
-                              if (isCorrect) style = "bg-emerald-50 border-emerald-600 text-emerald-800 font-semibold";
+                              if (isCorrect) style = "bg-emerald-50 border-emerald-700 text-emerald-800 font-semibold";
                               else if (isSelected) style = "bg-red-50 border-red-500 text-red-700";
                             }
 

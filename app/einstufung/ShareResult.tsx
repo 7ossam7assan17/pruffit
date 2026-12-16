@@ -138,7 +138,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
           href={whatsapp}
           target="_blank"
           rel="noreferrer"
-          className="min-h-11 text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
+          className="min-h-11 text-xs font-semibold bg-emerald-700 hover:bg-emerald-800 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
         >
           واتساب
         </a>

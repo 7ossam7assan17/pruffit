@@ -142,7 +142,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           const isRight = answered ? answered.correctIndex === optionIndex : false;
           const tone = answered
             ? isRight
-              ? "border-emerald-600 bg-emerald-50 text-emerald-900"
+              ? "border-emerald-700 bg-emerald-50 text-emerald-900"
               : isPicked
                 ? "border-rose-500 bg-rose-50 text-rose-900"
                 : "border-slate-200 bg-white text-slate-600"

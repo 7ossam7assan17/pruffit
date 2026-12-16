@@ -212,7 +212,7 @@ export default function KartenClient() {
                   <button
                     type="button"
                     onClick={() => rate("easy")}
-                    className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 rounded-xl transition"
+                    className="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-4 rounded-xl transition"
                   >
                     سهلة
                   </button>

@@ -106,7 +106,7 @@ export default function TapWords({
       </p>
 
       {hint && (
-        <p className="text-xs text-slate-400 mt-2">دوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.</p>
+        <p className="text-xs text-slate-500 mt-2">دوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.</p>
       )}
 
       {word && (
@@ -142,11 +142,11 @@ export default function TapWords({
                 <div dir="ltr" className="mt-2 text-left text-xs text-slate-600 bg-slate-50 rounded-lg p-2">
                   <p>{machine.example_de}</p>
                   <p className="text-slate-500">{machine.example_ar}</p>
-                  <p className="text-xs text-slate-400 mt-2">ترجمة آلية</p>
+                  <p className="text-xs text-slate-500 mt-2">ترجمة آلية</p>
                 </div>
               )}
               {entry?.found && (
-                <p className="text-xs text-slate-400 mt-2">
+                <p className="text-xs text-slate-500 mt-2">
                   المعنى من ويكشنري الألماني (de.wiktionary.org).
                 </p>
               )}

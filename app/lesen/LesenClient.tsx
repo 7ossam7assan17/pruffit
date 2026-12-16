@@ -303,7 +303,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       if (!submitted && isSelected) {
                         btnStyle = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
                       } else if (submitted) {
-                        if (isCorrect) btnStyle = "bg-emerald-50 border-emerald-600 text-emerald-800 font-semibold";
+                        if (isCorrect) btnStyle = "bg-emerald-50 border-emerald-700 text-emerald-800 font-semibold";
                         else if (isSelected && !isCorrect) btnStyle = "bg-red-50 border-red-500 text-red-700";
                       }
 

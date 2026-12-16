@@ -1201,7 +1201,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   <button
                     onClick={() => void startRecording(sprechenPart)}
                     disabled={Boolean(busy)}
-                    className="rounded-xl bg-emerald-600 px-4 py-2 font-semibold text-white disabled:opacity-60"
+                    className="rounded-xl bg-emerald-700 px-4 py-2 font-semibold text-white disabled:opacity-60"
                   >
                     ابدأ التسجيل
                   </button>

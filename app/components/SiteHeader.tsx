@@ -108,7 +108,7 @@ export default function SiteHeader({
                 {[...GROUPS.map((g) => ({ title: g.label, links: g.links })), { title: "حسابي", links: ACCOUNT }].map(
                   (section) => (
                     <div key={section.title} className="mb-4 last:mb-0">
-                      <p className="mb-2 text-xs font-bold text-slate-400">{section.title}</p>
+                      <p className="mb-2 text-xs font-bold text-slate-500">{section.title}</p>
                       <ul className="grid grid-cols-2 gap-x-4 gap-y-0 text-sm leading-[1.6] text-slate-700">
                         {section.links.map((link) => (
                           <li key={link.href}>

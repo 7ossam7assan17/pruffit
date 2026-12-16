@@ -266,7 +266,7 @@ export default function WoerterbuchClient() {
                 type="button"
                 onClick={() => saveWord(entry, machine)}
                 disabled={!hasDictionaryMeaning && !hasMachine}
-                className="text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 disabled:bg-slate-300 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
+                className="text-xs font-semibold bg-emerald-700 hover:bg-emerald-800 disabled:bg-slate-300 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
               >
                 {saved === entry.word ? "اتضافت لبطاقاتك ✓" : "ضيفها لبطاقات المراجعة"}
               </button>
