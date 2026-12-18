@@ -9,6 +9,9 @@ import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { READING_TESTS } from "@/lib/lesen-data";
+import { ALL_TEXTS } from "@/lib/hoeren-data";
+import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
+import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 export const metadata: Metadata = {
   title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
@@ -41,6 +44,15 @@ const SAMPLE_ITEMS = [1, 2, 3]
     testId: test.id,
   }));
 
+// Counts come from the exercise bank itself, so the band can never claim more
+// than the platform actually holds. Nothing here is typed in by hand.
+const STATS = [
+  { n: READING_TESTS.reduce((sum, test) => sum + test.questions.length, 0), label: "سؤال قراءة" },
+  { n: ALL_TEXTS.reduce((sum, text) => sum + text.items.length, 0), label: "سؤال استماع" },
+  { n: SCHREIBEN_TASKS.length, label: "موضوع كتابة" },
+  { n: ALL_WORTBILDER.length, label: "كلمة بصورتها" },
+];
+
 const PARTS_ALL: { icon: IconName; de: string; ar: string; note: string }[] = [
   { icon: "book", de: "Lesen", ar: "القراءة", note: "65 دقيقة" },
   { icon: "headphones", de: "Hören", ar: "الاستماع", note: "40 دقيقة" },
@@ -59,14 +71,35 @@ export default function HomePage() {
         <SiteHeader />
         <div className="hd-wrap pt-14 sm:pt-20">
           <p className="hd-wordmark text-xs font-normal text-[var(--muted)]">PRÜFFIT</p>
-          <h1 className="hd-h1 mt-6 max-w-2xl">اتدرّب على امتحان جوته <span dir="ltr">B1</span> بنفس شكل الامتحان.</h1>
+          <h1 className="hd-h1 mt-6 max-w-2xl">
+            اتدرّب على امتحان جوته <span dir="ltr">B1</span>
+            <span className="hd-h1-light">بنفس شكل الورقة، وقبل ما تدخل.</span>
+          </h1>
           <p className="hd-lead mt-4 max-w-xl">
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
           </p>
           <Link href="/lesen" className="hd-btn mt-8">
-            ابدأ التدريب
+            ابدأ مجانًا
           </Link>
         </div>
+      </section>
+
+      {/* the numbers band: every figure counted from the bank at build time */}
+      <section className="hd-numbers">
+        <div className="hd-wrap">
+          <ul className="hd-numbers-row">
+            {STATS.map((stat) => (
+              <li key={stat.label}>
+                <span className="hd-numbers-n" dir="ltr">{stat.n}</span>
+                <span className="hd-numbers-l">{stat.label}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="hd-slogan">
+        <p>محدش بيسمعك تعالى احنا هنسمعك ونعلمك</p>
       </section>
 
       {/* 1b — proof, quiet: real counts from the content, no invented logos */}

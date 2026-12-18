@@ -23,7 +23,7 @@ export default function MobileMenu() {
               <ul className="grid grid-cols-2 gap-x-4 gap-y-0 text-sm leading-[1.6] text-slate-700">
                 {group.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="flex min-h-11 w-full items-center hover:text-blue-600">
+                    <Link href={link.href} className="flex min-h-11 w-full items-center hover:text-[#1f5c4a]">
                       {link.label}
                     </Link>
                   </li>

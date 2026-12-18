@@ -338,7 +338,7 @@ export default function PanelClient() {
         <p className="mt-4 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
         <Link
           href="/login"
-          className="mt-6 inline-flex rounded-xl bg-slate-900 px-6 py-4 text-white hover:bg-slate-800"
+          className="mt-6 inline-flex rounded-xl bg-blue-600 px-6 py-4 text-white hover:bg-blue-700"
         >
           تسجيل الدخول
         </Link>

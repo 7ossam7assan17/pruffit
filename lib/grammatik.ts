@@ -38,12 +38,14 @@ export interface GrammatikGruppe {
 }
 
 export const GRUPPEN: GrammatikGruppe[] = [
-  { id: "zeiten", titelAr: "الأزمنة", titelDe: "Zeiten", farbe: "#6366f1" },
-  { id: "faelle", titelAr: "الحالات", titelDe: "Fälle", farbe: "#0ea5e9" },
-  { id: "praepositionen", titelAr: "حروف الجر", titelDe: "Präpositionen", farbe: "#14b8a6" },
-  { id: "wortstellung", titelAr: "ترتيب الجملة", titelDe: "Wortstellung", farbe: "#f59e0b" },
-  { id: "verben", titelAr: "الأفعال", titelDe: "Verben", farbe: "#ef4444" },
-  { id: "konnektoren", titelAr: "الروابط", titelDe: "Konnektoren", farbe: "#a855f7" },
+  // The map is one accent: the six groups differ by shade of the same green,
+  // not by six different colours.
+  { id: "zeiten", titelAr: "الأزمنة", titelDe: "Zeiten", farbe: "#1f5c4a" },
+  { id: "faelle", titelAr: "الحالات", titelDe: "Fälle", farbe: "#26654f" },
+  { id: "praepositionen", titelAr: "حروف الجر", titelDe: "Präpositionen", farbe: "#2d6f57" },
+  { id: "wortstellung", titelAr: "ترتيب الجملة", titelDe: "Wortstellung", farbe: "#34795f" },
+  { id: "verben", titelAr: "الأفعال", titelDe: "Verben", farbe: "#3c8468" },
+  { id: "konnektoren", titelAr: "الروابط", titelDe: "Konnektoren", farbe: "#4c8570" },
 ];
 
 const u = (

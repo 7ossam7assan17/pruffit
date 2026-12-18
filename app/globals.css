@@ -1,12 +1,67 @@
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------ *
+ * One palette for the whole platform: the approved cream paper, ink text
+ * and a single green accent. The old blue/indigo/violet/sky scales are
+ * remapped here, once, so every page picks them up without a colour edit
+ * in any component. Green, amber and red stay as they are: they carry
+ * meaning (correct, warning, wrong), not branding.
+ * ------------------------------------------------------------------ */
+@theme {
+  --color-blue-50: #edf2ef;
+  --color-blue-100: #dde9e3;
+  --color-blue-200: #c9dbd3;
+  --color-blue-300: #a7c5b8;
+  --color-blue-400: #7aa896;
+  --color-blue-500: #4c8570;
+  --color-blue-600: #1f5c4a;
+  --color-blue-700: #184a3b;
+  --color-blue-800: #12382d;
+  --color-blue-900: #0d2a22;
+  --color-blue-950: #081e18;
+
+  --color-indigo-50: #edf2ef;
+  --color-indigo-100: #dde9e3;
+  --color-indigo-200: #c9dbd3;
+  --color-indigo-300: #a7c5b8;
+  --color-indigo-400: #7aa896;
+  --color-indigo-500: #4c8570;
+  --color-indigo-600: #1f5c4a;
+  --color-indigo-700: #184a3b;
+  --color-indigo-800: #12382d;
+  --color-indigo-900: #0d2a22;
+
+  --color-violet-50: #edf2ef;
+  --color-violet-100: #dde9e3;
+  --color-violet-200: #c9dbd3;
+  --color-violet-300: #a7c5b8;
+  --color-violet-400: #7aa896;
+  --color-violet-500: #4c8570;
+  --color-violet-600: #1f5c4a;
+  --color-violet-700: #184a3b;
+  --color-violet-800: #12382d;
+  --color-violet-900: #0d2a22;
+
+  --color-sky-50: #edf2ef;
+  --color-sky-100: #dde9e3;
+  --color-sky-200: #c9dbd3;
+  --color-sky-300: #a7c5b8;
+  --color-sky-400: #7aa896;
+  --color-sky-500: #4c8570;
+  --color-sky-600: #1f5c4a;
+  --color-sky-700: #184a3b;
+  --color-sky-800: #12382d;
+  --color-sky-900: #0d2a22;
+}
+
+
 /* One accent, one neutral scale, three radii, two shadows. Everything else in
    the app composes these so pages feel designed rather than assembled. */
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-  --accent: #2563eb;
-  --accent-soft: #eff6ff;
+  --background: #faf7f2;
+  --foreground: #171717;
+  --accent: #1f5c4a;
+  --accent-soft: #edf2ef;
   --radius-sm: 0.75rem;
   --radius-md: 1rem;
   --radius-lg: 1.5rem;
@@ -112,15 +167,15 @@ body {
  * three neutrals, one accent, one warm colour for the certificate.
  * ------------------------------------------------------------------ */
 .home-design {
-  --ink: #0a1220;
-  --ink-2: #101a2c;
-  --ink-line: #1e293b;
-  --surface: #ffffff;
-  --surface-2: #f7f8fa;
-  --line: #e6e8ec;
-  --muted: #5b6472;
-  --accent: #2558d6;
-  --accent-ink: #0a1220;
+  --ink: #171717;
+  --ink-2: #171717;
+  --ink-line: #e6dfd3;
+  --surface: #faf7f2;
+  --surface-2: #f3eee4;
+  --line: #e6dfd3;
+  --muted: #6b665e;
+  --accent: #1f5c4a;
+  --accent-ink: #171717;
   --gold: #c8a35a;
   --gold-ink: #86642b;
   --gold-soft: #e8d6a8;
@@ -164,9 +219,20 @@ body {
 
 .hd-h1 {
   font-size: var(--t-7);
-  line-height: 1.1;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+/* السطر التاني تحت العنوان: أخف من العنوان بكتير، مش مايل، عشان العربي المايل بيطلع مكسور */
+.hd-h1-light {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.6em;
+  line-height: 1.35;
+  font-weight: 300;
+  letter-spacing: 0;
+  color: var(--ink-2);
 }
 
 @media (min-width: 640px) {
@@ -213,13 +279,71 @@ body {
   transition: transform 160ms ease, background 160ms ease;
 }
 
-.hd-btn:hover { background: #1e4ab8; }
+.hd-btn:hover { background: #184a3b; }
 .hd-btn:active { transform: translateY(1px); }
 
 .hd-card {
-  background: var(--surface);
+  background: #fff;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
+}
+
+.hd-numbers {
+  border-block: 1px solid var(--line);
+  background: var(--surface-2);
+  padding-block: 1.4rem;
+}
+
+.hd-numbers-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hd-numbers-row li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-align: center;
+}
+
+.hd-numbers-n {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.hd-numbers-l {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.hd-slogan {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  padding: 1.5rem 1.5rem;
+  text-align: center;
+}
+
+.hd-slogan p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .hd-numbers-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem 0.5rem;
+  }
+  .hd-slogan p { font-size: 1.02rem; }
 }
 
 .hd-rule {
@@ -245,7 +369,7 @@ body {
 
 /* الكارت البطل فاتح كمان، بأزرق فاتح جدًا عشان يفرق عن كارت المجاني الأبيض */
 .hd-plan-strong {
-  background: #f6f9ff;
+  background: #fff;
   border: 1px solid var(--accent);
   border-radius: 0.75rem;
   color: var(--ink);

@@ -41,12 +41,12 @@ export default function Gauge({
         <svg width={SIZE} height={SIZE} viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`درجة PrüfFit ${score} من 100، وخط النجاح ${target}`}>
           <defs>
             <linearGradient id="gaugeFill" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#5b8bff" />
-              <stop offset="100%" stopColor="#2558d6" />
+              <stop offset="0%" stopColor="#4c8570" />
+              <stop offset="100%" stopColor="#1f5c4a" />
             </linearGradient>
           </defs>
 
-          <circle cx={SIZE / 2} cy={SIZE / 2} r={RADIUS} fill="none" stroke="#e6e8ec" strokeWidth={STROKE} />
+          <circle cx={SIZE / 2} cy={SIZE / 2} r={RADIUS} fill="none" stroke="#e6dfd3" strokeWidth={STROKE} />
           <circle
             cx={SIZE / 2}
             cy={SIZE / 2}

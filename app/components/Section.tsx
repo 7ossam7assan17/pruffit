@@ -1,5 +1,5 @@
-// One colour and one icon per exam section, used in the nav, the cards, the
-// results and the progress views so a learner learns the coding once.
+// One icon per exam section. The colour is the single platform accent for all
+// four: the icon and the label carry the identity, not a colour code.
 
 export type SectionKey = "lesen" | "hoeren" | "schreiben" | "sprechen";
 
@@ -10,33 +10,33 @@ export const SECTIONS: Record<
   lesen: {
     ar: "القراءة",
     de: "Lesen",
-    chip: "bg-sky-50 text-sky-700 border-sky-200",
-    dot: "bg-sky-500",
-    ring: "ring-sky-500",
+    chip: "bg-blue-50 text-blue-700 border-blue-200",
+    dot: "bg-blue-500",
+    ring: "ring-blue-500",
     href: "/lesen",
   },
   hoeren: {
     ar: "الاستماع",
     de: "Hören",
-    chip: "bg-violet-50 text-violet-700 border-violet-200",
-    dot: "bg-violet-500",
-    ring: "ring-violet-500",
+    chip: "bg-blue-50 text-blue-700 border-blue-200",
+    dot: "bg-blue-500",
+    ring: "ring-blue-500",
     href: "/hoeren",
   },
   schreiben: {
     ar: "الكتابة",
     de: "Schreiben",
-    chip: "bg-amber-50 text-amber-700 border-amber-200",
-    dot: "bg-amber-500",
-    ring: "ring-amber-500",
+    chip: "bg-blue-50 text-blue-700 border-blue-200",
+    dot: "bg-blue-500",
+    ring: "ring-blue-500",
     href: "/grader",
   },
   sprechen: {
     ar: "المحادثة",
     de: "Sprechen",
-    chip: "bg-emerald-50 text-emerald-700 border-emerald-200",
-    dot: "bg-emerald-500",
-    ring: "ring-emerald-500",
+    chip: "bg-blue-50 text-blue-700 border-blue-200",
+    dot: "bg-blue-500",
+    ring: "ring-blue-500",
     href: "/sprechen",
   },
 };

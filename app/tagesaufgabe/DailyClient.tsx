@@ -57,7 +57,7 @@ export default function DailyClient() {
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
             <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-amber-50 text-amber-700 min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
+            <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
             <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطة الأسبوع</Link>
