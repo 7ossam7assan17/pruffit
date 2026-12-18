@@ -26,5 +26,10 @@ function publicTexts(): PublicHoerenText[] {
 }
 
 export default function HoerenPage() {
-  return <HoerenClient texts={publicTexts()} />;
+  // .pf-look carries the approved cream/ink/green accent on this page only.
+  return (
+    <div className="pf-look">
+      <HoerenClient texts={publicTexts()} />
+    </div>
+  );
 }

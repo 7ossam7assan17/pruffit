@@ -49,7 +49,7 @@ export default function SiteHeader({
               ? "text-sm tracking-[0.28em] text-white"
               : quietBrand
                 ? "text-sm text-slate-400"
-                : "text-lg text-blue-600"
+                : "text-lg text-[#1f5c4a]"
           }`}
         >
           PrüfFit
@@ -59,7 +59,7 @@ export default function SiteHeader({
         <nav className="hidden min-[1025px]:flex items-center gap-2 text-sm font-medium text-slate-600">
           {GROUPS.map((group) => (
             <details key={group.key} className="relative" data-menu>
-              <summary className="flex min-h-11 cursor-pointer items-center whitespace-nowrap rounded-lg px-4 py-2 hover:bg-slate-100 hover:text-blue-600">
+              <summary className="flex min-h-11 cursor-pointer items-center whitespace-nowrap rounded-lg px-4 py-2 hover:bg-slate-100 hover:text-[#1f5c4a]">
                 {group.label} <span aria-hidden="true" className="ms-2">▾</span>
               </summary>
               <div className="absolute right-0 top-full z-40 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
@@ -67,7 +67,7 @@ export default function SiteHeader({
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="block min-h-11 whitespace-nowrap rounded-lg px-4 py-2 text-sm leading-[1.6] text-slate-700 hover:bg-slate-50 hover:text-blue-600"
+                    className="block min-h-11 whitespace-nowrap rounded-lg px-4 py-2 text-sm leading-[1.6] text-slate-700 hover:bg-slate-50 hover:text-[#1f5c4a]"
                   >
                     {link.label}
                   </Link>
@@ -77,7 +77,7 @@ export default function SiteHeader({
           ))}
           <Link
             href="/fortschritt"
-            className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-4 py-2 hover:bg-slate-100 hover:text-blue-600"
+            className="flex min-h-11 items-center whitespace-nowrap rounded-lg px-4 py-2 hover:bg-slate-100 hover:text-[#1f5c4a]"
           >
             تقدمي
           </Link>
@@ -89,7 +89,7 @@ export default function SiteHeader({
           </div>
           <Link
             href="/grader"
-            className="hidden min-h-11 items-center whitespace-nowrap rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-700 min-[1025px]:flex"
+            className="hidden min-h-11 items-center whitespace-nowrap rounded-lg bg-[#1f5c4a] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#184a3b] min-[1025px]:flex"
           >
             جرب التصحيح مجاناً
           </Link>
@@ -112,7 +112,7 @@ export default function SiteHeader({
                       <ul className="grid grid-cols-2 gap-x-4 gap-y-0 text-sm leading-[1.6] text-slate-700">
                         {section.links.map((link) => (
                           <li key={link.href}>
-                            <Link href={link.href} className="flex min-h-11 w-full items-center hover:text-blue-600">
+                            <Link href={link.href} className="flex min-h-11 w-full items-center hover:text-[#1f5c4a]">
                               {link.label}
                             </Link>
                           </li>
@@ -124,7 +124,7 @@ export default function SiteHeader({
                 <div className="flex items-center gap-2 pt-2">
                   <Link
                     href="/grader"
-                    className="flex min-h-11 items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white"
+                    className="flex min-h-11 items-center rounded-lg bg-[#1f5c4a] px-4 py-2 text-sm font-semibold text-white"
                   >
                     جرب التصحيح مجاناً
                   </Link>
