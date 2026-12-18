@@ -15,14 +15,15 @@ const items = teil1.flatMap((text) => text.items.map((item) => ({ ...item, textI
 const current = items[2]; // سؤال 3 من 10
 const currentText = teil1.find((text) => text.id === current.textId)!;
 
+// short is the mobile chip label: the full name does not fit a 390 phone
 const LESSONS = [
-  { n: "1", label: "الاستماع — الجزء الأول", now: true },
-  { n: "2", label: "الاستماع — الجزء الثاني" },
-  { n: "3", label: "الاستماع — الجزء الثالث" },
-  { n: "4", label: "القراءة — الجزء الأول" },
-  { n: "5", label: "القراءة — الجزء الثاني" },
-  { n: "6", label: "الكتابة — رسالة لصديق" },
-  { n: "7", label: "المحادثة — تعرّف بنفسك" },
+  { n: "1", label: "الاستماع — الجزء الأول", short: "استماع ١", now: true },
+  { n: "2", label: "الاستماع — الجزء الثاني", short: "استماع ٢" },
+  { n: "3", label: "الاستماع — الجزء الثالث", short: "استماع ٣" },
+  { n: "4", label: "القراءة — الجزء الأول", short: "قراءة ١" },
+  { n: "5", label: "القراءة — الجزء الثاني", short: "قراءة ٢" },
+  { n: "6", label: "الكتابة — رسالة لصديق", short: "كتابة" },
+  { n: "7", label: "المحادثة — تعرّف بنفسك", short: "محادثة" },
 ];
 
 const NAV = [
@@ -53,7 +54,8 @@ export default function VorschauFrage() {
             {LESSONS.map((lesson) => (
               <li key={lesson.n} className={`pf2-side-item${lesson.now ? " pf2-side-on" : ""}`}>
                 <span>{lesson.n}</span>
-                {lesson.label}
+                <span className="pf2-label-full">{lesson.label}</span>
+                <span className="pf2-label-short">{lesson.short}</span>
               </li>
             ))}
           </ul>
