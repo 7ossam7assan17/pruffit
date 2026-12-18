@@ -1,0 +1,447 @@
+/* Design preview only: /vorschau. Cream paper, one ink, one green accent.
+   Nothing here touches a live page. */
+
+body:has(.pf2) {
+  background: #faf7f2;
+  color: #171717;
+}
+body:has(.pf2) footer {
+  display: none;
+}
+
+.pf2 {
+  --cream: #faf7f2;
+  --ink: #171717;
+  --ink-soft: #3d3a35;
+  --muted: #6b665e;
+  --line: #e6dfd3;
+  --card: #ffffff;
+  --accent: #1f5c4a;
+
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-cairo), system-ui, sans-serif;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.pf2-latin {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* ---------- header ---------- */
+.pf2-top {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: 1.5rem 1.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.pf2-wordmark {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  color: var(--ink);
+}
+.pf2-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.pf2-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+}
+.pf2-nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------- hero ---------- */
+.pf2-hero {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: 3.5rem 1.5rem 3rem;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+.pf2-kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin: 0 0 1.25rem;
+}
+.pf2-h1 {
+  font-size: 3.1rem;
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.pf2-h1-line2 {
+  display: block;
+  font-weight: 300;
+  color: var(--ink-soft);
+  font-size: 1.9rem;
+  line-height: 1.35;
+  margin-top: 0.85rem;
+}
+.pf2-lead {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--muted);
+  margin: 1.25rem 0 0;
+  max-width: 26rem;
+}
+
+.pf2-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-cairo), system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.95rem 2rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--accent);
+  text-decoration: none;
+  min-height: 3.25rem;
+}
+.pf2-btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.pf2-hero .pf2-btn {
+  margin-top: 2rem;
+}
+.pf2-hero-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+}
+
+/* ---------- lesson card ---------- */
+.pf2-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  padding: 1.5rem;
+  box-shadow: 0 22px 44px -38px rgb(23 23 23 / 0.5);
+}
+.pf2-card-kicker {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin: 0;
+}
+.pf2-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0.6rem 0 0;
+  line-height: 1.4;
+}
+.pf2-card-q {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 1.1rem 0 0;
+  color: var(--ink);
+  text-align: start;
+}
+.pf2-card-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin: 1rem 0 0;
+}
+.pf2-hairline {
+  height: 1px;
+  background: var(--line);
+  border: 0;
+  margin: 1.1rem 0 0;
+}
+
+/* options inside a card */
+.pf2-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  margin-top: 0.6rem;
+}
+.pf2-opt-mark {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  border: 1.5px solid #cfc7b8;
+  flex: 0 0 auto;
+}
+.pf2-opt-on {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+}
+.pf2-opt-on .pf2-opt-mark {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+/* ---------- slogan band ---------- */
+.pf2-slogan {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 1.6rem 1.5rem;
+  text-align: center;
+}
+.pf2-slogan p {
+  margin: 0;
+  font-size: 1.28rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+/* ---------- three tilted cards ---------- */
+.pf2-row {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: 3.5rem 1.5rem 1rem;
+}
+.pf2-row-head {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin: 0 0 2rem;
+}
+.pf2-row-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+}
+.pf2-tilt-a { transform: rotate(-2.1deg); }
+.pf2-tilt-b { transform: rotate(0.9deg) translateY(-0.6rem); }
+.pf2-tilt-c { transform: rotate(2.3deg); }
+.pf2-row .pf2-card-title {
+  font-size: 1.02rem;
+}
+.pf2-row .pf2-card-q {
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+/* ---------- question page ---------- */
+.pf2-quiz {
+  max-width: 1060px;
+  margin-inline: auto;
+  padding: 2.5rem 1.5rem 0;
+  display: grid;
+  /* sidebar right (RTL), question centred on the page, an empty column on the
+     left keeps the card on the page centre line */
+  grid-template-columns: 15rem minmax(0, 1fr) 15rem;
+  gap: 2rem;
+  align-items: start;
+}
+.pf2-quiz > * {
+  min-width: 0;
+}
+.pf2-side-title {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+.pf2-side-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-inline-start: 1px solid var(--line);
+}
+.pf2-side-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.93rem;
+  color: var(--muted);
+  border-inline-start: 2px solid transparent;
+  margin-inline-start: -1px;
+}
+.pf2-side-item span {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 0.72rem;
+  color: #a9a294;
+  min-width: 1.1rem;
+}
+.pf2-label-short {
+  display: none;
+}
+.pf2-side-on {
+  color: var(--ink);
+  font-weight: 700;
+  border-inline-start-color: var(--ink);
+  background: #f3eee5;
+}
+
+.pf2-main {
+  grid-column: 2;
+  max-width: 34rem;
+  justify-self: center;
+  width: 100%;
+}
+.pf2-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+}
+.pf2-progress-label {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+.pf2-progress-label b {
+  color: var(--ink);
+  font-weight: 700;
+}
+.pf2-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.pf2-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #ddd5c7;
+}
+.pf2-dot-done { background: #9c9488; }
+.pf2-dot-now {
+  width: 1.4rem;
+  border-radius: 999px;
+  background: var(--ink);
+}
+
+.pf2-qcard {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 26px 50px -44px rgb(23 23 23 / 0.55);
+}
+.pf2-qsource {
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: #8a8478;
+  margin: 0.35rem 0 0;
+}
+.pf2-qtext {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.55;
+  margin: 1rem 0 0;
+}
+.pf2-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.pf2-actions .pf2-btn {
+  padding-inline: 2.2rem;
+}
+.pf2-next {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 1.6rem 0 0;
+}
+.pf2-next a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgb(31 92 74 / 0.35);
+  padding-bottom: 1px;
+}
+.pf2-hint {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 900px) {
+  .pf2-hero {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding-top: 2.5rem;
+  }
+  .pf2-h1 { font-size: 2.2rem; }
+  .pf2-h1-line2 { font-size: 1.35rem; }
+  .pf2-row-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .pf2-tilt-a, .pf2-tilt-b, .pf2-tilt-c { transform: none; }
+  .pf2-quiz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-top: 1.5rem;
+  }
+  .pf2-main {
+    grid-column: 1;
+  }
+  /* every lesson name reads in full on a phone: two clean columns of chips */
+  .pf2-side-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4rem;
+    border-inline-start: 0;
+    max-width: 100%;
+    overflow: visible;
+  }
+  .pf2-side-item {
+    border: 1px solid var(--line);
+    border-radius: 0.55rem;
+    background: var(--card);
+    padding: 0.5rem 0.7rem;
+    margin-inline-start: 0;
+    white-space: normal;
+    line-height: 1.35;
+    gap: 0.5rem;
+  }
+  .pf2-side-on {
+    border-color: var(--ink);
+    background: #f3eee5;
+    border-inline-start-color: var(--ink);
+  }
+  .pf2-label-full { display: none; }
+  .pf2-label-short { display: inline; }
+  .pf2-qcard { padding: 1.4rem; }
+  .pf2-qtext { font-size: 1.1rem; }
+  .pf2-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.15rem;
+  }
+  .pf2-nav {
+    justify-content: space-between;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+  }
+  .pf2-nav a {
+    min-height: 2.25rem;
+  }
+}
