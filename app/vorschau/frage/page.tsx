@@ -15,13 +15,14 @@ const items = teil1.flatMap((text) => text.items.map((item) => ({ ...item, textI
 const current = items[2]; // سؤال 3 من 10
 const currentText = teil1.find((text) => text.id === current.textId)!;
 
-// short is the mobile chip label: the full name does not fit a 390 phone
+// short is the mobile chip label: the module name only, so the row number is
+// shown once, by the badge, in the same Latin system as «سؤال 3 من 10».
 const LESSONS = [
-  { n: "1", label: "الاستماع — الجزء الأول", short: "استماع ١", now: true },
-  { n: "2", label: "الاستماع — الجزء الثاني", short: "استماع ٢" },
-  { n: "3", label: "الاستماع — الجزء الثالث", short: "استماع ٣" },
-  { n: "4", label: "القراءة — الجزء الأول", short: "قراءة ١" },
-  { n: "5", label: "القراءة — الجزء الثاني", short: "قراءة ٢" },
+  { n: "1", label: "الاستماع — الجزء الأول", short: "استماع", now: true },
+  { n: "2", label: "الاستماع — الجزء الثاني", short: "استماع" },
+  { n: "3", label: "الاستماع — الجزء الثالث", short: "استماع" },
+  { n: "4", label: "القراءة — الجزء الأول", short: "قراءة" },
+  { n: "5", label: "القراءة — الجزء الثاني", short: "قراءة" },
   { n: "6", label: "الكتابة — رسالة لصديق", short: "كتابة" },
   { n: "7", label: "المحادثة — تعرّف بنفسك", short: "محادثة" },
 ];
