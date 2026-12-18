@@ -1,4 +1,5 @@
 import { spreadOptions } from "./option-order";
+import { EXTRA_UEBUNGEN } from "./grammatik-extra";
 
 // The grammar map: every structure that shows up in the B1/B2 exam, grouped the
 // way a student thinks about them. Each node carries a short Arabic
@@ -505,6 +506,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
 // spread here: tapping the first option must not be a winning strategy.
 export const KNOTEN: GrammatikKnoten[] = RAW_KNOTEN.map((knoten) => ({
   ...knoten,
-  uebungen: knoten.uebungen ? spreadOptions(knoten.uebungen) : knoten.uebungen,
+  uebungen: knoten.uebungen
+    ? spreadOptions([...knoten.uebungen, ...(EXTRA_UEBUNGEN[knoten.id] ?? [])])
+    : knoten.uebungen,
 }));
 

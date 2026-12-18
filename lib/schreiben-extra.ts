@@ -2,6 +2,7 @@
 // a model answer to compare against. Nothing here repeats an existing task.
 import type { SchreibenTask } from "./schreiben-data";
 import { SCHREIBEN_TASKS } from "./schreiben-data";
+import { SCHREIBEN_EXTRA_2 } from "./schreiben-extra-2";
 
 export const SCHREIBEN_EXTRA: SchreibenTask[] = [
   {
@@ -85,5 +86,5 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
 ];
 
 export function tasksWithExtra(level: string): SchreibenTask[] {
-  return [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA].filter((task) => task.level === level);
+  return [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_EXTRA_2].filter((task) => task.level === level);
 }
