@@ -48,7 +48,7 @@ export default function EinloesenClient() {
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">فعّل اشتراكك</h1>
         <p className="mt-4 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
-        <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
+        <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-blue-600 px-4 py-2 text-white hover:bg-blue-700">
           تسجيل الدخول
         </Link>
         <TransferInstructions />
