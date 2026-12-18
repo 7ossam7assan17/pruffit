@@ -15,7 +15,7 @@
 const CX = 100;
 const CY = 100;
 const RIM = 76;
-const INK = "#1f3a5f";
+const INK = "#8a6a1f";
 
 function ring(angleDeg: number, radius = RIM) {
   const rad = ((angleDeg - 90) * Math.PI) / 180;

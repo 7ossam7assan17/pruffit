@@ -97,7 +97,7 @@ export default function ZertifikatClient() {
           <p className="text-sm text-slate-600">بنقرا نتايجك…</p>
         ) : (
           <>
-            <div className="certificate-sheet relative overflow-hidden rounded-sm border border-slate-300 bg-white px-8 py-10 print:flex print:flex-col print:border-slate-400 print:px-6 print:py-7">
+            <div className="certificate-sheet relative overflow-hidden rounded-sm border border-[#d9c690] bg-[#fffdf7] px-8 py-10 print:flex print:flex-col print:border-[#c9b273] print:px-6 print:py-7">
               {/* the faint embossed mark, kept behind the head of the sheet and clear of the tables */}
               <div
                 aria-hidden="true"
@@ -108,16 +108,16 @@ export default function ZertifikatClient() {
 
               <div className="relative print:flex-1">
                 <div className="text-center">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.42em] text-slate-500">PrüfFit</p>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.42em] text-[#8a7440]">PrüfFit</p>
                   <h1 className="mt-5 text-[27px] font-normal leading-snug tracking-tight text-slate-900">{`شهادات جاهزية امتحان جوته B1`}</h1>
-                  <div className="mx-auto mt-5 h-px w-20 bg-slate-300" />
-                  <p className="mt-6 text-xs font-normal text-slate-500">
+                  <div className="mx-auto mt-5 h-px w-20 bg-[#d9c690]" />
+                  <p className="mt-6 text-xs font-normal text-[#8a7440]">
                     الاسم: <span className="text-lg font-semibold text-slate-900">{name}</span>
                   </p>
-                  <p className="mt-2 text-xs font-normal text-slate-500">التاريخ: {today}</p>
+                  <p className="mt-2 text-xs font-normal text-[#8a7440]">التاريخ: {today}</p>
                 </div>
 
-                <p className="mt-8 border-y border-slate-200 px-1 py-4 text-xs font-normal leading-6 text-slate-600">
+                <p className="mt-8 border-y border-[#e4d5ac] px-1 py-4 text-xs font-normal leading-6 text-slate-600">
                   زي جوته بالظبط: كل موديول ناجح لوحده ليه شهادته. عدّيت <bdi dir="ltr">{open.length}</bdi> من{" "}
                   <bdi dir="ltr">4</bdi> موديولات — كل واحد فيهم شهادته تحت، ومحتاجش التلاتة التانيين.
                   {complete ? " والأربعة مع بعض = الشهادة الكاملة." : ""}
@@ -129,14 +129,14 @@ export default function ZertifikatClient() {
                     const ok = passed(value);
                     const grade = typeof value === "number" ? gradeFor(value) : null;
                     return (
-                      <div key={part.key} className={`border p-4 ${ok ? "border-slate-300" : "border-slate-200"}`}>
+                      <div key={part.key} className={`border p-4 ${ok ? "border-[#d9c690]" : "border-[#e8dcc0]"}`}>
                         <div className="flex items-center justify-between gap-2">
                           <p className="text-sm font-semibold text-slate-900">
                             <span dir="ltr">{part.de}</span> — {part.ar}
                           </p>
                           <span
                             className={`rounded-full border px-2 py-0.5 text-[11px] font-semibold ${
-                              ok ? "border-[#1f3a5f] text-[#1f3a5f]" : "border-slate-300 text-slate-500"
+                              ok ? "border-[#8a6a1f] text-[#8a6a1f]" : "border-[#d9c690] text-[#8a7440]"
                             }`}
                           >
                             {ok ? "شهادة مفتوحة" : "لسه مقفولة"}
@@ -162,7 +162,7 @@ export default function ZertifikatClient() {
                           </p>
                         )}
 
-                        <Link href={PRACTICE[part.key]} className="mt-2 inline-block text-xs font-bold text-blue-700 underline print:hidden">
+                        <Link href={PRACTICE[part.key]} className="mt-2 inline-block text-xs font-bold text-[#8a6a1f] underline print:hidden">
                           {ok ? "اتدرّب تاني" : "ابدأ تدريب الموديول ده"}
                         </Link>
                       </div>
@@ -170,19 +170,9 @@ export default function ZertifikatClient() {
                   })}
                 </div>
 
-                {open.length > 0 && (
-                  <button
-                    type="button"
-                    onClick={() => window.print()}
-                    className="mt-4 rounded-md bg-[#1f3a5f] px-6 py-2 text-sm font-bold text-white hover:bg-[#172c49] print:hidden"
-                  >
-                    نزّلها PDF
-                  </button>
-                )}
-
-                <div className="mt-10 flex flex-wrap items-end justify-between gap-8 border-t border-slate-300 pt-8 print:absolute print:inset-x-6 print:bottom-5 print:mt-0 print:pt-5">
+                <div className="mt-10 flex flex-wrap items-end justify-between gap-8 border-t border-[#d9c690] pt-8 print:absolute print:inset-x-6 print:bottom-5 print:mt-0 print:pt-5">
                   <div className="min-w-[120px]">
-                    <p className="text-[11px] font-normal text-slate-500">رقم الشهادة</p>
+                    <p className="text-[11px] font-normal text-[#8a7440]">رقم الشهادة</p>
                     <p className="mt-1 font-mono text-sm font-semibold text-slate-900" dir="ltr">{serial}</p>
                     <div className="mt-3">
                       <CertQr value={VERIFY_URL} size={72} />
@@ -190,7 +180,7 @@ export default function ZertifikatClient() {
                   </div>
 
                   <div className="order-3 w-full text-center sm:order-none sm:w-auto sm:flex-1">
-                    <svg viewBox="0 0 176 46" width="176" height="46" className="mx-auto text-slate-700" aria-hidden="true" focusable="false">
+                    <svg viewBox="0 0 176 46" width="176" height="46" className="mx-auto text-[#6b5a2a]" aria-hidden="true" focusable="false">
                       <path
                         d="M7 35c13-21 24-26 31-17 6 8-5 16-1 21 4 5 15-9 23-13 7-4 11 1 7 7-3 5 4 6 12 0 10-7 18-17 25-13 7 4 2 13-4 15 8 1 19-5 29-15"
                         fill="none"
@@ -208,9 +198,9 @@ export default function ZertifikatClient() {
                         strokeOpacity="0.35"
                       />
                     </svg>
-                    <div className="mx-auto mt-1 h-px w-48 bg-slate-400" />
+                    <div className="mx-auto mt-1 h-px w-48 bg-[#c9b273]" />
                     <p className="mt-2 text-xs font-normal text-slate-600">توقيع الطالب — {name}</p>
-                    <p className="mt-1 text-xs font-normal text-slate-500">عن منصة PrüfFit — تدريب مستقل</p>
+                    <p className="mt-1 text-xs font-normal text-[#8a7440]">عن منصة PrüfFit — تدريب مستقل</p>
                   </div>
 
                   <div className="flex justify-start">
@@ -219,6 +209,18 @@ export default function ZertifikatClient() {
                 </div>
               </div>
             </div>
+
+            {open.length > 0 && (
+              <div className="mt-4 flex justify-center print:hidden">
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="rounded-md bg-[#8a6a1f] px-6 py-2 text-sm font-bold text-white hover:bg-[#6f5416]"
+                >
+                  نزّلها PDF
+                </button>
+              </div>
+            )}
 
             <p className="mt-4 text-center text-xs text-slate-500 print:hidden">
               عايز تشوف كل محاولاتك؟ صفحة{" "}
