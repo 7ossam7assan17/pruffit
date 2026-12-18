@@ -22,7 +22,7 @@ import {
 import Mark from "@/app/components/Mark";
 import { recordWrong } from "@/lib/fehlerheft";
 import ShareResult from "./ShareResult";
-import { LEIL_DE, leilIntroAr } from "@/lib/persona";
+import { LEIL_DE } from "@/lib/persona";
 
 export interface PublicPlacementQuestion {
   id: string;
@@ -245,7 +245,6 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               <Mark className="w-10 shrink-0" />
               <div className="flex-1">
                 <h1 className="text-lg font-bold mb-2">امتحان تحديد المستوى</h1>
-                <p className="text-xs text-slate-500 mb-2">{leilIntroAr()}</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
                   خمسة عشر سؤال من A1 لـB2 في عشر دقايق، من غير تسجيل ومن غير إيميل. السؤال اللي بعده بيتحدد من
                   إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع

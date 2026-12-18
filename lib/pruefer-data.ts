@@ -70,17 +70,17 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
       },
       {
         id: "b1-teil3",
-        titleAr: "Teil 3 — أسئلة على الموضوع",
-        titleDe: "Über ein Thema sprechen",
+        titleAr: "Teil 3 — علّق على عرض الشريك واسأل سؤال",
+        titleDe: "Die Präsentation der Partnerin kommentieren und eine Frage stellen",
         minutes: 2,
         examinerRoleDe:
-          "Du bist der Prüfer beim Goethe-Zertifikat B1, Teil 3. Du stellst Rückfragen zur Präsentation des Kandidaten und hakst nach, wenn die Antwort ausweicht oder zu kurz ist. Du darfst auch eine andere Meinung vertreten und freundlich widersprechen.",
+          "Du bist der Prüfer beim Goethe-Zertifikat B1, Teil 3. Der Kandidat hat die Präsentation seiner Partnerin gehört. Du achtest darauf, dass er darauf eingeht: Was hat ihm gefallen, was würde er anders machen, und stellt er am Ende eine passende Frage zum Thema.",
         taskDe:
-          "Beantworten Sie die Rückfragen des Prüfers zu Ihrem Thema und reagieren Sie auf seine Meinung. Bleiben Sie beim Thema und begründen Sie Ihre Antworten.",
+          "Kommentieren Sie die Präsentation Ihrer Partnerin: Was hat Ihnen gefallen, und was würden Sie anders machen? Stellen Sie danach eine Frage zum Thema Ihrer Partnerin.",
         goalsDe: [
-          "Auf Rückfragen antworten und begründen",
-          "Auf eine andere Meinung reagieren",
-          "Beim Thema bleiben",
+          "Auf die Präsentation der Partnerin eingehen",
+          "Eine eigene Einschätzung geben und begründen",
+          "Eine passende Frage zum Thema stellen",
         ],
         openingDe: "Danke. Ich habe noch zwei Fragen: Wie sehen Sie das selbst — verbringen Sie zu viel Zeit am Handy?",
         tipsAr: ["برّر إجابتك بـ weil", "لو مش فاهم السؤال، اسأل: Können Sie die Frage bitte wiederholen?", "رد على رأيه قبل رأيك"],

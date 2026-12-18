@@ -4,9 +4,8 @@ import type { PaperLevel, PaperModel } from "./exam-plan";
 // every module, with the suggested working time per part where Goethe publishes
 // one. Anything we cannot fill yet is returned with a `missing` note instead of
 // being silently dropped, so the screen can say what is not there.
-import { READING_TESTS, type ReadingPart } from "./lesen-data";
-import { READING_TESTS_2 } from "./lesen-2";
-import { READING_TESTS_2_B2 } from "./lesen-2-b2";
+import type { ReadingPart } from "./lesen-data";
+import { readingPool } from "./exam-papers";
 import { textsForLevel, type HoerenText } from "./hoeren-data";
 import { HOEREN_B1_2 } from "./hoeren-2";
 import { HOEREN_B2_2 } from "./hoeren-2-b2";
@@ -59,15 +58,12 @@ export interface ListeningPartGroup {
   missing?: string;
 }
 
-function readingPool(level: PaperLevel, model: PaperModel): ReadingPart[] {
-  if (model === "1") return READING_TESTS.filter((test) => test.level === level);
-  return level === "B1" ? READING_TESTS_2 : READING_TESTS_2_B2;
-}
-
 export function readingGroups(level: PaperLevel, model: PaperModel): ReadingPartGroup[] {
   const pool = readingPool(level, model);
   return [1, 2, 3, 4, 5].map((part) => {
-    const texts = pool.filter((test) => test.part === part);
+    // One text per part: a part is one paper. A second text written for the same
+    // part belongs to the practice page, not to the 30-item exam.
+    const texts = pool.filter((test) => test.part === part).slice(0, 1);
     const itemCount = texts.reduce((sum, text) => sum + text.questions.length, 0);
     return {
       part,

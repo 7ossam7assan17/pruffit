@@ -9,7 +9,6 @@ import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { READING_TESTS } from "@/lib/lesen-data";
-import { ALL_ITEMS } from "@/lib/hoeren-data";
 
 export const metadata: Metadata = {
   title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
@@ -20,8 +19,6 @@ export const metadata: Metadata = {
 // The numbers below are the report of a real full exam taken inside the site
 // (model 1, B1): reading 9/30, listening 5/30, writing and speaking not graded.
 const SCORE = 24;
-const READING_COUNT = READING_TESTS.flatMap((test) => test.questions).length;
-const HOEREN_COUNT = ALL_ITEMS.length;
 const TARGET = 60;
 
 const PARTS = [
@@ -59,9 +56,9 @@ export default function HomePage() {
       {/* 1 — the first screen introduces the product. No score, no report,
           no dashboard: the visitor has answered nothing yet. */}
       <section className="hd-hero pb-14 sm:pb-16">
-        <SiteHeader dark />
+        <SiteHeader />
         <div className="hd-wrap pt-14 sm:pt-20">
-          <p className="hd-wordmark text-xs font-normal text-white/70">PRÜFFIT</p>
+          <p className="hd-wordmark text-xs font-normal text-[var(--muted)]">PRÜFFIT</p>
           <h1 className="hd-h1 mt-6 max-w-2xl">اتدرّب على امتحان جوته <span dir="ltr">B1</span> بنفس شكل الامتحان.</h1>
           <p className="hd-lead mt-4 max-w-xl">
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
@@ -73,17 +70,18 @@ export default function HomePage() {
       </section>
 
       {/* 1b — proof, quiet: real counts from the content, no invented logos */}
-      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-6">
+      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-8">
         <div className="hd-wrap">
           <ul className="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-normal text-[var(--muted)]">
             <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">{READING_COUNT}</span> سؤال قراءة
+              <span className="font-bold text-[var(--ink)]" dir="ltr">30</span> سؤال قراءة في الموديول
             </li>
             <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">{HOEREN_COUNT}</span> سؤال استماع
+              <span className="font-bold text-[var(--ink)]" dir="ltr">30</span> سؤال استماع
             </li>
             <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">4</span> أجزاء بنفس ترتيب جوته
+              <span className="font-bold text-[var(--ink)]" dir="ltr">65</span> دقيقة قراءة و
+              <span className="font-bold text-[var(--ink)]" dir="ltr">40</span> استماع
             </li>
             <li className="text-[var(--muted)]">منصة تدريب مستقلة، مش تابعة لمعهد جوته.</li>
           </ul>
@@ -93,9 +91,10 @@ export default function HomePage() {
       {/* 2 — what is inside: the four parts, one row */}
       <section className="bg-white py-14 sm:py-16">
         <div className="hd-wrap">
-          <h2 className="hd-h2">الامتحان أربع أجزاء، وحد نجاح واحد</h2>
-          <p className="hd-body mt-2 max-w-xl">
-            ترتيب جوته الرسمي: كل جزء لوحده من <span dir="ltr">100</span>، والنجاح <span dir="ltr">60</span> في كل جزء.
+          <h2 className="hd-h2">الامتحان أربع أجزاء، وكل جزء لوحده</h2>
+          <p className="hd-body mt-4 max-w-xl">
+            ترتيب جوته الرسمي: كل جزء بيتقيّم لوحده من <span dir="ltr">100</span>، ولازم{" "}
+            <span dir="ltr">60</span> في كل جزء. مفيش تعويض جزء بجزء، ومفيش درجة إجمالية بتنجّي حد.
           </p>
           <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {PARTS_ALL.map((part) => (
@@ -112,7 +111,7 @@ export default function HomePage() {
       </section>
 
       {/* 3 — the full exam and its report, explained rather than shown as a score */}
-      <section className="bg-[var(--surface-2)] py-14 sm:py-20">
+      <section className="bg-[var(--surface-2)] py-14 sm:py-16">
         <div className="hd-wrap grid gap-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
           <div className="hd-dial-panel p-6">
             <Gauge score={SCORE} target={TARGET} parts={PARTS} />
@@ -134,7 +133,7 @@ export default function HomePage() {
       </section>
 
       {/* 2 — the certificate */}
-      <section className="bg-[var(--surface)] py-16 sm:py-20">
+      <section className="bg-[var(--surface)] py-14 sm:py-16">
         <div className="hd-wrap grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-16">
           <div>
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--gold-ink)]">ZERTIFIKAT</p>
@@ -156,7 +155,7 @@ export default function HomePage() {
       </section>
 
       {/* 3 — practice now */}
-      <section className="bg-[var(--surface-2)] py-16 sm:py-20">
+      <section className="bg-[var(--surface-2)] py-14 sm:py-16">
         <div className="hd-wrap grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-16">
           <div>
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
@@ -182,10 +181,10 @@ export default function HomePage() {
       </section>
 
       {/* 5 — pricing: one hero card, the free one a full card beside it */}
-      <section id="pricing" className="bg-[var(--surface-2)] py-16 sm:py-20">
+      <section id="pricing" className="bg-[var(--surface-2)] py-14 sm:py-16">
         <div className="hd-wrap">
           <h2 className="hd-h2">الباقات</h2>
-          <p className="hd-body mt-2 max-w-lg">
+          <p className="hd-body mt-4 max-w-lg">
             الاشتراك بكود تفعيل: بتشتري الكود وتفعّله من صفحة «فعّل الكود». {MANUAL_PAYMENT.explanation}
           </p>
 
@@ -193,36 +192,16 @@ export default function HomePage() {
             كل الأسعار لمدة <bdi dir="ltr">3</bdi> شهور.
           </p>
 
-          <div className="mt-6 grid items-start gap-6 sm:grid-cols-[0.82fr_1.18fr]">
-            <div className="hd-card flex h-full flex-col p-6">
-              <h3 className="text-base font-bold">التدريب المجاني</h3>
-              <p className="mt-2 text-sm font-normal text-[var(--muted)]">من غير اشتراك ومن غير كارت.</p>
-              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal leading-relaxed text-[var(--muted)]">
-                <li>
-                  <bdi dir="ltr">3</bdi> تصحيحات كتابة كل يوم
-                </li>
-                <li>
-                  القاموس <bdi dir="ltr">20</bdi> بحث و<bdi dir="ltr">2</bdi> موضوع بطاقات ونصين استماع كل يوم
-                </li>
-                <li>القراءة والجرامر وبناء الجملة من غير حد</li>
-              </ul>
-              <Link
-                href="/lesen"
-                className="mt-6 block rounded-[0.625rem] border border-[var(--line)] py-4 text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
-              >
-                ابدأ مجانًا
-              </Link>
-            </div>
-
+          <div className="mt-6 grid items-start gap-6 sm:grid-cols-[1.18fr_0.82fr]">
             {[SUBSCRIPTION_PLAN].map((plan) => (
-              <div key={plan.id} className="hd-plan-strong relative p-6 text-white sm:p-8">
+              <div key={plan.id} className="hd-plan-strong relative flex h-full flex-col p-6 text-[var(--ink)] sm:p-8">
                 <span className="hd-badge">الباقة الكاملة</span>
-                <h3 className="text-base font-bold text-white">باقة PrüfFit</h3>
+                <h3 className="text-base font-bold text-[var(--ink)]">باقة PrüfFit</h3>
                 <FoundingOffer plan={plan} />
-                <ul className="mt-6 space-y-2 text-sm font-normal text-white/70">
+                <ul className="mt-6 flex-1 space-y-2 text-sm font-normal text-[var(--muted)]">
                   {SUBSCRIPTION_FEATURES.map((feature) => (
                     <li key={feature} className="flex items-start gap-2">
-                      <Icon name="check" className="mt-2 h-3.5 w-3.5 shrink-0 text-[var(--gold)]" strokeWidth={2} />
+                      <Icon name="check" className="mt-2 h-3.5 w-3.5 shrink-0 text-[var(--accent)]" strokeWidth={2} />
                       <span>
                         {feature.split(/(\(B1 و B2\))/g).map((chunk, i) =>
                           chunk === "(B1 و B2)" ? (
@@ -242,6 +221,27 @@ export default function HomePage() {
                 </Link>
               </div>
             ))}
+
+            <div className="hd-card flex h-full flex-col p-6 sm:p-8">
+              <h3 className="text-base font-bold">التدريب المجاني</h3>
+              <p className="mt-2 text-sm font-normal text-[var(--muted)]">من غير اشتراك ومن غير كارت.</p>
+              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal leading-relaxed text-[var(--muted)]">
+                <li>
+                  <bdi dir="ltr">3</bdi> تصحيحات كتابة كل يوم
+                </li>
+                <li>
+                  القاموس <bdi dir="ltr">20</bdi> بحث و<bdi dir="ltr">2</bdi> موضوع بطاقات ونصين استماع كل يوم
+                </li>
+                <li>القراءة والجرامر وبناء الجملة من غير حد</li>
+              </ul>
+              <Link
+                href="/lesen"
+                className="mt-6 flex min-h-[3.625rem] items-center justify-center rounded-[0.625rem] border border-[var(--line)] text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
+              >
+                ابدأ مجانًا
+              </Link>
+            </div>
+
           </div>
         </div>
       </section>

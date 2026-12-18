@@ -45,7 +45,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 1 — التخطيط المشترك",
       titleDe: "Teil 1 — Gemeinsam etwas planen",
       noteAr:
-        "بتخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: بتقترح، وبتاخد رأيه، وبتوصلوا لقرار مع بعض. (تقديم نفسك مش جزء رسمي في B1.)",
+        "بتخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: بتقترح، وبتاخد رأيه، وبتوصلوا لقرار مع بعض. (التقديم القصير في أول الامتحان موجود في الإجراء بس مش بيتحسب في الدرجة.)",
       examiner_de: [
         "Wir möchten für unseren Deutschkurs etwas planen. Wann und wo sollen wir uns treffen?",
         "Was sollen wir mitbringen, und wer kümmert sich um was?",
@@ -67,9 +67,10 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
     },
     {
       key: "b1-s3",
-      titleAr: "الجزء 3 — عن موضوع زميلك",
-      titleDe: "Teil 3 — Über das Thema der Partnerin sprechen",
-      noteAr: "بتتكلم عن موضوع زميلك في حوالي دقيقتين: بتقول رأيك، وبتدّي ملاحظة، وبتجاوب على أسئلته.",
+      titleAr: "الجزء 3 — علّق على عرض الشريك واسأل سؤال",
+      titleDe: "Teil 3 — Die Präsentation der Partnerin kommentieren und eine Frage stellen",
+      noteAr:
+        "بعد عرض زميلك، بتعلّق على عرضه في حوالي دقيقتين: إيه اللي عجبك فيه، وإيه اللي كنت هتعمله غير كده، وبعدها بتسأله سؤال واحد عن الموضوع.",
       examiner_de: [
         "Was hat Ihnen am Vortrag Ihrer Partnerin gefallen?",
         "Was würden Sie anders machen?",

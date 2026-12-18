@@ -8,69 +8,82 @@ export const READING_EXTRA: ReadingPart[] = [
     id: "x-b2-teil1-repair",
     level: "B2",
     part: 1,
-    title: "مقال عن ورش التصليح بدل رمي الأجهزة",
+    title:
+      "أربع أصوات: إصلاح الأجهزة بدل رميها (مطابقة)",
     instruction_ar:
-      "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
-    passage: `Reparieren statt wegwerfen: Was Repair-Cafés leisten
+      "اقرأ النصوص الأربعة (a–d) وحدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+    passage: `Vier Stimmen: Reparieren statt wegwerfen
 
-In Deutschland gibt es inzwischen mehr als tausend Repair-Cafés. Wer ein defektes Gerät hat, kommt an einem Samstag im Monat vorbei, trinkt Kaffee und setzt sich mit einem Freiwilligen an einen Tisch, bis der Toaster wieder läuft. Das Konzept stammt aus den Niederlanden und ist inzwischen in vielen Ländern verbreitet.
+a) Herr Kalb, Ehrenamtlicher im Repair-Café: Ich bin Elektriker im Ruhestand und repariere jeden zweiten Samstag im Bürgerhaus Toaster, Lampen und Kaffeemaschinen. Die Leute bringen ihre Geräte selbst mit, ich zeige ihnen, was kaputt ist. Das größte Hindernis sind die Ersatzteile: Manche Hersteller verkaufen sie nicht einzeln, und einige Geräte sind so verklebt, dass man sie kaum öffnen kann.
 
-Die Zahlen klingen beeindruckend: In einer Umfrage unter 60 Werkstätten gaben die Helfer an, etwa zwei Drittel der mitgebrachten Geräte wieder zum Laufen zu bringen. Am häufigsten kamen Kaffeemaschinen, Staubsauger und Fahrräder. Für die Besucher ist der finanzielle Vorteil allerdings nicht der einzige Grund: Viele sagen, sie wollten verstehen, wie ihr Gerät funktioniert, und sie schätzten das Gespräch mit den Helfern.
+b) Selma, Studentin: Mein Laptop war nach vier Jahren sehr langsam. Ein neues Gerät hätte 700 Euro gekostet. Im Repair-Café haben wir eine neue Festplatte eingebaut, das hat 40 Euro gekostet. Ich habe dabei gelernt, wie so ein Gerät von innen aussieht — das hätte mir keine Werkstatt gezeigt.
 
-Kritiker weisen auf zwei Grenzen hin. Erstens sind die meisten Helfer ältere Männer mit technischer Erfahrung; jüngere Freiwillige fehlen, und ohne Nachwuchs drohen viele Werkstätten zu schließen. Zweitens lassen sich moderne Geräte oft gar nicht öffnen: Akkus sind verklebt, Ersatzteile gibt es nur für autorisierte Werkstätten. Genau deshalb fordern Verbraucherschützer seit Jahren ein Recht auf Reparatur, das Hersteller verpflichtet, Ersatzteile und Anleitungen mehrere Jahre anzubieten.
+c) Nils, Elektrogeschäft: Ich repariere Waschmaschinen und Kühlschränke, aber ehrlich: Bei einem Toaster für 20 Euro kann ich keine 60 Euro Arbeitszeit berechnen. Die Kundinnen und Kunden entscheiden über den Preis, nicht über die Umwelt. Wer wirklich etwas ändern will, muss bei den Preisen anfangen.
 
-Ob das gelingt, ist offen. Sicher ist nur: Solange ein Gerät nach zwei Jahren im Müll landet, bleibt jede Reparaturwerkstatt eine kleine Insel im großen Strom der Wegwerfgesellschaft.`,
+d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Gerät, sondern die Menge: Jedes Jahr landen in Deutschland rund zwei Millionen Tonnen Elektrogeräte im Müll. Deshalb brauchen wir klare gesetzliche Regeln — ein Recht auf Reparatur, Ersatzteile für mindestens zehn Jahre. Und Reparaturwerkstätten schaffen Arbeit hier bei uns, nicht in einer Fabrik auf einem anderen Kontinent.`,
     questions: [
       {
         id: "x-b2-t1-q1",
-        text: "1. Wie viele der mitgebrachten Geräte werden laut Umfrage wieder repariert?",
-        options: ["a) etwa ein Drittel", "b) etwa zwei Drittel", "c) fast alle"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — النص بيقول إن حوالي تلتين الأجهزة بترجع تشتغل.",
+        text: "1. Diese Person repariert ehrenamtlich alte Geräte.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — السيد كالب كهربائي متقاعد بيصلح في Repair-Café كل سبت تاني.",
       },
       {
         id: "x-b2-t1-q2",
-        text: "2. Was ist für viele Besucher außer dem Geld wichtig?",
-        options: [
-          "a) das Gespräch mit den Helfern und zu verstehen, wie das Gerät funktioniert",
-          "b) ein neues Gerät zu kaufen",
-          "c) eine Garantie zu bekommen",
-        ],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بيهتموا بالفهم والكلام مع المتطوعين مش بالفلوس بس.",
+        text: "2. Diese Person hat ein Gerät reparieren lassen und dabei etwas gelernt.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — سلمى غيّرت الهارد في الورشة واتعلمت شكل الجهاز من جوه.",
       },
       {
         id: "x-b2-t1-q3",
-        text: "3. Welches Problem nennt der Text?",
-        options: [
-          "a) Es kommen zu viele Besucher.",
-          "b) Es fehlen jüngere Freiwillige.",
-          "c) Die Werkstätten sind zu teuer.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — أغلب المتطوعين كبار في السن ومفيش شباب بييجوا.",
+        text: "3. Diese Person sagt, dass Ersatzteile oft das Problem sind.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بيقول إن فيه شركات مش بتبيع قطع الغيار لوحدها، وفيه أجهزة ملزوقة مش بتتفتح.",
       },
       {
         id: "x-b2-t1-q4",
-        text: "4. Warum lassen sich manche Geräte nicht reparieren?",
-        options: [
-          "a) weil die Besitzer die Anleitung verloren haben",
-          "b) weil Akkus verklebt sind und Ersatzteile nur für autorisierte Werkstätten erhältlich sind",
-          "c) weil die Helfer keine Zeit haben",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البطاريات ملزوقة وقطع الغيار متاحة للورش المعتمدة بس.",
+        text: "4. Diese Person erklärt, warum Kundinnen und Kunden oft ein neues Gerät kaufen.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — نيلس بيقول إن سعر الإصلاح أعلى من سعر الجهاز الجديد، فالناس بتختار بالفلوس.",
       },
       {
         id: "x-b2-t1-q5",
-        text: "5. Was fordern Verbraucherschützer?",
-        options: [
-          "a) ein Recht auf Reparatur mit Ersatzteilen und Anleitungen über mehrere Jahre",
-          "b) höhere Preise für neue Geräte",
-          "c) das Ende der Repair-Cafés",
-        ],
+        text: "5. Diese Person fordert gesetzliche Regeln für Reparaturen.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — المستشارة البيئية بتطالب بحق في الإصلاح وقطع غيار ١٠ سنين.",
+      },
+      {
+        id: "x-b2-t1-q6",
+        text: "6. Diese Person sagt, dass Reparaturen Arbeitsplätze vor Ort schaffen.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — بتقول ورش الإصلاح بتعمل شغل هنا مش في مصنع في قارة تانية.",
+      },
+      {
+        id: "x-b2-t1-q7",
+        text: "7. Diese Person bietet selbst einen Reparaturservice an.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — نيلس عنده محل كهرباء وبيصلح غسالات وتلاجات.",
+      },
+      {
+        id: "x-b2-t1-q8",
+        text: "8. Diese Person freut sich, dass sie Geld gespart hat.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — سلمى دفعت 40 يورو بدل 700.",
+      },
+      {
+        id: "x-b2-t1-q9",
+        text: "9. Diese Person sagt, dass manche Geräte absichtlich schwer zu öffnen sind.",
+        options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بيطالبوا بحق الإصلاح مع قطع غيار وتعليمات لسنين.",
+        explanation_ar: "الإجابة (a) — بيقول فيه أجهزة متلزقة صعب جداً تتفتح.",
       },
     ],
   },
@@ -146,6 +159,13 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — السؤال المفتوح هو هل الغابة الجديدة هتقدر تعمل نفس الوظايف.",
       },
+      {
+        id: "x-b2-t3-q6",
+        text: "6. Welche Aufgaben des Waldes nennt der Text am Ende?",
+        options: ["a) Wasser speichern, CO2 binden und Menschen erholen lassen", "b) Holz verkaufen und Straßen bauen", "c) Tiere züchten und Getreide anbauen"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — آخر سطر في النص بيسمّي التلات مهام دي بالظبط.",
+      },
     ],
   },
   {
@@ -199,20 +219,6 @@ h) Haftung und Schäden
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — البند عن القُصّر والإشراف = Aufsicht und Minderjährige.",
       },
-      {
-        id: "x-b2-t5-q4",
-        text: "4. § 25",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
-        correctIndex: 7,
-        explanation_ar: "الإجابة (h) — البند عن المسؤولية والتعويض عن الأضرار = Haftung und Schäden.",
-      },
-      {
-        id: "x-b2-t5-q5",
-        text: "5. § 26",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
-        correctIndex: 5,
-        explanation_ar: "الإجابة (f) — البند عن الهدوء بعد الثامنة = Lärm und Rücksicht.",
-      },
     ],
   },
 
@@ -238,39 +244,42 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "1. Lina hat ihre Wohnung in Freiburg schon vor dem Umzug gefunden.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 0,
-        explanation_ar: "صح — هي دوّرت على الشقة في الصيف قبل ما تنتقل.",
+        explanation_ar: "صح — دوّرت على الشقة في الصيف، قبل ما تنتقل بأسبوع.",
       },
       {
         id: "x-b1-t1-q2",
         text: "2. Viele Vermieter wollten ihr ohne deutschen Arbeitsvertrag kein Zimmer geben.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 0,
-        explanation_ar: "صح — النص بيقول إن ده كان أصعب حاجة.",
+        explanation_ar: "صح — النص بيقول إن ده اللي خلّى البحث صعب.",
       },
       {
         id: "x-b1-t1-q3",
         text: "3. Für die Anmeldung beim Amt hat sie keinen Termin gebraucht.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "خطأ — استنت أربعتاشر يوم لميعاد التسجيل.",
+        explanation_ar: "خطأ — استنت أربعتاشر يوم لميعاد التسجيل (vierzehn Tage gewartet).",
       },
       {
         id: "x-b1-t1-q4",
-        text: "4. Was macht sie jeden Tag für ihr Deutsch?",
-        options: [
-          "a) Sie liest ein Buch.",
-          "b) Sie hört zwanzig Minuten Nachrichten.",
-          "c) Sie schreibt E-Mails an die Kollegin.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بتسمع أخبار بالألماني عشرين دقيقة كل يوم.",
+        text: "4. In ihrer Heimat erledigt man solche Termine oft am selben Tag.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — النص بيقول إن عندهم في بلدها بيخلصوا الحاجات دي في نفس اليوم.",
       },
       {
         id: "x-b1-t1-q5",
         text: "5. Ihre Mitbewohner ärgern sich über ihre Fehler.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "خطأ — بيصححوا لها بلطف (freundlich).",
+        explanation_ar: "خطأ — بيصححوا لها بلطف (korrigieren mich freundlich).",
+      },
+      {
+        id: "x-b1-t1-q6",
+        text: "6. Sie hört jeden Tag zwanzig Minuten Nachrichten auf Deutsch.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — ده اللي حطّته لنفسها كعادة يومية.",
       },
     ],
   },
@@ -324,6 +333,27 @@ Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine
         ],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — إعلان C بيتدفع فيه ٨ يورو كل ليلة في الكورس نفسه.",
+      },
+      {
+        id: "x-b1-t3-q5",
+        text: "5. Sie arbeiten bis 17 Uhr und können nur abends lernen.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — كورس C بيبدأ ٦:٣٠ بالليل، وده الوحيد اللي بعد الشغل.",
+      },
+      {
+        id: "x-b1-t3-q6",
+        text: "6. Sie möchten freitags nach der Schule mit Metall arbeiten.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — الورشة المفتوحة الجمعة من ٤ لـ٧ وفيها معدن.",
+      },
+      {
+        id: "x-b1-t3-q7",
+        text: "7. Sie haben kein Geld und suchen trotzdem etwas zum Lesen.",
+        options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — أتوبيس الكتب استعارته مجانية بأربع أسابيع.",
       },
     ],
   },
@@ -381,17 +411,6 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
         ],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — لازم يبلّغوا المكتب قبل ١ مارس.",
-      },
-      {
-        id: "x-b1-t5-q5",
-        text: "5. Muss man während der Arbeiten in der Wohnung sein?",
-        options: [
-          "a) Nein, die Handwerker kommen allein hinein.",
-          "b) Ja, nur nach Anmeldung und man muss dabei sein.",
-          "c) Nur am Wochenende.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — لازم ميعاد متفق عليه وحضور المستأجر.",
       },
     ],
   },
@@ -455,52 +474,93 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — عايز يشتري أتوبيس كهربائي صغير بين القرى والمركز.",
       },
+      {
+        id: "x-b1-t2-q5",
+        text: "5. Was hat die Stadt 2019 beschlossen?",
+        options: ["a) zwei Straßen im Zentrum für Autos zu sperren und Radwege zu bauen", "b) mehr Parkplätze im Zentrum zu bauen", "c) den Bus nur noch am Wochenende fahren zu lassen"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — القرار كان قفل شارعين في المركز للعربيات وبناء مسارات دراجات واسعة.",
+      },
+      {
+        id: "x-b1-t2-q6",
+        text: "6. Warum fahren im Winter nur wenige mit dem Rad?",
+        options: ["a) weil die Wege nicht immer geräumt werden", "b) weil die Räder im Winter verboten sind", "c) weil es keine Beleuchtung gibt"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص بيقول إن المسارات مش دايمًا بتتنضف من التلج في الشتا.",
+      },
     ],
   },
   {
     id: "x-b1-teil4-homeoffice",
     level: "B1",
     part: 4,
-    title: "آراء أربعة أشخاص عن الشغل من البيت",
+    title: "سبع آراء عن الشغل من البيت (Ja/Nein)",
     instruction_ar:
-      "اقرأ آراء الأشخاص الأربعة، ثم اقرر لكل جملة: هل يوافق عليها أحد الأشخاص (Ja) أم لا يوافق عليها أحد (Nein)؟ النص تدريب على نمط الامتحان.",
-    passage: `Vier Meinungen: Arbeiten von zu Hause
+      "اقرأ آراء الأشخاص السبعة (a–g) وبعدين جاوب على كل سؤال بـJa أو Nein: هل الكلام في السؤال مطابق لرأي الشخص؟ النص تدريب على نمط الامتحان.",
+    passage: `Sieben Meinungen: Arbeiten von zu Hause
 
-Anna (28, Grafikerin): Ich arbeite seit zwei Jahren von zu Hause und möchte es nicht mehr anders. Ich spare jeden Tag eine Stunde Fahrt und kann mittags mit meinem Sohn essen. Das Problem ist nur: Ich arbeite oft bis acht Uhr abends, weil ich kein klares Ende habe.
+a) Anna (28, Grafikerin): Ich arbeite seit zwei Jahren von zu Hause und möchte es nicht mehr anders. Ich spare jeden Tag eine Stunde Fahrt und kann mittags mit meinem Sohn essen. Das Problem ist nur: Ich arbeite oft bis acht Uhr abends, weil ich kein klares Ende habe.
 
-Karim (35, Vertrieb): Bei mir funktioniert Homeoffice nicht. Ich brauche die Gespräche im Büro, sonst verliere ich Ideen. Außerdem habe ich zu Hause keinen ruhigen Platz — meine Wohnung ist klein und laut.
+b) Karim (35, Vertrieb): Bei mir funktioniert Homeoffice nicht. Ich brauche die Gespräche im Büro, sonst verliere ich Ideen. Außerdem habe ich zu Hause keinen ruhigen Platz — meine Wohnung ist klein und laut.
 
-Sofia (41, Buchhalterin): Ich mag den Wechsel. Drei Tage im Büro, zwei zu Hause. Zwei Tage allein sind perfekt für die Zahlen, und an den anderen Tagen klären wir alles im Team. Wichtig ist, dass der Chef klare Regeln macht.
+c) Sofia (41, Buchhalterin): Ich mag den Wechsel. Drei Tage im Büro, zwei zu Hause. Wichtig ist, dass der Chef klare Regeln macht.
 
-Jonas (24, Student und Werkstudent): Ich arbeite lieber im Büro, weil ich dort Leute kennenlerne. Zu Hause bin ich zu oft abgelenkt — der Kühlschrank, das Handy, das Sofa.`,
+d) Jonas (24, Werkstudent): Ich arbeite lieber im Büro, weil ich dort Leute kennenlerne. Zu Hause bin ich zu oft abgelenkt — der Kühlschrank, das Handy, das Sofa.
+
+e) Mehmet (38, Logistiker): Ich fahre täglich fünfzig Minuten zur Arbeit. Zwei Tage Homeoffice würden mir reichen. Die ganze Woche allein zu Hause wäre nichts für mich — ich würde mich einsam fühlen.
+
+f) Lena (33, Projektmanagerin): Seit ich zwei Tage zu Hause arbeite, habe ich mehr Zeit für meine Kinder. Nur die Kolleginnen und Kollegen fehlen mir manchmal.
+
+g) Tom (29, Lehrer): Homeoffice ist nichts für mich. Ich brauche den Weg zur Arbeit, um nachmittags wirklich abschalten zu können.`,
     questions: [
       {
         id: "x-b1-t4-q1",
-        text: "1. Eine Person sagt, dass sie zu Hause zu wenig Platz zum Arbeiten hat.",
+        text: "1. Anna arbeitet zu Hause länger als geplant.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — Karim بيقول إن شقته صغيرة وصاخبة ومفيهاش مكان هادي.",
+        explanation_ar: "Ja — بتشتغل لحد تمانية بالليل لأن مفيش حد لنهاية اليوم.",
       },
       {
         id: "x-b1-t4-q2",
-        text: "2. Eine Person arbeitet zu Hause länger als geplant.",
+        text: "2. Karim findet, dass er zu Hause besser arbeiten kann.",
         options: ["Ja", "Nein"],
-        correctIndex: 0,
-        explanation_ar: "Ja — Anna بتشتغل لحد تمانية بالليل لأن مفيش حدد لنهاية اليوم.",
+        correctIndex: 1,
+        explanation_ar: "Nein — بيقول الشغل من البيت مش نافع معاه، محتاج الكلام في المكتب.",
       },
       {
         id: "x-b1-t4-q3",
-        text: "3. Alle vier Personen möchten nur noch zu Hause arbeiten.",
+        text: "3. Sofia möchte klare Regeln vom Chef.",
         options: ["Ja", "Nein"],
-        correctIndex: 1,
-        explanation_ar: "Nein — تلاتة منهم بس بيحبوا الشغل من البيت أو جزء منه؛ Karim وJonas بيفضلوا المكتب.",
+        correctIndex: 0,
+        explanation_ar: "Ja — بتقول المهم إن المدير يحط قواعد واضحة للشغل من البيت.",
       },
       {
         id: "x-b1-t4-q4",
-        text: "4. Eine Person findet klare Regeln vom Chef wichtig.",
+        text: "4. Jonas arbeitet lieber im Büro.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — Sofia بتقول إن المهم إن المدير يحط قواعد واضحة.",
+        explanation_ar: "Ja — بيفضل المكتب عشان يتعرف على ناس، وفي البيت بيتشتت.",
+      },
+      {
+        id: "x-b1-t4-q5",
+        text: "5. Mehmet möchte die ganze Woche zu Hause arbeiten.",
+        options: ["Ja", "Nein"],
+        correctIndex: 1,
+        explanation_ar: "Nein — عايز يومين بس من البيت، وبيقوله إنه لو قعد طول الأسبوع هيحس بالوحدة.",
+      },
+      {
+        id: "x-b1-t4-q6",
+        text: "6. Lena vermisst den Kontakt zu den Kollegen.",
+        options: ["Ja", "Nein"],
+        correctIndex: 0,
+        explanation_ar: "Ja — بتقول عندها وقت أكتر لولادها، بس وحشها الزملاء.",
+      },
+      {
+        id: "x-b1-t4-q7",
+        text: "7. Tom kann zu Hause gut abschalten.",
+        options: ["Ja", "Nein"],
+        correctIndex: 1,
+        explanation_ar: "Nein — بيقول محتاج طريق الشغل عشان يقدر يفصل بعد يوم العمل.",
       },
     ],
   },
@@ -508,69 +568,65 @@ Jonas (24, Student und Werkstudent): Ich arbeite lieber im Büro, weil ich dort 
     id: "x-b2-teil2-ehrenamt",
     level: "B2",
     part: 2,
-    title: "مقال عن الشركات اللي بتدّي موظفيها وقت للتطوع",
+    title:
+      "ستة أصوات: التطوع والشغل (مطابقة)",
     instruction_ar:
-      "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
-    passage: `Wenn Firmen ihre Mitarbeiter freistellen
+      "اقرأ النصوص الستة (a–f) وحدد لكل جملة (10–15) النص اللي يناسبها. كل نص بيتختار مرة واحدة.",
+    passage: `Sechs Stimmen: Ehrenamt und Arbeitgeber
 
-Immer mehr Unternehmen erlauben ihren Angestellten, einige Stunden pro Monat für ein Ehrenamt zu nutzen — bezahlt. Die Idee klingt gut, doch die Praxis ist komplizierter, als sie aussieht.
+a) Frau Seidel, Personalleiterin: Wir geben jedem Mitarbeiter zwei bezahlte Tage im Jahr für ein soziales Projekt. Das hilft dem Image, keine Frage. Aber es darf nicht zum Urlaub werden: Wer teilnimmt, entscheidet selbst, und die zwei Tage kommen zusätzlich — sie werden nicht vom Erholungsurlaub abgezogen.
 
-Bei der Softwarefirma Neuhaus in Leipzig dürfen die Beschäftigten zwei Arbeitstage im Jahr in einem Verein arbeiten. Die Personalchefin sagt, das Programm koste das Unternehmen kaum etwas, weil die Mitarbeiter danach motivierter zurückkämen. Eine Umfrage unter den 300 Beschäftigten zeigt allerdings ein anderes Bild: Nur ein Viertel hat das Angebot überhaupt genutzt. Die häufigsten Gründe waren Zeitdruck und die Sorge, dass die eigene Arbeit liegen bleibt.
+b) Jonas, Mitarbeiter: Ich habe meine zwei Tage in einem Sportverein verbracht und mit Kindern Fußball trainiert. Es hat Spaß gemacht, und ich würde es wieder machen. Ehrlich gesagt musste ich die Arbeit danach an zwei Abenden nachholen — niemand hat meine Aufgaben übernommen.
 
-Genau hier liegt das Problem. Wer freigestellt wird, dessen Aufgaben muss jemand anders übernehmen. In Teams mit knappen Fristen entsteht dadurch leicht Konkurrenz: Die Kollegen, die bleiben, tragen die zusätzliche Last. Einige Firmen lösen das, indem sie für die Zeit eine Vertretung bezahlen oder das Engagement in die Arbeitszeit einrechnen und Projekte entsprechend später ansetzen.
+c) Ayla, Betriebsrätin: Ich bin skeptisch. Wenn der Chef fragt, ob man mitmacht, ist das kein freiwilliges Engagement mehr. In einem Team haben alle mitgemacht, weil sie Angst hatten, sonst schlechter bewertet zu werden. Freiwillig heißt freiwillig.
 
-Fachleute warnen zudem davor, soziales Engagement als Werbemaßnahme zu planen. Wer nur Fotos für die Website wolle, erreiche das Gegenteil: Die Belegschaft merke sehr schnell, ob es ernst gemeint ist.`,
+d) Herr Peters, kleine Firma: Wir sind zwölf Leute. Wenn zwei fehlen, steht die Werkstatt. Ich würde das gern unterstützen, aber ich kann niemanden bezahlt freistellen — jede Stunde fehlt am Ende beim Kunden.
+
+e) Mira, Auszubildende: Ich habe bei einem Projekt mitgeholfen, das Ferienprogramm für Grundschulkinder organisiert. Dabei habe ich gelernt, Gruppen anzuleiten und vor Leuten zu sprechen — das brauche ich jetzt in jeder Präsentation.
+
+f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem reden die Kolleginnen und Kollegen anders miteinander; zwei, die vorher nie miteinander zu tun hatten, arbeiten jetzt zusammen. Für mich war das der eigentliche Gewinn.`,
     questions: [
       {
         id: "x-b2-t2-q1",
-        text: "1. Wie viele Beschäftigte bei Neuhaus haben das Angebot genutzt?",
-        options: ["a) fast alle", "b) etwa die Hälfte", "c) ungefähr ein Viertel"],
-        correctIndex: 2,
-        explanation_ar: "الإجابة (c) — الاستطلاع بيقول إن ربع الموظفين بس اللي استخدموا العرض.",
+        text: "10. Diese Person sagt, dass das Engagement dem Team geholfen hat.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
+        correctIndex: 5,
+        explanation_ar: "الإجابة (f) — طارق بيقول الفريق بقى يتكلم مع بعضه بشكل مختلف بعد اليوم في بنك الطعام.",
       },
       {
         id: "x-b2-t2-q2",
-        text: "2. Was ist laut Text das zentrale Problem bezahlter Freistellung?",
-        options: [
-          "a) Die Arbeit der Freigestellten muss von anderen übernommen werden.",
-          "b) Die Vereine sind schlecht organisiert.",
-          "c) Die Firmen zahlen zu wenig Steuern.",
-        ],
+        text: "11. Diese Person findet, dass die Freistellung nicht auf Kosten des Urlaubs gehen darf.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — المشكلة إن شغل اللي بياخد إجازة تطوعية بيتحمّله زمايله.",
+        explanation_ar: "الإجابة (a) — مديرة الموارد البشرية بتقول اليومين إضافيين ومش بيتخصموا من الإجازة.",
       },
       {
         id: "x-b2-t2-q3",
-        text: "3. Welche Lösung nennt der Text?",
-        options: [
-          "a) längere Arbeitszeiten für alle",
-          "b) eine bezahlte Vertretung oder spätere Projekttermine",
-          "c) weniger Urlaubstage",
-        ],
+        text: "12. Diese Person sagt, dass die eigene Arbeit danach liegen bleibt.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بعض الشركات بتدفع لبديل أو بتأجّل مواعيد المشاريع.",
+        explanation_ar: "الإجابة (b) — يوناس اتأخر شغل يومين بالليل لأن محدش خد مهامه.",
       },
       {
         id: "x-b2-t2-q4",
-        text: "4. Wovor warnen Fachleute?",
-        options: [
-          "a) vor zu viel Freizeit",
-          "b) davor, Engagement nur als Werbung zu planen",
-          "c) vor Vereinen ohne Versicherung",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بيحذروا من إن الشركة تستخدم التطوع دعاية بس، لأن الموظفين بيلاحظوا.",
+        text: "13. Diese Person hält Engagement unter Druck für problematisch.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — عايدة بتقول لو المدير سأل يبقى مش تطوع، وناس شاركت خوفاً من التقييم.",
       },
       {
         id: "x-b2-t2-q5",
-        text: "5. Die Personalchefin von Neuhaus …",
-        options: [
-          "a) hält das Programm für teuer.",
-          "b) glaubt, dass es die Firma kaum etwas kostet.",
-          "c) will das Programm beenden.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — مديرة الموارد البشرية شايفة إن التكلفة قليلة جدًا.",
+        text: "14. Diese Person sagt, dass ihr Betrieb sich das nicht leisten kann.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — السيد بيترز عنده 12 واحد، ومش قادر يسيب حد بمرتب.",
+      },
+      {
+        id: "x-b2-t2-q6",
+        text: "15. Diese Person hat dabei Fähigkeiten gelernt, die auch im Beruf helfen.",
+        options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — ميرا اتعلمت تقود مجموعات وتتكلم قدام ناس، وده محتاجاه في العروض.",
       },
     ],
   },
@@ -578,53 +634,69 @@ Fachleute warnen zudem davor, soziales Engagement als Werbemaßnahme zu planen. 
     id: "x-b2-teil4-vier-tage",
     level: "B2",
     part: 4,
-    title: "آراء عن أسبوع العمل أربعة أيام",
+    title:
+      "ثمانية آراء عن أسبوع العمل أربعة أيام (مطابقة)",
     instruction_ar:
-      "اقرأ الآراء ثم اقرر لكل جملة: هل يوافق عليها أحد الأشخاص (Ja) أم لا يوافق عليها أحد (Nein)؟ النص تدريب على نمط الامتحان.",
-    passage: `Vier Meinungen: Die Vier-Tage-Woche
+      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي اللي يناسبها. رأيين مش هتستخدموهم.",
+    passage: `Acht Meinungen: Die Vier-Tage-Woche
 
-Miriam (Projektleiterin, 38): Wir haben die Vier-Tage-Woche vor einem Jahr getestet. Die Produktivität ist gleich geblieben, weil wir weniger und kürzere Besprechungen machen. Zwei Kollegen sind allerdings ausgestiegen, weil sie an ihrem freien Tag ständig erreichbar sein mussten.
+a) Miriam, Projektleiterin: Wir haben die Vier-Tage-Woche vor einem Jahr getestet. Die Produktivität ist gleich geblieben, weil wir weniger und kürzere Besprechungen machen. Zwei Kollegen sind allerdings ausgestiegen, weil sie an ihrem freien Tag ständig erreichbar sein mussten.
 
-Tarek (Logistiker, 45): In meinem Bereich ist das nicht machbar. Unsere Kunden brauchen Lieferungen an fünf Tagen. Wer vier Tage arbeitet, muss die Stunden auf die übrigen Tage verteilen — und dann sind die Schichten so lang, dass die Fehler zunehmen.
+b) Tarek, Logistiker: In meinem Bereich ist das nicht machbar. Unsere Kunden brauchen Lieferungen an fünf Tagen. Wer vier Tage arbeitet, muss die Stunden auf die übrigen Tage verteilen — und dann sind die Schichten so lang, dass die Fehler zunehmen.
 
-Lea (Softwareentwicklerin, 29): Ich arbeite seit zwei Jahren vier Tage und möchte nicht zurück. Der freie Tag ist kein zusätzlicher Urlaub: Ich nutze ihn für Arzttermine und Behördengänge, die sonst Arbeitszeit kosten. Entscheidend ist, dass das Team die Erreichbarkeit klar regelt.
+c) Lea, Softwareentwicklerin: Ich arbeite seit zwei Jahren vier Tage und möchte nicht zurück. Der freie Tag ist kein zusätzlicher Urlaub: Ich nutze ihn für Arzttermine und Behördengänge, die sonst Arbeitszeit kosten.
 
-Bernd (Inhaber eines Cafés, 52): Bei uns geht es nicht um Produktivität, sondern um Öffnungszeiten. Ein Café muss samstags offen sein. Wir haben es mit mehr Personal versucht, aber gute Leute zu finden ist schwer. Für uns bleibt die Fünf-Tage-Woche realistisch.`,
+d) Bernd, Inhaber eines Cafés: Bei uns geht es nicht um Produktivität, sondern um Öffnungszeiten. Ein Café muss samstags offen sein. Wir haben es mit mehr Personal versucht, aber gute Leute zu finden ist schwer.
+
+e) Erika, Krankenschwester: Im Schichtdienst heißt ein freier Tag automatisch längere Schichten. Zehn Stunden am Bett eines Patienten sind nicht dasselbe wie acht; nach der zwölften Stunde macht man Fehler, die man nicht machen darf.
+
+f) Sam, Grafikdesigner: Ich arbeite vier Tage angestellt und nehme am freien Tag kleine Aufträge an. Ohne dieses Geld könnte ich die Miete in dieser Stadt nicht zahlen. Von Erholung ist bei mir also nicht die Rede.
+
+g) Ivana, Bürokauffrau: Bei uns wurde es ein Jahr lang getestet, dann wieder abgeschafft. Die Kunden haben sich beschwert, weil freitags niemand erreichbar war. Die Idee ist gut, aber sie passt nicht zu jedem Betrieb.
+
+h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tage abgedeckt sein. Die Überstunden sind jetzt schon hoch; mit vier Tagen pro Person würde es nur mehr Springer geben, die niemand bezahlen will.`,
     questions: [
       {
         id: "x-b2-t4-q1",
-        text: "1. Eine Person sagt, dass die Leistung trotz eines kürzeren Arbeitstages gleich blieb.",
-        options: ["Ja", "Nein"],
+        text: "22. Diese Person sagt, dass die Leistung trotz kürzerer Arbeitszeit gleich blieb.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 0,
-        explanation_ar: "Ja — Miriam بتقول إن الإنتاجية فضلت زي ما هي لأن الاجتماعات قلت.",
+        explanation_ar: "الإجابة (a) — ميريام: الإنتاجية فضلت زي ما هي لأن الاجتماعات قلت.",
       },
       {
         id: "x-b2-t4-q2",
-        text: "2. Eine Person berichtet, dass längere Schichten zu mehr Fehlern führen.",
-        options: ["Ja", "Nein"],
-        correctIndex: 0,
-        explanation_ar: "Ja — Tarek بيقول إن الشيفتات الطويلة بتزوّد الأخطاء.",
+        text: "23. Diese Person berichtet, dass längere Schichten zu mehr Fehlern führen.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — طارق: الشيفتات الطويلة بتزوّد الأخطاء (إيريكا بتقول نفس المعنى كمان في الشيفت، بس الأنسب هنا شغل اللوجستيك).",
       },
       {
         id: "x-b2-t4-q3",
-        text: "3. Alle Befragten finden die Vier-Tage-Woche gut.",
-        options: ["Ja", "Nein"],
-        correctIndex: 1,
-        explanation_ar: "Nein — Tarek وBernd شايفين إنها مش مناسبة لشغلهم.",
+        text: "24. Diese Person nutzt den freien Tag für private Termine.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — ليا بتستخدم اليوم الفاضي في مواعيد الدكتور والمصالح.",
       },
       {
         id: "x-b2-t4-q4",
-        text: "4. Eine Person nutzt den freien Tag für private Termine.",
-        options: ["Ja", "Nein"],
-        correctIndex: 0,
-        explanation_ar: "Ja — Lea بتستخدم اليوم الفاضي في مواعيد الدكتور والمصالح.",
+        text: "25. Diese Person nennt Personalprobleme als Grund gegen das Modell.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — بيرند: صعب يلاقي ناس شغالة كويسة.",
       },
       {
         id: "x-b2-t4-q5",
-        text: "5. Eine Person nennt Personalprobleme als Grund gegen das Modell.",
-        options: ["Ja", "Nein"],
+        text: "26. Diese Person sagt, dass die Erreichbarkeit am freien Tag ein Problem war.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 0,
-        explanation_ar: "Ja — Bernd بيقول إنه صعب يلاقي ناس شغالة كويسة.",
+        explanation_ar: "الإجابة (a) — ميريام: زميلين مشيوا لأنهم كانوا لازم يبقوا متاحين في يوم الراحة.",
+      },
+      {
+        id: "x-b2-t4-q6",
+        text: "27. Diese Person arbeitet im Schichtdienst und hält das Modell dort für gefährlich.",
+        options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — إيريكا ممرضة في الشيفتات وبتقول الشيفت الطويل بيزوّد الأخطاء.",
       },
     ],
   },

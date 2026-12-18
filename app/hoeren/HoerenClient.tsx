@@ -3,6 +3,7 @@
 import MobileMenu from "@/app/components/MobileMenu";
 import LimitNote from "@/app/components/LimitNote";
 import { consumeLimit } from "@/lib/limits";
+import { gradeFor, pointsFromItems } from "@/lib/goethe";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -291,6 +292,14 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                 {correctCount} / {total}
                 {total >= 5 ? ` (${scorePct}%)` : ""}
               </span>
+                <span className="mt-1 block text-xs text-slate-500">
+                  بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, total)}</bdi> من{" "}
+                  <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
+                </span>
+                <span className="mt-1 block text-xs text-slate-500">
+                  بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, total)}</bdi> من{" "}
+                  <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
+                </span>
             </div>
             <button
               type="button"

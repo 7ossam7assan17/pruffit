@@ -7,6 +7,7 @@ import type { ReadingPart } from "@/lib/lesen-data";
 import type { HoerenText } from "@/lib/hoeren-data";
 import type { SchreibenTask } from "@/lib/schreiben-data";
 import type { ModelId } from "@/lib/exam-papers";
+import { EXIT_LIMIT, enterFullscreen, summarise, useProctor } from "@/app/components/ExamGuard";
 import {
   MODEL_LABEL_AR,
   MODULE_MINUTES,
@@ -132,6 +133,33 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
   const [lesenAnswers, setLesenAnswers] = useState<Record<string, number>>({});
   const [hoerenAnswers, setHoerenAnswers] = useState<Record<string, number>>({});
+
+  // Proctoring: active while a paper is open, quiet on the intro and the report.
+  const proctorActive = stage !== "intro" && stage !== "report";
+  const [closedByProctor, setClosedByProctor] = useState(false);
+  const proctor = useProctor(proctorActive, {
+    onExitLimit: (exits) => {
+      // The fourth exit closes the exam on the spot: stop the clock, hand in what
+      // is there, and say why on the report.
+      setRunning(false);
+      setClosedByProctor(true);
+      setStage("report");
+      if (typeof document !== "undefined" && document.fullscreenElement) void document.exitFullscreen();
+      console.warn("proctor: exam closed after", exits, "fullscreen exits");
+    },
+  });
+  const answerTimes = useRef<number[]>([]);
+  const answerCountRef = useRef(0);
+
+  // Every answer is stamped, so the report can say how fast the paper was done.
+  useEffect(() => {
+    const count = Object.keys(lesenAnswers).length + Object.keys(hoerenAnswers).length;
+    if (count > answerCountRef.current) {
+      const added = count - answerCountRef.current;
+      for (let i = 0; i < added; i += 1) answerTimes.current.push(Date.now());
+    }
+    answerCountRef.current = count;
+  }, [lesenAnswers, hoerenAnswers]);
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [audioMissing, setAudioMissing] = useState<Record<string, boolean>>({});
   const [essays, setEssays] = useState<Record<string, string>>({});
@@ -299,6 +327,11 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       // ignore
     }
     setResumed(false);
+    setClosedByProctor(false);
+    answerTimes.current = [];
+    answerCountRef.current = 0;
+    proctor.reset();
+    void enterFullscreen();
     setStage("lesen");
   }
 
@@ -703,7 +736,16 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         level,
         score: item.points,
         maxScore: 100,
-        detail: { model, module: item.key, detail: item.detail },
+        detail: {
+          model,
+          module: item.key,
+          detail: item.detail,
+          proctor: {
+            exits: proctor.exits,
+            blocked: proctor.blocked,
+            needsReview: proctor.exits > 0 || proctor.blocked > 0,
+          },
+        },
       });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -714,8 +756,10 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
     ? Math.round(attempted.reduce((sum, result) => sum + (result.points ?? 0), 0) / attempted.length)
     : null;
 
+  const proctorSummary = summarise(proctor.events, answerTimes.current);
+
   return (
-    <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8">
+    <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8" {...(proctorActive ? { "data-exam-paper": "" } : {})}>
       <div className="mb-4 flex items-center justify-between gap-4">
         <Link href="/" className="inline-flex min-h-11 items-center font-bold text-blue-600 text-lg">
           PrüfFit
@@ -728,6 +772,37 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           </Link>
         )}
       </div>
+      {proctorActive && proctor.fullscreenLost && (
+        <div className="mb-4 rounded-2xl border-2 border-rose-300 bg-rose-50 p-4" role="alert">
+          <p className="text-sm font-bold text-rose-900">خرجت من وضع الشاشة الكاملة</p>
+          <p className="mt-1 text-xs leading-6 text-rose-800">
+            الامتحان في جوته بيتعمل في قاعة واحدة قدام مراقب. الخروج من الشاشة الكاملة بيتسجل في تقرير
+            المحاولة دي.
+            {EXIT_LIMIT > 0 && (
+              <>
+                {" "}ده الخروج رقم <bdi dir="ltr">{proctor.exits}</bdi> من <bdi dir="ltr">{EXIT_LIMIT}</bdi> —
+                الخروج اللي بعده المحاولة بتتقفل وبتتسلّم تلقائي.
+              </>
+            )}{" "}
+            ارجع للشاشة الكاملة وكمّل.
+          </p>
+          <button
+            type="button"
+            onClick={proctor.enter}
+            className="mt-3 min-h-11 rounded-xl bg-rose-700 px-4 py-2 text-sm font-bold text-white"
+          >
+            رجّعني للشاشة الكاملة
+          </button>
+        </div>
+      )}
+
+      {proctorActive && !proctor.fullscreenLost && (
+        <p className="mb-4 rounded-xl bg-slate-50 px-4 py-2 text-xs text-slate-600">
+          وضع الامتحان شغال: الشاشة الكاملة إجبارية، والنسخ واللصق والكليك اليمين مقفولين جوه الورقة.
+          {EXIT_LIMIT > 0 ? ` بعد ${EXIT_LIMIT} خروجات المحاولة بتتقفل.` : ""}
+        </p>
+      )}
+
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="text-2xl font-bold text-slate-900">امتحان كامل بالوقت</h1>
         {stage !== "intro" && stage !== "report" && (
@@ -1336,6 +1411,68 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               </button>
             )}
             <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
+          </div>
+
+          {closedByProctor && (
+            <div className="rounded-2xl border-2 border-rose-300 bg-rose-50 p-4">
+              <p className="text-sm font-bold text-rose-900">
+                المحاولة اتقفلت بسبب الخروج من الشاشة الكاملة
+              </p>
+              <p className="mt-1 text-xs leading-6 text-rose-800">
+                خرجت <bdi dir="ltr">{proctorSummary.exits}</bdi> مرة، والحد المسموح{" "}
+                <bdi dir="ltr">{EXIT_LIMIT}</bdi>. المحاولة اتسلّمت تلقائي بالأجزاء اللي خلصتها، ومحتاجة
+                مراجعة بشرية قبل ما تتحسب.
+              </p>
+            </div>
+          )}
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-sm font-bold text-slate-900">المراقبة في المحاولة دي</h3>
+              <span
+                className={`rounded-full px-3 py-1 text-xs font-bold ${
+                  proctorSummary.needsReview ? "bg-amber-100 text-amber-800" : "bg-emerald-100 text-emerald-800"
+                }`}
+              >
+                {proctorSummary.needsReview ? "محتاجة مراجعة بشرية" : "مفيش حاجة مسجلة"}
+              </span>
+            </div>
+
+            <ul className="mt-3 space-y-1 text-sm text-slate-700">
+              <li>
+                خرج من الشاشة الكاملة: <bdi dir="ltr">{proctorSummary.exits}</bdi> مرة
+                {proctorSummary.exitTimes.length > 0 && (
+                  <>
+                    {" "}— في{" "}
+                    <bdi dir="ltr">{proctorSummary.exitTimes.join(" · ")}</bdi>
+                  </>
+                )}
+              </li>
+              <li>تبديل تاب أو نافذة: <bdi dir="ltr">{proctorSummary.tabSwitches}</bdi> مرة</li>
+              <li>محاولات نسخ أو لصق أو كليك يمين: <bdi dir="ltr">{proctorSummary.blocked}</bdi></li>
+              <li>
+                إجابات متسجلة: <bdi dir="ltr">{proctorSummary.answered}</bdi>
+                {proctorSummary.averageSeconds !== null && (
+                  <>
+                    {" "}— متوسط الزمن للسؤال{" "}
+                    <bdi dir="ltr">{proctorSummary.averageSeconds}</bdi> ثانية، وأسرع سؤال{" "}
+                    <bdi dir="ltr">{proctorSummary.fastestSeconds}</bdi> ثانية
+                  </>
+                )}
+              </li>
+            </ul>
+
+            {proctorSummary.tooFast && (
+              <p className="mt-2 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">
+                فيه عدد كبير من الإجابات في أقل من ثانيتين ونص للسؤال. ده مش مستحيل لو الطالب خمّن، بس
+                الشكل ده بيتعلّم للمراجعة.
+              </p>
+            )}
+
+            <p className="mt-3 border-t border-slate-200 pt-2 text-xs leading-6 text-slate-500">
+              ده بيسجل اللي بيحصل على الجهاز ده: الخروج من الشاشة، تبديل التابات، ومحاولات النسخ. مش بيمنع
+              موبايل جنب اللاب أو جهاز تاني أو حد قاعد جنبه — الحاجات دي محتاجة مراقب بشري.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-2">

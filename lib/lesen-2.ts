@@ -38,17 +38,17 @@ Am Wochenende fahre ich meistens mit dem Rad an die Elbe. Hamburg ist teuer, abe
       },
       {
         id: "m2-b1t1-q3",
-        text: "3. Wie viel kostet der Deutschkurs pro Monat?",
-        options: ["a) 100 Euro", "b) 120 Euro", "c) 200 Euro"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — النص بيقول 120 يورو في الشهر.",
+        text: "3. Der Deutschkurs kostet Omar 120 Euro pro Monat.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — النص بيقول: Das kostet mich 120 Euro im Monat.",
       },
       {
         id: "m2-b1t1-q4",
-        text: "4. Was hilft Omar am meisten?",
-        options: ["a) die Mittagspause mit dem Team", "b) der Deutschkurs", "c) die Berichte"],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — قال إن أكتر حاجة ساعدته هي وقت الغدا مع الفريق.",
+        text: "4. Omar geht jeden Tag nach der Arbeit in den Deutschkurs.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — بيروح مرتين في الأسبوع بس (zweimal pro Woche).",
       },
       {
         id: "m2-b1t1-q5",
@@ -83,28 +83,28 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
     questions: [
       {
         id: "m2-b1t2-q1",
-        text: "1. Bei der Sprachschule können die Lernenden selbst entscheiden, wann sie kommen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        text: "7. Was können die Lernenden bei der Sprachschule selbst entscheiden?",
+        options: ["a) wann sie zum Unterricht kommen", "b) wie viel sie pro Stunde zahlen", "c) welche Lehrkraft sie bekommen"],
         correctIndex: 0,
-        explanation_ar: "صح — الإعلان بيقول انت اللي بتحدد الميعاد بعد ما تحجز ١٠ ساعات.",
+        explanation_ar: "الإجابة (a) — الإعلان بيقول انت اللي بتحدد الميعاد بعد ما تحجز عشر ساعات.",
       },
       {
         id: "m2-b1t2-q2",
-        text: "2. Wie lange dauert eine Stunde bei Nordwind?",
+        text: "8. Wie lange dauert eine Stunde bei Nordwind?",
         options: ["a) 30 Minuten", "b) 45 Minuten", "c) 60 Minuten"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — مكتوب إن كل حصة ٤٥ دقيقة.",
       },
       {
         id: "m2-b1t2-q3",
-        text: "3. Was kostet der Prüfungsvorbereitungskurs?",
+        text: "9. Was kostet der Prüfungsvorbereitungskurs?",
         options: ["a) 290 Euro", "b) 390 Euro", "c) 450 Euro"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — البلوك كورس ٤ أسابيع بـ٣٩٠ يورو.",
       },
       {
         id: "m2-b1t2-q4",
-        text: "4. Was ist im Kurzmitglied enthalten?",
+        text: "10. Was ist im Kurzmitglied enthalten?",
         options: [
           "a) das Fitnessstudio am Dienstag und Donnerstag",
           "b) alle Kurse und die Sauna",
@@ -115,14 +115,14 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
       },
       {
         id: "m2-b1t2-q5",
-        text: "5. Zum Probetraining muss man Hallenschuhe mitbringen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        text: "11. Was muss man zum Probetraining mitbringen?",
+        options: ["a) Hallenschuhe", "b) ein eigenes Handtuch", "c) einen Mitgliedsausweis"],
         correctIndex: 0,
-        explanation_ar: "صح — الإعلان طالب صريح بإحضار حذاء داخلي للتمرين التجريبي.",
+        explanation_ar: "الإجابة (a) — الإعلان طالب صريح بإحضار حذاء داخلي للتمرين التجريبي.",
       },
       {
         id: "m2-b1t2-q6",
-        text: "6. Wie viel Rabatt bekommen Schüler und Studenten beim Sportverein?",
+        text: "12. Wie viel Rabatt bekommen Schüler und Studenten beim Sportverein?",
         options: ["a) 10 Prozent", "b) 20 Prozent", "c) 30 Prozent"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — ٢٠٪ خصم على الاشتراك العادي ٣٢ يورو.",
@@ -150,54 +150,62 @@ f) Tierheim Waldblick: Sucht Freiwillige für Spaziergänge mit Hunden, immer sa
 
 g) Nachbarschaftshaus: Deutsch-Konversationsabend jeden Freitag um 19 Uhr, kostenlos, ohne Anmeldung. Muttersprachler sind willkommen.
 
-h) Möbelhaus „Eiche“: Lieferung und Aufbau von Möbeln, auch am Wochenende. Preis ab 39 Euro. Umtausch innerhalb von 30 Tagen mit Kassenbon.`,
+h) Möbelhaus „Eiche“: Lieferung und Aufbau von Möbeln, auch am Wochenende. Preis ab 39 Euro. Umtausch innerhalb von 30 Tagen mit Kassenbon.
+
+i) Bäckerei Krume: Backkurs für Anfänger am Samstag von 14 bis 17 Uhr, 25 Euro inklusive Zutaten. Anmeldung nur in der Filiale, höchstens acht Plätze.
+
+j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. Bei Regen kann kostenlos storniert werden; Helme sind im Preis enthalten.
+
+i) Bäckerei Krume: Backkurs für Anfänger am Samstag von 14 bis 17 Uhr, 25 Euro inklusive Zutaten. Anmeldung nur in der Filiale, höchstens acht Plätze.
+
+j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. Bei Regen kann kostenlos storniert werden; Helme sind im Preis enthalten.`,
     questions: [
       {
         id: "m2-b1t3-q1",
-        text: "1. Sie möchten am Wochenende Ihr Fahrrad reparieren lassen.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "13. Sie möchten am Wochenende Ihr Fahrrad reparieren lassen.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — ورشة العجل بتفتح السبت من ١٠ لـ٢.",
       },
       {
         id: "m2-b1t3-q2",
-        text: "2. Sie wollen jeden Freitag kostenlos Deutsch sprechen.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "14. Sie wollen jeden Freitag kostenlos Deutsch sprechen.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 6,
         explanation_ar: "الإجابة (g) — بيت الجيران فيه أمسية محادثة ألمانية كل جمعة مجانًا من غير تسجيل.",
       },
       {
         id: "m2-b1t3-q3",
-        text: "3. Sie suchen eine günstige Möglichkeit, morgens vor der Arbeit zu schwimmen.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "15. Sie suchen eine günstige Möglichkeit, morgens vor der Arbeit zu schwimmen.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — السباحة الصباحية يوم التلات والخميس من ٦:٣٠.",
       },
       {
         id: "m2-b1t3-q4",
-        text: "4. Sie möchten am Samstag mit Hunden spazieren gehen und haben keine Erfahrung.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "16. Sie möchten am Samstag mit Hunden spazieren gehen und haben keine Erfahrung.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 5,
         explanation_ar: "الإجابة (f) — ملجأ الحيوانات بيطلب متطوعين السبت، ومن غير خبرة سابقة.",
       },
       {
         id: "m2-b1t3-q5",
-        text: "5. Sie möchten ein gebrauchtes Fahrrad mit Garantie kaufen.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "17. Sie möchten ein gebrauchtes Fahrrad mit Garantie kaufen.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — الورشة بتبيع عجل مستعمل بضمان سنة.",
       },
       {
         id: "m2-b1t3-q6",
-        text: "6. Sie brauchen kurzfristig eine Zugfahrkarte.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "18. Sie brauchen kurzfristig eine Zugfahrkarte.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 4,
         explanation_ar: "الإجابة (e) — مكتب السفر بيبيع تذاكر قطارات وطيران حتى في آخر لحظة.",
       },
       {
         id: "m2-b1t3-q7",
-        text: "7. Sie möchten mit Ihrer achtjährigen Tochter einen Film sehen.",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "19. Sie möchten mit Ihrer achtjährigen Tochter einen Film sehen.",
+        options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — السينما بتقبل الأطفال تحت ١٢ سنة مع شخص بالغ.",
       },
@@ -220,49 +228,49 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
     questions: [
       {
         id: "m2-b1t4-q1",
-        text: "1. Sibel ist dagegen, dass Schüler Handys in der Schule haben.",
+        text: "20. Sibel ist dagegen, dass Schüler Handys in der Schule haben.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 0,
         explanation_ar: "الإجابة (Ja) — سيبيل بتقول الهاتف مش بتاع المدرسة وبتشتكي إن الكل بيتفرج على الشاشات.",
       },
       {
         id: "m2-b1t4-q2",
-        text: "2. Karim findet ein Verbot sinnvoll.",
+        text: "21. Karim findet ein Verbot sinnvoll.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 1,
         explanation_ar: "الإجابة (Nein) — كريم شايف إن المنع مش حل، وبيطالب بقواعد واضحة ومادة للميديا.",
       },
       {
         id: "m2-b1t4-q3",
-        text: "3. Frau Otto sammelt die Handys am Stundenanfang ein.",
+        text: "22. Frau Otto sammelt die Handys am Stundenanfang ein.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 0,
         explanation_ar: "الإجابة (Ja) — هي بتجمع الأجهزة في أول الحصة، وبتقول إن ده بيمشي كويس.",
       },
       {
         id: "m2-b1t4-q4",
-        text: "4. Jonas findet ein Verbot praktisch.",
+        text: "23. Jonas findet ein Verbot praktisch.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 1,
         explanation_ar: "الإجابة (Nein) — يوناس بيقول الطلبة هيفضلوا يجيبوه في السر، فمش حل.",
       },
       {
         id: "m2-b1t4-q5",
-        text: "5. Karim möchte klare Regeln und ein Schulfach „Medien“.",
+        text: "24. Karim möchte klare Regeln und ein Schulfach „Medien“.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 0,
         explanation_ar: "الإجابة (Ja) — كريم بيطالب بقواعد واضحة ومادة للميديا بدل المنع.",
       },
       {
         id: "m2-b1t4-q6",
-        text: "6. Jonas meint, ein Verbot würde nichts ändern.",
+        text: "25. Jonas meint, ein Verbot würde nichts ändern.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 0,
         explanation_ar: "الإجابة (Ja) — يوناس بيقول الطلبة هيكملوا يجيبوا الموبايل في السر.",
       },
       {
         id: "m2-b1t4-q7",
-        text: "7. Sibel findet, dass Handys im Unterricht als Wörterbuch nützlich sind.",
+        text: "26. Sibel findet, dass Handys im Unterricht als Wörterbuch nützlich sind.",
         options: ["Ja (رأيه مطابق للجملة)", "Nein (رأيه مخالف للجملة)"],
         correctIndex: 1,
         explanation_ar: "الإجابة (Nein) — الرأي ده لكريم مش لسيبيل؛ هي عايزة منع الموبايل في المدرسة.",
@@ -290,14 +298,14 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
     questions: [
       {
         id: "m2-b1t5-q1",
-        text: "1. Wie lange ist das Studio am Wochenende geöffnet?",
+        text: "27. Wie lange ist das Studio am Wochenende geöffnet?",
         options: ["a) von 6 bis 23 Uhr", "b) von 8 bis 20 Uhr", "c) von 9 bis 18 Uhr"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — الويك إند من ٨ الصبح لـ٨ بالليل.",
       },
       {
         id: "m2-b1t5-q2",
-        text: "2. Wie kann man kündigen?",
+        text: "28. Wie kann man kündigen?",
         options: [
           "a) mit einer E-Mail",
           "b) mit dem Formular am Empfang",
@@ -308,14 +316,14 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
       },
       {
         id: "m2-b1t5-q3",
-        text: "3. Wie oft darf ein Mitglied einen Gast mitbringen?",
+        text: "29. Wie oft darf ein Mitglied einen Gast mitbringen?",
         options: ["a) zweimal pro Monat", "b) einmal pro Woche", "c) jeden Tag"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — مرتين في الشهر، والضيف بيدفع ٨ يورو.",
       },
       {
         id: "m2-b1t5-q4",
-        text: "4. Was braucht ein Gast unter 18 Jahren?",
+        text: "30. Was braucht ein Gast unter 18 Jahren?",
         options: [
           "a) ein eigenes Handtuch",
           "b) eine schriftliche Erlaubnis der Eltern",

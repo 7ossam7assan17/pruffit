@@ -10,7 +10,7 @@ import { allCards, dueCards } from "@/lib/cards";
 import { allStudy, logStudy, syncStudy, dayKey, type StudyEntry } from "@/lib/study-log";
 import { BAND_THRESHOLD_PCT, LEVEL_QUESTIONS, WRITING_TASK, judgeLevel, requiredCorrect, type BandResult, type GroupStat, type LevelVerdict, type SubPoint } from "@/lib/level-test";
 import { buildPlanFromWeakSpots, type FirstWeekDay } from "@/lib/first-week";
-import { LEIL_DE, leilIntroAr } from "@/lib/persona";
+import { LEIL_DE } from "@/lib/persona";
 
 const TIME_LIMIT_SECONDS = 10 * 60;
 
@@ -252,9 +252,8 @@ export default function StartClient() {
         {step === "intro" && (
           <>
             <section className="mt-4 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4">
-              <p className="text-sm font-bold text-slate-900">{leilIntroAr()}</p>
               <p className="mt-2 text-sm leading-7 text-slate-700">
-                أهلاً بيك. هبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
+                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. هبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
                 من إجاباتك هطلع مستواك وأضعف ٣ نقاط، وأجهزلك خطة الأسبوع على أساسهم.
               </p>
             </section>

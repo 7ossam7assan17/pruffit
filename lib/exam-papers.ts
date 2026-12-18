@@ -17,7 +17,9 @@ export const MODEL_LABEL_AR: Record<ModelId, string> = {
   "2": "نموذج 2",
 };
 
-function readingPool(level: ExamLevelId, model: ModelId): ReadingPart[] {
+// One place decides which reading texts a paper runs. exam-paper.ts imports
+// this instead of keeping a second copy of the same rule.
+export function readingPool(level: ExamLevelId, model: ModelId): ReadingPart[] {
   if (model === "1") return READING_TESTS.filter((test) => test.level === level);
   return level === "B1" ? READING_TESTS_2 : READING_TESTS_2_B2;
 }

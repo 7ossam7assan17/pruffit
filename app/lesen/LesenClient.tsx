@@ -10,6 +10,7 @@ import { saveResult } from "@/lib/results";
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
+import { gradeFor, pointsFromItems } from "@/lib/goethe";
 
 
 export interface PublicQuestion {
@@ -29,6 +30,23 @@ export interface PublicTest {
 }
 
 type KeyEntry = { correctIndex: number; why: string };
+
+// The module is 65 minutes. These are the minutes suggested for each part:
+// B1 as the Goethe interactive model counts them (10/20/10/15/10), B2 our split
+// of the same 65 (18/12/12/17/6), which is what the full exam uses too.
+const MODULE_MINUTES = 65;
+const PART_MINUTES: Record<"B1" | "B2", number[]> = {
+  B1: [10, 20, 10, 15, 10],
+  B2: [18, 12, 12, 17, 6],
+};
+
+function minutesFor(test: { level: "B1" | "B2"; part: number }): number {
+  return PART_MINUTES[test.level][test.part - 1] ?? MODULE_MINUTES;
+}
+
+function clock(mins: number): string {
+  return String(mins).padStart(2, "0");
+}
 
 // One place builds every label. Extras are marked as extra, and the part list
 // numbers them separately, so no label can carry two different counters.
@@ -51,7 +69,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   const [key, setKey] = useState<Record<string, KeyEntry>>({});
   const [error, setError] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
-  const [secondsLeft, setSecondsLeft] = useState(20 * 60);
+  const [secondsLeft, setSecondsLeft] = useState(() => minutesFor(tests[0]) * 60);
 
   const currentTest = tests.find((t) => t.id === selectedTestId) || tests[0];
   const ALL_TESTS = tests;
@@ -68,10 +86,11 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   useEffect(() => {
     const id = window.location.hash.replace("#", "");
     if (id && ALL_TESTS.some((test) => test.id === id)) {
+      const test = ALL_TESTS.find((item) => item.id === id)!;
       setSelectedTestId(id);
       setAnswers({});
       setSubmitted(false);
-      setSecondsLeft(20 * 60);
+      setSecondsLeft(minutesFor(test) * 60);
     }
   }, []);
 
@@ -84,10 +103,11 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   }, [submitted, selectedTestId]);
 
   function handleSelectTest(id: string) {
+    const test = ALL_TESTS.find((item) => item.id === id) ?? ALL_TESTS[0];
     setSelectedTestId(id);
     setAnswers({});
     setSubmitted(false);
-    setSecondsLeft(20 * 60);
+    setSecondsLeft(minutesFor(test) * 60);
   }
 
   const correctCount = currentTest.questions.filter(
@@ -253,6 +273,13 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
               </button>
             ))}
           </div>
+
+          <p className="text-xs font-normal leading-6 text-slate-500">
+            الموديول كله <bdi dir="ltr">{MODULE_MINUTES}</bdi> دقيقة. الوقت المقترح للجزء{" "}
+            <bdi dir="ltr">{currentTest.part}</bdi>: <bdi dir="ltr">{minutesFor(currentTest)}</bdi> دقيقة —
+            والتقسيم: <bdi dir="ltr">{PART_MINUTES[currentTest.level].map((m, i) => `Teil ${i + 1}: ${m}`).join(" · ")}</bdi>.
+            المؤقت اللي فوق بيعد بالوقت المقترح للجزء اللي فاتحه.
+          </p>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-6">
@@ -277,6 +304,14 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                   <span className="text-2xl font-extrabold">
                     {correctCount} / {totalQ}
                     {totalQ >= 5 ? ` (${scorePct}%)` : ""}
+                  </span>
+                  <span className="mt-1 block text-xs text-slate-500">
+                    بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, totalQ)}</bdi> من{" "}
+                    <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
+                  </span>
+                  <span className="mt-1 block text-xs text-slate-500">
+                    بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, totalQ)}</bdi> من{" "}
+                    <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
                   </span>
                 </div>
                 <button

@@ -37,21 +37,42 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
         text: "1. Anna hatte am Anfang in München überhaupt keine Probleme.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "خطأ — آنا ذكرت إن البداية ما كانتش سهلة (gar nicht leicht) لأن ألمانيتها كانت ضعيفة واشتاقت لعيلتها.",
+        explanation_ar: "خطأ — آنا قالت إن البداية ما كانتش سهلة (gar nicht leicht) لأن ألمانيتها كانت ضعيفة واشتاقت لعيلتها.",
+      },
+      {
+        id: "b1-q2",
+        text: "2. Anna hat dreimal pro Woche einen Deutschkurs besucht.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — النص بيقول: dreimal pro Woche einen B1-Deutschkurs.",
       },
       {
         id: "b1-q3",
-        text: "2. Am Wochenende musste Anna auf die Kinder aufpassen.",
+        text: "3. Am Nachmittag hatte Anna immer frei.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "خطأ — النص بيقول صراحةً: Am Wochenende musste ich nicht arbeiten (ما كانش عليها شغل في الويك إند).",
+        explanation_ar: "خطأ — الحرية كانت لحد الساعة 3 (bis 15 Uhr frei)، وبعد كده كانت بتلعب مع الأطفال أو تنزل الحديقة.",
       },
       {
         id: "b1-q4",
-        text: "3. Anna hat ihre B1-Prüfung erfolgreich bestanden.",
+        text: "4. Am Wochenende musste Anna auf die Kinder aufpassen.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — النص بيقول صراحةً: Am Wochenende musste ich nicht arbeiten.",
+      },
+      {
+        id: "b1-q5",
+        text: "5. Am Wochenende hat Anna oft etwas mit anderen Au-pairs unternommen.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 0,
-        explanation_ar: "صح — نجحت في امتحان B1 بمجموع 89 نقطة في نهاية السنة.",
+        explanation_ar: "صح — كانت بتروح الجبال مع au-pairs تانيين أو تزور متاحف ميونخ.",
+      },
+      {
+        id: "b1-q6",
+        text: "6. Anna hat ihre B1-Prüfung erfolgreich bestanden.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — نجحت بمجموع 89 نقطة في آخر السنة.",
       },
     ],
   },
@@ -59,69 +80,65 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
     id: "b2-teil2",
     level: "B2",
     part: 2,
-    title: "نمط Goethe B2 – Lesen Teil 2 (مقال عن العمل عن بُعد)",
-    instruction_ar: "اقرأ المقال التالي واختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
-    passage: `Die Zukunft des Arbeitens: Flexibilität oder Isolation?
+    title:
+      "نمط Goethe B2 – Lesen Teil 2 (ستة نصوص عن يوم العمل: مطابقة)",
+    instruction_ar:
+      "اقرأ النصوص الستة (a–f) وبعدين حدد لكل جملة (10–15) النص اللي يناسبها. كل نص بيتختار مرة واحدة.",
+    passage: `Sechs Menschen über ihre Arbeitstage
 
-Immer mehr Unternehmen in Deutschland bieten ihren Angestellten die Möglichkeit, zumindest teilweise im Homeoffice zu arbeiten. Eine aktuelle Studie des Instituts für Arbeitsmarkt zeigt, dass rund 60 Prozent der Befragten diese Flexibilität sehr schätzen, da sie täglich bis zu zwei Stunden Pendelzeit sparen und Beruf und Familie besser vereinbaren können.
+a) Kathrin, Buchhalterin: Ich arbeite drei Tage im Büro und zwei zu Hause. Die Zahlen brauchen Ruhe, und zu Hause klingelt kein Telefon. Dienstag ist unser fester Teamtag, an dem alle im Büro sind; an den anderen Tagen arbeite ich lieber allein.
 
-Allerdings warnen Psychologen vor den Schattenseiten der digitalen Arbeitswelt. Wer dauerhaft allein vor dem Bildschirm sitzt, verliert oft den spontanen Austausch mit Kollegen, der für Kreativität und Teamgeist entscheidend ist. Zudem fällt es vielen schwer, nach Feierabend wirklich abzuschalten, wenn das Wohnzimmer gleichzeitig das Büro ist.
+b) Elias, Vater von zwei Kindern: Am Anfang habe ich am Küchentisch gearbeitet, und nach zwei Wochen war ich fertig. Seit ich im Keller einen richtigen Schreibtisch mit Tür habe, funktioniert es. Wichtig ist: ein Platz, den nur ich benutze, und klare Zeiten für die Kinder.
 
-Experten empfehlen daher das sogenannte hybride Modell: Zwei bis drei Tage im Büro für persönliche Meetings und kreative Teamarbeit, und die restliche Woche konzentriertes Arbeiten von zu Hause aus.`,
+c) Petra, Vertrieb: Ich gehe jeden Tag ins Büro, obwohl ich die Fahrt hasse. Aber die Gespräche in der Küche, das kurze Nachfragen im Gang — das ersetzt kein Videoanruf. Ich habe es ein Jahr lang anders versucht und mich dabei einsam gefühlt.
+
+d) Ahmed, Softwareentwickler: Ich bin in eine Kleinstadt gezogen und arbeite komplett von dort. Ich spare täglich zwei Stunden Fahrt. Das einzige Problem war das Netz: Bei Videokonferenzen ist die Verbindung zweimal täglich zusammengebrochen. Jetzt habe ich einen zweiten Anschluss über Kabel.
+
+e) Nina, Teamleiterin: Wir haben drei Regeln eingeführt: Kernzeit von zehn bis fünfzehn Uhr, keine Besprechungen nach sechzehn Uhr, und wer im Büro ist, nimmt an Besprechungen teil. Seitdem sind die Aufgaben schneller fertig. Neue Kolleginnen brauchen allerdings mehr Begleitung als früher.
+
+f) Jonas, Praktikant: Ich arbeite am liebsten im Büro. Wenn ich einem Kollegen über die Schulter schauen darf, verstehe ich in zehn Minuten, wofür ich zu Hause zwei Stunden bräuchte. Zu Hause fehlt mir außerdem jemand, den ich schnell etwas fragen kann.`,
     questions: [
       {
         id: "b2-q1",
-        text: "1. Welchen Hauptvorteil sehen viele Angestellte im Homeoffice?",
-        options: [
-          "a) Sie verdienen deutlich mehr Geld.",
-          "b) Sie sparen Fahrtzeit und organisieren ihr Familienleben besser.",
-          "c) Sie müssen weniger Stunden pro Woche arbeiten.",
-        ],
+        text: "10. Diese Person braucht zu Hause einen festen Platz, um konzentriert arbeiten zu können.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الدراسة وضحت إنهم بيوفروا لحد ساعتين مواصلات يومياً (Pendelzeit sparen) وبينظموا الشغل والأسرة أفضل.",
+        explanation_ar: "الإجابة (b) — إلياس بيقول إنه من ساعة ما عمل مكتب بحجرة لوحده في القبو الشغل بقى ماشي.",
       },
       {
         id: "b2-q2",
-        text: "2. Wovor warnen Psychologen beim dauerhaften Arbeiten von zu Hause?",
-        options: [
-          "a) Vor fehlendem Kontakt zu Kollegen und Schwierigkeiten beim Abschalten.",
-          "b) Vor zu hohen Stromkosten für die Mitarbeiter.",
-          "c) Vor schlechter Internetverbindung in Deutschland.",
-        ],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — علماء النفس حذروا من فقدان التواصل التلقائي مع الزملاء وصعوبة الفصل بعد انتهاء الشغل (abzuschalten).",
+        text: "11. Diese Person arbeitet nur von zu Hause und spart dadurch jeden Tag viel Zeit.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — أحمد انتقل لمدينة صغيرة وبيشتغل من البيت بالكامل، وبيوفر ساعتين مواصلات يومياً.",
       },
       {
         id: "b2-q3",
-        text: "3. Was empfehlen Experten als beste Lösung?",
-        options: [
-          "a) Komplettes Verbot von Homeoffice.",
-          "b) Eine Mischung aus Bürotagen und Arbeit von zu Hause.",
-          "c) Nur noch von zu Hause zu arbeiten.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الخبراء نصحوا بالنموذج الهجين (hybride Modell): يومين أو تلاتة في المكتب والباقي من البيت.",
+        text: "12. Diese Person geht bewusst jeden Tag ins Büro, weil ihr der persönliche Austausch fehlt.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — بيترا بتروح المكتب كل يوم رغم المواصلات لأن الكلام العابر في الممر مش بديله مكالمة فيديو.",
       },
       {
         id: "b2-q4",
-        text: "4. Wie viel Zeit sparen die Befragten täglich?",
-        options: ["a) bis zu einer Stunde", "b) bis zu zwei Stunden", "c) bis zu drei Stunden"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الدراسة بتقول لحد ساعتين مواصلات يومياً (bis zu zwei Stunden Pendelzeit).",
+        text: "13. Diese Person hat feste Zeiten eingeführt, in denen alle erreichbar sein müssen.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
+        correctIndex: 4,
+        explanation_ar: "الإجابة (e) — نينا حطت قاعدة وقت أساسي من 10 لـ15 ومنع الاجتماعات بعد 4.",
       },
       {
         id: "b2-q5",
-        text: "5. Warum fällt es vielen schwer, nach der Arbeit abzuschalten?",
-        options: ["a) weil das Wohnzimmer gleichzeitig das Büro ist", "b) weil die Kollegen ständig anrufen", "c) weil sie zu wenig Aufgaben haben"],
+        text: "14. Diese Person wechselt zwischen Büro und zu Hause, um ruhig arbeiten zu können.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بيقول إن الصالة بتبقى المكتب في نفس الوقت، فالفصل صعب.",
+        explanation_ar: "الإجابة (a) — كاترين 3 أيام مكتب ويومين البيت، والأرقام محتاجة هدوء.",
       },
       {
         id: "b2-q6",
-        text: "6. Wie viele Tage im Büro empfiehlt das hybride Modell?",
-        options: ["a) einen Tag", "b) zwei bis drei Tage", "c) die ganze Woche"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يومين لتلاتة في المكتب للاجتماعات والشغل الجماعي، والباقي من البيت.",
+        text: "15. Diese Person lernt im Büro schneller, weil sie anderen bei der Arbeit zusehen kann.",
+        options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
+        correctIndex: 5,
+        explanation_ar: "الإجابة (f) — يوناس بيقول إنه بيفهم في 10 دقايق حاجة كانت هتاخد ساعتين في البيت، من إنه يبص على زميل.",
       },
     ],
   },
@@ -143,24 +160,45 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
     questions: [
       {
         id: "b1b-q1",
-        text: "4. Die neue Wohnung ist teurer als die alte.",
+        text: "1. Die neue Wohnung ist teurer als die alte.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "خطأ — النص بيقول إنها أرخص من شقتها القديمة (günstiger als meine alte Wohnung).",
+        explanation_ar: "خطأ — النص بيقول إنها أرخص من شقتها القديمة في دورتموند (günstiger als meine alte Wohnung).",
       },
       {
         id: "b1b-q2",
-        text: "5. Sie hat sofort eine Arbeit gefunden.",
+        text: "2. Sie hat die Wohnung über eine Anzeige im Internet gefunden.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — لقت الشقة من خلال إعلان على النت (über eine Anzeige im Internet).",
+      },
+      {
+        id: "b1b-q3",
+        text: "3. Sie hat sofort eine Arbeit gefunden.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
         explanation_ar: "خطأ — دوّرت أربع أسابيع قبل ما تلاقي شغل (nach vier Wochen).",
       },
       {
         id: "b1b-q4",
-        text: "6. Ihre Schwester kommt im Sommer zu Besuch.",
+        text: "4. Sie arbeitet von Dienstag bis Samstag.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — بتشتغل من الثلاثاء للسبت، والاتنين إجازتها.",
+      },
+      {
+        id: "b1b-q5",
+        text: "5. Ihre Schwester kommt im Sommer zu Besuch.",
         options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
         explanation_ar: "خطأ — أختها جايه في ديسمبر (Im Dezember).",
+      },
+      {
+        id: "b1b-q6",
+        text: "6. Sie geht fast jeden Morgen im Park joggen.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — بتجري كل صباح تقريباً في الحديقة اللي ورا البيت.",
       },
     ],
   },
@@ -186,42 +224,46 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
     questions: [
       {
         id: "b1t2-q1",
-        text: "1. Am Sonntag kann man in die Bibliothek gehen.",
-        options: ["a) Richtig", "b) Falsch", "c) Das steht nicht im Text"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — النص بيقول: Am Sonntag bleibt die Bibliothek geschlossen.",
+        text: "7. Wann ist die Stadtbibliothek am Wochenende geöffnet?",
+        options: [
+          "a) am Samstag von 10 bis 14 Uhr, am Sonntag nicht",
+          "b) am Samstag und am Sonntag von 10 bis 14 Uhr",
+          "c) am Wochenende gar nicht",
+        ],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — النص: Samstag von 10 bis 14 Uhr, am Sonntag bleibt die Bibliothek geschlossen.",
       },
       {
         id: "b1t2-q2",
-        text: "2. Was ist für Studenten kostenlos?",
+        text: "8. Was ist für Studenten kostenlos?",
         options: ["a) die Anmeldung", "b) der Lernraum", "c) die Getränke"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — Anmeldung للطلبة والدارسين مجانية، والباقي بيدفع ١٢ يورو في السنة.",
       },
       {
         id: "b1t2-q3",
-        text: "3. Was kostet der Helm beim Fahrradverleih?",
+        text: "9. Was kostet der Helm beim Fahrradverleih?",
         options: ["a) nichts", "b) 2 Euro", "c) 12 Euro"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — ein Helm kostet 2 Euro extra.",
       },
       {
         id: "b1t2-q4",
-        text: "4. Wann muss man das Fahrrad reservieren?",
+        text: "10. Wann muss man das Fahrrad reservieren?",
         options: ["a) mindestens einen Tag vorher", "b) am selben Tag", "c) nur im Geschäft"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — الحجز أونلاين متاح لحد ٢٤ ساعة قبلها (bis 24 Stunden vorher).",
       },
       {
         id: "b1t2-q5",
-        text: "5. Wie lange kann man ein Buch ausleihen?",
+        text: "11. Wie lange kann man ein Buch ausleihen?",
         options: ["a) zwei Wochen", "b) vier Wochen", "c) einen Monat"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — النص: Bücher können vier Wochen ausgeliehen werden.",
       },
       {
         id: "b1t2-q6",
-        text: "6. Was zahlen zwei Erwachsene und zwei Kinder beim Fahrradverleih zusammen?",
+        text: "12. Was zahlen zwei Erwachsene und zwei Kinder beim Fahrradverleih zusammen?",
         options: ["a) 24 Euro", "b) 30 Euro", "c) 36 Euro"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — عرض العيلة: اتنين كبار واتنين أطفال بـ ٣٠ يورو في اليوم.",
@@ -248,49 +290,49 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
     questions: [
       {
         id: "b1t3-q1",
-        text: "1. Sie sind B1 und wollen abends Deutsch für die Arbeit lernen.",
+        text: "13. Sie sind B1 und wollen abends Deutsch für die Arbeit lernen.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — إعلان C مخصص للموظفين (Deutsch für den Beruf)، مسائي وبمستوى B1.",
       },
       {
         id: "b1t3-q2",
-        text: "2. Ihr Sohn ist in der 8. Klasse und braucht Hilfe in Grammatik.",
+        text: "14. Ihr Sohn ist in der 8. Klasse und braucht Hilfe in Grammatik.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — إعلان B للطلبة من الصف ٥ لـ ١٠.",
       },
       {
         id: "b1t3-q3",
-        text: "3. Sie wollen ohne Anmeldung und ohne Kosten mit Leuten Deutsch sprechen.",
+        text: "15. Sie wollen ohne Anmeldung und ohne Kosten mit Leuten Deutsch sprechen.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — إعلان A مجاني بدون تسجيل (keine Anmeldung).",
       },
       {
         id: "b1t3-q4",
-        text: "4. Sie sind A2 und suchen einen Intensivkurs am Abend für den Beruf.",
+        text: "16. Sie sind A2 und suchen einen Intensivkurs am Abend für den Beruf.",
         options: ["a) Anzeige A passt, B und C nicht", "b) Anzeige C passt nicht, weil B1 verlangt wird", "c) Keine der Anzeigen passt"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — إعلان C بيطلب B1، فمش مناسب لمستوى A2.",
       },
       {
         id: "b1t3-q5",
-        text: "5. Sie möchten, dass Ihr Kind samstags Nachhilfe bekommt.",
+        text: "17. Sie möchten, dass Ihr Kind samstags Nachhilfe bekommt.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — إعلان B فيه دروس يوم السبت كمان (auch samstags).",
       },
       {
         id: "b1t3-q6",
-        text: "6. Sie müssen im Beruf E-Mails und Bewerbungen schreiben.",
+        text: "18. Sie müssen im Beruf E-Mails und Bewerbungen schreiben.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — إعلان C مخصص للشغل: Bewerbungen، E-Mails، Telefonate.",
       },
       {
         id: "b1t3-q7",
-        text: "7. Sie haben Niveau C1 und wollen kostenlos sprechen üben.",
+        text: "19. Sie haben Niveau C1 und wollen kostenlos sprechen üben.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — إعلان A مجاني وللمستويات من A2 لحد C1.",
@@ -301,61 +343,82 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
     id: "b2-teil1",
     level: "B2",
     part: 1,
-    title: "نمط Goethe B2 – Lesen Teil 1 (مقال عن العمل التطوعي)",
-    instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
-    passage: `Ehrenamt: Zwischen Engagement und Überforderung
+    title:
+      "نمط Goethe B2 – Lesen Teil 1 (أربع آراء عن التطوع: مطابقة)",
+    instruction_ar:
+      "اقرأ النصوص الأربعة (a–d) وبعدين حدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+    passage: `Vier Menschen über ihr Ehrenamt
 
-In Deutschland engagieren sich laut einer aktuellen Erhebung rund 29 Millionen Menschen ehrenamtlich, also mehr als ein Drittel der Bevölkerung ab 14 Jahren. Besonders verbreitet ist das Engagement im Sport, in der Kirche und im sozialen Bereich. Viele Kommunen sind inzwischen auf diese Arbeit angewiesen: Ohne Freiwillige gäbe es in zahlreichen Orten weder eine Bücherei noch eine Feuerwehr.
+a) Sabine, 58, Freiwillige Feuerwehr: Seit zwanzig Jahren bin ich bei der Freiwilligen Feuerwehr in unserem Dorf. Ohne uns gäbe es hier keinen Brandschutz und keinen Sanitätsdienst beim Dorffest — die nächste Berufsfeuerwehr ist dreißig Kilometer entfernt. Was mich bedrückt: Wir werden immer weniger. Die Jüngeren ziehen weg, und wer bleibt, arbeitet im Schichtdienst. Bei einem Einsatz in der Woche sind wir oft nur zu sechst, obwohl wir zu zwölft sein müssten.
 
-Die Motive der Helfenden sind unterschiedlich. Wer neu in eine Stadt zieht, nutzt das Ehrenamt oft, um Kontakte zu knüpfen. Andere möchten etwas zurückgeben, weil sie selbst einmal Unterstützung erhalten haben. Wieder andere erhoffen sich einen Vorteil im Beruf, etwa praktische Erfahrung für die Bewerbung.
+b) Yusuf, 34, Flüchtlingshilfe: Ich bin vor fünf Jahren aus Aleppo nach Kassel gekommen und habe mich sofort bei einer Initiative für Geflüchtete gemeldet — ehrlich gesagt vor allem, um Leute kennenzulernen. Daraus sind Deutschkurse geworden, die ich bis heute gebe, zweimal pro Woche. Wenn jemand nicht kommt oder eine Familie plötzlich verschwindet, sitze ich manchmal da und weiß nicht, ob ich etwas falsch gemacht habe. Über solche Fälle wird in der Gruppe kaum gesprochen.
 
-Allerdings warnen Fachleute vor einer Entwicklung, die leicht übersehen wird: In Regionen, in denen die Zahl der Freiwilligen sinkt, übernehmen die verbliebenen Helfer immer mehr Aufgaben. Aus Engagement wird Verpflichtung, und aus Verpflichtung wird Überforderung. Studien zeigen, dass die Bereitschaft zu helfen deutlich zurückgeht, wenn sich Freiwillige ausgenutzt fühlen.
+c) Marek, 26, Tierschutzverein: Ich wollte Tierarzt werden und brauchte für die Bewerbung praktische Erfahrung mit Tieren. Deshalb habe ich vor drei Jahren im Tierheim angefangen, samstags Hunde auszuführen und Katzen zu pflegen. Inzwischen hat sich mein Plan geändert: Ich will nicht mehr Tiermedizin studieren, sondern Tierpfleger werden — die Arbeit mit den Tieren gefällt mir besser als jede Vorlesung, die ich mir vorgestellt hatte.
 
-Experten empfehlen deshalb, Ehrenamt klar von bezahlter Arbeit zu trennen: feste Zeiten, klare Aufgaben und eine ehrliche Anerkennung. Wer Freiwillige wie kostenlose Arbeitskräfte behandelt, verliert sie langfristig.`,
+d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Abend vorgelesen, weil meine Mutter im Krankenhaus lag. Heute gehe ich einmal pro Woche in die Grundschule und lese mit zwei Kindern. Für mich ist wichtig, dass das eine feste Stunde ist, die im Kalender steht: Sonst würde ich sie ständig verschieben. Was ich nicht gut finde: In manchen Schulen ersetzen Freiwillige inzwischen Stellen, die früher bezahlt wurden. Das darf nicht zur Regel werden.`,
     questions: [
       {
         id: "b2t1-q1",
-        text: "1. Warum sind viele Kommunen auf Freiwillige angewiesen?",
-        options: [
-          "a) Weil sie sonst bestimmte Angebote nicht mehr finanzieren könnten.",
-          "b) Weil Freiwillige besser ausgebildet sind als Angestellte.",
-          "c) Weil es gesetzlich vorgeschrieben ist.",
-        ],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بيقول إن من غير المتطوعين مفيش مكتبة ولا مطافئ في أماكن كتير، يعني الخدمات مش هتتكفل.",
+        text: "1. Diese Person engagiert sich, seit sie in die Stadt gezogen ist, und wollte vor allem Leute kennenlernen.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — يوسف بيقول صراحةً إنه اشترك «vor allem, um Leute kennenzulernen».",
       },
       {
         id: "b2t1-q2",
-        text: "2. Welches Motiv nennt der Text NICHT?",
-        options: [
-          "a) Kontakte in einer neuen Stadt finden",
-          "b) etwas zurückgeben wollen",
-          "c) eine bezahlte Stelle im Verein bekommen",
-        ],
+        text: "2. Diese Person sammelt durch das Ehrenamt praktische Erfahrung für ihren Berufswunsch.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — النص ذكر المعارف ورد الجميل والخبرة للسي في، لكن ما ذكرش وظيفة مدفوعة في الجمعية.",
+        explanation_ar: "الإجابة (c) — ماريك بدأ في بيت الحيوانات لأنه محتاج خبرة عملية عشان يتقدم لدراسة الطب البيطري.",
       },
       {
         id: "b2t1-q3",
-        text: "3. Was ist laut Text das Problem in manchen Regionen?",
-        options: [
-          "a) Es kommen zu viele Freiwillige auf einmal.",
-          "b) Weniger Helfer müssen immer mehr Aufgaben übernehmen.",
-          "c) Die Kommunen zahlen keine Versicherung mehr.",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — عدد المتطوعين بيقل، والباقي بياخدوا مهام أكتر لحد ما يحسّوا بالإرهاق.",
+        text: "3. Diese Person sagt, dass es in ihrer Gegend zu wenige Freiwillige gibt.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — سابينه بتقول: Wir werden immer weniger، وفي الطلعة بيبقوا ستة بدل اتناشر.",
       },
       {
         id: "b2t1-q4",
-        text: "4. Was empfehlen die Experten?",
-        options: [
-          "a) Ehrenamt wie bezahlte Arbeit zu behandeln, mit klaren Zeiten und Aufgaben.",
-          "b) Freiwilligenarbeit ganz abzuschaffen.",
-          "c) Nur noch berufliche Erfahrung als Motiv zuzulassen.",
-        ],
+        text: "4. Diese Person hat selbst einmal Unterstützung bekommen und gibt sie jetzt weiter.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — الست أوت بتفتكر الجارة اللي كانت بتقرأ لها وهي صغيرة، ودلوقتي بتروح تقرا مع ولاد.",
+      },
+      {
+        id: "b2t1-q5",
+        text: "5. Diese Person ist unsicher, ob sie ihre Aufgabe richtig macht.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — يوسف بيقول إنه بيقعد مش عارف إذا كان غلط في حاجة لما حد ما يجيش.",
+      },
+      {
+        id: "b2t1-q6",
+        text: "6. Diese Person lehnt es ab, dass Freiwillige Aufgaben von bezahlten Kräften übernehmen.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — بتقول إن المتطوعين بقوا بياخدوا مكان وظايف كانت مدفوعة، وده ما يصحش يبقى القاعدة.",
+      },
+      {
+        id: "b2t1-q7",
+        text: "7. Diese Person meint, dass ohne das Ehrenamt wichtige Angebote im Ort verschwinden würden.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — نصحوا بفصل التطوع عن الشغل المدفوع، بمواعيد ومهام واضحة وتقدير حقيقي.",
+        explanation_ar: "الإجابة (a) — من غيرهم مفيش حماية من الحريق ولا إسعاف في الحفلات، وأقرب مطافئ محترفة على 30 كم.",
+      },
+      {
+        id: "b2t1-q8",
+        text: "8. Diese Person hat durch das Ehrenamt einen neuen Berufswunsch entwickelt.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — خطته اتغيرت من طبيب بيطري لـ Tierpfleger بسبب الشغل مع الحيوانات.",
+      },
+      {
+        id: "b2t1-q9",
+        text: "9. Diese Person sagt, dass feste Zeiten ihr helfen, das Engagement und den Alltag zu trennen.",
+        options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — بتحرص إنها ساعة ثابتة في التقويم، وإلا كانت هتفضل تأجلها.",
       },
     ],
   },
@@ -363,68 +426,82 @@ Experten empfehlen deshalb, Ehrenamt klar von bezahlter Arbeit zu trennen: feste
     id: "b2-teil1b",
     level: "B2",
     part: 1,
-    title: "نمط Goethe B2 – Lesen Teil 1 (مقال عن الذكاء الاصطناعي)",
-    instruction_ar: "اقرأ المقال التالي ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
-    passage: `KI im Alltag: Helfer oder Kontrolleur?
+    title:
+      "نمط Goethe B2 – Lesen Teil 1 (أربع أصوات عن الذكاء الاصطناعي: مطابقة)",
+    instruction_ar:
+      "اقرأ النصوص الأربعة (a–d) وبعدين حدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+    passage: `Vier Stimmen: Künstliche Intelligenz im Alltag
 
-Künstliche Intelligenz ist längst keine Zukunftsmusik mehr. Sie sortiert unsere Fotos, schlägt die Route im Auto vor und entscheidet mit, welche Nachrichten wir zuerst sehen. In deutschen Unternehmen hat sich der Einsatz in den letzten Jahren verdoppelt: Vor allem in der Verwaltung, im Kundenservice und in der Produktion übernehmen Programme Aufgaben, für die früher ganze Abteilungen zuständig waren.
+a) Frau Weber, Krankenschwester: In unserer Klinik hilft eine Software, Röntgenbilder vorzusortieren. Das entlastet wirklich: Was früher eine halbe Stunde gedauert hat, ist in fünf Minuten markiert. Aber niemand hat uns Zeit gegeben, die Markierungen zu prüfen — der nächste Patient wartet schon. Ich bestehe darauf, dass am Ende ein Mensch entscheidet: Ich trage die Verantwortung, nicht das Programm.
 
-Befürworter betonen, dass KI vor allem monotone Arbeit übernimmt. Wer früher täglich hunderte Rechnungen abtippte, kann sich heute um die Fälle kümmern, die wirklich Aufmerksamkeit brauchen. Auch in der Medizin hilft Software, Bilder schneller zu beurteilen als ein überarbeiteter Arzt am Ende einer Nachtschicht.
+b) Herr Dorn, Verwaltung: Ich habe zehn Jahre lang Rechnungen abgetippt. Seit zwei Jahren prüft ein Programm die Belege vor, und ich bearbeite nur noch die Fälle, bei denen etwas nicht stimmt. Meine Arbeit ist dadurch nicht weniger geworden, aber deutlich interessanter: Ich rede wieder mit Menschen statt mit Zahlen.
 
-Kritiker sehen jedoch zwei Probleme. Erstens sind die Daten, mit denen die Systeme trainiert werden, oft einseitig: Wer in den Trainingsdaten selten vorkommt, wird auch vom Programm schlechter erkannt. Zweitens fehlt vielen Beschäftigten die Zeit, sich mit den Ergebnissen auseinanderzusetzen. Wer jede Empfehlung ungeprüft übernimmt, verliert genau die Fähigkeit, die ihn unersetzlich macht.
+c) Layla, Bewerberin: Ich habe mich bei einer Firma beworben und nach zwei Tagen eine Absage bekommen — ohne Gespräch. Später hörte ich, dass ein Programm die Bewerbungen sortiert. Ich bin sicher, dass die Daten das Problem sind: Wer in den Daten selten vorkommt, wird auch schlechter erkannt. Ich habe nachgefragt, warum ich abgelehnt wurde, und keine Antwort bekommen.
 
-Fachleute raten deshalb zu klaren Regeln: Der Mensch muss die letzte Entscheidung treffen, besonders wenn es um Menschen geht — bei Bewerbungen, Krediten oder medizinischen Befunden.`,
+d) Tobias, Softwareentwickler: Ich entwickle solche Systeme selbst, und ich sage es offen: Die Technik ist nicht das Problem, die Daten sind es. Wir brauchen klare Regeln, wer haftet, wenn etwas schiefläuft. Und wir brauchen Schulungen: Bei uns im Team sind die Älteren diejenigen, die am wenigsten Zeit hatten, sich einzuarbeiten.`,
     questions: [
       {
         id: "b2t1b-q1",
-        text: "1. Was sagt der Text über den Einsatz von KI in deutschen Unternehmen?",
-        options: [
-          "a) Er hat in den letzten Jahren stark zugenommen.",
-          "b) Er ist in der Verwaltung verboten.",
-          "c) Er betrifft nur große Konzerne.",
-        ],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بيقول إن الاستخدام اتضاعف في السنين الأخيرة، وذكر الإدارة وخدمة العملاء والإنتاج.",
+        text: "1. Diese Person hat durch das Programm mehr Zeit für schwierige Fälle.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — السيد دورن بقى بيعالج الحالات اللي فيها مشكلة بس، وده وقته الأهم.",
       },
       {
         id: "b2t1b-q2",
-        text: "2. Welchen Vorteil nennt der Text?",
-        options: [
-          "a) Firmen brauchen keine Angestellten mehr.",
-          "b) Zeit für monotone Aufgaben wird mehr.",
-          "c) Beschäftigte können sich auf Fälle konzentrieren, die Aufmerksamkeit brauchen.",
-        ],
+        text: "2. Diese Person wurde selbst von einem Programm benachteiligt.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — اللي كان بيكتب فواتير بقى عنده وقت للحالات اللي محتاجة تركيز حقيقي.",
+        explanation_ar: "الإجابة (c) — ليلى اتقفلت طلبها في يومين من غير مقابلة، والبرنامج هو اللي رتّب الطلبات.",
       },
       {
         id: "b2t1b-q3",
-        text: "3. Was ist laut Text ein Problem mit den Trainingsdaten?",
-        options: [
-          "a) Sie sind oft einseitig, deshalb werden seltene Fälle schlechter erkannt.",
-          "b) Sie sind zu teuer für kleine Firmen.",
-          "c) Sie werden zu schnell gelöscht.",
-        ],
+        text: "3. Diese Person sagt, dass im Alltag die Zeit fehlt, die Ergebnisse zu prüfen.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — البيانات أحادية الجانب، فاللي مش ممثّل فيها كفاية بيتعرّف عليه بشكل أسوأ.",
+        explanation_ar: "الإجابة (a) — الممرضة بتقول محدش إداهم وقت يراجعوا علامات البرنامج والمريض اللي بعده مستني.",
       },
       {
         id: "b2t1b-q4",
-        text: "4. Was empfehlen Fachleute?",
-        options: [
-          "a) KI nur noch in der Medizin einzusetzen",
-          "b) Dass der Mensch die letzte Entscheidung trifft",
-          "c) Dass Beschäftigte Ergebnisse grundsätzlich ablehnen",
-        ],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الخبراء بيطالبوا بقواعد واضحة: الإنسان هو اللي بياخد القرار الأخير، خصوصاً لو الموضوع بيخص ناس.",
+        text: "4. Diese Person besteht darauf, dass am Ende ein Mensch entscheidet.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بتقول بصراحة: Ich bestehe darauf, dass am Ende ein Mensch entscheidet.",
       },
       {
         id: "b2t1b-q5",
-        text: "5. Was passiert laut Text, wenn Beschäftigte jede Empfehlung ungeprüft übernehmen?",
-        options: ["a) Sie verlieren genau die Fähigkeit, die sie unersetzlich macht.", "b) Sie werden schneller befördert.", "c) Sie arbeiten zuverlässiger als vorher."],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بيقول إن اللي بياخد التوصيات من غير فحص بيفقد القدرة اللي بتخليه مش سهل الاستبدال.",
+        text: "5. Diese Person entwickelt selbst solche Systeme.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — توبياس بيقول: Ich entwickle solche Systeme selbst.",
+      },
+      {
+        id: "b2t1b-q6",
+        text: "6. Diese Person nennt einseitige Daten als Grund für falsche Ergebnisse.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — ليلى شايفة إن المشكلة في الداتا: اللي مش موجود فيها كفاية بيتعرّف عليه أسوأ.",
+      },
+      {
+        id: "b2t1b-q7",
+        text: "7. Diese Person findet ihre Arbeit seit der Umstellung interessanter.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 1,
+        explanation_ar: "الإجابة (b) — دورن بيقول الشغل بقى «deutlich interessanter» لأنه رجع يتكلم مع ناس مش أرقام.",
+      },
+      {
+        id: "b2t1b-q8",
+        text: "8. Diese Person sagt, dass ältere Kolleginnen und Kollegen mehr Schulung brauchen.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 3,
+        explanation_ar: "الإجابة (d) — توبياس بيقول الكبار في الفريق أقل ناس لقوا وقت يتدربوا.",
+      },
+      {
+        id: "b2t1b-q9",
+        text: "9. Diese Person möchte wissen, warum ein Programm so entschieden hat.",
+        options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
+        correctIndex: 2,
+        explanation_ar: "الإجابة (c) — ليلى سألت ليه اترفضت ومحدش رد عليها.",
       },
     ],
   },
@@ -432,67 +509,73 @@ Fachleute raten deshalb zu klaren Regeln: Der Mensch muss die letzte Entscheidun
     id: "b1-teil4",
     level: "B1",
     part: 4,
-    title: "نمط Goethe B1 – Lesen Teil 4 (تعليقات: اختار التعليق المناسب)",
+    title: "نمط Goethe B1 – Lesen Teil 4 (رسايل قراء: Ja/Nein)",
     instruction_ar:
-      "اقرأ التعليقات الأربعة (a–d) وبعدين اختار لكل موقف التعليق اللي يناسبه. أكتر من موقف ممكن يناسبهم نفس التعليق.",
-    passage: `Vier Leserinnen und Leser schreiben zum Thema „Supermärkte am Sonntag öffnen?“
+      "اقرأ الرسايل السبعة (a–g) وبعدين جاوب على كل سؤال بـJa أو Nein: هل صاحب الرسالة مع إن السوبر ماركت يفتح يوم الأحد؟",
+    passage: `Sieben Leserinnen und Leser schreiben zum Thema „Supermärkte am Sonntag öffnen?“
 
-a) Endlich! Wer die ganze Woche arbeitet, hat sonst kaum Zeit zum Einkaufen. Ich finde aber, die Verkäuferinnen und Verkäufer sollten selbst entscheiden dürfen, an welchen Tagen sie arbeiten.
+a) Frau Berger, Verkäuferin: Ich arbeite seit fünfzehn Jahren im Supermarkt. Sonntag ist der einzige Tag, an dem ich meine Kinder sehe. Bitte nicht!
 
-b) Ich arbeite selbst im Einzelhandel. Sonntag ist der einzige Tag, an dem ich meine Familie sehe. Bitte nicht — wir sind keine Maschinen.
+b) Herr Yilmaz, Busfahrer: Ich arbeite sechs Tage pro Woche, von morgens bis abends. Samstags schaffe ich es kaum einzukaufen. Ich wäre froh, wenn ich sonntags einkaufen könnte.
 
-c) Bei uns im Dorf gibt es seit zwei Jahren keinen Supermarkt mehr, ich fahre zwanzig Minuten mit dem Auto. Für ältere Leute ohne Auto wäre ein Sonntag im Laden eine große Erleichterung.
+c) Frau Kruse, 72: Ich habe kein Auto und wohne am Stadtrand. Meine Tochter kann mich nur am Wochenende fahren. Ohne den Sonntag hätte ich kaum eine Möglichkeit.
 
-d) Das Problem ist doch nicht der Sonntag, sondern der Abend. Ich komme um zwanzig Uhr nach Hause, und dann ist alles geschlossen.`,
+d) Herr Petrov, Einzelhandelskaufmann: Wir haben schon jetzt zu wenig Personal. Am Sonntag würden noch mehr Kollegen ausfallen, und die Familien leiden darunter.
+
+e) Frau Sommer, Studentin: Ich jobbe im Café und studiere unter der Woche. Sonntags hätte ich endlich Zeit für den Großeinkauf. Für mich wäre das eine große Erleichterung.
+
+f) Herr Baumann, Rentner: In unserem Dorf gibt es seit zwei Jahren keinen Laden mehr. Ein kleiner Sonntagsladen würde vielen älteren Leuten helfen.
+
+g) Frau Neumann, Krankenschwester: Ich arbeite im Krankenhaus auch sonntags, aber deshalb muss nicht die ganze Stadt arbeiten. Die Verkäuferinnen und Verkäufer brauchen ihren freien Tag.`,
     questions: [
       {
         id: "b1t4-q1",
-        text: "1. Sie arbeiten bis 19 Uhr und schaffen es nie, vor Ladenschluss einzukaufen.",
-        options: ["a", "b", "c", "d"],
-        correctIndex: 3,
-        explanation_ar: "التعليق (d) — صاحبه بيقول المشكلة مش الأحد، المشكلة إنه بيرجع البيت الساعة ٨ وكل حاجة مقفولة.",
+        text: "20. Ist Frau Berger dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
+        correctIndex: 1,
+        explanation_ar: "Nein — هي شغالة في السوبر ماركت وبتقول الأحد يومها الوحيد مع ولادها.",
       },
       {
         id: "b1t4-q2",
-        text: "2. Sie arbeiten im Supermarkt und möchten den Sonntag mit Ihrer Familie verbringen.",
-        options: ["a", "b", "c", "d"],
-        correctIndex: 1,
-        explanation_ar: "التعليق (b) — بيدافع عن حق العاملين في الإجازة يوم الأحد مع عيلتهم.",
+        text: "21. Ist Herr Yilmaz dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
+        correctIndex: 0,
+        explanation_ar: "Ja — بيشتغل ستة أيام وبيرجع متأخر، فمحتاج حد يفتح له يوم الأحد.",
       },
       {
         id: "b1t4-q3",
-        text: "3. Ihre Mutter ist 80 und kann nur am Wochenende einkaufen, wenn jemand sie fährt.",
-        options: ["a", "b", "c", "d"],
-        correctIndex: 2,
-        explanation_ar: "التعليق (c) — بيتكلم عن كبار السن اللي معندهمش عربية، وده نفس الموقف.",
+        text: "22. Ist Frau Kruse dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
+        correctIndex: 0,
+        explanation_ar: "Ja — عندها 72 سنة ومعندهاش عربية، وبنتها بتقدر توصلها الويك إند بس.",
       },
       {
         id: "b1t4-q4",
-        text: "4. Sie finden, dass Angestellte selbst entscheiden sollten, wann sie arbeiten.",
-        options: ["a", "b", "c", "d"],
-        correctIndex: 0,
-        explanation_ar: "التعليق (a) — صاحبه مؤيد بس شرطه إن العاملين هم اللي يختاروا أيام شغلهم.",
+        text: "23. Ist Herr Petrov dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
+        correctIndex: 1,
+        explanation_ar: "Nein — بيقول إن العدد ناقص أصلاً، والأحد هيزوّد الغياب ويضر عيل العمال.",
       },
       {
         id: "b1t4-q5",
-        text: "5. Sie wohnen auf dem Land und der nächste Laden ist weit weg.",
-        options: ["a", "b", "c", "d"],
-        correctIndex: 2,
-        explanation_ar: "التعليق (c) — بيتكلم عن قرية بقى فيها من غير سوبر ماركت والمسافة بعيدة.",
+        text: "24. Ist Frau Sommer dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
+        correctIndex: 0,
+        explanation_ar: "Ja — طالبة وبتشتغل في كافيه طول الأسبوع، فمش لاقية وقت غير الأحد.",
       },
       {
         id: "b1t4-q6",
-        text: "6. Sie arbeiten sechs Tage pro Woche und haben nur am Wochenende Zeit.",
-        options: ["a", "b", "c", "d"],
+        text: "25. Ist Herr Baumann dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "التعليق (a) — اللي بيشتغل طول الأسبوع ملوش وقت غير الويك إند، وده اللي التعليق بيقوله.",
+        explanation_ar: "Ja — القرية بتاعته بقى فيها من غير محل من سنتين، وده هيساعد كبار السن.",
       },
       {
         id: "b1t4-q7",
-        text: "7. Sie arbeiten selbst im Einzelhandel und möchten sonntags nicht arbeiten.",
-        options: ["a", "b", "c", "d"],
+        text: "26. Ist Frau Neumann dafür, dass Supermärkte auch am Sonntag öffnen?",
+        options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "التعليق (b) — صاحبه بيشتغل في البيع وبيقول الأحد يومه الوحيد مع عيلته.",
+        explanation_ar: "Nein — بتقول إنها بتشتغل في المستشفى يوم الأحد، بس ده مش معناه إن كله لازم يشتغل؛ البياعين محتاجين يوم راحة.",
       },
     ],
   },
@@ -518,7 +601,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
     questions: [
       {
         id: "b1t5-q1",
-        text: "1. Wann muss die Kursgebühr bezahlt werden?",
+        text: "27. Wann muss die Kursgebühr bezahlt werden?",
         options: [
           "a) am ersten Unterrichtsabend",
           "b) innerhalb von sieben Tagen nach der Anmeldung",
@@ -529,7 +612,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
       },
       {
         id: "b1t5-q2",
-        text: "2. Was passiert, wenn jemand mehr als vier Abende fehlt?",
+        text: "28. Was passiert, wenn jemand mehr als vier Abende fehlt?",
         options: [
           "a) Er bekommt keine Teilnahmebestätigung.",
           "b) Er muss den Kurs wiederholen.",
@@ -540,7 +623,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
       },
       {
         id: "b1t5-q3",
-        text: "3. Was gilt für das Lehrbuch?",
+        text: "29. Was gilt für das Lehrbuch?",
         options: [
           "a) Es ist im Preis inbegriffen.",
           "b) Es wird von der Schule ausgeliehen.",
@@ -551,7 +634,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
       },
       {
         id: "b1t5-q4",
-        text: "4. Wann bekommt man die Gebühr vollständig zurück?",
+        text: "30. Wann bekommt man die Gebühr vollständig zurück?",
         options: [
           "a) wenn man in einen anderen Kurs wechselt",
           "b) wenn der Kurs wegen zu weniger Anmeldungen nicht stattfindet",
@@ -581,7 +664,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
     questions: [
       {
         id: "b2t3-q1",
-        text: "1. Warum wurden in den neunziger Jahren viele Nachtzüge eingestellt?",
+        text: "16. Warum wurden in den neunziger Jahren viele Nachtzüge eingestellt?",
         options: [
           "a) weil die Fahrgäste lieber im Liegen reisten",
           "b) weil schnelle Tagverbindungen und billige Flüge ihnen die Kunden nahmen",
@@ -593,7 +676,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
       },
       {
         id: "b2t3-q2",
-        text: "2. Was kritisiert der Text?",
+        text: "17. Was kritisiert der Text?",
         options: [
           "a) dass die Preise stark schwanken und die Betten oft ausgebucht sind",
           "b) dass es zu wenige Fahrgäste gibt",
@@ -605,7 +688,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
       },
       {
         id: "b2t3-q3",
-        text: "3. Was fordern die Befürworter außer Geld für neue Wagen?",
+        text: "18. Was fordern die Befürworter außer Geld für neue Wagen?",
         options: [
           "a) mehr Werbung in den Medien",
           "b) ein gemeinsames Buchungssystem für mehrere Länder",
@@ -617,21 +700,21 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
       },
       {
         id: "b2t3-q4",
-        text: "4. Welche Länder haben laut Text neue Nachtzug-Verbindungen bestellt?",
+        text: "19. Welche Länder haben laut Text neue Nachtzug-Verbindungen bestellt?",
         options: ["a) Österreich, Schweden und Frankreich", "b) Deutschland, Polen und Italien", "c) Spanien, Portugal und Griechenland"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — النص ذكر النمسا والسويد وفرنسا.",
       },
       {
         id: "b2t3-q5",
-        text: "5. Warum sind beliebte Abteile oft Monate vorher ausgebucht?",
+        text: "20. Warum sind beliebte Abteile oft Monate vorher ausgebucht?",
         options: ["a) weil es zu wenige Wagen gibt", "b) weil die Preise besonders niedrig sind", "c) weil die Züge zu langsam fahren"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — عدد العربيات قليل، وطلب العربيات الجديدة بياخد سنين.",
       },
       {
         id: "b2t3-q6",
-        text: "6. Was erschwert laut Text die Buchung über mehrere Länder?",
+        text: "21. Was erschwert laut Text die Buchung über mehrere Länder?",
         options: ["a) drei verschiedene Websites und teilweise doppelte Zahlung", "b) fehlende Kreditkarten", "c) Sprachprobleme am Schalter"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — لازم تدور على ٣ مواقع وتدفع مرتين في بعض الأحيان.",
@@ -642,10 +725,13 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
     id: "b2-teil4",
     level: "B2",
     part: 4,
-    title: "B2 – Lesen Teil 4 (تدريب بنمط الامتحان): أربعة أيام عمل في الأسبوع",
+    title:
+      "B2 – Lesen Teil 4 (تدريب بنمط الامتحان): أربعة أيام عمل في الأسبوع",
     instruction_ar:
-      "اقرأ الآراء من a إلى e، وحدد الرأي اللي يناسب كل عنوان. رأي واحد مش مستخدم. النصوص تدريب على نمط الامتحان.",
-    passage: `a) Vier Tage arbeiten, aber dieselbe Menge schaffen – das halte ich für eine Illusion. In meinem Beruf kann ich Aufgaben nicht schneller erledigen, nur weil ich weniger Zeit habe. Am Ende nimmt man die Arbeit mit nach Hause, und niemand bezahlt sie. (Marek, Leipzig)
+      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي اللي يناسبها. رأيين مش هتستخدمهم.",
+    passage: `Acht Meinungen: Vier Tage arbeiten, fünf bezahlt bekommen?
+
+a) Vier Tage arbeiten, aber dieselbe Menge schaffen – das halte ich für eine Illusion. In meinem Beruf kann ich Aufgaben nicht schneller erledigen, nur weil ich weniger Zeit habe. Am Ende nimmt man die Arbeit mit nach Hause, und niemand bezahlt sie. (Marek, Leipzig)
 
 b) Für mich war der zusätzliche freie Tag der Wendepunkt. Arzttermine, Haushalt, der Weg zur Kita – alles, was früher in den Abend gequetscht wurde, hat jetzt Platz. Ich bin abends deutlich ruhiger, und mein Sohn merkt das auch. (Tanja, Kassel)
 
@@ -653,42 +739,55 @@ c) Bei uns wurde die Umstellung von der Geschäftsleitung beschlossen, ohne die 
 
 d) Natürlich verdiene ich jetzt zwanzig Prozent weniger. Das war mir vorher klar, und ich habe mich bewusst dafür entschieden: Ich brauche das Geld nicht für ein größeres Auto, sondern für Zeit. Wer das anders sieht, soll es anders machen. (Ines, Freiburg)
 
-e) Ich glaube nicht, dass das Modell flächendeckend funktioniert. In einem Handwerksbetrieb mit acht Leuten erwarten die Kunden, dass jemand von Montag bis Freitag erreichbar ist. Wir könnten höchstens abwechselnd schließen – und das kostet Aufträge. (Bernd, Erfurt)`,
+e) Ich glaube nicht, dass das Modell flächendeckend funktioniert. In einem Handwerksbetrieb mit acht Leuten erwarten die Kunden, dass jemand von Montag bis Freitag erreichbar ist. Wir könnten höchstens abwechselnd schließen – und das kostet Aufträge. (Bernd, Erfurt)
+
+f) In unserer Kita hängt alles an der Personaldecke. Wir müssen fünf Tage abdecken, und wir finden schon jetzt niemanden für die Nachmittage. Vier Tage pro Person wären schön – aber nur mit zusätzlichem Personal, und das bezahlt uns niemand. (Sonja, Bremen)
+
+g) In der Steuerberatung ist das kein Thema für das ganze Jahr: Von Januar bis April arbeiten wir ohnehin sechs Tage. Von Mai bis Dezember könnte ich mir einen freien Freitag gut vorstellen – nur müssten die Fristen der Mandanten dann anders geplant werden. (Paul, Hannover)
+
+h) Ich studiere und arbeite zwanzig Stunden pro Woche. Vier Arbeitstage passen perfekt zu meinem Stundenplan: drei Tage Bücher, ein Tag Büro, ein Tag frei. Für mich ist das keine Frage von Produktivität, sondern von Planung. (Aylin, Münster)`,
     questions: [
       {
         id: "b2t4-q1",
         text: "22. Der freie Tag entlastet den Alltag mit Kindern.",
-        options: ["a", "b", "c", "d", "e"],
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — تانيا بتتكلم عن ابنها والمواعيد والروضة، والراحة النفسية اللي حسّت بيها.",
+        explanation_ar: "الإجابة (b) — تانيا بتتكلم عن ابنها ومواعيد الروضة والدكتور، والراحة اللي بقت حاسة بيها.",
       },
       {
         id: "b2t4-q2",
         text: "23. Die Umstellung muss mit den Mitarbeitenden abgestimmt werden.",
-        options: ["a", "b", "c", "d", "e"],
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — رولف بيقول القرار اتاخد من فوق من غير سؤال الفرق، والنتيجة استقالات.",
+        explanation_ar: "الإجابة (c) — رولف بيقول القرار اتاخد من غير سؤال الفرق، والنتيجة استقالات وروح سيئة.",
       },
       {
         id: "b2t4-q3",
         text: "24. Wer weniger arbeitet, verdient auch weniger.",
-        options: ["a", "b", "c", "d", "e"],
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — إينيس بتقول صريح إن دخلها قل ٢٠٪ وهي اختارت كده بنفسها.",
       },
       {
         id: "b2t4-q4",
         text: "25. In kleinen Handwerksbetrieben ist das Modell kaum umsetzbar.",
-        options: ["a", "b", "c", "d", "e"],
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 4,
         explanation_ar: "الإجابة (e) — بيرند بيشرح إن العميل عايز حد متاح من الاتنين للجمعة، والقفل بيخسّره شغل.",
       },
       {
         id: "b2t4-q5",
         text: "26. Wer weniger arbeitet, nimmt am Ende Arbeit mit nach Hause, die niemand bezahlt.",
-        options: ["a", "b", "c", "d", "e"],
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — ماريك بيقول إن الشغل مش بيخلص أسرع، فبيتاخد البيت من غير مقابل.",
+      },
+      {
+        id: "b2t4-q6",
+        text: "27. Diese Person sagt, dass für das Modell zusätzliches Personal nötig wäre.",
+        options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
+        correctIndex: 5,
+        explanation_ar: "الإجابة (f) — سونيا بتقول إن أربع أيام ممكنة بس بـ«zusätzlichem Personal» ومحدش بيدفع له.",
       },
     ],
   },
@@ -698,7 +797,7 @@ e) Ich glaube nicht, dass das Modell flächendeckend funktioniert. In einem Hand
     part: 5,
     title: "B2 – Lesen Teil 5 (تدريب بنمط الامتحان): لائحة استخدام مكتبة",
     instruction_ar:
-      "اقرأ البنود من لائحة المكتبة، واختار العنوان المناسب لكل بند من العناوين a إلى h. أربع عناوين مش هتستخدم.",
+      "اقرأ البنود من لائحة المكتبة، واختار العنوان المناسب لكل بند من العناوين a إلى h. خمس عناوين مش هتستخدم.",
     passage: `Inhaltsverzeichnis der Benutzungsordnung
 
 a) Öffnungszeiten
@@ -714,37 +813,28 @@ h) Datenschutz
 
 § 13 Wer ein Medium nach Ablauf der Leihfrist zurückgibt, zahlt 1,50 Euro pro angefangene Woche und Medium. Der Betrag ist auf 15 Euro pro Medium begrenzt. Bei mehr als 30 Euro offenen Gebühren wird die Ausleihe gesperrt.
 
-§ 14 Der Bibliotheksausweis ist nicht übertragbar. Der Verlust ist unverzüglich zu melden. Bis zur Meldung haftet die ausleihende Person für alle Medien, die auf den Ausweis gebucht werden.
-
-§ 15 Gruppenräume können höchstens drei Stunden pro Tag gebucht werden; eine Verlängerung ist am Servicetresen möglich, wenn der Raum frei bleibt. In den Lesesälen sind Getränke nur in geschlossenen Behältern erlaubt, Speisen sind nicht gestattet.`,
+§ 14 Der Bibliotheksausweis ist nicht übertragbar. Der Verlust ist unverzüglich zu melden. Bis zur Meldung haftet die ausleihende Person für alle Medien, die auf den Ausweis gebucht werden.`,
     questions: [
       {
         id: "b2t5-q1",
-        text: "27. § 12",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "28. § 12",
+        options: ["a) Öffnungszeiten", "b) Anmeldung und Bibliotheksausweis", "c) Ausleihe und Leihfristen", "d) Rückgabe und Mahngebühren", "e) Arbeitsplätze und Gruppenräume", "f) Kopieren und Drucken", "g) Veranstaltungen", "h) Datenschutz"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — البند عن مدة الإعارة (٤ أسابيع) والتمديد مرتين، وده عنوان Ausleihe und Leihfristen.",
+        explanation_ar: "الإجابة (c) — البند عن مدة الإعارة (٤ أسابيع) والتمديد مرتين = Ausleihe und Leihfristen.",
       },
       {
         id: "b2t5-q2",
-        text: "28. § 13",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "29. § 13",
+        options: ["a) Öffnungszeiten", "b) Anmeldung und Bibliotheksausweis", "c) Ausleihe und Leihfristen", "d) Rückgabe und Mahngebühren", "e) Arbeitsplätze und Gruppenräume", "f) Kopieren und Drucken", "g) Veranstaltungen", "h) Datenschutz"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١.٥٠ يورو في الأسبوع بحد ١٥)، وده Rückgabe und Mahngebühren.",
+        explanation_ar: "الإجابة (d) — البند عن الغرامة عند التأخير (١.٥٠ يورو في الأسبوع بحد ١٥) = Rückgabe und Mahngebühren.",
       },
       {
         id: "b2t5-q3",
-        text: "29. § 14",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "30. § 14",
+        options: ["a) Öffnungszeiten", "b) Anmeldung und Bibliotheksausweis", "c) Ausleihe und Leihfristen", "d) Rückgabe und Mahngebühren", "e) Arbeitsplätze und Gruppenräume", "f) Kopieren und Drucken", "g) Veranstaltungen", "h) Datenschutz"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البند عن كارنيه المكتبة وإنه مش ينتقل لغيره والمسؤولية عند الفقد، وده Anmeldung und Bibliotheksausweis.",
-      },
-      {
-        id: "b2t5-q4",
-        text: "30. § 15",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
-        correctIndex: 4,
-        explanation_ar: "الإجابة (e) — البند عن حجز غرف المجموعات والقراءة، وده Arbeitsplätze und Gruppenräume.",
+        explanation_ar: "الإجابة (b) — البند عن كارنيه المكتبة وإنه مش ينتقل لغيره = Anmeldung und Bibliotheksausweis.",
       },
     ],
   },

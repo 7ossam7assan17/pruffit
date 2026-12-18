@@ -66,10 +66,10 @@ export default function PreiseClient() {
             <ul className="mt-4 space-y-2 text-sm text-slate-600">
               {SUBSCRIPTION_FEATURES.map((feature) => (
                 <li key={feature}>
-                  {/* B1/B2 are Latin runs inside an Arabic sentence: isolated so the
-                      brackets around them keep their Arabic direction. */}
-                  {feature.split(/(B1|B2)/g).map((chunk, i) =>
-                    chunk === "B1" || chunk === "B2" ? (
+                  {/* "(B1 و B2)" is one isolated LTR run so the two levels keep
+                      their written order inside the Arabic sentence. */}
+                  {feature.split(/(\(B1 و B2\))/g).map((chunk, i) =>
+                    chunk === "(B1 و B2)" ? (
                       <bdi key={i} dir="ltr">{chunk}</bdi>
                     ) : (
                       <span key={i}>{chunk}</span>

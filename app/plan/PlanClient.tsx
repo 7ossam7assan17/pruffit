@@ -10,7 +10,7 @@ import { allCards, dueCards } from "@/lib/cards";
 import { averagePct, buildWeek, sectionPriority, SECTION_DE, SECTION_NAME_AR, type PlanTask } from "@/lib/plan";
 import { SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mark from "@/app/components/Mark";
-import { LEIL_DE, leilIntroAr } from "@/lib/persona";
+import { LEIL_DE } from "@/lib/persona";
 
 const STORAGE_KEY = "pruffit.plan.v1";
 

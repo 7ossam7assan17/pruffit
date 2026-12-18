@@ -239,12 +239,12 @@ export default function SprechenClient() {
         <section className="lg:col-span-6 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2 py-2 rounded-md mb-4">
-              تمرين تسخين — مش جزء رسمي
+              تمرين تسخين — مش محتسب في الدرجة
             </span>
             <h1 className="text-lg font-bold mb-4">قدّم نفسك (Sich vorstellen)</h1>
             <p className="text-xs text-slate-500 leading-relaxed mb-4 bg-slate-50 border border-slate-200 rounded-lg p-2">
-              ده تسخين للسانك قبل الامتحان: تقديم نفسك مش جزء من Goethe B1 الرسمي. الجزء الرسمي الأول في B1 هو
-              التخطيط المشترك (gemeinsam planen) — موجود في{" "}
+              التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen، بس مش بيتحسب في الدرجة. الجزء
+              الرسمي الأول اللي بيتحسب هو التخطيط المشترك (gemeinsam planen) — موجود في{" "}
               <Link href="/sprechen/planen" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
               <Link href="/pruefer" className="text-blue-600 font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
               ترتيب الامتحان كامل.

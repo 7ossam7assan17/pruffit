@@ -32,63 +32,63 @@ Aussagen:
       {
         id: "m2-b2t1-q1",
         text: "1. Diese Person hat das Gerät ganz aufgegeben.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — ميريام بتقول إنها استغنت عن الموبايل من سنة ومندمانة.",
       },
       {
         id: "m2-b2t1-q2",
         text: "2. Diese Person braucht es beruflich, weil sich Pläne kurzfristig ändern.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — توبياس ممرض وجدول الشغل بيتغير دايمًا، فلازم يكون متاح.",
       },
       {
         id: "m2-b2t1-q3",
         text: "3. Diese Person hat in der Familie Regeln für die Nutzung aufgestellt.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — آنا حطت قواعد في البيت (مفيش موبايل على السفرة ولا في أوضة النوم).",
       },
       {
         id: "m2-b2t1-q4",
         text: "4. Diese Person nutzt es vor allem zum Lernen einer Sprache.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — بيدرو استخدمه في تعلم الألماني: قاموس وبودكاست ومترجم.",
       },
       {
         id: "m2-b2t1-q5",
         text: "5. Diese Person vermisst eine Funktion des Geräts.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — ميريام بتقول اللي بيوحشها هو الموسيقى في الطريق للشغل.",
       },
       {
         id: "m2-b2t1-q6",
         text: "6. Diese Person findet es unfair, dass Menschen mit einem guten Leben zum Verzicht raten.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — بيدرو شايف إن اللي عايشين مرتاحين مش من حقهم يقولوا للناس استغنوا عنه.",
       },
       {
         id: "m2-b2t1-q7",
         text: "7. Diese Person sagt, dass die Regeln zu Hause besser funktionieren als in anderen Familien.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — آنا بتقول إنهم بيتخانقوا أقل بكتير من صاحباتها.",
       },
       {
         id: "m2-b2t1-q8",
         text: "8. Diese Person schläft besser, seit sie das Gerät nicht mehr nutzt.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — ميريام بتنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل بالليل.",
       },
       {
         id: "m2-b2t1-q9",
         text: "9. Diese Person meint, das Problem sei nicht das Gerät, sondern die Erwartung, immer erreichbar zu sein.",
-        options: ["a", "b", "c", "d"],
+        options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — توبياس بيقول المشكلة مش في الجهاز لكن في توقع إنك ترد دايمًا.",
       },
@@ -110,51 +110,43 @@ Was bleibt am Ende? Eine Untersuchung unter Rückkehrerinnen und Rückkehrern ze
     questions: [
       {
         id: "m2-b2t2-q1",
-        text: "1. Was ist laut der Koordinatorin das größte Problem für neue Austauschstudierende?",
-        options: ["a) die Sprache", "b) ein Zimmer zu finden", "c) die Anmeldung an der Universität"],
+        text: "10. Was ist laut der Koordinatorin das größte Problem für neue Austauschstudierende?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — قالت إن المشكلة الأساسية السكن مش اللغة.",
       },
       {
         id: "m2-b2t2-q2",
-        text: "2. Warum sind manche im ersten Semester überfordert?",
-        options: [
-          "a) weil sie Kurse und Fristen selbst organisieren müssen",
-          "b) weil die Kurse zu schwer sind",
-          "c) weil es keine Mentorinnen gibt",
-        ],
+        text: "11. Warum sind manche im ersten Semester überfordert?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — النظام بيسيب اختيار الكورسات والمواعيد على الطالب نفسه.",
       },
       {
         id: "m2-b2t2-q3",
-        text: "3. Was ist laut der Untersuchung der größte Gewinn?",
-        options: [
-          "a) die fachlichen Kenntnisse",
-          "b) die Sprachkenntnisse",
-          "c) der Umgang mit Unsicherheit",
-        ],
+        text: "12. Was ist laut der Untersuchung der größte Gewinn?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — الدراسة قالت إن أهم مكسب هو القدرة على التعامل مع عدم اليقين.",
       },
       {
         id: "m2-b2t2-q4",
-        text: "4. Wie viele Austauschstudierende nimmt die Universität Bergen jedes Jahr auf?",
-        options: ["a) rund 200", "b) rund 400", "c) rund 600"],
+        text: "13. Wie viele Austauschstudierende nimmt die Universität Bergen jedes Jahr auf?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — النص بيقول rund 400 Austauschstudierende.",
       },
       {
         id: "m2-b2t2-q5",
-        text: "5. Wo wohnen viele Studierende, die erst im August ankommen?",
-        options: ["a) im Hostel", "b) bei Gastfamilien", "c) im Studentenwohnheim"],
+        text: "14. Wo wohnen viele Studierende, die erst im August ankommen?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — لأن الشقق قليلة، بيفضلوا في الهوستل أسابيع.",
       },
       {
         id: "m2-b2t2-q6",
-        text: "6. Seit wann gibt es das Mentorprogramm?",
-        options: ["a) seit einem Jahr", "b) seit zwei Jahren", "c) seit fünf Jahren"],
+        text: "15. Seit wann gibt es das Mentorprogramm?",
+        options: ["a) Fatima", "b) Tim", "c) Yara", "d) Simon", "e) Amélie", "f) Deniz"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — seit zwei Jahren.",
       },
@@ -176,7 +168,7 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
     questions: [
       {
         id: "m2-b2t3-q1",
-        text: "1. Warum sind Bäume laut dem Text wichtig für die Gesundheit?",
+        text: "16. Warum sind Bäume laut dem Text wichtig für die Gesundheit?",
         options: [
           "a) weil sie Wasser speichern",
           "b) weil sie die Temperatur senken",
@@ -187,7 +179,7 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
       },
       {
         id: "m2-b2t3-q2",
-        text: "2. Warum werden trotzdem Bäume gefällt?",
+        text: "17. Warum werden trotzdem Bäume gefällt?",
         options: [
           "a) weil die Stadt kein Geld für Pflege hat und Wurzeln Leitungen beschädigen",
           "b) weil die Bürger es fordern",
@@ -198,7 +190,7 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
       },
       {
         id: "m2-b2t3-q3",
-        text: "3. Was schlagen die Fachleute vor?",
+        text: "18. Was schlagen die Fachleute vor?",
         options: [
           "a) jeden Baum zu retten",
           "b) jeden Verlust am selben Ort auszugleichen",
@@ -209,21 +201,21 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
       },
       {
         id: "m2-b2t3-q4",
-        text: "4. Um wie viel kühler ist eine Straße mit alten Bäumen?",
+        text: "19. Um wie viel kühler ist eine Straße mit alten Bäumen?",
         options: ["a) bis zu zwei Grad", "b) bis zu fünf Grad", "c) bis zu zehn Grad"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — لحد ٥ درجات أقل بعد الضهر.",
       },
       {
         id: "m2-b2t3-q5",
-        text: "5. Welche Gruppen leiden laut Text besonders unter Hitze?",
+        text: "20. Welche Gruppen leiden laut Text besonders unter Hitze?",
         options: ["a) ältere Menschen und kleine Kinder", "b) Studenten", "c) Autofahrer"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — الحرارة بتتعب كبار السن والأطفال الصغار أكتر.",
       },
       {
         id: "m2-b2t3-q6",
-        text: "6. Wie lange dauert es, bis eine junge Eiche Schatten wirft?",
+        text: "21. Wie lange dauert es, bis eine junge Eiche Schatten wirft?",
         options: ["a) wenige Jahre", "b) Jahrzehnte", "c) ein Jahr"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — محتاجة عشرات السنين، والوقت ده هو اللي ناقص في الأحياء الأكثر حرّاً.",
@@ -236,7 +228,7 @@ Fachleute schlagen deshalb einen anderen Weg vor: nicht jeden Baum retten, aber 
     part: 4,
     title: "B2 · Teil 4 — نص 1 من 1 — آراء: تقصير سنوات الدراسة",
     instruction_ar:
-      "اقرأ الآراء من a إلى e، وحدد الرأي المناسب لكل عنوان. رأي واحد مش مستخدم.",
+      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي اللي يناسبها. رأيين مش هتستخدمهم.",
     passage: `a) Ich habe selbst in zwölf Jahren Abitur gemacht und später in einem dreizehnjährigen System studiert. Der Unterschied lag nicht im Wissen, sondern im Tempo. Wer ein Jahr mehr hat, kann ein Fach, das ihm schwerfällt, wirklich lernen, statt es nur zu überstehen. (Katrin, Jena)
 
 b) Unsere Firma stellt jedes Jahr Auszubildende ein. Mit dreizehn Jahren Schule kommen sie mit neunzehn, und das ist ein gutes Alter: Sie sind reifer, können besser planen und brechen seltener ab. Wer mit siebzehn anfängt, braucht oft länger. (Herr Adeyemi, Personalchef)
@@ -245,42 +237,55 @@ c) Die Debatte ist doch scheinheilig. Niemand sagt, was in dem zusätzlichen Jah
 
 d) Ich war mit siebzehn fertig und bin sofort ins Ausland gegangen. Das war die beste Entscheidung meines Lebens: Ich habe ein Jahr gearbeitet, eine Sprache gelernt und erst danach studiert. Ohne das frühe Ende hätte ich das nie gemacht. (Yusuf, Hamburg)
 
-e) Was oft vergessen wird: Das zusätzliche Jahr kostet die Eltern Geld und den Staat Geld, und die Betroffenen verlieren ein Jahr Gehalt. Wenn das Ergebnis nur ein bisschen mehr Freizeit ist, ist das ein teurer Kompromiss. (Markus, Leipzig)`,
+e) Was oft vergessen wird: Das zusätzliche Jahr kostet die Eltern Geld und den Staat Geld, und die Betroffenen verlieren ein Jahr Gehalt. Wenn das Ergebnis nur ein bisschen mehr Freizeit ist, ist das ein teurer Kompromiss. (Markus, Leipzig)
+
+f) Frau Kolb, Lehrerin in Göttingen: Ich unterrichte seit zwanzig Jahren in der Oberstufe. Die Schülerinnen und Schüler, die ein Jahr länger bleiben, sind nicht besser — sie sind müder. Viele wissen mit sechzehn noch nicht, was sie wollen; ein Jahr mehr Schule löst das nicht, ein Pflichtpraktikum schon.
+
+g) Herr Brandt, Kiel: Mein Sohn ist mit siebzehn fertig geworden und hat eine Ausbildung angefangen. Er verdient seitdem sein eigenes Geld und ist stolzer als je zuvor. Ein weiteres Jahr Schule hätte ich ihm nicht zugemutet.
+
+h) Nora, 22, Wien: Ich habe beide Systeme erlebt: In Österreich war ich mit achtzehn fertig, in Deutschland hätte ich ein Jahr länger gebraucht. Rückblickend war das österreichische System für mich besser, weil ich früher selbst entscheiden konnte, was ich studiere.`,
     questions: [
       {
         id: "m2-b2t4-q1",
-        text: "1. Mit mehr Zeit kann man ein schwieriges Fach wirklich lernen.",
-        options: ["a", "b", "c", "d", "e"],
+        text: "22. Mit mehr Zeit kann man ein schwieriges Fach wirklich lernen.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 0,
         explanation_ar: "الإجابة (a) — كاترين بتقول إن الفرق مش في المعرفة لكن في السرعة، والسنة الزيادة بتخليك تتعلم بجد.",
       },
       {
         id: "m2-b2t4-q2",
-        text: "2. Ältere Auszubildende brechen die Ausbildung seltener ab.",
-        options: ["a", "b", "c", "d", "e"],
+        text: "23. Ältere Auszubildende brechen die Ausbildung seltener ab.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 1,
         explanation_ar: "الإجابة (b) — مدير التوظيف بيقول إن اللي بيبدأوا في ١٩ بيكونوا أنضج وبيعملوا استمرارية أكتر.",
       },
       {
         id: "m2-b2t4-q3",
-        text: "3. Es kommt nicht auf die Zahl der Jahre, sondern auf den Unterricht an.",
-        options: ["a", "b", "c", "d", "e"],
+        text: "24. Es kommt nicht auf die Zahl der Jahre, sondern auf den Unterricht an.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 2,
         explanation_ar: "الإجابة (c) — سابينه بتقول النقاش مش عن السنوات لكن عن جودة التدريس.",
       },
       {
         id: "m2-b2t4-q4",
-        text: "4. Ein früher Abschluss hat mir ein Jahr im Ausland ermöglicht.",
-        options: ["a", "b", "c", "d", "e"],
+        text: "25. Ein früher Abschluss hat mir ein Jahr im Ausland ermöglicht.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — يوسف خلص في ١٧ وسافر واشتغل واتعلم لغة قبل الجامعة.",
       },
       {
         id: "m2-b2t4-q5",
-        text: "5. Das zusätzliche Jahr kostet Geld und ein Jahr Gehalt.",
-        options: ["a", "b", "c", "d", "e"],
+        text: "26. Das zusätzliche Jahr kostet Geld und ein Jahr Gehalt.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 4,
         explanation_ar: "الإجابة (e) — ماركوس بيتكلم عن التكلفة على الأهل والدولة وفقدان سنة دخل.",
+      },
+      {
+        id: "m2-b2t4-q6",
+        text: "27. Diese Person sagt, dass ein Pflichtpraktikum mehr bringt als ein zusätzliches Schuljahr.",
+        options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
+        correctIndex: 5,
+        explanation_ar: "الإجابة (f) — المدرسة كولب بتقول إن سنة زيادة مش الحل، والتدريب العملي الإلزامي هو الحل.",
       },
     ],
   },
@@ -290,7 +295,7 @@ e) Was oft vergessen wird: Das zusätzliche Jahr kostet die Eltern Geld und den 
     part: 5,
     title: "B2 · Teil 5 — نص 1 من 1 — لائحة سكن مشترك",
     instruction_ar:
-      "اقرأ بنود لائحة المبنى واختار العنوان المناسب لكل بند من العناوين a إلى h. أربع عناوين مش هتستخدم.",
+      "اقرأ بنود لائحة المبنى واختار العنوان المناسب لكل بند من العناوين a إلى h. خمس عناوين مش هتستخدم.",
     passage: `Inhaltsverzeichnis der Hausordnung
 
 a) Ruhezeiten
@@ -312,29 +317,29 @@ h) Schlüssel und Zugang
     questions: [
       {
         id: "m2-b2t5-q1",
-        text: "26. § 8",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "28. § 8",
+        options: ["a) Ruhezeiten", "b) Mülltrennung und Entsorgung", "c) Fahrräder und Keller", "d) Renovierung bei Auszug", "e) Haustiere", "f) Besuch und Übernachtung", "g) Waschmaschine und Trockner", "h) Schlüssel und Zugang"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — البند عن أوقات الهدوء من ١٠ لـ٧ والأحد، وده Ruhezeiten.",
+        explanation_ar: "الإجابة (a) — البند عن أوقات الهدوء من ١٠ لـ٧ والأحد = Ruhezeiten.",
       },
       {
         id: "m2-b2t5-q2",
-        text: "27. § 9",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "29. § 9",
+        options: ["a) Ruhezeiten", "b) Mülltrennung und Entsorgung", "c) Fahrräder und Keller", "d) Renovierung bei Auszug", "e) Haustiere", "f) Besuch und Übernachtung", "g) Waschmaschine und Trockner", "h) Schlüssel und Zugang"],
         correctIndex: 5,
-        explanation_ar: "الإجابة (f) — البند عن الزوار والمبيت، وده Besuch und Übernachtung.",
+        explanation_ar: "الإجابة (f) — البند عن الزوار والمبيت = Besuch und Übernachtung.",
       },
       {
         id: "m2-b2t5-q3",
-        text: "28. § 10",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "30. § 10",
+        options: ["a) Ruhezeiten", "b) Mülltrennung und Entsorgung", "c) Fahrräder und Keller", "d) Renovierung bei Auszug", "e) Haustiere", "f) Besuch und Übernachtung", "g) Waschmaschine und Trockner", "h) Schlüssel und Zugang"],
         correctIndex: 6,
-        explanation_ar: "الإجابة (g) — البند عن غرفة الغسيل والمواعيد والدفتر، وده Waschmaschine und Trockner.",
+        explanation_ar: "الإجابة (g) — البند عن غرفة الغسيل والدفتر = Waschmaschine und Trockner.",
       },
       {
         id: "m2-b2t5-q4",
-        text: "29. § 11",
-        options: ["a", "b", "c", "d", "e", "f", "g", "h"],
+        text: "31. § 11",
+        options: ["a) Ruhezeiten", "b) Mülltrennung und Entsorgung", "c) Fahrräder und Keller", "d) Renovierung bei Auszug", "e) Haustiere", "f) Besuch und Übernachtung", "g) Waschmaschine und Trockner", "h) Schlüssel und Zugang"],
         correctIndex: 3,
         explanation_ar: "الإجابة (d) — البند عن حالة الشقة عند الخروج والدهان، وده Renovierung bei Auszug.",
       },

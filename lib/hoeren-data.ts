@@ -193,10 +193,10 @@ export const TEXTS_B2: HoerenText[] = [
     items: [
       {
         id: "b2-2-a",
-        question: "Laut der Studie sind Radfahrer zufriedener mit dem Arbeitsweg als Autofahrer.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Was zeigt die neue Studie?",
+        options: ["a) Radfahrer sind mit ihrem Arbeitsweg zufriedener als Autofahrer.", "b) Autofahrer kommen im Durchschnitt schneller zur Arbeit.", "c) Immer weniger Menschen fahren mit dem Rad zur Arbeit."],
         correctIndex: 0,
-        explanation_ar: "صح — الدراسة بتقول إن راكب العجلة في المتوسط أكثر رضا عن طريقه للشغل من سواق العربية.",
+        explanation_ar: "الإجابة (a) — النص بيقول إن اللي بيروح بالعجلة أكثر رضا عن طريقه من سواقين العربيات.",
       },
       {
         id: "b2-2-b",
@@ -321,24 +321,24 @@ export const TEXTS_TEIL3: HoerenText[] = [
     items: [
       {
         id: "b1t3-1-a",
-        question: "Warum kann Nadja morgen nicht kommen?",
-        options: ["a) Sie muss arbeiten.", "b) Sie ist krank.", "c) Sie fährt in den Urlaub."],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — مديرها تعب وهي لازم تاخد الشيفت الصبح، يعني شغل.",
+        question: "Nadja kann morgen nicht zum Treffen kommen, weil sie krank ist.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — مديرها هو اللي تعب، وهي هتاخد الشيفت الصبح.",
       },
       {
         id: "b1t3-1-b",
-        question: "Was schlägt Nadja vor?",
-        options: ["a) am Freitag um sechs im Café", "b) am Samstag bei ihr zu Hause", "c) ein Telefonat am Abend"],
+        question: "Nadja schlägt Freitag um sechs im Café am Markt vor.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — اقترحت الجمعة الساعة ٦ في القهوة اللي جنب السوق.",
+        explanation_ar: "صح — اقترحت الجمعة الساعة ستة في القهوة اللي جنب السوق.",
       },
       {
         id: "b1t3-1-c",
-        question: "Wo will Nadja sich treffen?",
-        options: ["a) im Café am Markt", "b) bei ihr zu Hause", "c) in der Sprachschule"],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — قالت Café am Markt (القهوة اللي جنب السوق).",
+        question: "Nadja möchte das Treffen in der Sprachschule machen.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — قالت Café am Markt، مش المدرسة.",
       },
     ],
   },
@@ -353,31 +353,31 @@ export const TEXTS_TEIL3: HoerenText[] = [
     items: [
       {
         id: "b1t3-2-a",
-        question: "Warum schließt das Schwimmbad früher?",
-        options: ["a) wegen einer Reinigung des Beckens", "b) weil das Wasser gewechselt wird", "c) wegen eines Feiertags"],
-        correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الإعلان قال weil das Wasser gewechselt wird (تغيير المياه).",
+        question: "Das Schwimmbad schließt heute ausnahmsweise schon um 19 Uhr.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 0,
+        explanation_ar: "صح — الإعلان بيقول إنه يقفل النهاردة بدري الساعة سبعة.",
       },
       {
         id: "b1t3-2-b",
-        question: "Was passiert mit den Jahreskarten?",
-        options: ["a) Sie werden ungültig.", "b) Man muss sie neu kaufen.", "c) Sie bleiben gültig."],
-        correctIndex: 2,
-        explanation_ar: "الإجابة (c) — الإعلان طمّن إن الاشتراكات السنوية مش هتتأثر.",
+        question: "Die Gäste müssen das Becken zehn Minuten vorher verlassen.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — مطلوب يسيبوا الحوض قبلها بخمستاشر دقيقة.",
       },
       {
         id: "b1t3-2-c",
-        question: "Wann müssen die Gäste das Becken verlassen?",
-        options: ["a) um 18:45 Uhr", "b) um 19:00 Uhr", "c) um 19:15 Uhr"],
-        correctIndex: 0,
-        explanation_ar: "الإجابة (a) — لازم يسيبوا المسبح قبل الإغلاق بربع ساعة، والإغلاق ١٩:٠٠.",
+        question: "Die Jahreskarten verlieren ihre Gültigkeit.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        correctIndex: 1,
+        explanation_ar: "خطأ — الإعلان بيطمن إن الكروت السنوية مش هتتأثر.",
       },
       {
         id: "b1t3-2-d",
-        question: "Welches Becken ist morgen früh geschlossen?",
-        options: ["a) das Lehrbecken", "b) das Sportbecken", "c) beide Becken"],
+        question: "Das Sportbecken ist morgen früh geöffnet.",
+        options: ["Richtig (صح)", "Falsch (خطأ)"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — Sportbecken مقفول بكرة الصبح، أما Lehrbecken بيفتح من ٧.",
+        explanation_ar: "خطأ — حوض الرياضة مقفول الصبح، واللي بيفتح الساعة سبعة هو حوض التعليم.",
       },
     ],
   },
@@ -397,10 +397,10 @@ export const TEXTS_TEIL4: HoerenText[] = [
     items: [
       {
         id: "b1t4-1-a",
-        question: "Man soll mindestens einmal pro Stunde aufstehen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Was empfiehlt der Vortrag für Menschen, die viel sitzen?",
+        options: ["a) mindestens einmal pro Stunde aufzustehen", "b) nur noch im Stehen zu arbeiten", "c) jeden Tag eine Stunde Sport zu machen"],
         correctIndex: 0,
-        explanation_ar: "صح — المتحدث قال لازم تقوم على الأقل مرة كل ساعة، حتى لو دقيقتين.",
+        explanation_ar: "الإجابة (a) — النص بينصح بالوقوف مرة على الأقل كل ساعة.",
       },
       {
         id: "b1t4-1-b",
@@ -436,10 +436,10 @@ export const TEXTS_TEIL4: HoerenText[] = [
     items: [
       {
         id: "b1t4-2-a",
-        question: "Frau Albrecht fährt schneller mit dem Rad als mit dem Bus.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Wie kommt Frau Albrecht zur Arbeit?",
+        options: ["a) schneller mit dem Rad als mit dem Bus", "b) mit dem Bus, weil das schneller ist", "c) zu Fuß"],
         correctIndex: 0,
-        explanation_ar: "صح — الباص كان بياخد ٥٠ دقيقة والعجلة ٣٥ دقيقة.",
+        explanation_ar: "الإجابة (a) — بتقول إن العجلة أسرع لها من الأتوبيس.",
       },
       {
         id: "b1t4-2-b",
@@ -480,10 +480,10 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
     items: [
       {
         id: "b2-4-a",
-        question: "Laut dem Vortrag fehlt den meisten Menschen vor allem freie Zeit.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Was sagt der Redner über die Zeit von Freiwilligen?",
+        options: ["a) Den meisten Menschen fehlt vor allem freie Zeit.", "b) Entscheidend ist die Regelmäßigkeit, nicht die Menge der freien Stunden.", "c) Wer sich engagiert, hat danach mehr Freizeit."],
         correctIndex: 1,
-        explanation_ar: "خطأ — المتحدث قال المشكلة مش كمية الوقت الحر، لكن الانتظام. اللي بيتطوع بانتظام بيحس إنه بينظم وقته أحسن.",
+        explanation_ar: "الإجابة (b) — بيقول المهم مش عدد الساعات الفاضية، لكن الانتظام.",
       },
       {
         id: "b2-4-b",
@@ -551,10 +551,10 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
     items: [
       {
         id: "b2-5-a",
-        question: "Offene Regale zum Selbstabfüllen funktionieren bei allen Produkten gleich gut.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Bei welchen Produkten funktionieren die offenen Regale gut?",
+        options: ["a) bei Fleisch und Milchprodukten", "b) bei Nüssen und Müsli", "c) bei allen Produkten gleich gut"],
         correctIndex: 1,
-        explanation_ar: "خطأ — بتنجح مع المكسرات والحبوب، لكن صعب مع اللحمة والألبان بسبب قواعد النظافة.",
+        explanation_ar: "الإجابة (b) — بتقول إنها بتنجح مع المكسرات والجرانولا، وصعبة مع اللحمة والألبان.",
       },
       {
         id: "b2-5-b",

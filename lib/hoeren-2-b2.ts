@@ -144,10 +144,10 @@ export const HOEREN_B2_2: HoerenText[] = [
     items: [
       {
         id: "m2-b2h6-a",
-        question: "Laut Frau Kessler warten viele Familien zu lange mit der Planung.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Was ist laut Frau Kessler der häufigste Fehler?",
+        options: ["a) Familien warten zu lange mit der Planung.", "b) Familien fragen zu früh nach Unterstützung.", "c) Familien sprechen zu wenig über die Kosten."],
         correctIndex: 0,
-        explanation_ar: "صح — قالت إنهم بيقولوا «لسه ماشية» لحد ما يحصل طارئ.",
+        explanation_ar: "الإجابة (a) — بتقول إنهم بيستنوا كتير لحد ما يحصل موقف طارئ.",
       },
       {
         id: "m2-b2h6-b",
@@ -179,10 +179,10 @@ export const HOEREN_B2_2: HoerenText[] = [
       },
       {
         id: "m2-b2h6-f",
-        question: "Frau Kessler sieht die Pflege vor allem als familiäres Problem.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Wie sieht Frau Kessler die Pflege?",
+        options: ["a) als reines Familienproblem", "b) als gesellschaftliches Problem", "c) als Frage des Geldes"],
         correctIndex: 1,
-        explanation_ar: "خطأ — هي قالت إنه مشكلة مجتمعية مش أسرية بس، لأن تلات أرباع الرعاية بتقع على الستات.",
+        explanation_ar: "الإجابة (b) — بتقول صريح إنها مشكلة مجتمع مش مشكلة عيلة بس.",
       },
     ],
   },
@@ -197,10 +197,10 @@ export const HOEREN_B2_2: HoerenText[] = [
     items: [
       {
         id: "m2-b2h7-a",
-        question: "Die Mitbewohnerin braucht ein Zimmer, das sie schließen kann.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        question: "Was braucht die Mitbewohnerin?",
+        options: ["a) ein Zimmer, das sie schließen kann", "b) einen größeren Balkon", "c) ein drittes Zimmer"],
         correctIndex: 0,
-        explanation_ar: "صح — بتشتغل من البيت يومين، فمحتاجة أوضة بقفل.",
+        explanation_ar: "الإجابة (a) — بتحتاج أوضة بابها بيتقفل عشان بتشتغل من البيت.",
       },
       {
         id: "m2-b2h7-b",
@@ -254,10 +254,10 @@ export const HOEREN_B2_2: HoerenText[] = [
     items: [
       {
         id: "m2-b2h8-a",
-        question: "Laut der Vortragenden haben die meisten Studierenden zu wenig Zeit.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
-        correctIndex: 1,
-        explanation_ar: "خطأ — قالت إنهم عندهم وقت أكتر مما بيفتكروا، بس مش شايفينه.",
+        question: "Was sagt Professorin Albrecht über die Zeit der Studierenden?",
+        options: ["a) Sie haben mehr Zeit, als sie denken.", "b) Sie haben tatsächlich zu wenig Zeit.", "c) Zeit spielt für das Studium keine Rolle."],
+        correctIndex: 0,
+        explanation_ar: "الإجابة (a) — بتقول إن معظمهم عندهم وقت أكتر مما فاكرين، بس مش شايفينه.",
       },
       {
         id: "m2-b2h8-b",

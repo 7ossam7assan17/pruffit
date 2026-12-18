@@ -30,6 +30,12 @@ const SAMPLE_PROMPTS: Record<string, string> = {
   B2: "Schreiben Sie einen Forumsbeitrag zum Thema 'Homeoffice – Vor- und Nachteile'. Äußern Sie Ihre Meinung, nennen Sie Gründe für die steigende Beliebtheit und machen Sie Vorschläge für eine gute Work-Life-Balance.",
 };
 
+// The writing module has a clock: 60 minutes at B1 (three tasks, the model
+// suggests 20/25/15) and 75 at B2 (two tasks, 50/25). A1 and A2 are not trained
+// here, so the timer stays off for them instead of inventing a number.
+const MODULE_MINUTES: Record<string, number> = { B1: 60, B2: 75 };
+const TASK_MINUTES: Record<string, number[]> = { B1: [20, 25, 15], B2: [50, 25] };
+
 export default function GraderClient() {
   const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
   const [taskPrompt, setTaskPrompt] = useState(SAMPLE_PROMPTS.B1);
@@ -41,6 +47,21 @@ export default function GraderClient() {
   const [taskId, setTaskId] = useState("");
   const [showModel, setShowModel] = useState(false);
   const [limitNote, setLimitNote] = useState("");
+  const [secondsLeft, setSecondsLeft] = useState(0);
+  const [running, setRunning] = useState(false);
+
+  const moduleMinutes = MODULE_MINUTES[level] ?? 0;
+
+  useEffect(() => {
+    setSecondsLeft(moduleMinutes * 60);
+    setRunning(false);
+  }, [moduleMinutes]);
+
+  useEffect(() => {
+    if (!running || secondsLeft <= 0) return;
+    const tick = setInterval(() => setSecondsLeft((left) => (left > 0 ? left - 1 : 0)), 1000);
+    return () => clearInterval(tick);
+  }, [running, secondsLeft]);
 
   // The weekly plan deep-links a level with #b1 or #b2.
   useEffect(() => {
@@ -125,6 +146,16 @@ export default function GraderClient() {
             <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
+            {moduleMinutes > 0 && (
+              <span
+                className={`text-xs font-mono min-h-11 px-4 py-2 rounded-full font-bold ${
+                  secondsLeft === 0 ? "bg-rose-100 text-rose-700" : "bg-slate-100"
+                }`}
+                title="وقت موديول الكتابة"
+              >
+                {String(Math.floor(secondsLeft / 60)).padStart(2, "0")}:{String(secondsLeft % 60).padStart(2, "0")}
+              </span>
+            )}
             <SectionChip section="schreiben" />
             <AuthStatus />
           </div>
@@ -219,18 +250,41 @@ export default function GraderClient() {
           <div>
             <div className="flex justify-between items-center mb-2">
               <label className="text-sm font-semibold">إجابتك بالألمانية:</label>
-              <span className="text-xs text-slate-500">{wordCount} كلمة</span>
+              <span className="text-xs text-slate-500">
+                {wordCount} كلمة
+                {(() => {
+                  const picked = tasksFor(level).find((task) => task.id === taskId);
+                  if (!picked) return null;
+                  return (
+                    <span className={wordCount >= picked.minWords ? " text-emerald-700 font-bold" : " text-amber-700 font-bold"}>
+                      {" "}/ الحد الأدنى {picked.minWords}
+                    </span>
+                  );
+                })()}
+              </span>
             </div>
             <textarea
               dir="ltr"
               spellCheck={false}
               rows={9}
               value={studentText}
-              onChange={(e) => setStudentText(e.target.value)}
+              onChange={(e) => {
+                setStudentText(e.target.value);
+                if (!running && e.target.value.trim()) setRunning(true);
+              }}
               className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
               placeholder="Liebe/r …, ich hoffe, es geht dir gut ..."
             />
           </div>
+
+          {moduleMinutes > 0 && (
+            <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
+              موديول الكتابة في جوته <bdi dir="ltr">{moduleMinutes}</bdi> دقيقة للمهام كلها (
+              <bdi dir="ltr">{TASK_MINUTES[level].map((m, i) => `Aufgabe ${i + 1}: ${m}`).join(" · ")}</bdi>).
+              المؤقت فوق بيبدأ من أول ما تكتب، وبيقف لو خلص الوقت — زي الامتحان.
+              {secondsLeft === 0 ? " خلص الوقت: كمّل براحتك، بس دي مش محاولة بالوقت." : ""}
+            </p>
+          )}
 
           <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
             الدرجة دي <strong>تدريب</strong>، مش درجة جوته. التصحيح مبني على معايير التقييم الأربعة اللي جوته بتقيس

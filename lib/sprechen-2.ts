@@ -15,10 +15,10 @@ export const SPRECHEN_TASKS_2: SprechenTask2[] = [
     id: "m2-b1-sp1",
     level: "B1",
     part: 1,
-    titleAr: "Teil 1 — تعارف",
+    titleAr: "Teil 1 — تخطيط مشترك",
     taskDe:
-      "Stellen Sie sich vor: Name, Alter, woher Sie kommen, wo Sie wohnen, was Sie arbeiten oder studieren, welche Sprachen Sie sprechen und was Sie in der Freizeit machen. Danach stellen Sie dem Prüfer zwei Fragen.",
-    pointsAr: ["عرّف بنفسك في جمل كاملة", "اتكلم عن شغلك أو دراستك", "اسأل سؤالين عن الممتحن"],
+      "Sie und Ihr Partner möchten für den Deutschkurs ein Fest organisieren. Planen Sie gemeinsam: Wann und wo findet das Fest statt, was bringt jeder mit, und wie viel darf es kosten? Machen Sie Vorschläge, reagieren Sie auf die Vorschläge des Partners und einigen Sie sich am Ende.",
+    pointsAr: ["اقترح مكان وميعاد", "رد على اقتراح الطرف التاني", "اتفقوا على قرار في الآخر"],
     minutes: 3,
   },
   {
@@ -35,11 +35,11 @@ export const SPRECHEN_TASKS_2: SprechenTask2[] = [
     id: "m2-b1-sp3",
     level: "B1",
     part: 3,
-    titleAr: "Teil 3 — التخطيط المشترك",
+    titleAr: "Teil 3 — علّق على عرض الشريك واسأل سؤال",
     taskDe:
-      "Sie und Ihr Partner möchten für die Klasse ein Abschiedsfest organisieren. Planen Sie gemeinsam: Wann und wo findet das Fest statt, was bringen die Leute mit, und wie viel darf es kosten? Machen Sie Vorschläge und reagieren Sie auf die Vorschläge des Partners.",
-    pointsAr: ["اقترح مكان وميعاد", "اتفق على التفاصيل", "رد على اقتراحات الطرف التاني"],
-    minutes: 4,
+      "Ihre Partnerin hat zum Thema „Sport im Alltag“ präsentiert. Kommentieren Sie die Präsentation: Was hat Ihnen gefallen, was würden Sie anders machen, und was fehlt Ihnen? Stellen Sie danach eine Frage zum Thema Ihrer Partnerin.",
+    pointsAr: ["قول إيه اللي عجبك في العرض", "قول إيه اللي كنت هتعمله غير كده", "اسأل سؤال واحد عن الموضوع"],
+    minutes: 2,
   },
   {
     id: "m2-b2-sp1",

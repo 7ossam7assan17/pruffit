@@ -153,11 +153,8 @@ body {
 .hd-hero header a:first-of-type { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
 .hd-hero {
-  background:
-    radial-gradient(120% 90% at 85% -10%, rgb(47 107 255 / 0.28), transparent 60%),
-    radial-gradient(90% 70% at 0% 0%, rgb(200 163 90 / 0.10), transparent 55%),
-    var(--ink);
-  color: #fff;
+  background: var(--surface);
+  color: var(--ink);
 }
 
 .hd-wordmark {
@@ -179,7 +176,7 @@ body {
 .hd-lead {
   font-size: var(--t-4);
   line-height: 1.6;
-  color: rgb(255 255 255 / 0.72);
+  color: var(--muted);
   font-weight: 400;
 }
 
@@ -231,10 +228,12 @@ body {
   border: 0;
 }
 
-/* القرص غامق دايماً: نصوصه بيضا، فلازم يفضل على أرضية غامقه */
+/* كارت الدرجة: أرضية بيضا، حد رمادي فاتح وظل خفيف. الأرقام غامقة والحلقة بالأزرق */
 .hd-dial-panel {
-  background: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: 0.875rem;
+  box-shadow: 0 18px 40px -34px rgb(10 18 32 / 0.45);
   justify-self: center;
 }
 
@@ -244,13 +243,21 @@ body {
   border-radius: 0.75rem;
 }
 
+/* الكارت البطل فاتح كمان، بأزرق فاتح جدًا عشان يفرق عن كارت المجاني الأبيض */
 .hd-plan-strong {
-  background:
-    radial-gradient(120% 100% at 100% 0%, rgb(47 107 255 / 0.16), transparent 55%),
-    var(--ink);
-  border: 1px solid rgb(200 163 90 / 0.45);
+  background: #f6f9ff;
+  border: 1px solid var(--accent);
   border-radius: 0.75rem;
-  box-shadow: 0 30px 70px -50px rgb(10 18 32 / 0.85);
+  color: var(--ink);
+  box-shadow: 0 24px 60px -46px rgb(37 88 214 / 0.75);
+}
+
+/* نصوص العرض التأسيسي جوه الكارت الفاتح: لون صريح بدل الشفافية، عشان التباين */
+.hd-plan-strong .opacity-70,
+.hd-plan-strong .opacity-60,
+.hd-plan-strong .opacity-45 {
+  opacity: 1;
+  color: var(--muted);
 }
 
 /* بادج واحد، طاير على الحد العلوي للكارت البطل */
@@ -266,19 +273,13 @@ body {
   border-radius: 999px;
 }
 
-/* عرض التأسيس جوه الكارت الغامق: بياخد لون الكارت بدل الأزرق الفاتح */
-.hd-plan-strong .bg-blue-50 {
-  background: rgb(200 163 90 / 0.14) !important;
-  color: #f4e8cd !important;
-}
-
+/* الشهادة: كريمي فاتح جدًا وحد ذهبي رفيع، والختم والتفاصيل بالذهبي */
 .hd-cert {
-  background:
-    linear-gradient(180deg, #121c2e 0%, #0d1524 100%);
+  background: #fffdf9;
   border: 1px solid rgb(200 163 90 / 0.55);
   border-radius: 0.75rem;
-  color: #fff;
-  box-shadow: 0 24px 60px -40px rgb(10 18 32 / 0.9);
+  color: var(--ink);
+  box-shadow: 0 20px 50px -42px rgb(10 18 32 / 0.55);
 }
 
 @keyframes hd-draw {
@@ -336,4 +337,25 @@ footer nav a {
 html,
 body {
   overflow-x: clip;
+}
+
+/* The certificate is one sheet: the module cards, the grade table, the notes
+   and the signature block with the seal all have to land on the same page, so
+   the print dialog gets a slightly smaller copy instead of spilling the seal
+   onto a second sheet. */
+@media print {
+  .certificate-sheet {
+    zoom: 0.86;
+  }
+  @page {
+    margin: 9mm;
+  }
+  /* The site footer is navigation, not part of the certificate. */
+  footer {
+    display: none;
+  }
+  html,
+  body {
+    background: #fff;
+  }
 }
