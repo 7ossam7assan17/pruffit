@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 
 import { READING_TESTS } from "@/lib/lesen-data";
 import { READING_EXTRA } from "@/lib/lesen-extra";
-import { ALL_TEXTS } from "@/lib/hoeren-data";
+import { READING_EXTRA_3 } from "@/lib/lesen-extra-3";
+import { PRACTICE_TEXTS } from "@/lib/hoeren-data";
 import { consumeServerUsage } from "@/lib/server-usage";
 
 // The answer key stays here. The pages ship the text and the options only, and
@@ -10,14 +11,14 @@ import { consumeServerUsage } from "@/lib/server-usage";
 // never for the whole paper.
 
 const LESEN_KEY = new Map<string, { correctIndex: number; why: string }>();
-for (const test of [...READING_TESTS, ...READING_EXTRA]) {
+for (const test of [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3]) {
   for (const question of test.questions) {
     LESEN_KEY.set(question.id, { correctIndex: question.correctIndex, why: question.explanation_ar });
   }
 }
 
 const HOEREN_KEY = new Map<string, { correctIndex: number; why: string }>();
-for (const text of ALL_TEXTS) {
+for (const text of PRACTICE_TEXTS) {
   for (const item of text.items) {
     HOEREN_KEY.set(item.id, { correctIndex: item.correctIndex, why: item.explanation_ar });
   }

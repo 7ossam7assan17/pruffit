@@ -1,4 +1,5 @@
 import { TEXTS_B2_FULL } from "./hoeren-b2-extra";
+import { TEXTS_EXTRA_2 } from "./hoeren-extra-2";
 // Listening exercises, shared by the Hören page and the timed mock exam.
 export interface HoerenItem {
   id: string;
@@ -580,6 +581,10 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
 
 // The page and the drill both read this: B1 Teil 1, then the B2 practice texts.
 export const ALL_TEXTS: HoerenText[] = [...TEXTS, ...TEXTS_TEIL2, ...TEXTS_TEIL3, ...TEXTS_TEIL4, ...TEXTS_B2, ...TEXTS_B2_EXTRA, ...TEXTS_B2_FULL];
+
+// The practice page shows the extra recordings too; the timed exam keeps its own
+// paper, so ALL_TEXTS stays exactly the bank the exam paper was built from.
+export const PRACTICE_TEXTS: HoerenText[] = [...ALL_TEXTS, ...TEXTS_EXTRA_2];
 
 // The B2 practice texts are grouped by the official part number, but the array
 // keeps them in the order they were written, so sort for display.

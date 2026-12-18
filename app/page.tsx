@@ -9,7 +9,7 @@ import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { READING_TESTS } from "@/lib/lesen-data";
-import { ALL_TEXTS } from "@/lib/hoeren-data";
+import { PRACTICE_TEXTS } from "@/lib/hoeren-data";
 import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
@@ -48,7 +48,7 @@ const SAMPLE_ITEMS = [1, 2, 3]
 // than the platform actually holds. Nothing here is typed in by hand.
 const STATS = [
   { n: READING_TESTS.reduce((sum, test) => sum + test.questions.length, 0), label: "سؤال قراءة" },
-  { n: ALL_TEXTS.reduce((sum, text) => sum + text.items.length, 0), label: "سؤال استماع" },
+  { n: PRACTICE_TEXTS.reduce((sum, text) => sum + text.items.length, 0), label: "سؤال استماع" },
   { n: SCHREIBEN_TASKS.length, label: "موضوع كتابة" },
   { n: ALL_WORTBILDER.length, label: "كلمة بصورتها" },
 ];

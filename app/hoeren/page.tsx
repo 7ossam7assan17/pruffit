@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { ALL_TEXTS } from "@/lib/hoeren-data";
+import { PRACTICE_TEXTS } from "@/lib/hoeren-data";
 
 import HoerenClient, { type PublicHoerenText } from "./HoerenClient";
 
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // The answer key stays on the server: the browser gets the transcript, the
 // questions and the options, and asks for the key after it answers.
 function publicTexts(): PublicHoerenText[] {
-  return ALL_TEXTS.map((text) => ({
+  return PRACTICE_TEXTS.map((text) => ({
     id: text.id,
     level: text.level,
     part: text.part,

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { READING_TESTS } from "@/lib/lesen-data";
 import { READING_EXTRA } from "@/lib/lesen-extra";
+import { READING_EXTRA_3 } from "@/lib/lesen-extra-3";
 import { textsForLevel } from "@/lib/hoeren-data";
 import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
@@ -32,7 +33,7 @@ function poolFor(level: PlanLevel): LevelPool {
     href: "/hoeren",
   }));
 
-  const lesen = [...READING_TESTS, ...READING_EXTRA]
+  const lesen = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3]
     .filter((test) => test.level === level)
     .map((test) => ({ id: test.id, title: test.title, href: "/lesen" }));
 
