@@ -7,7 +7,7 @@ import CertQr from "@/app/components/CertQr";
 import CertStamp from "@/app/components/CertStamp";
 import MobileMenu from "@/app/components/MobileMenu";
 import { allResults, percentOf, type SavedResult } from "@/lib/results";
-import { GRADES, PASS_PERCENT, gradeFor, passed } from "@/lib/goethe";
+import { PASS_PERCENT, gradeFor, passed } from "@/lib/goethe";
 import { supabase } from "@/lib/supabase";
 
 // Goethe issues one certificate per module passed, and the four together make
@@ -97,7 +97,7 @@ export default function ZertifikatClient() {
           <p className="text-sm text-slate-600">بنقرا نتايجك…</p>
         ) : (
           <>
-            <div className="certificate-sheet relative overflow-hidden rounded-sm border border-slate-300 bg-white px-8 py-10 print:border-slate-400 print:px-6 print:py-7">
+            <div className="certificate-sheet relative overflow-hidden rounded-sm border border-slate-300 bg-white px-8 py-10 print:flex print:flex-col print:border-slate-400 print:px-6 print:py-7">
               {/* the faint embossed mark, kept behind the head of the sheet and clear of the tables */}
               <div
                 aria-hidden="true"
@@ -106,7 +106,7 @@ export default function ZertifikatClient() {
                 <CertStamp size={360} tilt={0} grain={false} level={level} uid="emboss" className="cert-emboss" />
               </div>
 
-              <div className="relative">
+              <div className="relative print:flex-1">
                 <div className="text-center">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.42em] text-slate-500">PrüfFit</p>
                   <h1 className="mt-5 text-[27px] font-normal leading-snug tracking-tight text-slate-900">{`شهادات جاهزية امتحان جوته B1`}</h1>
@@ -180,30 +180,7 @@ export default function ZertifikatClient() {
                   </button>
                 )}
 
-                <div className="mt-8 border-t border-slate-200 pt-5">
-                  <p className="text-xs font-semibold text-slate-900">التقديرات الرسمية</p>
-                  <ul className="mt-2 space-y-1 text-xs font-normal text-slate-600">
-                    {GRADES.map((grade) => (
-                      <li key={grade.key}>
-                        <span dir="ltr">{grade.de}</span> — {grade.ar}:{" "}
-                        <bdi dir="ltr">
-                          {grade.key === "nicht-bestanden" ? `0 – ${PASS_PERCENT - 1}` : `${grade.min} – ${grade.key === "sehr-gut" ? 100 : GRADES[GRADES.indexOf(grade) - 1].min - 1}`}
-                        </bdi>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="mt-3 text-xs font-normal leading-6 text-slate-600">
-                    في القراءة والاستماع <bdi dir="ltr">30</bdi> سؤال، كل سؤال <bdi dir="ltr">3.33</bdi> نقطة: يعني{" "}
-                    <bdi dir="ltr">18</bdi> صح = <bdi dir="ltr">60</bdi> بالظبط، و<bdi dir="ltr">27</bdi> صح ={" "}
-                    <bdi dir="ltr">90</bdi>. الدرجة اللي فوق محسوبة بنفس النسبة من عدد أسئلة التدريب اللي عملته.
-                  </p>
-                  <p className="mt-2 text-xs font-normal leading-6 text-slate-600">
-                    صلاحية الشهادة: شهادات معهد جوته بلا حد زمني — مش بتنتهي. وشهادة PrüfFit هنا تقدير جاهزية من
-                    منصة تدريب مستقلة، مش شهادة رسمية من معهد جوته ومش بديل عن امتحان Goethe-Zertifikat.
-                  </p>
-                </div>
-
-                <div className="mt-10 flex flex-wrap items-end justify-between gap-8 border-t border-slate-300 pt-8 print:mt-6 print:pt-5">
+                <div className="mt-10 flex flex-wrap items-end justify-between gap-8 border-t border-slate-300 pt-8 print:absolute print:inset-x-6 print:bottom-5 print:mt-0 print:pt-5">
                   <div className="min-w-[120px]">
                     <p className="text-[11px] font-normal text-slate-500">رقم الشهادة</p>
                     <p className="mt-1 font-mono text-sm font-semibold text-slate-900" dir="ltr">{serial}</p>

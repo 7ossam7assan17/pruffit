@@ -346,6 +346,9 @@ body {
 @media print {
   .certificate-sheet {
     zoom: 0.86;
+    /* the sheet keeps the height of the page so the foot sits at the bottom
+       instead of leaving a blank half page under the frame */
+    min-height: 312mm;
   }
   @page {
     margin: 9mm;
