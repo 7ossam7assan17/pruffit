@@ -540,7 +540,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
   },
   {
     id: "infinitivkonstruktionen",
-    labelDe: "Infinitivkonstruktionen",
+    labelDe: "Infinitivsätze",
     labelAr: "تركيبات المصدر",
     gruppe: "verben",
     level: "B2",

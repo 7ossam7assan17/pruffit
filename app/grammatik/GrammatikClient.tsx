@@ -65,6 +65,11 @@ function wrapLabel(label: string): string[] {
     }
     if (best) return best;
   }
+  // German compounds read better split at a hyphen than in the middle of a stem.
+  const hyphen = label.lastIndexOf("-", Math.ceil(label.length / 2) + 3);
+  if (hyphen > 3 && hyphen < label.length - 4) {
+    return [label.slice(0, hyphen + 1), label.slice(hyphen + 1)];
+  }
   const cut = Math.ceil(label.length / 2);
   return [`${label.slice(0, cut)}-`, label.slice(cut)];
 }
