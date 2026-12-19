@@ -6,6 +6,7 @@ export default function SiteFooter() {
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-slate-500">
         <div className="min-w-0">
           <p>PrüfFit — منصة تدريب مستقلة، مش تابعة لمعهد جوته.</p>
+          <p className="mt-1 text-xs leading-6">بنها، محافظة القليوبية، مصر</p>
           <p className="mt-1 text-xs leading-6">
             للتواصل:{" "}
             <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="hover:text-slate-800 hover:underline">
