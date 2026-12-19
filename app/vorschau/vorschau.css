@@ -203,20 +203,6 @@ body:has(.pf2) footer {
 }
 
 /* ---------- slogan band ---------- */
-.pf2-slogan {
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 1.6rem 1.5rem;
-  text-align: center;
-}
-.pf2-slogan p {
-  margin: 0;
-  font-size: 1.28rem;
-  font-weight: 500;
-  color: var(--ink);
-  line-height: 1.6;
-}
-
 /* ---------- three tilted cards ---------- */
 .pf2-row {
   max-width: 1080px;

@@ -127,10 +127,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="hd-slogan">
-        <p>محدش بيسمعك تعالى احنا هنسمعك ونعلمك</p>
-      </section>
-
       {/* 1b — proof, quiet: real counts from the content, no invented logos */}
       <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-8">
         <div className="hd-wrap">

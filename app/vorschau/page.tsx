@@ -20,8 +20,6 @@ const t2 = TEXTS.find((text) => text.id === "t2")!;
 const lesen = READING_TESTS.find((test) => test.id === "b1-teil1")!;
 const schreiben = SCHREIBEN_TASKS.find((task) => task.id === "b1s1")!;
 
-const SLOGAN = "محدش بيسمعك تعالى احنا هنسمعك ونعلمك";
-
 const NAV = [
   { href: "/lesen", label: "القراءة" },
   { href: "/hoeren", label: "الاستماع" },
@@ -75,10 +73,6 @@ export default function VorschauHome() {
           ))}
           <p className="pf2-card-meta">سؤال 1 من 10 · تسمع النص مرتين</p>
         </article>
-      </section>
-
-      <section className="pf2-slogan">
-        <p>{SLOGAN}</p>
       </section>
 
       <section className="pf2-row">
