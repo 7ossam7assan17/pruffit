@@ -9,6 +9,7 @@ import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
 import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
+import { micErrorMessage } from "@/lib/mic";
 
 const LEVEL = "B1" as const;
 const MAX_TURNS = 4;
@@ -172,10 +173,8 @@ export default function Teil2Client() {
       recorder.start();
       setSeconds(0);
       setStatus("recording");
-    } catch {
-      setError(
-        "المتصفح مش مسموح له بالميكروفون. اضغط على أيقونة القفل جنب العنوان، اسمح بالميكروفون، وبعدها جرّب تاني.",
-      );
+    } catch (error) {
+      setError(micErrorMessage(error));
       setStatus("idle");
     }
   }

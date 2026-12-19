@@ -10,6 +10,7 @@ import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
 import SloganBand from "@/app/components/SloganBand";
 import { SectionChip } from "@/app/components/Section";
+import { micErrorMessage } from "@/lib/mic";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -146,10 +147,8 @@ export default function SprechenClient() {
       recorder.start();
       setSeconds(0);
       setStatus("recording");
-    } catch {
-      setError(
-        "الميكروفون مقفول. دوس على القفل اللي جنب العنوان، اسمح بالميكروفون، وجرّب تاني.",
-      );
+    } catch (error) {
+      setError(micErrorMessage(error));
       setStatus("idle");
     }
   }

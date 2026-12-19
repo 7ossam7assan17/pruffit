@@ -21,6 +21,7 @@ import { saveResult } from "@/lib/results";
 import { recordWrong } from "@/lib/fehlerheft";
 import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
 import { toWav } from "@/lib/audio";
+import { micErrorMessage } from "@/lib/mic";
 
 // A grading call that never comes back must not trap a student mid-exam: every
 // request gets a deadline, and the caller shows the failure and moves on.
@@ -662,8 +663,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       recorderRef.current = recorder;
       recorder.start();
       setSpeaking(true);
-    } catch {
-      setSpeakingNote("مش قادر أوصل للمايك في المتصفح ده. سجّل من تليفونك.");
+    } catch (error) {
+      setSpeakingNote(micErrorMessage(error));
     }
   }
 

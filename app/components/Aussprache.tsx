@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { toWav } from "@/lib/audio";
+import { micErrorMessage, micUnavailable } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
 // Read the word or the sentence out loud and hear back which words came out
@@ -63,7 +64,7 @@ export default function Aussprache({
   async function start() {
     setError(null);
     setResult(null);
-    if (typeof window === "undefined" || !navigator.mediaDevices?.getUserMedia) {
+    if (micUnavailable()) {
       setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
       return;
     }
@@ -92,8 +93,8 @@ export default function Aussprache({
           return value + 1;
         });
       }, 1000);
-    } catch {
-      setError("مفيش إذن للمايك. اسمح للمتصفح بالمايك وجرّب تاني.");
+    } catch (error) {
+      setError(micErrorMessage(error));
     }
   }
 
