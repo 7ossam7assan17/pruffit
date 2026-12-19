@@ -134,10 +134,16 @@ export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
 // stays that way for a while. Asking again for every word costs the learner a
 // round trip of silence each time, so the browser voice is used straight away
 // for the next ten minutes.
+import { SPEECH_RATE } from "./speed";
+
 let ttsDownUntil = 0;
 const TTS_RETRY_MS = 10 * 60 * 1000;
 
-export async function speakGerman(text: string, onDone?: () => void): Promise<SpeakOutcome> {
+export async function speakGerman(
+  text: string,
+  onDone?: () => void,
+  options: { rate?: number } = {},
+): Promise<SpeakOutcome> {
   if (!text.trim()) {
     speechDetail = "empty-text";
     return "failed";
@@ -187,6 +193,10 @@ export async function speakGerman(text: string, onDone?: () => void): Promise<Sp
   // tap primed it in unlockAudio() before this await.
   const url = URL.createObjectURL(blob);
   el.src = url;
+  // The learner's chosen speed, times whatever this screen asked for. Slower
+  // speech is clearer German, not a different lesson.
+  const wanted = (options.rate ?? 1) * SPEECH_RATE;
+  el.playbackRate = Math.min(2, Math.max(0.5, wanted));
   el.onended = () => {
     URL.revokeObjectURL(url);
     onDone?.();
@@ -200,6 +210,11 @@ export async function speakGerman(text: string, onDone?: () => void): Promise<Sp
     speechDetail = "refused";
     return browserVoice(text, onDone) ? "browser" : "failed";
   }
+}
+
+// The slow replay some screens offer next to the normal one.
+export function speakGermanSlow(text: string, onDone?: () => void): Promise<SpeakOutcome> {
+  return speakGerman(text, onDone, { rate: 0.75 });
 }
 
 export function stopSpeaking(): void {

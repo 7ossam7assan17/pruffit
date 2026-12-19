@@ -11,6 +11,7 @@ import AskGrader from "@/app/components/AskGrader";
 import SloganBand from "@/app/components/SloganBand";
 import { SectionChip } from "@/app/components/Section";
 import { micErrorMessage } from "@/lib/mic";
+import { speakGerman, speakGermanSlow } from "@/lib/speech";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -241,6 +242,23 @@ export default function SprechenClient() {
 
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800">
               {TASK_DE}
+            </div>
+
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => void speakGerman(TASK_DE)}
+                className="min-h-11 rounded-xl bg-blue-700 px-4 text-xs font-bold text-white hover:bg-blue-800"
+              >
+                اسمع تاني
+              </button>
+              <button
+                type="button"
+                onClick={() => void speakGermanSlow(TASK_DE)}
+                className="min-h-11 rounded-xl border border-blue-300 bg-white px-4 text-xs font-bold text-blue-800"
+              >
+                اسمع ببطء
+              </button>
             </div>
 
             <div className="mt-4">

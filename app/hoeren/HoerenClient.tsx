@@ -38,6 +38,7 @@ function textsForLevel(all: PublicHoerenText[], level: "A1" | "A2" | "B1" | "B2"
 import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
+import { AUDIO_RATE } from "@/lib/speed";
 
 const MAX_PLAYS = 2;
 
@@ -194,6 +195,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
     setPlays((prev) => ({ ...prev, [textId]: (prev[textId] ?? 0) + 1 }));
     audio.currentTime = 0;
+    audio.playbackRate = AUDIO_RATE;
     void audio.play().catch(() => setMissing((prev) => ({ ...prev, [textId]: true })));
   }
 
