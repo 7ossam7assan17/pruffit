@@ -20,7 +20,7 @@ import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/fu
 import { saveResult } from "@/lib/results";
 import { recordWrong } from "@/lib/fehlerheft";
 import { consume, myAccess, reasonAr, type Access } from "@/lib/access";
-import { toWav } from "@/lib/audio";
+import { PcmRecorder } from "@/lib/recorder";
 import { micErrorMessage } from "@/lib/mic";
 
 // A grading call that never comes back must not trap a student mid-exam: every
@@ -204,8 +204,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
   }, []);
 
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
+  const recorderRef = useRef<PcmRecorder | null>(null);
 
   // The clock follows the paper, not the whole session: each part gets the time
   // the official exam gives it, and Hören runs as one 40-minute block because
@@ -647,25 +646,19 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
   async function startRecording(part: { key: string; titleDe: string; noteAr: string }) {
     setSpeakingNote("");
+    const recorder = PcmRecorder.create();
+    recorderRef.current = recorder;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      chunksRef.current = [];
-      recorder.ondataavailable = (event) => {
-        if (event.data.size > 0) chunksRef.current.push(event.data);
-      };
-      recorder.onstop = async () => {
-        stream.getTracks().forEach((track) => track.stop());
-        const blob = new Blob(chunksRef.current, { type: chunksRef.current[0]?.type || "audio/webm" });
-        await submitSpeaking(blob, part);
-      };
-      recorderRef.current = recorder;
-      recorder.start();
-      setSpeaking(true);
+      await recorder.start();
     } catch (error) {
+      recorderRef.current = null;
       setSpeakingNote(micErrorMessage(error));
+      return;
     }
+    recorder.onstop = async () => {
+      await submitSpeaking(recorder, part);
+    };
+    setSpeaking(true);
   }
 
   function stopRecording() {
@@ -673,10 +666,10 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
     setSpeaking(false);
   }
 
-  async function submitSpeaking(blob: Blob, part: { key: string; titleDe: string; noteAr: string }) {
+  async function submitSpeaking(recorder: PcmRecorder, part: { key: string; titleDe: string; noteAr: string }) {
     setBusy(`بحفظ تسجيل ${part.titleDe}…`);
     try {
-      const wav = await toWav(blob);
+      const wav = recorder.wav();
       const form = new FormData();
       form.append("audio", wav, "sprechen.wav");
       form.append("level", level);

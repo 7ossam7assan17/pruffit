@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import { toWav } from "@/lib/audio";
+import { PcmRecorder } from "@/lib/recorder";
 import { isInAppBrowser, micErrorMessage, micUnavailable } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
@@ -42,8 +42,7 @@ export default function Aussprache({
   const [repeatTarget, setRepeatTarget] = useState<string | null>(null);
   const [speaking, setSpeaking] = useState(false);
 
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
+  const recorderRef = useRef<PcmRecorder | null>(null);
   const timerRef = useRef<number | null>(null);
 
   const activeTarget = repeatTarget ?? target;
@@ -63,60 +62,47 @@ export default function Aussprache({
   useEffect(() => {
     return () => {
       if (timerRef.current) window.clearInterval(timerRef.current);
-      recorderRef.current?.stream.getTracks().forEach((track) => track.stop());
+      recorderRef.current?.stream?.getTracks().forEach((track) => track.stop());
     };
   }, []);
 
   async function start() {
     setError(null);
     setResult(null);
-    if (micUnavailable()) {
+    if (!PcmRecorder.supported()) {
       setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
       return;
     }
-    if (typeof MediaRecorder === "undefined") {
-      setError("المتصفح ده مش بيدعم تسجيل الصوت. حدّث iOS لآخر إصدار أو جرّب من Chrome.");
-      return;
-    }
+
+    // The AudioContext has to exist before the first await, or iOS no longer
+    // counts it as part of the tap and it never starts.
+    const recorder = PcmRecorder.create();
+    recorderRef.current = recorder;
+    recorder.onstop = () => {
+      void submit(recorder);
+    };
 
     // The permission is the one step that can fail for reasons the student owns,
     // so it is asked for alone and reported on its own.
-    let stream: MediaStream;
     try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      await recorder.start();
     } catch (error) {
+      recorderRef.current = null;
       setError(micErrorMessage(error));
       return;
     }
 
-    try {
-      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      chunksRef.current = [];
-      recorder.ondataavailable = (event) => {
-        if (event.data.size > 0) chunksRef.current.push(event.data);
-      };
-      recorder.onstop = () => {
-        stream.getTracks().forEach((track) => track.stop());
-        void submit(new Blob(chunksRef.current, { type: recorder.mimeType || "audio/webm" }));
-      };
-      recorder.start();
-      recorderRef.current = recorder;
-      setSeconds(0);
-      setStatus("recording");
-      timerRef.current = window.setInterval(() => {
-        setSeconds((value) => {
-          if (value + 1 >= MAX_SECONDS) {
-            stop();
-            return MAX_SECONDS;
-          }
-          return value + 1;
-        });
-      }, 1000);
-    } catch {
-      stream.getTracks().forEach((track) => track.stop());
-      setError("الميك اتفتح بس التسجيل نفسه مش بيشتغل على المتصفح ده. جرّب من Chrome أو حدّث iOS.");
-    }
+    setSeconds(0);
+    setStatus("recording");
+    timerRef.current = window.setInterval(() => {
+      setSeconds((value) => {
+        if (value + 1 >= MAX_SECONDS) {
+          stop();
+          return MAX_SECONDS;
+        }
+        return value + 1;
+      });
+    }, 1000);
   }
 
   function stop() {
@@ -131,9 +117,9 @@ export default function Aussprache({
     }
   }
 
-  async function submit(blob: Blob) {
+  async function submit(recorder: PcmRecorder) {
     try {
-      const wav = await toWav(blob);
+      const wav = recorder.wav();
       const form = new FormData();
       form.append("target", activeTarget);
       form.append("audio", wav, "aussprache.wav");
@@ -146,8 +132,12 @@ export default function Aussprache({
       }
       setResult(data as Result);
       setStatus("idle");
-    } catch {
-      setError("التسجيل مش وصل. جرّب تاني.");
+    } catch (error) {
+      setError(
+        error instanceof Error && error.name === "RecorderError"
+          ? "التسجيل مجاش من الميك. اقفل أي تطبيق تاني بيستخدم الميك وجرّب تاني."
+          : "التسجيل مش وصل. جرّب تاني.",
+      );
       setStatus("idle");
     }
   }

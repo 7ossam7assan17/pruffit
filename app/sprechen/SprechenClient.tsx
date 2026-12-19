@@ -4,7 +4,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { toWav } from "@/lib/audio";
+import { PcmRecorder } from "@/lib/recorder";
 import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
@@ -60,8 +60,7 @@ export default function SprechenClient() {
   const [audioUrl, setAudioUrl] = useState("");
   const [result, setResult] = useState<SprechenResult | null>(null);
 
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
+  const recorderRef = useRef<PcmRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const wavRef = useRef<Blob | null>(null);
   const urlRef = useRef("");
@@ -110,47 +109,35 @@ export default function SprechenClient() {
     wavRef.current = null;
     setAudioUrl("");
 
+    const recorder = PcmRecorder.create();
+    recorderRef.current = recorder;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      streamRef.current = stream;
-      chunksRef.current = [];
-
-      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      recorderRef.current = recorder;
-
-      recorder.ondataavailable = (event) => {
-        if (event.data.size > 0) chunksRef.current.push(event.data);
-      };
-
-      recorder.onstop = async () => {
-        stream.getTracks().forEach((track) => track.stop());
-        setStatus("processing");
-
-        const recorded = new Blob(chunksRef.current, {
-          type: chunksRef.current[0]?.type || "audio/webm",
-        });
-
-        try {
-          const wav = await toWav(recorded);
-          wavRef.current = wav;
-          const url = URL.createObjectURL(wav);
-          urlRef.current = url;
-          setAudioUrl(url);
-          setStatus("ready");
-        } catch {
-          setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
-          setStatus("idle");
-        }
-      };
-
-      recorder.start();
-      setSeconds(0);
-      setStatus("recording");
+      await recorder.start();
     } catch (error) {
+      recorderRef.current = null;
       setError(micErrorMessage(error));
       setStatus("idle");
+      return;
     }
+    streamRef.current = recorder.stream;
+
+    recorder.onstop = async () => {
+      setStatus("processing");
+      try {
+        const wav = recorder.wav();
+        wavRef.current = wav;
+        const url = URL.createObjectURL(wav);
+        urlRef.current = url;
+        setAudioUrl(url);
+        setStatus("ready");
+      } catch {
+        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setStatus("idle");
+      }
+    };
+
+    setSeconds(0);
+    setStatus("recording");
   }
 
   function stopRecording() {

@@ -4,7 +4,8 @@ import MobileMenu from "@/app/components/MobileMenu";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { toWav } from "@/lib/audio";
+import { micErrorMessage } from "@/lib/mic";
+import { PcmRecorder } from "@/lib/recorder";
 import { saveResult } from "@/lib/results";
 import TapWords from "@/app/components/TapWords";
 
@@ -132,8 +133,7 @@ export default function ModellsatzClient({
   const [sprechenScore, setSprechenScore] = useState<number | null>(null);
   const [sprechenError, setSprechenError] = useState("");
   const [sprechenCorrections, setSprechenCorrections] = useState<Correction[]>([]);
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
+  const recorderRef = useRef<PcmRecorder | null>(null);
 
   const [finalScores, setFinalScores] = useState<SectionScore[]>([]);
   const [wrongItems, setWrongItems] = useState<WrongItem[]>([]);
@@ -378,28 +378,29 @@ export default function ModellsatzClient({
 
   async function startRecording() {
     setSprechenError("");
+
+    const recorder = PcmRecorder.create();
+    recorderRef.current = recorder;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      recorderRef.current = recorder;
-      chunksRef.current = [];
-      recorder.ondataavailable = (event) => {
-        if (event.data.size > 0) chunksRef.current.push(event.data);
-      };
-      recorder.onstop = async () => {
-        stream.getTracks().forEach((track) => track.stop());
-        const blob = new Blob(chunksRef.current, { type: chunksRef.current[0]?.type || "audio/webm" });
-        const wav = await toWav(blob);
-        await submitSprechen(wav);
-      };
-      recorder.start();
-      setRecording(true);
-      setSprechenStatus("recording");
-    } catch {
-      setSprechenError("المتصفح مش مسموح له بالميكروفون. اسمح بالميكروفون وجرّب تاني.");
+      await recorder.start();
+    } catch (error) {
+      recorderRef.current = null;
+      setSprechenError(micErrorMessage(error));
       setSprechenStatus("idle");
+      return;
     }
+
+    recorder.onstop = async () => {
+      try {
+        await submitSprechen(recorder.wav());
+      } catch {
+        setSprechenError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setSprechenStatus("idle");
+      }
+    };
+
+    setRecording(true);
+    setSprechenStatus("recording");
   }
 
   function stopRecording() {

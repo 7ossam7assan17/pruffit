@@ -5,7 +5,8 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
-import { toWav } from "@/lib/audio";
+import { micErrorMessage } from "@/lib/mic";
+import { PcmRecorder } from "@/lib/recorder";
 import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import { speakGerman, stopSpeaking, unlockAudio } from "@/lib/speech";
@@ -68,8 +69,7 @@ export default function PrueferClient() {
   const [audioDown, setAudioDown] = useState(false);
 
   const historyRef = useRef<Turn[]>([]);
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
+  const recorderRef = useRef<PcmRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
 
   const config = level ? PRUEFER[level] : null;
@@ -157,38 +157,31 @@ export default function PrueferClient() {
   async function startRecording() {
     setError("");
     if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+
+    const recorder = PcmRecorder.create();
+    recorderRef.current = recorder;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      streamRef.current = stream;
-      chunksRef.current = [];
-      const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      recorderRef.current = recorder;
-
-      recorder.ondataavailable = (event) => {
-        if (event.data.size > 0) chunksRef.current.push(event.data);
-      };
-
-      recorder.onstop = async () => {
-        stream.getTracks().forEach((track) => track.stop());
-        setStatus("processing");
-        const recorded = new Blob(chunksRef.current, { type: chunksRef.current[0]?.type || "audio/webm" });
-        try {
-          const wav = await toWav(recorded);
-          await sendTurn(wav);
-        } catch {
-          setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
-          setStatus("idle");
-        }
-      };
-
-      recorder.start();
-      setSeconds(0);
-      setStatus("recording");
-    } catch {
-      setError("المتصفح مش مسموح له بالميكروفون. اضغط على أيقونة القفل جنب العنوان، اسمح بالميكروفون، وبعدها جرّب تاني.");
+      await recorder.start();
+    } catch (error) {
+      recorderRef.current = null;
+      setError(micErrorMessage(error));
       setStatus("idle");
+      return;
     }
+    streamRef.current = recorder.stream;
+
+    recorder.onstop = async () => {
+      setStatus("processing");
+      try {
+        await sendTurn(recorder.wav());
+      } catch {
+        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setStatus("idle");
+      }
+    };
+
+    setSeconds(0);
+    setStatus("recording");
   }
 
   function stopRecording() {

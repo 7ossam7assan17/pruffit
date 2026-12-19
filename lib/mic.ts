@@ -46,6 +46,8 @@ export function micErrorMessage(error: unknown): string {
       return "المتصفح مش هيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
     case "AbortError":
       return "التسجيل اتقطع. جرّب تاني.";
+    case "RecorderError":
+      return "الميك اتفتح، بس المتصفح مش بيدينا الصوت. اقفل أي تطبيق تاني بيستخدم الميك وجرّب تاني، ولو المشكلة فضلت حدّث iOS أو جرّب من Chrome.";
     default:
       return `مش عارفين نفتح الميك. ${stepsForIphone()}`;
   }
