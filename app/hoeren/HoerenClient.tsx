@@ -3,6 +3,7 @@
 import MobileMenu from "@/app/components/MobileMenu";
 import LimitNote from "@/app/components/LimitNote";
 import { consumeLimit } from "@/lib/limits";
+import { reportPlanActivity } from "@/lib/plan-activity";
 import { gradeFor, pointsFromItems } from "@/lib/goethe";
 
 import { useEffect, useRef, useState } from "react";
@@ -375,6 +376,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                       src={text.audioSrc}
                       preload="none"
                       onError={() => setMissing((prev) => ({ ...prev, [text.id]: true }))}
+                      onEnded={() => reportPlanActivity(`hoeren:${text.id}`)}
                       className="hidden"
                     />
                     {isMissing ? (

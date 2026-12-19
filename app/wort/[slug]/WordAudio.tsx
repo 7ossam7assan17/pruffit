@@ -3,8 +3,9 @@
 import { useState } from "react";
 
 import { speakGerman, unlockAudio } from "@/lib/speech";
+import { reportPlanActivity } from "@/lib/plan-activity";
 
-export default function WordAudio({ text }: { text: string }) {
+export default function WordAudio({ text, planKey }: { text: string; planKey?: string }) {
   const [state, setState] = useState<"idle" | "loading" | "failed">("idle");
 
   async function play() {
@@ -12,6 +13,8 @@ export default function WordAudio({ text }: { text: string }) {
     setState("loading");
     const outcome = await speakGerman(text, () => setState("idle"));
     setState(outcome === "failed" ? "failed" : "idle");
+    // the promise resolves when the clip finished playing, so this is real work
+    if (outcome !== "failed" && planKey) reportPlanActivity(planKey);
   }
 
   return (

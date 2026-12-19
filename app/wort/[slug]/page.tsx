@@ -110,10 +110,10 @@ export default async function WortPage({ params }: PageProps) {
           </div>
         </dl>
 
-        <WordAudio text={fullWord(wort)} />
+        <WordAudio text={fullWord(wort)} planKey={`wort:${slug}`} />
 
         <div className="mt-4">
-          <Aussprache target={fullWord(wort)} labelAr="نطق الكلمة" compact />
+          <Aussprache target={fullWord(wort)} labelAr="نطق الكلمة" compact planKey={`wort:${slug}`} />
         </div>
 
         <div className="mt-6 rounded-xl bg-slate-50 p-4">

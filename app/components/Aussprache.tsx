@@ -6,6 +6,7 @@ import { PcmRecorder } from "@/lib/recorder";
 import { toWav } from "@/lib/audio";
 import { isInAppBrowser, micErrorMessage } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
+import { reportPlanActivity } from "@/lib/plan-activity";
 
 // Read the word or the sentence out loud and hear back which words came out
 // wrong. The recording goes to the same provider the conversation lessons use,
@@ -31,10 +32,12 @@ export default function Aussprache({
   target,
   labelAr = "نطقك",
   compact = false,
+  planKey,
 }: {
   target: string;
   labelAr?: string;
   compact?: boolean;
+  planKey?: string;
 }) {
   const [status, setStatus] = useState<"idle" | "recording" | "processing">("idle");
   const [seconds, setSeconds] = useState(0);
@@ -138,6 +141,7 @@ export default function Aussprache({
       }
       setResult(data as Result);
       setStatus("idle");
+      if (planKey) reportPlanActivity(planKey);
     } catch (error) {
       setError(
         error instanceof Error && error.name === "RecorderError"

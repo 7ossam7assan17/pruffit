@@ -3,6 +3,7 @@
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useState } from "react";
+import { reportPlanActivity } from "@/lib/plan-activity";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
@@ -125,6 +126,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   async function answer(qid: string, choice: number) {
     if (key[qid]) return;
     setAnswers((prev) => ({ ...prev, [qid]: choice }));
+    reportPlanActivity(`lesen:${currentTest.id}`);
     try {
       const response = await fetch("/api/pruefen", {
         method: "POST",
@@ -247,73 +249,82 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
       </header>
 
       <div className="max-w-6xl mx-auto px-4 mt-6">
-        {/* Level, then part, then the texts of that part */}
-        <div className="space-y-4 mb-6">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-semibold text-slate-500 w-16">المستوى</span>
-            {(["A1", "A2", "B1", "B2"] as const).map((level) => (
-              <button
-                key={level}
-                onClick={() => {
-                  const first = ALL_TESTS.find((t) => t.level === level);
-                  if (first) handleSelectTest(first.id);
-                }}
-                className={`min-h-11 min-h-11 px-4 py-2 rounded-xl text-sm font-semibold border transition ${
-                  currentTest.level === level
-                    ? "bg-blue-600 text-white border-blue-600"
-                    : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
-                }`}
-              >
-                {level}
-              </button>
-            ))}
-          </div>
+        {/* Level, part and text stay one compact choice: the screen belongs to
+            the question, not to a wall of buttons. */}
+        <details className="mb-4 rounded-2xl border border-slate-200 bg-white">
+          <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-semibold text-slate-800">
+            <span className="min-w-0 truncate">
+              {currentTest.level} · Teil {currentTest.part} · {topicOf(currentTest)}
+            </span>
+            <span className="shrink-0 text-xs font-normal text-blue-700">غيّر النص</span>
+          </summary>
+          <div className="space-y-3 border-t border-slate-100 px-4 py-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="w-12 text-xs font-semibold text-slate-500">المستوى</span>
+              {(["A1", "A2", "B1", "B2"] as const).map((level) => (
+                <button
+                  key={level}
+                  onClick={() => {
+                    const first = ALL_TESTS.find((t) => t.level === level);
+                    if (first) handleSelectTest(first.id);
+                  }}
+                  className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold transition ${
+                    currentTest.level === level
+                      ? "border-blue-600 bg-blue-600 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  {level}
+                </button>
+              ))}
+            </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-semibold text-slate-500 w-16">الجزء</span>
-            {partsOfLevel.map((part) => (
-              <button
-                key={part}
-                onClick={() => {
-                  const first = ALL_TESTS.find((t) => t.level === currentTest.level && t.part === part);
-                  if (first) handleSelectTest(first.id);
-                }}
-                className={`min-h-11 min-h-11 px-4 py-2 rounded-xl text-sm font-semibold border transition ${
-                  currentTest.part === part
-                    ? "bg-slate-900 text-white border-slate-900"
-                    : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
-                }`}
-              >
-                Teil {part}
-              </button>
-            ))}
-          </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="w-12 text-xs font-semibold text-slate-500">الجزء</span>
+              {partsOfLevel.map((part) => (
+                <button
+                  key={part}
+                  onClick={() => {
+                    const first = ALL_TESTS.find((t) => t.level === currentTest.level && t.part === part);
+                    if (first) handleSelectTest(first.id);
+                  }}
+                  className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold transition ${
+                    currentTest.part === part
+                      ? "border-slate-900 bg-slate-900 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  Teil {part}
+                </button>
+              ))}
+            </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-semibold text-slate-500 w-16">النص</span>
-            {textsOfPart.map((test, index) => (
-              <button
-                key={test.id}
-                onClick={() => handleSelectTest(test.id)}
-                className={`min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition text-right ${
-                  test.id === selectedTestId
-                    ? "bg-blue-50 text-blue-700 border-blue-300"
-                    : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
-                }`}
-              >
-                {index + 1}. {topicOf(test)}
-                {EXTRA_IDS.has(test.id) ? " (إضافي)" : ""}
-              </button>
-            ))}
-          </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="w-12 text-xs font-semibold text-slate-500">النص</span>
+              {textsOfPart.map((test, index) => (
+                <button
+                  key={test.id}
+                  onClick={() => handleSelectTest(test.id)}
+                  className={`min-h-11 rounded-xl border px-3 py-2 text-right text-xs font-semibold transition ${
+                    test.id === selectedTestId
+                      ? "border-blue-300 bg-blue-50 text-blue-700"
+                      : "border-slate-200 bg-white text-slate-600 hover:bg-slate-100"
+                  }`}
+                >
+                  {index + 1}. {topicOf(test)}
+                  {EXTRA_IDS.has(test.id) ? " (إضافي)" : ""}
+                </button>
+              ))}
+            </div>
 
-          <p className="text-xs font-normal leading-6 text-slate-500">
-            الموديول كله <bdi dir="ltr">{MODULE_MINUTES}</bdi> دقيقة. الوقت المقترح للجزء{" "}
-            <bdi dir="ltr">{currentTest.part}</bdi>: <bdi dir="ltr">{minutesFor(currentTest)}</bdi> دقيقة —
-            والتقسيم: <bdi dir="ltr">{PART_MINUTES[currentTest.level].map((m, i) => `Teil ${i + 1}: ${m}`).join(" · ")}</bdi>.
-            المؤقت اللي فوق بيعد بالوقت المقترح للجزء اللي فاتحه.
-          </p>
-        </div>
+            <p className="text-xs font-normal leading-6 text-slate-500">
+              الموديول كله <bdi dir="ltr">{MODULE_MINUTES}</bdi> دقيقة. الوقت المقترح للجزء{" "}
+              <bdi dir="ltr">{currentTest.part}</bdi>: <bdi dir="ltr">{minutesFor(currentTest)}</bdi> دقيقة —
+              والتقسيم: <bdi dir="ltr">{PART_MINUTES[currentTest.level].map((m, i) => `Teil ${i + 1}: ${m}`).join(" · ")}</bdi>.
+              المؤقت اللي فوق بيعد بالوقت المقترح للجزء اللي فاتحه.
+            </p>
+          </div>
+        </details>
 
         <div className="grid lg:grid-cols-12 gap-6">
           {/* Reading Passage */}

@@ -7,6 +7,7 @@ import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
 import { saveResult } from "@/lib/results";
 import { LEIL_DE } from "@/lib/persona";
 import { logStudy } from "@/lib/study-log";
+import { reportPlanActivity } from "@/lib/plan-activity";
 import AudioButton from "@/app/components/AudioButton";
 
 const STORE_KEY = "pruffit.grammatik.v1";
@@ -152,6 +153,9 @@ export default function GrammatikClient() {
   function answer(node: GrammatikKnoten, exerciseId: string, optionIndex: number, correctIndex: number) {
     if (answers[exerciseId] !== undefined) return;
     setAnswers((prev) => ({ ...prev, [exerciseId]: optionIndex }));
+    // Any drill answered on the map counts as the day's grammar work; the plan
+    // links here generally, so the rule node is what it can honestly record.
+    reportPlanActivity(`grammatik:${node.id}`);
     const next = { ...scores };
     const current = next[node.id] ?? { correct: 0, total: 0 };
     next[node.id] = {

@@ -7,6 +7,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { PremiumBadge } from "@/app/components/PlanState";
 import FehlerheftClient from "@/app/fehlerheft/FehlerheftClient";
 import { readFehler } from "@/lib/fehlerheft";
+import { activityCovers, readPlanActivity } from "@/lib/plan-activity";
 import { allResults } from "@/lib/results";
 import {
   balanceDay,
@@ -69,6 +70,7 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   const [tab, setTab] = useState<"plan" | "fehler">("plan");
   const [stored, setStored] = useState<Stored>({ level: "B1", done: {} });
   const [loaded, setLoaded] = useState(false);
+  const [activityTick, setActivityTick] = useState(0);
   const [draftDate, setDraftDate] = useState("");
   const [openDay, setOpenDay] = useState<string | null>(null);
   const [extraTasks, setExtraTasks] = useState(0);
@@ -92,8 +94,11 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   const todayKey = dateKey(today);
   const level = stored.level;
 
+  // Done means the learner really did the task: either a page reported the
+  // activity, or an older manual tick is still stored from before that existed.
   const isDone = useCallback(
-    (date: string, key: string) => Boolean(stored.done[`${date}|${key}`]),
+    (date: string, key: string) =>
+      Boolean(stored.done[`${date}|${key}`]) || activityCovers(readPlanActivity(date), key),
     [stored.done],
   );
 
@@ -245,6 +250,16 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
       return next;
     });
   }
+
+  useEffect(() => {
+    const bump = () => setActivityTick((value) => value + 1);
+    window.addEventListener("pruffit:plan-activity", bump);
+    window.addEventListener("focus", bump);
+    return () => {
+      window.removeEventListener("pruffit:plan-activity", bump);
+      window.removeEventListener("focus", bump);
+    };
+  }, []);
 
   function saveExamDate() {
     const next: Stored = {
@@ -420,7 +435,7 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                     <p className="mt-1 text-xs leading-5 text-slate-500">
                       {totalToday === 0
                         ? "مفيش عناصر متاحة للمستوى ده دلوقتي."
-                        : `خلصت ${doneToday} من ${totalToday}. كل تاسك بعلامة لما يخلص، والخط بينور أخضر ورا بعضه.`}
+                        : `خلصت ${doneToday} من ${totalToday}. العلامة بتتحط لوحدها أول ما تخلص التمرين فعلًا.`}
                     </p>
                   </div>
                 </div>
@@ -431,7 +446,6 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                       key={entry.item.key}
                       item={entry.item}
                       done={isDone(todayKey, entry.item.key)}
-                      onToggle={() => toggle(entry.item)}
                       note={entry.note}
                       isLast={index === roadmap.length - 1}
                     />
@@ -578,17 +592,14 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                                         const done = isDone(entry.key, item.key);
                                         return (
                                           <li key={item.key} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3">
-                                            <button
-                                              type="button"
-                                              onClick={() => toggle(item, entry.key)}
-                                              aria-pressed={done}
-                                              aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
+                                            <span
+                                              aria-hidden={!done}
                                               className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold ${
-                                                done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white text-transparent"
+                                                done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-200 bg-white text-slate-300"
                                               }`}
                                             >
                                               ✓
-                                            </button>
+                                            </span>
                                             <div className="min-w-0 flex-1">
                                               <p className="text-xs font-semibold text-slate-900">
                                                 {item.labelAr} · <span dir="auto">{item.title}</span>
@@ -684,13 +695,11 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
 function Station({
   item,
   done,
-  onToggle,
   note,
   isLast,
 }: {
   item: PlanItem;
   done: boolean;
-  onToggle: () => void;
   note?: string;
   isLast: boolean;
 }) {
@@ -702,19 +711,14 @@ function Station({
           className={`absolute right-[21px] top-12 -bottom-3 w-[3px] rounded-full transition-colors ${done ? "bg-emerald-500" : "bg-slate-200"}`}
         />
       )}
-      <button
-        type="button"
-        onClick={onToggle}
-        aria-pressed={done}
-        aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
-        className={`absolute right-0 top-0 flex h-11 w-11 items-center justify-center rounded-full border-2 text-base font-bold transition ${
-          done
-            ? "border-emerald-600 bg-emerald-600 text-white shadow-sm"
-            : "border-slate-300 bg-white text-transparent hover:border-emerald-400"
+      <span
+        aria-hidden={!done}
+        className={`absolute right-0 top-0 flex h-11 w-11 items-center justify-center rounded-full border-2 text-base font-bold ${
+          done ? "border-emerald-600 bg-emerald-600 text-white shadow-sm" : "border-slate-200 bg-white text-slate-300"
         }`}
       >
         ✓
-      </button>
+      </span>
       <div
         className={`rounded-2xl border p-4 transition ${done ? "border-emerald-300 bg-emerald-50" : "border-slate-200 bg-slate-50"}`}
       >
