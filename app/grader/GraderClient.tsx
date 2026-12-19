@@ -9,6 +9,7 @@ import GradeResultPanel, { type GradeResultData } from "./GradeResult";
 import PhotoGrader from "./PhotoGrader";
 import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
+import { reportPlanActivity } from "@/lib/plan-activity";
 import { consumeDeviceLimit } from "@/lib/limits";
 import LimitNote from "@/app/components/LimitNote";
 import { SectionChip } from "@/app/components/Section";
@@ -110,6 +111,8 @@ export default function GraderClient() {
         throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
       }
       setResult(data);
+      // A graded text is the plan's writing task actually done.
+      reportPlanActivity(`schreiben:${taskId}`);
       saveResult({
         kind: "schreiben",
         section: "schreiben",
