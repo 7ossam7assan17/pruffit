@@ -193,7 +193,6 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
     part: 4,
     title: "Vortrag: Schichtarbeit und Schlaf",
     audioSrc: "/audio/hoeren/x3-b2-3.mp3",
-    audioPending: true,
     transcript_de:
       "Meine Damen und Herren, in meinem Vortrag geht es heute um Schichtarbeit und Schlaf. Wer dauerhaft nachts arbeitet, lebt gegen die innere Uhr. Der Körper stellt sich nur langsam um: Untersuchungen zeigen, dass es Wochen dauert, bis sich der Schlafrhythmus an eine neue Schicht gewöhnt hat. Besonders problematisch sind Wechsel, die schnell hintereinander kommen, also zwei Frühschichten, dann zwei Spätschichten, dann zwei Nächte. Besser sind längere Blöcke, etwa zwei Wochen dieselbe Schicht. Wichtig ist außerdem das Licht: Helles Licht am Arbeitsplatz hält wach, und auf dem Heimweg sollte man eine Sonnenbrille tragen, damit der Körper nicht glaubt, es sei Tag. Und noch ein Punkt: Nach der Nachtschicht sollte man nicht sofort ins Bett gehen, sondern erst etwas frühstücken und dann sechs bis sieben Stunden schlafen, möglichst in einem dunklen, kühlen Raum.",
     items: [
@@ -219,7 +218,6 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
     part: 3,
     title: "Interview: Bibliothek der Dinge",
     audioSrc: "/audio/hoeren/x3-b2-4.mp3",
-    audioPending: true,
     transcript_de:
       "Moderator: Frau Kessler, Sie leiten die Bibliothek der Dinge in Freiburg. Was kann man bei Ihnen ausleihen? Frau Kessler: Fast alles, was man nur selten braucht: Bohrmaschinen, ein Zelt, eine Nähmaschine, eine Eismaschine, sogar ein Cello. Wir haben etwa vierhundert Gegenstände. Moderator: Und wer nutzt das Angebot? Frau Kessler: Familien, Studierende und ältere Leute, die keine Werkzeuge mehr kaufen wollen. Am häufigsten wird die Bohrmaschine ausgeliehen, danach kommen Zelte und Fondue-Sets. Moderator: Was kostet die Mitgliedschaft? Frau Kessler: Zwölf Euro im Jahr, danach ist die Ausleihe kostenlos. Manche Gegenstände haben eine kleine Gebühr, damit sie auch zurückkommen. Moderator: Und was ist das größte Problem? Frau Kessler: Dass Leute Dinge kaputt zurückbringen und nichts sagen. Wir reparieren viel selbst, aber manche Sachen fehlen dann wochenlang.",
     items: [
@@ -249,7 +247,6 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
     part: 1,
     title: "Durchsage: Prüfungsanmeldung an der Universität",
     audioSrc: "/audio/hoeren/x3-b2-5.mp3",
-    audioPending: true,
     transcript_de:
       "Liebe Studierende, die Anmeldung für die Prüfungen im Februar ist ab Montag online möglich. Sie endet am 15. Januar um 23.59 Uhr, danach sind keine Änderungen mehr möglich. Wer sich angemeldet hat und nicht erscheint, muss die Prüfung im nächsten Semester wiederholen. Studierende mit Nachteilsausgleich melden sich bitte bis zum 8. Januar direkt im Prüfungsamt und nicht über das Portal. Die Ergebnisse werden voraussichtlich Ende März im System veröffentlicht.",
     items: [
