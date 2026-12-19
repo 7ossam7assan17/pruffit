@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
+import { cheerFor } from "@/lib/encourage";
+
 // The front page shows one real grammar question from the platform's own bank:
 // the full sentence with its gap, the choices, and the reason in Arabic the
 // moment it is answered. Every question carries its level on the card, and a
@@ -99,6 +101,12 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
             {picked === item.correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
           </p>
           {item.erklaerung_ar}
+          {picked === item.correctIndex && (
+            <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-emerald-800">
+              {cheerFor(item.id.length).de} —{" "}
+              <span dir="rtl" className="font-normal text-slate-600">{cheerFor(item.id.length).ar}</span>
+            </p>
+          )}
         </div>
       )}
 

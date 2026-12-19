@@ -5,6 +5,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useEffect, useState } from "react";
 import { reportPlanActivity } from "@/lib/plan-activity";
 import PageIntro from "@/app/components/PageIntro";
+import { cheerFor } from "@/lib/encourage";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
@@ -424,6 +425,11 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       {answers[current.id] === key[current.id].correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
                     </p>
                     {key[current.id].why}
+                    {answers[current.id] === key[current.id].correctIndex && (
+                      <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-emerald-800">
+                        {cheerFor(index).de} — <span dir="rtl" className="font-normal text-slate-600">{cheerFor(index).ar}</span>
+                      </p>
+                    )}
                   </div>
                 )}
 

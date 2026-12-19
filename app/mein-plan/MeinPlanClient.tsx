@@ -8,6 +8,7 @@ import { PremiumBadge } from "@/app/components/PlanState";
 import FehlerheftClient from "@/app/fehlerheft/FehlerheftClient";
 import { readFehler } from "@/lib/fehlerheft";
 import { activityCovers, readPlanActivity } from "@/lib/plan-activity";
+import { cheerFor } from "@/lib/encourage";
 import { allResults } from "@/lib/results";
 import {
   balanceDay,
@@ -432,6 +433,12 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                     <p className={`text-sm font-bold ${allDone ? "text-emerald-700" : "text-slate-900"}`}>
                       {allDone ? "خلصت خطة النهارده ✓" : "محطة النهارده"}
                     </p>
+                    {allDone && (
+                      <p dir="ltr" lang="de" className="mt-1 text-xs font-semibold text-emerald-800">
+                        {cheerFor(doneToday).de} —{" "}
+                        <span dir="rtl" className="font-normal text-slate-600">{cheerFor(doneToday).ar}</span>
+                      </p>
+                    )}
                     <p className="mt-1 text-xs leading-5 text-slate-500">
                       {totalToday === 0
                         ? "مفيش عناصر متاحة للمستوى ده دلوقتي."

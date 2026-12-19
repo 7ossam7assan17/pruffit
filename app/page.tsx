@@ -5,6 +5,7 @@ import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
 import { FreePlanCard, HeroCta } from "@/app/components/PlanState";
 import HomeGrammar from "@/app/components/HomeGrammar";
+import EncouragementBand from "@/app/components/home/EncouragementBand";
 import Gauge from "@/app/components/home/Gauge";
 import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
@@ -114,6 +115,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <EncouragementBand />
 
       {/* the numbers band: every figure counted from the bank at build time */}
       <section className="hd-numbers">
