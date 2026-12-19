@@ -95,6 +95,71 @@ THEMA_MAP = {
     "zoo": "tiere",
 }
 
+# The 158 drills that had no node when batch 3 landed now have one: the second
+# pass adds the 17 nodes below and routes each rule to its new home.
+EXTRA_REGEL_MAP = {
+    "adjektivdeklination": "adjektivdeklination",
+    "nomen_verb": "nomenverb", "nomen_praep": "nomenverb",
+    "infinitiv_zu": "infinitivkonstruktionen", "infinitiv_ohne_zu": "infinitivkonstruktionen",
+    "infinitiv": "infinitivkonstruktionen", "doppelter_infinitiv": "infinitivkonstruktionen",
+    "vorfeld_infinitiv": "infinitivkonstruktionen", "ohne_zu": "infinitivkonstruktionen",
+    "statt_zu": "infinitivkonstruktionen",
+    "zweiteilig": "zweiteilige-konnektoren", "je_desto": "zweiteilige-konnektoren",
+    "je_umso": "zweiteilige-konnektoren", "umso_je": "zweiteilige-konnektoren",
+    "nicht_nur": "zweiteilige-konnektoren", "weder_noch": "zweiteilige-konnektoren",
+    "einerseits": "zweiteilige-konnektoren", "ausserdem": "zweiteilige-konnektoren",
+    "imperativ": "imperativ",
+    "konjunktiv_1": "konjunktiv1",
+    "komparativ": "komparativ-superlativ", "superlativ": "komparativ-superlativ",
+    "n_deklination": "ndeklination",
+    "modal_subjektiv": "modal-subjektiv", "modal_konjunktiv": "modal-subjektiv",
+    "partizipialattribut": "partizipialattribut",
+    "lassen": "lassen",
+    "possessiv": "pronomen", "personalpronomen": "pronomen", "pronomen": "pronomen",
+    "pronomen_folge": "pronomen", "indefinit": "pronomen", "indefinit_folge": "pronomen",
+    "futur_2": "futur2",
+    "passiv_ersatz": "passiv-ersatz",
+    "waehrend": "temporale-konjunktionen", "bevor": "temporale-konjunktionen",
+    "nachdem": "temporale-konjunktionen", "seitdem": "temporale-konjunktionen",
+    "sobald": "temporale-konjunktionen", "solange": "temporale-konjunktionen",
+    "bis": "temporale-konjunktionen", "ehe": "temporale-konjunktionen",
+    "kaum_dass": "temporale-konjunktionen", "kaum": "temporale-konjunktionen",
+    "konjunktionaladverb": "konjunktionaladverbien", "adverb_sonst": "konjunktionaladverbien",
+    "adverb_dann": "konjunktionaladverbien", "adverb_danach": "konjunktionaladverbien",
+    "adverb_außerdem": "konjunktionaladverbien", "adverb_darum": "konjunktionaladverbien",
+    "so_dass": "weitere-konnektoren", "sodass": "weitere-konnektoren",
+    "indem": "weitere-konnektoren", "dadurch_dass": "weitere-konnektoren",
+    "zumal": "weitere-konnektoren", "wobei": "weitere-konnektoren",
+    "soweit": "weitere-konnektoren", "insoweit": "weitere-konnektoren",
+    "sofern": "weitere-konnektoren", "an_statt_dass": "weitere-konnektoren",
+    "ohne_dass": "weitere-konnektoren", "uneingeleiteter_konditional": "weitere-konnektoren",
+    "als_ob": "weitere-konnektoren",
+}
+
+EXTRA_GRUPPE_OF = {
+    "adjektivdeklination": "faelle",
+    "nomenverb": "verben",
+    "infinitivkonstruktionen": "verben",
+    "zweiteilige-konnektoren": "konnektoren",
+    "imperativ": "verben",
+    "konjunktiv1": "verben",
+    "komparativ-superlativ": "faelle",
+    "ndeklination": "faelle",
+    "modal-subjektiv": "verben",
+    "partizipialattribut": "faelle",
+    "lassen": "verben",
+    "pronomen": "faelle",
+    "futur2": "zeiten",
+    "passiv-ersatz": "verben",
+    "temporale-konjunktionen": "konnektoren",
+    "konjunktionaladverbien": "konnektoren",
+    "weitere-konnektoren": "konnektoren",
+}
+
+REGEL_MAP.update(EXTRA_REGEL_MAP)
+GRUPPE_OF.update(EXTRA_GRUPPE_OF)
+ib.REGELN |= set(EXTRA_GRUPPE_OF)
+
 rejects = []
 
 
