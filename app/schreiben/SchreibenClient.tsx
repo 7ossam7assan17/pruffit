@@ -68,33 +68,50 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
 
         <div className="space-y-4 pb-12">
           {list.map((task) => (
-            <article key={task.id} className="bg-white p-6 rounded-2xl border border-slate-200">
-              <div className="flex items-start justify-between gap-3 mb-3">
-                <h2 className="text-base font-bold text-slate-900">{task.title}</h2>
-                <span className="text-xs font-semibold text-slate-500 shrink-0">
-                  Teil {task.part} · {task.minWords}+ كلمة
+            <details key={task.id} className="rounded-2xl border border-slate-200 bg-white">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3">
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-bold leading-6 text-slate-900">{task.title}</span>
+                  <span className="mt-1 block text-xs text-slate-500">
+                    Teil {task.part} · {task.minWords}+ كلمة
+                  </span>
                 </span>
-              </div>
-              <p dir="ltr" className="text-sm text-slate-800 leading-relaxed mb-4">
-                {task.task_de}
-              </p>
-              <div className="mb-4">
-                <span className="text-xs font-semibold text-slate-500 block mb-1">النقاط المطلوبة</span>
-                <ul className="list-disc pr-5 text-sm text-slate-700 space-y-1">
+                <span className="shrink-0 rounded-lg border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700">
+                  افتح
+                </span>
+              </summary>
+
+              <div className="border-t border-slate-100 px-4 py-4">
+                <p className="mb-1 text-xs font-semibold text-slate-500">المهمة بالألماني</p>
+                <p
+                  dir="ltr"
+                  lang="de"
+                  className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-base leading-8 text-slate-900"
+                >
+                  {task.task_de}
+                </p>
+
+                <p className="mb-1 mt-4 text-xs font-semibold text-slate-500">النقاط المطلوبة</p>
+                <ul className="list-disc space-y-1 pr-5 text-sm leading-7 text-slate-700">
                   {task.points_ar.map((point, index) => (
                     <li key={index}>{point}</li>
                   ))}
                 </ul>
+
+                <details className="mt-4">
+                  <summary className="cursor-pointer text-sm font-semibold text-emerald-800 hover:text-emerald-700">
+                    الإجابة النموذجية
+                  </summary>
+                  <p
+                    dir="ltr"
+                    lang="de"
+                    className="mt-3 whitespace-pre-line rounded-xl border border-slate-200 bg-slate-50 p-4 text-base leading-8 text-slate-900"
+                  >
+                    {task.model_de}
+                  </p>
+                </details>
               </div>
-              <details className="group">
-                <summary className="cursor-pointer text-sm font-semibold text-emerald-800 hover:text-emerald-700">
-                  الإجابة النموذجية
-                </summary>
-                <p dir="ltr" className="mt-3 text-sm text-slate-800 leading-relaxed whitespace-pre-line bg-slate-50 border border-slate-200 rounded-xl p-4">
-                  {task.model_de}
-                </p>
-              </details>
-            </article>
+            </details>
           ))}
         </div>
       </div>

@@ -4,6 +4,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useState } from "react";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import PageIntro from "@/app/components/PageIntro";
 import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
@@ -249,6 +250,12 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
       </header>
 
       <div className="max-w-6xl mx-auto px-4 mt-6">
+        <PageIntro
+          kicker="LESEN"
+          title="محاكي القراءة — بنفس ترتيب الورقة"
+          lead="اقرا النص وجاوب سؤال ورا سؤال، وكل إجابة بتتصحح فورًا بشرح عربي. الوقت المقترح لكل جزء ماشي فوق."
+        />
+
         {/* Level, part and text stay one compact choice: the screen belongs to
             the question, not to a wall of buttons. */}
         <details className="mb-4 rounded-2xl border border-slate-200 bg-white">
@@ -335,7 +342,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
             <p className="text-sm text-slate-600 mb-4">{currentTest.instruction_ar}</p>
             <TapWords
               text={currentTest.passage}
-              className="p-6 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800"
+              className="rounded-xl border border-slate-200 bg-slate-50 p-5 text-base leading-8 text-slate-900"
             />
           </div>
 

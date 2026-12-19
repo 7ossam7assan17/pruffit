@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import PageIntro from "@/app/components/PageIntro";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import TransferInstructions from "@/app/components/TransferInstructions";
 import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
@@ -21,9 +22,14 @@ export default function PreiseClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
-      <h1 className="text-2xl font-bold text-slate-900">الباقات</h1>
-      <p className="mt-2 text-slate-600">
-        مجانًا ومن غير حساب: القاموس (20 بحث في اليوم)، بطاقات الكلمات بالصور (2 موضوع)، الاستماع (2 نص)، القراءة والجرامر وبناء الجملة من غير حد، و3 تصحيحات كتابة في اليوم.
+      <PageIntro
+        kicker="PREISE"
+        title="الباقات"
+        lead="في تدريب مجاني من غير حساب، واشتراك واحد لمدة 3 شهور. الدفع بتحويل فودافون كاش وبعدها بتاخد كود تفعيل."
+      />
+      <p className="text-sm leading-7 text-slate-600">
+        المجاني: القاموس (20 بحث في اليوم)، بطاقات الكلمات بالصور (موضوعين)، الاستماع (نصين)، القراءة
+        والجرامر وبناء الجملة من غير حد، و3 تصحيحات كتابة في اليوم.
       </p>
 
       <p className="mt-2 text-sm text-slate-600">
