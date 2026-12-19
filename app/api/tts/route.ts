@@ -5,7 +5,6 @@ import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
-export const runtime = "nodejs";
 export const maxDuration = 60;
 const PROVIDER_BUDGET_MS = 52_000;
 const MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"] as const;
