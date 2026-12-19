@@ -12,6 +12,13 @@ import { READING_TESTS } from "@/lib/lesen-data";
 import { PRACTICE_TEXTS } from "@/lib/hoeren-data";
 import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
+import { READING_EXTRA } from "@/lib/lesen-extra";
+import { READING_EXTRA_3 } from "@/lib/lesen-extra-3";
+import { BANK_LESEN } from "@/lib/bank-lesen";
+import { BANK_HOEREN } from "@/lib/bank-hoeren";
+import { SCHREIBEN_EXTRA } from "@/lib/schreiben-extra";
+import { SCHREIBEN_TASKS_2 } from "@/lib/schreiben-2";
+import { BANK_SCHREIBEN } from "@/lib/bank-schreiben";
 
 export const metadata: Metadata = {
   title: "PrüfFit — جاهز للامتحان | تدريب جوته B1 بالعربي",
@@ -46,10 +53,14 @@ const SAMPLE_ITEMS = [1, 2, 3]
 
 // Counts come from the exercise bank itself, so the band can never claim more
 // than the platform actually holds. Nothing here is typed in by hand.
+const READING_ALL = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN];
+const HOEREN_ALL = [...PRACTICE_TEXTS, ...BANK_HOEREN];
+const SCHREIBEN_ALL = [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN];
+
 const STATS = [
-  { n: READING_TESTS.reduce((sum, test) => sum + test.questions.length, 0), label: "سؤال قراءة" },
-  { n: PRACTICE_TEXTS.reduce((sum, text) => sum + text.items.length, 0), label: "سؤال استماع" },
-  { n: SCHREIBEN_TASKS.length, label: "موضوع كتابة" },
+  { n: READING_ALL.reduce((sum, test) => sum + test.questions.length, 0), label: "سؤال قراءة" },
+  { n: HOEREN_ALL.reduce((sum, text) => sum + text.items.length, 0), label: "سؤال استماع" },
+  { n: SCHREIBEN_ALL.length, label: "موضوع كتابة" },
   { n: ALL_WORTBILDER.length, label: "كلمة بصورتها" },
 ];
 

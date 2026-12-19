@@ -16,6 +16,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/lesen", label: "محاكي القراءة" },
       { href: "/hoeren", label: "محاكي الاستماع" },
       { href: "/grader", label: "مصحح Schreiben" },
+      { href: "/schreiben", label: "تدريب الكتابة" },
       { href: "/sprechen", label: "محاكي المحادثة" },
       { href: "/gespraech", label: "دروس المحادثة" },
       { href: "/pruefer", label: "ممتحن Sprechen" },
