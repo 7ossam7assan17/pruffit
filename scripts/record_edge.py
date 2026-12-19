@@ -111,21 +111,28 @@ async def main_async(args):
     wanted = [row for row in queue if not args.only or pathlib.Path(row["src"]).stem in args.only.split(",")]
     args.output.mkdir(parents=True, exist_ok=True)
     done = []
-    with tempfile.TemporaryDirectory() as tmpdir:
-        tmp = pathlib.Path(tmpdir)
-        for row in wanted:
-            name = pathlib.Path(row["src"]).stem
-            dest = args.output / f"{name}.mp3"
-            if dest.exists() and not args.force:
-                done.append((name, "skipped"))
-                continue
+    limit = asyncio.Semaphore(max(1, args.workers))
+
+    async def one(row, tmp):
+        name = pathlib.Path(row["src"]).stem
+        dest = args.output / f"{name}.mp3"
+        if dest.exists() and not args.force:
+            return (name, "skipped")
+        async with limit:
             try:
                 count = await build(row, dest, args.rate, tmp)
-                done.append((name, f"ok ({count} turns)"))
                 print(f"OK {name}: {count} turns -> {dest}", flush=True)
+                return (name, f"ok ({count} turns)")
             except Exception as exc:  # noqa: BLE001 - one bad text must not stop the batch
-                done.append((name, f"failed: {exc}"))
                 print(f"FAIL {name}: {exc}", flush=True)
+                return (name, f"failed: {exc}")
+
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp = pathlib.Path(tmpdir)
+        tasks = [one(row, tmp) for row in wanted]
+        for coro in asyncio.as_completed(tasks):
+            done.append(await coro)
+
     print(json.dumps({"recorded": sum(1 for _, s in done if s.startswith('ok')),
                       "failed": [n for n, s in done if s.startswith('failed')],
                       "skipped": [n for n, s in done if s == 'skipped']}, ensure_ascii=False))
@@ -138,6 +145,7 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--rate", default=RATE)
+    ap.add_argument("--workers", type=int, default=1)
     args = ap.parse_args()
     asyncio.run(main_async(args))
 
