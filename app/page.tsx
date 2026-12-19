@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
+import { FreePlanCard, HeroCta } from "@/app/components/PlanState";
 import HomeQuestion from "@/app/components/HomeQuestion";
 import Gauge from "@/app/components/home/Gauge";
 import CertificateCard from "@/app/components/home/CertificateCard";
@@ -93,9 +94,7 @@ export default function HomePage() {
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Link href="/lesen" className="hd-btn">
-              ابدأ مجانًا
-            </Link>
+            <HeroCta />
             <Link
               href="/mein-plan"
               className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
@@ -277,26 +276,7 @@ export default function HomePage() {
               </div>
             ))}
 
-            <div className="hd-card flex h-full flex-col p-6 sm:p-8">
-              <h3 className="text-base font-bold">التدريب المجاني</h3>
-              <p className="mt-2 text-sm font-normal text-[var(--muted)]">من غير اشتراك ومن غير كارت.</p>
-              <ul className="mt-4 flex-1 space-y-2 text-sm font-normal leading-relaxed text-[var(--muted)]">
-                <li>
-                  <bdi dir="ltr">3</bdi> تصحيحات كتابة كل يوم
-                </li>
-                <li>
-                  القاموس <bdi dir="ltr">20</bdi> بحث و<bdi dir="ltr">2</bdi> موضوع بطاقات ونصين استماع كل يوم
-                </li>
-                <li>القراءة والجرامر وبناء الجملة من غير حد</li>
-              </ul>
-              <Link
-                href="/lesen"
-                className="mt-6 flex min-h-[3.625rem] items-center justify-center rounded-[0.625rem] border border-[var(--line)] text-center text-sm font-bold text-[var(--ink)] transition hover:border-[var(--ink)]"
-              >
-                ابدأ مجانًا
-              </Link>
-            </div>
-
+            <FreePlanCard />
           </div>
         </div>
       </section>

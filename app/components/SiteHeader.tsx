@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import AuthStatus from "@/app/components/AuthStatus";
+import { HeaderCta } from "@/app/components/PlanState";
 import { NAV_GROUPS } from "@/lib/nav";
 
 // The site header. Below 1025px everything lives behind one menu button; on a
@@ -87,12 +88,9 @@ export default function SiteHeader({
           <div className="hidden min-[1025px]:block">
             <AuthStatus />
           </div>
-          <Link
-            href="/grader"
-            className="hidden min-h-11 items-center whitespace-nowrap rounded-lg bg-[#1f5c4a] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#184a3b] min-[1025px]:flex"
-          >
-            جرب التصحيح مجاناً
-          </Link>
+          <div className="hidden min-[1025px]:flex">
+            <HeaderCta />
+          </div>
 
           {/* Below 1025px: one panel, grouped, every destination kept. */}
           <details className="min-[1025px]:hidden" data-menu>
@@ -122,12 +120,7 @@ export default function SiteHeader({
                   ),
                 )}
                 <div className="flex items-center gap-2 pt-2">
-                  <Link
-                    href="/grader"
-                    className="flex min-h-11 items-center rounded-lg bg-[#1f5c4a] px-4 py-2 text-sm font-semibold text-white"
-                  >
-                    جرب التصحيح مجاناً
-                  </Link>
+                  <HeaderCta />
                   <AuthStatus />
                 </div>
               </div>

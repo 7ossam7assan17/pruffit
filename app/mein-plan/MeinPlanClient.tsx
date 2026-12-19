@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import MobileMenu from "@/app/components/MobileMenu";
+import { PremiumBadge } from "@/app/components/PlanState";
 import FehlerheftClient from "@/app/fehlerheft/FehlerheftClient";
 import {
   balanceDay,
@@ -166,8 +167,11 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="flex min-h-11 items-center rounded-full bg-blue-700 px-5 text-sm font-bold text-white">
-            خطتي
+          <span className="flex items-center gap-2">
+            <span className="flex min-h-11 items-center rounded-full bg-blue-700 px-5 text-sm font-bold text-white">
+              خطتي
+            </span>
+            <PremiumBadge />
           </span>
         </div>
       </header>

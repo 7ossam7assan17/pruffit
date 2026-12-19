@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { syncCardsQuietly } from "@/lib/cards-sync";
+import { PremiumBadge } from "@/app/components/PlanState";
 
 export default function AuthStatus() {
   const [email, setEmail] = useState<string | null>(null);
@@ -61,6 +62,7 @@ export default function AuthStatus() {
         <span className="text-xs text-slate-600 max-w-[10rem] truncate" title={email}>
           {email}
         </span>
+        <PremiumBadge />
         {author && (
           <Link href="/panel" className="text-xs font-semibold text-blue-700 hover:underline">
             اللوحة
