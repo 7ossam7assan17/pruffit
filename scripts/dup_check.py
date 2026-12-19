@@ -23,7 +23,7 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-banks = ["bank", "bank2", "bank3", "bank4", "bank5"]
+banks = ["bank", "bank2", "bank3", "bank4", "bank5", "bank6"]
 
 for section in ("grammatik", "wortschatz", "lesen", "hoeren"):
     counts = {b: len(load_bank(f"{b}-{section}")) for b in banks if (root / f"lib/{b}-{section}.ts").exists()}

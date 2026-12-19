@@ -23,6 +23,7 @@ import { BANK3_LESEN } from "@/lib/bank3-lesen";
 import { BANK3_HOEREN } from "@/lib/bank3-hoeren";
 import { BANK3_SCHREIBEN } from "@/lib/bank3-schreiben";
 import { BANK4_LESEN } from "@/lib/bank4-lesen";
+import { BANK6_LESEN } from "@/lib/bank6-lesen";
 import { BANK4_HOEREN } from "@/lib/bank4-hoeren";
 import { BANK5_HOEREN } from "@/lib/bank5-hoeren";
 import { BANK4_SCHREIBEN } from "@/lib/bank4-schreiben";
@@ -64,7 +65,7 @@ const SAMPLE_ITEMS = [1, 2, 3]
 
 // Counts come from the exercise bank itself, so the band can never claim more
 // than the platform actually holds. Nothing here is typed in by hand.
-const READING_ALL = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN, ...BANK2_LESEN, ...BANK3_LESEN, ...BANK4_LESEN];
+const READING_ALL = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN, ...BANK2_LESEN, ...BANK3_LESEN, ...BANK4_LESEN, ...BANK6_LESEN];
 const HOEREN_ALL = [...PRACTICE_TEXTS, ...BANK_HOEREN, ...BANK2_HOEREN, ...BANK3_HOEREN, ...BANK4_HOEREN, ...BANK5_HOEREN];
 const SCHREIBEN_ALL = [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN, ...BANK2_SCHREIBEN, ...BANK3_SCHREIBEN, ...BANK4_SCHREIBEN];
 
