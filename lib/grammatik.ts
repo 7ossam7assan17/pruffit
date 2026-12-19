@@ -3,6 +3,7 @@ import { BANK_GRAMMATIK } from "./bank-grammatik";
 import { BANK2_GRAMMATIK } from "./bank2-grammatik";
 import { BANK3_GRAMMATIK } from "./bank3-grammatik";
 import { BANK4_GRAMMATIK } from "./bank4-grammatik";
+import { BANK5_GRAMMATIK } from "./bank5-grammatik";
 import { EXTRA_UEBUNGEN } from "./grammatik-extra";
 
 // The grammar map: every structure that shows up in the B1/B2 exam, grouped the
@@ -801,7 +802,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
 // keyed by the rule id. They join the same spread so tapping the first option
 // never wins.
 const BANK_BY_REGEL: Record<string, GrammatikUebung[]> = {};
-for (const frage of [...BANK_GRAMMATIK, ...BANK2_GRAMMATIK, ...BANK3_GRAMMATIK, ...BANK4_GRAMMATIK]) {
+for (const frage of [...BANK_GRAMMATIK, ...BANK2_GRAMMATIK, ...BANK3_GRAMMATIK, ...BANK4_GRAMMATIK, ...BANK5_GRAMMATIK]) {
   const uebung: GrammatikUebung = {
     id: frage.id,
     frage: frage.frage,
