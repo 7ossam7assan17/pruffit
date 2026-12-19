@@ -340,6 +340,27 @@ export async function GET(request: Request) {
 
   const entry = await fetchWiktionary(capitalize(query));
   if (!entry) {
+    // A rare word Wiktionary does not carry at all. Instead of a dead end we
+    // generate the meaning with Gemini, say plainly that it is machine
+    // translated, and keep it in Supabase so the next learner gets it instantly.
+    const word = capitalize(query);
+    const machine = await machineTranslate(word);
+    if (machine) {
+      const generated: Entry = {
+        word,
+        article: null,
+        plural: null,
+        meanings: machine.meanings,
+        ipa: null,
+        examples: machine.example_de ? [{ de: machine.example_de, source: "gemini" }] : [],
+        source: "gemini",
+        sourceUrl: `https://www.google.com/search?q=${encodeURIComponent(`"${word}" Bedeutung`)}`,
+        found: true,
+        note_ar: "الكلمة دي مش في ويكشنري الألماني، فالمعنى هنا مترجم آليًا (Gemini) ومحتاج مراجعة منك.",
+      };
+      await writeCache(cacheKey, generated);
+      return NextResponse.json({ entry: generated, machine, cached: false });
+    }
     return NextResponse.json({
       entry: {
         word: query,

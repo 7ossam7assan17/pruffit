@@ -390,14 +390,6 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                           >
                             اسمع النص
                           </button>
-                          <button
-                            type="button"
-                            onClick={() => speak(text, 0.85)}
-                            disabled={voiceUsed >= MAX_PLAYS}
-                            className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition bg-white text-violet-700 border-violet-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
-                          >
-                            اسمعه ببطء
-                          </button>
                           <span dir="ltr" className="text-xs text-slate-500">{voiceUsed}/{MAX_PLAYS}</span>
                         </div>
                       )
@@ -418,7 +410,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                   <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-4 mb-4 leading-relaxed">
                     {germanVoice === "none"
                       ? "جهازك مفيهوش صوت ألماني — اقرا النص دلوقتي، والصوت هيتظبط على جهاز تاني."
-                      : "تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني: اسمع عادي أو ببطء، بحد أقصى مرتين زي الامتحان. الصوت ده مش تسجيل جوته، والنص مش بيظهر غير بعد ما تعتمد إجاباتك."}
+                      : "تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني بسرعة ثابتة، بحد أقصى مرتين زي الامتحان. الصوت ده مش تسجيل جوته، والنص مش بيظهر غير بعد ما تعتمد إجاباتك."}
                   </p>
                 )}
 

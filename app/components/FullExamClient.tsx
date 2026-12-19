@@ -1031,8 +1031,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           )}
           {hoerenGroup.texts.some((text) => hoerenGroup.voiceOnly.includes(text.id)) && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني (عادي أو ببطء، مرتين بالكتير زي
-              الامتحان). الصوت ده مش تسجيل جوته.
+              تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني بسرعة ثابتة (مرتين بالكتير زي الامتحان). الصوت ده مش تسجيل جوته.
             </p>
           )}
           {hoerenGroup.texts.map((text) => {
@@ -1054,13 +1053,6 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                           className="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white disabled:bg-slate-200 disabled:text-slate-600"
                         >
                           اسمع النص
-                        </button>
-                        <button
-                          onClick={() => speakListening(text, 0.85)}
-                          disabled={used >= 2}
-                          className="rounded-lg border border-indigo-300 bg-white px-4 py-2 text-xs font-semibold text-indigo-700 disabled:bg-slate-200 disabled:text-slate-500"
-                        >
-                          اسمعه ببطء
                         </button>
                         <span dir="ltr" className="text-xs text-slate-500">
                           {used}/2
