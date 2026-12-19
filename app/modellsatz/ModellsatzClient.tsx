@@ -21,7 +21,7 @@ interface SectionScore {
 
 export interface PublicTest {
   id: string;
-  level: "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
   instruction_ar: string;
@@ -31,7 +31,7 @@ export interface PublicTest {
 
 export interface PublicText {
   id: string;
-  level: "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
   audioSrc: string;

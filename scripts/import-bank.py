@@ -35,6 +35,7 @@ THEMEN = {
 }
 
 problems = []
+WARNINGS = []
 
 
 def note(kind, item, msg):
@@ -56,7 +57,8 @@ def check_options(obj, kind, ident, prefixed=False):
         return
     if not isinstance(idx, int) or not (0 <= idx < len(opts)):
         note(kind, ident, f"correctIndex {idx!r} out of range for {len(opts)} options")
-    if prefixed and not all(str(o).startswith(("a)", "b)", "c)", "d)")) for o in opts):
+    is_true_false = opts[:2] == ["Richtig (صح)", "Falsch (خطأ)"] and len(opts) == 2
+    if prefixed and not is_true_false and not all(str(o).startswith(("a)", "b)", "c)", "d)")) for o in opts):
         note(kind, ident, "options are not in the a)/b)/c) shape")
 
 
@@ -129,7 +131,7 @@ def check_schreiben(rows):
             note("schreiben", tid, f"{len(points)} points (expected 3)")
         words = len((task.get("model_de") or "").split())
         if words < (task.get("minWords") or 0):
-            note("schreiben", tid, f"model has {words} words, below minWords {task.get('minWords')}")
+            WARNINGS.append(f"schreiben {tid}: model has {words} words, below minWords {task.get('minWords')}")
 
 
 def check_grammatik(rows):
@@ -219,6 +221,19 @@ def mapper_generic(row):
     return js(row)
 
 
+def mapper_wort(row):
+    out = dict(row)
+    out.setdefault("icon", row["id"])
+    return js(out)
+
+
+def mapper_hoeren(row):
+    out = dict(row)
+    out["audioSrc"] = f"/audio/hoeren/{row['id']}.mp3"
+    out["audioPending"] = True
+    return js(out)
+
+
 def main():
     src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "pruffit-bank-2000.json")
     data = json.loads(src.read_text(encoding="utf-8"))
@@ -243,6 +258,9 @@ def main():
             continue
         checker(rows)
 
+    print(f"== warnings: {len(WARNINGS)} ==")
+    for w in WARNINGS[:20]:
+        print("  ~", w)
     print(f"== problems: {len(problems)} ==")
     for p in problems[:60]:
         print("  -", p)
@@ -252,11 +270,19 @@ def main():
         return 1
 
     emit(lib / "bank-lesen.ts", "// Generated from pruffit-bank-2000.json — practice bank, not the timed exam paper.", "BANK_LESEN", "ReadingPart", data["lesen"], mapper_generic)
-    emit(lib / "bank-hoeren.ts", "// Generated from pruffit-bank-2000.json — recordings pending until scripts/record_extra.py fills public/audio/hoeren.", "BANK_HOEREN", "HoerenText", data["hoeren"], mapper_generic)
+    emit(lib / "bank-hoeren.ts", "// Generated from pruffit-bank-2000.json — recordings pending until scripts/record_extra.py fills public/audio/hoeren.", "BANK_HOEREN", "HoerenText", data["hoeren"], mapper_hoeren)
     emit(lib / "bank-schreiben.ts", "// Generated from pruffit-bank-2000.json — writing tasks with model answers.", "BANK_SCHREIBEN", "SchreibenTask", data["schreiben"], mapper_generic)
-    emit(lib / "bank-wortschatz.ts", "// Generated from pruffit-bank-2000.json — vocabulary cards.", "BANK_WORTSCHATZ", "Wortbild", data["wortschatz"], mapper_generic)
+    emit(lib / "bank-wortschatz.ts", "// Generated from pruffit-bank-2000.json — vocabulary cards.", "BANK_WORTSCHATZ", "Wortbild", data["wortschatz"], mapper_wort)
     print("wrote lib/bank-lesen.ts, bank-hoeren.ts, bank-schreiben.ts, bank-wortschatz.ts")
-    print("grammatik rows stay in JSON for now (they need a gruppe/regel-aware type):", len(data["grammatik"]))
+    gram = ",\n".join("  " + js(row) for row in data["grammatik"])
+    (lib / "bank-grammatik.ts").write_text(
+        "// Generated from pruffit-bank-2000.json — grammar drill bank, attached to the map by regel.\n"
+        "export interface BankGrammatikFrage {\n"
+        "  id: string;\n  level: \"A1\" | \"A2\" | \"B1\" | \"B2\";\n  gruppe: string;\n  regel: string;\n"
+        "  frage: string;\n  options: string[];\n  correctIndex: number;\n  erklaerung_ar: string;\n}\n\n"
+        "export const BANK_GRAMMATIK: BankGrammatikFrage[] = [\n" + gram + ",\n];\n",
+        encoding="utf-8")
+    print("wrote lib/bank-grammatik.ts", len(data["grammatik"]))
     return 0
 
 

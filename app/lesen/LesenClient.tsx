@@ -21,7 +21,7 @@ export interface PublicQuestion {
 
 export interface PublicTest {
   id: string;
-  level: "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
   instruction_ar: string;
@@ -35,12 +35,14 @@ type KeyEntry = { correctIndex: number; why: string };
 // B1 as the Goethe interactive model counts them (10/20/10/15/10), B2 our split
 // of the same 65 (18/12/12/17/6), which is what the full exam uses too.
 const MODULE_MINUTES = 65;
-const PART_MINUTES: Record<"B1" | "B2", number[]> = {
+const PART_MINUTES: Record<"A1" | "A2" | "B1" | "B2", number[]> = {
+  A1: [8, 10, 8, 10, 8],
+  A2: [10, 12, 10, 12, 10],
   B1: [10, 20, 10, 15, 10],
   B2: [18, 12, 12, 17, 6],
 };
 
-function minutesFor(test: { level: "B1" | "B2"; part: number }): number {
+function minutesFor(test: { level: "A1" | "A2" | "B1" | "B2"; part: number }): number {
   return PART_MINUTES[test.level][test.part - 1] ?? MODULE_MINUTES;
 }
 

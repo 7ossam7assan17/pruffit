@@ -4,7 +4,7 @@
 
 export interface SchreibenTask {
   id: string;
-  level: "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
   task_de: string;

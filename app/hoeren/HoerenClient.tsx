@@ -17,7 +17,7 @@ export interface PublicHoerenItem {
 
 export interface PublicHoerenText {
   id: string;
-  level: "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
   audioSrc: string;
@@ -28,7 +28,7 @@ export interface PublicHoerenText {
 
 type KeyEntry = { correctIndex: number; why: string };
 
-function textsForLevel(all: PublicHoerenText[], level: "B1" | "B2"): PublicHoerenText[] {
+function textsForLevel(all: PublicHoerenText[], level: "A1" | "A2" | "B1" | "B2"): PublicHoerenText[] {
   return all
     .filter((text) => text.level === level)
     .map((text, index) => ({ text, index }))

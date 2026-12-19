@@ -1,4 +1,5 @@
 import { spreadOptions } from "./option-order";
+import { BANK_GRAMMATIK } from "./bank-grammatik";
 import { EXTRA_UEBUNGEN } from "./grammatik-extra";
 
 // The grammar map: every structure that shows up in the B1/B2 exam, grouped the
@@ -504,10 +505,25 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
 
 // The drills were written with the right form first, so the answer positions are
 // spread here: tapping the first option must not be a winning strategy.
+// The generated bank (pruffit-bank-2000.json) adds drills to every node it knows,
+// keyed by the rule id. They join the same spread so tapping the first option
+// never wins.
+const BANK_BY_REGEL: Record<string, GrammatikUebung[]> = {};
+for (const frage of BANK_GRAMMATIK) {
+  const uebung: GrammatikUebung = {
+    id: frage.id,
+    frage: frage.frage,
+    options: frage.options,
+    correctIndex: frage.correctIndex,
+    erklaerung_ar: frage.erklaerung_ar,
+  };
+  (BANK_BY_REGEL[frage.regel] ??= []).push(uebung);
+}
+
 export const KNOTEN: GrammatikKnoten[] = RAW_KNOTEN.map((knoten) => ({
   ...knoten,
   uebungen: knoten.uebungen
-    ? spreadOptions([...knoten.uebungen, ...(EXTRA_UEBUNGEN[knoten.id] ?? [])])
+    ? spreadOptions([...knoten.uebungen, ...(EXTRA_UEBUNGEN[knoten.id] ?? []), ...(BANK_BY_REGEL[knoten.id] ?? [])])
     : knoten.uebungen,
 }));
 
