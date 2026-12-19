@@ -311,10 +311,6 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                     بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, totalQ)}</bdi> من{" "}
                     <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
                   </span>
-                  <span className="mt-1 block text-xs text-slate-500">
-                    بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, totalQ)}</bdi> من{" "}
-                    <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
-                  </span>
                 </div>
                 <button
                   onClick={() => handleSelectTest(selectedTestId)}

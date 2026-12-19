@@ -44,10 +44,13 @@ const MAX_PLAYS = 2;
 export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenText[] }) {
   const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
-  const [submitted, setSubmitted] = useState(false);
+  // Each Teil is corrected on its own: the student checks one text, sees the
+  // answer and the transcript, and the other texts stay open.
+  const [submittedParts, setSubmittedParts] = useState<Record<string, boolean>>({});
+  const [confirmPart, setConfirmPart] = useState<string | null>(null);
+  const [sendingPart, setSendingPart] = useState<string | null>(null);
   const [key, setKey] = useState<Record<string, KeyEntry>>({});
   const [error, setError] = useState<string | null>(null);
-  const [sending, setSending] = useState(false);
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [missing, setMissing] = useState<Record<string, boolean>>({});
   const [voicePlays, setVoicePlays] = useState<Record<string, number>>({});
@@ -81,13 +84,18 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
   const texts = textsForLevel(allTexts, level);
   const b2Parts = Array.from(new Set(textsForLevel(allTexts, "B2").map((text) => text.part))).sort((a, b) => a - b);
   const items = texts.flatMap((text) => text.items);
-  const correctCount = items.filter((item) => key[item.id] && answers[item.id] === key[item.id].correctIndex).length;
-
-  async function submitAll() {
-    if (sending || submitted) return;
-    setSending(true);
+  async function submitPart(text: PublicHoerenText) {
+    if (submittedParts[text.id] || sendingPart) return;
+    const unanswered = text.items.filter((item) => answers[item.id] === undefined).length;
+    // A part is only corrected once, so an empty question is worth a second look.
+    if (unanswered > 0 && confirmPart !== text.id) {
+      setConfirmPart(text.id);
+      return;
+    }
+    setConfirmPart(null);
+    setSendingPart(text.id);
     setError(null);
-    const payload = items
+    const payload = text.items
       .filter((item) => answers[item.id] !== undefined)
       .map((item) => ({ id: item.id, choice: answers[item.id] }));
     try {
@@ -99,14 +107,14 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
       const data = await response.json().catch(() => null);
       if (!response.ok || !data?.key) {
         setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
-        setSending(false);
+        setSendingPart(null);
         return;
       }
       const received = data.key as Record<string, KeyEntry>;
-      setKey(received);
-      setSubmitted(true);
-      setSending(false);
-      items.forEach((item) => {
+      setKey((prev) => ({ ...prev, ...received }));
+      setSubmittedParts((prev) => ({ ...prev, [text.id]: true }));
+      setSendingPart(null);
+      text.items.forEach((item) => {
         const chosen = answers[item.id];
         const found = received[item.id];
         if (chosen === undefined || !found || chosen === found.correctIndex) return;
@@ -121,29 +129,51 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           source: `تدريب الاستماع — ${level}`,
         });
       });
-      saveResult({
-        kind: "hoeren",
-        section: "hoeren",
-        level,
-        score: items.filter((item) => received[item.id] && answers[item.id] === received[item.id].correctIndex).length,
-        maxScore: items.length,
-        detail: {
-          wrong: items
-            .filter((item) => received[item.id] && answers[item.id] !== received[item.id].correctIndex)
-            .map((item) => ({
-              id: item.id,
-              chosen: answers[item.id] ?? null,
-              correct: received[item.id].correctIndex,
-            })),
-        },
-      });
+
+      // The section score is saved once the last part is corrected: a half-done
+      // section is not a section result.
+      const doneIds = { ...submittedParts, [text.id]: true };
+      const doneTexts = texts.filter((entry) => doneIds[entry.id]);
+      if (doneTexts.length === texts.length) {
+        const doneItems = doneTexts.flatMap((entry) => entry.items);
+        const merged = { ...key, ...received };
+        const right = doneItems.filter(
+          (item) => merged[item.id] && answers[item.id] === merged[item.id].correctIndex,
+        ).length;
+        saveResult({
+          kind: "hoeren",
+          section: "hoeren",
+          level,
+          score: right,
+          maxScore: doneItems.length,
+          detail: {
+            wrong: doneItems
+              .filter((item) => merged[item.id] && answers[item.id] !== merged[item.id].correctIndex)
+              .map((item) => ({
+                id: item.id,
+                chosen: answers[item.id] ?? null,
+                correct: merged[item.id].correctIndex,
+              })),
+          },
+        });
+      }
     } catch {
       setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
-      setSending(false);
+      setSendingPart(null);
     }
   }
+
   const total = items.length;
-  const scorePct = Math.round((correctCount / total) * 100);
+  const submittedTexts = texts.filter((text) => submittedParts[text.id]);
+  const submittedItems = submittedTexts.flatMap((text) => text.items);
+  const correctCount = submittedItems.filter(
+    (item) => key[item.id] && answers[item.id] === key[item.id].correctIndex,
+  ).length;
+  const scorePct = submittedItems.length > 0 ? Math.round((correctCount / submittedItems.length) * 100) : 0;
+  const unansweredInPart = (text: PublicHoerenText) =>
+    text.items.filter((item) => answers[item.id] === undefined).length;
+  const answeredInPart = (text: PublicHoerenText) =>
+    text.items.filter((item) => answers[item.id] !== undefined).length;
 
   async function play(textId: string) {
     const audio = audioRefs.current[textId];
@@ -200,7 +230,9 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
   function reset() {
     setAnswers({});
-    setSubmitted(false);
+    setSubmittedParts({});
+    setConfirmPart(null);
+    setSendingPart(null);
     setPlays({});
     setVoicePlays({});
     if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
@@ -272,7 +304,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                 {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص ${level}، كل نص تسمعه مرتين`}
               </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-                كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
+                كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تجاوب أسئلة النص دوس «صحّح إجاباتك» بتاعه عشان تشوف الصح والغلط والشرح ونص الاستماع — وباقي النصوص تفضل مفتوحة زي ما هي.
               </p>
               {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
@@ -286,22 +318,25 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           </div>
         </div>
 
-        {submitted && (
-          <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6 flex items-center justify-between">
+        {submittedTexts.length > 0 && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6 flex items-center justify-between gap-4">
             <div>
-              <span className="text-xs text-slate-500 block">نتيجتك في القسم</span>
-              <span dir="ltr" className="text-2xl font-extrabold">
-                {correctCount} / {total}
-                {total >= 5 ? ` (${scorePct}%)` : ""}
+              <span className="text-xs text-slate-500 block">
+                نتيجتك في {submittedTexts.length} من {texts.length} نصوص
               </span>
+              <span dir="ltr" className="text-2xl font-extrabold">
+                {correctCount} / {submittedItems.length}
+                {submittedItems.length >= 5 ? ` (${scorePct}%)` : ""}
+              </span>
+              <span className="mt-1 block text-xs text-slate-500">
+                بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, submittedItems.length)}</bdi> من{" "}
+                <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
+              </span>
+              {submittedTexts.length < texts.length && (
                 <span className="mt-1 block text-xs text-slate-500">
-                  بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, total)}</bdi> من{" "}
-                  <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
+                  فاضل {texts.length - submittedTexts.length} نص لسه ما اتصححش.
                 </span>
-                <span className="mt-1 block text-xs text-slate-500">
-                  بالنظام الرسمي: <bdi dir="ltr">{pointsFromItems(correctCount, total)}</bdi> من{" "}
-                  <bdi dir="ltr">100</bdi> — التقدير <bdi dir="ltr">{gradeFor(scorePct).de}</bdi>
-                </span>
+              )}
             </div>
             <button
               type="button"
@@ -315,6 +350,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
         <div className="space-y-6">
           {texts.map((text) => {
+            const done = Boolean(submittedParts[text.id]);
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id] || Boolean(text.audioPending);
             const voiceUsed = voicePlays[text.id] ?? 0;
@@ -398,8 +434,8 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             const isSelected = selected === index;
                             const isCorrect = key[item.id]?.correctIndex === index;
                             let style = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
-                            if (!submitted && isSelected) style = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
-                            else if (submitted) {
+                            if (!done && isSelected) style = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
+                            else if (done) {
                               if (isCorrect) style = "bg-emerald-50 border-emerald-700 text-emerald-800 font-semibold";
                               else if (isSelected) style = "bg-red-50 border-red-500 text-red-700";
                             }
@@ -408,7 +444,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                               <button
                                 key={index}
                                 type="button"
-                                disabled={submitted}
+                                disabled={done}
                                 onClick={() => setAnswers((prev) => ({ ...prev, [item.id]: index }))}
                                 className={`w-full text-right min-h-11 min-h-11 px-4 py-2 rounded-xl border text-sm transition ${style}`}
                               >
@@ -417,7 +453,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             );
                           })}
                         </div>
-                        {submitted && (
+                        {done && (
                           <div className="mt-2 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
                             <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
                           </div>
@@ -427,7 +463,49 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                   })}
                 </div>
 
-                {submitted && (
+                {!done && (
+                  <div className="mt-4">
+                    {answeredInPart(text) === 0 ? (
+                      <p className="text-xs text-slate-500">
+                        جاوب سؤال واحد على الأقل في النص ده عشان تصححه.
+                      </p>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => void submitPart(text)}
+                        disabled={sendingPart === text.id}
+                        className="w-full min-h-12 rounded-xl bg-blue-600 px-4 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:opacity-60"
+                      >
+                        {sendingPart === text.id
+                          ? "بنصحح النص ده…"
+                          : `صحّح إجاباتك (${answeredInPart(text)}/${text.items.length})`}
+                      </button>
+                    )}
+                    {confirmPart === text.id && (
+                      <div className="mt-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-6 text-amber-900">
+                        فاضل {unansweredInPart(text)} من غير إجابة — تصحح برضه؟
+                        <div className="mt-2 flex flex-wrap gap-2">
+                          <button
+                            type="button"
+                            onClick={() => void submitPart(text)}
+                            className="min-h-11 rounded-lg bg-amber-600 px-4 text-xs font-semibold text-white"
+                          >
+                            أيوه، صحّح
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setConfirmPart(null)}
+                            className="min-h-11 rounded-lg border border-amber-300 bg-white px-4 text-xs font-semibold text-amber-900"
+                          >
+                            رجّعني أجاوب
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {done && (
                   <div className="mt-4">
                     <h3 className="text-xs font-bold text-slate-500 mb-2">النص اللي اتسمع:</h3>
                     <TapWords
@@ -440,16 +518,6 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
             );
           })}
         </div>
-
-        {!submitted && (
-          <button
-            type="button"
-            onClick={() => void submitAll()}
-            className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
-          >
-            {sending ? "بنصحح…" : "اعتماد الإجابات وعرض النصوص والشرح"}
-          </button>
-        )}
 
         {error && <p className="mt-4 text-xs text-red-600">{error}</p>}
       </div>
