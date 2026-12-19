@@ -52,6 +52,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
   // One text open at a time: the part stays short instead of listing every
   // text and every question on one endless page.
   const [openTextId, setOpenTextId] = useState<string | null>(null);
+  const [openPart, setOpenPart] = useState<number | null>(null);
   // Each Teil is corrected on its own: the student checks one text, sees the
   // answer and the transcript, and the other texts stay open.
   const [submittedParts, setSubmittedParts] = useState<Record<string, boolean>>({});
@@ -357,8 +358,39 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           </div>
         )}
 
+        {/* The bank holds over a hundred texts; they are split by part so the
+            list stays readable, and each part is a compact row per text. */}
+        <div className="mb-4 flex flex-wrap items-center gap-2">
+          <span className="w-12 text-xs font-semibold text-slate-500">الجزء</span>
+          {[...new Set(texts.map((item) => item.part))]
+            .sort((a, b) => a - b)
+            .map((part) => {
+              const active = (openPart ?? texts[0]?.part) === part;
+              const count = texts.filter((item) => item.part === part).length;
+              return (
+                <button
+                  key={part}
+                  type="button"
+                  onClick={() => {
+                    setOpenPart(part);
+                    setOpenTextId(null);
+                  }}
+                  className={`min-h-11 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                    active
+                      ? "border-slate-900 bg-slate-900 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  {part > 0 ? `Teil ${part}` : "تدريب"} ({count})
+                </button>
+              );
+            })}
+        </div>
+
         <div className="space-y-6">
-          {texts.map((text) => {
+          {texts
+            .filter((item) => item.part === (openPart ?? texts[0]?.part))
+            .map((text) => {
             const done = Boolean(submittedParts[text.id]);
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id] || Boolean(text.audioPending);

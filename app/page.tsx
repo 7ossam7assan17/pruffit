@@ -4,7 +4,7 @@ import Link from "next/link";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
 import { FreePlanCard, HeroCta } from "@/app/components/PlanState";
-import HomeQuestion from "@/app/components/HomeQuestion";
+import HomeGrammar from "@/app/components/HomeGrammar";
 import Gauge from "@/app/components/home/Gauge";
 import CertificateCard from "@/app/components/home/CertificateCard";
 import Icon, { type IconName } from "@/app/components/home/Icons";
@@ -16,6 +16,9 @@ import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { READING_EXTRA } from "@/lib/lesen-extra";
 import { READING_EXTRA_3 } from "@/lib/lesen-extra-3";
 import { BANK_LESEN } from "@/lib/bank-lesen";
+import { BANK_GRAMMATIK } from "@/lib/bank-grammatik";
+import { BANK2_GRAMMATIK } from "@/lib/bank2-grammatik";
+import { BANK3_GRAMMATIK } from "@/lib/bank3-grammatik";
 import { BANK2_LESEN } from "@/lib/bank2-lesen";
 import { BANK2_HOEREN } from "@/lib/bank2-hoeren";
 import { BANK2_SCHREIBEN } from "@/lib/bank2-schreiben";
@@ -48,19 +51,18 @@ const PARTS = [
   { key: "hoeren", de: "Hören", ar: "الاستماع", points: 17, detail: "5 من 30 صح" },
 ];
 
-// Three real B1 reading items for the practice block, answers stripped: the key
-// is fetched after each answer, through the same route every page uses.
-const SAMPLE_ITEMS = [1, 2, 3]
-  .map((part) => READING_TESTS.find((test) => test.level === "B1" && test.part === part))
-  .filter((test): test is NonNullable<typeof test> => Boolean(test))
-  .map((test) => ({
-    id: test.questions[0].id,
-    level: test.level,
-    part: test.part,
-    text: test.questions[0].text,
-    options: test.questions[0].options,
-    topicAr: /\(([^)]+)\)/.exec(test.title)?.[1] ?? test.title,
-    testId: test.id,
+// The practice block asks grammar only, drawn from the real grammar banks with
+// the full sentence and the Arabic reason, so no question ever appears without
+// its own context.
+const GRAMMAR_SAMPLE = [...BANK_GRAMMATIK, ...BANK2_GRAMMATIK, ...BANK3_GRAMMATIK]
+  .filter((item) => item.level === "B1" || item.level === "B2")
+  .map((item) => ({
+    id: item.id,
+    level: item.level,
+    frage: item.frage,
+    options: item.options,
+    correctIndex: item.correctIndex,
+    erklaerung_ar: item.erklaerung_ar,
   }));
 
 // Counts come from the exercise bank itself, so the band can never claim more
@@ -234,7 +236,7 @@ export default function HomePage() {
               ))}
             </ul>
           </div>
-          <HomeQuestion items={SAMPLE_ITEMS} />
+          <HomeGrammar items={GRAMMAR_SAMPLE} />
         </div>
       </section>
 

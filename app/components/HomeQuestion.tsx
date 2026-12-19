@@ -16,6 +16,8 @@ export interface HomeItem {
   options: string[];
   topicAr: string;
   testId: string;
+  passage: string;
+  instructionAr: string;
 }
 
 interface Answer {
@@ -133,8 +135,20 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
         <span className="text-xs font-normal text-slate-500">
           سؤال حقيقي من القراءة — <span dir="ltr">{index + 1}</span> من <span dir="ltr">{items.length}</span>
         </span>
-        <span dir="ltr" className="text-xs font-normal text-slate-500">{item.level}</span>
+        <span className="text-xs font-normal text-slate-500">
+          <span dir="ltr">{item.level}</span> · Lesen Teil <span dir="ltr">{item.part}</span> · من بنك المنصة
+        </span>
       </div>
+      {/* The question never appears without the text it was asked about. */}
+      <details open className="mt-4 rounded-xl border border-slate-200 bg-slate-50">
+        <summary className="min-h-11 cursor-pointer list-none px-4 py-3 text-xs font-bold text-slate-700">
+          اقرا النص — <span className="font-normal text-slate-500">{item.instructionAr}</span>
+        </summary>
+        <p dir="ltr" lang="de" className="border-t border-slate-200 px-4 py-3 text-sm leading-7 text-slate-800">
+          {item.passage}
+        </p>
+      </details>
+
       <p dir="ltr" className="mt-4 text-sm font-bold leading-7 text-slate-900">{item.text}</p>
       <div className="mt-4 space-y-2">
         {item.options.map((option, optionIndex) => {
