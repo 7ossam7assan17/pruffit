@@ -49,6 +49,9 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
   // One question per screen, per text: the part no longer turns into a wall of
   // questions the learner has to scroll through.
   const [qIndex, setQIndex] = useState<Record<string, number>>({});
+  // One text open at a time: the part stays short instead of listing every
+  // text and every question on one endless page.
+  const [openTextId, setOpenTextId] = useState<string | null>(null);
   // Each Teil is corrected on its own: the student checks one text, sees the
   // answer and the transcript, and the other texts stay open.
   const [submittedParts, setSubmittedParts] = useState<Record<string, boolean>>({});
@@ -360,8 +363,45 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
             const used = plays[text.id] ?? 0;
             const isMissing = missing[text.id] || Boolean(text.audioPending);
             const voiceUsed = voicePlays[text.id] ?? 0;
+            const open = openTextId === text.id;
+            if (!open) {
+              return (
+                <section key={text.id} className="rounded-2xl border border-slate-200 bg-white">
+                  <button
+                    type="button"
+                    onClick={() => setOpenTextId(text.id)}
+                    className="flex w-full items-center justify-between gap-3 p-4 text-right"
+                  >
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-bold text-slate-800" dir="ltr">
+                        {text.part > 0 ? `Teil ${text.part} · ` : ""}
+                        {text.title}
+                      </span>
+                      <span className="mt-1 block text-xs text-slate-500">
+                        {done
+                          ? "خلص — شوف النتيجة"
+                          : `جاوبت ${answeredInPart(text)} من ${text.items.length}`}
+                      </span>
+                    </span>
+                    <span className="shrink-0 rounded-lg border border-blue-200 px-3 py-2 text-xs font-bold text-blue-700">
+                      افتح
+                    </span>
+                  </button>
+                </section>
+              );
+            }
             return (
               <section key={text.id} className="bg-white p-6 rounded-2xl border border-slate-200">
+                <div className="mb-4 flex items-center justify-between gap-3">
+                  <span className="text-xs font-bold text-slate-500">النص المفتوح</span>
+                  <button
+                    type="button"
+                    onClick={() => setOpenTextId(null)}
+                    className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700"
+                  >
+                    اقفل النص
+                  </button>
+                </div>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
                   <h2 dir="ltr" className="font-bold text-sm text-slate-800">
                     {text.part > 0 && (
