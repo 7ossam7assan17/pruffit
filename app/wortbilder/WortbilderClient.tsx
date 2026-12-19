@@ -3,7 +3,7 @@
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useMemo, useState, type KeyboardEvent } from "react";
-import Image from "next/image";
+import { emojiFor } from "@/lib/wort-emoji";
 import Link from "next/link";
 
 import { wordSlug } from "@/lib/word-slug";
@@ -172,7 +172,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
           {shown.slice(0, visible).map((wort) => (
             <article key={wort.id} className="rounded-2xl border border-slate-200 bg-white p-4">
               <div className="rounded-xl bg-slate-50 p-2">
-                <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={80} height={80} loading="lazy" unoptimized className="mx-auto h-20 w-20" />
+                <WortImage icon={wort.icon} wort={wort.wort} thema={wort.thema} />
               </div>
               <div className="mt-2 flex items-center gap-2">
                 {speakButton(
@@ -225,5 +225,30 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         </p>
       </div>
     </main>
+  );
+}
+
+// The drawing when the set has one, and an emoji that means the word when it
+// does not. A card must never show a broken image.
+function WortImage({ icon, wort, thema }: { icon: string; wort: string; thema: string }) {
+  const [broken, setBroken] = useState(false);
+  if (broken) {
+    return (
+      <span aria-hidden="true" className="mx-auto flex h-20 w-20 items-center justify-center text-4xl">
+        {emojiFor(wort, thema)}
+      </span>
+    );
+  }
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={`/wortbilder/${icon}.svg`}
+      alt=""
+      width={80}
+      height={80}
+      loading="lazy"
+      onError={() => setBroken(true)}
+      className="mx-auto h-20 w-20"
+    />
   );
 }
