@@ -82,7 +82,22 @@ async def build(row, dest, rate, tmp):
     listing.write_text("\n".join(lines))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
                     "-i", str(listing), "-ar", "24000", "-ac", "1", "-b:a", "48k", str(dest)], check=True)
+    master(dest)
     return len(parts)
+
+
+# Every new clip leaves with the same loudness treatment as the existing bank:
+# -16 LUFS integrated, a -1.5 dB true-peak ceiling, and a small lift in the
+# consonant band so speech stays clear on a phone speaker. Duration untouched.
+MASTER_FILTER = ("highpass=f=70,equalizer=f=2600:width_type=q:w=1.4:g=2.5,"
+                 "loudnorm=I=-16:TP=-1.5:LRA=11")
+
+
+def master(path):
+    tmp = path.with_suffix(".master.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path),
+                    "-af", MASTER_FILTER, "-ac", "1", "-ar", "24000", "-b:a", "48k", str(tmp)], check=True)
+    tmp.replace(path)
 
 
 async def main_async(args):

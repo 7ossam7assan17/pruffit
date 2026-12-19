@@ -164,14 +164,14 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 pb-16 text-slate-900">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white">
-        <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="flex items-center gap-2">
-            <span className="flex min-h-11 items-center rounded-full bg-blue-700 px-5 text-sm font-bold text-white">
+        <div className="mx-auto flex min-h-14 max-w-3xl items-center justify-between gap-2 px-4 py-2">
+          <div className="min-[1025px]:hidden"><MobileMenu /></div>
+          <Link href="/" className="shrink-0 text-base font-bold text-blue-600 sm:text-lg">PrüfFit</Link>
+          <span className="flex min-w-0 items-center gap-1.5">
+            <span className="flex min-h-9 shrink-0 items-center rounded-full bg-blue-700 px-3 text-xs font-bold text-white sm:min-h-11 sm:px-5 sm:text-sm">
               خطتي
             </span>
-            <PremiumBadge />
+            <PremiumBadge className="shrink-0 px-1.5 py-0 text-[9px] sm:px-2 sm:text-[10px]" />
           </span>
         </div>
       </header>
