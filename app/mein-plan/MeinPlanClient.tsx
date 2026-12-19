@@ -101,6 +101,17 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   ).length;
   const totalToday = day.fresh.length + day.carried.length;
 
+  // One path for the day: what is still missing from earlier days comes first,
+  // then today's tasks, so the student walks the line from the top.
+  const roadmap = [
+    ...day.carried.map(({ item, from }) => ({
+      item,
+      note: `فايت من ${arabicDate(parseDateKey(from) ?? today)}`,
+    })),
+    ...day.fresh.map((item) => ({ item, note: undefined as string | undefined })),
+  ];
+  const allDone = totalToday > 0 && doneToday === totalToday;
+
   function toggle(item: PlanItem, date = todayKey) {
     setStored((current) => {
       const key = `${date}|${item.key}`;
@@ -155,7 +166,9 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="rounded-full bg-blue-50 px-4 py-2 text-xs font-medium text-blue-700">خطتي</span>
+          <span className="flex min-h-11 items-center rounded-full bg-blue-700 px-5 text-sm font-bold text-white">
+            خطتي
+          </span>
         </div>
       </header>
 
@@ -235,31 +248,52 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
               <p className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-amber-900">{day.note}</p>
             )}
 
-            {day.carried.length > 0 && (
-              <section className="rounded-2xl border border-amber-200 bg-white p-4">
-                <h2 className="text-base font-bold text-amber-900">ناقص من الأيام اللي فاتت</h2>
-                <ul className="mt-4 space-y-2">
-                  {day.carried.map(({ item, from }) => (
-                    <li key={`${from}-${item.key}`}>
-                      <PlanRow item={item} done={isDone(todayKey, item.key)} onToggle={() => toggle(item)} note={`فايت من ${arabicDate(parseDateKey(from) ?? today)}`} />
-                    </li>
+            <section className="rounded-2xl border border-slate-200 bg-white p-4">
+              <div className="flex items-center justify-between">
+                <h2 className="text-base font-bold">مسار النهارده</h2>
+                <span dir="ltr" className={`text-xs font-bold ${allDone ? "text-emerald-700" : "text-slate-500"}`}>
+                  {doneToday}/{totalToday}
+                </span>
+              </div>
+
+              <div className="relative mt-5">
+                <span
+                  aria-hidden="true"
+                  className={`absolute right-[21px] top-12 bottom-0 w-[3px] rounded-full transition-colors ${allDone ? "bg-emerald-500" : "bg-slate-200"}`}
+                />
+                <div className="flex items-start gap-4 pb-4">
+                  <span
+                    className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition-colors ${
+                      allDone ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white text-slate-400"
+                    }`}
+                  >
+                    {allDone ? "✓" : `${totalToday ? Math.round((doneToday / totalToday) * 100) : 0}%`}
+                  </span>
+                  <div className="pt-2">
+                    <p className={`text-sm font-bold ${allDone ? "text-emerald-700" : "text-slate-900"}`}>
+                      {allDone ? "خلصت خطة النهارده ✓" : "محطة النهارده"}
+                    </p>
+                    <p className="mt-1 text-xs leading-5 text-slate-500">
+                      {totalToday === 0
+                        ? "مفيش عناصر متاحة للمستوى ده دلوقتي."
+                        : `خلصت ${doneToday} من ${totalToday}. كل تاسك بعلامة لما يخلص، والخط بينور أخضر ورا بعضه.`}
+                    </p>
+                  </div>
+                </div>
+
+                <ul className="space-y-3">
+                  {roadmap.map((entry, index) => (
+                    <Station
+                      key={entry.item.key}
+                      item={entry.item}
+                      done={isDone(todayKey, entry.item.key)}
+                      onToggle={() => toggle(entry.item)}
+                      note={entry.note}
+                      isLast={index === roadmap.length - 1}
+                    />
                   ))}
                 </ul>
-              </section>
-            )}
-
-            <section className="rounded-2xl border border-slate-200 bg-white p-4">
-              <h2 className="text-base font-bold">خطة النهارده</h2>
-              <ul className="mt-4 space-y-2">
-                {day.fresh.map((item) => (
-                  <li key={item.key}>
-                    <PlanRow item={item} done={isDone(todayKey, item.key)} onToggle={() => toggle(item)} />
-                  </li>
-                ))}
-              </ul>
-              {day.fresh.length === 0 && (
-                <p className="mt-4 text-sm text-slate-600">مفيش عناصر متاحة للمستوى ده دلوقتي.</p>
-              )}
+              </div>
             </section>
 
             <section className="rounded-2xl border border-slate-200 bg-white p-6">
@@ -328,33 +362,49 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   );
 }
 
-function PlanRow({
+function Station({
   item,
   done,
   onToggle,
   note,
+  isLast,
 }: {
   item: PlanItem;
   done: boolean;
   onToggle: () => void;
   note?: string;
+  isLast: boolean;
 }) {
   return (
-    <div className={`flex items-start gap-4 rounded-xl border p-4 ${done ? "border-emerald-200 bg-emerald-50" : "border-slate-200 bg-slate-50"}`}>
+    <li className="relative pr-14">
+      {!isLast && (
+        <span
+          aria-hidden="true"
+          className={`absolute right-[21px] top-12 -bottom-3 w-[3px] rounded-full transition-colors ${done ? "bg-emerald-500" : "bg-slate-200"}`}
+        />
+      )}
       <button
         type="button"
         onClick={onToggle}
         aria-pressed={done}
         aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
-        className={`mt-2 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border text-xs font-bold ${
-          done ? "border-emerald-700 bg-emerald-700 text-white" : "border-slate-400 bg-white text-transparent"
+        className={`absolute right-0 top-0 flex h-11 w-11 items-center justify-center rounded-full border-2 text-base font-bold transition ${
+          done
+            ? "border-emerald-600 bg-emerald-600 text-white shadow-sm"
+            : "border-slate-300 bg-white text-transparent hover:border-emerald-400"
         }`}
       >
         ✓
       </button>
-      <div className="min-w-0 flex-1">
+      <div
+        className={`rounded-2xl border p-4 transition ${done ? "border-emerald-300 bg-emerald-50" : "border-slate-200 bg-slate-50"}`}
+      >
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-full bg-white px-2 py-2 text-xs font-bold text-slate-600 ring-1 ring-slate-200">
+          <span
+            className={`rounded-full px-2 py-2 text-xs font-bold ring-1 ${
+              done ? "bg-white text-emerald-700 ring-emerald-200" : "bg-white text-slate-600 ring-slate-200"
+            }`}
+          >
             {item.labelAr}
           </span>
           <span className="text-xs text-slate-400">{KIND_META[item.kind].de}</span>
@@ -368,6 +418,6 @@ function PlanRow({
           افتح التدريب
         </Link>
       </div>
-    </div>
+    </li>
   );
 }

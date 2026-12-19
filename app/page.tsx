@@ -92,9 +92,17 @@ export default function HomePage() {
           <p className="hd-lead mt-4 max-w-xl">
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
           </p>
-          <Link href="/lesen" className="hd-btn mt-8">
-            ابدأ مجانًا
-          </Link>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Link href="/lesen" className="hd-btn">
+              ابدأ مجانًا
+            </Link>
+            <Link
+              href="/mein-plan"
+              className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
+            >
+              خطتي
+            </Link>
+          </div>
         </div>
       </section>
 
