@@ -1,0 +1,31 @@
+import type { Metadata } from "next";
+
+import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
+import { SCHREIBEN_EXTRA } from "@/lib/schreiben-extra";
+import { SCHREIBEN_TASKS_2 } from "@/lib/schreiben-2";
+import { BANK_SCHREIBEN } from "@/lib/bank-schreiben";
+
+import SchreibenClient, { type PublicSchreibenTask } from "./SchreibenClient";
+
+export const metadata: Metadata = {
+  title: "تدريب الكتابة (Schreiben) — A1 · A2 · B1 · B2",
+  description:
+    "مهام كتابة بنمط امتحان جوته من A1 لـB2: المهمة بالألماني، النقاط المطلوب تغطيتها بالعربي، عدد الكلمات، وإجابة نموذجية تقارن بيها شغلك.",
+};
+
+function publicTasks(): PublicSchreibenTask[] {
+  return [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN].map((task) => ({
+    id: task.id,
+    level: task.level,
+    part: task.part,
+    title: task.title,
+    task_de: task.task_de,
+    points_ar: task.points_ar,
+    minWords: task.minWords,
+    model_de: task.model_de,
+  }));
+}
+
+export default function SchreibenPage() {
+  return <SchreibenClient tasks={publicTasks()} />;
+}

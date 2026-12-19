@@ -42,7 +42,7 @@ import { recordWrong } from "@/lib/fehlerheft";
 const MAX_PLAYS = 2;
 
 export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenText[] }) {
-  const [level, setLevel] = useState<"B1" | "B2">("B1");
+  const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [key, setKey] = useState<Record<string, KeyEntry>>({});
@@ -243,7 +243,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2 mb-2">
-                {(["B1", "B2"] as const).map((option) => (
+                {(["A1", "A2", "B1", "B2"] as const).map((option) => (
                   <button
                     key={option}
                     type="button"
@@ -263,16 +263,18 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                 <span className="text-xs text-slate-400">
                   {level === "B1"
                     ? "نمط Goethe B1 – Hören Teil 1"
-                    : `تدريب استماع B2 — أجزاء ${b2Parts.join(" و")}`}
+                    : level === "B2"
+                      ? `تدريب استماع B2 — أجزاء ${b2Parts.join(" و")}`
+                      : `نمط Goethe ${level} – Hören`}
                 </span>
               </div>
               <h1 className="text-lg font-bold">
-                {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص B2، كل نص تسمعه مرتين`}
+                {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص ${level}، كل نص تسمعه مرتين`}
               </h1>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                 كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تخلص كل الأسئلة اعتمد الإجابات عشان تشوف النص والشرح.
               </p>
-              {level === "B2" && (
+              {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
                   النصوص دي من تأليفنا على نمط امتحان B2، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>

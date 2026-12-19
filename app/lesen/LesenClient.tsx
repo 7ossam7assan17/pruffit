@@ -220,7 +220,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
         <div className="space-y-4 mb-6">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-semibold text-slate-500 w-16">المستوى</span>
-            {(["B1", "B2"] as const).map((level) => (
+            {(["A1", "A2", "B1", "B2"] as const).map((level) => (
               <button
                 key={level}
                 onClick={() => {
