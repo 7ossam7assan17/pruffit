@@ -91,6 +91,7 @@ export default function GrammatikClient() {
   const [scores, setScores] = useState<Scores>({});
   const [openId, setOpenId] = useState<string | null>(null);
   const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [exIndex, setExIndex] = useState(0);
 
   useEffect(() => {
     setScores(readScores());
@@ -380,27 +381,46 @@ export default function GrammatikClient() {
 
             <h3 className="mt-4 text-sm font-semibold text-slate-900">تدريبات</h3>
             <p className="text-xs text-slate-500">الشرح والتدريبات دي من {LEIL_DE}.</p>
-            <div className="mt-2 space-y-4">
-              {openNode.uebungen.map((exercise) => {
+            <div className="mt-2">
+              {openNode.uebungen.length > 0 && (() => {
+                const total = openNode.uebungen.length;
+                const shown = Math.min(exIndex, total - 1);
+                const exercise = openNode.uebungen[shown];
                 const picked = answers[exercise.id];
                 const answered = picked !== undefined;
+                const doneCount = openNode.uebungen.filter((item) => answers[item.id] !== undefined).length;
                 return (
-                  <div key={exercise.id} className="rounded-xl border border-slate-200 p-4">
-                    <p dir="ltr" className="text-right text-sm font-semibold leading-6 text-slate-800">
+                  <div className="rounded-xl border border-slate-200 p-4">
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="text-xs font-bold text-slate-500">
+                        تمرين {shown + 1} من {total}
+                      </span>
+                      <span className="text-xs text-slate-400">
+                        خلصت {doneCount} من {total}
+                      </span>
+                    </div>
+                    <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                      <div
+                        className="h-full rounded-full bg-emerald-600 transition-all"
+                        style={{ width: `${Math.round((doneCount / total) * 100)}%` }}
+                      />
+                    </div>
+
+                    <p dir="ltr" className="mt-4 text-[18px] font-semibold leading-8 text-slate-900">
                       {exercise.frage}
                     </p>
-                    <div className="mt-2 space-y-2">
+                    <div className="mt-3 grid gap-2">
                       {exercise.options.map((option, index) => {
                         const isPicked = picked === index;
                         const isCorrect = index === exercise.correctIndex;
-                        const base = "block w-full rounded-lg border px-4 py-2 text-right text-sm leading-6";
+                        const base = "block w-full rounded-xl border-2 px-4 py-3 text-right text-base leading-7";
                         const cls = !answered
                           ? "border-slate-200 hover:bg-slate-50"
                           : isCorrect
-                            ? "border-green-500 bg-green-50"
+                            ? "border-green-600 bg-green-50 font-semibold"
                             : isPicked
-                              ? "border-rose-500 bg-rose-50"
-                              : "border-slate-200 text-slate-500";
+                              ? "border-rose-500 bg-rose-50 font-semibold"
+                              : "border-slate-200 text-slate-400";
                         return (
                           <button
                             key={option}
@@ -412,12 +432,40 @@ export default function GrammatikClient() {
                         );
                       })}
                     </div>
+
                     {answered && (
-                      <p className="mt-2 text-xs text-slate-600">{exercise.erklaerung_ar}</p>
+                      <p className="mt-3 rounded-lg bg-slate-50 p-3 text-sm leading-7 text-slate-700">
+                        {exercise.erklaerung_ar}
+                      </p>
                     )}
+
+                    <div className="mt-4 flex items-center justify-between gap-3">
+                      <button
+                        type="button"
+                        onClick={() => setExIndex((value) => Math.max(0, value - 1))}
+                        disabled={shown === 0}
+                        className="min-h-11 rounded-xl border border-slate-300 px-4 text-sm font-bold text-slate-800 hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400"
+                      >
+                        السابق
+                      </button>
+                      {answered && shown < total - 1 && (
+                        <button
+                          type="button"
+                          onClick={() => setExIndex((value) => Math.min(total - 1, value + 1))}
+                          className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                        >
+                          التالي
+                        </button>
+                      )}
+                      {answered && shown === total - 1 && (
+                        <span className="min-h-12 flex-1 rounded-xl bg-emerald-50 px-4 py-3 text-center text-sm font-bold text-emerald-800">
+                          خلصت تدريبات القاعدة ✓
+                        </span>
+                      )}
+                    </div>
                   </div>
                 );
-              })}
+              })()}
             </div>
           </div>
         </div>

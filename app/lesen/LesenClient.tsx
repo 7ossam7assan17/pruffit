@@ -222,7 +222,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white shadow-sm">
         <div className="max-w-6xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
@@ -383,7 +383,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
             )}
 
             {current && (
-              <div className="bg-white p-5 rounded-2xl border border-slate-200">
+              <div className="scroll-mt-24 bg-white p-5 rounded-2xl border border-slate-200">
                 <p dir="ltr" lang="de" className="text-[19px] font-semibold leading-8 text-slate-900">
                   {current.text}
                 </p>
@@ -425,7 +425,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                     type="button"
                     onClick={() => setIndex((i) => Math.max(0, i - 1))}
                     disabled={index === 0}
-                    className="min-h-11 rounded-xl px-3 text-xs font-semibold text-slate-500 disabled:text-slate-300"
+                    className="min-h-11 rounded-xl border border-slate-300 px-4 text-sm font-bold text-slate-800 hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400"
                   >
                     السابق
                   </button>
