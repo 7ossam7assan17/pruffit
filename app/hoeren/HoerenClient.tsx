@@ -46,6 +46,9 @@ const MAX_PLAYS = 2;
 export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenText[] }) {
   const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
+  // One question per screen, per text: the part no longer turns into a wall of
+  // questions the learner has to scroll through.
+  const [qIndex, setQIndex] = useState<Record<string, number>>({});
   // Each Teil is corrected on its own: the student checks one text, sees the
   // answer and the transcript, and the other texts stay open.
   const [submittedParts, setSubmittedParts] = useState<Record<string, boolean>>({});
@@ -418,11 +421,32 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
 
                 {limitNote ? <LimitNote text={limitNote} /> : null}
                 <div className="space-y-4">
-                  {text.items.map((item) => {
+                  {(() => {
+                    const total = text.items.length;
+                    const shown = Math.min(qIndex[text.id] ?? 0, total - 1);
+                    const item = text.items[shown];
                     const selected = answers[item.id];
                     return (
-                      <div key={item.id} className="border-t border-slate-100 pt-4 first:border-0 first:pt-0">
-                        <p dir="ltr" className="font-semibold text-sm text-slate-900 mb-2">
+                      <div key={item.id}>
+                        <div className="mb-3 flex items-center justify-between gap-3">
+                          <span className="text-xs font-bold text-slate-500">
+                            سؤال {shown + 1} من {total}
+                          </span>
+                          <span className="text-xs text-slate-400">
+                            جاوبت {text.items.filter((q) => answers[q.id] !== undefined).length} من {total}
+                          </span>
+                        </div>
+                        <div className="mb-3 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                          <div
+                            className="h-full rounded-full bg-blue-600 transition-all"
+                            style={{
+                              width: `${Math.round(
+                                (text.items.filter((q) => answers[q.id] !== undefined).length / total) * 100,
+                              )}%`,
+                            }}
+                          />
+                        </div>
+                        <p dir="ltr" className="mb-3 text-[18px] font-semibold leading-8 text-slate-900">
                           {item.question}
                         </p>
                         <div className="space-y-2">
@@ -442,7 +466,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                                 type="button"
                                 disabled={done}
                                 onClick={() => setAnswers((prev) => ({ ...prev, [item.id]: index }))}
-                                className={`w-full text-right min-h-11 min-h-11 px-4 py-2 rounded-xl border text-sm transition ${style}`}
+                                className={`w-full text-right min-h-14 rounded-xl border-2 px-4 py-3 text-base transition ${style}`}
                               >
                                 {option}
                               </button>
@@ -454,9 +478,33 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
                           </div>
                         )}
+
+                        <div className="mt-3 flex items-center justify-between gap-3">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setQIndex((prev) => ({ ...prev, [text.id]: Math.max(0, shown - 1) }))
+                            }
+                            disabled={shown === 0}
+                            className="min-h-11 rounded-xl border border-slate-300 px-4 text-sm font-bold text-slate-800 hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400"
+                          >
+                            السابق
+                          </button>
+                          {shown < total - 1 && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setQIndex((prev) => ({ ...prev, [text.id]: Math.min(total - 1, shown + 1) }))
+                              }
+                              className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                            >
+                              التالي
+                            </button>
+                          )}
+                        </div>
                       </div>
                     );
-                  })}
+                  })()}
                 </div>
 
                 {!done && (
