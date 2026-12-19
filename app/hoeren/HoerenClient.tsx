@@ -322,7 +322,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
           <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6 flex items-center justify-between gap-4">
             <div>
               <span className="text-xs text-slate-500 block">
-                نتيجتك في {submittedTexts.length} من {texts.length} نصوص
+                نتيجتك في {submittedTexts.length} من {texts.length} نص اتصححوا
               </span>
               <span dir="ltr" className="text-2xl font-extrabold">
                 {correctCount} / {submittedItems.length}
