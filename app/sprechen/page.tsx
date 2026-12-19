@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import SprechenClient from "./SprechenClient";
 
 export const metadata: Metadata = {
@@ -8,5 +9,18 @@ export const metadata: Metadata = {
 };
 
 export default function SprechenPage() {
-  return <SprechenClient />;
+  return (
+    <>
+      <div className="mx-auto w-full max-w-3xl px-4 pt-6">
+        <Link
+          href="/sprechen/aufgaben"
+          className="flex items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-900"
+        >
+          <span>مهام Sprechen بنفس صيغة الامتحان — Teil 1 و Teil 2 لكل مستوى</span>
+          <span aria-hidden>←</span>
+        </Link>
+      </div>
+      <SprechenClient />
+    </>
+  );
 }
