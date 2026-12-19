@@ -1,15 +1,66 @@
 import { NextResponse } from "next/server";
 import { createHash } from "node:crypto";
+import { MsEdgeTTS, OUTPUT_FORMAT } from "msedge-tts";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
 
 // Turns a German line into speech so the phone plays a real audio file instead
 // of relying on the browser voice, which iPhone Safari often blocks silently.
+export const runtime = "nodejs";
 export const maxDuration = 60;
 const PROVIDER_BUDGET_MS = 52_000;
 const MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"] as const;
 const VOICES = new Set(["Kore", "Puck", "Charon", "Aoede"]);
 const SEGMENT_MAX_CHARS = 240;
 const MAX_CHARS = 600;
+
+
+// Free speech with no quota: the same Edge read-aloud voices the listening bank
+// was recorded with. Christoph for a man, Tanja for a woman, ten percent under
+// the natural rate, which is where the exam sits. Google's models stay behind
+// this as a fallback.
+const EDGE_MALE = "de-DE-ChristophNeural";
+const EDGE_FEMALE = "de-DE-TanjaNeural";
+const EDGE_RATE = "-10%";
+
+async function edgeSpeak(
+  text: string,
+  voice?: string,
+  speakers: { name: string; voice: string }[] = [],
+): Promise<Buffer | null> {
+  // The old voice names are only a hint now: a male hint gets Christoph, anything
+  // else gets Tanja. A two-speaker turn is read by Christoph so the dialogue
+  // still has one consistent voice per request.
+  const male = speakers.length > 0 || voice === "Puck" || voice === "Charon";
+  const tts = new MsEdgeTTS();
+  await tts.setMetadata(male ? EDGE_MALE : EDGE_FEMALE, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
+  const { audioStream } = tts.toStream(text, { rate: EDGE_RATE });
+  const chunks: Buffer[] = [];
+  const done = new Promise<void>((resolve, reject) => {
+    let settled = false;
+    const finish = (error?: Error) => {
+      if (settled) return;
+      settled = true;
+      if (error) reject(error);
+      else resolve();
+    };
+    audioStream.on("data", (chunk: Buffer) => chunks.push(Buffer.from(chunk)));
+    audioStream.on("end", () => finish());
+    audioStream.on("close", () => finish());
+    audioStream.on("error", (error: Error) => finish(error));
+    setTimeout(() => finish(new Error("edge timeout")), 20_000);
+  });
+  try {
+    await done;
+  } finally {
+    try {
+      tts.close();
+    } catch {
+      // the socket may already be gone
+    }
+  }
+  const audio = Buffer.concat(chunks);
+  return audio.length > 1000 ? audio : null;
+}
 
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 30;
@@ -176,6 +227,20 @@ export async function POST(request: Request) {
         headers: { "Content-Type": "audio/wav", "Cache-Control": "public, max-age=86400" },
       });
     }
+  }
+
+  // Edge first: no quota, and the voice the listening bank already uses.
+  try {
+    const mp3 = await edgeSpeak(text, voice, speakers);
+    if (mp3) {
+      await recordEvent("ok");
+      return new NextResponse(new Uint8Array(mp3), {
+        status: 200,
+        headers: { "Content-Type": "audio/mpeg", "Cache-Control": "public, max-age=86400", "X-Speech-Provider": "edge" },
+      });
+    }
+  } catch (error) {
+    console.error("[tts] edge failed", error instanceof Error ? error.message : error);
   }
 
   let lastDetail = "";
