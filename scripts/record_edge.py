@@ -1,0 +1,125 @@
+"""Record listening texts with edge-tts (Microsoft neural German voices).
+
+Free and without a quota, so the whole listening bank can be voiced in one go.
+Dialogues get a different voice per speaker and the turns are joined with a
+short pause; monologues use one voice.
+
+    python3 scripts/record_edge.py --queue queue.json --output out_dir \
+        [--only a,b] [--force] [--voice-map default]
+
+Writes <output>/<name>.mp3 (24 kHz mono), never touching public/audio directly.
+"""
+import argparse
+import asyncio
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import tempfile
+
+import edge_tts
+
+VOICE_FOR = {
+    "Moderator": "de-DE-ConradNeural",
+    "Moderatorin": "de-DE-KatjaNeural",
+    "Frau Klein": "de-DE-KatjaNeural",
+    "Herr Roth": "de-DE-ConradNeural",
+    "Frau Kessler": "de-DE-AmalaNeural",
+    "Frau Aydin": "de-DE-SeraphinaMultilingualNeural",
+    "Herr Böhm": "de-DE-FlorianMultilingualNeural",
+    "Kundin": "de-DE-KatjaNeural",
+    "Mitarbeiterin": "de-DE-AmalaNeural",
+    "Verkäuferin": "de-DE-SeraphinaMultilingualNeural",
+    "Sprecher": "de-DE-ConradNeural",
+    "Sprecherin": "de-DE-KatjaNeural",
+}
+DEFAULT_VOICE = "de-DE-KatjaNeural"
+NAMES = sorted(VOICE_FOR, key=len, reverse=True)
+TURN = re.compile(r'(?:^|[ \n])(' + "|".join(map(re.escape, NAMES)) + r'): ')
+RATE = "+0%"
+
+
+def turns_of(transcript):
+    matches = list(TURN.finditer(transcript))
+    if not matches or matches[0].start() != 0:
+        return [(None, transcript.strip())]
+    out = []
+    for i, m in enumerate(matches):
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(transcript)
+        out.append((m.group(1), transcript[m.end():end].strip().replace("\n", " ")))
+    return out
+
+
+async def say(text, voice, dest, rate):
+    communicate = edge_tts.Communicate(text, voice, rate=rate)
+    await communicate.save(str(dest))
+
+
+async def build(row, dest, rate, tmp):
+    turns = turns_of(row["transcript"])
+    parts = []
+    for index, (name, line) in enumerate(turns):
+        voice = VOICE_FOR.get(name, DEFAULT_VOICE)
+        clip = tmp / f"{dest.stem}-{index:02d}.mp3"
+        await say(line, voice, clip, rate)
+        parts.append(clip)
+    if len(parts) == 1:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(parts[0]),
+                        "-ar", "24000", "-ac", "1", "-b:a", "48k", str(dest)], check=True)
+        return len(parts)
+    # one short silence between turns, so the voices do not run into each other
+    silence = tmp / "gap.mp3"
+    if not silence.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                        "anullsrc=r=24000:cl=mono", "-t", "0.35", "-q:a", "9", str(silence)], check=True)
+    listing = tmp / f"{dest.stem}.txt"
+    lines = []
+    for i, clip in enumerate(parts):
+        lines.append(f"file '{clip}'")
+        if i < len(parts) - 1:
+            lines.append(f"file '{silence}'")
+    listing.write_text("\n".join(lines))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+                    "-i", str(listing), "-ar", "24000", "-ac", "1", "-b:a", "48k", str(dest)], check=True)
+    return len(parts)
+
+
+async def main_async(args):
+    queue = json.loads(args.queue.read_text())
+    wanted = [row for row in queue if not args.only or pathlib.Path(row["src"]).stem in args.only.split(",")]
+    args.output.mkdir(parents=True, exist_ok=True)
+    done = []
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp = pathlib.Path(tmpdir)
+        for row in wanted:
+            name = pathlib.Path(row["src"]).stem
+            dest = args.output / f"{name}.mp3"
+            if dest.exists() and not args.force:
+                done.append((name, "skipped"))
+                continue
+            try:
+                count = await build(row, dest, args.rate, tmp)
+                done.append((name, f"ok ({count} turns)"))
+                print(f"OK {name}: {count} turns -> {dest}", flush=True)
+            except Exception as exc:  # noqa: BLE001 - one bad text must not stop the batch
+                done.append((name, f"failed: {exc}"))
+                print(f"FAIL {name}: {exc}", flush=True)
+    print(json.dumps({"recorded": sum(1 for _, s in done if s.startswith('ok')),
+                      "failed": [n for n, s in done if s.startswith('failed')],
+                      "skipped": [n for n, s in done if s == 'skipped']}, ensure_ascii=False))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--queue", required=True, type=pathlib.Path)
+    ap.add_argument("--output", required=True, type=pathlib.Path)
+    ap.add_argument("--only", default="")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--rate", default=RATE)
+    args = ap.parse_args()
+    asyncio.run(main_async(args))
+
+
+if __name__ == "__main__":
+    main()

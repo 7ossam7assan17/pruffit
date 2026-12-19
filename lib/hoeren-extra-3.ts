@@ -10,7 +10,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 1,
     title: "Ansage in der Zahnarztpraxis",
     audioSrc: "/audio/hoeren/x4-b1-1.mp3",
-    audioPending: true,
     transcript_de:
       "Guten Tag, hier ist die Zahnarztpraxis Dr. Weber. Leider müssen wir Ihren Termin am Donnerstag um 15 Uhr verschieben, weil die Ärztin krank ist. Wir können Ihnen am Freitag um 11 Uhr oder am Montag um 16 Uhr einen neuen Termin anbieten. Bitte rufen Sie uns bis morgen Mittag zurück. Wenn Sie starke Schmerzen haben, kommen Sie bitte sofort in die Praxis, dann finden wir eine Lösung.",
     items: [
@@ -36,7 +35,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 3,
     title: "Telefonat mit dem Stromanbieter",
     audioSrc: "/audio/hoeren/x4-b1-2.mp3",
-    audioPending: true,
     transcript_de:
       "Kundin: Guten Tag, ich habe eine Frage zu meiner letzten Rechnung. Mitarbeiter: Gerne, nennen Sie mir bitte Ihre Kundennummer. Kundin: Die Nummer ist 442109. Mitarbeiter: Danke. Ihr Abschlag steigt ab Januar von 65 auf 78 Euro, weil Sie im letzten Jahr mehr Strom verbraucht haben. Kundin: Kann ich den Abschlag niedriger lassen? Mitarbeiter: Ja, das geht, aber dann kann es am Jahresende eine Nachzahlung geben. Kundin: Und wie wechsle ich den Tarif? Mitarbeiter: Das können Sie jederzeit online machen. Der neue Tarif gilt dann ab dem nächsten Monat.",
     items: [
@@ -62,7 +60,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 1,
     title: "Durchsage im Baumarkt",
     audioSrc: "/audio/hoeren/x4-b1-3.mp3",
-    audioPending: true,
     transcript_de:
       "Liebe Kundinnen und Kunden, wegen einer Inventur schließen wir heute schon um 18 Uhr. Die Kasse am Haupteingang ist ab 17:30 Uhr geschlossen, bitte benutzen Sie die Kassen im Gartenbereich. Online bestellte Waren können Sie noch bis Samstag abholen, danach gehen sie zurück ins Lager. Der Lieferservice ist heute ausgebucht, neue Termine vergeben wir ab Montag.",
     items: [
@@ -88,7 +85,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 1,
     title: "Nachricht von der Hausverwaltung",
     audioSrc: "/audio/hoeren/x4-b1-4.mp3",
-    audioPending: true,
     transcript_de:
       "Guten Tag, hier ist die Hausverwaltung Schmitt. Es geht um die Wohnungsbesichtigung am Dienstag: Der Interessent kommt schon um 10 Uhr, nicht um 14 Uhr. Bitte lassen Sie die Wohnung bis dahin aufgeräumt und sorgen Sie dafür, dass jemand zu Hause ist. Wenn Ihnen der neue Termin nicht passt, rufen Sie mich bitte heute noch zurück, dann verschieben wir die Besichtigung. Den Schlüssel müssen Sie nicht abgeben.",
     items: [
@@ -118,7 +114,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 1,
     title: "Ansage im Kino",
     audioSrc: "/audio/hoeren/x4-b1-5.mp3",
-    audioPending: true,
     transcript_de:
       "Liebe Gäste, die Vorstellung von „Der lange Sommer“ beginnt heute nicht um 20 Uhr, sondern um 20:30 Uhr, weil der Film davor länger dauert. Ihre Karten behalten ihre Gültigkeit. Wer nicht so lange warten möchte, bekommt das Geld an der Kasse zurück. Getränke gibt es heute nicht im Foyer, sondern am Kiosk im ersten Stock.",
     items: [
@@ -144,7 +139,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 2,
     title: "Radiobeitrag: Reparieren statt wegwerfen",
     audioSrc: "/audio/hoeren/x4-b2-1.mp3",
-    audioPending: true,
     transcript_de:
       "Einmal im Monat treffen sich in vielen Städten Menschen in einem Repair-Café. Sie bringen kaputte Geräte mit: Toaster, Lampen, Fahrräder. Ehrenamtliche Helfer schauen, ob sich die Geräte noch reparieren lassen. Bezahlt wird nur das Material, die Arbeit ist kostenlos. „Viele Geräte sind gar nicht richtig kaputt“, sagt Frau Klein, die das Café in Leipzig organisiert. „Oft ist nur ein Kabel defekt oder ein Teil, das man für wenige Euro kaufen kann.“ Die Idee kommt aus den Niederlanden und ist inzwischen auch in Deutschland sehr beliebt. Kritiker halten das aber nicht für die Lösung: Die Hersteller müssten Geräte produzieren, die länger halten und sich leichter reparieren lassen. Sonst bleibe das Repair-Café nur ein Tropfen auf den heißen Stein.",
     items: [
@@ -174,7 +168,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 4,
     title: "Interview: Wohnungssuche in der Großstadt",
     audioSrc: "/audio/hoeren/x4-b2-2.mp3",
-    audioPending: true,
     transcript_de:
       "Moderator: Frau Aydin, Sie suchen seit einem halben Jahr eine Wohnung in München. Warum ist das so schwierig? Frau Aydin: Auf eine Anzeige kommen manchmal über hundert Anfragen. Wer zuerst schreibt, bekommt oft nicht einmal eine Antwort. Ich habe angefangen, ein kurzes Profil über mich mitzuschicken: Beruf, wie viele Personen einziehen, ob ich Haustiere habe. Seitdem bekomme ich mehr Termine. Moderator: Was raten Sie anderen? Frau Aydin: Nicht nur online suchen. Meine jetzige Wohnung habe ich über eine Nachbarin gefunden, die jemanden kannte. Und man sollte flexibel sein: Wer keinen Keller und keinen Balkon unbedingt braucht, hat mehr Chancen. Moderator: Und was kostet die Wohnung? Frau Aydin: 950 Euro warm für zwei Zimmer. Für München ist das fast günstig.",
     items: [
@@ -204,7 +197,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 2,
     title: "Vortrag: Sprachenlernen im Alltag",
     audioSrc: "/audio/hoeren/x4-b2-3.mp3",
-    audioPending: true,
     transcript_de:
       "Sprecherin: Viele Erwachsene sagen: Ich habe keine Zeit, eine Sprache zu lernen. Dabei muss man nicht jeden Tag eine Stunde am Schreibtisch sitzen. Kleine Gewohnheiten helfen mehr als ein großer Plan. Hören Sie zum Beispiel beim Kochen einen Podcast in der neuen Sprache, auch wenn Sie nicht alles verstehen. Schreiben Sie jeden Abend drei Sätze über Ihren Tag. Sprechen Sie mit sich selbst, während Sie putzen. Wichtig ist die Regelmäßigkeit, nicht die Länge. Wer täglich zehn Minuten übt, kommt nach einem Jahr weiter als jemand, der einmal pro Woche zwei Stunden lernt. Und noch etwas: Fehler sind kein Problem. Wer beim Sprechen immer auf das richtige Grammatikwort wartet, spricht am Ende gar nicht.",
     items: [
@@ -234,7 +226,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 4,
     title: "Interview: Teilzeit arbeiten",
     audioSrc: "/audio/hoeren/x4-b2-4.mp3",
-    audioPending: true,
     transcript_de:
       "Moderator: Herr Böhm, Sie arbeiten seit zwei Jahren nur vier Tage pro Woche. Bereuen Sie das? Herr Böhm: Nein, überhaupt nicht. Ich verdiene etwa zwanzig Prozent weniger, aber ich habe den Freitag für meine Familie. Früher war ich am Wochenende oft müde und gestresst. Jetzt mache ich mit meinem Sohn Sport, und ich schlafe besser. Moderator: Hat Ihr Arbeitgeber das ohne Probleme erlaubt? Herr Böhm: Es war nicht einfach. Mein Chef hatte Angst, dass Projekte liegen bleiben. Wir haben dann einen Plan gemacht: An vier Tagen arbeite ich länger, und freitags ist eine Kollegin meine Vertretung. Nach einem halben Jahr hat es gut funktioniert. Moderator: Würden Sie wieder Vollzeit arbeiten? Herr Böhm: Vielleicht später, wenn das Haus abbezahlt ist. Aber im Moment nicht.",
     items: [
@@ -264,7 +255,6 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
     part: 2,
     title: "Radiobeitrag: Prüfungsangst",
     audioSrc: "/audio/hoeren/x4-b2-5.mp3",
-    audioPending: true,
     transcript_de:
       "Sprecher: Kurz vor Prüfungen schlafen viele schlecht, essen wenig und können sich nicht konzentrieren. Prüfungsangst ist normal, aber sie kann blockieren. Psychologen raten zu drei Dingen. Erstens: früh genug anfangen. Wer erst in der letzten Nacht lernt, hat mehr Angst. Zweitens: den Ablauf der Prüfung genau kennen. Wer weiß, wie lange sie dauert und welche Aufgaben kommen, ist ruhiger. Drittens: Atemübungen. Schon zwei Minuten langsames Atmen vor der Prüfung senken den Puls. Wichtig ist auch die Nacht davor: Sieben Stunden Schlaf bringen mehr als zwei Stunden zusätzliches Lernen. Wenn die Angst aber jedes Mal so stark ist, dass man gar nicht antreten kann, sollte man professionelle Hilfe suchen.",
     items: [

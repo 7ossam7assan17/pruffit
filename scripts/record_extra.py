@@ -28,7 +28,7 @@ VOICES = {
     'Herr Böhm': 'Charon', 'Kundin': 'Kore', 'Mitarbeiterin': 'Aoede',
     'Verkäuferin': 'Aoede', 'Sprecher': 'Puck', 'Sprecherin': 'Kore',
 }
-TURN = re.compile(r'(?:^| )(' + '|'.join(map(re.escape, VOICES)) + r'): ')
+TURN = re.compile(r'(?:^|[ \n])(' + '|'.join(map(re.escape, VOICES)) + r'): ')
 
 
 def segments(text):
