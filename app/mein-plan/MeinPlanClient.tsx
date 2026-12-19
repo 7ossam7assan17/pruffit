@@ -10,8 +10,10 @@ import {
   balanceDay,
   dateKey,
   daysLeft,
+  dayNumber,
   KIND_META,
   parseDateKey,
+  planForDay,
   type PlanItem,
   type PlanLevel,
   type PlanPools,
@@ -66,6 +68,7 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   const [stored, setStored] = useState<Stored>({ level: "B1", done: {} });
   const [loaded, setLoaded] = useState(false);
   const [draftDate, setDraftDate] = useState("");
+  const [openDay, setOpenDay] = useState<string | null>(null);
   const [draftLevel, setDraftLevel] = useState<PlanLevel>("B1");
 
   useEffect(() => {
@@ -112,6 +115,44 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
     ...day.fresh.map((item) => ({ item, note: undefined as string | undefined })),
   ];
   const allDone = totalToday > 0 && doneToday === totalToday;
+
+  // The whole course, not just today. Every day of it is open: a student can
+  // work ahead, and a student who finishes today still has tomorrow in front of
+  // them instead of an empty page.
+  const COURSE_DAYS = 30;
+  const course = useMemo(() => {
+    const start = parseDateKey(stored.startedAt ?? todayKey) ?? today;
+    const end = stored.examDate ? parseDateKey(stored.examDate) : null;
+    const span = end ? dayNumber(end) - dayNumber(start) + 1 : COURSE_DAYS;
+    const length = Math.max(1, Math.min(120, span));
+    const todayNum = dayNumber(today);
+    const days: {
+      key: string;
+      date: Date;
+      items: PlanItem[];
+      doneCount: number;
+      state: "done" | "today" | "past" | "next";
+    }[] = [];
+    for (let i = 0; i < length; i += 1) {
+      const date = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+      const key = dateKey(date);
+      const items = planForDay(pools, level, dayNumber(date));
+      const doneCount = items.filter((item) => isDone(key, item.key)).length;
+      const state =
+        items.length > 0 && doneCount === items.length
+          ? "done"
+          : dayNumber(date) === todayNum
+            ? "today"
+            : dayNumber(date) < todayNum
+              ? "past"
+              : "next";
+      days.push({ key, date, items, doneCount, state });
+    }
+    return days;
+  }, [stored.startedAt, stored.examDate, pools, level, isDone, today, todayKey]);
+
+  const courseDone = course.filter((day) => day.state === "done").length;
+  const nextOpenDay = course.find((day) => day.state === "next" && day.key > todayKey);
 
   function toggle(item: PlanItem, date = todayKey) {
     setStored((current) => {
@@ -221,14 +262,14 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                   </span>
                   {examDateLabel && (
                     <span className="text-xs text-slate-600">
-                      امتحان <span dir="ltr" className="font-bold">{level}</span> — {arabicDate(examDateLabel)}
+                      نهاية هدفك <span dir="ltr" className="font-bold">{level}</span> — {arabicDate(examDateLabel)}
                     </span>
                   )}
                 </div>
               ) : (
                 <p className="mt-4 rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
-                  حدد تاريخ امتحانك والمستوى تحت، والخطة هتتظبط على الأيام اللي فاضلة. الخطة شغالة من غير تاريخ برضه،
-                  والتاريخ اختياري ومش بيمنعك من أي حاجة.
+                  الخطة شغالة من غير أي تاريخ: 30 يوم من أول يوم بدأت فيه. لو عايز تخلص في تاريخ معين، حدده تحت
+                  والكورس بيتوزّع على الأيام اللي لحد التاريخ ده.
                 </p>
               )}
 
@@ -300,11 +341,109 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
               </div>
             </section>
 
+            <section className="rounded-2xl border border-slate-200 bg-white p-4">
+              <div className="flex items-center justify-between">
+                <h2 className="text-base font-bold">الكورس كله</h2>
+                <span dir="ltr" className="text-xs font-bold text-slate-500">
+                  {courseDone}/{course.length}
+                </span>
+              </div>
+              <p className="mt-1 text-xs leading-5 text-slate-500">
+                كل يوم في الكورس قدامك، مش النهارده بس. افتح أي يوم واتمرن عليه قبل وقته — ولو خلصت النهارده، اللي بعده مستنيك.
+              </p>
+              {allDone && nextOpenDay && (
+                <button
+                  type="button"
+                  onClick={() => setOpenDay(nextOpenDay.key)}
+                  className="mt-3 w-full rounded-xl border border-emerald-300 bg-emerald-50 p-3 text-right text-xs font-bold text-emerald-800"
+                >
+                  خلصت النهارده ✓ — ابدأ اليوم اللي بعده ({nextOpenDay.date.getDate()}/{nextOpenDay.date.getMonth() + 1})
+                </button>
+              )}
+              <ul className="mt-4 space-y-2">
+                {course.map((entry) => {
+                  const isToday = entry.key === todayKey;
+                  const open = openDay === entry.key;
+                  const label =
+                    entry.state === "done"
+                      ? "خلص"
+                      : isToday
+                        ? "النهارده"
+                        : entry.state === "past"
+                          ? "فات"
+                          : "لسه جاي";
+                  const tone =
+                    entry.state === "done"
+                      ? "border-emerald-300 bg-emerald-50"
+                      : isToday
+                        ? "border-blue-300 bg-blue-50"
+                        : "border-slate-200 bg-slate-50";
+                  return (
+                    <li key={entry.key} className={`rounded-xl border ${tone}`}>
+                      <button
+                        type="button"
+                        onClick={() => setOpenDay(open ? null : entry.key)}
+                        aria-expanded={open}
+                        className="flex min-h-12 w-full items-center gap-3 p-3 text-right"
+                      >
+                        <span
+                          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 text-[10px] font-bold ${
+                            entry.state === "done"
+                              ? "border-emerald-600 bg-emerald-600 text-white"
+                              : isToday
+                                ? "border-blue-600 bg-white text-blue-700"
+                                : "border-slate-300 bg-white text-slate-500"
+                          }`}
+                        >
+                          {entry.state === "done" ? "✓" : `${entry.doneCount}/${entry.items.length}`}
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-sm font-bold text-slate-900">
+                            يوم {course.indexOf(entry) + 1} · {entry.date.getDate()}/{entry.date.getMonth() + 1}
+                          </span>
+                          <span className="block text-xs text-slate-500">{label} — {entry.items.length} تاسك</span>
+                        </span>
+                        <span aria-hidden="true" className="text-xs text-slate-400">{open ? "▲" : "▼"}</span>
+                      </button>
+                      {open && (
+                        <ul className="space-y-2 px-3 pb-3">
+                          {entry.items.map((item) => {
+                            const done = isDone(entry.key, item.key);
+                            return (
+                              <li key={item.key} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3">
+                                <button
+                                  type="button"
+                                  onClick={() => toggle(item, entry.key)}
+                                  aria-pressed={done}
+                                  aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
+                                  className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold ${
+                                    done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white text-transparent"
+                                  }`}
+                                >
+                                  ✓
+                                </button>
+                                <div className="min-w-0 flex-1">
+                                  <p className="text-xs font-semibold text-slate-900">{item.labelAr} · <span dir="auto">{item.title}</span></p>
+                                  <Link href={item.href} className="mt-1 inline-block text-xs font-bold text-blue-700 underline">
+                                    افتح التدريب
+                                  </Link>
+                                </div>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+
             <section className="rounded-2xl border border-slate-200 bg-white p-6">
-              <h2 className="text-base font-bold">تاريخ الامتحان والمستوى</h2>
+              <h2 className="text-base font-bold">تاريخ النهاية اللي مستهدفه والمستوى</h2>
               <div className="mt-4 flex flex-wrap items-end gap-4">
                 <label className="flex-1 min-w-[180px] text-xs font-semibold text-slate-600">
-                  تاريخ الامتحان
+                  تاريخ النهاية (اختياري)
                   <input
                     type="date"
                     value={draftDate}
@@ -347,8 +486,9 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                 )}
               </div>
               <p className="mt-4 text-xs leading-5 text-slate-500">
-                الخطة بتتغير كل يوم لوحدها من محتوى الموقع. لو فاتك يوم أو يومين، الناقص بيرجع معاك والنهارده بيبقى أقصر
-                بدل ما يتكدس عليك.
+                التاريخ ده اختياري ومالوش لازمة عشان تبدأ: لو حطيته، الكورس بيتوزّع على الأيام اللي لحد التاريخ ده.
+                ولو سيبته فاضي، الكورس بيمشي 30 يوم من أول يوم بدأت فيه. ولو فاتك يوم أو يومين، الناقص بيرجع معاك
+                والنهارده بيبقى أقصر بدل ما يتكدس عليك.
               </p>
             </section>
 
