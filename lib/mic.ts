@@ -66,6 +66,7 @@ export function describeMicFailure(error: unknown, startedAt?: number): string {
     const activation = (navigator as unknown as { userActivation?: { isActive: boolean } }).userActivation;
     if (activation) parts.push(`gesture=${activation.isActive ? "active" : "lost"}`);
     if (navigator.mediaDevices) parts.push(`secure=${String(window.isSecureContext)}`);
+    parts.push(`origin=${window.location.origin}`);
   }
   if (typeof startedAt === "number" && typeof performance !== "undefined") {
     parts.push(`+${Math.round(performance.now() - startedAt)}ms`);
