@@ -1,5 +1,6 @@
 "use client";
 
+import PageIntro from "@/app/components/PageIntro";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
@@ -182,7 +183,11 @@ export default function UebungenClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-10">
-      <h1 className="text-2xl font-bold text-slate-900">تمارين إضافية</h1>
+      <PageIntro
+        kicker="ÜBUNGEN"
+        title="تمارين إضافية"
+        lead="تمارين قراءة واستماع وكتابة ومحادثة بمستويات B1 وB2، مع الإجابة وشرحها بالعربي."
+      />
       <p className="mt-2 text-slate-600">
         تمارين منشورة من لوحة التأليف. مش امتحانات جوته الرسمية — تدريب على نفس الشكل.
       </p>

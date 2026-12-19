@@ -798,7 +798,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       )}
 
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1 className="text-2xl font-bold text-slate-900">امتحان كامل بالوقت</h1>
+        <div>
+          <p className="text-xs tracking-[0.16em] text-slate-500">PRÜFUNG</p>
+          <h1 className="mt-2 text-xl font-bold leading-8 text-slate-900">امتحان كامل بالوقت</h1>
+          <p className="mt-1 text-sm leading-7 text-slate-600">
+            قراءة ثم استماع ثم كتابة ثم محادثة، بمؤقت واحد متواصل وتقرير بنقاط كل جزء.
+          </p>
+        </div>
         {stage !== "intro" && stage !== "report" && (
           <span
             className={`rounded-full px-4 py-2 font-mono text-sm text-white ${

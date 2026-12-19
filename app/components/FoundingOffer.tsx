@@ -45,12 +45,12 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
 
   return (
     <div className="mt-4">
-      <p className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
+      <p className="flex flex-nowrap items-baseline gap-x-2">
         <span className="text-[2.5rem] font-bold leading-none tabular-nums">
           <bdi dir="ltr">{offer.priceEGP}</bdi>
         </span>
         <span className="text-sm opacity-70">جنيه</span>
-        <span className="text-sm line-through opacity-45 tabular-nums">
+        <span className="text-xs line-through opacity-45 tabular-nums">
           <bdi dir="ltr">{plan.priceEGP}</bdi>
         </span>
       </p>

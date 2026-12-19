@@ -1,5 +1,6 @@
 "use client";
 
+import PageIntro from "@/app/components/PageIntro";
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useMemo, useState } from "react";
@@ -132,11 +133,13 @@ export default function PlanClient() {
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <div>
-          <h1 className="text-lg font-bold">خطة الأسبوع</h1>
-          <p className="text-xs text-slate-500 mt-2">
-            سبعة أيام، تاسك واضح كل يوم. الخطة بتتولد من نتايجك المحفوظة، وبتتحدث لوحدها أول ما تعمل محاولة جديدة.
-            المدد المكتوبة جنب كل تاسك تقدير مننا لحجمه، مش وقت رسمي من جوته.
-            <span className="mt-2 block text-xs text-slate-400">الخطة دي بيجهزها {LEIL_DE} من نتايجك.</span>
+          <PageIntro
+            kicker="PLAN"
+            title="خطة الأسبوع"
+            lead="سبعة أيام، تاسك واضح كل يوم، والخطة بتتولد من نتايجك وبتتحدث لوحدها بعد كل محاولة."
+          />
+          <p className="-mt-4 text-xs text-slate-400">
+            الخطة دي بيجهزها {LEIL_DE} من نتايجك. المدد المكتوبة جنب كل تاسك تقدير مننا لحجمه، مش وقت رسمي من جوته.
           </p>
         </div>
 

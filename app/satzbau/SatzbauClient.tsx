@@ -1,5 +1,6 @@
 "use client";
 
+import PageIntro from "@/app/components/PageIntro";
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -154,11 +155,11 @@ export default function SatzbauClient() {
       </header>
 
       <div className="mx-auto max-w-4xl px-4 pt-6">
-        <h1 className="text-2xl font-bold">خريطة الجملة الحية</h1>
-        <p className="mt-2 text-sm text-slate-600">
-          اسحب أجزاء الجملة بإيدك وحدّد مكانها. الجملة بتتبني في نفس اللحظة، والحالة بتتغير أول ما الجزء يستقر،
-          وتحت الجملة مكتوب سبب التغيير بالعربي.
-        </p>
+        <PageIntro
+          kicker="SATZBAU"
+          title="خريطة الجملة الحية"
+          lead="اسحب أجزاء الجملة بإيدك: الجملة بتتبني في نفس اللحظة، والحالة بتتغير أول ما الجزء يستقر."
+        />
 
         <div className="mt-4 flex gap-2">
           {SCENARIOS.map((item) => (

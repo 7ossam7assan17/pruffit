@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import PageIntro from "@/app/components/PageIntro";
+
 import { SPRECHEN_TASKS_2, type SprechenTask2 } from "@/lib/sprechen-2";
 import { BANK5_SPRECHEN } from "@/lib/bank5-sprechen";
 
@@ -44,13 +46,11 @@ export default function SprechenAufgabenPage() {
         <span className="text-sm text-slate-500">{ALL_TASKS.length} مهمة</span>
       </div>
 
-      <h1 className="text-2xl font-bold leading-relaxed text-slate-900 sm:text-3xl">
-        مهام Sprechen بنفس صيغة الامتحان
-      </h1>
-      <p className="mt-3 text-base leading-relaxed text-slate-600">
-        كل مهمة فيها الموضوع بالألماني، النقاط اللي الممتحن بيراقبها، والوقت المخصص. اقرأ المهمة
-        وسجّل نفسك، وابدأ بالترتيب من أول Teil 1.
-      </p>
+      <PageIntro
+        kicker="SPRECHEN · AUFGABEN"
+        title="مهام Sprechen بنفس صيغة الامتحان"
+        lead="كل مهمة فيها الموضوع بالألماني، النقاط اللي الممتحن بيراقبها، والوقت. ابدأ من أول Teil 1."
+      />
 
       {LEVELS.map(({ level }) => {
         const tasks = ALL_TASKS.filter((task) => task.level === level);

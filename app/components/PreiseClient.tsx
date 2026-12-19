@@ -11,6 +11,12 @@ import { myAccess, type Access } from "@/lib/access";
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
 // page says that plainly and points at the activation code instead.
 
+const PLAN_LABEL_AR: Record<string, string> = {
+  monthly: "الشهري",
+  quarterly: "3 شهور",
+  yearly: "السنوي",
+};
+
 export default function PreiseClient() {
   const [access, setAccess] = useState<Access | null>(null);
 
@@ -34,7 +40,7 @@ export default function PreiseClient() {
 
       {subscribed && (
         <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
-          اشتراكك شغّال: باقة {access?.plan}
+          اشتراكك شغّال: باقة {PLAN_LABEL_AR[access?.plan ?? ""] ?? access?.plan}
           {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
         </p>
       )}
@@ -62,9 +68,8 @@ export default function PreiseClient() {
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-semibold text-slate-900">{plan.nameAr}</h2>
             </div>
-            <p className="mt-2 text-2xl font-bold text-slate-900">{plan.priceEGP} جنيه</p>
-            <p className="text-xs text-slate-500">لمدة {plan.nameAr}</p>
             <FoundingOffer plan={plan} />
+            <p className="mt-1 text-xs text-slate-500">لمدة {plan.nameAr}</p>
             <ul className="mt-4 space-y-2 text-sm text-slate-600">
               {SUBSCRIPTION_FEATURES.map((feature) => (
                 <li key={feature}>

@@ -1,5 +1,6 @@
 "use client";
 
+import PageIntro from "@/app/components/PageIntro";
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useRef, useState } from "react";
@@ -8,7 +9,6 @@ import { PcmRecorder } from "@/lib/recorder";
 import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
-import SloganBand from "@/app/components/SloganBand";
 import { SectionChip } from "@/app/components/Section";
 import { micErrorMessage } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
@@ -219,7 +219,11 @@ export default function SprechenClient() {
       </header>
 
       <div className="max-w-5xl mx-auto px-4 mt-6">
-        <SloganBand compact />
+        <PageIntro
+          kicker="SPRECHEN"
+          title="قدّم نفسك بالألماني"
+          lead="سجّل تقديمك بصوتك، وهتشوف تقييم المعايير الأربعة والأخطاء بالعربي."
+        />
       </div>
 
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
@@ -228,7 +232,7 @@ export default function SprechenClient() {
             <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2 py-2 rounded-md mb-4">
               تمرين تسخين — مش محتسب في الدرجة
             </span>
-            <h1 className="text-lg font-bold mb-4">قدّم نفسك (Sich vorstellen)</h1>
+            <h2 className="text-base font-bold mb-4">تمرين التسخين: قدّم نفسك (Sich vorstellen)</h2>
             <p className="text-xs text-slate-500 leading-relaxed mb-4 bg-slate-50 border border-slate-200 rounded-lg p-2">
               التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen، بس مش بيتحسب في الدرجة. الجزء
               الرسمي الأول اللي بيتحسب هو التخطيط المشترك (gemeinsam planen) — موجود في{" "}

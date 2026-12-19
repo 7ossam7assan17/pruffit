@@ -1,5 +1,6 @@
 "use client";
 
+import PageIntro from "@/app/components/PageIntro";
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useState } from "react";
@@ -143,11 +144,11 @@ export default function WoerterbuchClient() {
       </header>
 
       <div className="max-w-3xl mx-auto px-4 mt-8">
-        <h1 className="text-lg font-bold mb-2">القاموس</h1>
-        <p className="text-sm text-slate-600 mb-6 leading-relaxed">
-          بحث ألماني ↔ عربي. المعنى الأساسي من ويكشنري الألماني (de.wiktionary.org) ومكتوب تحت كل كلمة. لو المصدر مفيهوش
-          ترجمة عربية، بنعرض ترجمة آلية في بلوك منفصل ومكتوب عليها إنها آلية، عشان تفرق بين الاتنين دايماً.
-        </p>
+        <PageIntro
+          kicker="WÖRTERBUCH"
+          title="القاموس الألماني العربي"
+          lead="اكتب كلمة ألماني أو عربي. المعنى من ويكشنري، والترجمة الآلية في بلوك منفصل مكتوب عليه إنها آلية."
+        />
 
         <form
           onSubmit={(event) => {
