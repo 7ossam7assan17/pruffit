@@ -21,20 +21,26 @@ import tempfile
 import edge_tts
 
 VOICE_FOR = {
-    "Moderator": "de-DE-ConradNeural",
-    "Moderatorin": "de-DE-KatjaNeural",
-    "Frau Klein": "de-DE-KatjaNeural",
-    "Herr Roth": "de-DE-ConradNeural",
-    "Frau Kessler": "de-DE-AmalaNeural",
-    "Frau Aydin": "de-DE-SeraphinaMultilingualNeural",
-    "Herr Böhm": "de-DE-FlorianMultilingualNeural",
-    "Kundin": "de-DE-KatjaNeural",
-    "Mitarbeiterin": "de-DE-AmalaNeural",
-    "Verkäuferin": "de-DE-SeraphinaMultilingualNeural",
-    "Sprecher": "de-DE-ConradNeural",
-    "Sprecherin": "de-DE-KatjaNeural",
+    # The two standard-German voices carry the platform: Christoph for a man,
+    # Tanja for a woman. The Austrian and Swiss voices are characters only (the
+    # neighbour, the colleague, the shop assistant), never the main narrator:
+    # the exam speaks standard German and a learner should not get used to
+    # anything else by accident.
+    "Moderator": "de-DE-ChristophNeural",
+    "Sprecher": "de-DE-ChristophNeural",
+    "Herr Roth": "de-DE-ChristophNeural",
+    "Moderatorin": "de-DE-TanjaNeural",
+    "Sprecherin": "de-DE-TanjaNeural",
+    "Frau Klein": "de-DE-TanjaNeural",
+    "Kundin": "de-DE-TanjaNeural",
+    "Mitarbeiterin": "de-DE-TanjaNeural",
+    "Frau Aydin": "de-AT-IngridNeural",
+    "Verkäuferin": "de-AT-IngridNeural",
+    "Herr Böhm": "de-CH-JanNeural",
+    "Frau Kessler": "de-CH-LeniNeural",
+    "Nachbar": "de-AT-JonasNeural",
 }
-DEFAULT_VOICE = "de-DE-KatjaNeural"
+DEFAULT_VOICE = "de-DE-TanjaNeural"
 NAMES = sorted(VOICE_FOR, key=len, reverse=True)
 TURN = re.compile(r'(?:^|[ \n])(' + "|".join(map(re.escape, NAMES)) + r'): ')
 RATE = "+0%"  # natural here; the platform applies its 0.85 rate at playback
