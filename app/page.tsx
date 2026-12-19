@@ -15,6 +15,9 @@ import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { READING_EXTRA } from "@/lib/lesen-extra";
 import { READING_EXTRA_3 } from "@/lib/lesen-extra-3";
 import { BANK_LESEN } from "@/lib/bank-lesen";
+import { BANK2_LESEN } from "@/lib/bank2-lesen";
+import { BANK2_HOEREN } from "@/lib/bank2-hoeren";
+import { BANK2_SCHREIBEN } from "@/lib/bank2-schreiben";
 import { BANK_HOEREN } from "@/lib/bank-hoeren";
 import { SCHREIBEN_EXTRA } from "@/lib/schreiben-extra";
 import { SCHREIBEN_TASKS_2 } from "@/lib/schreiben-2";
@@ -53,9 +56,9 @@ const SAMPLE_ITEMS = [1, 2, 3]
 
 // Counts come from the exercise bank itself, so the band can never claim more
 // than the platform actually holds. Nothing here is typed in by hand.
-const READING_ALL = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN];
-const HOEREN_ALL = [...PRACTICE_TEXTS, ...BANK_HOEREN];
-const SCHREIBEN_ALL = [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN];
+const READING_ALL = [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN, ...BANK2_LESEN];
+const HOEREN_ALL = [...PRACTICE_TEXTS, ...BANK_HOEREN, ...BANK2_HOEREN];
+const SCHREIBEN_ALL = [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN, ...BANK2_SCHREIBEN];
 
 const STATS = [
   { n: READING_ALL.reduce((sum, test) => sum + test.questions.length, 0), label: "سؤال قراءة" },
