@@ -5,7 +5,7 @@ import Link from "next/link";
 import PageIntro from "@/app/components/PageIntro";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import TransferInstructions from "@/app/components/TransferInstructions";
-import { MANUAL_PAYMENT, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
+import { SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { myAccess, type Access } from "@/lib/access";
 
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
@@ -30,10 +30,6 @@ export default function PreiseClient() {
       <p className="text-sm leading-7 text-slate-600">
         المجاني: القاموس (20 بحث في اليوم)، بطاقات الكلمات بالصور (موضوعين)، الاستماع (نصين)، القراءة
         والجرامر وبناء الجملة من غير حد، و3 تصحيحات كتابة في اليوم.
-      </p>
-
-      <p className="mt-2 text-sm text-slate-600">
-        {MANUAL_PAYMENT.explanation}
       </p>
 
       {subscribed && (
