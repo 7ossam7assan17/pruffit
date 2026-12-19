@@ -168,10 +168,10 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
           <div className="min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="shrink-0 text-base font-bold text-blue-600 sm:text-lg">PrüfFit</Link>
           <span className="flex min-w-0 items-center gap-1.5">
-            <span className="flex min-h-9 shrink-0 items-center rounded-full bg-blue-700 px-3 text-xs font-bold text-white sm:min-h-11 sm:px-5 sm:text-sm">
+            <span className="flex min-h-11 shrink-0 items-center rounded-full bg-blue-700 px-5 text-sm font-bold text-white">
               خطتي
             </span>
-            <PremiumBadge className="shrink-0 px-1.5 py-0 text-[9px] sm:px-2 sm:text-[10px]" />
+            <PremiumBadge className="shrink-0 px-2 py-0.5 text-[10px]" />
           </span>
         </div>
       </header>
