@@ -130,6 +130,37 @@ function browserVoice(text: string, onDone?: () => void): boolean {
 
 export type SpeakOutcome = "audio" | "browser" | "unavailable" | "failed";
 
+// Fixed German lines are recorded ahead of time (scripts/build_tts_clips.py) and
+// listed in a manifest. Playing one of those is a plain file request, so the tap
+// starts the sound instead of starting a two-second generation.
+let clipManifest: Record<string, string> | null = null;
+let clipManifestLoading: Promise<void> | null = null;
+
+async function clipKey(text: string): Promise<string> {
+  const bytes = new TextEncoder().encode(text);
+  const digest = await crypto.subtle.digest("SHA-1", bytes);
+  return Array.from(new Uint8Array(digest))
+    .map((byte) => byte.toString(16).padStart(2, "0"))
+    .join("")
+    .slice(0, 16);
+}
+
+async function clipFor(text: string): Promise<string | null> {
+  if (typeof window === "undefined") return null;
+  if (!clipManifest && !clipManifestLoading) {
+    clipManifestLoading = fetch("/audio/tts/manifest.json")
+      .then((response) => (response.ok ? response.json() : {}))
+      .then((data: Record<string, string>) => {
+        clipManifest = data ?? {};
+      })
+      .catch(() => {
+        clipManifest = {};
+      });
+  }
+  if (clipManifestLoading) await clipManifestLoading;
+  return clipManifest?.[await clipKey(text)] ?? null;
+}
+
 // When the speech service answers 429 or 502 it is out of quota or down, and it
 // stays that way for a while. Asking again for every word costs the learner a
 // round trip of silence each time, so the browser voice is used straight away
@@ -151,6 +182,23 @@ export async function speakGerman(
   // One voice at a time: a new request stops whatever is still playing.
   stopSpeaking();
   const el = getAudioElement();
+
+  // A line the platform already recorded: play the file, no server in the way.
+  const clip = await clipFor(text);
+  if (clip) {
+    el.src = clip;
+    el.playbackRate = options.rate ?? 1;
+    el.onended = () => onDone?.();
+    try {
+      usePlaybackSession();
+      await el.play();
+      speechDetail = "played-clip";
+      return "audio";
+    } catch {
+      speechDetail = "refused";
+      // fall through to the runtime voice
+    }
+  }
 
   if (Date.now() < ttsDownUntil) {
     speechDetail = "quota";
