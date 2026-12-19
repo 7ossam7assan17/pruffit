@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
 import { CertificateMark } from "./SuccessMark";
 
 // A quiet band, not a billboard: one German line with its Arabic meaning, and
@@ -12,7 +16,13 @@ const LINES = [
 ];
 
 export default function EncouragementBand() {
-  const line = LINES[new Date().getDate() % LINES.length];
+  // The line rotates with the day, but the day is read on the client: reading
+  // the clock during prerender is what broke the build.
+  const [index, setIndex] = useState(0);
+  useEffect(() => {
+    setIndex(new Date().getDate() % LINES.length);
+  }, []);
+  const line = LINES[index];
   return (
     <section className="border-y border-[var(--line)] bg-[var(--surface)]">
       <div className="hd-wrap flex items-center gap-4 py-4">
