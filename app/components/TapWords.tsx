@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 import { addCorrections } from "@/lib/cards";
+import { supabase } from "@/lib/supabase";
 
 // German text where every word is tappable: it opens the dictionary entry and
 // the learner can save the word to their review cards without leaving the
@@ -50,7 +51,18 @@ export default function TapWords({
     setSaved(false);
     setLoading(true);
     try {
-      const response = await fetch(`/api/dict?q=${encodeURIComponent(next)}`);
+      // The session goes with the lookup so a paid account is not held to the
+      // guest cap; the route asks the database what the plan is.
+      let token: string | null = null;
+      try {
+        const sb = supabase();
+        if (sb) token = (await sb.auth.getSession()).data.session?.access_token ?? null;
+      } catch {
+        token = null;
+      }
+      const response = await fetch(`/api/dict?q=${encodeURIComponent(next)}`, {
+        headers: token ? { Authorization: `Bearer ${token}` } : undefined,
+      });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "مش عارفين نجيب معنى الكلمة");
       setEntry((data.entry as DictEntry) ?? null);

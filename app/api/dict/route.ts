@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+
 import { NextResponse } from "next/server";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
 
@@ -246,8 +248,55 @@ function dictLimited(request: Request): boolean {
   return false;
 }
 
+// A paid account has no dictionary cap; a guest keeps the politeness cap. The
+// browser sends its Supabase session as a bearer token and the database decides
+// what the plan is, so the token cannot claim a plan the account does not have.
+const planCache = new Map<string, { paid: boolean; until: number }>();
+const PLAN_TTL_MS = 10 * 60 * 1000;
+
+async function paidCaller(request: Request): Promise<boolean> {
+  const header = request.headers.get("authorization") ?? "";
+  const token = header.toLowerCase().startsWith("bearer ") ? header.slice(7).trim() : "";
+  if (!token || token === SUPABASE_KEY) return false;
+  const key = createHash("sha256").update(token).digest("hex").slice(0, 32);
+  const now = Date.now();
+  const hit = planCache.get(key);
+  if (hit && hit.until > now) return hit.paid;
+  try {
+    const response = await fetch(`${SUPABASE_URL}/rest/v1/rpc/my_access`, {
+      method: "POST",
+      headers: {
+        apikey: SUPABASE_KEY,
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: "{}",
+      signal: AbortSignal.timeout(2500),
+    });
+    // A rejected token is a real answer: this caller is not signed in.
+    if (response.status === 401 || response.status === 403) {
+      planCache.set(key, { paid: false, until: now + PLAN_TTL_MS });
+      return false;
+    }
+    // A backend hiccup must never look like a wall to a paying student.
+    if (!response.ok) return true;
+    const data = (await response.json()) as { plan?: string; signedIn?: boolean; expiresAt?: string } | null;
+    const plan = typeof data?.plan === "string" ? data.plan : "free";
+    const expires = data?.expiresAt ? Date.parse(data.expiresAt) : Number.NaN;
+    const paid =
+      data?.signedIn !== false && plan !== "free" && (Number.isNaN(expires) || expires > now);
+    planCache.set(key, { paid, until: now + PLAN_TTL_MS });
+    if (planCache.size > 500) {
+      for (const [entryKey, entry] of planCache) if (entry.until <= now) planCache.delete(entryKey);
+    }
+    return paid;
+  } catch {
+    return true;
+  }
+}
+
 export async function GET(request: Request) {
-  if (dictLimited(request)) {
+  if (!(await paidCaller(request)) && dictLimited(request)) {
     return NextResponse.json(
       { error: "طلبات كتير على القاموس. استنى دقيقة وجرب تاني." },
       { status: 429 },
