@@ -7,6 +7,7 @@ import { ALL_WORTBILDER, THEMEN, type Wortbild } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
 import Aussprache from "@/app/components/Aussprache";
 import WordAudio from "./WordAudio";
+import AudioButton from "@/app/components/AudioButton";
 
 const BASE = "https://pruffit.vercel.app";
 
@@ -117,7 +118,10 @@ export default async function WortPage({ params }: PageProps) {
 
         <div className="mt-6 rounded-xl bg-slate-50 p-4">
           <p className="text-xs font-semibold text-slate-500">مثال</p>
-          <p dir="ltr" lang="de" className="mt-2 text-sm leading-6 text-slate-800">{wort.beispiel}</p>
+          <div className="mt-2 flex items-start gap-2">
+            <AudioButton text={wort.beispiel} label="اسمع المثال" compact />
+            <p dir="ltr" lang="de" className="min-w-0 flex-1 text-right text-sm leading-6 text-slate-800">{wort.beispiel}</p>
+          </div>
           <p className="mt-2 text-sm text-slate-600">{wort.beispielAr}</p>
         </div>
 

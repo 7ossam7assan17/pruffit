@@ -11,7 +11,7 @@ import AskGrader from "@/app/components/AskGrader";
 import SloganBand from "@/app/components/SloganBand";
 import { SectionChip } from "@/app/components/Section";
 import { micErrorMessage } from "@/lib/mic";
-import { speakGerman, speakGermanSlow } from "@/lib/speech";
+import { speakGerman } from "@/lib/speech";
 
 const LEVEL = "B1" as const;
 const MAX_SECONDS = 90;
@@ -251,13 +251,6 @@ export default function SprechenClient() {
                 className="min-h-11 rounded-xl bg-blue-700 px-4 text-xs font-bold text-white hover:bg-blue-800"
               >
                 اسمع تاني
-              </button>
-              <button
-                type="button"
-                onClick={() => void speakGermanSlow(TASK_DE)}
-                className="min-h-11 rounded-xl border border-blue-300 bg-white px-4 text-xs font-bold text-blue-800"
-              >
-                اسمع ببطء
               </button>
             </div>
 

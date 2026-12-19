@@ -7,6 +7,7 @@ import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
 import { saveResult } from "@/lib/results";
 import { LEIL_DE } from "@/lib/persona";
 import { logStudy } from "@/lib/study-log";
+import AudioButton from "@/app/components/AudioButton";
 
 const STORE_KEY = "pruffit.grammatik.v1";
 
@@ -362,9 +363,12 @@ export default function GrammatikClient() {
             <div className="mt-4 space-y-2">
               {openNode.beispiele.map((example) => (
                 <div key={example.de} className="rounded-xl bg-slate-50 p-4">
-                  <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
-                    {example.de}
-                  </p>
+                  <div className="flex items-start gap-2">
+                    <AudioButton text={example.de} label="اسمع المثال" compact />
+                    <p dir="ltr" className="min-w-0 flex-1 text-right text-sm font-medium text-slate-800">
+                      {example.de}
+                    </p>
+                  </div>
                   <p className="mt-2 text-xs text-slate-600">{example.ar}</p>
                 </div>
               ))}
