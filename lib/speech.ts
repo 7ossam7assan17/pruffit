@@ -217,6 +217,24 @@ export function speakGermanSlow(text: string, onDone?: () => void): Promise<Spea
   return speakGerman(text, onDone, { rate: 0.75 });
 }
 
+// iOS runs one audio session per page: while a clip is playing, the session is
+// "playback" and the microphone request is refused with InvalidStateError. This
+// stops every sound and releases the elements before the mic is asked for.
+export function silenceAllAudio(): void {
+  stopSpeaking();
+  if (typeof document === "undefined") return;
+  document.querySelectorAll("audio").forEach((element) => {
+    try {
+      element.pause();
+      element.currentTime = 0;
+      element.removeAttribute("src");
+      element.load();
+    } catch {
+      // a player that is already gone needs nothing
+    }
+  });
+}
+
 export function stopSpeaking(): void {
   try {
     getAudioElement().pause();

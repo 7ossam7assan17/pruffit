@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 
 import { PcmRecorder } from "@/lib/recorder";
-import { describeMicFailure, isInAppBrowser, micErrorMessage } from "@/lib/mic";
+import { toWav } from "@/lib/audio";
+import { isInAppBrowser, micErrorMessage } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
 // Read the word or the sentence out loud and hear back which words came out
@@ -39,7 +40,6 @@ export default function Aussprache({
   const [seconds, setSeconds] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [errorCode, setErrorCode] = useState<string | null>(null);
   const [repeatTarget, setRepeatTarget] = useState<string | null>(null);
   const [speaking, setSpeaking] = useState(false);
 
@@ -72,7 +72,6 @@ export default function Aussprache({
     // gesture at the first one, and a permission request after it is refused.
     const tappedAt = performance.now();
     setError(null);
-    setErrorCode(null);
     setResult(null);
     if (!PcmRecorder.supported()) {
       setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
@@ -92,7 +91,6 @@ export default function Aussprache({
     } catch (error) {
       recorderRef.current = null;
       setError(micErrorMessage(error));
-      setErrorCode(describeMicFailure(error, tappedAt));
       return;
     }
 
@@ -122,8 +120,12 @@ export default function Aussprache({
   }
 
   async function submit(recorder: PcmRecorder) {
+    await submitBlob(recorder.wav());
+  }
+
+  async function submitBlob(blob: Blob) {
     try {
-      const wav = recorder.wav();
+      const wav = blob.type === "audio/wav" ? blob : await toWav(blob);
       const form = new FormData();
       form.append("target", activeTarget);
       form.append("audio", wav, "aussprache.wav");
@@ -217,11 +219,22 @@ export default function Aussprache({
       {error && (
         <div className="mt-2">
           <p className="text-xs text-red-600">{error}</p>
-          {errorCode && (
-            <p dir="ltr" className="mt-1 break-all font-mono text-[10px] leading-4 text-slate-500">
-              {errorCode}
-            </p>
-          )}
+          <label className="mt-2 inline-flex min-h-11 cursor-pointer items-center rounded-xl border border-blue-300 bg-white px-4 text-xs font-bold text-blue-800">
+            أو سجّل من مسجل الموبايل
+            <input
+              type="file"
+              accept="audio/*"
+              capture
+              className="hidden"
+              onChange={(event) => {
+                const file = event.target.files?.[0];
+                if (file) {
+                  setStatus("processing");
+                  void submitBlob(file);
+                }
+              }}
+            />
+          </label>
           <details className="mt-1">
             <summary className="cursor-pointer text-xs font-semibold text-blue-700">
               إزاي أسمح بالميك على الآيفون؟

@@ -8,6 +8,22 @@
 // model always gets 16 kHz mono PCM.
 
 import { encodeWav } from "@/lib/audio";
+import { silenceAllAudio } from "@/lib/speech";
+
+// iOS Safari keeps one audio session per page. Recording needs the
+// "play-and-record" category; while a clip is playing the page is in
+// "playback", and getUserMedia is then refused with InvalidStateError. So the
+// session is switched, and every sound is stopped, before the mic is asked for.
+type SessionNavigator = Navigator & { audioSession?: { type?: string } };
+
+function setSession(type: "play-and-record" | "playback"): void {
+  try {
+    const session = (navigator as SessionNavigator).audioSession;
+    if (session) session.type = type;
+  } catch {
+    // older Safari has no session control
+  }
+}
 
 const TARGET_RATE = 16000;
 const MIN_SAMPLES = TARGET_RATE / 10; // a tenth of a second is not a recording
@@ -78,6 +94,10 @@ export class PcmRecorder {
     if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) {
       return Promise.reject(named("RecorderError", "no getUserMedia"));
     }
+    // Stop the audio and switch the session first: the permission request has to
+    // find a page that is not currently playing anything.
+    silenceAllAudio();
+    setSession("play-and-record");
     const pending = navigator.mediaDevices.getUserMedia({ audio: true });
     const Ctor = audioContextCtor();
     if (Ctor) {
@@ -95,6 +115,7 @@ export class PcmRecorder {
       this.stream = await pending;
     } catch (error) {
       // Keep the browser's own name: NotAllowedError, NotFoundError, NotReadableError.
+      setSession("playback");
       await this.close();
       throw error;
     }
@@ -156,6 +177,7 @@ export class PcmRecorder {
       this.stream?.getTracks().forEach((track) => track.stop());
       this.stream = null;
       void this.close();
+      setSession("playback");
       this.onstop?.();
     }, 120);
   }
