@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { PcmRecorder } from "@/lib/recorder";
-import { isInAppBrowser, micErrorMessage, micUnavailable } from "@/lib/mic";
+import { describeMicFailure, isInAppBrowser, micErrorMessage } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
 // Read the word or the sentence out loud and hear back which words came out
@@ -39,6 +39,7 @@ export default function Aussprache({
   const [seconds, setSeconds] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [errorCode, setErrorCode] = useState<string | null>(null);
   const [repeatTarget, setRepeatTarget] = useState<string | null>(null);
   const [speaking, setSpeaking] = useState(false);
 
@@ -67,15 +68,17 @@ export default function Aussprache({
   }, []);
 
   async function start() {
+    // From here to recorder.start() there is no await: iOS drops the user
+    // gesture at the first one, and a permission request after it is refused.
+    const tappedAt = performance.now();
     setError(null);
+    setErrorCode(null);
     setResult(null);
     if (!PcmRecorder.supported()) {
       setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
       return;
     }
 
-    // The AudioContext has to exist before the first await, or iOS no longer
-    // counts it as part of the tap and it never starts.
     const recorder = PcmRecorder.create();
     recorderRef.current = recorder;
     recorder.onstop = () => {
@@ -89,6 +92,7 @@ export default function Aussprache({
     } catch (error) {
       recorderRef.current = null;
       setError(micErrorMessage(error));
+      setErrorCode(describeMicFailure(error, tappedAt));
       return;
     }
 
@@ -213,6 +217,11 @@ export default function Aussprache({
       {error && (
         <div className="mt-2">
           <p className="text-xs text-red-600">{error}</p>
+          {errorCode && (
+            <p dir="ltr" className="mt-1 break-all font-mono text-[10px] leading-4 text-slate-500">
+              {errorCode}
+            </p>
+          )}
           <details className="mt-1">
             <summary className="cursor-pointer text-xs font-semibold text-blue-700">
               إزاي أسمح بالميك على الآيفون؟

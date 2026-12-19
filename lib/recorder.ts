@@ -66,34 +66,44 @@ export class PcmRecorder {
     );
   }
 
-  // Call this straight from the tap, before any await: iOS only starts an
-  // AudioContext while the user's gesture is still fresh.
+  // Build the recorder, then call start() in the same tick as the tap.
   static create(): PcmRecorder {
-    const recorder = new PcmRecorder();
+    return new PcmRecorder();
+  }
+
+  // Everything before the first await runs inside the user's tap, which is what
+  // iOS requires: the permission request has to be the first thing the gesture
+  // does, and the audio context has to exist while the gesture is still active.
+  start(): Promise<void> {
+    if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) {
+      return Promise.reject(named("RecorderError", "no getUserMedia"));
+    }
+    const pending = navigator.mediaDevices.getUserMedia({ audio: true });
     const Ctor = audioContextCtor();
     if (Ctor) {
       try {
-        recorder.ctx = new Ctor();
+        this.ctx = new Ctor();
       } catch {
-        recorder.ctx = null;
+        this.ctx = null;
       }
     }
-    return recorder;
+    return this.attach(pending);
   }
 
-  async start(): Promise<void> {
-    const ctx = this.ctx;
-    if (!ctx) throw named("RecorderError", "no AudioContext");
-    if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) {
-      throw named("RecorderError", "no getUserMedia");
-    }
-
+  private async attach(pending: Promise<MediaStream>): Promise<void> {
     try {
-      this.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      this.stream = await pending;
     } catch (error) {
       // Keep the browser's own name: NotAllowedError, NotFoundError, NotReadableError.
       await this.close();
       throw error;
+    }
+
+    const ctx = this.ctx;
+    if (!ctx) {
+      this.stream.getTracks().forEach((track) => track.stop());
+      this.stream = null;
+      throw named("RecorderError", "no AudioContext");
     }
 
     try {

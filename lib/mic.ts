@@ -53,6 +53,26 @@ export function micErrorMessage(error: unknown): string {
   }
 }
 
+// The raw answer from the browser, shown small under the Arabic message. We
+// cannot test an iPhone from here, so the page reports what the device said:
+// the error name, whether the tap was still a user gesture, and how long after
+// the tap the request went out.
+export function describeMicFailure(error: unknown, startedAt?: number): string {
+  const name = error instanceof Error ? error.name : "Unknown";
+  const message = error instanceof Error ? error.message : String(error);
+  const parts = [name];
+  if (message) parts.push(message);
+  if (typeof navigator !== "undefined") {
+    const activation = (navigator as unknown as { userActivation?: { isActive: boolean } }).userActivation;
+    if (activation) parts.push(`gesture=${activation.isActive ? "active" : "lost"}`);
+    if (navigator.mediaDevices) parts.push(`secure=${String(window.isSecureContext)}`);
+  }
+  if (typeof startedAt === "number" && typeof performance !== "undefined") {
+    parts.push(`+${Math.round(performance.now() - startedAt)}ms`);
+  }
+  return parts.join(" · ");
+}
+
 // True when the page cannot even ask for a microphone.
 export function micUnavailable(): boolean {
   return typeof window === "undefined" || !navigator.mediaDevices?.getUserMedia;
