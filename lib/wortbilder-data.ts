@@ -6,6 +6,7 @@ import { WORTBILDER_EXTRA } from "./wortbilder-extra";
 import { BANK_WORTSCHATZ } from "./bank-wortschatz";
 import { BANK2_WORTSCHATZ } from "./bank2-wortschatz";
 import { BANK3_WORTSCHATZ } from "./bank3-wortschatz";
+import { BANK4_WORTSCHATZ } from "./bank4-wortschatz";
 import { WORTBILDER_EXTRA_2 } from "./wortbilder-extra-2";
 
 export type Thema =
@@ -291,4 +292,4 @@ const LEGACY_ART: Record<string, string> = {
 const withLegacyArt = (list: Wortbild[]): Wortbild[] =>
   list.map((wort) => (LEGACY_ART[wort.id] ? { ...wort, icon: LEGACY_ART[wort.id] } : wort));
 
-export const ALL_WORTBILDER: Wortbild[] = withLegacyArt([...WORTBILDER, ...WORTBILDER_EXTRA, ...WORTBILDER_KLEIDUNG, ...WORTBILDER_NATUR, ...WORTBILDER_TIERE, ...WORTBILDER_HAUSHALT, ...WORTBILDER_KOERPER, ...WORTBILDER_STADT, ...WORTBILDER_UMWELT, ...WORTBILDER_MEDIEN, ...WORTBILDER_EXTRA_2, ...BANK_WORTSCHATZ, ...BANK2_WORTSCHATZ, ...BANK3_WORTSCHATZ]);
+export const ALL_WORTBILDER: Wortbild[] = withLegacyArt([...WORTBILDER, ...WORTBILDER_EXTRA, ...WORTBILDER_KLEIDUNG, ...WORTBILDER_NATUR, ...WORTBILDER_TIERE, ...WORTBILDER_HAUSHALT, ...WORTBILDER_KOERPER, ...WORTBILDER_STADT, ...WORTBILDER_UMWELT, ...WORTBILDER_MEDIEN, ...WORTBILDER_EXTRA_2, ...BANK_WORTSCHATZ, ...BANK2_WORTSCHATZ, ...BANK3_WORTSCHATZ, ...BANK4_WORTSCHATZ]);

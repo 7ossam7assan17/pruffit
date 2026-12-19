@@ -6,6 +6,7 @@ import { SCHREIBEN_TASKS_2 } from "@/lib/schreiben-2";
 import { BANK_SCHREIBEN } from "@/lib/bank-schreiben";
 import { BANK2_SCHREIBEN } from "@/lib/bank2-schreiben";
 import { BANK3_SCHREIBEN } from "@/lib/bank3-schreiben";
+import { BANK4_SCHREIBEN } from "@/lib/bank4-schreiben";
 
 import SchreibenClient, { type PublicSchreibenTask } from "./SchreibenClient";
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 function publicTasks(): PublicSchreibenTask[] {
-  return [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN, ...BANK2_SCHREIBEN, ...BANK3_SCHREIBEN].map((task) => ({
+  return [...SCHREIBEN_TASKS, ...SCHREIBEN_EXTRA, ...SCHREIBEN_TASKS_2, ...BANK_SCHREIBEN, ...BANK2_SCHREIBEN, ...BANK3_SCHREIBEN, ...BANK4_SCHREIBEN].map((task) => ({
     id: task.id,
     level: task.level,
     part: task.part,
