@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import MobileMenu from "@/app/components/MobileMenu";
 import { PremiumBadge } from "@/app/components/PlanState";
 import FehlerheftClient from "@/app/fehlerheft/FehlerheftClient";
+import { readFehler } from "@/lib/fehlerheft";
 import {
   balanceDay,
   dateKey,
@@ -153,6 +154,50 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
 
   const courseDone = course.filter((day) => day.state === "done").length;
   const nextOpenDay = course.find((day) => day.state === "next" && day.key > todayKey);
+
+  // Month → weeks → days. A week carries a subject taken from its own content,
+  // and the weeks get harder: groundwork first, timed exam practice last.
+  const WEEK_SHAPE = ["تأسيس", "بناء", "تدريب", "امتحان"];
+  const weeks = useMemo(() => {
+    const out: {
+      index: number;
+      days: typeof course;
+      doneCount: number;
+      pct: number;
+      topic: string;
+      shape: string;
+    }[] = [];
+    for (let i = 0; i < course.length; i += 7) {
+      const days = course.slice(i, i + 7);
+      const doneCount = days.filter((day) => day.state === "done").length;
+      const firstItem = days.flatMap((day) => day.items)[0];
+      const listening = days.flatMap((day) => day.items).find((item) => item.kind === "hoeren");
+      out.push({
+        index: i / 7,
+        days,
+        doneCount,
+        pct: days.length ? Math.round((doneCount / days.length) * 100) : 0,
+        topic: listening?.title ?? firstItem?.title ?? "أساسيات",
+        shape: WEEK_SHAPE[Math.min(WEEK_SHAPE.length - 1, Math.floor(i / 7))] ?? "تدريب",
+      });
+    }
+    return out;
+  }, [course]);
+
+  const currentWeek = weeks.findIndex((week) => week.days.some((day) => day.key === todayKey));
+  const [openWeek, setOpenWeek] = useState<number | null>(null);
+  useEffect(() => {
+    if (openWeek === null && currentWeek >= 0) setOpenWeek(currentWeek);
+  }, [currentWeek, openWeek]);
+
+  // Mistakes recorded today become a review task on tomorrow, so the plan reacts
+  // to what actually went wrong instead of only to the calendar.
+  const [wrongToday, setWrongToday] = useState(0);
+  useEffect(() => {
+    const midnight = new Date();
+    midnight.setHours(0, 0, 0, 0);
+    setWrongToday(readFehler().filter((entry) => entry.createdAt >= midnight.getTime()).length);
+  }, []);
 
   function toggle(item: PlanItem, date = todayKey) {
     setStored((current) => {
@@ -343,95 +388,171 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
 
             <section className="rounded-2xl border border-slate-200 bg-white p-4">
               <div className="flex items-center justify-between">
-                <h2 className="text-base font-bold">الكورس كله</h2>
+                <h2 className="text-base font-bold">خطة الشهر</h2>
                 <span dir="ltr" className="text-xs font-bold text-slate-500">
                   {courseDone}/{course.length}
                 </span>
               </div>
-              <p className="mt-1 text-xs leading-5 text-slate-500">
-                كل يوم في الكورس قدامك، مش النهارده بس. افتح أي يوم واتمرن عليه قبل وقته — ولو خلصت النهارده، اللي بعده مستنيك.
+              <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200">
+                <div
+                  className="h-full rounded-full bg-emerald-500 transition-all"
+                  style={{ width: `${course.length ? Math.round((courseDone / course.length) * 100) : 0}%` }}
+                />
+              </div>
+              <p className="mt-2 text-xs leading-5 text-slate-500">
+                {stored.examDate && examDateLabel
+                  ? `الكورس موزّع لحد ${arabicDate(examDateLabel)}: ${course.length} يوم في ${weeks.length} أسابيع.`
+                  : `${course.length} يوم في ${weeks.length} أسابيع من أول يوم بدأت فيه. تقدر تحدد تاريخ نهاية تحت والكورس يتوزّع عليه.`}
+                {" "}كل أسبوع بموضوعه، والصعوبة بتزيد كل أسبوع.
               </p>
-              {allDone && nextOpenDay && (
-                <button
-                  type="button"
-                  onClick={() => setOpenDay(nextOpenDay.key)}
-                  className="mt-3 w-full rounded-xl border border-emerald-300 bg-emerald-50 p-3 text-right text-xs font-bold text-emerald-800"
-                >
-                  خلصت النهارده ✓ — ابدأ اليوم اللي بعده ({nextOpenDay.date.getDate()}/{nextOpenDay.date.getMonth() + 1})
-                </button>
-              )}
+
               <ul className="mt-4 space-y-2">
-                {course.map((entry) => {
-                  const isToday = entry.key === todayKey;
-                  const open = openDay === entry.key;
-                  const label =
-                    entry.state === "done"
-                      ? "خلص"
-                      : isToday
-                        ? "النهارده"
-                        : entry.state === "past"
-                          ? "فات"
-                          : "لسه جاي";
-                  const tone =
-                    entry.state === "done"
-                      ? "border-emerald-300 bg-emerald-50"
-                      : isToday
-                        ? "border-blue-300 bg-blue-50"
-                        : "border-slate-200 bg-slate-50";
+                {weeks.map((week) => {
+                  const open = openWeek === week.index;
+                  const first = week.days[0];
+                  const last = week.days[week.days.length - 1];
+                  const isCurrent = week.index === currentWeek;
                   return (
-                    <li key={entry.key} className={`rounded-xl border ${tone}`}>
+                    <li
+                      key={week.index}
+                      className={`rounded-xl border ${isCurrent ? "border-blue-300 bg-blue-50" : "border-slate-200 bg-slate-50"}`}
+                    >
                       <button
                         type="button"
-                        onClick={() => setOpenDay(open ? null : entry.key)}
+                        onClick={() => setOpenWeek(open ? null : week.index)}
                         aria-expanded={open}
                         className="flex min-h-12 w-full items-center gap-3 p-3 text-right"
                       >
                         <span
-                          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 text-[10px] font-bold ${
-                            entry.state === "done"
+                          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 text-[10px] font-bold ${
+                            week.pct === 100
                               ? "border-emerald-600 bg-emerald-600 text-white"
-                              : isToday
+                              : isCurrent
                                 ? "border-blue-600 bg-white text-blue-700"
                                 : "border-slate-300 bg-white text-slate-500"
                           }`}
                         >
-                          {entry.state === "done" ? "✓" : `${entry.doneCount}/${entry.items.length}`}
+                          {week.pct === 100 ? "✓" : `${week.doneCount}/${week.days.length}`}
                         </span>
                         <span className="min-w-0 flex-1">
                           <span className="block text-sm font-bold text-slate-900">
-                            يوم {course.indexOf(entry) + 1} · {entry.date.getDate()}/{entry.date.getMonth() + 1}
+                            الأسبوع {week.index + 1} · {first.date.getDate()}/{first.date.getMonth() + 1}
+                            {last && last !== first ? ` – ${last.date.getDate()}/${last.date.getMonth() + 1}` : ""}
                           </span>
-                          <span className="block text-xs text-slate-500">{label} — {entry.items.length} تاسك</span>
+                          <span className="block truncate text-xs text-slate-500">
+                            {week.shape} — موضوعه: <span dir="auto">{week.topic}</span>
+                          </span>
                         </span>
                         <span aria-hidden="true" className="text-xs text-slate-400">{open ? "▲" : "▼"}</span>
                       </button>
+
                       {open && (
-                        <ul className="space-y-2 px-3 pb-3">
-                          {entry.items.map((item) => {
-                            const done = isDone(entry.key, item.key);
-                            return (
-                              <li key={item.key} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3">
-                                <button
-                                  type="button"
-                                  onClick={() => toggle(item, entry.key)}
-                                  aria-pressed={done}
-                                  aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
-                                  className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold ${
-                                    done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white text-transparent"
-                                  }`}
-                                >
-                                  ✓
-                                </button>
-                                <div className="min-w-0 flex-1">
-                                  <p className="text-xs font-semibold text-slate-900">{item.labelAr} · <span dir="auto">{item.title}</span></p>
-                                  <Link href={item.href} className="mt-1 inline-block text-xs font-bold text-blue-700 underline">
-                                    افتح التدريب
-                                  </Link>
-                                </div>
-                              </li>
-                            );
-                          })}
-                        </ul>
+                        <div className="px-3 pb-3">
+                          <div className="h-1.5 overflow-hidden rounded-full bg-white">
+                            <div className="h-full rounded-full bg-emerald-500" style={{ width: `${week.pct}%` }} />
+                          </div>
+                          <ul className="mt-3 space-y-2">
+                            {week.days.map((entry) => {
+                              const isToday = entry.key === todayKey;
+                              const dayOpen = openDay === entry.key;
+                              const label =
+                                entry.state === "done"
+                                  ? "خلص"
+                                  : isToday
+                                    ? "النهارده"
+                                    : entry.state === "past"
+                                      ? "فات"
+                                      : "لسه جاي";
+                              const tone =
+                                entry.state === "done"
+                                  ? "border-emerald-300 bg-emerald-50"
+                                  : isToday
+                                    ? "border-blue-300 bg-white"
+                                    : "border-slate-200 bg-white";
+                              const dayIndex = course.indexOf(entry);
+                              const reviewTask =
+                                wrongToday > 0 && dayIndex > 0 && course[dayIndex - 1]?.key === todayKey;
+                              return (
+                                <li key={entry.key} className={`rounded-xl border ${tone}`}>
+                                  <button
+                                    type="button"
+                                    onClick={() => setOpenDay(dayOpen ? null : entry.key)}
+                                    aria-expanded={dayOpen}
+                                    className="flex min-h-12 w-full items-center gap-3 p-3 text-right"
+                                  >
+                                    <span
+                                      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-[10px] font-bold ${
+                                        entry.state === "done"
+                                          ? "border-emerald-600 bg-emerald-600 text-white"
+                                          : isToday
+                                            ? "border-blue-600 bg-white text-blue-700"
+                                            : "border-slate-300 bg-white text-slate-500"
+                                      }`}
+                                    >
+                                      {entry.state === "done" ? "✓" : `${entry.doneCount}/${entry.items.length}`}
+                                    </span>
+                                    <span className="min-w-0 flex-1">
+                                      <span className="block text-sm font-bold text-slate-900">
+                                        {entry.date.toLocaleDateString("ar-EG", { weekday: "long" })} · {entry.date.getDate()}/{entry.date.getMonth() + 1}
+                                      </span>
+                                      <span className="block text-xs text-slate-500">
+                                        {label} — {entry.items.length} تاسك
+                                        {reviewTask ? " + مراجعة أخطاء" : ""}
+                                      </span>
+                                    </span>
+                                    <span aria-hidden="true" className="text-xs text-slate-400">{dayOpen ? "▲" : "▼"}</span>
+                                  </button>
+
+                                  {dayOpen && (
+                                    <ul className="space-y-2 px-3 pb-3">
+                                      {reviewTask && (
+                                        <li className="flex items-start gap-3 rounded-lg border border-amber-200 bg-amber-50 p-3">
+                                          <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-amber-400 bg-white text-xs font-bold text-amber-700">
+                                            ↺
+                                          </span>
+                                          <div className="min-w-0 flex-1">
+                                            <p className="text-xs font-semibold text-amber-900">
+                                              مراجعة أخطاء أمس — {wrongToday} غلطة
+                                            </p>
+                                            <Link href="/fehlerheft" className="mt-1 inline-block text-xs font-bold text-amber-800 underline">
+                                              افتح دفتر الأخطاء
+                                            </Link>
+                                          </div>
+                                        </li>
+                                      )}
+                                      {entry.items.map((item) => {
+                                        const done = isDone(entry.key, item.key);
+                                        return (
+                                          <li key={item.key} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3">
+                                            <button
+                                              type="button"
+                                              onClick={() => toggle(item, entry.key)}
+                                              aria-pressed={done}
+                                              aria-label={done ? "شيل علامة الإنجاز" : "علّم كمنجز"}
+                                              className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold ${
+                                                done ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white text-transparent"
+                                              }`}
+                                            >
+                                              ✓
+                                            </button>
+                                            <div className="min-w-0 flex-1">
+                                              <p className="text-xs font-semibold text-slate-900">
+                                                {item.labelAr} · <span dir="auto">{item.title}</span>
+                                              </p>
+                                              <Link href={item.href} className="mt-1 inline-block text-xs font-bold text-blue-700 underline">
+                                                افتح التدريب
+                                              </Link>
+                                            </div>
+                                          </li>
+                                        );
+                                      })}
+                                    </ul>
+                                  )}
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </div>
                       )}
                     </li>
                   );
