@@ -233,11 +233,17 @@ export default function WoerterbuchClient() {
               <div className="mt-6 border-t border-slate-100 pt-4">
                 {hasDictionaryMeaning ? (
                   <>
-                    <p className="text-xs font-semibold text-slate-500 mb-2">المعنى بالعربي · من القاموس</p>
+                    <p className="text-xs font-semibold text-slate-500 mb-2">
+                      {entry.source === "gemini"
+                        ? "ترجمة آلية · Gemini (الكلمة مش في ويكشنري)"
+                        : "المعنى بالعربي · من القاموس"}
+                    </p>
                     <p className="text-lg font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>
                     {entry.examples.length > 0 && (
                       <div className="mt-4 bg-slate-50 rounded-xl p-4.5">
-                        <p className="text-xs font-semibold text-slate-600 mb-2">مثال من المصدر</p>
+                        <p className="text-xs font-semibold text-slate-600 mb-2">
+                          {entry.source === "gemini" ? "مثال مترجم آليًا" : "مثال من المصدر"}
+                        </p>
                         <p dir="ltr" className="text-sm text-slate-800 leading-relaxed">{entry.examples[0].de}</p>
                       </div>
                     )}
