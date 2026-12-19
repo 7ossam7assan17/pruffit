@@ -221,13 +221,13 @@ export default function HomePage() {
             <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
             <h2 className="hd-h2 mt-4">سؤال من الامتحان، دلوقتي</h2>
             <p className="hd-body mt-4 max-w-sm">
-              تلات أسئلة حقيقية من بنك القراءة، بيتصححوا على الصفحه بالشرح — من غير تسجيل ومن غير ما تسيب الصفحه.
+              سؤال جرامر حقيقي من بنك المنصة، بجملته الكاملة واختياراته، وبيتصحح على الصفحه بشرح عربي — من غير تسجيل ومن غير ما تسيب الصفحه. كل مرة تفتح الصفحه بيجيلك سؤال تاني.
             </p>
             <ul className="mt-6 space-y-4">
               {[
-                { icon: "check" as IconName, text: "تصحيح فوري بالعربي بعد كل سؤال" },
-                { icon: "target" as IconName, text: "نتيجة سريعة وأضعف جزء عندك" },
-                { icon: "lock" as IconName, text: "مفتاح الإجابة على السيرفر، مش في المتصفح" },
+                { icon: "check" as IconName, text: "تصحيح فوري وسبب مختصر بالعربي بعد كل إجابة" },
+                { icon: "target" as IconName, text: "المستوى والجزء مكتوبين على كل سؤال" },
+                { icon: "lock" as IconName, text: "سؤال جديد كل مرة، ومفيش سؤال من غير جمله" },
               ].map((item) => (
                 <li key={item.text} className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]">
                   <Icon name={item.icon} className="mt-2 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
