@@ -1,9 +1,9 @@
-// One fixed speed for every voice on the platform: 15% under the natural rate.
-// No speed button — the student asked for German that does not feel rushed, not
-// for a setting to hunt for.
+// Exam speed. The official Goethe B2 Hören recording runs at 148 words per
+// minute; this platform's voices at their natural rate run at about 162, and at
+// 0.9 they land at about 145, the number the exam actually uses.
 //
-// It is applied at playback, not baked into the files, so the 159 clips already
-// on the site and every new one sound exactly the same. The generator records at
-// the natural rate for that reason.
-export const SPEECH_RATE = 0.85;
-export const AUDIO_RATE = 0.85;
+// No speed button: the student asked for German that sounds like the exam, not
+// for a setting to find. The rate is applied at playback, so every clip on the
+// site, old or new, is heard at the same pace.
+export const SPEECH_RATE = 0.9;
+export const AUDIO_RATE = 0.9;

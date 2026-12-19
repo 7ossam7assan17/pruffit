@@ -43,7 +43,7 @@ VOICE_FOR = {
 DEFAULT_VOICE = "de-DE-TanjaNeural"
 NAMES = sorted(VOICE_FOR, key=len, reverse=True)
 TURN = re.compile(r'(?:^|[ \n])(' + "|".join(map(re.escape, NAMES)) + r'): ')
-RATE = "+0%"  # natural here; the platform applies its 0.85 rate at playback
+RATE = "+0%"  # natural here; the platform applies its 0.9 rate at playback
 
 
 def turns_of(transcript):
