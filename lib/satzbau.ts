@@ -133,7 +133,60 @@ const TEKAMOLO: Scenario = {
   hinweise: {},
 };
 
-export const SCENARIOS: Scenario[] = [WECHSEL, WECHSEL_DAT, TEKAMOLO];
+
+const AUSFLUG: Scenario = {
+  id: "ausflug",
+  titelAr: "ترتيب الجملة — رحلة",
+  titelDe: "Satzstellung (Zeit vor Ort)",
+  kurzAr:
+    "نفس القانون بس بجملة تانية: لو الجملة بدأت بالزمن، الفعل بييجي تاني على طول، وبعده الفاعل، وبعد كده الطريقة ثم المكان. اسحب الأجزاء وشوف الترتيب.",
+  slots: [
+    { id: "a1", labelAr: "زمان", labelDe: "Zeit", rolle: "zeit" },
+    { id: "a2", labelAr: "فعل", labelDe: "Verb", rolle: "verb" },
+    { id: "a3", labelAr: "فاعل", labelDe: "Subjekt", rolle: "subjekt" },
+    { id: "a4", labelAr: "طريقة", labelDe: "Art", rolle: "art" },
+    { id: "a5", labelAr: "مكان", labelDe: "Ort", rolle: "pp" },
+  ],
+  chips: [
+    { id: "au-sommer", text: "Im Sommer", rolle: "zeit" },
+    { id: "au-fahren", text: "fahren", rolle: "verb" },
+    { id: "au-wir", text: "wir", rolle: "subjekt" },
+    { id: "au-rad", text: "mit dem Fahrrad", rolle: "art" },
+    { id: "au-see", text: "an den See", rolle: "pp", etikettAr: "مكان", fall: "Akkusativ", grundAr: "حركة ناحية مكان (Wohin?) → Akkusativ: an den See." },
+  ],
+  hinweise: {
+    "au-sommer": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Im Sommer fahren wir …",
+    "au-see": "الحركة ناحية المكان بتاخد Akkusativ: an den See (مش an dem See).",
+  },
+};
+
+const REPARATUR: Scenario = {
+  id: "reparatur",
+  titelAr: "ترتيب الجملة — ميعاد إصلاح",
+  titelDe: "Satzstellung (Objekt und Ort)",
+  kurzAr:
+    "جملة فيها مفعول ومكان: الفاعل، الفعل، الزمن، المفعول، وبعدهم المكان. جرّب تحط المكان قبل المفعول وشوف الملاحظة اللي بتظهر.",
+  slots: [
+    { id: "r1", labelAr: "فاعل", labelDe: "Subjekt", rolle: "subjekt" },
+    { id: "r2", labelAr: "فعل", labelDe: "Verb", rolle: "verb" },
+    { id: "r3", labelAr: "زمان", labelDe: "Zeit", rolle: "zeit" },
+    { id: "r4", labelAr: "مفعول", labelDe: "Objekt", rolle: "objekt" },
+    { id: "r5", labelAr: "مكان", labelDe: "Ort", rolle: "pp" },
+  ],
+  chips: [
+    { id: "re-techniker", text: "Der Techniker", rolle: "subjekt", fall: "Nominativ" },
+    { id: "re-repariert", text: "repariert", rolle: "verb" },
+    { id: "re-morgen", text: "morgen", rolle: "zeit" },
+    { id: "re-heizung", text: "die Heizung", rolle: "objekt", fall: "Akkusativ" },
+    { id: "re-keller", text: "im Keller", rolle: "pp", etikettAr: "مكان", fall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Keller = im Keller." },
+  ],
+  hinweise: {
+    "re-heizung": "reparieren + Akkusativ، والاسم المؤنث مبيتغيرش: die Heizung.",
+    "re-keller": "المكان الثابت بياخد Dativ، وin + dem = im: im Keller.",
+  },
+};
+
+export const SCENARIOS: Scenario[] = [WECHSEL, WECHSEL_DAT, TEKAMOLO, AUSFLUG, REPARATUR];
 
 const ROLLE_AR: Record<Rolle, string> = {
   subjekt: "فاعل",
