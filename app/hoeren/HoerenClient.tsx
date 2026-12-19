@@ -95,9 +95,9 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
     setConfirmPart(null);
     setSendingPart(text.id);
     setError(null);
-    const payload = text.items
-      .filter((item) => answers[item.id] !== undefined)
-      .map((item) => ({ id: item.id, choice: answers[item.id] }));
+    // Every question of the part goes out, an empty one included: a blank is
+    // wrong in the exam, and the student asked to see the correction anyway.
+    const payload = text.items.map((item) => ({ id: item.id, choice: answers[item.id] ?? -1 }));
     try {
       const response = await fetch("/api/pruefen", {
         method: "POST",
@@ -483,7 +483,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                     )}
                     {confirmPart === text.id && (
                       <div className="mt-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-6 text-amber-900">
-                        فاضل {unansweredInPart(text)} من غير إجابة — تصحح برضه؟
+                        فاضل {unansweredInPart(text)} من غير إجابة، وهيتحسبوا غلط. تصحح برضه؟
                         <div className="mt-2 flex flex-wrap gap-2">
                           <button
                             type="button"
