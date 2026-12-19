@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { toWav } from "@/lib/audio";
-import { micErrorMessage, micUnavailable } from "@/lib/mic";
+import { isInAppBrowser, micErrorMessage, micUnavailable } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
 // Read the word or the sentence out loud and hear back which words came out
@@ -48,11 +48,17 @@ export default function Aussprache({
 
   const activeTarget = repeatTarget ?? target;
 
+  const [inApp, setInApp] = useState(false);
+
   useEffect(() => {
     setResult(null);
     setRepeatTarget(null);
     setError(null);
   }, [target]);
+
+  useEffect(() => {
+    setInApp(isInAppBrowser());
+  }, []);
 
   useEffect(() => {
     return () => {
@@ -68,8 +74,22 @@ export default function Aussprache({
       setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
       return;
     }
+    if (typeof MediaRecorder === "undefined") {
+      setError("المتصفح ده مش بيدعم تسجيل الصوت. حدّث iOS لآخر إصدار أو جرّب من Chrome.");
+      return;
+    }
+
+    // The permission is the one step that can fail for reasons the student owns,
+    // so it is asked for alone and reported on its own.
+    let stream: MediaStream;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    } catch (error) {
+      setError(micErrorMessage(error));
+      return;
+    }
+
+    try {
       const mimeType = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
       const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
       chunksRef.current = [];
@@ -93,8 +113,9 @@ export default function Aussprache({
           return value + 1;
         });
       }, 1000);
-    } catch (error) {
-      setError(micErrorMessage(error));
+    } catch {
+      stream.getTracks().forEach((track) => track.stop());
+      setError("الميك اتفتح بس التسجيل نفسه مش بيشتغل على المتصفح ده. جرّب من Chrome أو حدّث iOS.");
     }
   }
 
@@ -192,7 +213,29 @@ export default function Aussprache({
         )}
       </div>
 
-      {error && <p className="mt-2 text-xs text-red-600">{error}</p>}
+      {inApp && !error && (
+        <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs leading-5 text-amber-900">
+          انت فاتح اللينك من جوه تطبيق (واتساب أو انستجرام). الميك مش بيشتغل جوه التطبيقات دي — اضغط على «…» فوق
+          واختار «افتح في Safari»، وبعدها سجّل من هناك.
+        </p>
+      )}
+
+      {error && (
+        <div className="mt-2">
+          <p className="text-xs text-red-600">{error}</p>
+          <details className="mt-1">
+            <summary className="cursor-pointer text-xs font-semibold text-blue-700">
+              إزاي أسمح بالميك على الآيفون؟
+            </summary>
+            <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
+              <li>لو اللينك مفتوح من واتساب أو انستجرام: اضغط «…» واختار «افتح في Safari».</li>
+              <li>في Safari دوس على «aA» جنب العنوان، بعدين «إعدادات الموقع»، بعدين الميكروفون، واختار «اسمح».</li>
+              <li>لو مش لاقيها: إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
+              <li>بعد السماح اعمل refresh للصفحة، وبعدين اضغط «سجّل نطقك» تاني.</li>
+            </ol>
+          </details>
+        </div>
+      )}
 
       {result && (
         <div className="mt-4 rounded-xl bg-slate-50 p-4">

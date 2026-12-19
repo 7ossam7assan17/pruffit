@@ -2,12 +2,26 @@
 //
 // The browser only tells us a name: NotAllowedError when the site has no
 // permission, NotFoundError when there is no microphone, NotReadableError when
-// another app holds it. iPhone Safari keeps the permission per site, so a
-// student who tapped "Don't allow" once needs the aA menu or the Settings app,
-// not a reload — the message has to say that.
+// another app holds it. Two cases are worth naming exactly, because the fix is
+// different: a link opened inside WhatsApp or Instagram (those browsers deny the
+// microphone and there is nothing to allow), and iPhone Safari, which keeps the
+// permission per site and needs the aA menu or the Settings app.
+
+const IOS = /iPad|iPhone|iPod/;
+const IN_APP = /(Instagram|FBAN|FBAV|FB_IAB|WhatsApp|Line\/|Twitter|MicroMessenger|Snapchat|TikTok|LinkedInApp)/i;
+
+export function isIos(): boolean {
+  if (typeof navigator === "undefined") return false;
+  return IOS.test(navigator.userAgent || "");
+}
+
+export function isInAppBrowser(): boolean {
+  if (typeof navigator === "undefined") return false;
+  return IN_APP.test(navigator.userAgent || "");
+}
 
 function stepsForIphone(): string {
-  return "لو الموقع مفتوح من جوه تطبيق تاني (واتساب أو انستجرام)، افتحه في Safari الأول. وعلى الآيفون: دوس على «aA» جنب عنوان الموقع → «إعدادات الموقع» → الميكروفون → «اسمح». ولو مش موجود، افتح إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».";
+  return "على الآيفون: دوس على «aA» جنب عنوان الموقع → «إعدادات الموقع» → الميكروفون → «اسمح»، وبعدها اعمل refresh للصفحة. ولو مش موجود، افتح إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».";
 }
 
 export function micErrorMessage(error: unknown): string {
@@ -15,10 +29,13 @@ export function micErrorMessage(error: unknown): string {
     return "المتصفح مش هيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
   }
   const name = error instanceof Error ? error.name : "";
+  if (isInAppBrowser() && (name === "NotAllowedError" || name === "PermissionDeniedError" || name === "SecurityError")) {
+    return "اللينك مفتوح من جوه تطبيق (واتساب أو انستجرام)، والتطبيقات دي مش بتسمح بالميك. اضغط على «…» فوق واختار «افتح في Safari»، وبعدها جرّب تاني.";
+  }
   switch (name) {
     case "NotAllowedError":
     case "PermissionDeniedError":
-      return `المتصفح رافض الميك للموقع ده. ${stepsForIphone()} وبعدها جرّب تاني.`;
+      return `المتصفح رافض الميك للموقع ده. ${stepsForIphone()}`;
     case "NotFoundError":
     case "DevicesNotFoundError":
       return "مفيش ميكروفون متاح على الجهاز ده. وصّل ميك أو جرّب من تليفون تاني.";
