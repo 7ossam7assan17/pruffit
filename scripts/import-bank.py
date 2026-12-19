@@ -111,10 +111,12 @@ def check_hoeren(rows):
             ids.add(iid)
             check_options(it, "hoeren-i", iid, prefixed=True)
         transcript = text.get("transcript_de") or ""
-        for line in transcript.split(": ")[0:1]:
-            label = line.strip()
-            if ":" in transcript[:60] and label not in speakers and label:
-                note("hoeren", tid, f"first speaker {label!r} is not in the recorder's voice list")
+        if ": " in transcript:
+            label = transcript.split(": ", 1)[0].strip()
+            # Only a dialogue label counts: a short name-like prefix before the colon.
+            looks_like_speaker = len(label) <= 20 and " " not in label.strip() or label in speakers
+            if looks_like_speaker and label not in speakers:
+                note("hoeren", tid, f"speaker label {label!r} is not in the recorder's voice list")
 
 
 def check_schreiben(rows):
