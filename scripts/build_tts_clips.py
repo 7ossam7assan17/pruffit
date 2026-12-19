@@ -60,8 +60,17 @@ async def main() -> int:
     limit = asyncio.Semaphore(args.workers)
 
     results = await asyncio.gather(*(one(t, out, limit) for t in texts))
-    manifest = {key_for(t): f"/audio/tts/{key_for(t)}.mp3" for t, key in zip(texts, results) if key}
-    (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False))
+    # Merge with whatever is already published: a run for one bank must not drop
+    # the clips of the banks before it.
+    manifest_path = out / "manifest.json"
+    manifest = {}
+    if manifest_path.exists():
+        try:
+            manifest = json.loads(manifest_path.read_text())
+        except ValueError:
+            manifest = {}
+    manifest.update({key_for(t): f"/audio/tts/{key_for(t)}.mp3" for t, key in zip(texts, results) if key})
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False))
     print(json.dumps({"texts": len(texts), "clips": len(manifest)}))
     return 0
 
