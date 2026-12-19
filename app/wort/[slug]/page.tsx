@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import fs from "node:fs";
+import path from "node:path";
+
+import { emojiFor } from "@/lib/wort-emoji";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -67,6 +71,7 @@ export default async function WortPage({ params }: PageProps) {
   const previous = index > 0 ? topicWords[index - 1] : null;
   const next = index < topicWords.length - 1 ? topicWords[index + 1] : null;
   const topic = THEMEN.find((item) => item.id === wort.thema);
+  const hasDrawing = fs.existsSync(path.join(process.cwd(), "public", "wortbilder", `${wort.icon}.svg`));
 
   return (
     <main dir="rtl" className="mx-auto max-w-2xl px-4 py-8">
@@ -87,7 +92,15 @@ export default async function WortPage({ params }: PageProps) {
             <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
           <div className="rounded-xl bg-slate-50 p-2">
-            <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
+            {hasDrawing ? (
+              <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
+            ) : (
+              // Generated words have no hand-drawn card yet: show the same emoji
+              // the vocabulary grid falls back to instead of a broken image.
+              <span aria-hidden className="flex h-18 w-18 items-center justify-center text-4xl">
+                {emojiFor(wort.wort, wort.thema)}
+              </span>
+            )}
           </div>
         </div>
 
