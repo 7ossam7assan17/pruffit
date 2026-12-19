@@ -7,6 +7,9 @@ import { textsForLevel } from "@/lib/hoeren-data";
 import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
+import { BANK_GRAMMATIK } from "@/lib/bank-grammatik";
+import { BANK2_GRAMMATIK } from "@/lib/bank2-grammatik";
+import { BANK3_GRAMMATIK } from "@/lib/bank3-grammatik";
 import type { LevelPool, PlanLevel, PlanPools } from "@/lib/examplan";
 
 import MeinPlanClient from "./MeinPlanClient";
@@ -43,7 +46,14 @@ function poolFor(level: PlanLevel): LevelPool {
     href: "/grader",
   }));
 
-  return { words, hoeren, lesen, schreiben };
+  // Grammar drills come from the same bank the map shows, so a plan row lands
+  // on a real exercise instead of a placeholder.
+  const grammatik = [...BANK_GRAMMATIK, ...BANK2_GRAMMATIK, ...BANK3_GRAMMATIK]
+    .filter((frage) => frage.level === level)
+    .slice(0, 400)
+    .map((frage) => ({ id: frage.id, title: frage.frage, href: "/grammatik" }));
+
+  return { words, hoeren, lesen, schreiben, grammatik };
 }
 
 export default function MeinPlanPage() {

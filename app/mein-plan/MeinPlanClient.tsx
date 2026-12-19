@@ -7,6 +7,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { PremiumBadge } from "@/app/components/PlanState";
 import FehlerheftClient from "@/app/fehlerheft/FehlerheftClient";
 import { readFehler } from "@/lib/fehlerheft";
+import { allResults } from "@/lib/results";
 import {
   balanceDay,
   dateKey,
@@ -70,6 +71,9 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   const [loaded, setLoaded] = useState(false);
   const [draftDate, setDraftDate] = useState("");
   const [openDay, setOpenDay] = useState<string | null>(null);
+  const [extraTasks, setExtraTasks] = useState(0);
+  const [tune, setTune] = useState<"harder" | "lighter" | null>(null);
+  const [wrongYesterday, setWrongYesterday] = useState(0);
   const [draftLevel, setDraftLevel] = useState<PlanLevel>("B1");
 
   useEffect(() => {
@@ -108,12 +112,27 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
 
   // One path for the day: what is still missing from earlier days comes first,
   // then today's tasks, so the student walks the line from the top.
+  const todayItems = useMemo(
+    () => planForDay(pools, level, dayNumber(today), { tune, extra: extraTasks }),
+    [pools, level, today, tune, extraTasks],
+  );
+  const reviewItem: PlanItem = {
+    key: "review:fehler",
+    kind: "review",
+    labelAr: "مراجعة أخطاء أمس",
+    title: wrongYesterday > 0 ? `${wrongYesterday} غلطة من أمس` : "مفيش أخطاء مسجلة أمس",
+    detail: "راجع اللي غلطت فيه أمس قبل ما تبدأ النهارده",
+    href: "/fehlerheft",
+    minutes: 5,
+  };
+
   const roadmap = [
-    ...day.carried.map(({ item, from }) => ({
+    ...day.carried.slice(0, 2).map(({ item, from }) => ({
       item,
       note: `فايت من ${arabicDate(parseDateKey(from) ?? today)}`,
     })),
-    ...day.fresh.map((item) => ({ item, note: undefined as string | undefined })),
+    { item: reviewItem, note: undefined as string | undefined },
+    ...todayItems.map((item) => ({ item, note: undefined as string | undefined })),
   ];
   const allDone = totalToday > 0 && doneToday === totalToday;
 
@@ -196,7 +215,23 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
   useEffect(() => {
     const midnight = new Date();
     midnight.setHours(0, 0, 0, 0);
-    setWrongToday(readFehler().filter((entry) => entry.createdAt >= midnight.getTime()).length);
+    const entries = readFehler();
+    setWrongToday(entries.filter((entry) => entry.createdAt >= midnight.getTime()).length);
+    const dayBefore = midnight.getTime() - 24 * 60 * 60 * 1000;
+    setWrongYesterday(
+      entries.filter((entry) => entry.createdAt >= dayBefore && entry.createdAt < midnight.getTime()).length,
+    );
+
+    // Yesterday's own results decide today's shape: a strong day adds a task, a
+    // weak one swaps the writing task for going over the mistakes.
+    const scored = allResults().filter((result) => {
+      const at = result.createdAt;
+      return at >= dayBefore && at < midnight.getTime() && result.maxScore > 0;
+    });
+    if (scored.length > 0) {
+      const pct = scored.reduce((sum, result) => sum + (result.score / result.maxScore) * 100, 0) / scored.length;
+      setTune(pct >= 80 ? "harder" : pct < 50 ? "lighter" : null);
+    }
   }, []);
 
   function toggle(item: PlanItem, date = todayKey) {
@@ -322,7 +357,7 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                 <div className="mt-4">
                   <div className="flex items-center justify-between text-xs text-slate-600">
                     <span>خلصت <span dir="ltr" className="font-bold">{doneToday}</span> من <span dir="ltr" className="font-bold">{totalToday}</span></span>
-                    <span>حوالي <span dir="ltr">{day.fresh.reduce((sum, item) => sum + item.minutes, 0)}</span> دقيقة</span>
+                    <span>حوالي <span dir="ltr">{roadmap.reduce((sum, entry) => sum + entry.item.minutes, 0)}</span> دقيقة</span>
                   </div>
                   <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-200">
                     <div
@@ -332,6 +367,25 @@ export default function MeinPlanClient({ pools }: { pools: PlanPools }) {
                   </div>
                 </div>
               )}
+
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setExtraTasks((value) => value + 2)}
+                  className="min-h-11 rounded-xl border border-blue-300 bg-blue-50 px-4 text-xs font-bold text-blue-800"
+                >
+                  عايز أكتر
+                </button>
+                {extraTasks > 0 && (
+                  <span className="text-xs text-slate-500">ضفت {extraTasks} تاسك زيادة على النهارده</span>
+                )}
+                {tune === "harder" && (
+                  <span className="text-xs font-semibold text-emerald-700">أمس كان يوم قوي — زودنا تاسك</span>
+                )}
+                {tune === "lighter" && (
+                  <span className="text-xs font-semibold text-amber-700">أمس كان فيه غلطات كتير — شلنا الكتابة وركزنا على المراجعة</span>
+                )}
+              </div>
             </section>
 
             {day.note && (

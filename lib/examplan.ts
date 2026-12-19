@@ -1,7 +1,7 @@
 // The plan that follows the exam date. Everything here is derived from content
 // the site already has, picked by the calendar day, so the same day always
 // gives the same small plan and nothing new has to be written.
-export type PlanKind = "wort" | "hoeren" | "lesen" | "schreiben";
+export type PlanKind = "wort" | "hoeren" | "lesen" | "schreiben" | "grammatik" | "review";
 export type PlanLevel = "B1" | "B2";
 
 export interface PoolWord {
@@ -21,6 +21,7 @@ export interface LevelPool {
   hoeren: PoolItem[];
   lesen: PoolItem[];
   schreiben: PoolItem[];
+  grammatik: PoolItem[];
 }
 
 export type PlanPools = Record<PlanLevel, LevelPool>;
@@ -40,9 +41,23 @@ export const KIND_META: Record<PlanKind, { ar: string; de: string }> = {
   hoeren: { ar: "استماع", de: "Hören" },
   lesen: { ar: "قراءة", de: "Lesen" },
   schreiben: { ar: "كتابة", de: "Schreiben" },
+  grammatik: { ar: "جرامر", de: "Grammatik" },
+  review: { ar: "مراجعة", de: "Wiederholung" },
 };
 
-export const WORDS_PER_DAY = 3;
+// Twelve tasks a day, for every level, from the first day: five words, two
+// listening texts, two reading texts, one writing task and two grammar drills.
+// The review task of yesterday's mistakes is added by the page, because it comes
+// from the error notebook rather than from the content pools.
+export const WORDS_PER_DAY = 5;
+export const HOEREN_PER_DAY = 2;
+export const LESEN_PER_DAY = 2;
+export const GRAMMATIK_PER_DAY = 2;
+
+export interface PlanTuning {
+  extra?: number;
+  tune?: "harder" | "lighter" | null;
+}
 
 // Local calendar day as a whole number, so a plan never shifts at midnight UTC.
 export function dayNumber(date: Date): number {
@@ -69,9 +84,16 @@ export function daysLeft(examDate: string, today = new Date()): number | null {
   return dayNumber(exam) - dayNumber(today);
 }
 
-export function planForDay(pools: PlanPools, level: PlanLevel, day: number): PlanItem[] {
+export function planForDay(
+  pools: PlanPools,
+  level: PlanLevel,
+  day: number,
+  options: PlanTuning = {},
+): PlanItem[] {
   const pool = pools[level];
   const items: PlanItem[] = [];
+  const extra = Math.max(0, options.extra ?? 0);
+  const tune = options.tune ?? null;
 
   if (pool.words.length > 0) {
     for (let i = 0; i < WORDS_PER_DAY; i += 1) {
@@ -89,12 +111,13 @@ export function planForDay(pools: PlanPools, level: PlanLevel, day: number): Pla
     }
   }
 
-  if (pool.hoeren.length > 0) {
-    const text = pool.hoeren[day % pool.hoeren.length];
+  for (let i = 0; i < HOEREN_PER_DAY; i += 1) {
+    if (pool.hoeren.length === 0) break;
+    const text = pool.hoeren[(day * HOEREN_PER_DAY + i) % pool.hoeren.length];
     items.push({
-      key: `hoeren:${text.id}`,
+      key: `hoeren:${text.id}:${i}`,
       kind: "hoeren",
-      labelAr: "نص استماع",
+      labelAr: `استماع ${i + 1}`,
       title: text.title,
       detail: "اسمع النص مرة، وبعدين اعتمد إجاباتك",
       href: text.href,
@@ -102,20 +125,24 @@ export function planForDay(pools: PlanPools, level: PlanLevel, day: number): Pla
     });
   }
 
-  if (pool.lesen.length > 0) {
-    const test = pool.lesen[day % pool.lesen.length];
+  const readingCount = LESEN_PER_DAY + (tune === "harder" ? 1 : 0) + extra;
+  for (let i = 0; i < readingCount; i += 1) {
+    if (pool.lesen.length === 0) break;
+    const test = pool.lesen[(day * LESEN_PER_DAY + i) % pool.lesen.length];
     items.push({
-      key: `lesen:${test.id}`,
+      key: `lesen:${test.id}:${i}`,
       kind: "lesen",
-      labelAr: "قراءة",
+      labelAr: `قراءة ${i + 1}`,
       title: test.title,
-      detail: "نص قصير وأسئلته، بالشرح بعد الاعتماد",
+      detail: "نص وأسئلته، بالشرح بعد الاعتماد",
       href: test.href,
       minutes: 10,
     });
   }
 
-  if (pool.schreiben.length > 0) {
+  // A day with many mistakes drops the writing task: the same minutes go to
+  // going over what went wrong instead of producing more text.
+  if (tune !== "lighter" && pool.schreiben.length > 0) {
     const task = pool.schreiben[day % pool.schreiben.length];
     items.push({
       key: `schreiben:${task.id}`,
@@ -125,6 +152,20 @@ export function planForDay(pools: PlanPools, level: PlanLevel, day: number): Pla
       detail: "اكتب المهمة وصححها",
       href: task.href,
       minutes: 15,
+    });
+  }
+
+  for (let i = 0; i < GRAMMATIK_PER_DAY + extra; i += 1) {
+    if (pool.grammatik.length === 0) break;
+    const drill = pool.grammatik[(day * GRAMMATIK_PER_DAY + i) % pool.grammatik.length];
+    items.push({
+      key: `grammatik:${drill.id}:${i}`,
+      kind: "grammatik",
+      labelAr: `جرامر ${i + 1}`,
+      title: drill.title,
+      detail: "قاعدة وتمارينها على الخريطة",
+      href: drill.href,
+      minutes: 5,
     });
   }
 
