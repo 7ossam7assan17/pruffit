@@ -72,6 +72,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   const [error, setError] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(() => minutesFor(tests[0]) * 60);
+  const [index, setIndex] = useState(0);
 
   const currentTest = tests.find((t) => t.id === selectedTestId) || tests[0];
   const ALL_TESTS = tests;
@@ -108,8 +109,38 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
     const test = ALL_TESTS.find((item) => item.id === id) ?? ALL_TESTS[0];
     setSelectedTestId(id);
     setAnswers({});
+    setKey({});
     setSubmitted(false);
+    setIndex(0);
     setSecondsLeft(minutesFor(test) * 60);
+  }
+
+  const current = currentTest.questions[Math.min(index, currentTest.questions.length - 1)];
+  const answeredCount = currentTest.questions.filter((q) => answers[q.id] !== undefined).length;
+  const answeredHere = Boolean(current && key[current.id]);
+
+  // One question per screen: answering reveals that question's key right away,
+  // so the colour feedback and the explanation land without waiting for the
+  // whole part to be submitted.
+  async function answer(qid: string, choice: number) {
+    if (key[qid]) return;
+    setAnswers((prev) => ({ ...prev, [qid]: choice }));
+    try {
+      const response = await fetch("/api/pruefen", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ kind: "lesen", answers: [{ id: qid, choice }] }),
+      });
+      const data = await response.json().catch(() => null);
+      const entry = data?.key?.[qid] as KeyEntry | undefined;
+      if (entry) setKey((prev) => ({ ...prev, [qid]: entry }));
+    } catch {
+      // the final submit retries the whole set, so a failed reveal is not lost
+    }
+  }
+
+  async function finish() {
+    await submit();
   }
 
   const correctCount = currentTest.questions.filter(
@@ -321,52 +352,98 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
               </div>
             )}
 
-            {currentTest.questions.map((q) => {
-              const userAns = answers[q.id];
-              return (
-                <div key={q.id} className="bg-white p-6 rounded-2xl border border-slate-200 space-y-4">
-                  <p dir="ltr" className="font-semibold text-sm text-slate-900">
-                    {q.text}
-                  </p>
-                  <div className="space-y-2">
-                    {q.options.map((opt, idx) => {
-                      const isSelected = userAns === idx;
-                      const isCorrect = key[q.id]?.correctIndex === idx;
-                      let btnStyle = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
-                      if (!submitted && isSelected) {
-                        btnStyle = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
-                      } else if (submitted) {
-                        if (isCorrect) btnStyle = "bg-emerald-50 border-emerald-700 text-emerald-800 font-semibold";
-                        else if (isSelected && !isCorrect) btnStyle = "bg-red-50 border-red-500 text-red-700";
-                      }
+            {(
+              <div className="bg-white p-4 rounded-2xl border border-slate-200">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-xs font-bold text-slate-500">
+                    سؤال {Math.min(index + 1, totalQ)} من {totalQ}
+                  </span>
+                  <span className="min-w-0 flex-1 truncate text-xs text-slate-400" dir="auto">
+                    {currentTest.title}
+                  </span>
+                </div>
+                <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                  <div
+                    className="h-full rounded-full bg-blue-600 transition-all"
+                    style={{ width: `${Math.round(((index + (answeredHere ? 1 : 0)) / totalQ) * 100)}%` }}
+                  />
+                </div>
+              </div>
+            )}
 
-                      return (
-                        <button
-                          key={idx}
-                          type="button"
-                          disabled={submitted}
-                          onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: idx }))}
-                          className={`w-full text-right min-h-11 min-h-11 px-4 py-2 rounded-xl border text-sm transition ${btnStyle}`}
-                        >
-                          {opt}
-                        </button>
-                      );
-                    })}
+            {current && (
+              <div className="bg-white p-5 rounded-2xl border border-slate-200">
+                <p dir="ltr" lang="de" className="text-[19px] font-semibold leading-8 text-slate-900">
+                  {current.text}
+                </p>
+
+                <div className={`mt-5 grid gap-3 ${current.options.length === 2 ? "grid-cols-2" : "grid-cols-1"}`}>
+                  {current.options.map((opt, idx) => {
+                    const chosen = answers[current.id] === idx;
+                    const revealed = Boolean(key[current.id]);
+                    const isRight = key[current.id]?.correctIndex === idx;
+                    let style = "bg-white border-slate-300 text-slate-900 hover:border-blue-500";
+                    if (!revealed && chosen) style = "bg-blue-50 border-blue-600 text-blue-900 font-bold";
+                    if (revealed && isRight) style = "bg-emerald-50 border-emerald-600 text-emerald-900 font-bold";
+                    if (revealed && chosen && !isRight) style = "bg-red-50 border-red-500 text-red-800 font-bold";
+                    return (
+                      <button
+                        key={idx}
+                        type="button"
+                        disabled={Boolean(key[current.id])}
+                        onClick={() => answer(current.id, idx)}
+                        className={`w-full rounded-2xl border-2 px-4 text-center transition ${current.options.length === 2 ? "min-h-16 py-3 text-lg" : "min-h-14 py-3 text-base"} ${style}`}
+                      >
+                        {opt}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {key[current.id] && (
+                  <div className="mt-4 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm leading-7 text-slate-700">
+                    <p className={`mb-1 font-bold ${answers[current.id] === key[current.id].correctIndex ? "text-emerald-700" : "text-red-700"}`}>
+                      {answers[current.id] === key[current.id].correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
+                    </p>
+                    {key[current.id].why}
                   </div>
+                )}
 
-                  {submitted && (
-                    <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
-                      <strong>الشرح:</strong> {key[q.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
-                    </div>
+                <div className="mt-5 flex items-center justify-between gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setIndex((i) => Math.max(0, i - 1))}
+                    disabled={index === 0}
+                    className="min-h-11 rounded-xl px-3 text-xs font-semibold text-slate-500 disabled:text-slate-300"
+                  >
+                    السابق
+                  </button>
+                  {key[current.id] && index < totalQ - 1 && (
+                    <button
+                      type="button"
+                      onClick={() => setIndex((i) => Math.min(totalQ - 1, i + 1))}
+                      className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                    >
+                      التالي
+                    </button>
+                  )}
+                  {!submitted && key[current.id] && index === totalQ - 1 && (
+                    <button
+                      type="button"
+                      onClick={() => void finish()}
+                      className="min-h-12 flex-1 rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800"
+                    >
+                      خلصت — اعرض النتيجة
+                    </button>
                   )}
                 </div>
-              );
-            })}
+              </div>
+            )}
 
-            {!submitted && (
+            {!submitted && answeredCount === totalQ && !key[current.id] && (
               <button
                 type="button"
-                onClick={submit}
+                onClick={() => void finish()}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
               >
                 اعتماد الإجابات وعرض الشرح
