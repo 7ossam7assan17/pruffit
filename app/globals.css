@@ -1008,8 +1008,25 @@ main.app-home + footer {
 
 /* Every page ends above the bar instead of under it. */
 body {
-  padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
 }
+
+/* Tailwind's gradient utilities all end in white, which turns a card into a
+   glowing box on a dark page. In dark mode they become a plain card. */
+[data-theme="dark"] .bg-gradient-to-l,
+[data-theme="dark"] .bg-gradient-to-r,
+[data-theme="dark"] .bg-gradient-to-t,
+[data-theme="dark"] .bg-gradient-to-b,
+[data-theme="dark"] .bg-gradient-to-tr,
+[data-theme="dark"] .bg-gradient-to-tl,
+[data-theme="dark"] .bg-gradient-to-br,
+[data-theme="dark"] .bg-gradient-to-bl {
+  background-image: none;
+  background-color: var(--card);
+}
+
+[data-theme="dark"] .border-blue-200,
+[data-theme="dark"] .border-indigo-200 { border-color: #22322b; }
 
 /* One way back, at the top left of every page that is not the home screen. It
    sits in its own strip above the page so it never covers a header. */

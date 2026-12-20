@@ -217,13 +217,13 @@ export default function FortschrittClient() {
               <div className="flex items-center gap-6">
                 <div className="relative w-28 h-28 shrink-0">
                   <svg viewBox="0 0 36 36" className="w-28 h-28 -rotate-90">
-                    <circle cx="18" cy="18" r="15.5" fill="none" stroke="#e2e8f0" strokeWidth="3.5" />
+                    <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--map-grid)" strokeWidth="3.5" />
                     <circle
                       cx="18"
                       cy="18"
                       r="15.5"
                       fill="none"
-                      stroke="#2563eb"
+                      stroke="var(--gold)"
                       strokeWidth="3.5"
                       strokeLinecap="round"
                       strokeDasharray={`${((readiness ?? 0) / 100) * 97.4} 97.4`}
