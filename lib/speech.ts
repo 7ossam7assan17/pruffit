@@ -53,6 +53,10 @@ export function getAudioElement(): HTMLAudioElement {
 
 export function unlockAudio(): void {
   usePlaybackSession();
+  // the audio graph itself is resumed on the first touch anywhere, so a speaker
+  // tap later never pays for starting the context
+  const ctx = kontext();
+  if (ctx && ctx.state === "suspended") void ctx.resume();
   if (unlocked || typeof window === "undefined") return;
   unlocked = true;
   // iPhone stops speech that starts outside a tap, so the device voice gets one
@@ -204,7 +208,9 @@ export async function preloadClip(text: string): Promise<void> {
     if (!antwort.ok) return;
     const bytes = await antwort.arrayBuffer();
     const dekodiert = await ctx.decodeAudioData(bytes.slice(0));
-    puffer.set(url, dekodiert);
+    const { buffer, gain } = normalisiere(ctx, dekodiert);
+    puffer.set(url, buffer);
+    gewinn.set(url, gain);
   } catch {
     // decoding can fail on an old browser; the <audio> path stays as fallback
   } finally {
@@ -212,11 +218,39 @@ export async function preloadClip(text: string): Promise<void> {
   }
 }
 
+// A stored clip can still carry a tail of silence and a level of its own. Both
+// are fixed once, when it is decoded: the buffer is cut at the last audible
+// sample and its gain is set so every clip sits at the same loudness.
+const ZIEL_RMS = 0.12;
+
+function normalisiere(ctx: AudioContext, buf: AudioBuffer): { buffer: AudioBuffer; gain: number } {
+  const daten = buf.getChannelData(0);
+  let letzter = daten.length - 1;
+  const schwelle = 0.006;
+  while (letzter > 0 && Math.abs(daten[letzter]) < schwelle) letzter -= 1;
+  const ende = Math.min(daten.length, letzter + Math.round(buf.sampleRate * 0.05));
+  if (ende <= 0) return { buffer: buf, gain: 1 };
+
+  let summe = 0;
+  for (let i = 0; i < ende; i += 1) summe += daten[i] * daten[i];
+  const rms = Math.sqrt(summe / ende) || ZIEL_RMS;
+  const gain = Math.max(0.4, Math.min(4, ZIEL_RMS / rms));
+
+  if (ende >= daten.length - 4) return { buffer: buf, gain };
+  const kurz = ctx.createBuffer(buf.numberOfChannels, ende, buf.sampleRate);
+  for (let kanal = 0; kanal < buf.numberOfChannels; kanal += 1) {
+    kurz.copyToChannel(buf.getChannelData(kanal).slice(0, ende), kanal);
+  }
+  return { buffer: kurz, gain };
+}
+
+const gewinn = new Map<string, number>();
+
 function pufferFuer(url: string): AudioBuffer | null {
   return puffer.get(url) ?? null;
 }
 
-function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void): boolean {
+function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void, url?: string): boolean {
   const ctx = kontext();
   if (!ctx) return false;
   try {
@@ -224,7 +258,10 @@ function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void): bool
     const quelle = ctx.createBufferSource();
     quelle.buffer = buf;
     quelle.playbackRate.value = rate;
-    quelle.connect(ctx.destination);
+    const lautstaerke = ctx.createGain();
+    lautstaerke.gain.value = (url ? gewinn.get(url) ?? 1 : 1) * 1.25;
+    quelle.connect(lautstaerke);
+    lautstaerke.connect(ctx.destination);
     quelle.onended = () => onDone?.();
     quelle.start(0);
     return true;
@@ -276,7 +313,7 @@ export async function speakGerman(
   if (clip) {
     // decoded into memory already: start it with no network and no element
     const buf = pufferFuer(clip);
-    if (buf && spielePuffer(buf, options.rate ?? 1, onDone)) {
+    if (buf && spielePuffer(buf, options.rate ?? 1, onDone, clip)) {
       speechDetail = "played-buffer";
       return "audio";
     }
