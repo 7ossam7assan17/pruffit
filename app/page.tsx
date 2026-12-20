@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import FoundingOffer from "@/app/components/FoundingOffer";
 import SiteHeader from "@/app/components/SiteHeader";
-import { FreePlanCard, HeroCta } from "@/app/components/PlanState";
+import { FreePlanCard } from "@/app/components/PlanState";
 import HomeGrammar from "@/app/components/HomeGrammar";
 import EncouragementBand from "@/app/components/home/EncouragementBand";
 import Gauge from "@/app/components/home/Gauge";
@@ -86,6 +86,44 @@ const PARTS_ALL: { icon: IconName; de: string; ar: string; note: string }[] = [
   { icon: "mic", de: "Sprechen", ar: "المحادثة", note: "15 دقيقة" },
 ];
 
+const WEGE = [
+  {
+    href: "/kurs",
+    kicker: "من الصفر",
+    titel: "مبتدئ — ابدأ من A1",
+    text: "دروس مرتّبة، حوار بصوتين، وتمرين بعد كل درس. المستوى اللي بعده بيفتح بامتحانه.",
+  },
+  {
+    href: "/pruefung",
+    kicker: "عندي امتحان",
+    titel: "امتحان كامل بشكل جوته",
+    text: "أربع أجزاء، تصحيح بالعربي، ودرجة من 100 تقولك انت فين قبل ما تدخل.",
+  },
+];
+
+const FORTSCHRITT = [
+  { href: "/fortschritt", titel: "تقدمي", text: "درجاتك في كل جزء وآخر محاولاتك." },
+  { href: "/mein-plan", titel: "خطتي", text: "الخطة اللي ماشية عليها ومواعيدها." },
+  { href: "/einstufung", titel: "امتحان تحديد المستوى", text: "20 سؤال يقولوك تبدأ من فين." },
+];
+
+const WERKZEUGE = [
+  { href: "/woerterbuch", titel: "القاموس", text: "كلمة ألماني بمعناها وأمثلتها." },
+  { href: "/karten", titel: "الكروت", text: "مراجعة سريعة للكلمات." },
+  { href: "/grammatik", titel: "خريطة الجرامر", text: "القواعد كلها في خريطة واحدة." },
+  { href: "/satzbau", titel: "خريطة الجملة", text: "اسحب أجزاء الجملة وشوف الترتيب." },
+];
+
+function SectionKopf({ kicker, titel, text }: { kicker: string; titel: string; text?: string }) {
+  return (
+    <div>
+      <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">{kicker}</p>
+      <h2 className="hd-h2 mt-3">{titel}</h2>
+      {text ? <p className="hd-body mt-3 max-w-xl">{text}</p> : null}
+    </div>
+  );
+}
+
 export default function HomePage() {
   const gap = Math.max(0, TARGET - SCORE);
 
@@ -104,21 +142,24 @@ export default function HomePage() {
           <p className="hd-lead mt-4 max-w-xl">
             قراءة واستماع وكتابة ومحادثة، تصحيح بالعربي، ودرجة من <span dir="ltr">100</span> تقولك انت فين.
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <HeroCta />
+
+        </div>
+      </section>
+
+      {/* المدخل الأساسي: اختيارين */}
+      <section className="bg-[var(--surface)] pb-12 sm:pb-14">
+        <div className="hd-wrap grid gap-3 sm:grid-cols-2">
+          {WEGE.map((weg) => (
             <Link
-              href="/kurs"
-              className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
+              key={weg.href}
+              href={weg.href}
+              className="hd-card flex flex-col p-5 transition hover:border-[var(--ink)]"
             >
-              مبتدئ؟ ابدأ من هنا
+              <span className="text-xs font-normal tracking-[0.16em] text-[var(--muted)]">{weg.kicker}</span>
+              <span className="mt-3 block text-lg font-bold text-[var(--ink)]">{weg.titel}</span>
+              <span className="mt-2 block text-sm font-normal leading-6 text-[var(--muted)]">{weg.text}</span>
             </Link>
-            <Link
-              href="/mein-plan"
-              className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
-            >
-              خطتي
-            </Link>
-          </div>
+          ))}
         </div>
       </section>
 
@@ -135,24 +176,25 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+          <p className="mt-4 text-xs font-normal text-[var(--muted)]">
+            الأرقام محسوبة من بنك المنصة نفسه. منصة تدريب مستقلة، مش تابعة لمعهد جوته.
+          </p>
         </div>
       </section>
 
-      {/* 1b — proof, quiet: real counts from the content, no invented logos */}
-      <section className="border-b border-[var(--line)] bg-[var(--surface-2)] py-8">
+      {/* تقدمك */}
+      <section className="bg-white py-14 sm:py-16">
         <div className="hd-wrap">
-          <ul className="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-normal text-[var(--muted)]">
-            <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">30</span> سؤال قراءة في الموديول
-            </li>
-            <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">30</span> سؤال استماع
-            </li>
-            <li>
-              <span className="font-bold text-[var(--ink)]" dir="ltr">65</span> دقيقة قراءة و
-              <span className="font-bold text-[var(--ink)]" dir="ltr">40</span> استماع
-            </li>
-            <li className="text-[var(--muted)]">منصة تدريب مستقلة، مش تابعة لمعهد جوته.</li>
+          <SectionKopf kicker="تقدمك" titel="انت فين دلوقتي" text="درجاتك ومحاولاتك وخطتك في مكان واحد." />
+          <ul className="mt-6 grid gap-3 sm:grid-cols-3">
+            {FORTSCHRITT.map((punkt) => (
+              <li key={punkt.href}>
+                <Link href={punkt.href} className="hd-card flex h-full flex-col p-5 transition hover:border-[var(--ink)]">
+                  <span className="text-base font-bold text-[var(--ink)]">{punkt.titel}</span>
+                  <span className="mt-2 block text-sm font-normal leading-6 text-[var(--muted)]">{punkt.text}</span>
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
       </section>
@@ -223,29 +265,43 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3 — practice now */}
+      {/* أدوات */}
       <section className="bg-[var(--surface-2)] py-14 sm:py-16">
-        <div className="hd-wrap grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-16">
-          <div>
-            <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
-            <h2 className="hd-h2 mt-4">سؤال من الامتحان، دلوقتي</h2>
-            <p className="hd-body mt-4 max-w-sm">
-              سؤال جرامر حقيقي من بنك المنصة، بجملته الكاملة واختياراته، وبيتصحح على الصفحه بشرح عربي — من غير تسجيل ومن غير ما تسيب الصفحه. كل مرة تفتح الصفحه بيجيلك سؤال تاني.
-            </p>
-            <ul className="mt-6 space-y-4">
-              {[
-                { icon: "check" as IconName, text: "تصحيح فوري وسبب مختصر بالعربي بعد كل إجابة" },
-                { icon: "target" as IconName, text: "المستوى والجزء مكتوبين على كل سؤال" },
-                { icon: "lock" as IconName, text: "سؤال جديد كل مرة، ومفيش سؤال من غير جمله" },
-              ].map((item) => (
-                <li key={item.text} className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]">
-                  <Icon name={item.icon} className="mt-2 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
-                  {item.text}
-                </li>
-              ))}
-            </ul>
+        <div className="hd-wrap">
+          <SectionKopf kicker="أدوات" titel="أدوات بتذاكر بيها في أي وقت" text="كل أداة بتفتح على طول، من غير تسجيل." />
+          <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {WERKZEUGE.map((werkzeug) => (
+              <li key={werkzeug.href}>
+                <Link href={werkzeug.href} className="hd-card flex h-full flex-col p-4 transition hover:border-[var(--ink)]">
+                  <span className="text-sm font-bold text-[var(--ink)]">{werkzeug.titel}</span>
+                  <span className="mt-2 block text-xs font-normal leading-6 text-[var(--muted)]">{werkzeug.text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-16">
+            <div>
+              <p className="text-xs font-normal tracking-[0.18em] text-[var(--muted)]">JETZT ÜBEN</p>
+              <h2 className="hd-h2 mt-3">سؤال من الامتحان، دلوقتي</h2>
+              <p className="hd-body mt-3 max-w-sm">
+                سؤال جرامر حقيقي من بنك المنصة، بجملته الكاملة واختياراته، وبيتصحح على الصفحه بشرح عربي — من غير تسجيل ومن غير ما تسيب الصفحه.
+              </p>
+              <ul className="mt-6 space-y-4">
+                {[
+                  { icon: "check" as IconName, text: "تصحيح فوري وسبب مختصر بالعربي بعد كل إجابة" },
+                  { icon: "target" as IconName, text: "المستوى والجزء مكتوبين على كل سؤال" },
+                  { icon: "lock" as IconName, text: "سؤال جديد كل مرة، ومفيش سؤال من غير جمله" },
+                ].map((item) => (
+                  <li key={item.text} className="flex items-start gap-2 text-sm font-normal text-[var(--muted)]">
+                    <Icon name={item.icon} className="mt-2 h-4 w-4 shrink-0 text-[var(--accent)]" strokeWidth={1.8} />
+                    {item.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <HomeGrammar items={GRAMMAR_SAMPLE} />
           </div>
-          <HomeGrammar items={GRAMMAR_SAMPLE} />
         </div>
       </section>
 
