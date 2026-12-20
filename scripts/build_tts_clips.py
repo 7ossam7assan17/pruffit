@@ -17,6 +17,7 @@ import subprocess
 
 import edge_tts
 
+CLIP_VERSION = "2"
 VOICE = "de-DE-ChristophNeural"
 RATE = "-10%"
 FILTER = ("silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB,"
@@ -70,7 +71,9 @@ async def main() -> int:
             manifest = json.loads(manifest_path.read_text())
         except ValueError:
             manifest = {}
-    manifest.update({key_for(t): f"/audio/tts/{key_for(t)}.mp3" for t, key in zip(texts, results) if key})
+    # The files keep their names when they are re-cut, so the URL carries a
+    # version: a phone that cached the old bytes fetches the new ones instead.
+    manifest.update({key_for(t): f"/audio/tts/{key_for(t)}.mp3?v={CLIP_VERSION}" for t, key in zip(texts, results) if key})
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False))
     print(json.dumps({"texts": len(texts), "clips": len(manifest)}))
     return 0

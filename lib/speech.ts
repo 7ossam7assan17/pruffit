@@ -153,6 +153,24 @@ export function warmClips(): void {
   void clipFor("").catch(() => null);
 }
 
+// iOS needs the player to exist and hold a source before the first tap, so it is
+// built at page load rather than inside the tap handler.
+let entsperrt = false;
+
+export function primeAudio(): void {
+  if (typeof window === "undefined") return;
+  const el = getAudioElement();
+  el.load();
+  // The first touch on the page unlocks the player, so the first speaker tap is
+  // not also the first time iOS has to start audio.
+  if (!entsperrt) {
+    entsperrt = true;
+    const entsperren = () => unlockAudio();
+    document.addEventListener("touchstart", entsperren, { once: true, passive: true });
+    document.addEventListener("pointerdown", entsperren, { once: true });
+  }
+}
+
 export async function preloadClip(text: string): Promise<void> {
   if (typeof window === "undefined" || !text) return;
   const url = await clipFor(text);

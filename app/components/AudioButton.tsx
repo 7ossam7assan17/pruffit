@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
-import { preloadClip, speakGerman, unlockAudio, warmClips } from "@/lib/speech";
+import { preloadClip, primeAudio, speakGerman, unlockAudio, warmClips } from "@/lib/speech";
 
 // One small speaker button for a single German sentence. It plays the
 // pre-recorded clip when the sentence has one and falls back to /api/tts, so an
@@ -20,9 +20,29 @@ export default function AudioButton({
 
   // the manifest loads once per page, and the sentence this button plays is
   // fetched as soon as a finger or the pointer comes near it
+  const ref = useRef<HTMLButtonElement | null>(null);
+
   useEffect(() => {
     warmClips();
-  }, []);
+    primeAudio();
+    // the clip of a button that is about to be seen is fetched before the tap
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      void preloadClip(text);
+      return;
+    }
+    const beobachter = new IntersectionObserver(
+      (eintraege) => {
+        if (eintraege.some((eintrag) => eintrag.isIntersecting)) {
+          void preloadClip(text);
+          beobachter.disconnect();
+        }
+      },
+      { rootMargin: "300px" },
+    );
+    beobachter.observe(el);
+    return () => beobachter.disconnect();
+  }, [text]);
 
   async function play() {
     unlockAudio();
@@ -33,6 +53,7 @@ export default function AudioButton({
 
   return (
     <button
+      ref={ref}
       type="button"
       onClick={() => void play()}
       onPointerEnter={() => void preloadClip(text)}
