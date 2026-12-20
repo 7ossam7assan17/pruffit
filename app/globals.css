@@ -1011,12 +1011,14 @@ body {
   padding-bottom: calc(74px + env(safe-area-inset-bottom));
 }
 
-/* One way back, in the same place on every page that is not the home screen. */
+/* One way back, at the top left of every page that is not the home screen. The
+   menu button of the old headers sits at the start edge, so the left corner is
+   free and the chip never covers a title. */
 .back-chip {
   position: fixed;
-  inset-inline-start: 14px;
-  bottom: calc(84px + env(safe-area-inset-bottom));
-  z-index: 39;
+  top: calc(10px + env(safe-area-inset-top));
+  left: 10px;
+  z-index: 60;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1067,3 +1069,38 @@ body {
 [data-theme="dark"] .sub-tab.is-on {
   color: var(--gold-soft);
 }
+
+/* Tinted boxes carry meaning (done, warning, wrong), so in dark mode they keep
+   their hue but take a dark tint and light text instead of a white card. */
+[data-theme="dark"] .bg-blue-50,
+[data-theme="dark"] .bg-indigo-50,
+[data-theme="dark"] .bg-violet-50,
+[data-theme="dark"] .bg-sky-50 { background-color: #16241e; }
+[data-theme="dark"] .bg-emerald-50,
+[data-theme="dark"] .bg-green-50 { background-color: #12301f; }
+[data-theme="dark"] .bg-amber-50 { background-color: #33280f; }
+[data-theme="dark"] .bg-rose-50,
+[data-theme="dark"] .bg-red-50 { background-color: #33191b; }
+[data-theme="dark"] .text-blue-700,
+[data-theme="dark"] .text-blue-600,
+[data-theme="dark"] .text-indigo-700,
+[data-theme="dark"] .text-indigo-600,
+[data-theme="dark"] .text-violet-700,
+[data-theme="dark"] .text-sky-700 { color: #a9c9ba; }
+[data-theme="dark"] .text-emerald-900,
+[data-theme="dark"] .text-emerald-800,
+[data-theme="dark"] .text-emerald-700,
+[data-theme="dark"] .text-green-900,
+[data-theme="dark"] .text-green-700 { color: #b9e6c9; }
+[data-theme="dark"] .text-amber-900,
+[data-theme="dark"] .text-amber-800,
+[data-theme="dark"] .text-amber-700 { color: #f0dfae; }
+[data-theme="dark"] .text-rose-900,
+[data-theme="dark"] .text-rose-800,
+[data-theme="dark"] .text-rose-700 { color: #f3cfcd; }
+[data-theme="dark"] .border-emerald-200,
+[data-theme="dark"] .border-emerald-300 { border-color: #24503a; }
+[data-theme="dark"] .border-amber-200,
+[data-theme="dark"] .border-amber-300 { border-color: #5a4a1d; }
+[data-theme="dark"] .border-rose-200,
+[data-theme="dark"] .border-rose-300 { border-color: #5a2a2a; }
