@@ -1,5 +1,6 @@
 import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
+import { KURS_B1 } from "./kurs-b1-data";
 
 export interface KursSatz {
   de: string;
@@ -55,7 +56,7 @@ export interface KursLektion {
   fragen: KursFrage[];
 }
 
-export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2];
+export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1];
 
 export function lektionBySlug(slug: string): KursLektion | undefined {
   return KURS_LEKTIONEN.find((lektion) => lektion.slug === slug);

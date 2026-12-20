@@ -43,7 +43,7 @@ export default function KursPage() {
         </Link>
       </div>
 
-      <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: [], B2: [] }} />
+      <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: zeilen("b1"), B2: [] }} />
 
       <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
         A1 فيه {KURS_LEKTIONEN.length} درس منشور. عدّي امتحان المستوى (٦٠٪) والمستوى اللي بعده بيفتح، وتقدر ترجع لأي مستوى عدّيته في أي وقت.
