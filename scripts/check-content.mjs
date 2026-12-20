@@ -101,6 +101,31 @@ for (const file of walk(path.join(ROOT, "app"))) {
   }
 }
 
+// 7 — Every lesson question carries an Arabic translation for every option,
+// and no option is Arabic itself. The translation button reads optionsAr, so a
+// question without it shows an empty line and looks broken.
+for (const file of ["lib/kurs-a1-data.ts", "lib/kurs-a2-data.ts", "lib/kurs-b1-data.ts", "lib/kurs-b2-data.ts"]) {
+  const text = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const fragen = text.match(/\{[^{}]*"options":\s*\[[^\]]*\][^{}]*\}/gs) ?? [];
+  for (const frage of fragen) {
+    const opts = (frage.match(/"options":\s*\[([^\]]*)\]/) ?? [])[1] ?? "";
+    const ar = (frage.match(/"optionsAr":\s*\[([^\]]*)\]/) ?? [])[1];
+    const optionen = [...opts.matchAll(/"([^"]*)"/g)].map((m) => m[1]);
+    results.checks += 1;
+    if (ar === undefined) {
+      results.failed.push(`${file}: سؤال من غير optionsAr — ${optionen[0] ?? ""}`);
+      continue;
+    }
+    const uebersetzt = [...ar.matchAll(/"([^"]*)"/g)].map((m) => m[1]);
+    if (uebersetzt.length !== optionen.length) {
+      results.failed.push(`${file}: عدد الترجمة مش مطابق للاختيارات — ${optionen[0] ?? ""}`);
+    }
+    if (optionen.some((o) => /[\u0600-\u06FF]/.test(o))) {
+      results.failed.push(`${file}: اختيار فيه عربي — ${optionen[0] ?? ""}`);
+    }
+  }
+}
+
 const summary = {
   checks: results.checks,
   failed: results.failed.length,
