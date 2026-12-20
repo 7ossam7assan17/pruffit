@@ -36,7 +36,7 @@ export default function KursPage() {
       <div className="mb-6 rounded-2xl border border-slate-200 bg-white p-4">
         <p className="text-sm leading-7 text-slate-700">
           الدرس فيه: هدف بسطر، حوار بصوتين، شرح بالعربي، جدول تصريف، كلمات الدرس بصوتها، وتمرين عشرة
-          أسئلة. التمرين هو اللي بيعتبر الدرس خلص.
+          أسئلة بمزيج جديد كل محاولة. التمرين هو اللي بيعتبر الدرس خلص.
         </p>
         <Link href="/grammatik" className="mt-2 inline-block text-sm font-semibold text-blue-700 underline">
           خريطة الجرامر — القواعد كاملة
