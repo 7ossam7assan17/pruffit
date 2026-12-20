@@ -102,7 +102,8 @@ export default async function LektionPage({ params }: PageProps) {
           مسار المبتدئين
         </Link>
         <span className="text-xs text-slate-500">
-          A1 · درس {lektion.nummer} من {KURS_LEKTIONEN.length}
+          {lektion.id.slice(0, 2).toUpperCase()} · درس {lektion.nummer} من{" "}
+          {KURS_LEKTIONEN.filter((item) => item.id.startsWith(lektion.id.slice(0, 2))).length}
         </span>
       </div>
 
