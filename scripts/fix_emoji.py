@@ -76,6 +76,8 @@ HEADS = {
     "satz": "🔤", "text": "📄", "seite": "📄", "nummer": "🔢", "ziffer": "🔢",
     "zeichen": "🔣", "farbe": "🎨", "form": "🔷", "größe": "📏", "länge": "📏",
     "breite": "📏", "höhe": "📏", "gewicht": "⚖️", "menge": "🔢", "zahl": "🔢",
+    "bein": "🦴", "anlage": "📈", "einsatz": "👥", "rolle": "👤", "becher": "🥤",
+    "quelle": "💡", "nachweis": "📜", "seite": "📄", "stempel": "🔏", "frist": "⏳", "fach": "🗂️", "waage": "⚖️",
 }
 
 SPECIFIC = {
@@ -104,6 +106,18 @@ SPECIFIC = {
     "Liegewagen": "🛏️",
     "Frischetheke": "🥗",
     "Stauende": "🚗",
+    "Elternrolle": "👨‍👩‍👧",
+    "Nasenbein": "👃",
+    "Geldanlage": "📈",
+    "Personaleinsatz": "👥",
+    "Eierbecher": "🥚",
+    "Gepäckfach": "🧳",
+    "Fachbereich": "📍",
+    "Lichtquelle": "💡",
+    "Schneedecke": "❄️",
+    "Eigentumsnachweis": "📜",
+    "Sonnenseite": "☀️",
+    "Kehle": "🗣️",
 }
 
 heads = sorted(HEADS, key=len, reverse=True)
