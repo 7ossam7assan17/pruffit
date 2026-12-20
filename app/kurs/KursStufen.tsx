@@ -36,6 +36,12 @@ function Stufe({
         </span>
       </div>
 
+      {lektionen.length ? (
+        <p className="mt-1 text-xs text-slate-500">
+          {lektionen.length} درس · كل الدروس مفتوحة، والامتحان هو اللي بيفتح المستوى اللي بعده
+        </p>
+      ) : null}
+
       {zustand === "gesperrt" && !bestanden ? (
         <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
           المستوى ده بيفتح لما تعدّي امتحان {vorherigesLevel(level)}. تقدر ترجع لأي مستوى عدّيته في أي وقت.
@@ -50,7 +56,9 @@ function Stufe({
             href={`/kurs/pruefung/${level.toLowerCase()}`}
             className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-slate-900 bg-slate-900 px-4 text-sm font-bold text-white"
           >
-            <span>امتحان المستوى — ٢٥ سؤال، والنجاح ٦٠٪</span>
+            <span>
+              امتحان المستوى — ٢٥ سؤال، والنجاح <bdi dir="ltr">٦٠٪</bdi>
+            </span>
             <span aria-hidden>←</span>
           </Link>
           <div className="mt-3">
