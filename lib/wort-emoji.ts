@@ -1,3 +1,5 @@
+import { WORD_EMOJI_MAP } from "./wort-emoji-map";
+
 // A picture for every word card. The SVG set covers the themes, not the words,
 // so a card whose word has no drawing falls back to an emoji that still means
 // something: a spoon, a plate, a lamp. Never a broken image.
@@ -155,6 +157,8 @@ const WORD_EMOJI: [RegExp, string][] = [
 ];
 
 export function emojiFor(wort: string, thema: string): string {
+  const exact = WORD_EMOJI_MAP[wort];
+  if (exact) return exact;
   for (const [pattern, emoji] of WORD_EMOJI) {
     if (pattern.test(wort)) return emoji;
   }
