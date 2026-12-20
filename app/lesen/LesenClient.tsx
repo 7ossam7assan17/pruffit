@@ -20,6 +20,8 @@ export interface PublicQuestion {
   id: string;
   text: string;
   options: string[];
+  /** Where the question comes from. Not part of the answer key, so it travels with the question. */
+  reference?: string;
 }
 
 export interface PublicTest {

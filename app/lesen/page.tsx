@@ -32,6 +32,7 @@ function publicTests(): PublicTest[] {
       id: question.id,
       text: question.text,
       options: question.options,
+      reference: question.reference,
     })),
   }));
 }
