@@ -187,7 +187,7 @@ export default function SatzbauClient() {
         <PageIntro
           kicker="SATZBAU"
           title="خريطة الجملة الحية"
-          lead="اسحب أجزاء الجملة بإيدك: الجملة بتتبني في نفس اللحظة، والحالة بتتغير أول ما الجزء يستقر."
+          lead="اسحب أجزاء الجملة وشوف الترتيب بيتظبط إزاي."
         />
 
         <div className="mt-4 flex flex-wrap gap-2">

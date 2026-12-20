@@ -1,3 +1,4 @@
+import { markDayActive } from "./streak";
 export interface CorrectionCard {
   id: string;
   wrong: string;
@@ -106,6 +107,8 @@ export function dueCards(now = Date.now()): CorrectionCard[] {
 }
 
 export function reviewCard(id: string, rating: "easy" | "hard"): void {
+  // A finished piece of work is a day with activity, wherever it happened.
+  void markDayActive();
   const cards = read();
   const card = cards.find((item) => item.id === id);
   if (!card) return;

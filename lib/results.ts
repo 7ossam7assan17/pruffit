@@ -1,6 +1,7 @@
 "use client";
 
 import { supabase } from "./supabase";
+import { markDayActive } from "./streak";
 
 // Every graded attempt, kept on the device and, when signed in, in the account.
 // localStorage stays the offline copy, exactly like the review cards.
@@ -90,6 +91,8 @@ function toResult(row: ResultRow): SavedResult {
 // Records an attempt on this device right away and pushes it to the account in
 // the background. Never blocks the UI and never throws.
 export function saveResult(input: Omit<SavedResult, "id" | "createdAt"> & { id?: string }): SavedResult {
+  // A finished piece of work is a day with activity, wherever it happened.
+  void markDayActive();
   const result: SavedResult = {
     id: input.id ?? newId(),
     createdAt: Date.now(),

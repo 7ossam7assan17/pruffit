@@ -1,0 +1,282 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+
+import { dateKey } from "@/lib/examplan";
+import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
+import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
+import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
+
+// One plan for the whole platform: two answers and the plan is there. What the
+// student picks changes how the lessons and the words are spread over the days,
+// never which lessons they get — every lesson of the level lands on a day.
+
+interface PlanItem {
+  key: string;
+  kind: "lektion" | "wort";
+  title: string;
+  sub: string;
+  href: string;
+  minutes: number;
+}
+
+interface Today {
+  lessons: number;
+  words: number;
+  minutes: number;
+  total: number;
+  dayIndex: number;
+  days: number;
+  items: PlanItem[];
+}
+
+const LEVELS: { value: PlanLevel; label: string }[] = [
+  { value: "A1", label: "A1" },
+  { value: "A2", label: "A2" },
+  { value: "B1", label: "B1" },
+  { value: "B2", label: "B2" },
+];
+
+const LENGTHS = [30, 60, 90];
+const LOADS = [0.5, 1, 2];
+
+export default function TagesplanClient() {
+  const [settings, setSettings] = useState<PlanSettings | null>(null);
+  const [today, setToday] = useState<Today | null>(null);
+  const [done, setDone] = useState<string[]>([]);
+  const [week, setWeek] = useState<WeekCell[]>([]);
+  const [streak, setStreak] = useState(0);
+  const [ready, setReady] = useState(false);
+  const [editing, setEditing] = useState(false);
+
+  const [goal, setGoal] = useState<PlanGoal>("learn");
+  const [level, setLevel] = useState<PlanLevel>("B1");
+  const [examDate, setExamDate] = useState("");
+  const [length, setLength] = useState(60);
+  const [load, setLoad] = useState(1);
+
+  const refresh = useCallback(async (current: PlanSettings | null) => {
+    setDone(doneTodayKeys());
+    const days = await readActiveDays();
+    setWeek(currentWeek(days));
+    setStreak(streakCount(days));
+    if (!current) {
+      setToday(null);
+      setReady(true);
+      return;
+    }
+    const params = new URLSearchParams({ goal: current.goal, level: current.level, startedAt: current.startedAt });
+    if (current.examDate) params.set("examDate", current.examDate);
+    if (current.days) params.set("days", String(current.days));
+    if (current.hoursPerDay) params.set("hoursPerDay", String(current.hoursPerDay));
+    const response = await fetch(`/api/plan/today?${params.toString()}`);
+    const data = response.ok ? await response.json() : null;
+    if (data?.ok) {
+      setToday({
+        lessons: data.lessons,
+        words: data.words,
+        minutes: data.minutes,
+        total: data.total,
+        dayIndex: data.dayIndex,
+        days: data.days,
+        items: data.items ?? [],
+      });
+    }
+    setReady(true);
+  }, []);
+
+  useEffect(() => {
+    const stored = readSettings();
+    setSettings(stored);
+    if (stored) {
+      setGoal(stored.goal);
+      setLevel(stored.level);
+      if (stored.examDate) setExamDate(stored.examDate);
+      if (stored.days) setLength(stored.days);
+      if (stored.hoursPerDay) setLoad(stored.hoursPerDay);
+    }
+    void refresh(stored);
+  }, [refresh]);
+
+  function save() {
+    const next: PlanSettings = {
+      goal,
+      level,
+      startedAt: dateKey(new Date()),
+      ...(goal === "exam" && examDate ? { examDate } : {}),
+      ...(goal === "exam" ? {} : { days: length }),
+      ...(goal === "learn" && load !== 1 ? { hoursPerDay: load } : {}),
+    };
+    writeSettings(next);
+    setSettings(next);
+    setEditing(false);
+    setReady(false);
+    void refresh(next);
+  }
+
+  function reset() {
+    clearSettings();
+    setSettings(null);
+    setToday(null);
+    setEditing(true);
+  }
+
+  function toggle(key: string) {
+    const next = setDoneToday(key, !done.includes(key));
+    setDone(next);
+    void readActiveDays().then((days) => {
+      setWeek(currentWeek(days));
+      setStreak(streakCount(days));
+    });
+  }
+
+  const finished = today ? today.items.filter((item) => done.includes(item.key)).length : 0;
+  const percent = today && today.total > 0 ? Math.round((finished / today.total) * 100) : 0;
+
+  if (!ready) {
+    return <p className="mt-8 text-sm text-[var(--muted)]">بنجهز خطتك…</p>;
+  }
+
+  if (!settings || editing) {
+    return (
+      <div className="mt-4 space-y-4">
+        <section className="app-card app-pad">
+          <h2 className="plan-q">١. هدفك إيه؟</h2>
+          <div className="plan-choices">
+            <button type="button" className={`plan-choice${goal === "exam" ? " is-on" : ""}`} onClick={() => setGoal("exam")}>
+              عندي امتحان جوته
+            </button>
+            <button type="button" className={`plan-choice${goal === "learn" ? " is-on" : ""}`} onClick={() => setGoal("learn")}>
+              بتعلم من الصفر
+            </button>
+          </div>
+
+          <h2 className="plan-q mt-5">مستواك</h2>
+          <div className="plan-choices">
+            {LEVELS.map((item) => (
+              <button
+                key={item.value}
+                type="button"
+                className={`plan-choice${level === item.value ? " is-on" : ""}`}
+                onClick={() => setLevel(item.value)}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+          <p className="plan-hint">
+            مش عارف مستواك؟ <Link href="/einstufung">امتحان تحديد المستوى</Link> في 20 سؤال.
+          </p>
+
+          {goal === "exam" ? (
+            <>
+              <h2 className="plan-q mt-5">٢. تاريخ الامتحان</h2>
+              <input
+                type="date"
+                value={examDate}
+                onChange={(event) => setExamDate(event.target.value)}
+                className="plan-date"
+                aria-label="تاريخ الامتحان"
+              />
+              <p className="plan-hint">الخطة هتتوزع على الأيام اللي فاضلة قبل التاريخ ده.</p>
+            </>
+          ) : (
+            <>
+              <h2 className="plan-q mt-5">٢. مدة التعلم</h2>
+              <div className="plan-choices">
+                {LENGTHS.map((value) => (
+                  <button
+                    key={value}
+                    type="button"
+                    className={`plan-choice${length === value ? " is-on" : ""}`}
+                    onClick={() => setLength(value)}
+                  >
+                    {value} يوم
+                  </button>
+                ))}
+              </div>
+              <p className="plan-hint">أو حدد وقتك في اليوم، وإحنا نظبط عدد الدروس والكلمات:</p>
+              <div className="plan-choices">
+                {LOADS.map((value) => (
+                  <button
+                    key={value}
+                    type="button"
+                    className={`plan-choice${load === value ? " is-on" : ""}`}
+                    onClick={() => setLoad(value)}
+                  >
+                    {value === 0.5 ? "نص ساعة" : value === 1 ? "ساعة" : "ساعتين"}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          <button type="button" onClick={save} className="plan-save" disabled={goal === "exam" && !examDate}>
+            ابدأ الخطة
+          </button>
+        </section>
+      </div>
+    );
+  }
+
+  return (
+    <div className="mt-4 space-y-4">
+      <section className="app-card app-pad">
+        <div className="flex items-center justify-between gap-3">
+          <div>
+            <h2 className="text-base font-bold text-[var(--ink)]">خطتك النهاردة</h2>
+            <p className="mt-1 text-xs text-[var(--muted)]">
+              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {today?.lessons ?? 0} دروس · {today?.words ?? 0} كلمة
+            </p>
+          </div>
+          <span className="plan-score">{percent}%</span>
+        </div>
+
+        <div className="plan-week plan-week-light">
+          {week.map((cell) => (
+            <div key={cell.key} className={`plan-day-light${cell.done ? " is-done" : ""}${cell.today ? " is-today" : ""}`}>
+              {cell.label}
+            </div>
+          ))}
+        </div>
+        {streak > 1 ? <p className="mt-2 text-xs text-[var(--muted)]">{streak} أيام ورا بعض</p> : null}
+      </section>
+
+      <section className="app-card">
+        {(today?.items ?? []).map((item) => {
+          const checked = done.includes(item.key);
+          return (
+            <div key={item.key} className="app-row">
+              <button
+                type="button"
+                onClick={() => toggle(item.key)}
+                className={`plan-tick${checked ? " is-on" : ""}`}
+                aria-pressed={checked}
+                aria-label={checked ? "شيل العلامة" : "تم"}
+              >
+                {checked ? "✓" : ""}
+              </button>
+              <Link href={item.href} className="app-row-text">
+                <span className="app-row-label">{item.title}</span>
+                <span className="app-row-sub">
+                  {item.kind === "lektion" ? "درس" : "كلمة"} · {item.sub} · {item.minutes} دقيقة
+                </span>
+              </Link>
+            </div>
+          );
+        })}
+        {today && today.items.length === 0 ? <p className="app-pad text-sm text-[var(--muted)]">النهاردة يوم راحة في خطتك.</p> : null}
+      </section>
+
+      <div className="flex gap-2">
+        <button type="button" onClick={() => setEditing(true)} className="app-mini-btn app-mini-ghost">
+          تعديل الخطة
+        </button>
+        <button type="button" onClick={reset} className="app-mini-btn app-mini-ghost">
+          خطة جديدة
+        </button>
+      </div>
+    </div>
+  );
+}

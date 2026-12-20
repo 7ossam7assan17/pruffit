@@ -147,7 +147,7 @@ export default function WoerterbuchClient() {
         <PageIntro
           kicker="WÖRTERBUCH"
           title="القاموس الألماني العربي"
-          lead="اكتب كلمة ألماني أو عربي. المعنى من ويكشنري، والترجمة الآلية في بلوك منفصل مكتوب عليه إنها آلية."
+          lead="اكتب كلمة ألماني أو عربي، وخد معناها وأمثلتها."
         />
 
         <form

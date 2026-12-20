@@ -222,7 +222,7 @@ export default function SprechenClient() {
         <PageIntro
           kicker="SPRECHEN"
           title="قدّم نفسك بالألماني"
-          lead="سجّل تقديمك بصوتك، وهتشوف تقييم المعايير الأربعة والأخطاء بالعربي."
+          lead="سجّل صوتك وخد تقييم المعايير الأربعة بالعربي."
         />
       </div>
 

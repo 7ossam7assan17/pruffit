@@ -27,7 +27,7 @@ export default function PayPage() {
       <PageIntro
         kicker="ABO"
         title="اشترك في PrüfFit"
-        lead="دفعة واحدة لمدة 3 شهور تفتح الامتحان الكامل بالوقت، التصحيح من غير حد يومي، وتقرير الدرجات والتحليل."
+        lead="دفعة واحدة لـ3 شهور تفتح كل حاجة من غير حد يومي."
       />
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5">

@@ -1,4 +1,5 @@
 "use client";
+import { markDayActive } from "./streak";
 
 // The mistake notebook: every question answered wrong anywhere on the site lands
 // here with the answer given, the right answer and the reason, and leaves again
@@ -79,6 +80,8 @@ export interface WrongAnswer {
 
 // Called by every exercise the moment an answer turns out wrong.
 export function recordWrong(answer: WrongAnswer): void {
+  // A finished piece of work is a day with activity, wherever it happened.
+  void markDayActive();
   if (typeof window === "undefined") return;
   const entries = read();
   const id = `${answer.skill}:${answer.question}`.slice(0, 200);

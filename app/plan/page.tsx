@@ -1,12 +1,7 @@
-import type { Metadata } from "next";
-import PlanClient from "./PlanClient";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "خطة الأسبوع",
-  description:
-    "خطة مذاكرة أسبوعية متولدة من نتايجك المحفوظة: كل يوم تاسك واحد واضح على أضعف قسم عندك، ومراجعة بطاقاتك المستحقة، وتدريب بالوقت على ترتيب الامتحان في آخر الأسبوع.",
-};
-
+// One plan now. The old weekly page is gone; anything that still points here
+// lands on the plan that replaced it.
 export default function PlanPage() {
-  return <PlanClient />;
+  redirect("/mein-plan");
 }

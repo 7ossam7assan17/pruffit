@@ -254,7 +254,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
         <PageIntro
           kicker="LESEN"
           title="محاكي القراءة — بنفس ترتيب الورقة"
-          lead="اقرا النص وجاوب سؤال ورا سؤال، وكل إجابة بتتصحح فورًا بشرح عربي. الوقت المقترح لكل جزء ماشي فوق."
+          lead="اقرا النص وجاوب، وكل إجابة بتتصحح فورًا بالعربي."
         />
 
         {/* Level, part and text stay one compact choice: the screen belongs to

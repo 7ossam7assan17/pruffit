@@ -4,6 +4,7 @@
 // ticks are kept per day: yesterday's ticks never mark today's item done.
 
 import { dateKey } from "./examplan";
+import { markDayActive } from "./streak";
 
 const KEY = "pruffit.plan.done.v1";
 
@@ -43,6 +44,8 @@ export function isDoneToday(key: string, now = new Date()): boolean {
 }
 
 export function setDoneToday(key: string, done: boolean, now = new Date()): string[] {
+  // A finished piece of work is a day with activity, wherever it happened.
+  void markDayActive();
   const store = read();
   const today = dateKey(now);
   const list = new Set(store[today] ?? []);

@@ -49,7 +49,7 @@ export default function SprechenAufgabenPage() {
       <PageIntro
         kicker="SPRECHEN · AUFGABEN"
         title="مهام Sprechen بنفس صيغة الامتحان"
-        lead="كل مهمة فيها الموضوع بالألماني، النقاط اللي الممتحن بيراقبها، والوقت. ابدأ من أول Teil 1."
+        lead="كل مهمة بموضوعها والنقاط اللي الممتحن بيراقبها."
       />
 
       {LEVELS.map(({ level }) => {

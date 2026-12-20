@@ -186,11 +186,8 @@ export default function UebungenClient() {
       <PageIntro
         kicker="ÜBUNGEN"
         title="تمارين إضافية"
-        lead="تمارين قراءة واستماع وكتابة ومحادثة بمستويات B1 وB2، مع الإجابة وشرحها بالعربي."
+        lead="قراءة واستماع وكتابة ومحادثة، مع الإجابة وشرحها بالعربي."
       />
-      <p className="mt-2 text-slate-600">
-        تمارين منشورة من لوحة التأليف. مش امتحانات جوته الرسمية — تدريب على نفس الشكل.
-      </p>
 
       {rows === null && <p className="mt-8 text-slate-500">بنحمّل…</p>}
       {error && <p className="mt-8 text-rose-700">مشكلة في التحميل: {error}</p>}

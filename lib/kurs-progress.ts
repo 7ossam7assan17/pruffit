@@ -1,4 +1,5 @@
 "use client";
+import { markDayActive } from "./streak";
 
 const KEY = "pruffit.kurs.v1";
 
@@ -22,6 +23,8 @@ export function istFertig(id: string): boolean {
 }
 
 export function markiereFertig(id: string): void {
+  // A finished piece of work is a day with activity, wherever it happened.
+  void markDayActive();
   if (typeof window === "undefined" || !id) return;
   try {
     const done = read();
