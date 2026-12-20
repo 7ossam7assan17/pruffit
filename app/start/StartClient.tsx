@@ -254,7 +254,7 @@ export default function StartClient() {
             <section className="mt-4 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
                 أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. هبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
-                من إجاباتك هطلع مستواك وأضعف ٣ نقاط، وأجهزلك خطة الأسبوع على أساسهم.
+                من إجاباتك هطلع مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
               </p>
             </section>
 
@@ -262,7 +262,7 @@ export default function StartClient() {
               {[
                 "امتحان المستوى (٢٠ سؤال + كتابة قصيرة)",
                 "نتيجتك: مستواك + أضعف ٣ نقاط",
-                "خطة الأسبوع: جرامر ١٠ دقايق كل يوم + تدريب واحد",
+                "خطتي: جرامر ١٠ دقايق كل يوم + تدريب واحد",
                 "محاكاة كاملة بعد الأسبوع، والخطة بتتحدث لوحدها على نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
@@ -467,7 +467,7 @@ export default function StartClient() {
 
             <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
               <div className="flex items-center justify-between">
-                <h2 className="font-bold">خطة الأسبوع</h2>
+                <h2 className="font-bold">خطتي</h2>
                 <span className="rounded-full bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-600">
                   <span dir="ltr">{doneCount}/{allTasks.length}</span>
                 </span>

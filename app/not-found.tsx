@@ -16,8 +16,8 @@ export default function NotFound() {
           <Link href="/" className="min-h-11 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-xl transition">
             الرئيسية
           </Link>
-          <Link href="/plan" className="min-h-11 bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-6 py-2 rounded-xl transition">
-            خطة الأسبوع
+          <Link href="/mein-plan" className="min-h-11 bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-6 py-2 rounded-xl transition">
+            خطتي
           </Link>
         </div>
       </div>

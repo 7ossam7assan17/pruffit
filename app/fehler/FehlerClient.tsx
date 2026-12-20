@@ -144,8 +144,8 @@ export default function FehlerClient() {
             <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
             </Link>
-            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              خطة الأسبوع
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+              خطتي
             </Link>
             <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               بطاقاتي

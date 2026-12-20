@@ -100,7 +100,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
 
       <div className="mt-4 flex flex-wrap gap-2">
         <Link
-          href="/plan"
+          href="/mein-plan"
           className="min-h-11 rounded-xl bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800"
         >
           ابدأ خطة من دلوقتي

@@ -160,7 +160,7 @@ export default function FortschrittClient() {
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
             <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
-            <Link href="/plan" className="hover:text-blue-600">خطة الأسبوع</Link>
+            <Link href="/mein-plan" className="hover:text-blue-600">خطتي</Link>
             <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
           </div>
         </div>

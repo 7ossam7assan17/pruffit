@@ -228,8 +228,8 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             )}
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              خطة الأسبوع
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+              خطتي
             </Link>
             <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
               تقدمي
@@ -330,8 +330,8 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 <Link href="/preise" className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   ابدأ من مستواك ({verdict.level}) — شوف الباقة
                 </Link>
-                <Link href="/plan" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
-                  ابدأ خطة الأسبوع
+                <Link href="/mein-plan" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
+                  ابدأ خطتي
                 </Link>
                 <Link href="/modellsatz" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   تدريب بالوقت على ترتيب الامتحان

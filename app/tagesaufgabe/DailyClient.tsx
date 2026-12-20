@@ -60,7 +60,7 @@ export default function DailyClient() {
             <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطة الأسبوع</Link>
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطتي</Link>
             <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">تقدمي</Link>
           </div>
         </div>
@@ -144,8 +144,8 @@ export default function DailyClient() {
                 <p dir="ltr" className="text-2xl font-extrabold">{correct} / {total}</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-2">
-                <Link href="/plan" className="min-h-11 flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-xl transition">
-                  خطة الأسبوع
+                <Link href="/mein-plan" className="min-h-11 flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-xl transition">
+                  خطتي
                 </Link>
                 <Link href="/lesen" className="min-h-11 flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 font-semibold py-2 rounded-xl transition">
                   نص تاني من Lesen
