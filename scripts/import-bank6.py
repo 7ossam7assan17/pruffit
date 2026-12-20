@@ -1,143 +1,86 @@
-"""Import the sixth generated bank (batch 6, gb6-*) into lib/bank6-*.ts.
+"""Import the batch-12 listening bank (h-*) into lib/bank6-hoeren.ts.
 
-Batch 6 carries reading, grammar and vocabulary only. Reading rows are normalised
-the way batch 4's were (prompt key, question numbering, a)/b)/c) prefixes) so the
-page renders them like the rest of the bank. Grammar rules are checked against
-the map itself.
+The rows are JSON Lines, one listening text each. Everything the app needs is
+checked here: three options per item with the same number of Arabic
+translations, a correct index inside the options, no Arabic inside the German
+text or the options, and a recording that either exists or is flagged pending.
 """
-import importlib.util
 import json
 import pathlib
 import re
 import sys
-from collections import Counter
 
-spec = importlib.util.spec_from_file_location("import_bank", "scripts/import-bank.py")
-ib = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(ib)
+SRC = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "/downloads/file-b1898e64-aab895a3.txt")
+AR = re.compile(r"[\u0600-\u06FF]")
+AUDIO = pathlib.Path("public/audio/hoeren")
 
-src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "/downloads/file-bd6ff22d.json")
-data = json.loads(src.read_text(encoding="utf-8"))
+# Two titles already exist in the earlier banks; keep them apart so a learner
+# can tell the two recordings apart in a list.
+RETITLE = {
+    "Ansage im Fitnessstudio": "Ansage im Fitnessstudio (Kursausfall)",
+    "Durchsage im Möbelhaus": "Durchsage im Möbelhaus (Lieferfenster)",
+}
 
-grammar_src = pathlib.Path("lib/grammatik.ts").read_text(encoding="utf-8")
-NODE_GROUP = dict(re.findall(
-    r'\{\s*id: "([a-z0-9-]+)",\s*labelDe: "[^"]+",\s*labelAr: "[^"]+",\s*gruppe: "([a-z]+)"',
-    grammar_src,
-))
-ib.REGELN |= set(NODE_GROUP)
+rows = [json.loads(line) for line in SRC.read_text(encoding="utf-8").splitlines() if line.strip()]
+problems = []
+clean = []
+seen_q = set()
 
-rejects = []
-
-
-def reject(section, ident, reason):
-    rejects.append({"section": section, "id": ident, "reason": reason})
-
-
-def prefix_options(options):
-    if len(options) == 2 and options[0].startswith("Richtig"):
-        return list(options)
-    letters = "abcdefgh"
-    if all(str(o).startswith(("a)", "b)", "c)", "d)")) for o in options):
-        return list(options)
-    return [f"{letters[i]}) {opt}" for i, opt in enumerate(options)]
-
-
-lesen = []
-for part in data["lesen"]:
-    part = dict(part)
-    questions = []
-    for number, q in enumerate(part["questions"], start=1):
-        q = dict(q)
-        prompt = q.pop("question", None) or q.get("text")
-        if not prompt:
-            reject("lesen", q.get("id", "?"), "question without a prompt")
-            continue
-        q["text"] = prompt if re.match(r"^\d+\.", prompt.strip()) else f"{number}. {prompt}"
-        q["options"] = prefix_options(q.get("options") or [])
-        questions.append(q)
-    part["questions"] = questions
-    if questions and part.get("instruction_ar", "").strip() in ("", "اقرأ النص ثم أجب عن الأسئلة."):
-        all_rf = all(len(q["options"]) == 2 for q in questions)
-        part["instruction_ar"] = (
-            "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة."
-            if all_rf
-            else "اقرأ النص ثم أجب عن الأسئلة."
-        )
-    lesen.append(part)
-
-grammatik = []
-for row in data["grammatik"]:
-    rule = row.get("regel")
-    if rule not in NODE_GROUP:
-        reject("grammatik", row["id"], f'rule "{rule}" is not a node on the grammar map')
+for row in rows:
+    ident = row.get("id", "?")
+    if AR.search(row["transcript_de"]) or AR.search(row["title_de"]):
+        problems.append(f"{ident}: Arabic inside the German text")
         continue
-    if row.get("gruppe") != NODE_GROUP[rule]:
-        reject("grammatik", row["id"], f'group "{row.get("gruppe")}" does not match rule "{rule}"')
-        continue
-    grammatik.append(row)
+    if row["title_de"] in RETITLE:
+        row["title_de"] = RETITLE[row["title_de"]]
+    items = []
+    for index, item in enumerate(row["items"], 1):
+        options = item["options"]
+        ar = item.get("optionsAr") or []
+        if len(options) != 3:
+            problems.append(f"{ident}: item {index} has {len(options)} options")
+        if len(ar) != len(options):
+            problems.append(f"{ident}: item {index} has {len(ar)} translations for {len(options)} options")
+        if any(AR.search(o) for o in options):
+            problems.append(f"{ident}: item {index} has Arabic inside an option")
+        if not 0 <= item["correctIndex"] < len(options):
+            problems.append(f"{ident}: item {index} correctIndex out of range")
+        question = item["question"].strip().lower()
+        if question in seen_q:
+            problems.append(f"{ident}: repeated question")
+        seen_q.add(question)
+        items.append({
+            "id": f"{ident}-{chr(96 + index)}",
+            "question": item["question"],
+            "options": options,
+            "optionsAr": ar,
+            "correctIndex": item["correctIndex"],
+            "explanation_ar": item["explanation_ar"],
+        })
+    out = {
+        "id": ident,
+        "level": row["level"],
+        "part": row["part"],
+        "title": row["title_de"],
+        "titleAr": row["title_ar"],
+        "audioSrc": f"/audio/hoeren/{ident}.mp3",
+        "transcript_de": row["transcript_de"],
+        "items": items,
+    }
+    if not (AUDIO / f"{ident}.mp3").exists():
+        out["audioPending"] = True
+    clean.append(out)
 
-wortschatz = []
-for row in data["wortschatz"]:
-    if row.get("thema") not in ib.THEMEN:
-        reject("wortschatz", row["id"], f'theme "{row.get("thema")}" is not one of the 24 vocabulary tabs')
-        continue
-    wortschatz.append(row)
-
-clean = {"lesen": lesen, "grammatik": grammatik, "wortschatz": wortschatz}
-
-for section in ("lesen", "grammatik", "wortschatz"):
-    ib.CHECKERS[section](clean[section])
-
-print("== counts ==")
-total = 0
-for section in ("lesen", "grammatik", "wortschatz"):
-    rows = clean[section]
-    if section == "lesen":
-        c = Counter(p["level"] for p in rows for _ in p["questions"])
-    elif section == "wortschatz":
-        c = Counter(w["niveau"] for w in rows)
-    else:
-        c = Counter(r["level"] for r in rows)
-    total += sum(c.values())
-    print(f"  {section:11s} items {len(rows):4d}  {dict(sorted(c.items()))}  total {sum(c.values())}")
-print("  total", total)
-print(f"== rejects: {len(rejects)} ==")
-for r in rejects[:10]:
-    print("  -", r)
-print(f"== problems: {len(ib.problems)} ==")
-for p in ib.problems[:20]:
-    print("  -", p)
-
-pathlib.Path("rejects-b6.json").write_text(json.dumps(rejects, ensure_ascii=False, indent=1), encoding="utf-8")
-
-if ib.problems:
+if problems:
+    print(json.dumps({"problems": problems[:20], "count": len(problems)}, ensure_ascii=False))
     sys.exit(1)
 
-lib = pathlib.Path("lib")
-js = ib.js
-
-
-def emit(path, header, name, type_name, source, rows, mapper):
-    body = ",\n".join("  " + mapper(row) for row in rows)
-    text = (f"{header}\nimport type {{ {type_name} }} from \"./{source}\";\n\n"
-            f"export const {name}: {type_name}[] = [\n{body},\n];\n")
-    path.write_text(text, encoding="utf-8")
-
-
-def mapper_wort(row):
-    out = dict(row)
-    out.setdefault("icon", row["id"])
-    return js(out)
-
-
-emit(lib / "bank6-lesen.ts", "// Generated from the sixth Gemini bank — practice page only.", "BANK6_LESEN", "ReadingPart", "lesen-data", clean["lesen"], js)
-emit(lib / "bank6-wortschatz.ts", "// Generated from the sixth Gemini bank — vocabulary cards.", "BANK6_WORTSCHATZ", "Wortbild", "wortbilder-data", clean["wortschatz"], mapper_wort)
-
-gram = ",\n".join("  " + js(row) for row in clean["grammatik"])
-(lib / "bank6-grammatik.ts").write_text(
-    "// Generated from the sixth Gemini bank — grammar drills, attached to the map by regel.\n"
-    "import type { BankGrammatikFrage } from \"./bank-grammatik\";\n\n"
-    "export const BANK6_GRAMMATIK: BankGrammatikFrage[] = [\n" + gram + ",\n];\n",
+body = ",\n".join("  " + json.dumps(row, ensure_ascii=False) for row in clean)
+pathlib.Path("lib/bank6-hoeren.ts").write_text(
+    "// Generated from the twelfth batch — 60 listening texts, exam voices.\n"
+    "import type { HoerenText } from \"./hoeren-data\";\n\n"
+    "export const BANK6_HOEREN: HoerenText[] = [\n" + body + ",\n];\n",
     encoding="utf-8")
 
-print("wrote lib/bank6-*.ts and rejects-b6.json")
+pending = sum(1 for row in clean if row.get("audioPending"))
+print(json.dumps({"texts": len(clean), "items": sum(len(r["items"]) for r in clean), "audioPending": pending}))

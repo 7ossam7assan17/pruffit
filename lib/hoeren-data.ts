@@ -16,6 +16,7 @@ export interface HoerenText {
   level: "A1" | "A2" | "B1" | "B2";
   part: number;
   title: string;
+  titleAr?: string;
   audioSrc: string;
   // The text is written and its questions exist, but the recording is not on
   // the site yet. Kept explicit so every screen can say so instead of offering
