@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import AudioButton from "@/app/components/AudioButton";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
+import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 import KursDialogAudio from "./KursDialogAudio";
@@ -70,6 +71,11 @@ export default async function LektionPage({ params }: PageProps) {
   const extra = worteVon(lektion.extra);
   const naechste = naechsteLektion(lektion);
   const vorherige = KURS_LEKTIONEN.filter((item) => item.nummer < lektion.nummer).map((item) => item.id);
+  const zusatzBeispiele = BEISPIELE_EXTRA[lektion.id] ?? {};
+  const abschnitte = lektion.abschnitte.map((abschnitt, index) => ({
+    ...abschnitt,
+    beispiele: [...abschnitt.beispiele, ...(zusatzBeispiele[index] ?? [])],
+  }));
   const levelPool = KURS_LEKTIONEN.filter((item) => item.id.startsWith(lektion.id.slice(0, 2)))
     .flatMap((item) => item.konjugation)
     .filter((verb, index, alle) => alle.findIndex((andere) => andere.verb === verb.verb) === index);
@@ -143,7 +149,7 @@ export default async function LektionPage({ params }: PageProps) {
               id: "erklaerung",
               titel: "الشرح",
               zaehler: `${lektion.abschnitte.length} نقاط`,
-              inhalt: <KursErklaerung lektionId={lektion.id} abschnitte={lektion.abschnitte} />,
+              inhalt: <KursErklaerung lektionId={lektion.id} abschnitte={abschnitte} />,
             },
             {
               id: "konjugation",
