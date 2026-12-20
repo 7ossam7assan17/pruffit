@@ -14,10 +14,10 @@ export interface KursWortQuelle {
 const PERSONEN = ["ich", "du", "er", "wir", "ihr", "sie"] as const;
 
 const ARTIKEL_AR: Record<string, string> = {
-  der: "der (مذكر)",
-  die: "die (مؤنث)",
-  das: "das (محايد)",
-  den: "den (مفعول به)",
+  der: "مذكر",
+  die: "مؤنث",
+  das: "محايد",
+  den: "مفعول به",
 };
 
 function mischen<T>(items: T[], seed: string): T[] {
@@ -62,7 +62,7 @@ function pluralFrage(wort: KursWortQuelle, andere: string[]): KursFrage | null {
   return {
     q: `الجمع؟ — ${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort} → ___`,
     options,
-    optionsAr: options.map((option) => option),
+    optionsAr: options.map(() => ""),
     correct: options.indexOf(wort.plural),
     whyWrong: options.map((option) => (option === wort.plural ? "" : `الجمع الصح: ${wort.plural}.`)),
     typ: "wort",
@@ -81,7 +81,7 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
   return {
     q: `«${verb.verb}» مع «${person}» → ___`,
     options,
-    optionsAr: options.map((option) => option),
+    optionsAr: options.map(() => ""),
     correct: options.indexOf(richtig),
     whyWrong: options.map((option) => (option === richtig ? "" : `الصح مع «${person}»: ${richtig}.`)),
     typ: "verb",
@@ -102,7 +102,7 @@ function satzFrage(satz: string, index: number): KursFrage | null {
   return {
     q: `أنهي ترتيب صح؟`,
     options,
-    optionsAr: options.map((option) => option),
+    optionsAr: options.map(() => ""),
     correct: options.indexOf(richtig),
     whyWrong: options.map((option) => (option === richtig ? "" : `الترتيب الصح: ${richtig}`)),
     typ: "regel",
