@@ -6,7 +6,8 @@ import MobileMenu from "@/app/components/MobileMenu";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 
-import { SCENARIOS, chipById, judgeOrder, rolleAr, type Chip, type Scenario } from "@/lib/satzbau";
+import { FAMILIEN, chipById, judgeOrder, rolleAr, type Chip } from "@/lib/satzbau";
+import { zieheVariante } from "@/lib/rotation";
 
 const ROLLE_COLOR: Record<string, { bg: string; text: string; border: string }> = {
   subjekt: { bg: "#e0f2fe", text: "#075985", border: "#0ea5e9" },
@@ -29,9 +30,14 @@ interface DragState {
 }
 
 export default function SatzbauClient() {
-  const [scenarioId, setScenarioId] = useState(SCENARIOS[0].id);
-  const scenario = useMemo(() => SCENARIOS.find((item) => item.id === scenarioId) ?? SCENARIOS[0], [scenarioId]);
-  const [placed, setPlaced] = useState<(string | null)[]>(() => Array(SCENARIOS[0].slots.length).fill(null));
+  const [familieId, setFamilieId] = useState(FAMILIEN[0].id);
+  const familie = useMemo(() => FAMILIEN.find((item) => item.id === familieId) ?? FAMILIEN[0], [familieId]);
+  const [varianteId, setVarianteId] = useState<string | null>(null);
+  const scenario = useMemo(
+    () => (varianteId ? familie.varianten.find((item) => item.id === varianteId) ?? null : null),
+    [familie, varianteId],
+  );
+  const [placed, setPlaced] = useState<(string | null)[]>([]);
   const [drag, setDrag] = useState<DragState | null>(null);
   const [hoverSlot, setHoverSlot] = useState<number | null>(null);
   const [reject, setReject] = useState<string>("");
@@ -39,15 +45,38 @@ export default function SatzbauClient() {
   const startRef = useRef<{ x: number; y: number } | null>(null);
   const frameRef = useRef<number | null>(null);
 
+  // every visit (and every "جملة تانية") draws a sentence that has not been seen yet
+  function neueJmla(fid: string) {
+    const gewaehlt = FAMILIEN.find((item) => item.id === fid) ?? FAMILIEN[0];
+    setVarianteId(zieheVariante(gewaehlt.id, gewaehlt.varianten.map((item) => item.id)));
+  }
+
   useEffect(() => {
+    neueJmla(familieId);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [familieId]);
+
+  useEffect(() => {
+    if (!scenario) return;
     setPlaced(Array(scenario.slots.length).fill(null));
     setDrag(null);
     setHoverSlot(null);
-  }, [scenarioId, scenario.slots.length]);
+  }, [varianteId, scenario]);
+
+  if (!scenario) {
+    return (
+      <main dir="rtl" className="min-h-screen bg-slate-50 px-4 pt-16 text-center text-sm text-slate-500">
+        بنجهّز جملة جديدة…
+      </main>
+    );
+  }
 
   const tray = scenario.chips.filter((chip) => !placed.includes(chip.id));
   const placedChips = placed.map((id) => chipById(scenario, id));
-  const verdict = useMemo(() => judgeOrder(scenario, placed), [scenario, placed]);
+  const verdict = useMemo(
+    () => (scenario ? judgeOrder(scenario, placed) : { ok: false, notes: [] as string[] }),
+    [scenario, placed],
+  );
   const filled = placedChips.filter(Boolean).length;
   const complete = filled === scenario.slots.length;
 
@@ -85,7 +114,7 @@ export default function SatzbauClient() {
   }
 
   function endDrag(event: React.PointerEvent) {
-    if (!drag) return;
+    if (!drag || !scenario) return;
     const target = document.elementFromPoint(event.clientX, event.clientY);
     const slotEl = target?.closest("[data-slot]") as HTMLElement | null;
     const slotIndex = slotEl ? Number(slotEl.dataset.slot) : null;
@@ -162,12 +191,12 @@ export default function SatzbauClient() {
         />
 
         <div className="mt-4 flex flex-wrap gap-2">
-          {SCENARIOS.map((item) => (
+          {FAMILIEN.map((item) => (
             <button
               key={item.id}
-              onClick={() => setScenarioId(item.id)}
+              onClick={() => setFamilieId(item.id)}
               className={`rounded-xl border px-4 py-2 text-sm font-semibold transition ${
-                item.id === scenarioId
+                item.id === familieId
                   ? "border-blue-600 bg-blue-600 text-white"
                   : "border-slate-200 bg-white text-slate-700"
               }`}
@@ -180,14 +209,24 @@ export default function SatzbauClient() {
         <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
           <div className="flex items-center justify-between gap-4">
             <div>
-              <p className="text-sm font-bold text-slate-900">{scenario.titelAr}</p>
-              <p dir="ltr" className="text-xs text-slate-500">{scenario.titelDe}</p>
+              <p className="text-sm font-bold text-slate-900">{familie.titelAr}</p>
+              <p dir="ltr" className="text-xs text-slate-500">{familie.titelDe}</p>
             </div>
             <span className="rounded-full bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-600">
               <span dir="ltr">{filled}/{scenario.slots.length}</span>
             </span>
           </div>
-          <p className="mt-2 text-sm leading-7 text-slate-700">{scenario.kurzAr}</p>
+          <p className="mt-2 text-sm leading-7 text-slate-700">{familie.kurzAr}</p>
+          <div className="mt-3 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
+            <p className="text-xs text-slate-500">كل مرة بتفتح الصفحة بتجيلك جملة جديدة من بنك القاعدة دي.</p>
+            <button
+              type="button"
+              onClick={() => neueJmla(familieId)}
+              className="shrink-0 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-800"
+            >
+              جملة تانية
+            </button>
+          </div>
         </section>
 
         {/* the sentence, rebuilt on every drop */}
@@ -204,7 +243,7 @@ export default function SatzbauClient() {
                   : "bg-amber-50 text-amber-900"
               }`}
             >
-              {verdict.ok ? "الترتيب والمعنى مظبوطين." : verdict.notes[0]}
+              {verdict.ok ? `الترتيب والمعنى مظبوطين: ${scenario.satz}` : verdict.notes[0]}
             </p>
           )}
         </section>
@@ -281,7 +320,7 @@ export default function SatzbauClient() {
         {/* why the case is what it is */}
         <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
           <p className="mb-2 text-xs font-semibold text-slate-500">ليه الجملة اتكتبت كده؟</p>
-          {scenario.id === "wechsel" || scenario.id === "wechsel-dat" ? (
+          {familie.id === "wechsel" || familie.id === "wechsel-dat" ? (
             ppChip ? (
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
@@ -303,9 +342,15 @@ export default function SatzbauClient() {
             )
           ) : (
             <div className="space-y-2">
-              <p className="text-sm leading-7 text-slate-700">
-                الترتيب المحايد: <span dir="ltr" className="font-semibold">Ich fahre morgen mit dem Bus nach Berlin.</span>
-              </p>
+              {complete ? (
+                <p className="text-sm leading-7 text-slate-700">
+                  الترتيب المحايد: <span dir="ltr" className="font-semibold">{scenario.satz}</span>
+                </p>
+              ) : (
+                <p className="text-sm leading-7 text-slate-700">
+                  كمّل كل الخانات، وبعدها بيظهر الترتيب المحايد للجملة دي.
+                </p>
+              )}
               {verdict.notes.length > 0 ? (
                 <ul className="space-y-2 text-sm text-amber-900">
                   {verdict.notes.map((note) => (
