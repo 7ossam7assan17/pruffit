@@ -13,14 +13,16 @@ export const metadata: Metadata = {
     "مسار دروس متسلسل للألماني من الصفر: عشرين درس A1 وعشرين درس A2، كل درس هدف وشرح عربي وكلمات بصوتها وقاعدة وتمرين قصير.",
 };
 
-const ZEILEN: KursZeile[] = KURS_LEKTIONEN.map((lektion) => ({
-  id: lektion.id,
-  slug: lektion.slug,
-  nummer: lektion.nummer,
-  titelAr: lektion.titelAr,
-  titelDe: lektion.titelDe,
-  level: "A1" as const,
-}));
+function zeilen(prefix: string): KursZeile[] {
+  return KURS_LEKTIONEN.filter((lektion) => lektion.id.startsWith(prefix)).map((lektion) => ({
+    id: lektion.id,
+    slug: lektion.slug,
+    nummer: lektion.nummer,
+    titelAr: lektion.titelAr,
+    titelDe: lektion.titelDe,
+    level: prefix === "a1" ? ("A1" as const) : ("A2" as const),
+  }));
+}
 
 export default function KursPage() {
   return (
@@ -41,7 +43,7 @@ export default function KursPage() {
         </Link>
       </div>
 
-      <KursStufen proLevel={{ A1: ZEILEN, A2: [], B1: [], B2: [] }} />
+      <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: [], B2: [] }} />
 
       <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
         A1 فيه {KURS_LEKTIONEN.length} درس منشور. عدّي امتحان المستوى (٦٠٪) والمستوى اللي بعده بيفتح، وتقدر ترجع لأي مستوى عدّيته في أي وقت.

@@ -1,4 +1,5 @@
 import { KURS_A1 } from "./kurs-a1-data";
+import { KURS_A2 } from "./kurs-a2-data";
 
 export interface KursSatz {
   de: string;
@@ -49,14 +50,14 @@ export interface KursLektion {
   fragen: KursFrage[];
 }
 
-export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1];
+export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2];
 
 export function lektionBySlug(slug: string): KursLektion | undefined {
   return KURS_LEKTIONEN.find((lektion) => lektion.slug === slug);
 }
 
 export function naechsteLektion(lektion: KursLektion): KursLektion | undefined {
-  return KURS_LEKTIONEN.find((item) => item.nummer === lektion.nummer + 1);
+  return KURS_LEKTIONEN.find((item) => item.id.startsWith(lektion.id.slice(0, 2)) && item.nummer === lektion.nummer + 1);
 }
 
 export function zielVon(lektion: KursLektion): string {
