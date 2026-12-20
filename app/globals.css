@@ -1011,14 +1011,16 @@ body {
   padding-bottom: calc(74px + env(safe-area-inset-bottom));
 }
 
-/* One way back, at the top left of every page that is not the home screen. The
-   menu button of the old headers sits at the start edge, so the left corner is
-   free and the chip never covers a title. */
+/* One way back, at the top left of every page that is not the home screen. It
+   sits in its own strip above the page so it never covers a header. */
+.back-strip {
+  display: flex;
+  align-items: center;
+  padding: calc(6px + env(safe-area-inset-top)) 12px 4px;
+  background: var(--paper);
+}
+
 .back-chip {
-  position: fixed;
-  top: calc(10px + env(safe-area-inset-top));
-  left: 10px;
-  z-index: 60;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1029,7 +1031,7 @@ body {
   color: var(--ink);
   font-size: 12.5px;
   font-weight: 700;
-  box-shadow: 0 6px 18px rgb(15 61 46 / 0.12);
+  box-shadow: 0 2px 8px rgb(15 61 46 / 0.08);
   cursor: pointer;
 }
 

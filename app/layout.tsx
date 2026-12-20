@@ -77,8 +77,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeScript />
-        {children}
         <AppChrome />
+        {children}
         <SiteFooter />
         <PageviewBeacon />
       </body>

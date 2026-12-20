@@ -2441,7 +2441,6 @@ export const WORD_EMOJI_MAP: Record<string, string> = {
   "Quarktasche": "👜",
   "Quelle": "💡",
   "Quellenangabe": "📚",
-  "Quellenangabe": "📚",
   "Quellenkritik": "🔍",
   "Quellennachweis": "📜",
   "Quellwasser": "💧",
