@@ -425,6 +425,11 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       {answers[current.id] === key[current.id].correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
                     </p>
                     {key[current.id].why}
+                    {current.reference ? (
+                      <p dir="ltr" className="mt-2 text-[11px] text-slate-400">
+                        {current.reference}
+                      </p>
+                    ) : null}
                     {answers[current.id] === key[current.id].correctIndex && (
                       <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-emerald-800">
                         {cheerFor(index).de} — <span dir="rtl" className="font-normal text-slate-600">{cheerFor(index).ar}</span>

@@ -6,6 +6,8 @@ export interface Question {
   optionsAr?: string[];
   correctIndex: number;
   explanation_ar: string;
+  /** Where the question comes from: exam level and part, or a book and its edition. */
+  reference?: string;
 }
 
 export interface ReadingPart {
