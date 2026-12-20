@@ -1353,7 +1353,7 @@ export const KURS_B1: KursLektion[] = [
       },
       {
         "speaker": "A",
-        "de": "Nur der Abwart, aber er hatte keine böse Absicht. Er musste im Haus etwas reparieren.",
+        "de": "Nur der Hausmeister, aber er hatte keine böse Absicht. Er musste im Haus etwas reparieren.",
         "ar": "بس البواب/المشرف، بس ما كانش عنده نية وحشة. كان لازم يصلّح حاجة في البيت."
       },
       {
@@ -1464,20 +1464,20 @@ export const KURS_B1: KursLektion[] = [
         "q": "Wer ist der Mensch, der einen Brief oder ein Paket schickt?",
         "options": [
           "der Absender",
-          "der Abwart",
+          "der Anruf",
           "die Adresse",
           "der Alarm"
         ],
         "optionsAr": [
           "المرسل",
-          "المشرف/البواب",
+          "المكالمة",
           "العنوان",
           "الإنذار"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "ده المسؤول عن المبنى مش اللي بعت الجواب",
+          "دي مكالمة مش شخص بيبعت جواب",
           "ده مكان السكن مش الشخص",
           "ده صوت تحذير أو خطر"
         ],
@@ -1625,13 +1625,13 @@ export const KURS_B1: KursLektion[] = [
         "q": "Wer war gestern bei der Sitzung abwesend?",
         "options": [
           "Die Bürgerin",
-          "Der Abwart",
+          "Der Hausmeister",
           "Der Chef",
           "Person A"
         ],
         "optionsAr": [
           "المواطنة",
-          "المشرف/البواب",
+          "مدير العمارة/البواب",
           "المدير",
           "الشخص الأول"
         ],
@@ -7557,7 +7557,7 @@ export const KURS_B1: KursLektion[] = [
         "options": [
           "Weil er einen Beleg gesucht hat",
           "Weil er billiges Benzin verschenkt hat",
-          "Weil er niemand beleidigt und gut informiert hat",
+          "Weil er niemanden beleidigt und gut informiert hat",
           "Weil er ein Fahrrad gebaut hat"
         ],
         "optionsAr": [
@@ -7977,7 +7977,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "q": "Wie hat Person A den Gast beruhigt?",
         "options": [
-          "Sie sagte, dass sie die Musik abends beschränken",
+          "Sie sagte, dass sie die Musik abends beschränken würde",
           "Sie gab ihm Tickets",
           "Sie kaufte ein neues Zimmer",
           "Sie rief den Reporter an"
