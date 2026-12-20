@@ -1104,3 +1104,9 @@ body {
 [data-theme="dark"] .border-amber-300 { border-color: #5a4a1d; }
 [data-theme="dark"] .border-rose-200,
 [data-theme="dark"] .border-rose-300 { border-color: #5a2a2a; }
+
+/* In dark mode the paper button would be ink on ink, so it turns gold. */
+[data-theme="dark"] .plan-cta {
+  background: var(--gold-soft);
+  color: #0a1915;
+}
