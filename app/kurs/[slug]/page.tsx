@@ -184,14 +184,15 @@ export default async function LektionPage({ params }: PageProps) {
                     titel={`كلمات أساسية (${kern.length})`}
                     worte={kern}
                     lektionId={lektion.id}
-                    gesamt={kern.length + extra.length}
+                    gesamt={kern.length}
                   />
                   {extra.length ? (
                     <KursWoerter
                       titel={`كلمات إضافية (${extra.length})`}
                       worte={extra}
                       lektionId={lektion.id}
-                      gesamt={kern.length + extra.length}
+                      gesamt={0}
+                      einklappbar
                     />
                   ) : null}
                 </div>

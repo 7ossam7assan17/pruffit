@@ -101,13 +101,16 @@ export default function KursWoerter({
   worte,
   lektionId,
   gesamt,
+  einklappbar = false,
 }: {
   titel: string;
   worte: KursWort[];
   lektionId: string;
   gesamt: number;
+  einklappbar?: boolean;
 }) {
   const sektion = useSektionFertig();
+  const [offen, setOffen] = useState(!einklappbar);
   const [reihe, setReihe] = useState<KursWort[]>(worte);
 
   // the cards come in a different order on every visit
@@ -118,6 +121,29 @@ export default function KursWoerter({
   function geoeffnet(wortId: string) {
     const liste = merke(lektionId, wortId);
     if (gesamt > 0 && liste.length >= gesamt) sektion?.fertig();
+  }
+
+  if (einklappbar) {
+    return (
+      <section aria-label={titel}>
+        <button
+          type="button"
+          onClick={() => setOffen((alt) => !alt)}
+          aria-expanded={offen}
+          className="flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm font-bold text-slate-800"
+        >
+          <span>{titel}</span>
+          <span aria-hidden className="text-slate-400">{offen ? "▲" : "▼"}</span>
+        </button>
+        {offen ? (
+          <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+            {reihe.map((wort) => (
+              <Karte key={wort.id} wort={wort} onOeffnen={() => geoeffnet(wort.id)} />
+            ))}
+          </ul>
+        ) : null}
+      </section>
+    );
   }
 
   return (
