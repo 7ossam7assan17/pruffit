@@ -495,6 +495,26 @@ body {
   --gold-soft: #d8c48a;
   --gold-line: #b9a97f;
   --icon-bg: #f4f7f2;
+
+  /* The grammar map is one big drawing, so its colours are tokens too: a card
+     fill, a grid line and four pill states, all readable on paper. */
+  --map-bg: #f8fafc;
+  --map-card: #ffffff;
+  --map-grid: #e2e8f0;
+  --map-note: #94a3b8;
+  --map-ar: #64748b;
+  --node-fill: #f8fafc;
+  --node-stroke: #cbd5e1;
+  --node-text: #0f172a;
+  --node-good-fill: #dcfce7;
+  --node-good-stroke: #16a34a;
+  --node-good-text: #14532d;
+  --node-mid-fill: #fef3c7;
+  --node-mid-stroke: #d97706;
+  --node-mid-text: #78350f;
+  --node-bad-fill: #fee2e2;
+  --node-bad-stroke: #dc2626;
+  --node-bad-text: #7f1d1d;
 }
 
 [data-theme="dark"] {
@@ -514,6 +534,28 @@ body {
   --gold-soft: #d8c48a;
   --gold-line: #8a7c58;
   --icon-bg: #17271f;
+
+  --map-bg: #0d1a15;
+  --map-card: #12201b;
+  --map-grid: #1d2d26;
+  --map-note: #8fa398;
+  --map-ar: #a9b8ae;
+  --node-fill: #17271f;
+  --node-stroke: #33483c;
+  --node-text: #e9efea;
+  --node-good-fill: #123a2b;
+  --node-good-stroke: #35a06a;
+  --node-good-text: #cdebd9;
+  --node-mid-fill: #3a2f14;
+  --node-mid-stroke: #b8862a;
+  --node-mid-text: #f0dfae;
+  --node-bad-fill: #3a1b1b;
+  --node-bad-stroke: #c0453f;
+  --node-bad-text: #f3cfcd;
+}
+
+.map-shell {
+  background: var(--map-bg);
 }
 
 .app-home {

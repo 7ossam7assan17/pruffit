@@ -40,12 +40,12 @@ function writeScores(scores: Scores): void {
 // is invented, and an untouched node stays neutral instead of looking passed.
 function nodeStyle(score: Score | undefined, groupColor: string): { fill: string; stroke: string; text: string } {
   if (!score || score.total === 0) {
-    return { fill: "#f8fafc", stroke: "#cbd5e1", text: "#0f172a" };
+    return { fill: "var(--node-fill)", stroke: "var(--node-stroke)", text: "var(--node-text)" };
   }
   const ratio = score.correct / score.total;
-  if (ratio >= 0.7) return { fill: "#dcfce7", stroke: "#16a34a", text: "#14532d" };
-  if (ratio >= 0.4) return { fill: "#fef3c7", stroke: "#d97706", text: "#78350f" };
-  return { fill: "#fee2e2", stroke: "#dc2626", text: "#7f1d1d" };
+  if (ratio >= 0.7) return { fill: "var(--node-good-fill)", stroke: "var(--node-good-stroke)", text: "var(--node-good-text)" };
+  if (ratio >= 0.4) return { fill: "var(--node-mid-fill)", stroke: "var(--node-mid-stroke)", text: "var(--node-mid-text)" };
+  return { fill: "var(--node-bad-fill)", stroke: "var(--node-bad-stroke)", text: "var(--node-bad-text)" };
 }
 
 // A grammar name must be readable in full: wrap it over two lines inside the
@@ -285,7 +285,7 @@ export default function GrammatikClient() {
         </span>
       </div>
 
-      <div className="mt-6 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-slate-100 p-2">
+      <div className="map-shell mt-6 overflow-hidden rounded-3xl border border-slate-200 p-2">
         <svg
           viewBox={`0 0 ${layout.width} ${layout.height}`}
           className="h-auto w-full"
@@ -294,7 +294,7 @@ export default function GrammatikClient() {
         >
           <defs>
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-              <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" strokeWidth="1" />
+              <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--map-grid)" strokeWidth="1" />
             </pattern>
             <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
               <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#0f172a" floodOpacity="0.10" />
@@ -309,7 +309,7 @@ export default function GrammatikClient() {
                 width={width}
                 height={height}
                 rx={22}
-                fill="#ffffff"
+                fill="var(--map-card)"
                 stroke={group.farbe}
                 strokeOpacity={0.45}
                 strokeWidth={2}
@@ -340,7 +340,7 @@ export default function GrammatikClient() {
                 textAnchor="start"
                 direction="ltr"
                 fontSize={13}
-                fill="#94a3b8"
+                fill="var(--map-note)"
               >
                 {group.titelDe}
               </text>
@@ -389,7 +389,7 @@ export default function GrammatikClient() {
                         }
                         textAnchor="middle"
                         fontSize={11.5}
-                        fill="#64748b"
+                        fill="var(--map-ar)"
                       >
                         {line}
                       </text>
