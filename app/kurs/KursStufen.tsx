@@ -1,0 +1,92 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useState } from "react";
+
+import { bestandeneLevel } from "@/lib/kurs-progress";
+import { LEVELS, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
+
+import KursList, { type KursZeile } from "./KursList";
+
+function Stufe({
+  level,
+  lektionen,
+  zustand,
+  bestanden,
+}: {
+  level: KursLevel;
+  lektionen: KursZeile[];
+  zustand: "offen" | "gesperrt";
+  bestanden: boolean;
+}) {
+  return (
+    <section id={level} className="scroll-mt-6">
+      <div className="flex items-center justify-between gap-3">
+        <h2 className="text-base font-bold text-slate-900">{level}</h2>
+        <span
+          className={`rounded-lg border px-2.5 py-1 text-xs font-bold ${
+            bestanden
+              ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+              : zustand === "offen"
+                ? "border-slate-900 bg-slate-900 text-white"
+                : "border-slate-200 text-slate-400"
+          }`}
+        >
+          {bestanden ? "مكتمل" : zustand === "offen" ? "مفتوح" : "مقفول"}
+        </span>
+      </div>
+
+      {zustand === "gesperrt" && !bestanden ? (
+        <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
+          المستوى ده بيفتح لما تعدّي امتحان {vorherigesLevel(level)}. تقدر ترجع لأي مستوى عدّيته في أي وقت.
+        </p>
+      ) : lektionen.length === 0 ? (
+        <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
+          دروس المستوى ده لسه بتتنزل. امتحانه بيفتح أول ما الدروس تكتمل.
+        </p>
+      ) : (
+        <>
+          <Link
+            href={`/kurs/pruefung/${level.toLowerCase()}`}
+            className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-slate-900 bg-slate-900 px-4 text-sm font-bold text-white"
+          >
+            <span>امتحان المستوى — ٢٥ سؤال، والنجاح ٦٠٪</span>
+            <span aria-hidden>←</span>
+          </Link>
+          <div className="mt-3">
+            <KursList lektionen={lektionen} />
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
+
+export default function KursStufen({ proLevel }: { proLevel: Record<string, KursZeile[]> }) {
+  const [bestanden, setBestanden] = useState<string[]>([]);
+
+  useEffect(() => {
+    const read = () => setBestanden(bestandeneLevel());
+    read();
+    window.addEventListener("pruffit:kurs", read);
+    return () => window.removeEventListener("pruffit:kurs", read);
+  }, []);
+
+  return (
+    <div className="space-y-8">
+      {LEVELS.map((level) => {
+        const vorher = vorherigesLevel(level);
+        const offen = !vorher || bestanden.includes(vorher) || bestanden.includes(level);
+        return (
+          <Stufe
+            key={level}
+            level={level}
+            lektionen={proLevel[level] ?? []}
+            zustand={offen ? "offen" : "gesperrt"}
+            bestanden={bestanden.includes(level)}
+          />
+        );
+      })}
+    </div>
+  );
+}
