@@ -7,6 +7,8 @@ const KEY = "pruffit.rotation.v1";
 interface Stand {
   gesehen: string[];
   letzte: string | null;
+  /** The ids drawn last time, so the next draw never repeats that set. */
+  letzteIds?: string[];
 }
 
 function read(): Record<string, Stand> {
@@ -78,11 +80,14 @@ export function zieheAus<T>(gruppe: string, pool: T[], key: (item: T) => string,
   const alle = read();
   const stand = alle[gruppe] ?? { gesehen: [], letzte: null };
   const ids = pool.map(key);
+  const letzteIds = stand.letzteIds ?? (stand.letzte ? [stand.letzte] : []);
   let gesehen = stand.gesehen.filter((id) => ids.includes(id));
   let kandidaten = pool.filter((item) => !gesehen.includes(key(item)));
   if (kandidaten.length < n) {
+    // the pool is used up: start a new round but keep last time's set out
+    const frisch = pool.filter((item) => !letzteIds.includes(key(item)));
+    kandidaten = frisch.length >= n ? frisch : [...pool];
     gesehen = [];
-    kandidaten = [...pool];
   }
 
   const gezogen = mischen(kandidaten, `${gruppe}:${Date.now()}`).slice(0, n);
@@ -92,7 +97,11 @@ export function zieheAus<T>(gruppe: string, pool: T[], key: (item: T) => string,
       KEY,
       JSON.stringify({
         ...alle,
-        [gruppe]: { gesehen: [...gesehen, ...neueIds], letzte: neueIds[neueIds.length - 1] ?? null },
+        [gruppe]: {
+          gesehen: [...gesehen, ...neueIds],
+          letzte: neueIds[neueIds.length - 1] ?? null,
+          letzteIds: neueIds,
+        },
       }),
     );
   } catch {
