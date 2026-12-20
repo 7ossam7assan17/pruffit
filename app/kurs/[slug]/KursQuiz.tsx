@@ -4,7 +4,14 @@ import Link from "next/link";
 import { useState } from "react";
 
 import { markiereFertig } from "@/lib/kurs-progress";
-import type { KursQuizFrage } from "@/lib/kurs";
+import type { KursFrage } from "@/lib/kurs";
+
+const TYP_LABEL: Record<KursFrage["typ"], string> = {
+  wort: "كلمة",
+  regel: "قاعدة",
+  dialog: "الحوار",
+  verb: "تصريف",
+};
 
 export default function KursQuiz({
   lektionId,
@@ -13,24 +20,54 @@ export default function KursQuiz({
   naechsterTitel,
 }: {
   lektionId: string;
-  fragen: KursQuizFrage[];
+  fragen: KursFrage[];
   naechsterSlug?: string;
   naechsterTitel?: string;
 }) {
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [index, setIndex] = useState(0);
+  const [gewaehlt, setGewaehlt] = useState<number | null>(null);
+  const [richtig, setRichtig] = useState(0);
   const [fertig, setFertig] = useState(false);
 
-  const beantwortet = Object.keys(answers).length;
-  const richtig = fragen.reduce((sum, frage, index) => (answers[index] === frage.correctIndex ? sum + 1 : sum), 0);
+  const frage = fragen[index];
 
-  function waehlen(index: number, option: number) {
-    if (answers[index] !== undefined) return;
-    const next = { ...answers, [index]: option };
-    setAnswers(next);
-    if (Object.keys(next).length === fragen.length) {
+  function waehlen(option: number) {
+    if (gewaehlt !== null) return;
+    setGewaehlt(option);
+    if (option === frage.correct) setRichtig((value) => value + 1);
+  }
+
+  function weiter() {
+    if (index + 1 >= fragen.length) {
       markiereFertig(lektionId);
       setFertig(true);
+      return;
     }
+    setIndex((value) => value + 1);
+    setGewaehlt(null);
+  }
+
+  if (fertig) {
+    return (
+      <section className="mt-8 rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
+        <p className="text-sm font-bold text-emerald-900">
+          خلصت التمرين — {richtig} من {fragen.length} صح.
+        </p>
+        {naechsterSlug ? (
+          <Link
+            href={`/kurs/${naechsterSlug}`}
+            className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+          >
+            الدرس اللي بعده: {naechsterTitel}
+          </Link>
+        ) : (
+          <p className="mt-2 text-xs text-emerald-900">ده آخر درس منشور في المسار لحد دلوقتي.</p>
+        )}
+        <Link href="/kurs" className="mt-3 block text-xs font-semibold text-emerald-900 underline">
+          رجوع لقايمة الدروس
+        </Link>
+      </section>
+    );
   }
 
   return (
@@ -40,70 +77,63 @@ export default function KursQuiz({
           تمرين الدرس
         </h2>
         <span className="text-xs text-slate-500">
-          {beantwortet} من {fragen.length}
+          سؤال {index + 1} من {fragen.length} · {TYP_LABEL[frage.typ]}
         </span>
       </div>
 
-      <ol className="mt-4 space-y-5">
-        {fragen.map((frage, index) => {
-          const gewaehlt = answers[index];
-          const beantwortetHier = gewaehlt !== undefined;
+      <p dir="ltr" className="mt-4 text-right text-[17px] font-semibold leading-8 text-slate-900">
+        {frage.q}
+      </p>
+
+      <div className="mt-3 grid gap-2">
+        {frage.options.map((option, optionIndex) => {
+          const istRichtig = optionIndex === frage.correct;
+          const istGewaehlt = gewaehlt === optionIndex;
+          const style =
+            gewaehlt === null
+              ? "border-slate-200 bg-white text-slate-800 hover:border-slate-400"
+              : istRichtig
+                ? "border-emerald-400 bg-emerald-50 text-emerald-900"
+                : istGewaehlt
+                  ? "border-rose-400 bg-rose-50 text-rose-900"
+                  : "border-slate-200 bg-white text-slate-400";
           return (
-            <li key={frage.frage}>
-              <p dir="ltr" className="text-right text-sm font-semibold leading-7 text-slate-900">
-                {index + 1}. {frage.frage}
-              </p>
-              <div className="mt-2 grid gap-2">
-                {frage.options.map((option, optionIndex) => {
-                  const istRichtig = optionIndex === frage.correctIndex;
-                  const istGewaehlt = gewaehlt === optionIndex;
-                  const style = !beantwortetHier
-                    ? "border-slate-200 bg-white text-slate-700 hover:border-slate-400"
-                    : istRichtig
-                      ? "border-emerald-300 bg-emerald-50 text-emerald-900"
-                      : istGewaehlt
-                        ? "border-rose-300 bg-rose-50 text-rose-900"
-                        : "border-slate-200 bg-white text-slate-400";
-                  return (
-                    <button
-                      key={option}
-                      type="button"
-                      onClick={() => waehlen(index, optionIndex)}
-                      disabled={beantwortetHier}
-                      dir="ltr"
-                      className={`min-h-11 rounded-xl border px-3 py-2 text-right text-sm font-medium transition ${style}`}
-                    >
-                      {option}
-                    </button>
-                  );
-                })}
-              </div>
-              {beantwortetHier ? (
-                <p className="mt-2 text-xs leading-6 text-slate-600">{frage.warumAr}</p>
-              ) : null}
-            </li>
+            <button
+              key={option}
+              type="button"
+              onClick={() => waehlen(optionIndex)}
+              disabled={gewaehlt !== null}
+              dir="ltr"
+              className={`min-h-11 rounded-xl border px-3 py-2 text-right text-base font-medium transition ${style}`}
+            >
+              {option}
+            </button>
           );
         })}
-      </ol>
+      </div>
 
-      {fertig ? (
-        <div className="mt-6 rounded-xl border border-emerald-200 bg-emerald-50 p-4">
-          <p className="text-sm font-bold text-emerald-900">
-            خلصت الدرس — {richtig} من {fragen.length} صح.
+      {gewaehlt !== null ? (
+        <div className="mt-3 rounded-xl bg-slate-50 p-3">
+          <p className="text-sm font-bold text-slate-900">
+            {gewaehlt === frage.correct ? "صح" : "غلط — الصح: " + frage.options[frage.correct]}
           </p>
-          {naechsterSlug ? (
-            <Link
-              href={`/kurs/${naechsterSlug}`}
-              className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
-            >
-              الدرس اللي بعده: {naechsterTitel}
-            </Link>
-          ) : (
-            <p className="mt-2 text-xs text-emerald-900">ده آخر درس منشور في المسار لحد دلوقتي.</p>
+          {frage.whyWrong.map((warum, i) =>
+            i !== frage.correct && warum ? (
+              <p key={i} className="mt-1 text-xs leading-6 text-slate-600">
+                <span dir="ltr" className="font-semibold">
+                  {frage.options[i]}
+                </span>
+                : {warum}
+              </p>
+            ) : null,
           )}
-          <Link href="/kurs" className="mt-3 block text-xs font-semibold text-emerald-900 underline">
-            رجوع لقايمة الدروس
-          </Link>
+          <button
+            type="button"
+            onClick={weiter}
+            className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+          >
+            {index + 1 >= fragen.length ? "شوف النتيجة" : "السؤال اللي بعده"}
+          </button>
         </div>
       ) : null}
     </section>

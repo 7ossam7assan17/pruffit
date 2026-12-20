@@ -11,7 +11,6 @@ export interface KursZeile {
   nummer: number;
   titelAr: string;
   titelDe: string;
-  zielAr: string;
   level: "A1" | "A2";
 }
 

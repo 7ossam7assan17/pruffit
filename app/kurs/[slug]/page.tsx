@@ -3,13 +3,16 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
-import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion } from "@/lib/kurs";
-import { ALL_WORTBILDER, type Wortbild } from "@/lib/wortbilder-data";
+import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursKonjugation } from "@/lib/kurs";
+import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
+import KursDialogAudio from "./KursDialogAudio";
 import KursGate from "./KursGate";
 import KursQuiz from "./KursQuiz";
+import KursWoerter, { type KursWort } from "./KursWoerter";
 
 const BASE = "https://pruffit.vercel.app";
+const PERSONEN = ["ich", "du", "er", "wir", "ihr", "sie"] as const;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -26,18 +29,46 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const titel = `${lektion.titelAr} — درس ${lektion.nummer} في مسار المبتدئين`;
   return {
     title: titel,
-    description: `${lektion.zielAr} درس ${lektion.level} فيه كلمات بصوتها وقاعدة وتمرين قصير.`,
+    description: `${lektion.titelAr} (${lektion.titelDe}): كلمات بصوتها، حوار مترجم، القاعدة في جدول، وتمرين من ١٠ أسئلة.`,
     alternates: { canonical: `${BASE}/kurs/${lektion.slug}` },
     openGraph: { title: titel, url: `${BASE}/kurs/${lektion.slug}`, type: "article" },
   };
 }
 
-function wort(wortId: string): Wortbild | undefined {
-  return ALL_WORTBILDER.find((item) => item.id === wortId);
+function worteVon(namen: string[]): KursWort[] {
+  const out: KursWort[] = [];
+  for (const name of namen) {
+    const gesucht = name.toLowerCase().replace(/-$/, "");
+    const treffer =
+      ALL_WORTBILDER.find((item) => item.wort.toLowerCase() === gesucht) ??
+      ALL_WORTBILDER.find((item) => item.wort.toLowerCase().startsWith(gesucht));
+    if (treffer) {
+      out.push({
+        id: treffer.id,
+        wort: treffer.wort,
+        artikel: treffer.artikel,
+        plural: treffer.plural,
+        arabisch: treffer.arabisch,
+        beispiel: treffer.beispiel,
+        beispielAr: treffer.beispielAr,
+        thema: treffer.thema,
+      });
+    }
+  }
+  return out;
 }
 
-function vollesWort(item: Wortbild): string {
-  return `${item.artikel ? `${item.artikel} ` : ""}${item.wort}`;
+function tabelle(konjugation: KursKonjugation[]) {
+  return konjugation.map((verb) => {
+    const gruppen: { personen: string[]; form: string }[] = [];
+    for (const person of PERSONEN) {
+      const form = verb[person];
+      const letzte = gruppen[gruppen.length - 1];
+      if (letzte && letzte.form === form) letzte.personen.push(person);
+      else gruppen.push({ personen: [person], form });
+    }
+    return { verb: verb.verb, gruppen };
+  });
 }
 
 export default async function LektionPage({ params }: PageProps) {
@@ -45,11 +76,11 @@ export default async function LektionPage({ params }: PageProps) {
   const lektion = lektionBySlug(slug);
   if (!lektion) notFound();
 
-  const worte = lektion.wortIds.map(wort).filter((item): item is Wortbild => Boolean(item));
+  const kern = worteVon(lektion.kern);
+  const extra = worteVon(lektion.extra);
   const naechste = naechsteLektion(lektion);
-  const vorherige = KURS_LEKTIONEN.filter(
-    (item) => item.level === lektion.level && item.nummer < lektion.nummer,
-  ).map((item) => item.id);
+  const vorherige = KURS_LEKTIONEN.filter((item) => item.nummer < lektion.nummer).map((item) => item.id);
+  const konjugation = tabelle(lektion.konjugation);
 
   return (
     <main dir="rtl" className="mx-auto w-full max-w-3xl px-4 py-8">
@@ -58,7 +89,7 @@ export default async function LektionPage({ params }: PageProps) {
           مسار المبتدئين
         </Link>
         <span className="text-xs text-slate-500">
-          {lektion.level} · درس {lektion.nummer}
+          A1 · درس {lektion.nummer} من {KURS_LEKTIONEN.length}
         </span>
       </div>
 
@@ -69,106 +100,108 @@ export default async function LektionPage({ params }: PageProps) {
           <p dir="ltr" className="mt-1 text-sm text-slate-500">
             {lektion.titelDe}
           </p>
-          <p className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm leading-7 text-slate-700">
+          <p className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-base leading-7 text-slate-700">
             <span className="font-bold">هدف الدرس: </span>
-            {lektion.zielAr}
+            {zielVon(lektion)}
           </p>
         </header>
 
-        <section aria-labelledby="kurs-erklaerung">
+        <section className="mt-8" aria-labelledby="kurs-dialog">
+          <div className="flex items-center justify-between gap-3">
+            <h2 id="kurs-dialog" className="text-base font-bold text-slate-900">
+              الحوار
+            </h2>
+            <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
+          </div>
+          <ul className="mt-3 space-y-2">
+            {lektion.dialog.map((zeile, index) => (
+              <li
+                key={index}
+                className={`rounded-xl border p-3 ${
+                  zeile.speaker === "A" ? "border-slate-200 bg-white" : "border-emerald-100 bg-emerald-50/40"
+                }`}
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <p dir="ltr" className="text-right text-[15px] font-medium leading-7 text-slate-900">
+                    {zeile.de}
+                  </p>
+                  <AudioButton text={zeile.de} label="اسمع" compact />
+                </div>
+                <p className="mt-1 text-sm leading-7 text-slate-600">{zeile.ar}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mt-8" aria-labelledby="kurs-erklaerung">
           <h2 id="kurs-erklaerung" className="text-base font-bold text-slate-900">
             الشرح
           </h2>
-          <div className="mt-2 space-y-2 text-sm leading-8 text-slate-700">
-            {lektion.erklaerungAr.map((absatz) => (
-              <p key={absatz}>{absatz}</p>
+          <div className="mt-3 space-y-3">
+            {lektion.abschnitte.map((abschnitt, index) => (
+              <article key={index} className="rounded-2xl border border-slate-200 bg-white p-4">
+                <h3 className="text-base font-bold leading-7 text-slate-900">
+                  <span className="text-slate-400">{index + 1}. </span>
+                  {abschnitt.punktAr}
+                </h3>
+                <ul className="mt-2 space-y-2">
+                  {abschnitt.beispiele.map((beispiel) => (
+                    <li key={beispiel.de} className="rounded-xl border border-slate-200 bg-slate-50 p-3">
+                      <div className="flex items-start justify-between gap-2">
+                        <p dir="ltr" className="text-right text-base leading-8 text-slate-900">
+                          {beispiel.de}
+                        </p>
+                        <AudioButton text={beispiel.de} label="اسمع" compact />
+                      </div>
+                      <p className="mt-1 text-sm leading-7 text-slate-600">{beispiel.ar}</p>
+                    </li>
+                  ))}
+                </ul>
+              </article>
             ))}
           </div>
         </section>
 
-        <section className="mt-8" aria-labelledby="kurs-worte">
-          <div className="flex items-baseline justify-between gap-3">
-            <h2 id="kurs-worte" className="text-base font-bold text-slate-900">
-              كلمات الدرس
-            </h2>
-            <span className="text-xs text-slate-500">{worte.length} كلمة</span>
+        <section className="mt-8" aria-labelledby="kurs-tabelle">
+          <h2 id="kurs-tabelle" className="text-base font-bold text-slate-900">
+            تصريف الأفعال
+          </h2>
+          <div className="mt-3 space-y-3">
+            {konjugation.map((verb) => (
+              <div key={verb.verb} className="overflow-hidden rounded-2xl border border-slate-200">
+                <p dir="ltr" className="bg-slate-100 px-3 py-2 text-right text-sm font-bold text-slate-900">
+                  {verb.verb}
+                </p>
+                <table className="w-full text-sm">
+                  <tbody>
+                    {verb.gruppen.map((gruppe) => (
+                      <tr key={gruppe.personen.join("-")} className="border-t border-slate-100">
+                        <th scope="row" dir="ltr" className="w-1/2 px-3 py-2 text-left font-medium text-slate-500">
+                          {gruppe.personen.join(" / ")}
+                        </th>
+                        <td dir="ltr" className="px-3 py-2 text-left font-semibold text-slate-900">
+                          {gruppe.form}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ))}
           </div>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-            {worte.map((item) => (
-              <li key={item.id} className="rounded-xl border border-slate-200 bg-white p-3">
-                <div className="flex items-start justify-between gap-2">
-                  <div className="min-w-0">
-                    <p dir="ltr" className="text-right text-sm font-bold text-slate-900">
-                      {vollesWort(item)}
-                      {item.plural && item.plural !== "-" ? (
-                        <span className="text-xs font-normal text-slate-500"> · {item.plural}</span>
-                      ) : null}
-                    </p>
-                    <p className="mt-0.5 text-sm text-slate-700">{item.arabisch}</p>
-                  </div>
-                  <AudioButton text={vollesWort(item)} label="اسمع الكلمة" compact />
-                </div>
-                {item.beispiel ? (
-                  <div className="mt-2 border-t border-slate-100 pt-2">
-                    <p dir="ltr" className="text-right text-xs leading-6 text-slate-700">
-                      {item.beispiel}
-                    </p>
-                    <p className="mt-0.5 text-xs leading-6 text-slate-500">{item.beispielAr}</p>
-                    <div className="mt-1">
-                      <AudioButton text={item.beispiel} label="اسمع المثال" />
-                    </div>
-                  </div>
-                ) : null}
-              </li>
-            ))}
-          </ul>
         </section>
 
-        <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-4" aria-labelledby="kurs-regel">
-          <h2 id="kurs-regel" className="text-base font-bold text-slate-900">
-            القاعدة: {lektion.grammatik.titelAr}
+        <section className="mt-8 space-y-5" aria-labelledby="kurs-worte">
+          <h2 id="kurs-worte" className="text-base font-bold text-slate-900">
+            كلمات الدرس
           </h2>
-          <p className="mt-2 text-sm leading-8 text-slate-700">{lektion.grammatik.regelAr}</p>
-          <ul className="mt-3 space-y-2">
-            {lektion.grammatik.beispiele.map((beispiel) => (
-              <li key={beispiel.de} className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                <div className="flex items-start justify-between gap-2">
-                  <p dir="ltr" className="text-right text-sm font-medium leading-7 text-slate-900">
-                    {beispiel.de}
-                  </p>
-                  <AudioButton text={beispiel.de} label="اسمع" compact />
-                </div>
-                <p className="mt-1 text-xs leading-6 text-slate-600">{beispiel.ar}</p>
-              </li>
-            ))}
-          </ul>
-          <Link href="/grammatik" className="mt-3 inline-block text-sm font-semibold text-blue-700 underline">
-            القاعدة دي مشروحة كاملة على خريطة الجرامر
-          </Link>
-        </section>
-
-        <section className="mt-8" aria-labelledby="kurs-saetze">
-          <h2 id="kurs-saetze" className="text-base font-bold text-slate-900">
-            جمل للمحادثة
-          </h2>
-          <ul className="mt-3 space-y-2">
-            {lektion.saetze.map((satz) => (
-              <li key={satz.de} className="rounded-xl border border-slate-200 bg-white p-3">
-                <div className="flex items-start justify-between gap-2">
-                  <p dir="ltr" className="text-right text-sm font-medium leading-7 text-slate-900">
-                    {satz.de}
-                  </p>
-                  <AudioButton text={satz.de} label="اسمع" compact />
-                </div>
-                <p className="mt-1 text-xs leading-6 text-slate-600">{satz.ar}</p>
-              </li>
-            ))}
-          </ul>
+          <KursWoerter titel={`كلمات أساسية (${kern.length})`} worte={kern} />
+          {extra.length ? <KursWoerter titel={`كلمات إضافية (${extra.length})`} worte={extra} /> : null}
         </section>
 
         <KursQuiz
           lektionId={lektion.id}
-          fragen={lektion.quiz}
+          fragen={lektion.fragen}
           naechsterSlug={naechste?.slug}
           naechsterTitel={naechste ? `${naechste.nummer}. ${naechste.titelAr}` : undefined}
         />

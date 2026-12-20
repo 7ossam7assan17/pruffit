@@ -18,8 +18,7 @@ const ZEILEN: KursZeile[] = KURS_LEKTIONEN.map((lektion) => ({
   nummer: lektion.nummer,
   titelAr: lektion.titelAr,
   titelDe: lektion.titelDe,
-  zielAr: lektion.zielAr,
-  level: lektion.level,
+  level: "A1" as const,
 }));
 
 export default function KursPage() {
