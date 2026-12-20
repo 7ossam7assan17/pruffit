@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { markiereFertig } from "@/lib/kurs-progress";
-import { zieheAus } from "@/lib/rotation";
+import { mischen, zieheAus } from "@/lib/rotation";
 import type { KursFrage, KursFrageMitKey } from "@/lib/kurs";
 
 const TYP_LABEL: Record<KursFrage["typ"], string> = {
@@ -35,9 +35,25 @@ export default function KursQuiz({
   const [richtig, setRichtig] = useState(0);
   const [fertig, setFertig] = useState(false);
 
-  // a different ten on every attempt, never the ten from the attempt before
+  // a different ten on every attempt, never the ten from the attempt before,
+  // and the four options come in a new order each time as well
   useEffect(() => {
-    setFragen(zieheAus(`quiz-${lektionId}`, bank, (item) => item.key, anzahl));
+    const gezogen = zieheAus(`quiz-${lektionId}`, bank, (item) => item.key, anzahl);
+    setFragen(
+      gezogen.map((frage) => {
+        const reihenfolge = mischen(
+          frage.options.map((_, index) => index),
+          `${frage.key}-${Date.now()}`,
+        );
+        return {
+          ...frage,
+          options: reihenfolge.map((index) => frage.options[index]),
+          optionsAr: frage.optionsAr ? reihenfolge.map((index) => frage.optionsAr?.[index] ?? "") : undefined,
+          whyWrong: reihenfolge.map((index) => frage.whyWrong[index] ?? ""),
+          correct: reihenfolge.indexOf(frage.correct),
+        };
+      }),
+    );
   }, [lektionId, bank, anzahl]);
 
   const frage = fragen ? fragen[index] : undefined;

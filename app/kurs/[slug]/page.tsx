@@ -71,7 +71,8 @@ export default async function LektionPage({ params }: PageProps) {
   const kern = worteVon(lektion.kern);
   const extra = worteVon(lektion.extra);
   const naechste = naechsteLektion(lektion);
-  const vorherige = KURS_LEKTIONEN.filter((item) => item.nummer < lektion.nummer).map((item) => item.id);
+  const stufe = lektion.id.slice(0, 2).toUpperCase();
+  const vorherigeStufe = stufe === "A2" ? "A1" : stufe === "B1" ? "A2" : stufe === "B2" ? "B1" : null;
   const zusatzBeispiele = BEISPIELE_EXTRA[lektion.id] ?? {};
   const abschnitte = lektion.abschnitte.map((abschnitt, index) => ({
     ...abschnitt,
@@ -106,7 +107,7 @@ export default async function LektionPage({ params }: PageProps) {
         </span>
       </div>
 
-      <KursGate lektionId={lektion.id} vorherige={vorherige}>
+      <KursGate level={stufe} vorheriges={vorherigeStufe}>
         <header>
           <p className="text-xs tracking-[0.16em] text-slate-500">LEKTION {lektion.nummer}</p>
           <h1 className="mt-2 text-xl font-bold leading-8 text-slate-900">{lektion.titelAr}</h1>

@@ -3,37 +3,48 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-import { istOffen } from "@/lib/kurs-progress";
+import { levelBestanden } from "@/lib/kurs-progress";
 
+const NAMEN: Record<string, string> = { A1: "A1", A2: "A2", B1: "B1", B2: "B2" };
+
+// Lessons inside a level are open together; what gates a level is the exam of
+// the level before it. A1 has nothing before it, so it is always open.
 export default function KursGate({
-  lektionId,
-  vorherige,
+  level,
+  vorheriges,
   children,
 }: {
-  lektionId: string;
-  vorherige: string[];
+  level: string;
+  vorheriges: string | null;
   children: React.ReactNode;
 }) {
   const [state, setState] = useState<"wait" | "open" | "locked">("wait");
 
   useEffect(() => {
-    const check = () => setState(istOffen(lektionId, vorherige) ? "open" : "locked");
+    const check = () => {
+      if (!vorheriges) return setState("open");
+      setState(levelBestanden(vorheriges) ? "open" : "locked");
+    };
     check();
     window.addEventListener("pruffit:kurs", check);
     return () => window.removeEventListener("pruffit:kurs", check);
-  }, [lektionId, vorherige]);
+  }, [vorheriges]);
 
   if (state === "locked") {
     return (
       <div className="rounded-2xl border border-slate-200 bg-white p-6 text-center">
-        <p className="text-sm font-bold text-slate-900">الدرس ده مقفول</p>
+        <p className="text-sm font-bold text-slate-900">مستوى {level} مقفول</p>
         <p className="mt-2 text-sm leading-7 text-slate-600">
-          الدرس بيفتح لما تخلص اللي قبله. خلّص تمرين الدرس السابق وبعدها هيفتح لوحده.
+          المستوى بيفتح لما تعدّي امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}. كل دروس المستوى اللي عدّيته
+          مفتوحة، فتقدر ترجع لأي درس فيهم.
         </p>
         <Link
-          href="/kurs"
+          href={`/kurs/pruefung/${(vorheriges ?? "a1").toLowerCase()}`}
           className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
         >
+          امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}
+        </Link>
+        <Link href="/kurs" className="mt-3 block text-xs font-semibold text-slate-600 underline">
           رجوع لقايمة الدروس
         </Link>
       </div>

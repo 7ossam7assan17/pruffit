@@ -171,18 +171,65 @@ export function primeAudio(): void {
   }
 }
 
+// Safari ignores preload on <audio> and only starts the download on the tap.
+// So a clip near the screen is fetched and decoded into memory here; the tap
+// then plays a buffer that is already in RAM, with no network in the way.
+let audiokontext: AudioContext | null = null;
+const puffer = new Map<string, AudioBuffer>();
+const laeuft = new Set<string>();
+
+function kontext(): AudioContext | null {
+  if (typeof window === "undefined") return null;
+  if (audiokontext) return audiokontext;
+  const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctor) return null;
+  try {
+    audiokontext = new Ctor();
+  } catch {
+    audiokontext = null;
+  }
+  return audiokontext;
+}
+
 export async function preloadClip(text: string): Promise<void> {
   if (typeof window === "undefined" || !text) return;
   const url = await clipFor(text);
-  if (!url || vorgeladen.has(url)) return;
-  const el = new Audio();
-  el.preload = "auto";
-  el.setAttribute("playsinline", "");
-  el.src = url;
-  vorgeladen.set(url, el);
-  if (vorgeladen.size > 40) {
-    const erster = vorgeladen.keys().next().value;
-    if (erster) vorgeladen.delete(erster);
+  if (!url) return;
+  if (puffer.has(url) || laeuft.has(url)) return;
+  laeuft.add(url);
+  try {
+    const ctx = kontext();
+    if (!ctx) return;
+    const antwort = await fetch(url, { cache: "force-cache" });
+    if (!antwort.ok) return;
+    const bytes = await antwort.arrayBuffer();
+    const dekodiert = await ctx.decodeAudioData(bytes.slice(0));
+    puffer.set(url, dekodiert);
+  } catch {
+    // decoding can fail on an old browser; the <audio> path stays as fallback
+  } finally {
+    laeuft.delete(url);
+  }
+}
+
+function pufferFuer(url: string): AudioBuffer | null {
+  return puffer.get(url) ?? null;
+}
+
+function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void): boolean {
+  const ctx = kontext();
+  if (!ctx) return false;
+  try {
+    if (ctx.state === "suspended") void ctx.resume();
+    const quelle = ctx.createBufferSource();
+    quelle.buffer = buf;
+    quelle.playbackRate.value = rate;
+    quelle.connect(ctx.destination);
+    quelle.onended = () => onDone?.();
+    quelle.start(0);
+    return true;
+  } catch {
+    return false;
   }
 }
 
@@ -227,6 +274,12 @@ export async function speakGerman(
   // A line the platform already recorded: play the file, no server in the way.
   const clip = await clipFor(text);
   if (clip) {
+    // decoded into memory already: start it with no network and no element
+    const buf = pufferFuer(clip);
+    if (buf && spielePuffer(buf, options.rate ?? 1, onDone)) {
+      speechDetail = "played-buffer";
+      return "audio";
+    }
     // a clip the button already fetched: play that element, not a fresh load
     const bereit = vorgeladen.get(clip);
     const quelle = bereit ?? el;
