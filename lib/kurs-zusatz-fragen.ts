@@ -78,10 +78,17 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
   if (optionen.length < 4) return null;
   const falsch = optionen.filter((form) => form !== richtig).slice(0, 3);
   const options = mischen([richtig, ...falsch], `${verb.verb}-${person}`);
+  // Each option is one person's form, so the Arabic under it says whose form it
+  // is. An empty line here reads as a broken translation button.
+  const personenAr: Record<string, string> = { ich: "أنا", du: "انت", er: "هو", wir: "احنا", ihr: "انتم", sie: "هم" };
+  const wer = (form: string) =>
+    PERSONEN.filter((p) => verb[p] === form)
+      .map((p) => personenAr[p] ?? p)
+      .join(" / ");
   return {
     q: `«${verb.verb}» مع «${person}» → ___`,
     options,
-    optionsAr: options.map(() => ""),
+    optionsAr: options.map((option) => `صيغة ${wer(option)}`),
     correct: options.indexOf(richtig),
     whyWrong: options.map((option) => (option === richtig ? "" : `الصح مع «${person}»: ${richtig}.`)),
     typ: "verb",
