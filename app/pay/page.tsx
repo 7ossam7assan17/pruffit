@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const STEPS = [
   "حوّل المبلغ على رقم فودافون كاش اللي فوق.",
   "ابعت صورة التحويل على واتساب بنفس الرقم.",
-  "هيوصلك كود التفعيل على واتساب.",
+  "هيبعتلك كود التفعيل على واتساب.",
   "افتح صفحة تفعيل الكود واكتبه، والاشتراك بيتفتح فورًا.",
 ];
 
@@ -31,22 +31,16 @@ export default function PayPage() {
       />
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <p className="text-xs font-semibold text-slate-500">باقة 3 شهور</p>
-            {founding ? (
-              <p className="mt-1 text-xs text-slate-500">
-                <span className="line-through">{price} ج.م</span> · عرض أول {founding.accountLimit} حساب
-              </p>
-            ) : null}
-            <p className="mt-1 text-3xl font-extrabold text-slate-900">
-              {founding ? founding.priceEGP : price} <span className="text-base font-bold">ج.م</span>
-            </p>
-          </div>
-          <p className="text-xs leading-6 text-slate-500">
-            السعر النهائي بيتأكد على واتساب قبل التحويل.
+        <p className="text-xs font-semibold text-slate-500">باقة 3 شهور</p>
+        <p className="mt-1 text-3xl font-extrabold text-slate-900">
+          {founding ? founding.priceEGP : price} <span className="text-base font-bold">ج.م</span>
+        </p>
+        {founding ? (
+          <p className="mt-2 text-sm leading-7 text-slate-600">
+            ده سعر أول {founding.accountLimit} حساب. بعد كده السعر {price} ج.م لنفس الباقة.
           </p>
-        </div>
+        ) : null}
+        <p className="mt-1 text-xs leading-6 text-slate-500">السعر النهائي بيتأكد على واتساب قبل التحويل.</p>
 
         <div className="mt-5">
           <CopyWallet number={MANUAL_PAYMENT.wallet} />
@@ -83,7 +77,10 @@ export default function PayPage() {
       </section>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        الكود بيوصلك خلال دقايق في وقت العمل، وأقصى مدة 12 ساعة.
+        هيبعتلك كود التفعيل أول ما نتأكد من التحويل.
+      </p>
+      <p className="mt-1 text-xs leading-6 text-slate-500">
+        بتراجع التحويلات يدويًا — لو اتأخر عليك الكود اكتب على نفس رقم الواتساب.
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">
