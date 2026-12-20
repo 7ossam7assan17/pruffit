@@ -30,12 +30,12 @@ function Karte({ wort }: { wort: KursWort }) {
             className="min-w-0 flex-1 text-right"
             aria-expanded={offen}
           >
-            <span className="block truncate text-[15px] font-bold leading-6 text-slate-900">
-              <span dir="ltr">{voll}</span>
+            <span className="block text-[15px] font-bold leading-6 text-slate-900">
+              <bdi dir="ltr">{voll}</bdi>
             </span>
             {wort.plural ? (
-              <span dir="ltr" className="mt-0.5 block truncate text-[11px] text-slate-400">
-                {wort.plural}
+              <span className="mt-0.5 block truncate text-[11px] text-slate-400">
+                <bdi dir="ltr">{wort.plural}</bdi>
               </span>
             ) : null}
             <span className="mt-1 block truncate text-[13px] leading-5 text-slate-600">{wort.arabisch}</span>

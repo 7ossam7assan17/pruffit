@@ -58,6 +58,19 @@ function worteVon(namen: string[]): KursWort[] {
   return out;
 }
 
+
+function mitBdi(text: string) {
+  return text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß,./\- ]*[A-Za-zÄÖÜäöüß.])/g).map((teil, index) =>
+    /[A-Za-zÄÖÜäöüß]/.test(teil) ? (
+      <bdi key={index} dir="ltr">
+        {teil}
+      </bdi>
+    ) : (
+      <span key={index}>{teil}</span>
+    ),
+  );
+}
+
 function tabelle(konjugation: KursKonjugation[]) {
   return konjugation.map((verb) => {
     const gruppen: { personen: string[]; form: string }[] = [];
@@ -142,7 +155,7 @@ export default async function LektionPage({ params }: PageProps) {
               <article key={index} className="rounded-2xl border border-slate-200 bg-white p-4">
                 <h3 className="text-base font-bold leading-7 text-slate-900">
                   <span className="text-slate-400">{index + 1}. </span>
-                  {abschnitt.punktAr}
+                  {mitBdi(abschnitt.punktAr)}
                 </h3>
                 <ul className="mt-2 space-y-2">
                   {abschnitt.beispiele.map((beispiel) => (
