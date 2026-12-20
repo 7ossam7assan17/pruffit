@@ -17,7 +17,7 @@ import subprocess
 
 import edge_tts
 
-CLIP_VERSION = "2"
+CLIP_VERSION = "4"
 VOICE = "de-DE-ChristophNeural"
 RATE = "-10%"
 FILTER = ("silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB,"
