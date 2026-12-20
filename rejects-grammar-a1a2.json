@@ -1,0 +1,22 @@
+[
+  {
+    "index": 941,
+    "rule_id": "a1-weil",
+    "reason": "already in another grammar bank"
+  },
+  {
+    "index": 1179,
+    "rule_id": "a2-perfekt-ohne-ge",
+    "reason": "already in another grammar bank"
+  },
+  {
+    "index": 1885,
+    "rule_id": "a2-komparativ-superlativ",
+    "reason": "already in another grammar bank"
+  },
+  {
+    "index": 2029,
+    "rule_id": "a2-infinitiv-zu",
+    "reason": "already in another grammar bank"
+  }
+]

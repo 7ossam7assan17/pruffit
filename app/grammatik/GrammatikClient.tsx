@@ -76,12 +76,32 @@ function wrapLabel(label: string): string[] {
   return [`${label.slice(0, cut)}-`, label.slice(cut)];
 }
 
+// The Arabic rule name is as long as the German one: wrap it over two lines
+// instead of letting it run out of the pill.
+function wrapArabic(label: string): string[] {
+  if (label.length <= 18) return [label];
+  const words = label.split(" ");
+  if (words.length === 1) return [label];
+  let best: string[] | null = null;
+  let bestDiff = Number.POSITIVE_INFINITY;
+  for (let i = 1; i < words.length; i += 1) {
+    const first = words.slice(0, i).join(" ");
+    const second = words.slice(i).join(" ");
+    const diff = Math.abs(first.length - second.length);
+    if (Math.max(first.length, second.length) <= 24 && diff < bestDiff) {
+      bestDiff = diff;
+      best = [first, second];
+    }
+  }
+  return best ?? [label];
+}
+
 const ISLAND_W = 330;
 const GAP_X = 40;
 const GAP_Y = 32;
 const MARGIN = 24;
 const PILL_W = 152;
-const PILL_H = 62;
+const PILL_H = 78;
 const COLS_PER_ISLAND = 2;
 const HEADER_H = 58;
 const PILL_GAP = 12;
@@ -101,6 +121,20 @@ export default function GrammatikClient() {
   }, []);
 
   const [narrow, setNarrow] = useState(false);
+  // Four levels live on one map now: a learner picks the level they are on and
+  // the map lays out only those nodes.
+  const [levelFilter, setLevelFilter] = useState<"all" | "A1" | "A2" | "B1" | "B2">("all");
+  const visible = useMemo(
+    () =>
+      levelFilter === "all"
+        ? KNOTEN
+        : KNOTEN.filter(
+            (node) =>
+              node.level === levelFilter ||
+              (node.level === "B1/B2" && (levelFilter === "B1" || levelFilter === "B2")),
+          ),
+    [levelFilter],
+  );
 
   useEffect(() => {
     const check = () => setNarrow(window.innerWidth < 640);
@@ -123,7 +157,8 @@ export default function GrammatikClient() {
       let y = MARGIN;
       const placed = groupIndexes.map((groupIndex) => {
         const group = GRUPPEN[groupIndex];
-        const nodes = KNOTEN.filter((node) => node.gruppe === group.id);
+        const nodes = visible.filter((node) => node.gruppe === group.id);
+        if (nodes.length === 0) return null;
         const rows = Math.ceil(nodes.length / COLS_PER_ISLAND);
         const height = HEADER_H + rows * (PILL_H + PILL_GAP) + PAD_BOTTOM;
         const x = MARGIN + columnIndex * (islandWidth + GAP_X);
@@ -145,8 +180,8 @@ export default function GrammatikClient() {
 
     const width = MARGIN * 2 + columnCount * islandWidth + (columnCount - 1) * GAP_X;
     const height = MARGIN * 2 + maxColumnHeight;
-    return { islands, width, height };
-  }, [narrow]);
+    return { islands: islands.filter((island) => island !== null), width, height };
+  }, [narrow, visible]);
 
   const openNode = KNOTEN.find((node) => node.id === openId) ?? null;
   const openGroup = openNode ? GRUPPEN.find((group) => group.id === openNode.gruppe) : undefined;
@@ -169,7 +204,7 @@ export default function GrammatikClient() {
       saveResult({
         kind: "grammatik",
         section: "grammatik",
-        level: node.level === "B2" ? "B2" : "B1",
+        level: node.level === "B1/B2" ? "B1" : node.level,
         score: Math.round((next[node.id].correct / next[node.id].total) * 100),
         maxScore: 100,
         detail: { node: node.id },
@@ -197,13 +232,42 @@ export default function GrammatikClient() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">خريطة الجرامر</h1>
           <p className="mt-2 text-sm text-slate-600">
-            كل قواعد B1 وB2 اللي بتجيلك في الامتحان على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب
-            عليها.
+            كل القواعد من A1 لـ B2 على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب عليها.
           </p>
         </div>
         <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
           رجوع لتقدمي
         </Link>
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        <span className="text-sm font-bold text-slate-700">المستوى:</span>
+        {(["all", "A1", "A2", "B1", "B2"] as const).map((value) => {
+          const count =
+            value === "all"
+              ? KNOTEN.length
+              : KNOTEN.filter(
+                  (node) =>
+                    node.level === value ||
+                    (node.level === "B1/B2" && (value === "B1" || value === "B2")),
+                ).length;
+          const active = levelFilter === value;
+          return (
+            <button
+              key={value}
+              type="button"
+              onClick={() => setLevelFilter(value)}
+              aria-pressed={active}
+              className={`min-h-11 rounded-xl border px-4 text-sm font-semibold ${
+                active
+                  ? "border-emerald-700 bg-emerald-700 text-white"
+                  : "border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
+              }`}
+            >
+              {value === "all" ? "الكل" : value} <span className="text-xs opacity-80">({count})</span>
+            </button>
+          );
+        })}
       </div>
 
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
@@ -304,7 +368,7 @@ export default function GrammatikClient() {
                       <text
                         key={line}
                         x={nx + pillWidth / 2}
-                        y={ny + (lines.length === 1 ? 24 : 20 + lineIndex * 15)}
+                        y={ny + (lines.length === 1 ? 26 : 22 + lineIndex * 15)}
                         textAnchor="middle"
                         fontSize={12.5}
                         fontWeight={700}
@@ -314,15 +378,22 @@ export default function GrammatikClient() {
                         {line}
                       </text>
                     ))}
-                    <text
-                      x={nx + pillWidth / 2}
-                      y={ny + (wrapLabel(node.labelDe).length === 1 ? 45 : 53)}
-                      textAnchor="middle"
-                      fontSize={11.5}
-                      fill="#64748b"
-                    >
-                      {node.labelAr}
-                    </text>
+                    {wrapArabic(node.labelAr).map((line, lineIndex, lines) => (
+                      <text
+                        key={line}
+                        x={nx + pillWidth / 2}
+                        y={
+                          ny +
+                          (wrapLabel(node.labelDe).length === 1 ? 46 : 54) +
+                          (lines.length === 2 ? lineIndex * 14 : 0)
+                        }
+                        textAnchor="middle"
+                        fontSize={11.5}
+                        fill="#64748b"
+                      >
+                        {line}
+                      </text>
+                    ))}
                   </g>
                 );
               })}
@@ -435,7 +506,9 @@ export default function GrammatikClient() {
 
                     {answered && (
                       <p className="mt-3 rounded-lg bg-slate-50 p-3 text-sm leading-7 text-slate-700">
-                        {exercise.erklaerung_ar}
+                        {picked !== exercise.correctIndex && exercise.whyWrong?.[picked]
+                          ? exercise.whyWrong[picked]
+                          : exercise.erklaerung_ar}
                       </p>
                     )}
 

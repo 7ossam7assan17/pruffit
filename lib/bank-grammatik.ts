@@ -8,6 +8,8 @@ export interface BankGrammatikFrage {
   options: string[];
   correctIndex: number;
   erklaerung_ar: string;
+  /** One line per option for the wrong picks; empty string for the correct one. */
+  whyWrong?: string[];
 }
 
 export const BANK_GRAMMATIK: BankGrammatikFrage[] = [
