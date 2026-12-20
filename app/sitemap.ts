@@ -2,13 +2,15 @@ import type { MetadataRoute } from "next";
 
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
+import { KURS_LEKTIONEN } from "@/lib/kurs";
 
 const BASE = "https://pruffit.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = [
+  const pages: string[] = [
     "",
     "/pruefung",
+    "/kurs",
     "/einstufung",
     "/lesen",
     "/hoeren",
@@ -29,6 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms",
     "/privacy",
   ];
+  const kursPages = KURS_LEKTIONEN.map((lektion) => ({
+    url: `${BASE}/kurs/${lektion.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+  }));
   const wordPages = ALL_WORTBILDER.map((wort) => ({
     url: `${BASE}/wort/${wordSlug(wort.wort)}`,
     lastModified: new Date(),
@@ -42,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: path === "" ? 1 : 0.7,
     })),
+    ...kursPages,
     ...wordPages,
   ];
 }

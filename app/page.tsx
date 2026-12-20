@@ -107,6 +107,12 @@ export default function HomePage() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <HeroCta />
             <Link
+              href="/kurs"
+              className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
+            >
+              مبتدئ؟ ابدأ من هنا
+            </Link>
+            <Link
               href="/mein-plan"
               className="inline-flex min-h-12 items-center rounded-full border-2 border-[var(--ink)] px-6 text-sm font-bold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-white"
             >
