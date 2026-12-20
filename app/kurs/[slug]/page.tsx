@@ -8,6 +8,7 @@ import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 import KursDialogAudio from "./KursDialogAudio";
+import KursErklaerung from "./KursErklaerung";
 import KursKonjugationTabelle from "./KursKonjugation";
 import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
@@ -59,18 +60,6 @@ function worteVon(namen: string[]): KursWort[] {
   return out;
 }
 
-
-function mitBdi(text: string) {
-  return text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß,./\- ]*[A-Za-zÄÖÜäöüß.])/g).map((teil, index) =>
-    /[A-Za-zÄÖÜäöüß]/.test(teil) ? (
-      <bdi key={index} dir="ltr">
-        {teil}
-      </bdi>
-    ) : (
-      <span key={index}>{teil}</span>
-    ),
-  );
-}
 
 export default async function LektionPage({ params }: PageProps) {
   const { slug } = await params;
@@ -154,31 +143,7 @@ export default async function LektionPage({ params }: PageProps) {
               id: "erklaerung",
               titel: "الشرح",
               zaehler: `${lektion.abschnitte.length} نقاط`,
-              inhalt: (
-                <div className="space-y-3">
-                  {lektion.abschnitte.map((abschnitt, index) => (
-                    <article key={index} className="rounded-xl border border-slate-200 bg-white p-3.5">
-                      <h3 className="text-[15px] font-bold leading-7 text-slate-900">
-                        <span className="text-slate-400">{index + 1}. </span>
-                        {mitBdi(abschnitt.punktAr)}
-                      </h3>
-                      <ul className="mt-2 space-y-2">
-                        {abschnitt.beispiele.map((beispiel) => (
-                          <li key={beispiel.de} className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                            <div className="flex items-start justify-between gap-2">
-                              <p dir="ltr" className="text-right text-[15px] leading-7 text-slate-900">
-                                {beispiel.de}
-                              </p>
-                              <AudioButton text={beispiel.de} label="اسمع" compact />
-                            </div>
-                            <p className="mt-1 text-sm leading-7 text-slate-600">{beispiel.ar}</p>
-                          </li>
-                        ))}
-                      </ul>
-                    </article>
-                  ))}
-                </div>
-              ),
+              inhalt: <KursErklaerung lektionId={lektion.id} abschnitte={lektion.abschnitte} />,
             },
             {
               id: "konjugation",
