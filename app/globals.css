@@ -594,6 +594,7 @@ main.app-home + footer {
 
 .app-search input {
   width: 100%;
+  min-width: 0;
   border: 0;
   outline: 0;
   background: transparent;
@@ -606,7 +607,9 @@ main.app-home + footer {
 }
 
 .app-search-icon {
-  flex: 0 0 auto;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
   color: var(--label);
 }
 
