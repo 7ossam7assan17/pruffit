@@ -157,7 +157,7 @@ export default function KursExam({
       </div>
       <p className="mt-1 text-xs text-slate-500">
         {vorheriges ? `لازم تعدّي ${vorheriges} الأول. ` : ""}
-        النجاح {BESTEHEN}% · {FRAGEN_ZAHL} سؤال من دروس المستوى.
+        {FRAGEN_ZAHL} سؤال بمزيج جديد كل محاولة · النجاح {BESTEHEN}%.
       </p>
 
       <p dir="ltr" className="mt-5 text-right text-[17px] font-semibold leading-8 text-slate-900">

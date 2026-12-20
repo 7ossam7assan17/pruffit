@@ -218,7 +218,7 @@ export default function SatzbauClient() {
           </div>
           <p className="mt-2 text-sm leading-7 text-slate-700">{familie.kurzAr}</p>
           <div className="mt-3 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
-            <p className="text-xs text-slate-500">كل مرة بتفتح الصفحة بتجيلك جملة جديدة من بنك القاعدة دي.</p>
+            <p className="text-xs text-slate-500">كل مرة بتفتح الصفحة بتجيلك جملة من بنك القاعدة دي، مختلفة عن اللي قبلها لحد ما البنك يخلص.</p>
             <button
               type="button"
               onClick={() => neueJmla(familieId)}
