@@ -5,17 +5,24 @@ import Link from "next/link";
 import PageIntro from "@/app/components/PageIntro";
 import FoundingOffer from "@/app/components/FoundingOffer";
 import TransferInstructions from "@/app/components/TransferInstructions";
-import { SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
+import { PLANS, SUBSCRIPTION_FEATURES, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import { myAccess, type Access } from "@/lib/access";
 
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
 // page says that plainly and points at the activation code instead.
 
-const PLAN_LABEL_AR: Record<string, string> = {
-  monthly: "الشهري",
-  quarterly: "3 شهور",
-  yearly: "السنوي",
-};
+// الباقة اللي بتظهر في السطر الأخضر بتتقرأ من نفس المصدر اللي بيحدد تاريخ
+// الانتهاء: عدد الأيام الباقية بيتقارن بمدد الباقات المعرّفة في lib/plans.ts،
+// فلو الحساب 3 شهور بيكتب «3 شهور» مهما كانت القيمة الخام اللي راجعة من الداتابيز.
+function planFromExpiry(expiresAt?: string): string | null {
+  if (!expiresAt) return null;
+  const ms = new Date(expiresAt).getTime() - Date.now();
+  if (!Number.isFinite(ms) || ms <= 0) return null;
+  const daysLeft = Math.ceil(ms / 86_400_000);
+  return PLANS.reduce((best, plan) =>
+    Math.abs(plan.days - daysLeft) < Math.abs(best.days - daysLeft) ? plan : best,
+  ).nameAr;
+}
 
 export default function PreiseClient() {
   const [access, setAccess] = useState<Access | null>(null);
@@ -40,7 +47,7 @@ export default function PreiseClient() {
 
       {subscribed && (
         <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
-          اشتراكك شغّال: باقة {PLAN_LABEL_AR[access?.plan ?? ""] ?? access?.plan}
+          اشتراكك شغّال: باقة {planFromExpiry(access?.expiresAt) ?? access?.plan}
           {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
         </p>
       )}
