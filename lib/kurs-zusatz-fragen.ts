@@ -54,21 +54,6 @@ function artikelFrage(wort: KursWortQuelle): KursFrage | null {
   };
 }
 
-function pluralFrage(wort: KursWortQuelle, andere: string[]): KursFrage | null {
-  if (!wort.plural) return null;
-  const falsch = Array.from(new Set(andere.filter((form) => form && form !== wort.plural))).slice(0, 3);
-  if (falsch.length < 3) return null;
-  const options = mischen([wort.plural, ...falsch], wort.wort);
-  return {
-    q: `الجمع؟ — ${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort} → ___`,
-    options,
-    optionsAr: options.map(() => ""),
-    correct: options.indexOf(wort.plural),
-    whyWrong: options.map((option) => (option === wort.plural ? "" : `الجمع الصح: ${wort.plural}.`)),
-    typ: "wort",
-  };
-}
-
 function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null {
   const verb = lektion.konjugation[index % Math.max(1, lektion.konjugation.length)];
   if (!verb) return null;
@@ -95,7 +80,7 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
   };
 }
 
-function satzFrage(satz: string, index: number): KursFrage | null {
+function satzFrage(satz: string, index: number, arabisch: string): KursFrage | null {
   const teile = satz.split(" ");
   if (teile.length < 4) return null;
   const richtig = satz;
@@ -109,7 +94,7 @@ function satzFrage(satz: string, index: number): KursFrage | null {
   return {
     q: `أنهي ترتيب صح؟`,
     options,
-    optionsAr: options.map(() => ""),
+    optionsAr: options.map(() => arabisch),
     correct: options.indexOf(richtig),
     whyWrong: options.map((option) => (option === richtig ? "" : `الترتيب الصح: ${richtig}`)),
     typ: "regel",
@@ -118,23 +103,18 @@ function satzFrage(satz: string, index: number): KursFrage | null {
 
 export function zusatzFragen(lektion: KursLektion, woerter: KursWortQuelle[]): KursFrage[] {
   const out: KursFrage[] = [];
-  const plurale = woerter.map((wort) => wort.plural ?? "").filter(Boolean);
 
   for (const wort of woerter.slice(0, 6)) {
     const frage = artikelFrage(wort);
-    if (frage) out.push(frage);
-  }
-  for (const wort of woerter.slice(0, 4)) {
-    const frage = pluralFrage(wort, plurale.filter((form) => form !== wort.plural));
     if (frage) out.push(frage);
   }
   for (let i = 0; i < lektion.konjugation.length; i += 1) {
     const frage = konjugationFrage(lektion, i);
     if (frage) out.push(frage);
   }
-  const beispiele = lektion.abschnitte.flatMap((abschnitt) => abschnitt.beispiele.map((b) => b.de));
+  const beispiele = lektion.abschnitte.flatMap((abschnitt) => abschnitt.beispiele);
   for (const [index, satz] of beispiele.slice(0, 4).entries()) {
-    const frage = satzFrage(satz, index);
+    const frage = satzFrage(satz.de, index, satz.ar);
     if (frage) out.push(frage);
   }
   return out;
