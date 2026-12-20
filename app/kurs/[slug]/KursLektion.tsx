@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
 
 import { fertigeLektionen, geleseneSektionen, markiereSektion } from "@/lib/kurs-progress";
 
@@ -10,6 +10,18 @@ export interface KursSektion {
   zaehler: string;
   inhalt: React.ReactNode;
 }
+
+// A section's content marks itself done when the learner actually finishes it:
+// the dialogue when the audio ends, the words when every card was opened, the
+// exercise when the ten questions are answered. Just opening a section is not
+// an achievement, so nothing is ticked on open.
+const SektionContext = createContext<{ fertig: () => void } | null>(null);
+
+export function useSektionFertig() {
+  return useContext(SektionContext);
+}
+
+const SELBST_MELDEND = new Set(["erklaerung", "konjugation"]);
 
 export default function KursLektion({
   lektionId,
@@ -21,6 +33,7 @@ export default function KursLektion({
   const [offen, setOffen] = useState<string | null>(null);
   const [gelesen, setGelesen] = useState<string[]>([]);
   const [fertig, setFertig] = useState(false);
+  const endRef = useRef<HTMLDivElement | null>(null);
   const sektionIds = sektionen.map((sektion) => sektion.id).join(",");
 
   useEffect(() => {
@@ -30,17 +43,28 @@ export default function KursLektion({
     };
     check();
     const hash = window.location.hash.replace("#", "");
-    if (hash && sektionIds.split(",").includes(hash)) {
-      setOffen(hash);
-      markiereSektion(lektionId, hash);
-    }
+    if (hash && sektionIds.split(",").includes(hash)) setOffen(hash);
     window.addEventListener("pruffit:kurs", check);
     return () => window.removeEventListener("pruffit:kurs", check);
   }, [lektionId, sektionIds]);
 
+  // reading sections count as done when their end has actually been on screen
+  useEffect(() => {
+    if (!offen || !SELBST_MELDEND.has(offen)) return;
+    const el = endRef.current;
+    if (!el) return;
+    const beobachter = new IntersectionObserver(
+      (eintraege) => {
+        if (eintraege.some((eintrag) => eintrag.isIntersecting)) markiereSektion(lektionId, offen);
+      },
+      { threshold: 0.6 },
+    );
+    beobachter.observe(el);
+    return () => beobachter.disconnect();
+  }, [offen, lektionId]);
+
   function umschalten(id: string) {
     setOffen((aktuell) => (aktuell === id ? null : id));
-    markiereSektion(lektionId, id);
   }
 
   return (
@@ -92,7 +116,10 @@ export default function KursLektion({
               </button>
             </h2>
             <div id={`inhalt-${sektion.id}`} hidden={!istOffen} className="border-t border-slate-100 px-4 pb-4 pt-4">
-              {sektion.inhalt}
+              <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, sektion.id) }}>
+                {sektion.inhalt}
+              </SektionContext.Provider>
+              <div ref={endRef} aria-hidden="true" className="h-1" />
             </div>
           </section>
         );

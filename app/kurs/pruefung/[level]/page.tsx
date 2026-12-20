@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { LEVELS, examPapier, levelFragen, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
+import { LEVELS, levelFragen, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
 
 import KursExam from "./KursExam";
 
@@ -42,7 +42,7 @@ export default async function LevelExamPage({ params }: PageProps) {
         </Link>
         <span className="text-xs text-slate-500">{upper}</span>
       </div>
-      <KursExam level={upper} fragen={examPapier(upper)} naechstes={naechstes} vorheriges={vorherigesLevel(upper)} />
+      <KursExam level={upper} pool={levelFragen(upper)} naechstes={naechstes} vorheriges={vorherigesLevel(upper)} />
     </main>
   );
 }

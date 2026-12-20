@@ -3,18 +3,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
-import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursKonjugation } from "@/lib/kurs";
+import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
+import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 import KursDialogAudio from "./KursDialogAudio";
+import KursKonjugationTabelle from "./KursKonjugation";
 import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
 import KursQuiz from "./KursQuiz";
 import KursWoerter, { type KursWort } from "./KursWoerter";
 
 const BASE = "https://pruffit.vercel.app";
-const PERSONEN = ["ich", "du", "er", "wir", "ihr", "sie"] as const;
-
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -72,19 +72,6 @@ function mitBdi(text: string) {
   );
 }
 
-function tabelle(konjugation: KursKonjugation[]) {
-  return konjugation.map((verb) => {
-    const gruppen: { personen: string[]; form: string }[] = [];
-    for (const person of PERSONEN) {
-      const form = verb[person];
-      const letzte = gruppen[gruppen.length - 1];
-      if (letzte && letzte.form === form) letzte.personen.push(person);
-      else gruppen.push({ personen: [person], form });
-    }
-    return { verb: verb.verb, gruppen };
-  });
-}
-
 export default async function LektionPage({ params }: PageProps) {
   const { slug } = await params;
   const lektion = lektionBySlug(slug);
@@ -94,7 +81,15 @@ export default async function LektionPage({ params }: PageProps) {
   const extra = worteVon(lektion.extra);
   const naechste = naechsteLektion(lektion);
   const vorherige = KURS_LEKTIONEN.filter((item) => item.nummer < lektion.nummer).map((item) => item.id);
-  const konjugation = tabelle(lektion.konjugation);
+  const levelPool = KURS_LEKTIONEN.filter((item) => item.id.startsWith(lektion.id.slice(0, 2)))
+    .flatMap((item) => item.konjugation)
+    .filter((verb, index, alle) => alle.findIndex((andere) => andere.verb === verb.verb) === index);
+  // the lesson's own ten plus questions built from the same lesson's material:
+  // the quiz draws a different ten out of this bank on every attempt
+  const bank: KursFrageMitKey[] = [
+    ...lektion.fragen.map((frage, index) => ({ ...frage, key: `${lektion.id}-${index}` })),
+    ...zusatzFragen(lektion, [...kern, ...extra]).map((frage, index) => ({ ...frage, key: `${lektion.id}-z${index}` })),
+  ];
 
   return (
     <main dir="rtl" className="mx-auto w-full max-w-3xl px-4 py-8">
@@ -190,29 +185,7 @@ export default async function LektionPage({ params }: PageProps) {
               titel: "التصريف",
               zaehler: `${lektion.konjugation.length} أفعال`,
               inhalt: (
-                <div className="space-y-3">
-                  {konjugation.map((verb) => (
-                    <div key={verb.verb} className="overflow-hidden rounded-xl border border-slate-200">
-                      <p dir="ltr" className="bg-slate-100 px-3 py-2 text-right text-sm font-bold text-slate-900">
-                        {verb.verb}
-                      </p>
-                      <table className="w-full text-sm">
-                        <tbody>
-                          {verb.gruppen.map((gruppe) => (
-                            <tr key={gruppe.personen.join("-")} className="border-t border-slate-100">
-                              <th scope="row" dir="ltr" className="w-1/2 px-3 py-2 text-left font-medium text-slate-500">
-                                {gruppe.personen.join(" / ")}
-                              </th>
-                              <td dir="ltr" className="px-3 py-2 text-left font-semibold text-slate-900">
-                                {gruppe.form}
-                              </td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  ))}
-                </div>
+                <KursKonjugationTabelle lektionId={lektion.id} eigene={lektion.konjugation} pool={levelPool} anzahl={4} />
               ),
             },
             {
@@ -221,19 +194,31 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${kern.length + extra.length} كلمة`,
               inhalt: (
                 <div className="space-y-5">
-                  <KursWoerter titel={`كلمات أساسية (${kern.length})`} worte={kern} />
-                  {extra.length ? <KursWoerter titel={`كلمات إضافية (${extra.length})`} worte={extra} /> : null}
+                  <KursWoerter
+                    titel={`كلمات أساسية (${kern.length})`}
+                    worte={kern}
+                    lektionId={lektion.id}
+                    gesamt={kern.length + extra.length}
+                  />
+                  {extra.length ? (
+                    <KursWoerter
+                      titel={`كلمات إضافية (${extra.length})`}
+                      worte={extra}
+                      lektionId={lektion.id}
+                      gesamt={kern.length + extra.length}
+                    />
+                  ) : null}
                 </div>
               ),
             },
             {
               id: "uebung",
               titel: "التمرين",
-              zaehler: `${lektion.fragen.length} أسئلة`,
+              zaehler: "10 أسئلة",
               inhalt: (
                 <KursQuiz
                   lektionId={lektion.id}
-                  fragen={lektion.fragen}
+                  bank={bank}
                   naechsterSlug={naechste?.slug}
                   naechsterTitel={naechste ? `${naechste.nummer}. ${naechste.titelAr}` : undefined}
                 />

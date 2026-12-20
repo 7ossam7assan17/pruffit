@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { bestandeneLevel, markiereLevelBestanden } from "@/lib/kurs-progress";
+import { zieheAus } from "@/lib/rotation";
 import { BESTEHEN, FRAGEN_ZAHL, type ExamFrage, type KursLevel } from "@/lib/kurs-exam";
 
 const TYP_LABEL: Record<string, string> = {
@@ -15,32 +16,48 @@ const TYP_LABEL: Record<string, string> = {
 
 export default function KursExam({
   level,
-  fragen,
+  pool,
   naechstes,
   vorheriges,
 }: {
   level: KursLevel;
-  fragen: ExamFrage[];
+  pool: ExamFrage[];
   naechstes: KursLevel | null;
   vorheriges: KursLevel | null;
 }) {
+  const [fragen, setFragen] = useState<ExamFrage[] | null>(null);
   const [index, setIndex] = useState(0);
   const [antworten, setAntworten] = useState<Record<number, number>>({});
   const [fertig, setFertig] = useState(false);
   const [bestanden, setBestanden] = useState(false);
 
-  const frage = fragen[index];
-  const gewaehlt = antworten[index];
+  // a fresh 25 from the level's bank on every attempt, never the ones from the
+  // attempt before; the draw stays put while the learner works on this paper
+  useEffect(() => {
+    setFragen(zieheAus(`exam-${level}`, pool, (item) => item.key, FRAGEN_ZAHL));
+  }, [level, pool]);
 
   useEffect(() => {
     setBestanden(bestandeneLevel().includes(level));
   }, [level]);
+
+  if (!fragen) {
+    return (
+      <p className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-500">
+        بنجهّز ورقة الامتحان…
+      </p>
+    );
+  }
+
+  const frage = fragen[index];
+  const gewaehlt = antworten[index];
 
   function waehlen(option: number) {
     setAntworten((value) => ({ ...value, [index]: option }));
   }
 
   function weiter() {
+    if (!fragen) return;
     if (index + 1 >= fragen.length) {
       const richtig = fragen.reduce((sum, item, i) => (antworten[i] === item.correct ? sum + 1 : sum), 0);
       const prozent = Math.round((richtig / fragen.length) * 100);

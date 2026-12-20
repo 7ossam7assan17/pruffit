@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { markiereFertig } from "@/lib/kurs-progress";
-import type { KursFrage } from "@/lib/kurs";
+import { zieheAus } from "@/lib/rotation";
+import type { KursFrage, KursFrageMitKey } from "@/lib/kurs";
 
 const TYP_LABEL: Record<KursFrage["typ"], string> = {
   wort: "كلمة",
@@ -15,30 +16,39 @@ const TYP_LABEL: Record<KursFrage["typ"], string> = {
 
 export default function KursQuiz({
   lektionId,
-  fragen,
+  bank,
+  anzahl = 10,
   naechsterSlug,
   naechsterTitel,
 }: {
   lektionId: string;
-  fragen: KursFrage[];
+  bank: KursFrageMitKey[];
+  anzahl?: number;
   naechsterSlug?: string;
   naechsterTitel?: string;
 }) {
+  const [fragen, setFragen] = useState<KursFrageMitKey[] | null>(null);
   const [gestartet, setGestartet] = useState(false);
   const [index, setIndex] = useState(0);
   const [gewaehlt, setGewaehlt] = useState<number | null>(null);
   const [richtig, setRichtig] = useState(0);
   const [fertig, setFertig] = useState(false);
 
-  const frage = fragen[index];
+  // a different ten on every attempt, never the ten from the attempt before
+  useEffect(() => {
+    setFragen(zieheAus(`quiz-${lektionId}`, bank, (item) => item.key, anzahl));
+  }, [lektionId, bank, anzahl]);
+
+  const frage = fragen ? fragen[index] : undefined;
 
   function waehlen(option: number) {
-    if (gewaehlt !== null) return;
+    if (gewaehlt !== null || !frage) return;
     setGewaehlt(option);
     if (option === frage.correct) setRichtig((value) => value + 1);
   }
 
   function weiter() {
+    if (!fragen) return;
     if (index + 1 >= fragen.length) {
       markiereFertig(lektionId);
       setFertig(true);
@@ -46,6 +56,14 @@ export default function KursQuiz({
     }
     setIndex((value) => value + 1);
     setGewaehlt(null);
+  }
+
+  if (!fragen) {
+    return <p className="text-sm text-slate-500">بنجهّز الأسئلة…</p>;
+  }
+
+  if (!frage) {
+    return <p className="text-sm text-slate-500">بنجهّز الأسئلة…</p>;
   }
 
   if (!gestartet) {

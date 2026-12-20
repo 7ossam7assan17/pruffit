@@ -1,9 +1,40 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import AudioButton from "@/app/components/AudioButton";
 import { emojiFor } from "@/lib/wort-emoji";
+import { mischen } from "@/lib/rotation";
+import { useSektionFertig } from "./KursLektion";
+
+const GESEHEN_KEY = "pruffit.kurs.woerter.v1";
+
+function gelesen(lektionId: string): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(GESEHEN_KEY);
+    const alle = raw ? (JSON.parse(raw) as Record<string, unknown>) : {};
+    const liste = alle?.[lektionId];
+    return Array.isArray(liste) ? liste.filter((item): item is string => typeof item === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+function merke(lektionId: string, wortId: string): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(GESEHEN_KEY);
+    const alle = raw ? (JSON.parse(raw) as Record<string, unknown>) : {};
+    const liste = Array.isArray(alle?.[lektionId]) ? (alle[lektionId] as string[]) : [];
+    if (liste.includes(wortId)) return liste;
+    const neu = [...liste, wortId];
+    window.localStorage.setItem(GESEHEN_KEY, JSON.stringify({ ...alle, [lektionId]: neu }));
+    return neu;
+  } catch {
+    return [];
+  }
+}
 
 export interface KursWort {
   id: string;
@@ -16,9 +47,15 @@ export interface KursWort {
   thema: string;
 }
 
-function Karte({ wort }: { wort: KursWort }) {
+function Karte({ wort, onOeffnen }: { wort: KursWort; onOeffnen: () => void }) {
   const [offen, setOffen] = useState(false);
   const voll = `${wort.artikel ? `${wort.artikel} ` : ""}${wort.wort}`;
+
+  function toggle() {
+    const neu = !offen;
+    setOffen(neu);
+    if (neu) onOeffnen();
+  }
 
   return (
     <li className="min-w-0">
@@ -26,7 +63,7 @@ function Karte({ wort }: { wort: KursWort }) {
         <div className="flex items-start gap-1.5">
           <button
             type="button"
-            onClick={() => setOffen((value) => !value)}
+            onClick={toggle}
             className="min-w-0 flex-1 text-right"
             aria-expanded={offen}
           >
@@ -59,13 +96,36 @@ function Karte({ wort }: { wort: KursWort }) {
   );
 }
 
-export default function KursWoerter({ titel, worte }: { titel: string; worte: KursWort[] }) {
+export default function KursWoerter({
+  titel,
+  worte,
+  lektionId,
+  gesamt,
+}: {
+  titel: string;
+  worte: KursWort[];
+  lektionId: string;
+  gesamt: number;
+}) {
+  const sektion = useSektionFertig();
+  const [reihe, setReihe] = useState<KursWort[]>(worte);
+
+  // the cards come in a different order on every visit
+  useEffect(() => {
+    setReihe(mischen(worte, `${lektionId}:${titel}:${Date.now()}`));
+  }, [worte, lektionId, titel]);
+
+  function geoeffnet(wortId: string) {
+    const liste = merke(lektionId, wortId);
+    if (gesamt > 0 && liste.length >= gesamt) sektion?.fertig();
+  }
+
   return (
     <section aria-label={titel}>
       <h3 className="text-sm font-bold text-slate-900">{titel}</h3>
       <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-        {worte.map((wort) => (
-          <Karte key={wort.id} wort={wort} />
+        {reihe.map((wort) => (
+          <Karte key={wort.id} wort={wort} onOeffnen={() => geoeffnet(wort.id)} />
         ))}
       </ul>
     </section>

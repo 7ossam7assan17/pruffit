@@ -36,6 +36,11 @@ export interface KursDialogZeile {
   ar: string;
 }
 
+export interface KursFrageMitKey extends KursFrage {
+  /** Stable id for the rotation memory: the same question keeps the same key. */
+  key: string;
+}
+
 export interface KursLektion {
   id: string;
   slug: string;
