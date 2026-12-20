@@ -25,7 +25,7 @@ export const WORTBILDER_NATUR = makeWortbilder("natur", [
   ["flussdelta", "Flussdelta", "das", "Flussdeltas", "دلتا النهر", "B2", "Im Flussdelta teilt sich der Fluss in mehrere Arme.", "في الدلتا النهر بيتفرّع لكذا فرع."],
   ["gletscher", "Gletscher", "der", "Gletscher", "نهر جليدي", "B2", "Der Gletscher zieht sich seit Jahren zurück.", "النهر الجليدي بيتراجع بقاله سنين."],
   ["gebirgspass", "Gebirgspass", "der", "Gebirgspässe", "ممر جبلي", "B2", "Der Gebirgspass bleibt im Winter oft gesperrt.", "الممر الجبلي بيفضل مقفول كتير في الشتا."],
-  ["gezeiten", "Gezeiten", "die", "", "المدّ والجزر", "B2", "Die Gezeiten bestimmen, wann das Watt frei liegt.", "المدّ والجزر بيحددوا إمتى أرض الساحل تبان."],
+  ["gezeiten", "Gezeiten", "die", "-", "المدّ والجزر", "B2", "Die Gezeiten bestimmen, wann das Watt frei liegt.", "المدّ والجزر بيحددوا إمتى أرض الساحل تبان."],
 ]);
 
 export const WORTBILDER_TIERE = makeWortbilder("tiere", [

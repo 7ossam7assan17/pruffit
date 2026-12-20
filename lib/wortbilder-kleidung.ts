@@ -25,7 +25,7 @@ const words: WordRow[] = [
   ["warnweste", "Warnweste", "die", "Warnwesten", "فيست فسفوري عاكس", "B2", "Bei der Panne zog sie zuerst die Warnweste an.", "لما العربية عطلت، لبست الفيست العاكس الأول."],
   ["schnittmuster", "Schnittmuster", "das", "Schnittmuster", "باترون تفصيل", "B2", "Ich übertrage das Schnittmuster auf den Stoff.", "بنقل الباترون على القماش."],
   ["nahtzugabe", "Nahtzugabe", "die", "Nahtzugaben", "الزيادة اللي بتتساب للخياطة", "B2", "Lass rund um das Schnittmuster einen Zentimeter Nahtzugabe.", "سيب سنتيمتر زيادة حوالين الباترون عشان الخياطة."],
-  ["schutzkleidung", "Schutzkleidung", "die", "", "لبس حماية", "B2", "Im Labor ist Schutzkleidung vorgeschrieben.", "في المعمل لازم تلبس لبس حماية."],
+  ["schutzkleidung", "Schutzkleidung", "die", "-", "لبس حماية", "B2", "Im Labor ist Schutzkleidung vorgeschrieben.", "في المعمل لازم تلبس لبس حماية."],
 ];
 
 export const WORTBILDER_KLEIDUNG = makeWortbilder("kleidung", words);

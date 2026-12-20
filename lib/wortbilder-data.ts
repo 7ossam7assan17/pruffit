@@ -106,7 +106,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "krankenhaus", wort: "Krankenhaus", artikel: "das", plural: "Krankenhäuser", arabisch: "مستشفى", niveau: "A2", thema: "gesundheit", icon: "krankenhaus", beispiel: "Er liegt seit gestern im Krankenhaus.", beispielAr: "هو في المستشفى من امبارح." },
   { id: "tablette", wort: "Tablette", artikel: "die", plural: "Tabletten", arabisch: "حبة دواء", niveau: "A2", thema: "gesundheit", icon: "tablette", beispiel: "Nehmen Sie die Tablette nach dem Essen.", beispielAr: "خد الحبة بعد الأكل." },
   { id: "krankenkasse", wort: "Krankenkasse", artikel: "die", plural: "Krankenkassen", arabisch: "شركة التأمين الصحي", niveau: "B1", thema: "gesundheit", icon: "karte", beispiel: "Die Krankenkasse zahlt die Behandlung.", beispielAr: "شركة التأمين بتدفع العلاج." },
-  { id: "schmerzen", wort: "Schmerzen", artikel: "die", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
+  { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
   { id: "rezept", wort: "Rezept", artikel: "das", plural: "Rezepte", arabisch: "روشتة", niveau: "A2", thema: "gesundheit", icon: "rezept", beispiel: "Der Arzt schreibt mir ein Rezept.", beispielAr: "الدكتور بيكتبلي روشتة." },
   { id: "apotheke", wort: "Apotheke", artikel: "die", plural: "Apotheken", arabisch: "صيدلية", niveau: "A2", thema: "gesundheit", icon: "apotheke", beispiel: "Die Apotheke ist bis zwanzig Uhr offen.", beispielAr: "الصيدلية فاتحة لحد تمانية بالليل." },
 
@@ -116,7 +116,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "verspaetung", wort: "Verspätung", artikel: "die", plural: "Verspätungen", arabisch: "تأخير", niveau: "A2", thema: "reisen", icon: "uhr", beispiel: "Der Zug hat zwanzig Minuten Verspätung.", beispielAr: "القطر متأخر عشرين دقيقة." },
   { id: "flugzeug", wort: "Flugzeug", artikel: "das", plural: "Flugzeuge", arabisch: "طيارة", niveau: "A2", thema: "reisen", icon: "flugzeug", beispiel: "Das Flugzeug landet um 14 Uhr.", beispielAr: "الطيارة بتنزل الساعة ٢ الظهر." },
   { id: "hotel", wort: "Hotel", artikel: "das", plural: "Hotels", arabisch: "فندق", niveau: "A2", thema: "reisen", icon: "hotel", beispiel: "Wir haben ein Hotel am Strand gebucht.", beispielAr: "حجزنا فندق على البحر." },
-  { id: "gepaeck", wort: "Gepäck", artikel: "das", arabisch: "شنط السفر", niveau: "B1", thema: "reisen", icon: "koffer", beispiel: "Mein Gepäck ist leider nicht angekommen.", beispielAr: "للأسف شنطي مجاتش." },
+  { id: "gepaeck", wort: "Gepäck", artikel: "das", plural: "-", arabisch: "شنط السفر", niveau: "B1", thema: "reisen", icon: "koffer", beispiel: "Mein Gepäck ist leider nicht angekommen.", beispielAr: "للأسف شنطي مجاتش." },
   { id: "reise", wort: "Reise", artikel: "die", plural: "Reisen", arabisch: "رحلة", niveau: "A2", thema: "reisen", icon: "karte", beispiel: "Die Reise nach Berlin dauert vier Stunden.", beispielAr: "الرحلة لبرلين بتاخد أربع ساعات." },
   { id: "ausweis", wort: "Ausweis", artikel: "der", plural: "Ausweise", arabisch: "بطاقة هوية", niveau: "B1", thema: "reisen", icon: "karte", beispiel: "Am Flughafen brauchen Sie einen Ausweis.", beispielAr: "في المطار محتاج بطاقة هوية." },
 
@@ -134,7 +134,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "rechnung", wort: "Rechnung", artikel: "die", plural: "Rechnungen", arabisch: "فاتورة", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Kann ich die Rechnung bitte mitnehmen?", beispielAr: "ممكن آخد الفاتورة لو سمحت؟" },
   { id: "kasse", wort: "Kasse", artikel: "die", plural: "Kassen", arabisch: "الكاشير (الصندوق)", niveau: "A2", thema: "einkaufen", icon: "kasse", beispiel: "Bitte zahlen Sie an der Kasse.", beispielAr: "لو سمحت ادفع عند الكاشير." },
   { id: "rabatt", wort: "Rabatt", artikel: "der", plural: "Rabatte", arabisch: "خصم", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Auf diese Jacke gibt es 20 Prozent Rabatt.", beispielAr: "على الجاكيت دي خصم ٢٠ في المية." },
-  { id: "umtausch", wort: "Umtausch", artikel: "der", arabisch: "استبدال", niveau: "B1", thema: "einkaufen", icon: "umtausch", beispiel: "Der Umtausch ist nur mit Kassenbon möglich.", beispielAr: "الاستبدال بفاتورة بس." },
+  { id: "umtausch", wort: "Umtausch", artikel: "der", plural: "Umtausche", arabisch: "استبدال", niveau: "B1", thema: "einkaufen", icon: "umtausch", beispiel: "Der Umtausch ist nur mit Kassenbon möglich.", beispielAr: "الاستبدال بفاتورة بس." },
   { id: "kassenbon", wort: "Kassenbon", artikel: "der", plural: "Kassenbons", arabisch: "إيصال", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Den Kassenbon brauchen Sie beim Umtausch.", beispielAr: "الإيصال هتحتاجه وقت الاستبدال." },
   { id: "angebot", wort: "Angebot", artikel: "das", plural: "Angebote", arabisch: "عرض", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Diese Woche ist Milch im Angebot.", beispielAr: "الأسبوع ده اللبن عليه عرض." },
   { id: "lieferung", wort: "Lieferung", artikel: "die", plural: "Lieferungen", arabisch: "توصيل", niveau: "B1", thema: "einkaufen", icon: "paket", beispiel: "Die Lieferung kommt am Dienstag.", beispielAr: "التوصيل بييجي يوم الثلاثاء." },
@@ -154,10 +154,10 @@ export const WORTBILDER: Wortbild[] = [
   { id: "verabredung", wort: "Verabredung", artikel: "die", plural: "Verabredungen", arabisch: "ميعاد/اتفاق", niveau: "A2", thema: "alltag", icon: "gespraech", beispiel: "Ich habe heute Abend eine Verabredung.", beispielAr: "عندي ميعاد النهاردة بالليل." },
   { id: "besorgung", wort: "Besorgung", artikel: "die", plural: "Besorgungen", arabisch: "مشاوير", niveau: "B1", thema: "alltag", icon: "tasche", beispiel: "Ich mache noch schnell die Besorgungen.", beispielAr: "هخلص المشاوير بسرعة." },
   { id: "nachricht", wort: "Nachricht", artikel: "die", plural: "Nachrichten", arabisch: "رسالة", niveau: "A2", thema: "alltag", icon: "handy", beispiel: "Ich habe dir eine Nachricht geschickt.", beispielAr: "بعتنلك رسالة." },
-  { id: "verkehr", wort: "Verkehr", artikel: "der", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "النهاردة المرور كتير في البلد." },
-  { id: "wetter", wort: "Wetter", artikel: "das", arabisch: "جو", niveau: "A2", thema: "alltag", icon: "wetter", beispiel: "Das Wetter ist morgen besser.", beispielAr: "الجو بكرة أحسن." },
-  { id: "laerm", wort: "Lärm", artikel: "der", arabisch: "إزعاج", niveau: "B1", thema: "alltag", icon: "lautsprecher", beispiel: "Der Lärm von der Straße stört mich.", beispielAr: "إزعاج الشارع بيضايقني." },
-  { id: "muell", wort: "Müll", artikel: "der", arabisch: "زبالة", niveau: "A2", thema: "alltag", icon: "muell", beispiel: "Der Müll wird dienstags abgeholt.", beispielAr: "الزبالة بتتلم يوم الثلاثاء." },
+  { id: "verkehr", wort: "Verkehr", artikel: "der", plural: "-", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "النهاردة المرور كتير في البلد." },
+  { id: "wetter", wort: "Wetter", artikel: "das", plural: "-", arabisch: "جو", niveau: "A2", thema: "alltag", icon: "wetter", beispiel: "Das Wetter ist morgen besser.", beispielAr: "الجو بكرة أحسن." },
+  { id: "laerm", wort: "Lärm", artikel: "der", plural: "-", arabisch: "إزعاج", niveau: "B1", thema: "alltag", icon: "lautsprecher", beispiel: "Der Lärm von der Straße stört mich.", beispielAr: "إزعاج الشارع بيضايقني." },
+  { id: "muell", wort: "Müll", artikel: "der", plural: "-", arabisch: "زبالة", niveau: "A2", thema: "alltag", icon: "muell", beispiel: "Der Müll wird dienstags abgeholt.", beispielAr: "الزبالة بتتلم يوم الثلاثاء." },
   { id: "nachbarin", wort: "Nachbarin", artikel: "die", plural: "Nachbarinnen", arabisch: "جارة", niveau: "A2", thema: "alltag", icon: "person", beispiel: "Meine Nachbarin gießt die Blumen.", beispielAr: "جارتي بتسقي الزرع." },
 ];
 
