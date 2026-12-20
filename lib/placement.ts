@@ -15,6 +15,7 @@ export interface PlacementQuestion {
   level: PlacementLevel;
   prompt: string;
   options: string[];
+  optionsAr?: string[];
   correctIndex: number;
   topic: string;
   skill: PlacementSkill;

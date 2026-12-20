@@ -41,7 +41,7 @@ const TEMPLATES: Record<SectionKey, Record<string, unknown>> = {
     items: [
       {
         question: "…?",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "شرح الإجابة بالعربي.",
       },

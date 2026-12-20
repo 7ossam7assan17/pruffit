@@ -10,7 +10,8 @@
     "cf:build": "CF_BUILD=1 opennextjs-cloudflare build",
     "cf:preview": "CF_BUILD=1 opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf:deploy": "CF_BUILD=1 opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "check": "node scripts/check-content.mjs"
+    "check": "node scripts/check-content.mjs",
+    "prebuild": "node scripts/check-content.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

@@ -16,7 +16,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b1-1-a",
         question: "An dem Fahrrad wurde das Hinterrad ausgetauscht.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الورشة قالت إنها غيّرت العجلة الخلفية (das Hinterrad ausgetauscht).",
       },
@@ -41,7 +41,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b1-2-a",
         question: "Das Medikament kann man heute abholen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الدوا مش موجود، هييجي بكره مع التوريد.",
       },
@@ -66,7 +66,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b1-3-a",
         question: "Die Bibliothek schließt heute früher als sonst.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — هتقفل ٥ بدل الموعد المعتاد، بسبب فعالية في القاعة.",
       },
@@ -95,7 +95,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b1-4-a",
         question: "Der Kurs findet diese Woche in der Turnhalle statt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — القاعة محجوزة لبطولة، فالكورس في أوضة ٢ الدور الأول.",
       },
@@ -120,7 +120,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b1-5-a",
         question: "Frau Aydin muss 22 Euro im Monat bezahlen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — هي طالبة، فبتدفع ١٤ يورو مش ٢٢.",
       },
@@ -145,7 +145,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b2-1-a",
         question: "Die Züge fahren heute nur bis Brühl.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — بسبب الورش، الـRE 5 بيقف في Brühl.",
       },
@@ -170,7 +170,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b2-2-a",
         question: "Der Platz beginnt im August.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — من أغسطس مفيش مكان؛ المكان المتاح بيبدأ أكتوبر.",
       },
@@ -199,7 +199,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b2-3-a",
         question: "Schnelle Wechsel zwischen den Schichten sind besonders ungünstig.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المحاضر قال إن التبديل السريع بين الشيفتات أخطر حاجة.",
       },
@@ -253,7 +253,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
       {
         id: "x3-b2-5-a",
         question: "Nach dem 15. Januar ist eine Anmeldung noch möglich.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — التسجيل بيقفل ١٥ يناير ٢٣:٥٩، وبعده مفيش أي تعديل.",
       },

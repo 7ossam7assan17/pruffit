@@ -15,7 +15,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
       {
         id: "b2-6-a",
         question: "Der Flug startet von Gate B12.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — البوابة اتغيرت من B12 لـA7.",
       },
@@ -40,7 +40,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
       {
         id: "b2-7-a",
         question: "Der Termin am Mittwoch findet nicht statt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المعاينة اتلغت لأن الساكن عيان.",
       },
@@ -65,7 +65,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
       {
         id: "b2-8-a",
         question: "Die Sammlung des 19. Jahrhunderts schließt heute früher.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — بتقفل النهاردة الساعة ٤ بسبب معرض خاص.",
       },

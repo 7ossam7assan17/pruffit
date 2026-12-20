@@ -6,6 +6,7 @@ export interface HoerenItem {
   id: string;
   question: string;
   options: string[];
+  optionsAr?: string[];
   correctIndex: number;
   explanation_ar: string;
 }
@@ -38,7 +39,7 @@ export const TEXTS: HoerenText[] = [
       {
         id: "t1-a",
         question: "Der Zug fährt heute von Gleis 7 ab.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الإعلان بيقول إن القطر هيمشي من رصيف ١٢ مش ٧.",
       },
@@ -63,7 +64,7 @@ export const TEXTS: HoerenText[] = [
       {
         id: "t2-a",
         question: "Der Kurs findet dreimal pro Woche statt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الكورس مرتين في الأسبوع: الثلاثاء والخميس (zweimal pro Woche).",
       },
@@ -88,7 +89,7 @@ export const TEXTS: HoerenText[] = [
       {
         id: "t3-a",
         question: "Das Geschäft schließt heute früher als sonst.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المحل بيقفل الساعة ٦ النهارده بدل ٨.",
       },
@@ -113,7 +114,7 @@ export const TEXTS: HoerenText[] = [
       {
         id: "t4-a",
         question: "Nadia sagt das Treffen für morgen ab.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — قالت إنها مش هتقدر تيجي بكرة.",
       },
@@ -138,7 +139,7 @@ export const TEXTS: HoerenText[] = [
       {
         id: "t5-a",
         question: "Der Stau ist etwa acht Kilometer lang.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — sagte acht Kilometern Länge.",
       },
@@ -171,7 +172,7 @@ export const TEXTS_B2: HoerenText[] = [
       {
         id: "b2-1-a",
         question: "Am Wochenende öffnet das Studio schon um sechs Uhr.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — في الويك إند المواعيد زي ما هي: من ٩ لـ٢٠. الساعة ٦ دي في أيام الأسبوع بس.",
       },
@@ -232,7 +233,7 @@ export const TEXTS_B2: HoerenText[] = [
       {
         id: "b2-3-a",
         question: "Die Präsentation ist noch nicht fertig.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — العرض جاهز، الناقص بس أرقام المحاسبة.",
       },
@@ -324,21 +325,21 @@ export const TEXTS_TEIL3: HoerenText[] = [
       {
         id: "b1t3-1-a",
         question: "Nadja kann morgen nicht zum Treffen kommen, weil sie krank ist.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — مديرها هو اللي تعب، وهي هتاخد الشيفت الصبح.",
       },
       {
         id: "b1t3-1-b",
         question: "Nadja schlägt Freitag um sechs im Café am Markt vor.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — اقترحت الجمعة الساعة ستة في القهوة اللي جنب السوق.",
       },
       {
         id: "b1t3-1-c",
         question: "Nadja möchte das Treffen in der Sprachschule machen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — قالت Café am Markt، مش المدرسة.",
       },
@@ -356,28 +357,28 @@ export const TEXTS_TEIL3: HoerenText[] = [
       {
         id: "b1t3-2-a",
         question: "Das Schwimmbad schließt heute ausnahmsweise schon um 19 Uhr.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الإعلان بيقول إنه يقفل النهاردة بدري الساعة سبعة.",
       },
       {
         id: "b1t3-2-b",
         question: "Die Gäste müssen das Becken zehn Minuten vorher verlassen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — مطلوب يسيبوا الحوض قبلها بخمستاشر دقيقة.",
       },
       {
         id: "b1t3-2-c",
         question: "Die Jahreskarten verlieren ihre Gültigkeit.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الإعلان بيطمن إن الكروت السنوية مش هتتأثر.",
       },
       {
         id: "b1t3-2-d",
         question: "Das Sportbecken ist morgen früh geöffnet.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — حوض الرياضة مقفول الصبح، واللي بيفتح الساعة سبعة هو حوض التعليم.",
       },

@@ -3,6 +3,7 @@ export interface Question {
   id: string;
   text: string;
   options: string[];
+  optionsAr?: string[];
   correctIndex: number;
   explanation_ar: string;
 }
@@ -35,42 +36,42 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
       {
         id: "b1-q1",
         text: "1. Anna hatte am Anfang in München überhaupt keine Probleme.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — آنا قالت إن البداية ما كانتش سهلة (gar nicht leicht) لأن ألمانيتها كانت ضعيفة واشتاقت لعيلتها.",
       },
       {
         id: "b1-q2",
         text: "2. Anna hat dreimal pro Woche einen Deutschkurs besucht.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — النص بيقول: dreimal pro Woche einen B1-Deutschkurs.",
       },
       {
         id: "b1-q3",
         text: "3. Am Nachmittag hatte Anna immer frei.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الحرية كانت لحد الساعة 3 (bis 15 Uhr frei)، وبعد كده كانت بتلعب مع الأطفال أو تنزل الحديقة.",
       },
       {
         id: "b1-q4",
         text: "4. Am Wochenende musste Anna auf die Kinder aufpassen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — النص بيقول صراحةً: Am Wochenende musste ich nicht arbeiten.",
       },
       {
         id: "b1-q5",
         text: "5. Am Wochenende hat Anna oft etwas mit anderen Au-pairs unternommen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — كانت بتروح الجبال مع au-pairs تانيين أو تزور متاحف ميونخ.",
       },
       {
         id: "b1-q6",
         text: "6. Anna hat ihre B1-Prüfung erfolgreich bestanden.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — نجحت بمجموع 89 نقطة في آخر السنة.",
       },
@@ -161,42 +162,42 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
       {
         id: "b1b-q1",
         text: "1. Die neue Wohnung ist teurer als die alte.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — النص بيقول إنها أرخص من شقتها القديمة في دورتموند (günstiger als meine alte Wohnung).",
       },
       {
         id: "b1b-q2",
         text: "2. Sie hat die Wohnung über eine Anzeige im Internet gefunden.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — لقت الشقة من خلال إعلان على النت (über eine Anzeige im Internet).",
       },
       {
         id: "b1b-q3",
         text: "3. Sie hat sofort eine Arbeit gefunden.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — دوّرت أربع أسابيع قبل ما تلاقي شغل (nach vier Wochen).",
       },
       {
         id: "b1b-q4",
         text: "4. Sie arbeitet von Dienstag bis Samstag.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — بتشتغل من الثلاثاء للسبت، والاتنين إجازتها.",
       },
       {
         id: "b1b-q5",
         text: "5. Ihre Schwester kommt im Sommer zu Besuch.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — أختها جايه في ديسمبر (Im Dezember).",
       },
       {
         id: "b1b-q6",
         text: "6. Sie geht fast jeden Morgen im Park joggen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — بتجري كل صباح تقريباً في الحديقة اللي ورا البيت.",
       },

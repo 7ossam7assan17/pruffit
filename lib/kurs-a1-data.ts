@@ -38,7 +38,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "danken", ich: "danke", du: "dankst", er: "dankt", wir: "danken", ihr: "dankt", sie: "danken" },
     ],
     fragen: [
-      { q: "Was bedeutet 'Vorname' auf Arabisch?", options: ["رقم التليفون", "اسم العيلة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["دي Nummer", "ده Nachname أو Familienname", "دي Adresse", ""], typ: "wort" },
+      { q: "Was bedeutet 'Vorname'?", options: ["die Telefonnummer", "der Nachname", "die Adresse", "der erste Name"], optionsAr: ["رقم التليفون", "اسم العيلة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["دي Telefonnummer", "ده Nachname", "دي Adresse", ""], typ: "wort" },
       { q: "Ich habe morgen ___. Wir feiern zusammen.", options: ["Ausland", "Schalter", "Geburtstag", "Pause"], correct: 2, whyWrong: ["ده معناه برّه البلد", "ده الشباك في المكتب أو المحطة", "", "دي الاستراحة"], typ: "wort" },
       { q: "Bitte schreiben Sie das mit dem ___.", options: ["Land", "Alter", "Kugelschreiber", "Geburtsjahr"], correct: 2, whyWrong: ["دي البلد", "ده العمر مش أداة كتابة", "", "دي سنة الميلاد"], typ: "wort" },
       { q: "Ich ___ dir herzlich für deine Hilfe.", options: ["danke", "wohne", "heiße", "entschuldige"], correct: 0, whyWrong: ["", "دي معناها ساكن", "دي معناها اسمي", "دي معناها أعتذر"], typ: "wort" },

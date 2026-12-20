@@ -15,7 +15,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h1-a",
         question: "Das Museum schließt heute früher als sonst.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الإعلان بيقول إنه هيقفل الساعة ١٧ بدل الموعد المعتاد.",
       },
@@ -40,7 +40,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h2-a",
         question: "Das Brot ist im Moment nicht da.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — البائعة قالت إن العيش خلص، وفيه جديد بعد ٢٠ دقيقة.",
       },
@@ -65,7 +65,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h3-a",
         question: "Lena kommt pünktlich um sechs.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — قطارها متأخر وهتوصل ٧:٣٠، فمش هتقدر تيجي ٦.",
       },
@@ -90,7 +90,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h4-a",
         question: "Der Flug hat eine Stunde Verspätung.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الإعلان قال صريح إن الرحلة من غير تأخير، اللي اتغير هو البوابة.",
       },
@@ -115,7 +115,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h5-a",
         question: "Man bekommt heute zwei Packungen Kaffee zum Preis von einer.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الإعلان قال إن القهوة عرض: اتنين بسعر واحد.",
       },
@@ -140,7 +140,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h6-a",
         question: "Die Bibliothek schließt bisher um 18 Uhr.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المقال بيقول إن الموعد القديم كان ١٨:٠٠.",
       },
@@ -172,7 +172,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h7-a",
         question: "Mit der neuen Linie braucht man keinen Umstieg mehr zum Krankenhaus.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الخط بيوصل المستشفى بالجامعة على طول، من غير تغيير.",
       },
@@ -197,21 +197,21 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h8-a",
         question: "Der Dienstagskurs findet ab nächster Woche in Raum 118 statt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الإعلان بيقول إنه اتنقل من 204 لـ118 في الدور الأرضي.",
       },
       {
         id: "m2-b1h8-b",
         question: "Der Kurs beginnt später, weil der Lehrer mit dem Zug kommt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — ده السبب اللي اتقال في الإعلان.",
       },
       {
         id: "m2-b1h8-c",
         question: "Der Kurs am Donnerstag wechselt auch den Raum.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — كورس الخميس فضل في 204.",
       },
@@ -229,28 +229,28 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h9-a",
         question: "Der Patient bekommt heute einen Termin ohne Wartezeit.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — لو خد النهاردة الساعة أربعة هيتسنى حوالي ساعة.",
       },
       {
         id: "m2-b1h9-b",
         question: "Der Patient soll seine Versichertenkarte mitbringen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — العيادة طلبت الكارنيه صريح.",
       },
       {
         id: "m2-b1h9-c",
         question: "Der Patient hat seinen Termin am Montag um neun Uhr.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — هو اختار الاتنين الساعة تسعة.",
       },
       {
         id: "m2-b1h9-d",
         question: "Der Arzt ist diese Woche krank.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — العيادة قالت إن الدكتور تعبان الأسبوع ده.",
       },
@@ -268,7 +268,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h10-a",
         question: "Laut der Vortragenden ist es besser, sich selbst Fragen zu stellen, als den Text oft zu lesen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — هي قالت إن الأسئلة على نفسك أصعب لكنها بتفرق فعلاً، والقراءة المتكررة بتتنسى.",
       },
@@ -311,7 +311,7 @@ export const HOEREN_B1_2: HoerenText[] = [
       {
         id: "m2-b1h11-a",
         question: "Frau Wolf zahlt für ihr Haus weniger als früher für die Wohnung.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — قالت إن البيت بجنينة أرخص من شقة أوضتين اللي كانت فيها.",
       },

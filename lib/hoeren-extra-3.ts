@@ -16,7 +16,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b1-1-a",
         question: "Der Termin am Donnerstag findet wie geplant statt.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — العيادة أجّلت الموعد لأن الدكتورة مريضة (verschieben = يأجّل).",
       },
@@ -41,7 +41,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b1-2-a",
         question: "Der Abschlag steigt, weil der Verbrauch höher war.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الموظف قال إن الاستهلاك زاد (mehr Strom verbraucht).",
       },
@@ -66,7 +66,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b1-3-a",
         question: "Der Markt schließt heute früher als sonst.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — «schließen wir heute schon um 18 Uhr» بسبب الجرد (Inventur).",
       },
@@ -91,7 +91,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b1-4-a",
         question: "Die Besichtigung findet früher statt als geplant.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المهتم جاي الساعة 10 بدل 14.",
       },
@@ -120,7 +120,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b1-5-a",
         question: "Der Film beginnt später als geplant.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — العرض اتبدّل من 20:00 لـ20:30.",
       },
@@ -145,7 +145,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b2-1-a",
         question: "Für die Reparatur im Repair-Café bezahlt man nur das Material.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — «Bezahlt wird nur das Material, die Arbeit ist kostenlos».",
       },
@@ -174,7 +174,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b2-2-a",
         question: "Frau Aydin bekommt seit ihrem kurzen Profil mehr Besichtigungstermine.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — «Seitdem bekomme ich mehr Termine».",
       },
@@ -203,7 +203,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b2-3-a",
         question: "Laut dem Vortrag ist Regelmäßigkeit wichtiger als lange Lerneinheiten.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — «Wichtig ist die Regelmäßigkeit, nicht die Länge».",
       },
@@ -232,7 +232,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b2-4-a",
         question: "Herr Böhm verdient weniger, seit er Teilzeit arbeitet.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — «Ich verdiene etwa zwanzig Prozent weniger».",
       },
@@ -261,7 +261,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
       {
         id: "x4-b2-5-a",
         question: "Laut dem Beitrag ist Lernen in der letzten Nacht besonders sinnvoll.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — النص قال العكس: اللي يذاكر ليلة الامتحان بس بيخاف أكتر.",
       },

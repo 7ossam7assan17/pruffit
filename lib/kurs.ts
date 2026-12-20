@@ -23,6 +23,7 @@ export interface KursKonjugation {
 export interface KursFrage {
   q: string;
   options: string[];
+  optionsAr?: string[];
   correct: number;
   whyWrong: string[];
   typ: "wort" | "regel" | "dialog" | "verb";

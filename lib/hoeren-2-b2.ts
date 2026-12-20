@@ -16,7 +16,7 @@ export const HOEREN_B2_2: HoerenText[] = [
       {
         id: "m2-b2h1-a",
         question: "Der Anschlusszug in Hannover wird wahrscheinlich nicht erreicht.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الإعلان بيقول إن القطر المتصل مش هيتلحق بسبب التأخير.",
       },
@@ -41,7 +41,7 @@ export const HOEREN_B2_2: HoerenText[] = [
       {
         id: "m2-b2h2-a",
         question: "Die Kundin kann ihren Urlaub nicht vorverlegen.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — أجازتها بتبدأ ١٠ يوليو، فمش ممكن تسافر قبل كده.",
       },
@@ -70,7 +70,7 @@ export const HOEREN_B2_2: HoerenText[] = [
       {
         id: "m2-b2h3-a",
         question: "Wenn der Patient nicht zurückruft, bleibt der Freitagstermin reserviert.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — الرسالة بتقول إنهم هيحفظوا موعد الجمعة لو مفيش رد.",
       },
@@ -95,7 +95,7 @@ export const HOEREN_B2_2: HoerenText[] = [
       {
         id: "m2-b2h4-a",
         question: "Wer zu spät kommt, kann bis zur Pause nicht in den Saal.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
         explanation_ar: "صح — المتأخر بيستنى لحد الفاصل قبل ما يدخل.",
       },
@@ -120,7 +120,7 @@ export const HOEREN_B2_2: HoerenText[] = [
       {
         id: "m2-b2h5-a",
         question: "Der Übungstermin am Donnerstag ändert sich auch.",
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
         explanation_ar: "خطأ — الإعلان قال إن تمرين الخميس زي ما هو.",
       },
