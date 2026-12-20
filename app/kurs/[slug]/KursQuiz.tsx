@@ -6,9 +6,6 @@ import { useState } from "react";
 import { markiereFertig } from "@/lib/kurs-progress";
 import type { KursQuizFrage } from "@/lib/kurs";
 
-// The five questions at the end of a lesson. Answering all of them finishes the
-// lesson, which is what opens the next one. A wrong answer shows the reason, so
-// the exercise teaches instead of only scoring.
 export default function KursQuiz({
   lektionId,
   fragen,

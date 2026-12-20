@@ -1,9 +1,3 @@
-// The beginner path: German from zero, in the order a person actually needs it.
-// Every lesson reuses what the platform already has — the A1 vocabulary cards,
-// the grammar map, the listening and reading banks — instead of writing a second
-// copy of the same words. A lesson adds only what a beginner needs on top: a
-// goal, a short teacher explanation, a rule, and a five-question check.
-
 export interface KursSatz {
   de: string;
   ar: string;
@@ -17,7 +11,6 @@ export interface KursQuizFrage {
 }
 
 export interface KursGrammatik {
-  // The node on /grammatik this lesson hangs on, so the rule is explained once.
   knoten: string;
   titelAr: string;
   regelAr: string;

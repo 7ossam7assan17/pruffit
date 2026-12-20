@@ -5,8 +5,6 @@ import { useEffect, useState } from "react";
 
 import { istOffen } from "@/lib/kurs-progress";
 
-// A lesson opens when the one before it is finished. The list already hides the
-// link, and this guard covers someone who opens the address directly.
 export default function KursGate({
   lektionId,
   vorherige,

@@ -15,8 +15,6 @@ export interface KursZeile {
   level: "A1" | "A2";
 }
 
-// The list is the path: one row per lesson, and the row says whether the lesson
-// is finished, the one to open now, or still locked behind the one before it.
 export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
   const [done, setDone] = useState<string[]>([]);
   const [ready, setReady] = useState(false);
