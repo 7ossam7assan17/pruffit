@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GrammatikClient from "./GrammatikClient";
+import SubTabs from "@/app/components/SubTabs";
 
 export const metadata: Metadata = {
   title: "خريطة الجرامر — قواعد A1 و A2 و B1 و B2 على خريطة واحدة",
@@ -8,5 +9,12 @@ export const metadata: Metadata = {
 };
 
 export default function GrammatikPage() {
-  return <GrammatikClient />;
+  return (
+    <>
+      <div className="mx-auto w-full max-w-5xl px-4 pt-4">
+        <SubTabs tabs={[{ href: "/grammatik", label: "خريطة الجرامر" }, { href: "/satzbau", label: "خريطة الجملة" }]} />
+      </div>
+      <GrammatikClient />
+    </>
+  );
 }

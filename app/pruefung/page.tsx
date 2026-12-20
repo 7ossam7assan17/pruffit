@@ -4,6 +4,7 @@ import FullExamClient, { type ExamPapers } from "@/app/components/FullExamClient
 import { listeningGroups, readingGroups } from "@/lib/exam-paper";
 import type { ExamLevel } from "@/lib/full-exam";
 import type { ModelId } from "@/lib/exam-papers";
+import SubTabs from "@/app/components/SubTabs";
 
 export const metadata: Metadata = {
   title: "امتحان كامل بالوقت",
@@ -41,5 +42,12 @@ function buildPapers(): ExamPapers {
 }
 
 export default function PruefungPage() {
-  return <FullExamClient papers={buildPapers()} />;
+  return (
+    <>
+      <div className="mx-auto w-full max-w-5xl px-4 pt-4">
+        <SubTabs tabs={[{ href: "/pruefung", label: "امتحان كامل" }, { href: "/modellsatz", label: "تدريب بالوقت" }]} />
+      </div>
+      <FullExamClient papers={buildPapers()} />
+    </>
+  );
 }

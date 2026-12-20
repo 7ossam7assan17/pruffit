@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import UebungenClient from "@/app/components/UebungenClient";
+import SubTabs from "@/app/components/SubTabs";
 
 export const metadata: Metadata = {
   title: "تمارين إضافية",
@@ -8,5 +9,12 @@ export const metadata: Metadata = {
 };
 
 export default function UebungenPage() {
-  return <UebungenClient />;
+  return (
+    <>
+      <div className="mx-auto w-full max-w-5xl px-4 pt-4">
+        <SubTabs tabs={[{ href: "/uebungen", label: "كل التمارين" }, { href: "/lesen", label: "قراءة" }, { href: "/hoeren", label: "استماع" }]} />
+      </div>
+      <UebungenClient />
+    </>
+  );
 }

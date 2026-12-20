@@ -9,6 +9,7 @@ import { BANK3_SCHREIBEN } from "@/lib/bank3-schreiben";
 import { BANK4_SCHREIBEN } from "@/lib/bank4-schreiben";
 
 import SchreibenClient, { type PublicSchreibenTask } from "./SchreibenClient";
+import SubTabs from "@/app/components/SubTabs";
 
 export const metadata: Metadata = {
   title: "تدريب الكتابة (Schreiben) — A1 · A2 · B1 · B2",
@@ -30,5 +31,12 @@ function publicTasks(): PublicSchreibenTask[] {
 }
 
 export default function SchreibenPage() {
-  return <SchreibenClient tasks={publicTasks()} />;
+  return (
+    <>
+      <div className="mx-auto w-full max-w-5xl px-4 pt-4">
+        <SubTabs tabs={[{ href: "/schreiben", label: "تدريب الكتابة" }, { href: "/grader", label: "مصحح الكتابة" }]} />
+      </div>
+      <SchreibenClient tasks={publicTasks()} />
+    </>
+  );
 }

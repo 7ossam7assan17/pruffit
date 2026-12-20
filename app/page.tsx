@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import BottomNav from "@/app/components/home/BottomNav";
 import ErrorsLine from "@/app/components/home/ErrorsLine";
 import MenuIcon, { ChevronLeft, SearchIcon } from "@/app/components/home/MenuIcon";
 import PlanCard from "@/app/components/home/PlanCard";
@@ -82,7 +81,6 @@ export default function HomePage() {
         </p>
       </div>
 
-      <BottomNav />
     </main>
   );
 }

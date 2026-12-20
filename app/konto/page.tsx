@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-import BottomNav from "@/app/components/home/BottomNav";
 import MenuIcon, { ChevronLeft } from "@/app/components/home/MenuIcon";
 import ThemeToggle from "@/app/components/ThemeToggle";
 import { usePlanState } from "@/app/components/PlanState";
@@ -125,7 +124,6 @@ export default function KontoPage() {
         </section>
       </div>
 
-      <BottomNav />
     </main>
   );
 }
