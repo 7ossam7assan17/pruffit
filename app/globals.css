@@ -520,7 +520,7 @@ body {
   min-height: 100dvh;
   background: var(--paper);
   color: var(--ink);
-  padding-bottom: 104px;
+  padding-bottom: calc(104px + env(safe-area-inset-bottom));
 }
 
 /* The menu is a phone screen: on a wide display it stays one column instead of
@@ -551,7 +551,11 @@ main.app-home + footer {
   gap: 6px;
 }
 
+/* The wordmark is Latin inside an RTL page: without its own direction the
+   browser lays the letters out from the wrong side and it reads FitPrü. */
 .app-brand-name {
+  direction: ltr;
+  unicode-bidi: isolate;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 23px;
   font-weight: 700;
@@ -798,24 +802,32 @@ main.app-home + footer {
   color: var(--muted);
 }
 
+/* The bar spans the screen, and its last row sits above the iPhone home
+   indicator instead of under it. */
 .app-nav {
   position: fixed;
-  right: 0;
+  inset-inline: 0;
   bottom: 0;
-  left: 0;
   z-index: 40;
+  box-sizing: border-box;
+  width: 100%;
   display: flex;
   justify-content: space-around;
-  padding: 11px 6px 15px;
+  gap: 2px;
+  padding: 10px 6px calc(10px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
   background: var(--card);
+  box-shadow: 0 -6px 18px rgb(15 61 46 / 0.06);
+}
+
+[data-theme="dark"] .app-nav {
+  box-shadow: 0 -6px 18px rgb(0 0 0 / 0.45);
 }
 
 @media (min-width: 480px) {
   .app-nav {
-    left: 50%;
-    width: 440px;
-    transform: translateX(-50%);
+    margin-inline: auto;
+    max-width: 440px;
     border: 1px solid var(--line);
     border-radius: 18px 18px 0 0;
   }
@@ -823,10 +835,14 @@ main.app-home + footer {
 
 .app-nav-item {
   display: flex;
+  flex: 1;
   flex-direction: column;
   align-items: center;
   gap: 5px;
+  min-width: 0;
+  padding-bottom: 2px;
   font-size: 10.5px;
+  line-height: 1.4;
   color: var(--label);
 }
 

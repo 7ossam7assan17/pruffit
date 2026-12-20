@@ -45,7 +45,7 @@ export default function HomePage() {
       <div className="app-shell">
         <header className="app-brand">
           <div className="app-brand-wrap">
-            <span className="app-brand-name">
+            <span className="app-brand-name" dir="ltr">
               Prü<span>Fit</span>
             </span>
             <span className="app-brand-rule" aria-hidden="true" />

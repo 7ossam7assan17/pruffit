@@ -19,7 +19,7 @@ export default async function SuchePage({ searchParams }: { searchParams: Promis
       <div className="app-shell">
         <header className="app-brand">
           <div className="app-brand-wrap">
-            <Link href="/" className="app-brand-name">
+            <Link href="/" className="app-brand-name" dir="ltr">
               Prü<span>Fit</span>
             </Link>
             <span className="app-brand-rule" aria-hidden="true" />
