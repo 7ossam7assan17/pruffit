@@ -145,6 +145,29 @@ async function clipKey(text: string): Promise<string> {
     .slice(0, 16);
 }
 
+// Clips a button is about to play are fetched ahead of the tap, so the tap
+// itself only has to start an element that already holds the sound.
+const vorgeladen = new Map<string, HTMLAudioElement>();
+
+export function warmClips(): void {
+  void clipFor("").catch(() => null);
+}
+
+export async function preloadClip(text: string): Promise<void> {
+  if (typeof window === "undefined" || !text) return;
+  const url = await clipFor(text);
+  if (!url || vorgeladen.has(url)) return;
+  const el = new Audio();
+  el.preload = "auto";
+  el.setAttribute("playsinline", "");
+  el.src = url;
+  vorgeladen.set(url, el);
+  if (vorgeladen.size > 40) {
+    const erster = vorgeladen.keys().next().value;
+    if (erster) vorgeladen.delete(erster);
+  }
+}
+
 async function clipFor(text: string): Promise<string | null> {
   if (typeof window === "undefined") return null;
   if (!clipManifest && !clipManifestLoading) {
@@ -186,12 +209,16 @@ export async function speakGerman(
   // A line the platform already recorded: play the file, no server in the way.
   const clip = await clipFor(text);
   if (clip) {
-    el.src = clip;
-    el.playbackRate = options.rate ?? 1;
-    el.onended = () => onDone?.();
+    // a clip the button already fetched: play that element, not a fresh load
+    const bereit = vorgeladen.get(clip);
+    const quelle = bereit ?? el;
+    if (!bereit) el.src = clip;
+    quelle.currentTime = 0;
+    quelle.playbackRate = options.rate ?? 1;
+    quelle.onended = () => onDone?.();
     try {
       usePlaybackSession();
-      await el.play();
+      await quelle.play();
       speechDetail = "played-clip";
       return "audio";
     } catch {

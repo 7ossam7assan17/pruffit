@@ -19,7 +19,8 @@ import edge_tts
 
 VOICE = "de-DE-ChristophNeural"
 RATE = "-10%"
-FILTER = ("highpass=f=70,equalizer=f=2600:width_type=q:w=1.4:g=2.5,"
+FILTER = ("silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB,"
+          "highpass=f=70,equalizer=f=2600:width_type=q:w=1.4:g=2.5,"
           "loudnorm=I=-16:TP=-1.5:LRA=11")
 
 

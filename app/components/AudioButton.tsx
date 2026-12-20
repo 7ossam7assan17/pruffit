@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-import { speakGerman, unlockAudio } from "@/lib/speech";
+import { preloadClip, speakGerman, unlockAudio, warmClips } from "@/lib/speech";
 
 // One small speaker button for a single German sentence. It plays the
 // pre-recorded clip when the sentence has one and falls back to /api/tts, so an
@@ -18,6 +18,12 @@ export default function AudioButton({
 }) {
   const [state, setState] = useState<"idle" | "loading" | "failed">("idle");
 
+  // the manifest loads once per page, and the sentence this button plays is
+  // fetched as soon as a finger or the pointer comes near it
+  useEffect(() => {
+    warmClips();
+  }, []);
+
   async function play() {
     unlockAudio();
     setState("loading");
@@ -29,6 +35,9 @@ export default function AudioButton({
     <button
       type="button"
       onClick={() => void play()}
+      onPointerEnter={() => void preloadClip(text)}
+      onPointerDown={() => void preloadClip(text)}
+      onFocus={() => void preloadClip(text)}
       disabled={state === "loading"}
       aria-label={label}
       className={
