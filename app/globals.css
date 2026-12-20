@@ -472,3 +472,475 @@ body {
     background: #fff;
   }
 }
+
+/* ------------------------------------------------------------------ *
+ * The app shell: one column of cream paper, ink text, deep green and gold.
+ * The palette lives on :root, so the dark switch below only moves tokens
+ * and never has to touch a single component.
+ * ------------------------------------------------------------------ */
+:root {
+  --paper: #fbf9f4;
+  --paper-2: #f5f1e6;
+  --card: #ffffff;
+  --line: #ede6d7;
+  --line-soft: #f5f1e6;
+  --ink: #132a22;
+  --ink-soft: #4c5a52;
+  --muted: #7f8b83;
+  --label: #9a927f;
+  --green: #0f3d2e;
+  --green-deep: #0c3327;
+  --green-lift: #124734;
+  --gold: #c9a227;
+  --gold-soft: #d8c48a;
+  --gold-line: #b9a97f;
+  --icon-bg: #f4f7f2;
+}
+
+[data-theme="dark"] {
+  --paper: #0b1512;
+  --paper-2: #101d18;
+  --card: #12201b;
+  --line: #22322b;
+  --line-soft: #1a2a23;
+  --ink: #e9efea;
+  --ink-soft: #c3d0c8;
+  --muted: #93a49a;
+  --label: #8d9c93;
+  --green: #d8c48a;
+  --green-deep: #0a1915;
+  --green-lift: #10312a;
+  --gold: #d8c48a;
+  --gold-soft: #d8c48a;
+  --gold-line: #8a7c58;
+  --icon-bg: #17271f;
+}
+
+.app-home {
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+  padding-bottom: 104px;
+}
+
+/* The menu is a phone screen: on a wide display it stays one column instead of
+   stretching a list of twelve rows across the window. */
+.app-shell {
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+  padding-inline: 18px;
+}
+
+/* The home and the search page carry their own bottom bar, so the site footer
+   would only push the page down twice. */
+main.app-home + footer {
+  display: none;
+}
+
+.app-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 2px 14px;
+}
+
+.app-brand-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-brand-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--green);
+}
+
+.app-brand-name span {
+  color: #b08a2e;
+}
+
+.app-brand-rule {
+  width: 34px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+.app-round {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--paper-2);
+  color: var(--label);
+}
+
+.app-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--card);
+}
+
+.app-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.app-search input::placeholder {
+  color: var(--label);
+}
+
+.app-search-icon {
+  flex: 0 0 auto;
+  color: var(--label);
+}
+
+/* Today's plan: the one dark block on the page, so the eye lands on it first. */
+.plan-card {
+  padding: 19px;
+  border: 1px solid rgb(201 162 39 / 0.2);
+  border-radius: 18px;
+  background: linear-gradient(160deg, var(--green-lift) 0%, var(--green-deep) 100%);
+  box-shadow: 0 8px 22px rgb(15 61 46 / 0.22);
+  color: #fbf9f4;
+}
+
+.plan-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.plan-title {
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.plan-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  color: #cfe0d6;
+}
+
+.plan-ring {
+  display: flex;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.plan-ring span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--green-deep);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gold-soft);
+}
+
+.plan-week {
+  display: flex;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.plan-day {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 31px;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.08);
+  font-size: 11.5px;
+  color: #9fb8ab;
+}
+
+.plan-day.is-done {
+  background: rgb(216 196 138 / 0.14);
+  color: var(--gold-soft);
+  font-weight: 700;
+}
+
+.plan-day.is-today {
+  border: 1px solid var(--gold-soft);
+  background: transparent;
+  color: var(--gold-soft);
+  font-weight: 700;
+}
+
+.plan-streak {
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: #9fb8ab;
+}
+
+.plan-cta {
+  display: block;
+  margin-top: 16px;
+  padding: 13px;
+  border-radius: 11px;
+  background: var(--paper);
+  color: var(--green-deep);
+  text-align: center;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.app-section-title {
+  padding: 22px 4px 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: var(--label);
+}
+
+.app-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--card);
+}
+
+.app-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.app-row:last-child {
+  border-bottom: none;
+}
+
+.app-row-icon {
+  display: flex;
+  flex: 0 0 37px;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: var(--icon-bg);
+  color: var(--green);
+}
+
+.app-row-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.app-row-label {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.app-row-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.app-row-chevron {
+  display: flex;
+  flex: 0 0 14px;
+  justify-content: center;
+  color: var(--gold-line);
+}
+
+.app-links {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 22px 0 8px;
+  font-size: 12px;
+  color: var(--label);
+}
+
+.app-hint {
+  padding: 18px 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.app-nav {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 40;
+  display: flex;
+  justify-content: space-around;
+  padding: 11px 6px 15px;
+  border-top: 1px solid var(--line);
+  background: var(--card);
+}
+
+@media (min-width: 480px) {
+  .app-nav {
+    left: 50%;
+    width: 440px;
+    transform: translateX(-50%);
+    border: 1px solid var(--line);
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+.app-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  color: var(--label);
+}
+
+.app-nav-item.is-active {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.app-nav-bar {
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  background: transparent;
+}
+
+.app-nav-item.is-active .app-nav-bar {
+  background: var(--gold);
+}
+
+/* ------------------------------------------------------------------ *
+ * Dark mode. The pages written before the switch keep their own utility
+ * classes, so the surfaces and the text colours are remapped here once
+ * instead of editing a hundred files. Anything new reads the tokens.
+ * ------------------------------------------------------------------ */
+[data-theme="dark"] body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+[data-theme="dark"] .bg-white { background-color: var(--card); }
+[data-theme="dark"] .bg-slate-50 { background-color: #0f1c17; }
+[data-theme="dark"] .bg-slate-100 { background-color: #16241e; }
+[data-theme="dark"] .bg-slate-200 { background-color: #1c2b24; }
+[data-theme="dark"] .text-slate-900 { color: #e9efea; }
+[data-theme="dark"] .text-slate-800 { color: #dbe4de; }
+[data-theme="dark"] .text-slate-700 { color: #c8d4cc; }
+[data-theme="dark"] .text-slate-600 { color: #a9b8ae; }
+[data-theme="dark"] .text-slate-500 { color: #93a49a; }
+[data-theme="dark"] .text-slate-400 { color: #7f9086; }
+[data-theme="dark"] .border-slate-200 { border-color: #22322b; }
+[data-theme="dark"] .border-slate-300 { border-color: #2b3d34; }
+[data-theme="dark"] .divide-slate-200 > * + * { border-color: #22322b; }
+[data-theme="dark"] .hd-card,
+[data-theme="dark"] .hd-dial-panel,
+[data-theme="dark"] .hd-plan-strong,
+[data-theme="dark"] .hd-cert { background: var(--card); border-color: var(--line); }
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background-color: var(--card);
+  color: var(--ink);
+  border-color: var(--line);
+}
+[data-theme="dark"] .card-soft { box-shadow: 0 1px 2px rgb(0 0 0 / 0.4); }
+
+.app-pad {
+  padding: 16px;
+}
+
+.app-inline {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.app-mini-btn {
+  flex: 1;
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: var(--green);
+  color: var(--paper);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.app-mini-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.app-row-button {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  text-align: start;
+  cursor: pointer;
+}
+
+.theme-switch {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
+}
+
+.theme-option {
+  flex: 1;
+  padding: 10px 8px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-option.is-on {
+  background: var(--card);
+  color: var(--green);
+  box-shadow: 0 1px 3px rgb(15 61 46 / 0.12);
+}
+
+[data-theme="dark"] .theme-option.is-on {
+  color: var(--gold-soft);
+}

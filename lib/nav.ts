@@ -1,57 +1,76 @@
-// One list of destinations, grouped the way the header presents them, so the
-// wide bar and the menu button never drift apart.
+// One list of destinations, grouped the way the menu presents them. The wide
+// header, the phone menu and the home screen all read this list, so a section
+// never shows up in one place and goes missing in another.
+
 export type NavGroupKey = "training" | "exams" | "tools" | "account";
+
+export type MenuIconName =
+  | "book-open"
+  | "file-pen"
+  | "messages-square"
+  | "flame"
+  | "timer"
+  | "gauge"
+  | "map"
+  | "notebook-tabs"
+  | "triangle-alert"
+  | "chart-column"
+  | "user"
+  | "id-card";
+
+export interface NavLink {
+  href: string;
+  label: string;
+  /** The quiet line under the label. A count replaces it where the platform can count. */
+  sub: string;
+  icon: MenuIconName;
+}
 
 export interface NavGroup {
   key: NavGroupKey;
   label: string;
-  links: { href: string; label: string }[];
+  links: NavLink[];
 }
 
+// Twelve entries instead of the old twenty-two. Everything that meant the same
+// thing now lives in one row and the row opens a page that carries both halves.
 export const NAV_GROUPS: NavGroup[] = [
   {
     key: "training",
     label: "تدريب",
     links: [
-      { href: "/lesen", label: "محاكي القراءة" },
-      { href: "/hoeren", label: "محاكي الاستماع" },
-      { href: "/grader", label: "مصحح Schreiben" },
-      { href: "/schreiben", label: "تدريب الكتابة" },
-      { href: "/sprechen", label: "محاكي المحادثة" },
-      { href: "/gespraech", label: "دروس المحادثة" },
-      { href: "/pruefer", label: "ممتحن Sprechen" },
-      { href: "/tagesaufgabe", label: "تحدي اليوم" },
+      { href: "/uebungen", label: "تدريب الأقسام", sub: "قراءة · استماع", icon: "book-open" },
+      { href: "/schreiben", label: "الكتابة", sub: "مصحح + تدريب", icon: "file-pen" },
+      { href: "/sprechen", label: "المحادثة", sub: "محاكي + دروس", icon: "messages-square" },
+      { href: "/tagesaufgabe", label: "تحدي اليوم", sub: "سؤال واحد", icon: "flame" },
     ],
   },
   {
     key: "exams",
     label: "امتحانات",
     links: [
-      { href: "/pruefung", label: "امتحان كامل بالوقت" },
-      { href: "/modellsatz", label: "تدريب بالوقت" },
-      { href: "/einstufung", label: "تحديد المستوى" },
-      { href: "/start", label: "أول أسبوع" },
+      { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "65 دقيقة", icon: "timer" },
+      { href: "/einstufung", label: "تحديد المستوى", sub: "20 سؤال", icon: "gauge" },
     ],
   },
   {
     key: "tools",
     label: "أدوات",
     links: [
-      { href: "/grammatik", label: "خريطة الجرامر" },
-      { href: "/satzbau", label: "خريطة الجملة الحية" },
-      { href: "/wortbilder", label: "بطاقات الكلمات" },
-      { href: "/woerterbuch", label: "القاموس" },
-      { href: "/fehler", label: "خريطة الأخطاء" },
-      { href: "/karten", label: "بطاقاتي" },
+      { href: "/grammatik", label: "الجرامر", sub: "خريطة القواعد", icon: "map" },
+      { href: "/woerterbuch", label: "الكلمات والقواميس", sub: "قاموس + بطاقات", icon: "notebook-tabs" },
+      { href: "/fehlerheft", label: "الأخطاء", sub: "دفتر وخريطة", icon: "triangle-alert" },
     ],
   },
   {
     key: "account",
     label: "حسابي",
     links: [
-      { href: "/mein-plan", label: "خطتي ودفتر الأخطاء" },
-      { href: "/fortschritt", label: "تقدمي" },
-      { href: "/plan", label: "خطة الأسبوع" },
+      { href: "/mein-plan", label: "خطتي", sub: "خطة واحدة بتمشي عليها", icon: "chart-column" },
+      { href: "/fortschritt", label: "تقدمي", sub: "درجاتك في كل جزء", icon: "user" },
+      { href: "/karten", label: "بطاقاتي", sub: "مراجعة أخطائك", icon: "id-card" },
     ],
   },
 ];
+
+export const NAV_LINKS: NavLink[] = NAV_GROUPS.flatMap((group) => group.links);

@@ -3,6 +3,7 @@ import { Cairo, Geist } from "next/font/google";
 import "./globals.css";
 import SiteFooter from "./components/SiteFooter";
 import PageviewBeacon from "./components/PageviewBeacon";
+import ThemeScript from "./components/ThemeScript";
 
 // Latin text only. Not preloaded: the Arabic hero text is what paints first,
 // so the Cairo file gets the bandwidth and this one arrives right after.
@@ -24,7 +25,10 @@ const siteDescription =
   "منصة عربية للتدريب على امتحان جوته B1 و B2: تصحيح فوري بالذكاء الاصطناعي لمواضيع Schreiben مع شرح كل خطأ بالعربي، ونماذج قراءة Lesen تفاعلية.";
 
 export const viewport: Viewport = {
-  themeColor: "#2563eb",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fbf9f4" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1512" },
+  ],
   width: "device-width",
   initialScale: 1,
 };
@@ -71,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${cairo.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <ThemeScript />
         {children}
         <SiteFooter />
         <PageviewBeacon />
