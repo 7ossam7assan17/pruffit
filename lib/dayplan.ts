@@ -46,8 +46,13 @@ export function lessonsFor(level: PlanLevel) {
   return PLAN_LESSONS.filter((lektion) => lektion.level === level);
 }
 
+// A plan carries the level's core words, not the whole dictionary: forty new
+// words a day is not a plan, it is a list nobody finishes. Three hundred words
+// per level spreads over a month as ten a day and over three months as three.
+export const WORDS_PER_LEVEL = 300;
+
 export function wordsFor(level: PlanLevel) {
-  return PLAN_WORDS.filter((wort) => wort.level === level);
+  return PLAN_WORDS.filter((wort) => wort.level === level).slice(0, WORDS_PER_LEVEL);
 }
 
 // Days left until the exam, counted on calendar days: today is 0, tomorrow 1.
