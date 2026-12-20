@@ -63,3 +63,37 @@ export function markiereLevelBestanden(level: string): void {
   } catch {
   }
 }
+
+const SEKTION_KEY = "pruffit.kurs.sektionen.v1";
+
+function readSektionen(): Record<string, string[]> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(SEKTION_KEY);
+    const parsed = raw ? (JSON.parse(raw) as unknown) : {};
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    const out: Record<string, string[]> = {};
+    for (const [key, value] of Object.entries(parsed as Record<string, unknown>)) {
+      if (Array.isArray(value)) out[key] = value.filter((item): item is string => typeof item === "string");
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+
+export function geleseneSektionen(lektionId: string): string[] {
+  return readSektionen()[lektionId] ?? [];
+}
+
+export function markiereSektion(lektionId: string, sektionId: string): void {
+  if (typeof window === "undefined" || !lektionId || !sektionId) return;
+  try {
+    const alle = readSektionen();
+    const done = alle[lektionId] ?? [];
+    if (done.includes(sektionId)) return;
+    window.localStorage.setItem(SEKTION_KEY, JSON.stringify({ ...alle, [lektionId]: [...done, sektionId] }));
+    window.dispatchEvent(new Event("pruffit:kurs"));
+  } catch {
+  }
+}

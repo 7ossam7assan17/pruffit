@@ -24,6 +24,7 @@ export default function KursQuiz({
   naechsterSlug?: string;
   naechsterTitel?: string;
 }) {
+  const [gestartet, setGestartet] = useState(false);
   const [index, setIndex] = useState(0);
   const [gewaehlt, setGewaehlt] = useState<number | null>(null);
   const [richtig, setRichtig] = useState(0);
@@ -47,38 +48,60 @@ export default function KursQuiz({
     setGewaehlt(null);
   }
 
+  if (!gestartet) {
+    return (
+      <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
+        <p className="text-sm leading-7 text-slate-600">
+          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة. كل سؤال 4 اختيارات، وبتشوف التصحيح بعد كل إجابة.
+        </p>
+        <button
+          type="button"
+          onClick={() => setGestartet(true)}
+          className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-5 text-sm font-bold text-white"
+        >
+          ابدأ التمرين
+        </button>
+      </div>
+    );
+  }
+
   if (fertig) {
     return (
-      <section className="mt-8 rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
+      <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4">
         <p className="text-sm font-bold text-emerald-900">
           خلصت التمرين — {richtig} من {fragen.length} صح.
         </p>
         {naechsterSlug ? (
           <Link
             href={`/kurs/${naechsterSlug}`}
-            className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
           >
             الدرس اللي بعده: {naechsterTitel}
           </Link>
         ) : (
           <p className="mt-2 text-xs text-emerald-900">ده آخر درس منشور في المسار لحد دلوقتي.</p>
         )}
-        <Link href="/kurs" className="mt-3 block text-xs font-semibold text-emerald-900 underline">
+        <Link href="/kurs" className="mt-3 block text-center text-xs font-semibold text-emerald-900 underline">
           رجوع لقايمة الدروس
         </Link>
-      </section>
+      </div>
     );
   }
 
   return (
-    <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-4" aria-labelledby="kurs-quiz">
+    <div>
       <div className="flex items-baseline justify-between gap-3">
-        <h2 id="kurs-quiz" className="text-base font-bold text-slate-900">
-          تمرين الدرس
-        </h2>
+        <span className="text-xs font-semibold text-slate-500">{TYP_LABEL[frage.typ]}</span>
         <span className="text-xs text-slate-500">
-          سؤال {index + 1} من {fragen.length} · {TYP_LABEL[frage.typ]}
+          سؤال {index + 1} من {fragen.length}
         </span>
+      </div>
+
+      <div className="mt-2 h-1 overflow-hidden rounded-full bg-slate-100">
+        <div
+          className="h-full rounded-full bg-slate-900 transition-all"
+          style={{ width: `${((index + (gewaehlt !== null ? 1 : 0)) / fragen.length) * 100}%` }}
+        />
       </div>
 
       <p dir="ltr" className="mt-4 text-right text-[17px] font-semibold leading-8 text-slate-900">
@@ -130,12 +153,12 @@ export default function KursQuiz({
           <button
             type="button"
             onClick={weiter}
-            className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
           >
             {index + 1 >= fragen.length ? "شوف النتيجة" : "السؤال اللي بعده"}
           </button>
         </div>
       ) : null}
-    </section>
+    </div>
   );
 }
