@@ -6,6 +6,7 @@ import AudioButton from "@/app/components/AudioButton";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
+import { VERB_AR } from "@/lib/verb-ar";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 import KursDialogAudio from "./KursDialogAudio";
@@ -81,6 +82,13 @@ export default async function LektionPage({ params }: PageProps) {
     .filter((verb, index, alle) => alle.findIndex((andere) => andere.verb === verb.verb) === index);
   // the lesson's own ten plus questions built from the same lesson's material:
   // the quiz draws a different ten out of this bank on every attempt
+  const bedeutungen: Record<string, string> = {};
+  for (const verb of [...lektion.konjugation, ...levelPool]) {
+    if (bedeutungen[verb.verb]) continue;
+    const basis = verb.verb.replace(/^sich\s+/, "").toLowerCase();
+    const karte = ALL_WORTBILDER.find((item) => item.wort.toLowerCase() === basis);
+    bedeutungen[verb.verb] = karte?.arabisch ?? VERB_AR[verb.verb] ?? VERB_AR[basis] ?? "";
+  }
   const bank: KursFrageMitKey[] = [
     ...lektion.fragen.map((frage, index) => ({ ...frage, key: `${lektion.id}-${index}` })),
     ...zusatzFragen(lektion, [...kern, ...extra]).map((frage, index) => ({ ...frage, key: `${lektion.id}-z${index}` })),
@@ -156,7 +164,13 @@ export default async function LektionPage({ params }: PageProps) {
               titel: "التصريف",
               zaehler: `${lektion.konjugation.length} أفعال`,
               inhalt: (
-                <KursKonjugationTabelle lektionId={lektion.id} eigene={lektion.konjugation} pool={levelPool} anzahl={4} />
+                <KursKonjugationTabelle
+                  lektionId={lektion.id}
+                  eigene={lektion.konjugation}
+                  pool={levelPool}
+                  anzahl={4}
+                  bedeutungen={bedeutungen}
+                />
               ),
             },
             {

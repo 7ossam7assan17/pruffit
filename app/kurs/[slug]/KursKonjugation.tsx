@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+import AudioButton from "@/app/components/AudioButton";
 import type { KursKonjugation } from "@/lib/kurs";
 import { zieheAus } from "@/lib/rotation";
 
@@ -23,11 +24,13 @@ export default function KursKonjugation({
   eigene,
   pool,
   anzahl = 4,
+  bedeutungen = {},
 }: {
   lektionId: string;
   eigene: KursKonjugation[];
   pool: KursKonjugation[];
   anzahl?: number;
+  bedeutungen?: Record<string, string>;
 }) {
   const [liste, setListe] = useState<KursKonjugation[] | null>(null);
 
@@ -49,9 +52,17 @@ export default function KursKonjugation({
         const { gruppen } = gruppiere(verb);
         return (
           <div key={verb.verb} className="overflow-hidden rounded-xl border border-slate-200">
-            <p dir="ltr" className="bg-slate-100 px-3 py-2 text-right text-sm font-bold text-slate-900">
-              {verb.verb}
-            </p>
+            <div className="flex items-center justify-between gap-2 bg-slate-100 px-3 py-2">
+              <span className="min-w-0 flex-1 text-right">
+                <bdi dir="ltr" className="block text-sm font-bold text-slate-900">
+                  {verb.verb}
+                </bdi>
+                {bedeutungen[verb.verb] ? (
+                  <span className="mt-0.5 block text-xs font-normal text-slate-600">{bedeutungen[verb.verb]}</span>
+                ) : null}
+              </span>
+              <AudioButton text={verb.verb} label="اسمع الفعل" compact />
+            </div>
             <table className="w-full text-sm">
               <tbody>
                 {gruppen.map((gruppe) => (
@@ -59,8 +70,13 @@ export default function KursKonjugation({
                     <th scope="row" dir="ltr" className="w-1/2 px-3 py-2 text-left font-medium text-slate-500">
                       {gruppe.personen.join(" / ")}
                     </th>
-                    <td dir="ltr" className="px-3 py-2 text-left font-semibold text-slate-900">
-                      {gruppe.form}
+                    <td className="px-2 py-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <bdi dir="ltr" className="text-left font-semibold text-slate-900">
+                          {gruppe.form}
+                        </bdi>
+                        <AudioButton text={gruppe.form} label="اسمع الصيغة" compact />
+                      </div>
                     </td>
                   </tr>
                 ))}
