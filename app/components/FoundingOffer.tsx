@@ -54,6 +54,7 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
           <bdi dir="ltr">{plan.priceEGP}</bdi>
         </span>
       </p>
+      <p className="mt-1 text-xs text-slate-500">لمدة {plan.nameAr}</p>
       <p className="mt-2 text-xs opacity-60">
         عرض تأسيسي لأول <bdi dir="ltr">{offer.accountLimit}</bdi> حساب، وبعدها{" "}
         <bdi dir="ltr">{plan.priceEGP}</bdi> جنيه.

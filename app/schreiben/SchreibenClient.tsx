@@ -71,12 +71,20 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
             <details key={task.id} className="rounded-2xl border border-slate-200 bg-white">
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3">
                 <span className="min-w-0 flex-1">
-                  <span className="block text-xs text-slate-500">
-                    {task.title.replace(/\s*\(.*\)\s*$/, "")}
-                  </span>
-                  <span className="mt-0.5 block text-sm font-bold leading-6 text-slate-900">
-                    {(task.title.match(/\((.*)\)\s*$/) ?? [null, task.title])[1]}
-                  </span>
+                  {(() => {
+                    const match = task.title.match(/^(.*?)\s*\((.*)\)\s*$/);
+                    if (!match) {
+                      return (
+                        <span className="block text-sm font-bold leading-6 text-slate-900">{task.title}</span>
+                      );
+                    }
+                    return (
+                      <>
+                        <span className="block text-xs text-slate-500">{match[1]}</span>
+                        <span className="mt-0.5 block text-sm font-bold leading-6 text-slate-900">{match[2]}</span>
+                      </>
+                    );
+                  })()}
                   <span className="mt-1 block text-xs text-slate-500">
                     Teil {task.part} · {task.minWords}+ كلمة
                   </span>

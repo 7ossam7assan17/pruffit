@@ -161,7 +161,7 @@ export default function SatzbauClient() {
           lead="اسحب أجزاء الجملة بإيدك: الجملة بتتبني في نفس اللحظة، والحالة بتتغير أول ما الجزء يستقر."
         />
 
-        <div className="mt-4 flex gap-2">
+        <div className="mt-4 flex flex-wrap gap-2">
           {SCENARIOS.map((item) => (
             <button
               key={item.id}

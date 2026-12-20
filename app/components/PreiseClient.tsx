@@ -69,7 +69,6 @@ export default function PreiseClient() {
               <h2 className="text-lg font-semibold text-slate-900">{plan.nameAr}</h2>
             </div>
             <FoundingOffer plan={plan} />
-            <p className="mt-1 text-xs text-slate-500">لمدة {plan.nameAr}</p>
             <ul className="mt-4 space-y-2 text-sm text-slate-600">
               {SUBSCRIPTION_FEATURES.map((feature) => (
                 <li key={feature}>
