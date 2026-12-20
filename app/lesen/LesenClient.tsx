@@ -263,7 +263,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
             the question, not to a wall of buttons. */}
         <details className="mb-4 rounded-2xl border border-slate-200 bg-white">
           <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-semibold text-slate-800">
-            <span className="min-w-0 truncate">
+            <span className="min-w-0 flex-1 leading-6">
               {currentTest.level} · Teil {currentTest.part} · {topicOf(currentTest)}
             </span>
             <span className="shrink-0 text-xs font-normal text-blue-700">غيّر النص</span>

@@ -1288,3 +1288,14 @@ body {
   border-color: var(--gold-soft);
   color: var(--gold-soft);
 }
+
+/* A page header that sticks to the top would otherwise slide over the back
+   strip. The strip sets a body flag, and the header parks under it. */
+.back-strip {
+  min-height: 46px;
+}
+
+body[data-back="on"] header.sticky,
+body[data-back="on"] .sticky.top-0 {
+  top: 46px;
+}

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
 import BottomNav from "@/app/components/home/BottomNav";
@@ -13,6 +14,15 @@ export default function AppChrome() {
   const path = usePathname() ?? "/";
   const router = useRouter();
   const isHome = path === "/";
+
+  // The strip is in the flow, but a page's own sticky header has to know it is
+  // there, or it parks on top of it while scrolling.
+  useEffect(() => {
+    document.body.dataset.back = isHome ? "off" : "on";
+    return () => {
+      document.body.dataset.back = "off";
+    };
+  }, [isHome]);
 
   return (
     <>
