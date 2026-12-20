@@ -118,6 +118,19 @@ SPECIFIC = {
     "Eigentumsnachweis": "📜",
     "Sonnenseite": "☀️",
     "Kehle": "🗣️",
+    "Abteilungsleiter": "🧑‍💼",
+    "Amtsleiter": "🧑‍💼",
+    "Bankfilialleiter": "🧑‍💼",
+    "Projektleiter": "🧑‍💼",
+    "Teamleiter": "🧑‍💼",
+    "Hausmeister": "🧹",
+    "Sanitärmeister": "🔧",
+    "Kundenberater": "🧑‍💼",
+    "Fachkraft": "🧑‍🔧",
+    "Pflegekraft": "🧑‍⚕️",
+    "Kaufkraft": "💶",
+    "Wasserkraft": "💧",
+    "Abwehrkraft": "🛡️",
 }
 
 heads = sorted(HEADS, key=len, reverse=True)
