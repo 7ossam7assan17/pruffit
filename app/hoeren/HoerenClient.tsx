@@ -318,7 +318,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
               </p>
               {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
-                  النصوص دي من تأليفنا على نمط امتحان B2، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
+                  النصوص دي من تأليفنا على نمط امتحان {level}، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>
               )}
             </div>
