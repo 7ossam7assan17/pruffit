@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { wort } = found;
   const title = `معنى ${wort.wort} بالعربي — ${fullWord(wort)}`;
   const description = `${wort.arabisch}. ${fullWord(wort)}${
-    wort.plural ? ` (الجمع: ${wort.plural})` : ""
+    hatPlural(wort) ? ` (الجمع: ${wort.plural})` : ""
   } — ${wort.beispiel} ${wort.beispielAr}`;
   return {
     title,
