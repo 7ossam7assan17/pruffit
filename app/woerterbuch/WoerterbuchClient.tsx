@@ -207,7 +207,7 @@ export default function WoerterbuchClient() {
                     )}
                     {entry.plural && (
                       <span className="bg-slate-100 rounded-md px-2 py-2">
-                        Plural: <span dir="ltr" className="font-semibold">{entry.plural}</span>
+                        الجمع: <span dir="ltr" className="font-semibold">{entry.plural}</span>
                       </span>
                     )}
                     {entry.ipa && (
