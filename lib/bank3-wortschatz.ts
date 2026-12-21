@@ -2,7 +2,7 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const BANK3_WORTSCHATZ: Wortbild[] = [
-  {"id": "gb3-w-a1-0001", "wort": "Picknick", "artikel": "das", "plural": "Picknicks", "arabisch": "نزهة طعام في الهواءء الطلق", "niveau": "A1", "thema": "alltag", "beispiel": "Am Sonntag machen wir ein Picknick am See.", "beispielAr": "يوم الأحد هنعمل نزهة على البحيرة.", "icon": "gb3-w-a1-0001"},
+  {"id": "gb3-w-a1-0001", "wort": "Picknick", "artikel": "das", "plural": "Picknicks", "arabisch": "نزهة وأكل في الهواء الطلق", "niveau": "A1", "thema": "alltag", "beispiel": "Am Sonntag machen wir ein Picknick am See.", "beispielAr": "يوم الأحد هنعمل نزهة على البحيرة.", "icon": "gb3-w-a1-0001"},
   {"id": "gb3-w-a1-0002", "wort": "Spaziergang", "artikel": "der", "plural": "Spaziergänge", "arabisch": "تمشية", "niveau": "A1", "thema": "alltag", "beispiel": "Nach dem Essen mache ich einen Spaziergang.", "beispielAr": "بعد الأكل بعمل تمشية.", "icon": "gb3-w-a1-0002"},
   {"id": "gb3-w-a1-0003", "wort": "Brettspiel", "artikel": "das", "plural": "Brettspiele", "arabisch": "لعبة طاولة", "niveau": "A1", "thema": "alltag", "beispiel": "Abends spielen wir gern ein Brettspiel.", "beispielAr": "بالليل بنحب نلعب لعبة طاولة.", "icon": "gb3-w-a1-0003"},
   {"id": "gb3-w-a1-0004", "wort": "Rätsel", "artikel": "das", "plural": "Rätsel", "arabisch": "لغز / فزورة", "niveau": "A1", "thema": "alltag", "beispiel": "Mein Opa löst jeden Tag ein Rätsel.", "beispielAr": "جدي بيحل لغز كل يوم.", "icon": "gb3-w-a1-0004"},

@@ -46,9 +46,13 @@ function worteVon(namen: string[]): KursWort[] {
   const out: KursWort[] = [];
   for (const name of namen) {
     const gesucht = name.toLowerCase().replace(/-$/, "");
+    // A stem such as "Lieblings-" is written to be completed by the dictionary, so
+    // it may match a longer word. A whole word may not: "schön" must never come
+    // back as "Schönwetterphase", and "bar" never as "Bargeld".
     const treffer =
+      ALL_WORTBILDER.find((item) => item.wort === name) ??
       ALL_WORTBILDER.find((item) => item.wort.toLowerCase() === gesucht) ??
-      ALL_WORTBILDER.find((item) => item.wort.toLowerCase().startsWith(gesucht));
+      (name.endsWith("-") ? ALL_WORTBILDER.find((item) => item.wort.toLowerCase().startsWith(gesucht)) : undefined);
     if (treffer) {
       out.push({
         id: treffer.id,
