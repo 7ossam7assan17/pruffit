@@ -1,6 +1,6 @@
 "use client";
 
-import MobileMenu from "@/app/components/MobileMenu";
+import PageHeader from "@/app/components/PageHeader";
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
@@ -80,32 +80,18 @@ export default function KartenClient() {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="relative bg-white border-b border-slate-200 sticky top-0 z-10">
-        <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <div className="flex items-center gap-4">
-            <AuthStatus />
-            <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
-            بطاقاتي — للمراجعة
-            </span>
-            </div>
-          </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              مصحح Schreiben
-            </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              تقدمي
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PageHeader
+        title="بطاقاتي"
+        side={<AuthStatus />}
+        crumbs={[
+          { href: "/", label: "الرئيسية" },
+          { href: "/mein-plan", label: "خطتي" },
+          { label: "بطاقاتي" },
+        ]}
+      />
 
       <div className="max-w-3xl mx-auto px-4 mt-8 space-y-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200">
-          <h1 className="text-lg font-bold mb-2">بطاقاتي</h1>
           <p className="text-sm text-slate-600 leading-relaxed">
             كل خطأ بيتصحح في أي مصحح على الموقع بيتحفظ هنا لوحده. راجع البطاقات المستحقة، اكتب الجملة الصح، وبعدها قيّم نفسك: سهلة ولا صعبة.
           </p>
