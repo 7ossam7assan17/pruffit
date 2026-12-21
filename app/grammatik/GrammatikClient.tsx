@@ -228,17 +228,9 @@ export default function GrammatikClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-6xl px-4 py-8">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">خريطة الجرامر</h1>
-          <p className="mt-2 text-sm text-slate-600">
-            كل القواعد من A1 لـ B2 على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب عليها.
-          </p>
-        </div>
-        <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700">
-          رجوع لتقدمي
-        </Link>
-      </div>
+      <p className="max-w-[52ch] text-sm leading-7 text-slate-600">
+        كل القواعد من A1 لـ B2 على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب عليها.
+      </p>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
         <span className="text-sm font-bold text-slate-700">المستوى:</span>
