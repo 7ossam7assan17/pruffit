@@ -120,8 +120,8 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <h1 className="text-2xl font-bold">بطاقات الكلمات بالصور</h1>
         <p className="mt-2 text-sm text-slate-600">
           <span dir="ltr" className="font-semibold">{words.length}</span> كلمة من مفردات الامتحان، مقسمة على{" "}
-          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها رسمة توضحها، والمعنى بالعربي، وجملة ألمانية صحيحة
-          وترجمتها. الرسمات دي اتعملت للمنصة، مش صور من الإنترنت.
+          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربي وجملة ألمانية صحيحة وترجمتها،
+          ومعاها رسمة أو رمز يوضحها. الرسمات دي اتعملت للمنصة، مش صور من الإنترنت.
         </p>
 
         <div className="mt-4 flex items-center justify-between gap-4">
