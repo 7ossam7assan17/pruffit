@@ -1,7 +1,6 @@
 // The book each level follows: Netzwerk neu A1/A2/B1 (12 chapters each) and
 // Aspekte neu B2 (10 chapters). Names and numbers come from the publisher's
-// own contents pages, not from memory. Chapter 0 is the shelf for anything
-// that has no home in the book yet.
+// own contents pages, not from memory.
 
 export interface ChapterRef {
   id: string;
@@ -62,8 +61,9 @@ export const CHAPTERS: ChapterRef[] = [
 
 export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwerk neu A2", B1: "Netzwerk neu B1", B2: "Aspekte neu B2" };
 
-// Which of the old lessons feed which chapter. A chapter can take several;
-// nothing is dropped: a lesson that matches no chapter sits in the extra shelf.
+// Which of the old lessons feed which chapter. Every one of the eighty has a
+// home: a chapter takes one to four lessons and keeps all of their words,
+// dialogue and questions.
 export const LESSON_TO_CHAPTER: Record<string, string> = {
  "a1-01": "A1-01",
  "a1-02": "A1-01",
@@ -118,8 +118,8 @@ export const LESSON_TO_CHAPTER: Record<string, string> = {
  "b2-02": "B2-01",
  "b2-03": "B2-08",
  "b2-04": "B2-08",
- "b2-05": "B2-08",
- "b2-06": "B2-08",
+ "b2-05": "B2-03",
+ "b2-06": "B2-02",
  "b2-07": "B2-09",
  "b2-08": "B2-09",
  "b2-09": "B2-07",
@@ -132,7 +132,25 @@ export const LESSON_TO_CHAPTER: Record<string, string> = {
  "b2-17": "B2-04",
  "b2-18": "B2-10",
  "b2-19": "B2-10",
- "b2-20": "B2-10"
+ "b2-20": "B2-10",
+ "a1-20": "A1-09",
+ "a1-14": "A1-12",
+ "a2-19": "A2-06",
+ "a2-09": "A2-06",
+ "a2-20": "A2-06",
+ "a2-17": "A2-09",
+ "a2-14": "A2-05",
+ "b1-15": "B1-04",
+ "b1-16": "B1-08",
+ "b1-17": "B1-08",
+ "b1-20": "B1-11",
+ "b2-13": "B2-04"
 };
 
-export const EXTRA_LESSONS: string[] = ["a1-14", "a1-20", "a2-09", "a2-14", "a2-17", "a2-19", "a2-20", "b1-15", "b1-16", "b1-17", "b1-20", "b2-13"];
+export function chapterOf(lessonId: string): string | null {
+  return LESSON_TO_CHAPTER[lessonId] ?? null;
+}
+
+export function lessonsOfChapter(chapterId: string): string[] {
+  return Object.entries(LESSON_TO_CHAPTER).filter(([, chapter]) => chapter === chapterId).map(([id]) => id);
+}
