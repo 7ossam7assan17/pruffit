@@ -44,61 +44,115 @@ export const KURS_B1: KursLektion[] = [
       "schnell",
       "selbst"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du gehört, dass unsere Firma neue Mitarbeiter einstellen will?",
-        "ar": "سمعت إن شركتنا عايزة تعيّن موظفين جدد؟"
+        "titelDe": "Arbeit und Beruf",
+        "titelAr": "الحوار ١ — الشغل",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du gehört, dass unsere Firma neue Mitarbeiter einstellen will?",
+          "ar": "سمعت إن شركتنا عايزة تعيّن موظفين جدد؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, die Chefin hat gestern eine neue Ausbildung und zwei Stellen angekündigt.",
+          "ar": "أيوه، المديرة أعلنت امبارح عن تدريب مهني جديد ووظيفتين."
+        },
+        {
+          "speaker": "A",
+          "de": "Mein Kollege überlegt schon, ob er kündigen soll, weil das Gehalt zu niedrig ist.",
+          "ar": "زميلي بيفكر أصلاً يستقيل عشان المرتب قليل أوي."
+        },
+        {
+          "speaker": "B",
+          "de": "Bevor er kündigt, sollte er zuerst feststellen, welche Qualifikation die andere Firma braucht.",
+          "ar": "قبل ما يستقيل، المفروض الأول يتأكد إيه المؤهل اللي الشركة التانية محتاجاه."
+        },
+        {
+          "speaker": "A",
+          "de": "Da hast du recht. Er hat früher ein langes Praktikum in diesem Beruf gemacht.",
+          "ar": "عندك حق. هو قبل كده عمل تدريب عملي طويل في المهنة دي."
+        },
+        {
+          "speaker": "B",
+          "de": "Hast du schon mit der Kollegin gesprochen, die die neuen Berichte erstellen muss?",
+          "ar": "اتكلمت مع الزميلة اللي لازم تعمل التقارير الجديدة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, sie arbeitete gestern bis spät, weil wir unsere Produkte bald ausstellen.",
+          "ar": "أيوه، هي اشتغلت امبارح لحد متأخر عشان هنعرض منتجاتنا قريب."
+        },
+        {
+          "speaker": "B",
+          "de": "Wie lange dauert es noch, bis die Firma die neuen Geräte herstellen kann?",
+          "ar": "لسه فاضل قد إيه لحد ما الشركة تقدر تصنّع الأجهزة الجديدة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Der Chef hat eine kurze Rede gehalten und gesagt, dass alles nächsten Monat startet.",
+          "ar": "المدير ألقى كلمة قصيرة وقال إن كل حاجة هتبدأ الشهر الجاي."
+        },
+        {
+          "speaker": "B",
+          "de": "Das klingt gut! Wenn die Produkte fertig sind, können wir sie professionell darstellen.",
+          "ar": "ده كلام ممتاز! لما المنتجات تجهز، هنقدر نعرضها بشكل احترافي."
+        },
+        {
+          "speaker": "A",
+          "de": "Stimmt, hoffentlich finden wir motivierte Mitarbeiterinnen und Mitarbeiter für das Team.",
+          "ar": "صح، يا رب نلاقي موظفات وموظفين متحمسين للفريق."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, die Chefin hat gestern eine neue Ausbildung und zwei Stellen angekündigt.",
-        "ar": "أيوه، المديرة أعلنت امبارح عن تدريب مهني جديد ووظيفتين."
-      },
-      {
-        "speaker": "A",
-        "de": "Mein Kollege überlegt schon, ob er kündigen soll, weil das Gehalt zu niedrig ist.",
-        "ar": "زميلي بيفكر أصلاً يستقيل عشان المرتب قليل أوي."
-      },
-      {
-        "speaker": "B",
-        "de": "Bevor er kündigt, sollte er zuerst feststellen, welche Qualifikation die andere Firma braucht.",
-        "ar": "قبل ما يستقيل، المفروض الأول يتأكد إيه المؤهل اللي الشركة التانية محتاجاه."
-      },
-      {
-        "speaker": "A",
-        "de": "Da hast du recht. Er hat früher ein langes Praktikum in diesem Beruf gemacht.",
-        "ar": "عندك حق. هو قبل كده عمل تدريب عملي طويل في المهنة دي."
-      },
-      {
-        "speaker": "B",
-        "de": "Hast du schon mit der Kollegin gesprochen, die die neuen Berichte erstellen muss?",
-        "ar": "اتكلمت مع الزميلة اللي لازم تعمل التقارير الجديدة؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, sie arbeitete gestern bis spät, weil wir unsere Produkte bald ausstellen.",
-        "ar": "أيوه، هي اشتغلت امبارح لحد متأخر عشان هنعرض منتجاتنا قريب."
-      },
-      {
-        "speaker": "B",
-        "de": "Wie lange dauert es noch, bis die Firma die neuen Geräte herstellen kann?",
-        "ar": "لسه فاضل قد إيه لحد ما الشركة تقدر تصنّع الأجهزة الجديدة؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Der Chef hat eine kurze Rede gehalten und gesagt, dass alles nächsten Monat startet.",
-        "ar": "المدير ألقى كلمة قصيرة وقال إن كل حاجة هتبدأ الشهر الجاي."
-      },
-      {
-        "speaker": "B",
-        "de": "Das klingt gut! Wenn die Produkte fertig sind, können wir sie professionell darstellen.",
-        "ar": "ده كلام ممتاز! لما المنتجات تجهز، هنقدر نعرضها بشكل احترافي."
-      },
-      {
-        "speaker": "A",
-        "de": "Stimmt, hoffentlich finden wir motivierte Mitarbeiterinnen und Mitarbeiter für das Team.",
-        "ar": "صح، يا رب نلاقي موظفات وموظفين متحمسين للفريق."
+        "titelDe": "Das Vorstellungsgespräch",
+        "titelAr": "الحوار ٢ — مقابلة الشغل",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Guten Tag! Nehmen Sie Platz.",
+          "ar": "نهارك سعيد! اتفضل اقعد."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke. Ich habe mich um die Stelle beworben.",
+          "ar": "شكراً. أنا قدمت على الوظيفة."
+        },
+        {
+          "speaker": "A",
+          "de": "Warum möchten Sie bei uns arbeiten?",
+          "ar": "ليه عايز تشتغل معانا؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Weil ich gern im Team arbeite.",
+          "ar": "لأني بحب الشغل في فريق."
+        },
+        {
+          "speaker": "A",
+          "de": "Welche Erfahrung bringen Sie mit?",
+          "ar": "عندك خبرة إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Drei Jahre im Büro.",
+          "ar": "تلات سنين في مكتب."
+        },
+        {
+          "speaker": "A",
+          "de": "Gut. Wir melden uns nächste Woche.",
+          "ar": "تمام. هنكلمك الأسبوع الجاي."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke für das Gespräch.",
+          "ar": "شكراً على المقابلة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -466,61 +520,115 @@ export const KURS_B1: KursLektion[] = [
       "Insel",
       "Kennzeichen"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du die Nachrichten gesehen? Viele Jugendliche haben gestern für das Klima protestiert.",
-        "ar": "شفت الأخبار؟ شباب كتير اتظاهروا امبارح عشان المناخ."
+        "titelDe": "Nachrichten",
+        "titelAr": "الحوار ١ — الأخبار",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die Nachrichten gesehen? Viele Jugendliche haben gestern für das Klima protestiert.",
+          "ar": "شفت الأخبار؟ شباب كتير اتظاهروا امبارح عشان المناخ."
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich finde es wichtig, dass wir offen über Umwelt und Energie diskutieren.",
+          "ar": "أيوه، شايف إنه مهم نناقش موضوع البيئة والطاقة بصراحة."
+        },
+        {
+          "speaker": "A",
+          "de": "Die Abgase von alten Autos schaden der Natur und auch den Tieren im Wald.",
+          "ar": "عوادم العربيات القديمة بتضر الطبيعة وكمان الحيوانات في الغابة."
+        },
+        {
+          "speaker": "B",
+          "de": "Deshalb will die Stadt mehr Strom aus Wind und Sonne nutzen und alte Busse ersetzen.",
+          "ar": "عشان كده المدينة عايزة تستخدم كهرباء أكتر من الرياح والشمس وتبدّل الأتوبيسات القديمة."
+        },
+        {
+          "speaker": "A",
+          "de": "Aber können die Firmen garantieren, dass ihre Produkte ohne viel Müll hergestellt werden?",
+          "ar": "بس هل الشركات تقدر تضمن إن منتجاتها تتصنع من غير زبالة كتير؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Viele akzeptieren das noch nicht, weil neue Maschinen teuer sind und Geld kosten.",
+          "ar": "كتير لسه مش موافقين على ده عشان المكن الجديد غالي وبيكلف فلوس."
+        },
+        {
+          "speaker": "A",
+          "de": "In unserem Quartier haben die Nachbarn letzte Woche dreißig junge Bäume gepflanzt.",
+          "ar": "في حيّنا الجيران زرعوا الأسبوع اللي فات تلاتين شجرة صغيرة."
+        },
+        {
+          "speaker": "B",
+          "de": "Das ist ein tolles Abenteuer für die Kinder! Ich habe die Idee sofort notiert.",
+          "ar": "دي مغامرة حلوة أوي للأطفال! أنا سجلت الفكرة فوراً."
+        },
+        {
+          "speaker": "A",
+          "de": "Und weißt du, wie unsere Waren in andere Städte transportiert werden?",
+          "ar": "وتعرف بضاعتنا بتتنقل لمدن تانية إزاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
+          "ar": "زمان بالعربية النقل، بس دلوقتي عايزين نعرضها ونوصّلها بالقطر بطريقة صديقة للبيئة."
+        },
+        {
+          "speaker": "A",
+          "de": "Wenn das Wetter morgen gut ist, gehe ich zu Fuß in den Wald und biege nicht mehr mit dem Auto ab.",
+          "ar": "لو الجو بكرة كويس، هروح الغابة مشي ومش هلف بالعربية تاني."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, ich finde es wichtig, dass wir offen über Umwelt und Energie diskutieren.",
-        "ar": "أيوه، شايف إنه مهم نناقش موضوع البيئة والطاقة بصراحة."
-      },
-      {
-        "speaker": "A",
-        "de": "Die Abgase von alten Autos schaden der Natur und auch den Tieren im Wald.",
-        "ar": "عوادم العربيات القديمة بتضر الطبيعة وكمان الحيوانات في الغابة."
-      },
-      {
-        "speaker": "B",
-        "de": "Deshalb will die Stadt mehr Strom aus Wind und Sonne nutzen und alte Busse ersetzen.",
-        "ar": "عشان كده المدينة عايزة تستخدم كهرباء أكتر من الرياح والشمس وتبدّل الأتوبيسات القديمة."
-      },
-      {
-        "speaker": "A",
-        "de": "Aber können die Firmen garantieren, dass ihre Produkte ohne viel Müll hergestellt werden?",
-        "ar": "بس هل الشركات تقدر تضمن إن منتجاتها تتصنع من غير زبالة كتير؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Viele akzeptieren das noch nicht, weil neue Maschinen teuer sind und Geld kosten.",
-        "ar": "كتير لسه مش موافقين على ده عشان المكن الجديد غالي وبيكلف فلوس."
-      },
-      {
-        "speaker": "A",
-        "de": "In unserem Quartier haben die Nachbarn letzte Woche dreißig junge Bäume gepflanzt.",
-        "ar": "في حيّنا الجيران زرعوا الأسبوع اللي فات تلاتين شجرة صغيرة."
-      },
-      {
-        "speaker": "B",
-        "de": "Das ist ein tolles Abenteuer für die Kinder! Ich habe die Idee sofort notiert.",
-        "ar": "دي مغامرة حلوة أوي للأطفال! أنا سجلت الفكرة فوراً."
-      },
-      {
-        "speaker": "A",
-        "de": "Und weißt du, wie unsere Waren in andere Städte transportiert werden?",
-        "ar": "وتعرف بضاعتنا بتتنقل لمدن تانية إزاي؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-        "ar": "زمان بالعربية النقل، بس دلوقتي عايزين نعرضها ونوصّلها بالقطر بطريقة صديقة للبيئة."
-      },
-      {
-        "speaker": "A",
-        "de": "Wenn das Wetter morgen gut ist, gehe ich zu Fuß in den Wald und biege nicht mehr mit dem Auto ab.",
-        "ar": "لو الجو بكرة كويس، هروح الغابة مشي ومش هلف بالعربية تاني."
+        "titelDe": "Die Diskussion",
+        "titelAr": "الحوار ٢ — نقاش",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die Nachrichten heute gehört?",
+          "ar": "سمعت الأخبار النهاردة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nur einen Teil. Was ist passiert?",
+          "ar": "جزء بس. حصل إيه؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Die Regierung hat ein neues Gesetz beschlossen.",
+          "ar": "الحكومة أصدرت قانون جديد."
+        },
+        {
+          "speaker": "B",
+          "de": "Was ändert sich dadurch?",
+          "ar": "ده هيغيّر إيه؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Die Steuern werden niedriger.",
+          "ar": "الضرايب هتقل."
+        },
+        {
+          "speaker": "B",
+          "de": "Das klingt gut, aber ich glaube es erst später.",
+          "ar": "ده يبان حلو، بس هصدّق بعدين."
+        },
+        {
+          "speaker": "A",
+          "de": "Wir lesen morgen mehr.",
+          "ar": "هنقرأ بكرة أكتر."
+        },
+        {
+          "speaker": "B",
+          "de": "Gute Idee.",
+          "ar": "فكرة حلوة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -888,61 +996,115 @@ export const KURS_B1: KursLektion[] = [
       "Lied",
       "Menge"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du die Zeitung heute schon gelesen oder hörst du lieber Radio?",
-        "ar": "قريت الجرنال النهاردة ولا بتفضل تسمع راديو؟"
+        "titelDe": "Medien und Umwelt",
+        "titelAr": "الحوار ١ — البيئة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die Zeitung heute schon gelesen oder hörst du lieber Radio?",
+          "ar": "قريت الجرنال النهاردة ولا بتفضل تسمع راديو؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich lese meistens online, weil ich eine bekannte Zeitung auf meinem Handy abonniert habe.",
+          "ar": "بقرأ غالباً أونلاين عشان اشتركت في جرنال معروف على موبايلي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich habe gestern Abend eine interessante Nachricht in einem sozialen Netzwerk gesehen.",
+          "ar": "شفت امبارح بالليل خبر حلو على شبكة تواصل اجتماعي."
+        },
+        {
+          "speaker": "B",
+          "de": "Pass aber auf deine Daten auf! Manche Apps zeigen sehr viel Werbung.",
+          "ar": "بس خلي بالك من بياناتك! في تطبيقات بتعرض إعلانات كتير أوي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, das stimmt. Mein alter Apparat ist auch bald kaputt und die Zeit ist knapp.",
+          "ar": "أيوه، صح. جهازي القديم كمان قرب يبوظ والوقت ضيق."
+        },
+        {
+          "speaker": "B",
+          "de": "Wann musst du deine Mappe für den Kurs abgeben?",
+          "ar": "امتى لازم تسلّم الملف بتاعك للكورس؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Heute vor der Abfahrt des Zuges. Ich muss noch Geld am Automaten abheben.",
+          "ar": "النهاردة قبل ما القطر يمشي. لسه لازم أسحب فلوس من المكنة."
+        },
+        {
+          "speaker": "B",
+          "de": "Hat es denn geklappt, deinen Bruder vom Bahnhof abzuholen?",
+          "ar": "طب نجح إنك تاخد أخوك من المحطة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Leider nicht, ich musste das Treffen absagen, weil ich noch den ersten Abschnitt schreiben musste.",
+          "ar": "للأسف لأ، اضطريت ألغي المقابلة عشان كان لازم أكتب أول فقرة."
+        },
+        {
+          "speaker": "B",
+          "de": "Kein Problem! Wenn wir heute Abend zusammen fernsehen, reden wir über alles in Ruhe.",
+          "ar": "مفيش مشكلة! لما نتفرج على التلفزيون سوا بالليل، هنتكلم في كل حاجة بهدوء."
+        },
+        {
+          "speaker": "A",
+          "de": "Gerne! Aber zuerst mache ich mir etwas zu essen, ich habe großen Appetit.",
+          "ar": "بكل سرور! بس الأول هعمل لنفسي حاجة أكلها، نفسي مفتوحة أوي."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ich lese meistens online, weil ich eine bekannte Zeitung auf meinem Handy abonniert habe.",
-        "ar": "بقرأ غالباً أونلاين عشان اشتركت في جرنال معروف على موبايلي."
-      },
-      {
-        "speaker": "A",
-        "de": "Ich habe gestern Abend eine interessante Nachricht in einem sozialen Netzwerk gesehen.",
-        "ar": "شفت امبارح بالليل خبر حلو على شبكة تواصل اجتماعي."
-      },
-      {
-        "speaker": "B",
-        "de": "Pass aber auf deine Daten auf! Manche Apps zeigen sehr viel Werbung.",
-        "ar": "بس خلي بالك من بياناتك! في تطبيقات بتعرض إعلانات كتير أوي."
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, das stimmt. Mein alter Apparat ist auch bald kaputt und die Zeit ist knapp.",
-        "ar": "أيوه، صح. جهازي القديم كمان قرب يبوظ والوقت ضيق."
-      },
-      {
-        "speaker": "B",
-        "de": "Wann musst du deine Mappe für den Kurs abgeben?",
-        "ar": "امتى لازم تسلّم الملف بتاعك للكورس؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Heute vor der Abfahrt des Zuges. Ich muss noch Geld am Automaten abheben.",
-        "ar": "النهاردة قبل ما القطر يمشي. لسه لازم أسحب فلوس من المكنة."
-      },
-      {
-        "speaker": "B",
-        "de": "Hat es denn geklappt, deinen Bruder vom Bahnhof abzuholen?",
-        "ar": "طب نجح إنك تاخد أخوك من المحطة؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Leider nicht, ich musste das Treffen absagen, weil ich noch den ersten Abschnitt schreiben musste.",
-        "ar": "للأسف لأ، اضطريت ألغي المقابلة عشان كان لازم أكتب أول فقرة."
-      },
-      {
-        "speaker": "B",
-        "de": "Kein Problem! Wenn wir heute Abend zusammen fernsehen, reden wir über alles in Ruhe.",
-        "ar": "مفيش مشكلة! لما نتفرج على التلفزيون سوا بالليل، هنتكلم في كل حاجة بهدوء."
-      },
-      {
-        "speaker": "A",
-        "de": "Gerne! Aber zuerst mache ich mir etwas zu essen, ich habe großen Appetit.",
-        "ar": "بكل سرور! بس الأول هعمل لنفسي حاجة أكلها، نفسي مفتوحة أوي."
+        "titelDe": "Plastik im Alltag",
+        "titelAr": "الحوار ٢ — البلاستيك",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Kaufen Sie noch Wasser in Plastikflaschen?",
+          "ar": "لسه بتشتري مية في إزاز بلاستيك؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, leider. Es ist bequem.",
+          "ar": "أيوه للأسف. ده أسهل."
+        },
+        {
+          "speaker": "A",
+          "de": "Aber der Müll wächst jeden Tag.",
+          "ar": "بس الزبالة بتزيد كل يوم."
+        },
+        {
+          "speaker": "B",
+          "de": "Was kann ich tun?",
+          "ar": "أعمل إيه؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Nehmen Sie eine Flasche von zu Hause.",
+          "ar": "خد إزازة من البيت."
+        },
+        {
+          "speaker": "B",
+          "de": "Und was ist mit Tüten?",
+          "ar": "والأكياس؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Eine Tasche aus Stoff hilft auch.",
+          "ar": "شنطة قماش بتساعد كمان."
+        },
+        {
+          "speaker": "B",
+          "de": "Gut, ich probiere es.",
+          "ar": "تمام، هجرب."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -1310,61 +1472,115 @@ export const KURS_B1: KursLektion[] = [
       "Einschreiben",
       "Ferien"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Weißt du, welche aktuelle Aktion unser Verein diese Woche plant?",
-        "ar": "تعرف إيه الحملة الحالية اللي جمعيتنا بتخطط لها الأسبوع ده؟"
+        "titelDe": "Vereine und Engagement",
+        "titelAr": "الحوار ١ — الجمعية",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Weißt du, welche aktuelle Aktion unser Verein diese Woche plant?",
+          "ar": "تعرف إيه الحملة الحالية اللي جمعيتنا بتخطط لها الأسبوع ده؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, wir wollen mit den Bürgern und Bürgerinnen über lokale Politik und Migration reden.",
+          "ar": "أيوه، عايزين نتكلم مع المواطنين والمواطنات عن السياسة المحلية والهجرة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich finde es toll, dass unsere Gesellschaft so sozial und aktiv denkt.",
+          "ar": "شايف إنه حاجة حلوة أوي إن مجتمعنا بيفكر بشكل اجتماعي ونشيط كده."
+        },
+        {
+          "speaker": "B",
+          "de": "Wir haben schon einen Termin vereinbart, aber wir müssen noch über das genaue Programm abstimmen.",
+          "ar": "إحنا فعلاً اتفقنا على ميعاد، بس لسه لازم نصوّت على البرنامج بالظبط."
+        },
+        {
+          "speaker": "A",
+          "de": "Darf ich die Einladungen für meine Abteilung schreiben?",
+          "ar": "ممكن أكتب الدعوات للقسم بتاعي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Sehr gerne! Bitte achte darauf, dass die richtige Adresse und der Absender darauf stehen.",
+          "ar": "بكل سرور! بس خد بالك إن العنوان الصح واسم المرسل يكونوا مكتوبين عليها."
+        },
+        {
+          "speaker": "A",
+          "de": "Keine Sorge, das mache ich absolut sorgfältig. Ich schreibe auch die Vorwahl für das Telefon dazu.",
+          "ar": "ما تقلقش، هعمل ده بدقة تماماً. وكمان هكتب كود المنطقة للتليفون."
+        },
+        {
+          "speaker": "B",
+          "de": "Wer war gestern bei der Sitzung abwesend?",
+          "ar": "مين كان غايب امبارح عن الاجتماع؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Nur der Hausmeister, aber er hatte keine böse Absicht. Er musste im Haus etwas reparieren.",
+          "ar": "بس البواب/المشرف، بس ما كانش عنده نية وحشة. كان لازم يصلّح حاجة في البيت."
+        },
+        {
+          "speaker": "B",
+          "de": "Gut zu wissen. Ich habe sonst wirklich keine Ahnung, wer noch kommt.",
+          "ar": "كويس إني عرفت. غير كده بجد معنديش فكرة مين تاني جاي."
+        },
+        {
+          "speaker": "A",
+          "de": "Wenn die Gäste kommen, müssen wir zuerst alle Tassen in der Küche abwaschen.",
+          "ar": "لما الضيوف يوصلوا، لازم الأول نغسل كل الكوبايات في المطبخ."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, wir wollen mit den Bürgern und Bürgerinnen über lokale Politik und Migration reden.",
-        "ar": "أيوه، عايزين نتكلم مع المواطنين والمواطنات عن السياسة المحلية والهجرة."
-      },
-      {
-        "speaker": "A",
-        "de": "Ich finde es toll, dass unsere Gesellschaft so sozial und aktiv denkt.",
-        "ar": "شايف إنه حاجة حلوة أوي إن مجتمعنا بيفكر بشكل اجتماعي ونشيط كده."
-      },
-      {
-        "speaker": "B",
-        "de": "Wir haben schon einen Termin vereinbart, aber wir müssen noch über das genaue Programm abstimmen.",
-        "ar": "إحنا فعلاً اتفقنا على ميعاد، بس لسه لازم نصوّت على البرنامج بالظبط."
-      },
-      {
-        "speaker": "A",
-        "de": "Darf ich die Einladungen für meine Abteilung schreiben?",
-        "ar": "ممكن أكتب الدعوات للقسم بتاعي؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Sehr gerne! Bitte achte darauf, dass die richtige Adresse und der Absender darauf stehen.",
-        "ar": "بكل سرور! بس خد بالك إن العنوان الصح واسم المرسل يكونوا مكتوبين عليها."
-      },
-      {
-        "speaker": "A",
-        "de": "Keine Sorge, das mache ich absolut sorgfältig. Ich schreibe auch die Vorwahl für das Telefon dazu.",
-        "ar": "ما تقلقش، هعمل ده بدقة تماماً. وكمان هكتب كود المنطقة للتليفون."
-      },
-      {
-        "speaker": "B",
-        "de": "Wer war gestern bei der Sitzung abwesend?",
-        "ar": "مين كان غايب امبارح عن الاجتماع؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Nur der Hausmeister, aber er hatte keine böse Absicht. Er musste im Haus etwas reparieren.",
-        "ar": "بس البواب/المشرف، بس ما كانش عنده نية وحشة. كان لازم يصلّح حاجة في البيت."
-      },
-      {
-        "speaker": "B",
-        "de": "Gut zu wissen. Ich habe sonst wirklich keine Ahnung, wer noch kommt.",
-        "ar": "كويس إني عرفت. غير كده بجد معنديش فكرة مين تاني جاي."
-      },
-      {
-        "speaker": "A",
-        "de": "Wenn die Gäste kommen, müssen wir zuerst alle Tassen in der Küche abwaschen.",
-        "ar": "لما الضيوف يوصلوا، لازم الأول نغسل كل الكوبايات في المطبخ."
+        "titelDe": "Die erste Sitzung",
+        "titelAr": "الحوار ٢ — أول اجتماع",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Kommst du heute Abend zum Verein?",
+          "ar": "هتيجي النهاردة بالليل الجمعية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich bin neu hier.",
+          "ar": "أيوه، أنا جديد هنا."
+        },
+        {
+          "speaker": "A",
+          "de": "Wir treffen uns um sieben im Saal.",
+          "ar": "هنتقابل الساعة سبعة في القاعة."
+        },
+        {
+          "speaker": "B",
+          "de": "Was machen wir heute?",
+          "ar": "هنعمل إيه النهاردة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Wir planen das Fest für Kinder.",
+          "ar": "هنخطط حفلة للأطفال."
+        },
+        {
+          "speaker": "B",
+          "de": "Kann ich helfen?",
+          "ar": "أقدر أساعد؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, wir brauchen jemanden für die Musik.",
+          "ar": "أيوه، محتاجين حد للموسيقى."
+        },
+        {
+          "speaker": "B",
+          "de": "Das mache ich gern.",
+          "ar": "ده هعمله بكل سرور."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -1732,61 +1948,115 @@ export const KURS_B1: KursLektion[] = [
       "Apfel",
       "Apotheke"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Du siehst heute müde aus! Hast du gestern nicht genug geschlafen?",
-        "ar": "شكلك تعبان النهاردة! ما نمتش كفاية امبارح؟"
+        "titelDe": "Gesundheit und Stress",
+        "titelAr": "الحوار ١ — الضغط",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Du siehst heute müde aus! Hast du gestern nicht genug geschlafen?",
+          "ar": "شكلك تعبان النهاردة! ما نمتش كفاية امبارح؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, ich hatte so viel Stress im Alltag, dass ich fast die ganze Nacht wach war.",
+          "ar": "لأ، كان عندي ضغط كبير أوي في الحياة اليومية لدرجة إني فضلت صاحي طول الليل تقريباً."
+        },
+        {
+          "speaker": "A",
+          "de": "Warst du schon beim Arzt? Er sollte dich gründlich untersuchen.",
+          "ar": "رحت للدكتور؟ المفروض يفحصك كويس."
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich besuchte ihn gestern. Er hat mir eine gute Medizin und eine Therapie empfohlen.",
+          "ar": "أيوه، زرته امبارح. نصحني بدواء كويس وعلاج."
+        },
+        {
+          "speaker": "A",
+          "de": "Hat er dir auch gesagt, dass du regelmäßig Sport machen solltest?",
+          "ar": "هل قالك كمان إنك المفروض تلعب رياضة بانتظام؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, allerdings habe ich im Moment keine Lust, allein in den Park zu gehen.",
+          "ar": "أيوه، بس بصراحة حالياً معنديش مزاج أروح الحديقة لوحدي."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann gehen wir zusammen! Ein gesundes Leben ist besser als eine Sucht nach Kaffee oder Alkohol.",
+          "ar": "خلاص نروح سوا! حياة صحية أحسن من الإدمان على القهوة أو الكحول."
+        },
+        {
+          "speaker": "B",
+          "de": "Da hast du recht. Gestern hat der Arzt sogar ein bisschen geschimpft, weil ich zu wenig schlafe.",
+          "ar": "عندك حق. امبارح الدكتور حتى زعق شوية عشان بنام قليل أوي."
+        },
+        {
+          "speaker": "A",
+          "de": "Hat er denn schon einen Termin für die nächste Kontrolle ausgesucht?",
+          "ar": "طب هو اختار بالفعل ميعاد للكشف الجاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, am Freitag. Er versuchte außerdem, mir einen alternativen Plan für mein Alter zu erklären.",
+          "ar": "أيوه، يوم الجمعة. وكمان حاول يشرحلي خطة بديلة تناسب سني."
+        },
+        {
+          "speaker": "A",
+          "de": "Super! Also schlafen wir heute früh und essen morgen allgemein gesünder.",
+          "ar": "ممتاز! يبقى النهاردة ننام بدري وبكرة ناكل بشكل عام صحي أكتر."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Nein, ich hatte so viel Stress im Alltag, dass ich fast die ganze Nacht wach war.",
-        "ar": "لأ، كان عندي ضغط كبير أوي في الحياة اليومية لدرجة إني فضلت صاحي طول الليل تقريباً."
-      },
-      {
-        "speaker": "A",
-        "de": "Warst du schon beim Arzt? Er sollte dich gründlich untersuchen.",
-        "ar": "رحت للدكتور؟ المفروض يفحصك كويس."
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, ich besuchte ihn gestern. Er hat mir eine gute Medizin und eine Therapie empfohlen.",
-        "ar": "أيوه، زرته امبارح. نصحني بدواء كويس وعلاج."
-      },
-      {
-        "speaker": "A",
-        "de": "Hat er dir auch gesagt, dass du regelmäßig Sport machen solltest?",
-        "ar": "هل قالك كمان إنك المفروض تلعب رياضة بانتظام؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, allerdings habe ich im Moment keine Lust, allein in den Park zu gehen.",
-        "ar": "أيوه، بس بصراحة حالياً معنديش مزاج أروح الحديقة لوحدي."
-      },
-      {
-        "speaker": "A",
-        "de": "Dann gehen wir zusammen! Ein gesundes Leben ist besser als eine Sucht nach Kaffee oder Alkohol.",
-        "ar": "خلاص نروح سوا! حياة صحية أحسن من الإدمان على القهوة أو الكحول."
-      },
-      {
-        "speaker": "B",
-        "de": "Da hast du recht. Gestern hat der Arzt sogar ein bisschen geschimpft, weil ich zu wenig schlafe.",
-        "ar": "عندك حق. امبارح الدكتور حتى زعق شوية عشان بنام قليل أوي."
-      },
-      {
-        "speaker": "A",
-        "de": "Hat er denn schon einen Termin für die nächste Kontrolle ausgesucht?",
-        "ar": "طب هو اختار بالفعل ميعاد للكشف الجاي؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, am Freitag. Er versuchte außerdem, mir einen alternativen Plan für mein Alter zu erklären.",
-        "ar": "أيوه، يوم الجمعة. وكمان حاول يشرحلي خطة بديلة تناسب سني."
-      },
-      {
-        "speaker": "A",
-        "de": "Super! Also schlafen wir heute früh und essen morgen allgemein gesünder.",
-        "ar": "ممتاز! يبقى النهاردة ننام بدري وبكرة ناكل بشكل عام صحي أكتر."
+        "titelDe": "Beim Arzt",
+        "titelAr": "الحوار ٢ — عند الدكتور",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "B",
+          "de": "Guten Tag! Ich fühle mich seit Wochen erschöpft.",
+          "ar": "نهارك سعيد! حاسس بإرهاق من أسابيع."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie viele Stunden schlafen Sie?",
+          "ar": "بتنام كام ساعة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Fünf, manchmal sechs.",
+          "ar": "خمسة، ساعات ستة."
+        },
+        {
+          "speaker": "A",
+          "de": "Und wie oft machen Sie Pause?",
+          "ar": "وبتاخد بريك كام مرة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Fast nie. Die Arbeit ist zu viel.",
+          "ar": "تقريباً ولا مرة. الشغل كتير."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann brauchen Sie feste Pausen.",
+          "ar": "يبقى محتاج بريكات ثابتة."
+        },
+        {
+          "speaker": "B",
+          "de": "Und was noch?",
+          "ar": "وإيه كمان؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Bewegung an der frischen Luft.",
+          "ar": "حركة في الهوا الطلق."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -2154,61 +2424,115 @@ export const KURS_B1: KursLektion[] = [
       "Basketball",
       "Basteln"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du dich schon entschieden, ob du nach dem Abitur an der Universität studierst?",
-        "ar": "قررت بالفعل لو هتدرس في الجامعة بعد الثانوية العامة؟"
+        "titelDe": "Studium und Ausbildung",
+        "titelAr": "الحوار ١ — الدراسة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du dich schon entschieden, ob du nach dem Abitur an der Universität studierst?",
+          "ar": "قررت بالفعل لو هتدرس في الجامعة بعد الثانوية العامة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich bin noch nicht sicher, weil die Schule mir zwar gefallen hat, aber ich auch eine Fortbildung interessant finde.",
+          "ar": "لسه مش متأكد، عشان رغم إن المدرسة عجبتني، شايف برضه إن التدريب الإضافي مثير للاهتمام."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du gesehen, dass das Zentrum einen neuen Kurs für Grafik anbietet?",
+          "ar": "شفت إن المركز بيقدّم كورس جديد للجرافيك؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich habe gestern auf den Link angeklickt, um mir die Details anzusehen.",
+          "ar": "أيوه، دوست امبارح على الرابط عشان أشوف التفاصيل."
+        },
+        {
+          "speaker": "A",
+          "de": "Mein Lehrer hat zehn Jahre lang an einem Seminar unterrichtet und gute Tipps gegeben.",
+          "ar": "مدرّسي درّس عشر سنين في سيمينار وادانا نصايح كويسة."
+        },
+        {
+          "speaker": "B",
+          "de": "Er hat uns sogar beigebracht, wie man eine Abbildung genau analysiert.",
+          "ar": "هو حتى علّمنا إزاي نحلّل أي رسم توضيحي بدقة."
+        },
+        {
+          "speaker": "A",
+          "de": "Einerseits möchte ich schnell anfangen zu arbeiten, andererseits ist ein gutes Zeugnis wichtig.",
+          "ar": "من ناحية عايز أبدأ شغل بسرعة، ومن ناحية تانية شهادة كويسة حاجة مهمة."
+        },
+        {
+          "speaker": "B",
+          "de": "Stimmt! Viele Firmen erkennen einen Abschluss nur dann an, wenn auch die Note passt.",
+          "ar": "صح! شركات كتير بتعترف بالمؤهل بس لما الدرجة كمان تكون مناسبة."
+        },
+        {
+          "speaker": "A",
+          "de": "Wann ist deine Ankunft am Campus, wenn das Seminar nächste Woche startet?",
+          "ar": "امتى وصولك للجامعة لما السيمينار يبدأ الأسبوع الجاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Um neun Uhr an der Ampel links. Ich muss aber noch angeben, welche Kurse meine Angehörigen besuchen.",
+          "ar": "الساعة تسعة عند الإشارة على الشمال. بس لسه لازم أذكر إيه الكورسات اللي قرايبي بيحضروها."
+        },
+        {
+          "speaker": "A",
+          "de": "Das klingt sehr angenehm! Dann wünsche ich dir viel Erfolg im neuen Semester.",
+          "ar": "ده كلام مريح جداً! بتمنالك كل التوفيق في الترم الجديد."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ich bin noch nicht sicher, weil die Schule mir zwar gefallen hat, aber ich auch eine Fortbildung interessant finde.",
-        "ar": "لسه مش متأكد، عشان رغم إن المدرسة عجبتني، شايف برضه إن التدريب الإضافي مثير للاهتمام."
-      },
-      {
-        "speaker": "A",
-        "de": "Hast du gesehen, dass das Zentrum einen neuen Kurs für Grafik anbietet?",
-        "ar": "شفت إن المركز بيقدّم كورس جديد للجرافيك؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, ich habe gestern auf den Link angeklickt, um mir die Details anzusehen.",
-        "ar": "أيوه، دوست امبارح على الرابط عشان أشوف التفاصيل."
-      },
-      {
-        "speaker": "A",
-        "de": "Mein Lehrer hat zehn Jahre lang an einem Seminar unterrichtet und gute Tipps gegeben.",
-        "ar": "مدرّسي درّس عشر سنين في سيمينار وادانا نصايح كويسة."
-      },
-      {
-        "speaker": "B",
-        "de": "Er hat uns sogar beigebracht, wie man eine Abbildung genau analysiert.",
-        "ar": "هو حتى علّمنا إزاي نحلّل أي رسم توضيحي بدقة."
-      },
-      {
-        "speaker": "A",
-        "de": "Einerseits möchte ich schnell anfangen zu arbeiten, andererseits ist ein gutes Zeugnis wichtig.",
-        "ar": "من ناحية عايز أبدأ شغل بسرعة، ومن ناحية تانية شهادة كويسة حاجة مهمة."
-      },
-      {
-        "speaker": "B",
-        "de": "Stimmt! Viele Firmen erkennen einen Abschluss nur dann an, wenn auch die Note passt.",
-        "ar": "صح! شركات كتير بتعترف بالمؤهل بس لما الدرجة كمان تكون مناسبة."
-      },
-      {
-        "speaker": "A",
-        "de": "Wann ist deine Ankunft am Campus, wenn das Seminar nächste Woche startet?",
-        "ar": "امتى وصولك للجامعة لما السيمينار يبدأ الأسبوع الجاي؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Um neun Uhr an der Ampel links. Ich muss aber noch angeben, welche Kurse meine Angehörigen besuchen.",
-        "ar": "الساعة تسعة عند الإشارة على الشمال. بس لسه لازم أذكر إيه الكورسات اللي قرايبي بيحضروها."
-      },
-      {
-        "speaker": "A",
-        "de": "Das klingt sehr angenehm! Dann wünsche ich dir viel Erfolg im neuen Semester.",
-        "ar": "ده كلام مريح جداً! بتمنالك كل التوفيق في الترم الجديد."
+        "titelDe": "Die Bewerbung",
+        "titelAr": "الحوار ٢ — التقديم",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Für welches Studium hast du dich entschieden?",
+          "ar": "قررت على أنهي دراسة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Für Informatik an der Universität.",
+          "ar": "علوم حاسب في الجامعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Brauchst du dafür ein Praktikum?",
+          "ar": "محتاج تدريب عملي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, im dritten Semester.",
+          "ar": "أيوه، في الترم التالت."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du schon eine Stelle gefunden?",
+          "ar": "لقيت مكان خلاص؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Noch nicht. Ich schreibe Bewerbungen.",
+          "ar": "لسه. بكتب طلبات."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich kenne eine Firma. Soll ich fragen?",
+          "ar": "أعرف شركة. أسألهم؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, das wäre super!",
+          "ar": "أيوه، ده يبقى تحفة!"
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -2576,71 +2900,125 @@ export const KURS_B1: KursLektion[] = [
       "Apartment",
       "Aufzug"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du schon die neue Annonce für die Wohnung in diesem Viertel gesehen?",
-        "ar": "شفت الإعلان الجديد عن الشقة في الحي ده؟"
+        "titelDe": "Wohnen und Anzeigen",
+        "titelAr": "الحوار ١ — إعلان الشقة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du schon die neue Annonce für die Wohnung in diesem Viertel gesehen?",
+          "ar": "شفت الإعلان الجديد عن الشقة في الحي ده؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich habe sofort dort angerufen, weil das Haus direkt neben dem Rathaus liegt.",
+          "ar": "أيوه، اتصلت بيهم فوراً عشان البيت جنب مبنى البلدية مباشرة."
+        },
+        {
+          "speaker": "A",
+          "de": "Und hat es geklappt?",
+          "ar": "ونجحت؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, endlich!",
+          "ar": "أيوه، أخيراً!"
+        },
+        {
+          "speaker": "A",
+          "de": "Kannst du dir die Zimmer heute Abend ansehen?",
+          "ar": "تقدر تشوف الأوض النهاردة بالليل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich hoffe, der Vermieter nimmt meinen Vorschlag an und wartet bis sechs Uhr.",
+          "ar": "أتمنى المؤجّر يقبل اقتراحي ويستنى لحد الساعة ستة."
+        },
+        {
+          "speaker": "A",
+          "de": "Mein Nachbar hat letzten Monat eine schöne Wohnung im Zentrum gemietet.",
+          "ar": "جاري أجّر الشهر اللي فات شقة حلوة في وسط البلد."
+        },
+        {
+          "speaker": "B",
+          "de": "Ist der Verkehr dort nicht zu laut? Ich hätte lieber ein ruhiges Zuhause.",
+          "ar": "مش المرور هناك عامل دوشة أوي؟ أنا أفضل بيت هادي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ein bisschen, aber dafür gibt es ein tolles Kaffeehaus und viele nette Nachbarinnen.",
+          "ar": "شوية، بس في المقابل فيه كافيه هايل وجارات لطاف كتير."
+        },
+        {
+          "speaker": "B",
+          "de": "Wusstest du, dass ein bekannter Schauspieler in der Nähe wohnt?",
+          "ar": "كنت تعرف إن ممثل معروف ساكن قريب؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Wirklich? Ich dachte, er vermietet sein Haus in der Stadt und lebt auf dem Land.",
+          "ar": "بجد؟ كنت فاكر إنه بيأجّر بيته في المدينة وعايش في الريف."
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, er ist noch hier. Wenn ich den Mietvertrag bekomme, muss ich mich gleich beim Amt anmelden.",
+          "ar": "لأ، هو لسه هنا. لما أستلم عقد الإيجار، لازم فوراً أسجّل نفسي في البلدية."
+        },
+        {
+          "speaker": "A",
+          "de": "Vergiss die höfliche Anrede in der E-Mail nicht, bevor du dem Vermieter antwortest!",
+          "ar": "ما تنساش صيغة التحية المهذبة في الإيميل قبل ما ترد على المؤجّر!"
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, ich habe sofort dort angerufen, weil das Haus direkt neben dem Rathaus liegt.",
-        "ar": "أيوه، اتصلت بيهم فوراً عشان البيت جنب مبنى البلدية مباشرة."
-      },
-            {
-        "speaker": "A",
-        "de": "Und hat es geklappt?",
-        "ar": "ونجحت؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, endlich!",
-        "ar": "أيوه، أخيراً!"
-      },
-      {
-        "speaker": "A",
-        "de": "Kannst du dir die Zimmer heute Abend ansehen?",
-        "ar": "تقدر تشوف الأوض النهاردة بالليل؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ich hoffe, der Vermieter nimmt meinen Vorschlag an und wartet bis sechs Uhr.",
-        "ar": "أتمنى المؤجّر يقبل اقتراحي ويستنى لحد الساعة ستة."
-      },
-      {
-        "speaker": "A",
-        "de": "Mein Nachbar hat letzten Monat eine schöne Wohnung im Zentrum gemietet.",
-        "ar": "جاري أجّر الشهر اللي فات شقة حلوة في وسط البلد."
-      },
-      {
-        "speaker": "B",
-        "de": "Ist der Verkehr dort nicht zu laut? Ich hätte lieber ein ruhiges Zuhause.",
-        "ar": "مش المرور هناك عامل دوشة أوي؟ أنا أفضل بيت هادي."
-      },
-      {
-        "speaker": "A",
-        "de": "Ein bisschen, aber dafür gibt es ein tolles Kaffeehaus und viele nette Nachbarinnen.",
-        "ar": "شوية، بس في المقابل فيه كافيه هايل وجارات لطاف كتير."
-      },
-      {
-        "speaker": "B",
-        "de": "Wusstest du, dass ein bekannter Schauspieler in der Nähe wohnt?",
-        "ar": "كنت تعرف إن ممثل معروف ساكن قريب؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Wirklich? Ich dachte, er vermietet sein Haus in der Stadt und lebt auf dem Land.",
-        "ar": "بجد؟ كنت فاكر إنه بيأجّر بيته في المدينة وعايش في الريف."
-      },
-      {
-        "speaker": "B",
-        "de": "Nein, er ist noch hier. Wenn ich den Mietvertrag bekomme, muss ich mich gleich beim Amt anmelden.",
-        "ar": "لأ، هو لسه هنا. لما أستلم عقد الإيجار، لازم فوراً أسجّل نفسي في البلدية."
-      },
-      {
-        "speaker": "A",
-        "de": "Vergiss die höfliche Anrede in der E-Mail nicht, bevor du dem Vermieter antwortest!",
-        "ar": "ما تنساش صيغة التحية المهذبة في الإيميل قبل ما ترد على المؤجّر!"
+        "titelDe": "Die Besichtigung",
+        "titelAr": "الحوار ٢ — معاينة الشقة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Guten Tag! Ich rufe wegen der Anzeige an.",
+          "ar": "نهارك سعيد! بكلمك بخصوص الإعلان."
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, die Wohnung ist noch frei.",
+          "ar": "أيوه، الشقة لسه فاضية."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie groß ist sie?",
+          "ar": "مساحتها قد إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Zwei Zimmer, achtzig Quadratmeter.",
+          "ar": "أوضتين، تمانين متر."
+        },
+        {
+          "speaker": "A",
+          "de": "Und die Miete?",
+          "ar": "والإيجار؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Neunhundert Euro warm.",
+          "ar": "تسعمية يورو شامل."
+        },
+        {
+          "speaker": "A",
+          "de": "Kann ich sie am Samstag sehen?",
+          "ar": "أقدر أشوفها السبت؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, um elf.",
+          "ar": "أيوه، الساعة إحداشر."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -3008,61 +3386,115 @@ export const KURS_B1: KursLektion[] = [
       "Paar",
       "Parfüm"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Wir planen am Wochenende einen Ausflug, aber ich weiß nicht, ob wir mit dem Auto oder der Bahn reisen sollen.",
-        "ar": "إحنا بنخطط لرحلة في الويك إند، بس مش عارف نسافر بالعربية ولا بالقطر."
+        "titelDe": "Reisen und Ausflüge",
+        "titelAr": "الحوار ١ — خطة الرحلة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Wir planen am Wochenende einen Ausflug, aber ich weiß nicht, ob wir mit dem Auto oder der Bahn reisen sollen.",
+          "ar": "إحنا بنخطط لرحلة في الويك إند، بس مش عارف نسافر بالعربية ولا بالقطر."
+        },
+        {
+          "speaker": "B",
+          "de": "Mit der Eisenbahn ist es oft stressfreier, weil es auf der Autobahn manchmal einen langen Stau gibt.",
+          "ar": "بالقطر غالباً أهدى وأريح، عشان على الطريق السريع أحياناً بيبقى فيه زحمة طويلة."
+        },
+        {
+          "speaker": "A",
+          "de": "Das stimmt, aber mein Gepäck ist schwer und wir müssen am Bahnhof zweimal umsteigen.",
+          "ar": "صح، بس شنطتي تقيلة ولازم نغيّر القطر مرتين في المحطة."
+        },
+        {
+          "speaker": "B",
+          "de": "Habt ihr denn schon das Ticket am Automaten gekauft?",
+          "ar": "طب اشتريتوا بالفعل التذكرة من المكنة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Noch nicht. Zuerst muss ich Geld am Geldautomat holen, weil ich kaum Bargeld habe.",
+          "ar": "لسه. الأول لازم أسحب فلوس من مكنة الـ ATM عشان معيش كاش تقريباً."
+        },
+        {
+          "speaker": "B",
+          "de": "Achte darauf, dass du rechtzeitig am Bahnsteig bist. Manche Züge haben leider Verspätung.",
+          "ar": "خلي بالك تكون على الرصيف في المعاد. في قطارات للأسف بتتأخر."
+        },
+        {
+          "speaker": "A",
+          "de": "Gestern gab es sogar einen Unfall auf der Einbahnstraße neben dem Hotel.",
+          "ar": "امبارح حصل حتى حادثة في الشارع اتجاه واحد جنب الفندق."
+        },
+        {
+          "speaker": "B",
+          "de": "Oh je, dann war der Anwalt sicher gleich anwesend! Und wo übernachtet ihr?",
+          "ar": "يا ساتر، يبقى المحامي أكيد كان موجود فوراً! وهتباتوا فين؟"
+        },
+        {
+          "speaker": "A",
+          "de": "In einem kleinen Hotel, und abends gehen wir in ein bekanntes Restaurant in der Altstadt.",
+          "ar": "في فندق صغير، وبالليل هنروح مطعم معروف في المدينة القديمة."
+        },
+        {
+          "speaker": "B",
+          "de": "Klingt super! Habt ihr die U-Bahn-App installiert? Dann könnt ihr das System gut anwenden.",
+          "ar": "ده كلام ممتاز! نزّلتوا تطبيق المترو؟ ساعتها هتقدروا تستخدموا النظام كويس."
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, sogar mein Führerschein liegt schon bereit, falls wir spontan verreisen wollen.",
+          "ar": "أيوه، حتى رخصة السواقة جاهزة لو حبينا نسافر فجأة."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Mit der Eisenbahn ist es oft stressfreier, weil es auf der Autobahn manchmal einen langen Stau gibt.",
-        "ar": "بالقطر غالباً أهدى وأريح، عشان على الطريق السريع أحياناً بيبقى فيه زحمة طويلة."
-      },
-      {
-        "speaker": "A",
-        "de": "Das stimmt, aber mein Gepäck ist schwer und wir müssen am Bahnhof zweimal umsteigen.",
-        "ar": "صح، بس شنطتي تقيلة ولازم نغيّر القطر مرتين في المحطة."
-      },
-      {
-        "speaker": "B",
-        "de": "Habt ihr denn schon das Ticket am Automaten gekauft?",
-        "ar": "طب اشتريتوا بالفعل التذكرة من المكنة؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Noch nicht. Zuerst muss ich Geld am Geldautomat holen, weil ich kaum Bargeld habe.",
-        "ar": "لسه. الأول لازم أسحب فلوس من مكنة الـ ATM عشان معيش كاش تقريباً."
-      },
-      {
-        "speaker": "B",
-        "de": "Achte darauf, dass du rechtzeitig am Bahnsteig bist. Manche Züge haben leider Verspätung.",
-        "ar": "خلي بالك تكون على الرصيف في المعاد. في قطارات للأسف بتتأخر."
-      },
-      {
-        "speaker": "A",
-        "de": "Gestern gab es sogar einen Unfall auf der Einbahnstraße neben dem Hotel.",
-        "ar": "امبارح حصل حتى حادثة في الشارع اتجاه واحد جنب الفندق."
-      },
-      {
-        "speaker": "B",
-        "de": "Oh je, dann war der Anwalt sicher gleich anwesend! Und wo übernachtet ihr?",
-        "ar": "يا ساتر، يبقى المحامي أكيد كان موجود فوراً! وهتباتوا فين؟"
-      },
-      {
-        "speaker": "A",
-        "de": "In einem kleinen Hotel, und abends gehen wir in ein bekanntes Restaurant in der Altstadt.",
-        "ar": "في فندق صغير، وبالليل هنروح مطعم معروف في المدينة القديمة."
-      },
-      {
-        "speaker": "B",
-        "de": "Klingt super! Habt ihr die U-Bahn-App installiert? Dann könnt ihr das System gut anwenden.",
-        "ar": "ده كلام ممتاز! نزّلتوا تطبيق المترو؟ ساعتها هتقدروا تستخدموا النظام كويس."
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, sogar mein Führerschein liegt schon bereit, falls wir spontan verreisen wollen.",
-        "ar": "أيوه، حتى رخصة السواقة جاهزة لو حبينا نسافر فجأة."
+        "titelDe": "Die Buchung",
+        "titelAr": "الحوار ٢ — الحجز",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du das Hotel schon gebucht?",
+          "ar": "حجزت الفندق خلاص؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, für drei Nächte.",
+          "ar": "أيوه، تلات ليالي."
+        },
+        {
+          "speaker": "A",
+          "de": "Was kostet das Zimmer?",
+          "ar": "الأوضة بكام؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Neunzig Euro pro Nacht.",
+          "ar": "تسعين يورو في الليلة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ist das Frühstück inklusive?",
+          "ar": "الفطار شامل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, und die Fahrt zum Bahnhof auch.",
+          "ar": "أيوه، والمشوار للمحطة كمان."
+        },
+        {
+          "speaker": "A",
+          "de": "Super, dann kann ich morgen packen.",
+          "ar": "تحفة، يبقى هحزم بكرة."
+        },
+        {
+          "speaker": "B",
+          "de": "Ich freue mich schon.",
+          "ar": "أنا مستمتع مقدماً."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -3430,71 +3862,125 @@ export const KURS_B1: KursLektion[] = [
       "Post",
       "Prospekt"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Ich muss heute noch kurz einkaufen gehen, weil ich fast kein Essen mehr im Kühlschrank habe.",
-        "ar": "لازم النهاردة أروح أشتري شوية حاجات بسرعة عشان معنديش أكل تقريباً في التلاجة."
-      },
-            {
-        "speaker": "B",
-        "de": "Hast du deine Bankomat-Karte dabei?",
-        "ar": "معاك كارت البنك؟"
+        "titelDe": "Einkaufen und Preise",
+        "titelAr": "الحوار ١ — الأسعار",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Ich muss heute noch kurz einkaufen gehen, weil ich fast kein Essen mehr im Kühlschrank habe.",
+          "ar": "لازم النهاردة أروح أشتري شوية حاجات بسرعة عشان معنديش أكل تقريباً في التلاجة."
+        },
+        {
+          "speaker": "B",
+          "de": "Hast du deine Bankomat-Karte dabei?",
+          "ar": "معاك كارت البنك؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, immer.",
+          "ar": "أيوه، دايماً."
+        },
+        {
+          "speaker": "B",
+          "de": "Zahlst du lieber bar?",
+          "ar": "بتفضل تدفع كاش؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ich nehme meine Geldbörse mit, aber ich habe auch noch Geld auf dem Konto.",
+          "ar": "هاخد محفظتي معايا، بس عندي برضه لسه فلوس في الحساب."
+        },
+        {
+          "speaker": "B",
+          "de": "Achte auf die Preise! In diesem Supermarkt gibt es heute einen guten Rabatt auf Äpfel und Brot.",
+          "ar": "خلي بالك من الأسعار! في السوبر ماركت ده النهاردة في خصم كويس على التفاح والعيش."
+        },
+        {
+          "speaker": "A",
+          "de": "Super, ich möchte in letzter Zeit weniger konsumieren und mehr Geld sparen.",
+          "ar": "ممتاز، عايز الفترة الأخيرة أستهلك أقل وأوفّر فلوس أكتر."
+        },
+        {
+          "speaker": "B",
+          "de": "Das ist vernünftig! Mein Bruder hat ein Jahr lang sein Taschengeld gespart und einen Anzug gekauft.",
+          "ar": "ده قرار عاقل! أخويا وفّر مصروفه سنة كاملة واشترى بدلة."
+        },
+        {
+          "speaker": "A",
+          "de": "Musstest du eigentlich schon einmal einen Kredit bei der Bank nehmen?",
+          "ar": "هو أنت اضطريت قبل كده تاخد قرض من البنك؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, für mein neues Apartment. Aber ich habe die Schuld fast vollständig zurückgezahlt.",
+          "ar": "أيوه، عشان شقتي الجديدة. بس تقريباً سددت الدَّين بالكامل."
+        },
+        {
+          "speaker": "A",
+          "de": "Übrigens muss ich mich entschuldigen, weil ich gestern die Bankleitzahl falsch notiert habe.",
+          "ar": "على فكرة لازم أعتذر عشان امبارح سجّلت كود البنك غلط."
+        },
+        {
+          "speaker": "B",
+          "de": "Kein Problem, ich habe den Fehler schon bemerkt! Wieviel wird der neue Einkauf wohl kosten?",
+          "ar": "مفيش مشكلة، لاحظت الغلطة بالفعل! تفتكر المشتريات الجديدة هتكلّف كام؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Nicht viel, ich kaufe wirklich nur das Nötigste ein.",
+          "ar": "مش كتير، هشتري بجد الضروري بس."
+        },
+        ]
       },
       {
-        "speaker": "A",
-        "de": "Ja, immer.",
-        "ar": "أيوه، دايماً."
-      },
-      {
-        "speaker": "B",
-        "de": "Zahlst du lieber bar?",
-        "ar": "بتفضل تدفع كاش؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ich nehme meine Geldbörse mit, aber ich habe auch noch Geld auf dem Konto.",
-        "ar": "هاخد محفظتي معايا، بس عندي برضه لسه فلوس في الحساب."
-      },
-      {
-        "speaker": "B",
-        "de": "Achte auf die Preise! In diesem Supermarkt gibt es heute einen guten Rabatt auf Äpfel und Brot.",
-        "ar": "خلي بالك من الأسعار! في السوبر ماركت ده النهاردة في خصم كويس على التفاح والعيش."
-      },
-      {
-        "speaker": "A",
-        "de": "Super, ich möchte in letzter Zeit weniger konsumieren und mehr Geld sparen.",
-        "ar": "ممتاز، عايز الفترة الأخيرة أستهلك أقل وأوفّر فلوس أكتر."
-      },
-      {
-        "speaker": "B",
-        "de": "Das ist vernünftig! Mein Bruder hat ein Jahr lang sein Taschengeld gespart und einen Anzug gekauft.",
-        "ar": "ده قرار عاقل! أخويا وفّر مصروفه سنة كاملة واشترى بدلة."
-      },
-      {
-        "speaker": "A",
-        "de": "Musstest du eigentlich schon einmal einen Kredit bei der Bank nehmen?",
-        "ar": "هو أنت اضطريت قبل كده تاخد قرض من البنك؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, für mein neues Apartment. Aber ich habe die Schuld fast vollständig zurückgezahlt.",
-        "ar": "أيوه، عشان شقتي الجديدة. بس تقريباً سددت الدَّين بالكامل."
-      },
-      {
-        "speaker": "A",
-        "de": "Übrigens muss ich mich entschuldigen, weil ich gestern die Bankleitzahl falsch notiert habe.",
-        "ar": "على فكرة لازم أعتذر عشان امبارح سجّلت كود البنك غلط."
-      },
-      {
-        "speaker": "B",
-        "de": "Kein Problem, ich habe den Fehler schon bemerkt! Wieviel wird der neue Einkauf wohl kosten?",
-        "ar": "مفيش مشكلة، لاحظت الغلطة بالفعل! تفتكر المشتريات الجديدة هتكلّف كام؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Nicht viel, ich kaufe wirklich nur das Nötigste ein.",
-        "ar": "مش كتير، هشتري بجد الضروري بس."
+        "titelDe": "Das Angebot",
+        "titelAr": "الحوار ٢ — العرض والخصم",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Entschuldigung, ist das im Angebot?",
+          "ar": "لو سمحت، ده عليه عرض؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, zwanzig Prozent billiger.",
+          "ar": "أيوه، أرخص بعشرين في المية."
+        },
+        {
+          "speaker": "A",
+          "de": "Und wie lange gilt das?",
+          "ar": "ولحد إمتى؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nur bis Sonntag.",
+          "ar": "لحد الأحد بس."
+        },
+        {
+          "speaker": "A",
+          "de": "Gibt es eine Kundenkarte?",
+          "ar": "في كارت عميل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, damit sparen Sie noch mehr.",
+          "ar": "أيوه، بتوفر أكتر."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann nehme ich zwei.",
+          "ar": "يبقى هاخد اتنين."
+        },
+        {
+          "speaker": "B",
+          "de": "Gute Wahl!",
+          "ar": "اختيار حلو!"
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -3862,61 +4348,115 @@ export const KURS_B1: KursLektion[] = [
       "Ergebnis",
       "Erwachsene"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Kannst du mir helfen? Mein neues Programm will auf dem Computer nicht richtig funktionieren.",
-        "ar": "ممكن تساعدني؟ برنامجي الجديد مش عايز يشتغل كويس على الكمبيوتر."
+        "titelDe": "Computer und Technik",
+        "titelAr": "الحوار ١ — مشكلة تقنية",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Kannst du mir helfen? Mein neues Programm will auf dem Computer nicht richtig funktionieren.",
+          "ar": "ممكن تساعدني؟ برنامجي الجديد مش عايز يشتغل كويس على الكمبيوتر."
+        },
+        {
+          "speaker": "B",
+          "de": "Hast du die Datei schon einmal neu installiert?",
+          "ar": "طب جرّبت تثبّت الملف تاني من الأول؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, ich habe alles genau nach der Anleitung gemacht, aber auf dem Bildschirm erscheint ein Fehler.",
+          "ar": "أيوه، عملت كل حاجة بالظبط حسب الدليل، بس على الشاشة بيظهر خطأ."
+        },
+        {
+          "speaker": "B",
+          "de": "Manchmal muss man zuerst das alte Gerät neu starten, bevor man die Daten speichern kann.",
+          "ar": "أحياناً لازم الأول تعيد تشغيل الجهاز القديم قبل ما تقدر تحفظ البيانات."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du die Bedienungsanleitung noch? Die Technik wird wirklich immer digitaler.",
+          "ar": "لسه معاك كتيب الاستخدام؟ التكنولوجيا فعلاً بتبقى رقمية أكتر وأكتر."
+        },
+        {
+          "speaker": "B",
+          "de": "Hier ist sie! Zum Glück hat das Speichern bei meinem letzten Projekt sofort geklappt.",
+          "ar": "أهو! لحسن الحظ الحفظ في مشروعي الأخير نجح فوراً."
+        },
+        {
+          "speaker": "A",
+          "de": "Wofür brauchst du eigentlich so eine teure Maschine im Büro?",
+          "ar": "أنت أصلاً محتاج مكنة غالية زي دي في المكتب ليه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Die Architektin hat mich aufgefordert, große Pläne direkt digital zu drucken.",
+          "ar": "المهندسة المعمارية طلبت مني أطبع المخططات الكبيرة ديجيتال مباشرة."
+        },
+        {
+          "speaker": "A",
+          "de": "Das ist eine gute Art zu arbeiten! Sag mal, warum gehst du danach zur Apotheke?",
+          "ar": "دي طريقة شغل كويسة! قولي، ليه هتروح الصيدلية بعدها؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich brauche etwas für meinen Hals, weil ich gestern beim Laufen kaum atmen konnte.",
+          "ar": "محتاج حاجة لزوري عشان امبارح وأنا بجري ما كنتش قادر أتنفس تقريباً."
+        },
+        {
+          "speaker": "A",
+          "de": "Oh, gute Besserung! Dann mach nach der Arbeit eine Pause und iss vielleicht eine Aprikose.",
+          "ar": "ألف سلامة! خد راحة بعد الشغل وممكن تاكل مشمشاية."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Hast du die Datei schon einmal neu installiert?",
-        "ar": "طب جرّبت تثبّت الملف تاني من الأول؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, ich habe alles genau nach der Anleitung gemacht, aber auf dem Bildschirm erscheint ein Fehler.",
-        "ar": "أيوه، عملت كل حاجة بالظبط حسب الدليل، بس على الشاشة بيظهر خطأ."
-      },
-      {
-        "speaker": "B",
-        "de": "Manchmal muss man zuerst das alte Gerät neu starten, bevor man die Daten speichern kann.",
-        "ar": "أحياناً لازم الأول تعيد تشغيل الجهاز القديم قبل ما تقدر تحفظ البيانات."
-      },
-      {
-        "speaker": "A",
-        "de": "Hast du die Bedienungsanleitung noch? Die Technik wird wirklich immer digitaler.",
-        "ar": "لسه معاك كتيب الاستخدام؟ التكنولوجيا فعلاً بتبقى رقمية أكتر وأكتر."
-      },
-      {
-        "speaker": "B",
-        "de": "Hier ist sie! Zum Glück hat das Speichern bei meinem letzten Projekt sofort geklappt.",
-        "ar": "أهو! لحسن الحظ الحفظ في مشروعي الأخير نجح فوراً."
-      },
-      {
-        "speaker": "A",
-        "de": "Wofür brauchst du eigentlich so eine teure Maschine im Büro?",
-        "ar": "أنت أصلاً محتاج مكنة غالية زي دي في المكتب ليه؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Die Architektin hat mich aufgefordert, große Pläne direkt digital zu drucken.",
-        "ar": "المهندسة المعمارية طلبت مني أطبع المخططات الكبيرة ديجيتال مباشرة."
-      },
-      {
-        "speaker": "A",
-        "de": "Das ist eine gute Art zu arbeiten! Sag mal, warum gehst du danach zur Apotheke?",
-        "ar": "دي طريقة شغل كويسة! قولي، ليه هتروح الصيدلية بعدها؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ich brauche etwas für meinen Hals, weil ich gestern beim Laufen kaum atmen konnte.",
-        "ar": "محتاج حاجة لزوري عشان امبارح وأنا بجري ما كنتش قادر أتنفس تقريباً."
-      },
-      {
-        "speaker": "A",
-        "de": "Oh, gute Besserung! Dann mach nach der Arbeit eine Pause und iss vielleicht eine Aprikose.",
-        "ar": "ألف سلامة! خد راحة بعد الشغل وممكن تاكل مشمشاية."
+        "titelDe": "Der Laptop ist kaputt",
+        "titelAr": "الحوار ٢ — اللابتوب باظ",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "B",
+          "de": "Mein Laptop startet nicht mehr.",
+          "ar": "اللابتوب مش بيفتح تاني."
+        },
+        {
+          "speaker": "A",
+          "de": "Haben Sie ihn neu gestartet?",
+          "ar": "عملت ريستارت؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, aber der Bildschirm bleibt schwarz.",
+          "ar": "أيوه، بس الشاشة سودا."
+        },
+        {
+          "speaker": "A",
+          "de": "Ist der Akku leer?",
+          "ar": "البطارية فاضية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, das Kabel ist angeschlossen.",
+          "ar": "لأ، الكابل متوصل."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann bringen Sie ihn morgen vorbei.",
+          "ar": "يبقى هاته بكرة."
+        },
+        {
+          "speaker": "B",
+          "de": "Wie lange dauert die Reparatur?",
+          "ar": "التصليح بياخد قد إيه؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Zwei bis drei Tage.",
+          "ar": "يومين لتلاتة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -4284,61 +4824,115 @@ export const KURS_B1: KursLektion[] = [
       "Sprache",
       "Star"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du schon Karten für das Konzert am Samstag im Theater gebucht?",
-        "ar": "حجزت بالفعل تذاكر للحفلة يوم السبت في المسرح؟"
+        "titelDe": "Kultur und Veranstaltungen",
+        "titelAr": "الحوار ١ — الحفلة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du schon Karten für das Konzert am Samstag im Theater gebucht?",
+          "ar": "حجزت بالفعل تذاكر للحفلة يوم السبت في المسرح؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich habe zwei Plätze gebucht, obwohl ich zuerst meinen Namen buchstabieren musste.",
+          "ar": "أيوه، حجزت مكانين، رغم إني اضطريت الأول أتهجّى اسمي."
+        },
+        {
+          "speaker": "A",
+          "de": "Super! Ich interessiere mich sehr für Musik und interkulturelle Kunst.",
+          "ar": "ممتاز! أنا مهتم جداً بالموسيقى والفن متعدد الثقافات."
+        },
+        {
+          "speaker": "B",
+          "de": "Ich auch! Nach dem Konzert können wir am Sonntag ins Museum oder ins Kino gehen.",
+          "ar": "وأنا كمان! بعد الحفلة نقدر يوم الحد نروح المتحف أو السينما."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du gehört, dass die Gruppe auch ein altes Stück aus der Literatur aufführen wird?",
+          "ar": "سمعت إن الفرقة هتعرض كمان عمل قديم من الأدب؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich habe gestern im Radio einen interessanten Beitrag über diese Kultur gehört.",
+          "ar": "أيوه، سمعت امبارح في الراديو فقرة حلوة عن الثقافة دي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich muss aber noch mein Zimmer aufräumen und eine wichtige Aufgabe für den Kurs machen.",
+          "ar": "بس لسه لازم أرتّب أوضتي وأعمل مهمة مهمة للكورس."
+        },
+        {
+          "speaker": "B",
+          "de": "Pass auf, dass du nicht zu früh aufgibst! Wenn du aufmerksam bist, schaffst du das schnell.",
+          "ar": "خلي بالك ما تستسلمش بدري! لو كنت مركز هتخلص ده بسرعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du eigentlich mein Buch über moderne Kunst aufgehoben?",
+          "ar": "أنت فعلاً احتفظت بكتابي عن الفن الحديث؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Natürlich! Ich muss jetzt nur noch mein Handy aufladen, weil der Akku fast leer ist.",
+          "ar": "طبعاً! دلوقتي بس لازم أشحن موبايلي عشان البطارية قربت تفضى."
+        },
+        {
+          "speaker": "A",
+          "de": "Gut, dann stehen wir am Samstag früh auf und regen uns nicht über den Weg auf.",
+          "ar": "كويس، يبقى نصحى بدري يوم السبت وما نتعصبش بسبب الطريق."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, ich habe zwei Plätze gebucht, obwohl ich zuerst meinen Namen buchstabieren musste.",
-        "ar": "أيوه، حجزت مكانين، رغم إني اضطريت الأول أتهجّى اسمي."
-      },
-      {
-        "speaker": "A",
-        "de": "Super! Ich interessiere mich sehr für Musik und interkulturelle Kunst.",
-        "ar": "ممتاز! أنا مهتم جداً بالموسيقى والفن متعدد الثقافات."
-      },
-      {
-        "speaker": "B",
-        "de": "Ich auch! Nach dem Konzert können wir am Sonntag ins Museum oder ins Kino gehen.",
-        "ar": "وأنا كمان! بعد الحفلة نقدر يوم الحد نروح المتحف أو السينما."
-      },
-      {
-        "speaker": "A",
-        "de": "Hast du gehört, dass die Gruppe auch ein altes Stück aus der Literatur aufführen wird?",
-        "ar": "سمعت إن الفرقة هتعرض كمان عمل قديم من الأدب؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, ich habe gestern im Radio einen interessanten Beitrag über diese Kultur gehört.",
-        "ar": "أيوه، سمعت امبارح في الراديو فقرة حلوة عن الثقافة دي."
-      },
-      {
-        "speaker": "A",
-        "de": "Ich muss aber noch mein Zimmer aufräumen und eine wichtige Aufgabe für den Kurs machen.",
-        "ar": "بس لسه لازم أرتّب أوضتي وأعمل مهمة مهمة للكورس."
-      },
-      {
-        "speaker": "B",
-        "de": "Pass auf, dass du nicht zu früh aufgibst! Wenn du aufmerksam bist, schaffst du das schnell.",
-        "ar": "خلي بالك ما تستسلمش بدري! لو كنت مركز هتخلص ده بسرعة."
-      },
-      {
-        "speaker": "A",
-        "de": "Hast du eigentlich mein Buch über moderne Kunst aufgehoben?",
-        "ar": "أنت فعلاً احتفظت بكتابي عن الفن الحديث؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Natürlich! Ich muss jetzt nur noch mein Handy aufladen, weil der Akku fast leer ist.",
-        "ar": "طبعاً! دلوقتي بس لازم أشحن موبايلي عشان البطارية قربت تفضى."
-      },
-      {
-        "speaker": "A",
-        "de": "Gut, dann stehen wir am Samstag früh auf und regen uns nicht über den Weg auf.",
-        "ar": "كويس، يبقى نصحى بدري يوم السبت وما نتعصبش بسبب الطريق."
+        "titelDe": "Karten für das Konzert",
+        "titelAr": "الحوار ٢ — تذاكر الحفلة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Gibt es noch Karten für das Konzert?",
+          "ar": "في تذاكر لسه للحفلة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, aber nur noch hinten.",
+          "ar": "أيوه، بس ورا بس."
+        },
+        {
+          "speaker": "A",
+          "de": "Was kosten sie?",
+          "ar": "بكام؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Fünfundzwanzig Euro.",
+          "ar": "خمسة وعشرين يورو."
+        },
+        {
+          "speaker": "A",
+          "de": "Wann beginnt das Konzert?",
+          "ar": "الحفلة بتبدأ إمتى؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Um acht, Einlass ab sieben.",
+          "ar": "الساعة تمانية، والدخول من سبعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich nehme zwei Karten.",
+          "ar": "هاخد تذكرتين."
+        },
+        {
+          "speaker": "B",
+          "de": "Viel Spaß!",
+          "ar": "استمتعوا!"
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -4706,61 +5300,115 @@ export const KURS_B1: KursLektion[] = [
       "Sache",
       "Satz"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Stimmt es, dass deine Familie bald zur Hochzeit deiner Schwester kommt?",
-        "ar": "صح إن عيلتك قريب هتيجي لفرح أختك؟"
+        "titelDe": "Feste und Formalitäten",
+        "titelAr": "الحوار ١ — الدعوة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Stimmt es, dass deine Familie bald zur Hochzeit deiner Schwester kommt?",
+          "ar": "صح إن عيلتك قريب هتيجي لفرح أختك؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, alle Generationen feiern zusammen, denn sie will ihren Partner endlich heiraten.",
+          "ar": "أيوه، كل الأجيال هتحتفل سوا، عشان هي أخيراً هتتجوز شريكها."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie schön! Wo hat sie sich eigentlich in ihn verliebt?",
+          "ar": "يا سلام! هي أصلاً حبته فين؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Sie haben sich vor drei Jahren kennengelernt und hatten eine sehr starke Beziehung.",
+          "ar": "اتعرفوا على بعض من تلات سنين وكانت علاقتهم قوية جداً."
+        },
+        {
+          "speaker": "A",
+          "de": "Gibt es manchmal auch einen kleinen Konflikt zwischen den Eltern und dem Paar?",
+          "ar": "بيحصل أحياناً كمان خلاف صغير بين الأهل والعرسان؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Kaum, weil sie einander wirklich vertrauen und sich auch bei Problemen lieben.",
+          "ar": "بالكاد، عشان هما بيثقوا في بعض بجد وبيحبوا بعض حتى وقت المشاكل."
+        },
+        {
+          "speaker": "A",
+          "de": "Ist dein Freund denn den ganzen Abend bei der Feier geblieben?",
+          "ar": "طب صاحبك فضل طول الليل في الحفلة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, bis zum letzten Augenblick! Aber morgen früh müssen wir das Formular für das Kind noch ausfüllen.",
+          "ar": "أيوه، لحد آخر لحظة! بس بكرة الصبح لازم لسه نملا الاستمارة بتاعت الطفل."
+        },
+        {
+          "speaker": "A",
+          "de": "Vergiss nicht, die Einladung auch auszudrucken! Sonst fällt unser Treffen vielleicht aus.",
+          "ar": "ما تنساش تطبع الدعوة كمان! وإلا مقابلتنا ممكن تتلغي."
+        },
+        {
+          "speaker": "B",
+          "de": "Keine Sorge, das mache ich gleich. Der Aufzug im Haus funktioniert heute zum Glück wieder.",
+          "ar": "ما تقلقش، هعمل ده فوراً. لحسن الحظ الأسانسير في البيت رجع يشتغل النهاردة."
+        },
+        {
+          "speaker": "A",
+          "de": "Super, ich wache morgen früh auf und bringe den Blumenstrauß mit.",
+          "ar": "ممتاز، هصحى بكرة الصبح بدري وأجيب بوكيه الورد معايا."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, alle Generationen feiern zusammen, denn sie will ihren Partner endlich heiraten.",
-        "ar": "أيوه، كل الأجيال هتحتفل سوا، عشان هي أخيراً هتتجوز شريكها."
-      },
-      {
-        "speaker": "A",
-        "de": "Wie schön! Wo hat sie sich eigentlich in ihn verliebt?",
-        "ar": "يا سلام! هي أصلاً حبته فين؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Sie haben sich vor drei Jahren kennengelernt und hatten eine sehr starke Beziehung.",
-        "ar": "اتعرفوا على بعض من تلات سنين وكانت علاقتهم قوية جداً."
-      },
-      {
-        "speaker": "A",
-        "de": "Gibt es manchmal auch einen kleinen Konflikt zwischen den Eltern und dem Paar?",
-        "ar": "بيحصل أحياناً كمان خلاف صغير بين الأهل والعرسان؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Kaum, weil sie einander wirklich vertrauen und sich auch bei Problemen lieben.",
-        "ar": "بالكاد، عشان هما بيثقوا في بعض بجد وبيحبوا بعض حتى وقت المشاكل."
-      },
-      {
-        "speaker": "A",
-        "de": "Ist dein Freund denn den ganzen Abend bei der Feier geblieben?",
-        "ar": "طب صاحبك فضل طول الليل في الحفلة؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, bis zum letzten Augenblick! Aber morgen früh müssen wir das Formular für das Kind noch ausfüllen.",
-        "ar": "أيوه، لحد آخر لحظة! بس بكرة الصبح لازم لسه نملا الاستمارة بتاعت الطفل."
-      },
-      {
-        "speaker": "A",
-        "de": "Vergiss nicht, die Einladung auch auszudrucken! Sonst fällt unser Treffen vielleicht aus.",
-        "ar": "ما تنساش تطبع الدعوة كمان! وإلا مقابلتنا ممكن تتلغي."
-      },
-      {
-        "speaker": "B",
-        "de": "Keine Sorge, das mache ich gleich. Der Aufzug im Haus funktioniert heute zum Glück wieder.",
-        "ar": "ما تقلقش، هعمل ده فوراً. لحسن الحظ الأسانسير في البيت رجع يشتغل النهاردة."
-      },
-      {
-        "speaker": "A",
-        "de": "Super, ich wache morgen früh auf und bringe den Blumenstrauß mit.",
-        "ar": "ممتاز، هصحى بكرة الصبح بدري وأجيب بوكيه الورد معايا."
+        "titelDe": "Die Einladung",
+        "titelAr": "الحوار ٢ — تفاصيل الدعوة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die Einladung bekommen?",
+          "ar": "وصلتك الدعوة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, für Samstag um sechs.",
+          "ar": "أيوه، السبت الساعة ستة."
+        },
+        {
+          "speaker": "A",
+          "de": "Muss ich etwas mitbringen?",
+          "ar": "لازم أجيب حاجة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nur gute Laune.",
+          "ar": "مزاج حلو بس."
+        },
+        {
+          "speaker": "A",
+          "de": "Soll ich mich anmelden?",
+          "ar": "لازم أسجل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, bitte bis Donnerstag.",
+          "ar": "أيوه، لحد الخميس لو سمحت."
+        },
+        {
+          "speaker": "A",
+          "de": "Und die Adresse?",
+          "ar": "والعنوان؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Steht auf der Karte.",
+          "ar": "مكتوب في الكارت."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -5128,66 +5776,120 @@ export const KURS_B1: KursLektion[] = [
       "Familienstand",
       "Fest"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Du siehst heute wirklich zufrieden aus! Hattest du ein gutes Gefühl beim Gespräch?",
-        "ar": "شكلك فعلاً مبسوط النهاردة! كان عندك إحساس كويس في المقابلة؟"
+        "titelDe": "Beziehungen und Gefühle",
+        "titelAr": "الحوار ١ — خبر حلو",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Du siehst heute wirklich zufrieden aus! Hattest du ein gutes Gefühl beim Gespräch?",
+          "ar": "شكلك فعلاً مبسوط النهاردة! كان عندك إحساس كويس في المقابلة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich habe mich sehr wohl gefühlt und bin ehrlich stolz auf das Ergebnis.",
+          "ar": "أيوه، حسيت بارتياح كبير وفخور بصراحة بالنتيجة."
+        },
+        {
+          "speaker": "A",
+          "de": "Super! Hast du am Anfang gar keine Angst gehabt?",
+          "ar": "ممتاز! ما كانش عندك خوف خالص في البداية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Doch, ein bisschen, aber die Chefin war so höflich und zuverlässig, dass ich mich bald entspannt habe.",
+          "ar": "لأ كان فيه شوية، بس المديرة كانت مهذبة جداً وموثوق فيها لدرجة إني ارتحت بسرعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Das freut mich! Manchmal ärgere ich mich darüber, wenn eine Auskunft zu lange dauert.",
+          "ar": "فرحتلك! أحياناً بتضايق لما معلومة أو استعلام يطوّل أوي."
+        },
+        {
+          "speaker": "B",
+          "de": "Da hast du recht. Heute habe ich aber sogar eine ausgezeichnete Stelle als Aushilfe im Ausland gefunden.",
+          "ar": "عندك حق. بس النهاردة لقيت حتى شغلانة ممتازة كمساعد في الخارج."
+        },
+        {
+          "speaker": "A",
+          "de": "Willst du deshalb bald ausziehen?",
+          "ar": "عشان كده عايز تنقل قريب؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, und eine eigene Wohnung suchen.",
+          "ar": "أيوه، وأدور على شقة لوحدي."
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich hoffe, mein Geld wird ausreichen, damit ich nicht zu viel ausgeben muss.",
+          "ar": "أيوه، أتمنى فلوسي تكفي عشان ما اضطرش أصرف كتير أوي."
+        },
+        {
+          "speaker": "A",
+          "de": "Vergiss nicht, dir vor dem Umzug eine schöne Wohnung mit guter Aussicht auszusuchen.",
+          "ar": "ما تنساش قبل النقل تختار لنفسك شقة حلوة بإطلالة جميلة."
+        },
+        {
+          "speaker": "B",
+          "de": "Keine Sorge! Und heute Abend machen wir eine Ausnahme und gehen schick aus.",
+          "ar": "ما تقلقش! والنهاردة بالليل هنعمل استثناء ونخرج خروجة شيك."
+        },
+        {
+          "speaker": "A",
+          "de": "Gute Idee! Vorher will ich mich aber noch eine Stunde auf dem Sofa ausruhen.",
+          "ar": "فكرة حلوة! بس قبلها عايز أرتاح ساعة على الكنبة."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, ich habe mich sehr wohl gefühlt und bin ehrlich stolz auf das Ergebnis.",
-        "ar": "أيوه، حسيت بارتياح كبير وفخور بصراحة بالنتيجة."
-      },
-      {
-        "speaker": "A",
-        "de": "Super! Hast du am Anfang gar keine Angst gehabt?",
-        "ar": "ممتاز! ما كانش عندك خوف خالص في البداية؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Doch, ein bisschen, aber die Chefin war so höflich und zuverlässig, dass ich mich bald entspannt habe.",
-        "ar": "لأ كان فيه شوية، بس المديرة كانت مهذبة جداً وموثوق فيها لدرجة إني ارتحت بسرعة."
-      },
-      {
-        "speaker": "A",
-        "de": "Das freut mich! Manchmal ärgere ich mich darüber, wenn eine Auskunft zu lange dauert.",
-        "ar": "فرحتلك! أحياناً بتضايق لما معلومة أو استعلام يطوّل أوي."
-      },
-      {
-        "speaker": "B",
-        "de": "Da hast du recht. Heute habe ich aber sogar eine ausgezeichnete Stelle als Aushilfe im Ausland gefunden.",
-        "ar": "عندك حق. بس النهاردة لقيت حتى شغلانة ممتازة كمساعد في الخارج."
-      },
-            {
-        "speaker": "A",
-        "de": "Willst du deshalb bald ausziehen?",
-        "ar": "عشان كده عايز تنقل قريب؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, und eine eigene Wohnung suchen.",
-        "ar": "أيوه، وأدور على شقة لوحدي."
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, ich hoffe, mein Geld wird ausreichen, damit ich nicht zu viel ausgeben muss.",
-        "ar": "أيوه، أتمنى فلوسي تكفي عشان ما اضطرش أصرف كتير أوي."
-      },
-      {
-        "speaker": "A",
-        "de": "Vergiss nicht, dir vor dem Umzug eine schöne Wohnung mit guter Aussicht auszusuchen.",
-        "ar": "ما تنساش قبل النقل تختار لنفسك شقة حلوة بإطلالة جميلة."
-      },
-      {
-        "speaker": "B",
-        "de": "Keine Sorge! Und heute Abend machen wir eine Ausnahme und gehen schick aus.",
-        "ar": "ما تقلقش! والنهاردة بالليل هنعمل استثناء ونخرج خروجة شيك."
-      },
-      {
-        "speaker": "A",
-        "de": "Gute Idee! Vorher will ich mich aber noch eine Stunde auf dem Sofa ausruhen.",
-        "ar": "فكرة حلوة! بس قبلها عايز أرتاح ساعة على الكنبة."
+        "titelDe": "Die Familie wächst",
+        "titelAr": "الحوار ٢ — العيلة بتكبر",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Du siehst glücklich aus. Was ist passiert?",
+          "ar": "شكلك مبسوط. حصل إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Meine Schwester bekommt ein Baby.",
+          "ar": "أختي هتخلف."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie schön! Wann ist es so weit?",
+          "ar": "يا سلام! إمتى؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Im März.",
+          "ar": "في مارس."
+        },
+        {
+          "speaker": "A",
+          "de": "Freust du dich?",
+          "ar": "إنت مبسوط؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Sehr, ich werde Onkel.",
+          "ar": "جداً، هبقى خال."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann gratuliere ich dir.",
+          "ar": "يبقى أباركلك."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke, das ist lieb.",
+          "ar": "شكراً، ده لطف."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -5555,61 +6257,115 @@ export const KURS_B1: KursLektion[] = [
       "Mädchen",
       "Meer"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Ich muss morgen unbedingt zum Amt gehen, weil ich meinen Aufenthalt verlängern möchte.",
-        "ar": "لازم بكرة ضروري أروح المصلحة عشان عايز أمدّد إقامتي."
+        "titelDe": "Ämter und Aufenthalt",
+        "titelAr": "الحوار ١ — الأوراق",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Ich muss morgen unbedingt zum Amt gehen, weil ich meinen Aufenthalt verlängern möchte.",
+          "ar": "لازم بكرة ضروري أروح المصلحة عشان عايز أمدّد إقامتي."
+        },
+        {
+          "speaker": "B",
+          "de": "Hast du den Antrag schon ausgefüllt? Auf dem Formular darf die Unterschrift nicht fehlen.",
+          "ar": "ملأت الطلب بالفعل؟ الإمضاء ما ينفعش تكون ناقصة على الاستمارة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, ich habe alles vorbereitet, außerdem nehme ich meinen Ausweis und meinen Führerausweis mit.",
+          "ar": "أيوه، جهزت كل حاجة، وكمان هاخد بطاقتي ورخصة السواقة معايا."
+        },
+        {
+          "speaker": "B",
+          "de": "Gut! Achte auf die Frist, damit du deinen Termin bei der Behörde nicht verpasst.",
+          "ar": "كويس! خلي بالك من الموعد النهائي عشان ما يفوتكش معادك في المصلحة."
+        },
+        {
+          "speaker": "A",
+          "de": "Letzte Woche war eine sehr nette Beamtin dort. Sie hat mir erklärt, wie man die Steuer berechnet.",
+          "ar": "الأسبوع اللي فات كانت فيه موظفة لطيفة أوي هناك. شرحتلي إزاي الضريبة بتتحسب."
+        },
+        {
+          "speaker": "B",
+          "de": "Echt? Die Mehrwertsteuer ist im Preis immer dabei, aber insgesamt zahlt man trotzdem viel.",
+          "ar": "بجد؟ ضريبة القيمة المضافة دايماً داخلة في السعر، بس إجمالاً الواحد برضه بيدفع كتير."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du nach dem Termin bald Zeit? Ich will heute Nachmittag einen Kuchen backen.",
+          "ar": "عندك وقت قريب بعد المعاد؟ عايز النهاردة العصر أخبز كيكة."
+        },
+        {
+          "speaker": "B",
+          "de": "Oh ja, außer es regnet! Sonst gehe ich vielleicht lieber Basketball spielen oder baden.",
+          "ar": "آه يا ريت، إلا لو مطرت! غير كده ممكن أفضل ألعب باسكت أو أستحمى/أسبح."
+        },
+        {
+          "speaker": "A",
+          "de": "Wir können den Kuchen auf dem Balkon essen und eine Banane dazu schneiden.",
+          "ar": "نقدر ناكل الكيكة على البلكونة ونقطّع معاها موزة."
+        },
+        {
+          "speaker": "B",
+          "de": "Klingt super! Aber vorher schneide ich mir noch den Bart, sonst gehe ich nicht aus dem Haus.",
+          "ar": "ده كلام ممتاز! بس قبلها هحلق دقني، وإلا مش هخرج من البيت."
+        },
+        {
+          "speaker": "A",
+          "de": "Haha, alles klar! Dann sehen wir uns bald nach dem Termin in der Bar um die Ecke.",
+          "ar": "هاها، تمام! يبقى نتقابل قريب بعد المعاد في البار اللي على الناصية."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Hast du den Antrag schon ausgefüllt? Auf dem Formular darf die Unterschrift nicht fehlen.",
-        "ar": "ملأت الطلب بالفعل؟ الإمضاء ما ينفعش تكون ناقصة على الاستمارة."
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, ich habe alles vorbereitet, außerdem nehme ich meinen Ausweis und meinen Führerausweis mit.",
-        "ar": "أيوه، جهزت كل حاجة، وكمان هاخد بطاقتي ورخصة السواقة معايا."
-      },
-      {
-        "speaker": "B",
-        "de": "Gut! Achte auf die Frist, damit du deinen Termin bei der Behörde nicht verpasst.",
-        "ar": "كويس! خلي بالك من الموعد النهائي عشان ما يفوتكش معادك في المصلحة."
-      },
-      {
-        "speaker": "A",
-        "de": "Letzte Woche war eine sehr nette Beamtin dort. Sie hat mir erklärt, wie man die Steuer berechnet.",
-        "ar": "الأسبوع اللي فات كانت فيه موظفة لطيفة أوي هناك. شرحتلي إزاي الضريبة بتتحسب."
-      },
-      {
-        "speaker": "B",
-        "de": "Echt? Die Mehrwertsteuer ist im Preis immer dabei, aber insgesamt zahlt man trotzdem viel.",
-        "ar": "بجد؟ ضريبة القيمة المضافة دايماً داخلة في السعر، بس إجمالاً الواحد برضه بيدفع كتير."
-      },
-      {
-        "speaker": "A",
-        "de": "Hast du nach dem Termin bald Zeit? Ich will heute Nachmittag einen Kuchen backen.",
-        "ar": "عندك وقت قريب بعد المعاد؟ عايز النهاردة العصر أخبز كيكة."
-      },
-      {
-        "speaker": "B",
-        "de": "Oh ja, außer es regnet! Sonst gehe ich vielleicht lieber Basketball spielen oder baden.",
-        "ar": "آه يا ريت، إلا لو مطرت! غير كده ممكن أفضل ألعب باسكت أو أستحمى/أسبح."
-      },
-      {
-        "speaker": "A",
-        "de": "Wir können den Kuchen auf dem Balkon essen und eine Banane dazu schneiden.",
-        "ar": "نقدر ناكل الكيكة على البلكونة ونقطّع معاها موزة."
-      },
-      {
-        "speaker": "B",
-        "de": "Klingt super! Aber vorher schneide ich mir noch den Bart, sonst gehe ich nicht aus dem Haus.",
-        "ar": "ده كلام ممتاز! بس قبلها هحلق دقني، وإلا مش هخرج من البيت."
-      },
-      {
-        "speaker": "A",
-        "de": "Haha, alles klar! Dann sehen wir uns bald nach dem Termin in der Bar um die Ecke.",
-        "ar": "هاها، تمام! يبقى نتقابل قريب بعد المعاد في البار اللي على الناصية."
+        "titelDe": "Der Aufenthalt",
+        "titelAr": "الحوار ٢ — تجديد الإقامة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "B",
+          "de": "Guten Tag! Ich möchte meinen Aufenthalt verlängern.",
+          "ar": "نهارك سعيد! عايز أمدد إقامتي."
+        },
+        {
+          "speaker": "A",
+          "de": "Haben Sie alle Dokumente?",
+          "ar": "معاك كل الأوراق؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, hier sind sie.",
+          "ar": "أيوه، اتفضل."
+        },
+        {
+          "speaker": "A",
+          "de": "Der Antrag fehlt noch.",
+          "ar": "الطلب لسه ناقص."
+        },
+        {
+          "speaker": "B",
+          "de": "Wo bekomme ich ihn?",
+          "ar": "أجيبه منين؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Am Schalter zwei.",
+          "ar": "من شباك اتنين."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke. Wie lange dauert es?",
+          "ar": "شكراً. بياخد قد إيه؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Etwa vier Wochen.",
+          "ar": "حوالي أربع أسابيع."
+        },
+        ]
       }
     ],
     "abschnitte": [
