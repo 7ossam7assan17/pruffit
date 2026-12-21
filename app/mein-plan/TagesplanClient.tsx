@@ -15,7 +15,7 @@ import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/s
 
 interface PlanItem {
   key: string;
-  kind: "lektion" | "wort";
+  kind: "lektion" | "hoeren" | "lesen";
   title: string;
   sub: string;
   href: string;
