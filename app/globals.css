@@ -494,8 +494,8 @@ body {
   --line-soft: #f5f1e6;
   --ink: #132a22;
   --ink-soft: #4c5a52;
-  --muted: #7f8b83;
-  --label: #9a927f;
+  --muted: #5f6b63;
+  --label: #6f6a5a;
   --green: #0f3d2e;
   --green-deep: #0c3327;
   --green-lift: #124734;
@@ -936,6 +936,10 @@ main.app-home + footer {
  * classes, so the surfaces and the text colours are remapped here once
  * instead of editing a hundred files. Anything new reads the tokens.
  * ------------------------------------------------------------------ */
+/* The quiet greys still have to be readable: a 12px line on paper at 4.5:1. */
+.text-slate-400 { color: #66736c; }
+.text-slate-500 { color: #5b6862; }
+
 [data-theme="dark"] body {
   background: var(--paper);
   color: var(--ink);
@@ -951,8 +955,8 @@ main.app-home + footer {
 [data-theme="dark"] .text-slate-800 { color: #dbe4de; }
 [data-theme="dark"] .text-slate-700 { color: #c8d4cc; }
 [data-theme="dark"] .text-slate-600 { color: #a9b8ae; }
-[data-theme="dark"] .text-slate-500 { color: #93a49a; }
-[data-theme="dark"] .text-slate-400 { color: #7f9086; }
+[data-theme="dark"] .text-slate-500 { color: #a8b8ae; }
+[data-theme="dark"] .text-slate-400 { color: #9aa9a0; }
 [data-theme="dark"] .border-slate-200 { border-color: #33493c; }
 [data-theme="dark"] .border-slate-300 { border-color: #3b5245; }
 [data-theme="dark"] .divide-slate-200 > * + * { border-color: #33493c; }

@@ -14,7 +14,7 @@ import { doneTodayKeys } from "@/lib/plan-progress";
 
 interface TodaySummary {
   lessons: number;
-  words: number;
+  exercises: number;
   minutes: number;
   total: number;
   firstHref: string | null;
@@ -66,7 +66,7 @@ export default function PlanCard() {
         setDone(Array.isArray(data.keys) ? data.keys.filter((key: string) => doneKeys.includes(key)).length : 0);
         setSummary({
           lessons: data.lessons,
-          words: data.words,
+          exercises: data.exercises,
           minutes: data.minutes,
           total: data.total,
           firstHref: data.first?.href ?? null,
@@ -101,7 +101,7 @@ export default function PlanCard() {
               <>
                 <span>{summary.lessons} دروس</span>
                 <span aria-hidden="true">·</span>
-                <span>{summary.words} كلمة</span>
+                <span>{summary.exercises} تمارين</span>
                 <span aria-hidden="true">·</span>
                 <span>{summary.minutes} دقيقة</span>
               </>

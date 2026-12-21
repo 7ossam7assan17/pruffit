@@ -12,7 +12,7 @@ import type { PlanGoal, PlanLevel, PlanSettings } from "./plan-settings";
 
 export type { PlanGoal, PlanLevel, PlanSettings };
 
-export type PlanItemKind = "lektion" | "wort";
+export type PlanItemKind = "lektion" | "hoeren" | "lesen";
 
 export interface PlanItem {
   key: string;
@@ -27,13 +27,24 @@ export interface PlanDay {
   dayIndex: number;
   days: number;
   lessons: number;
-  words: number;
+  exercises: number;
   minutes: number;
   items: PlanItem[];
 }
 
 export const LESSON_MINUTES = 25;
-export const WORD_MINUTES = 2;
+export const HOEREN_MINUTES = 12;
+export const LESEN_MINUTES = 18;
+
+// The shortest a level can honestly be done in. Two lessons a day plus one
+// dialogue and one reading is about seventy-five minutes, which is a real
+// evening's work; a shorter plan would mean skipping the exercises, so the
+// platform says no instead of writing a plan nobody can follow.
+export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 14, A2: 14, B1: 16, B2: 18 };
+
+export function minDaysFor(level: PlanLevel): number {
+  return MIN_PLAN_DAYS[level];
+}
 export const MIN_DAYS = 3;
 export const MAX_DAYS = 365;
 
@@ -46,13 +57,11 @@ export function lessonsFor(level: PlanLevel) {
   return PLAN_LESSONS.filter((lektion) => lektion.level === level);
 }
 
-// A plan carries the level's core words, not the whole dictionary: forty new
-// words a day is not a plan, it is a list nobody finishes. Three hundred words
-// per level spreads over a month as ten a day and over three months as three.
-export const WORDS_PER_LEVEL = 300;
-
+// The words live inside the lessons, so the plan does not repeat them as a
+// separate row: a day is lessons, then practice. Practice is one dialogue and
+// one reading passage, taken from the level's own material.
 export function wordsFor(level: PlanLevel) {
-  return PLAN_WORDS.filter((wort) => wort.level === level).slice(0, WORDS_PER_LEVEL);
+  return PLAN_WORDS.filter((wort) => wort.level === level).slice(0, 0);
 }
 
 // Days left until the exam, counted on calendar days: today is 0, tomorrow 1.
@@ -63,7 +72,13 @@ export function daysUntil(examDate: string, today = new Date()): number | null {
 }
 
 export function totalMinutes(settings: PlanSettings): number {
-  return lessonsFor(settings.level).length * LESSON_MINUTES + wordsFor(settings.level).length * WORD_MINUTES;
+  const lessons = lessonsFor(settings.level).length;
+  return lessons * LESSON_MINUTES;
+}
+
+/** The smallest plan this level can carry, and whether the answer fits it. */
+export function planFits(level: PlanLevel, days: number): boolean {
+  return clampDays(days) >= minDaysFor(level);
 }
 
 // How many days the whole level is spread over.
@@ -72,11 +87,12 @@ export function planDays(settings: PlanSettings, today = new Date()): number {
     const left = daysUntil(settings.examDate, today);
     if (left !== null) return clampDays(Math.max(1, left));
   }
-  if (settings.days) return clampDays(settings.days);
+  if (settings.days) return Math.max(minDaysFor(settings.level), clampDays(settings.days));
   if (settings.hoursPerDay && settings.hoursPerDay > 0) {
-    return clampDays(Math.ceil(totalMinutes(settings) / (settings.hoursPerDay * 60)));
+    const byLoad = Math.ceil(totalMinutes(settings) / (settings.hoursPerDay * 60));
+    return Math.max(minDaysFor(settings.level), clampDays(byLoad));
   }
-  return 30;
+  return Math.max(minDaysFor(settings.level), 30);
 }
 
 // Which day of the plan a piece of content falls on. Multiplying instead of
@@ -98,34 +114,51 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
       key: `lektion:${lektion.id}`,
       kind: "lektion",
       title: lektion.titelAr,
-      sub: `درس ${lektion.level}`,
+      sub: `مستوى ${lektion.level}`,
       href: `/kurs/${lektion.slug}`,
       minutes: LESSON_MINUTES,
     });
   });
 
-  const words = wordsFor(settings.level);
-  words.forEach((wort, position) => {
-    if (dayOf(position, words.length, days) !== index) return;
+  // Practice for the day: one dialogue and one reading, both from the level's
+  // own bank. The lesson the day carries gives the dialogue its name, so the
+  // student listens to the conversation of the lesson he just read.
+  const levelLessons = lessonsFor(settings.level);
+  const firstOnThisDay = levelLessons.find(
+    (lektion, position) => dayOf(position, levelLessons.length, days) === index,
+  );
+  const anchor = firstOnThisDay ?? levelLessons[0];
+  if (anchor) {
     items.push({
-      key: `wort:${wort.slug}`,
-      kind: "wort",
-      title: wort.de,
-      sub: wort.ar,
-      href: `/wort/${wort.slug}`,
-      minutes: WORD_MINUTES,
+      key: `hoeren:${anchor.id}`,
+      kind: "hoeren",
+      title: `حوار: ${anchor.titelAr}`,
+      sub: "استماع للحوار",
+      href: `/kurs/${anchor.slug}#dialog`,
+      minutes: HOEREN_MINUTES,
     });
+  }
+  items.push({
+    key: `lesen:${settings.level}:${index}`,
+    kind: "lesen",
+    title: `قطعة قراءة ${settings.level}`,
+    sub: "اقرا وجاوب",
+    href: "/lesen",
+    minutes: LESEN_MINUTES,
   });
 
   const lessons = items.filter((item) => item.kind === "lektion").length;
-  const wordCount = items.length - lessons;
+  const exercises = items.length - lessons;
 
   return {
     dayIndex: index,
     days,
     lessons,
-    words: wordCount,
-    minutes: lessons * LESSON_MINUTES + wordCount * WORD_MINUTES,
+    exercises,
+    minutes:
+      lessons * LESSON_MINUTES +
+      (items.some((item) => item.kind === "hoeren") ? HOEREN_MINUTES : 0) +
+      (items.some((item) => item.kind === "lesen") ? LESEN_MINUTES : 0),
     items,
   };
 }

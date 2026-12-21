@@ -32,7 +32,7 @@ export async function GET(request: Request) {
     days: planDays(settings, now),
     dayIndex: day.dayIndex,
     lessons: day.lessons,
-    words: day.words,
+    exercises: day.exercises,
     minutes: day.minutes,
     total: day.items.length,
     first: day.items[0] ?? null,

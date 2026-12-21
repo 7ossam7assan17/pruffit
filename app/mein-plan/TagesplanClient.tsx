@@ -4,12 +4,13 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { dateKey } from "@/lib/examplan";
+import { minDaysFor } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
 
 // One plan for the whole platform: two answers and the plan is there. What the
-// student picks changes how the lessons and the words are spread over the days,
+// student picks changes how the lessons and the practice are spread over the days,
 // never which lessons they get — every lesson of the level lands on a day.
 
 interface PlanItem {
@@ -23,7 +24,7 @@ interface PlanItem {
 
 interface Today {
   lessons: number;
-  words: number;
+  exercises: number;
   minutes: number;
   total: number;
   dayIndex: number;
@@ -38,7 +39,7 @@ const LEVELS: { value: PlanLevel; label: string }[] = [
   { value: "B2", label: "B2" },
 ];
 
-const LENGTHS = [30, 60, 90];
+const LENGTHS = [30, 45, 60, 90];
 const LOADS = [0.5, 1, 2];
 
 export default function TagesplanClient() {
@@ -75,7 +76,7 @@ export default function TagesplanClient() {
     if (data?.ok) {
       setToday({
         lessons: data.lessons,
-        words: data.words,
+        exercises: data.exercises,
         minutes: data.minutes,
         total: data.total,
         dayIndex: data.dayIndex,
@@ -131,6 +132,7 @@ export default function TagesplanClient() {
     });
   }
 
+  const minDays = minDaysFor(level);
   const finished = today ? today.items.filter((item) => done.includes(item.key)).length : 0;
   const percent = today && today.total > 0 ? Math.round((finished / today.total) * 100) : 0;
 
@@ -196,7 +198,27 @@ export default function TagesplanClient() {
                   </button>
                 ))}
               </div>
-              <p className="plan-hint">أو حدد وقتك في اليوم، وإحنا نظبط عدد الدروس والكلمات:</p>
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <label htmlFor="plan-days" className="text-xs font-semibold text-[var(--ink-soft)]">
+                  أو اكتب عدد الأيام بنفسك:
+                </label>
+                <input
+                  id="plan-days"
+                  type="number"
+                  min={minDays}
+                  max={365}
+                  value={length}
+                  onChange={(event) => setLength(Number(event.target.value) || minDays)}
+                  className="w-24 rounded-lg border border-[var(--line)] bg-[var(--card)] px-3 py-2 text-sm"
+                  dir="ltr"
+                />
+                <span className="text-xs text-[var(--muted)]">يوم</span>
+              </div>
+              <p className="plan-hint">
+                أقل مدة واقعية لمستوى {level} هي {minDays} يوم. لو كتبت أقل من كده، الخطة هتتولّد على {minDays} يوم
+                عشان اليوم يفضل حمل معقول.
+              </p>
+              <p className="plan-hint">أو حدد وقتك في اليوم، وإحنا نظبط عدد الدروس والتمارين:</p>
               <div className="plan-choices">
                 {LOADS.map((value) => (
                   <button
@@ -227,7 +249,7 @@ export default function TagesplanClient() {
           <div>
             <h2 className="text-base font-bold text-[var(--ink)]">خطتك النهاردة</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">
-              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {today?.lessons ?? 0} دروس · {today?.words ?? 0} كلمة
+              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {today?.lessons ?? 0} دروس · {today?.exercises ?? 0} تمارين · {today?.minutes ?? 0} دقيقة
             </p>
           </div>
           <span className="plan-score">{percent}%</span>
@@ -260,7 +282,7 @@ export default function TagesplanClient() {
               <Link href={item.href} className="app-row-text">
                 <span className="app-row-label">{item.title}</span>
                 <span className="app-row-sub">
-                  {item.kind === "lektion" ? "درس" : "كلمة"} · {item.sub} · {item.minutes} دقيقة
+                  {item.kind === "lektion" ? "درس" : item.kind === "hoeren" ? "حوار" : "قراءة"} · {item.sub} · {item.minutes} دقيقة
                 </span>
               </Link>
             </div>
