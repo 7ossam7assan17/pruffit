@@ -56,6 +56,6 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "grammatik-wort", wort: "Grammatik", artikel: "die", plural: "Grammatiken", arabisch: "قواعد", niveau: "A2", thema: "schule", icon: "tafel", beispiel: "Die Grammatik im B1-Kurs ist nicht schwer.", beispielAr: "القواعد في كورس B1 مش صعبة." },
 
   { id: "besuch", wort: "Besuch", artikel: "der", plural: "Besuche", arabisch: "زيارة", niveau: "A2", thema: "alltag", icon: "person", beispiel: "Wir bekommen am Sonntag Besuch.", beispielAr: "عندنا زيارة يوم الأحد." },
-  { id: "saubermachen", wort: "Putzmittel", artikel: "das", plural: "Putzmittel", arabisch: "منظف", niveau: "A2", thema: "alltag", icon: "putzmittel", beispiel: "Die Putzmittel stehen unter der Spüle.", beispielAr: "المنظفات واقفة تحت الحوض." },
+  { id: "putzmittel", wort: "Putzmittel", artikel: "das", plural: "Putzmittel", arabisch: "منظف", niveau: "A2", thema: "alltag", icon: "putzmittel", beispiel: "Die Putzmittel stehen unter der Spüle.", beispielAr: "المنظفات واقفة تحت الحوض." },
   { id: "reparatur", wort: "Reparatur", artikel: "die", plural: "Reparaturen", arabisch: "إصلاح", niveau: "B1", thema: "alltag", icon: "werkzeug", beispiel: "Die Reparatur kostet mehr als ein neues Gerät.", beispielAr: "الإصلاح أغلى من جهاز جديد." },
 ];
