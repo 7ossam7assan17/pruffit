@@ -93,6 +93,7 @@ export default async function WortPage({ params }: PageProps) {
             </h1>
             <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
+          {(fluent3d || hasDrawing || emojiFor(wort.wort, wort.thema)) && (
           <div className="rounded-xl bg-slate-50 p-2">
             {fluent3d || hasDrawing ? (
               <Image src={fluent3d ?? `/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
@@ -104,6 +105,7 @@ export default async function WortPage({ params }: PageProps) {
               </span>
             )}
           </div>
+          )}
         </div>
 
         <dl className="mt-4 grid gap-2 text-sm text-slate-700">

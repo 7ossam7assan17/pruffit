@@ -1,4 +1,5 @@
 import { WORD_EMOJI_MAP } from "./wort-emoji-map";
+import { emojiOwner } from "./wort-emoji-owner";
 
 // A picture for every word card. The SVG set covers the themes, not the words,
 // so a card whose word has no drawing falls back to an emoji that still means
@@ -156,11 +157,9 @@ const WORD_EMOJI: [RegExp, string][] = [
   [/wasser/i, "💧"],
 ];
 
-export function emojiFor(wort: string, thema: string): string {
-  const exact = WORD_EMOJI_MAP[wort];
-  if (exact) return exact;
-  for (const [pattern, emoji] of WORD_EMOJI) {
-    if (pattern.test(wort)) return emoji;
-  }
-  return THEME_EMOJI[thema] ?? "📘";
+// The picture for a card, or an empty string when there is none that truly
+// means this word. A shared or generic picture is worse than no picture: the
+// student reads the word and the picture says something else.
+export function emojiFor(wort: string, _thema?: string): string {
+  return emojiOwner(wort) || "";
 }

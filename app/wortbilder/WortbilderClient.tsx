@@ -121,8 +121,9 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <h1 className="text-2xl font-bold">بطاقات الكلمات بالصور</h1>
         <p className="mt-2 text-sm text-slate-600">
           <span dir="ltr" className="font-semibold">{words.length}</span> كلمة من مفردات الامتحان، مقسمة على{" "}
-          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربي وجملة ألمانية صحيحة وترجمتها،
-          ومعاها رسمة أو رمز يوضحها. الرسمات دي اتعملت للمنصة، مش صور من الإنترنت.
+          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربي وجملة ألمانية صحيحة وترجمتها.
+          الصور اللي بتشوفها اتعملت للمنصة، ومش صور من الإنترنت — والكلمة اللي ملهاش صورة بتعبّر عنها
+          بجد بتظهر من غير صورة خالص، بدل صورة تضلّلك.
         </p>
 
         <div className="mt-4 flex items-center justify-between gap-4">
@@ -233,10 +234,14 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
 // does not. A card must never show a broken image.
 function WortImage({ icon, wort, thema }: { icon: string; wort: string; thema: string }) {
   const [broken, setBroken] = useState(false);
-  if (broken) {
+  const emoji = emojiFor(wort, thema);
+  if (broken || !emoji) {
+    // No picture that truly means this word: the card is built from the word
+    // itself, with no empty square where a picture would have been.
+    if (!emoji) return null;
     return (
       <span aria-hidden="true" className="mx-auto flex h-20 w-20 items-center justify-center text-4xl">
-        {emojiFor(wort, thema)}
+        {emoji}
       </span>
     );
   }
