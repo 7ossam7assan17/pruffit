@@ -8,7 +8,7 @@ import Link from "next/link";
 
 import { wordSlug } from "@/lib/word-slug";
 
-import { THEMEN, type Thema, type Wortbild } from "@/lib/wortbilder-data";
+import { THEMEN, type Thema, type Wortbild, hatPlural } from "@/lib/wortbilder-data";
 import { speakGerman, unlockAudio } from "@/lib/speech";
 import { consumeLimit } from "@/lib/limits";
 import LimitNote from "@/app/components/LimitNote";
@@ -194,7 +194,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
               </div>
               <p className="text-sm text-slate-700">{wort.arabisch}</p>
               <p className="mt-2 flex flex-wrap items-baseline gap-x-2 text-xs leading-5 text-slate-500">
-                {wort.plural ? (
+                {hatPlural(wort) ? (
                   <span className="break-words">
                     الجمع: <span dir="ltr">{wort.plural}</span>
                   </span>

@@ -7,7 +7,7 @@ import { emojiFor } from "@/lib/wort-emoji";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { ALL_WORTBILDER, THEMEN, type Wortbild } from "@/lib/wortbilder-data";
+import { ALL_WORTBILDER, THEMEN, type Wortbild, hatPlural } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
 import Aussprache from "@/app/components/Aussprache";
 import WordAudio from "./WordAudio";
@@ -109,10 +109,12 @@ export default async function WortPage({ params }: PageProps) {
             <dt className="text-slate-500">الأداة:</dt>
             <dd dir="ltr" lang="de">{wort.artikel ?? "—"}</dd>
           </div>
-          <div className="flex flex-wrap gap-x-2">
-            <dt className="text-slate-500">الجمع:</dt>
-            <dd dir="ltr" lang="de">{wort.plural ?? "—"}</dd>
-          </div>
+          {hatPlural(wort) && (
+            <div className="flex flex-wrap gap-x-2">
+              <dt className="text-slate-500">الجمع:</dt>
+              <dd dir="ltr" lang="de">{wort.plural}</dd>
+            </div>
+          )}
           <div className="flex flex-wrap gap-x-2">
             <dt className="text-slate-500">المستوى:</dt>
             <dd dir="ltr">{wort.niveau}</dd>
