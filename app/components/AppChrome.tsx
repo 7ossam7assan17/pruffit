@@ -17,19 +17,22 @@ export default function AppChrome() {
   // A lesson page carries its own sticky bar with the way back, so the
   // global strip would only repeat it.
   const isLesson = /^\/kurs\/[^/]+$/.test(path);
+  // A page that brings its own header (back, title, one side element) does not
+  // get the plain strip as well.
+  const hasOwnHeader = /^\/lesen(\/|$)/.test(path);
 
   // The strip is in the flow, but a page's own sticky header has to know it is
   // there, or it parks on top of it while scrolling.
   useEffect(() => {
-    document.body.dataset.back = isHome || isLesson ? "off" : "on";
+    document.body.dataset.back = isHome || isLesson || hasOwnHeader ? "off" : "on";
     return () => {
       document.body.dataset.back = "off";
     };
-  }, [isHome, isLesson]);
+  }, [isHome, isLesson, hasOwnHeader]);
 
   return (
     <>
-      {isHome || isLesson ? null : (
+      {isHome || isLesson || hasOwnHeader ? null : (
         <div className="back-strip">
           <button
             type="button"

@@ -1329,6 +1329,92 @@ body[data-back="on"] .sticky.top-0 {
   top: 46px;
 }
 
+/* ---------- One header for every inner page ---------- */
+/* Back on one side, the page name in the middle, one thing on the other side.
+   The name wraps onto a second line instead of being cut with three dots. */
+.page-head {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+
+.page-head-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 6px 10px;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.page-head-back {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  min-height: 34px;
+  padding: 3px 8px 3px 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.page-head-back:hover {
+  background: var(--paper-2);
+}
+
+.page-head-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.page-head-side {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.page-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 0 12px 8px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--label);
+}
+
+.page-crumbs a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+.page-crumbs a:hover {
+  text-decoration: underline;
+}
+
+.page-crumbs-sep {
+  margin-inline: 5px;
+  color: var(--label);
+}
+
 /* ---------- Lektion page: sticky bar and dialogue rows ---------- */
 .lesson-bar {
   position: sticky;

@@ -1,16 +1,12 @@
 "use client";
 
-import MobileMenu from "@/app/components/MobileMenu";
-
 import { useEffect, useState } from "react";
 import { reportPlanActivity } from "@/lib/plan-activity";
-import PageIntro from "@/app/components/PageIntro";
+import PageHeader from "@/app/components/PageHeader";
 import { cheerFor } from "@/lib/encourage";
-import Link from "next/link";
 import { saveResult } from "@/lib/results";
 
 
-import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
 import { gradeFor, pointsFromItems } from "@/lib/goethe";
@@ -226,38 +222,25 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white shadow-sm">
-        <div className="max-w-6xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <div className="flex items-center gap-4">
-            <span className="text-xs font-mono bg-slate-100 min-h-11 min-h-11 px-4 py-2 rounded-full font-bold">
+      <PageHeader
+        title="محاكي القراءة"
+        backLabel="رجوع"
+        crumbs={[
+          { href: "/", label: "الرئيسية" },
+          { href: "/kurs", label: "الدروس" },
+          { label: "محاكي القراءة" },
+        ]}
+        side={
+          <span className="text-xs font-mono bg-slate-100 px-3 py-1.5 rounded-full font-bold">
             {mins}:{secs}
-            </span>
-            <SectionChip section="lesen" />
-            </div>
-          </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              مصحح Schreiben
-            </Link>
-            <Link href="/hoeren" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              محاكي الاستماع
-            </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              تقدمي
-            </Link>
-          </div>
-        </div>
-      </header>
+          </span>
+        }
+      />
 
-      <div className="max-w-6xl mx-auto px-4 mt-6">
-        <PageIntro
-          kicker="LESEN"
-          title="محاكي القراءة — بنفس ترتيب الورقة"
-          lead="اقرا النص وجاوب، وكل إجابة بتتصحح فورًا بالعربي."
-        />
+      <div className="max-w-6xl mx-auto px-4 mt-4">
+        <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">
+          اقرا النص وجاوب، وكل إجابة بتتصحح فورًا بالعربي.
+        </p>
 
         {/* Level, part and text stay one compact choice: the screen belongs to
             the question, not to a wall of buttons. */}
