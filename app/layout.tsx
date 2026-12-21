@@ -22,8 +22,11 @@ const cairo = Cairo({
   display: "swap",
 });
 
+// The preview card says what the platform is in one line: the exam, the four
+// levels, and the three things a learner actually does here. No claim of any
+// kind of official approval; the course order only follows the Klett book.
 const siteDescription =
-  "منصة عربية للتدريب على امتحان جوته B1 و B2: تصحيح فوري بالذكاء الاصطناعي لمواضيع Schreiben مع شرح كل خطأ بالعربي، ونماذج قراءة Lesen تفاعلية.";
+  "منصة عربية للتدريب على امتحان جوته من A1 لـ B2: تصحيح فوري لمواضيع Schreiben بالعربي، ونماذج Lesen تفاعلية، وخطة يومية على ٤٦ فصل من كتاب Netzwerk neu.";
 
 export const viewport: Viewport = {
   themeColor: [
@@ -52,10 +55,11 @@ export const metadata: Metadata = {
     description: siteDescription,
     images: [
       {
-        url: "/og.png",
+        url: "/og-card.png",
+        type: "image/png",
         width: 1200,
         height: 630,
-        alt: "PrüfFit — منصة عربية للتدريب على امتحان جوته B1 و B2",
+        alt: "PrüfFit — منصة تدريب لامتحان جوته B1 و B2",
       },
     ],
   },
@@ -63,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PrüfFit — تدريب امتحان جوته B1 و B2",
     description: siteDescription,
-    images: ["/og.png"],
+    images: ["/og-card.png"],
   },
   robots: { index: true, follow: true },
 };

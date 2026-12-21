@@ -35,8 +35,8 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     }
 
     const gradient = ctx.createLinearGradient(0, 0, 1080, 1350);
-    gradient.addColorStop(0, "#0f172a");
-    gradient.addColorStop(1, "#1d4ed8");
+    gradient.addColorStop(0, "#0c3327");
+    gradient.addColorStop(1, "#124734");
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, 1080, 1350);
 
