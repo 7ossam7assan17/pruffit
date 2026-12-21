@@ -116,8 +116,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 <div className="mt-4 rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-5">
                   <p className="text-sm font-bold text-slate-800">الدفتر فاضي لسه</p>
                   <p className="mt-2 max-w-[52ch] text-sm leading-6 text-slate-600">
-                    أي سؤال تغلط فيه في القراءة أو الاستماع أو الجرامر بيتسجل هنا لوحده، ومعاه إجابتك والصح وسببه.
-                    السؤال بيخرج لوحده لما تجاوب صح عليه مرتين ورا بعض.
+                    ابدأ تدريب من اللي تحت، وأول غلطة هتلاقيها هنا مستنياك.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2">
                     <Link
