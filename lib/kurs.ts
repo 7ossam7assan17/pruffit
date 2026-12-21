@@ -2,6 +2,7 @@ import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
 import { KURS_B2 } from "./kurs-b2-data";
+import { KURS_CHAPTERS } from "./kurs-chapters";
 
 export interface KursSatz {
   de: string;
@@ -60,10 +61,17 @@ export interface KursLektion {
 export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
 
 export function lektionBySlug(slug: string): KursLektion | undefined {
+  // A chapter is what the course shows now; an old lesson slug still opens so
+  // every link a student saved keeps working.
+  const chapter = KURS_CHAPTERS.find((item) => item.slug === slug);
+  if (chapter) return chapter;
   return KURS_LEKTIONEN.find((lektion) => lektion.slug === slug);
 }
 
 export function naechsteLektion(lektion: KursLektion): KursLektion | undefined {
+  const level = lektion.id.slice(0, 2).toUpperCase();
+  const chapter = KURS_CHAPTERS.find((item) => item.id.startsWith(level.toLowerCase()) && item.nummer === lektion.nummer + 1);
+  if (chapter) return chapter;
   return KURS_LEKTIONEN.find((item) => item.id.startsWith(lektion.id.slice(0, 2)) && item.nummer === lektion.nummer + 1);
 }
 

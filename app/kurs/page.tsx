@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import PageIntro from "@/app/components/PageIntro";
-import { KURS_LEKTIONEN } from "@/lib/kurs";
+import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 
 import KursStufen from "./KursStufen";
 import { type KursZeile } from "./KursList";
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 function zeilen(prefix: string): KursZeile[] {
-  return KURS_LEKTIONEN.filter((lektion) => lektion.id.startsWith(prefix)).map((lektion) => ({
+  return KURS_CHAPTERS.filter((lektion) => lektion.id.startsWith(prefix)).map((lektion) => ({
     id: lektion.id,
     slug: lektion.slug,
     nummer: lektion.nummer,
@@ -46,7 +46,7 @@ export default function KursPage() {
       <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: zeilen("b1"), B2: zeilen("b2") }} />
 
       <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
-        A1 فيه {KURS_LEKTIONEN.length} درس منشور. عدّي امتحان المستوى (٦٠٪) والمستوى اللي بعده بيفتح، وتقدر ترجع لأي مستوى عدّيته في أي وقت.
+        A1 فيه {KURS_CHAPTERS.length} درس منشور. عدّي امتحان المستوى (٦٠٪) والمستوى اللي بعده بيفتح، وتقدر ترجع لأي مستوى عدّيته في أي وقت.
       </p>
     </main>
   );

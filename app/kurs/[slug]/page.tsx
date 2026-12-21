@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
+import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
@@ -23,7 +24,9 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  return KURS_LEKTIONEN.map((lektion) => ({ slug: lektion.slug }));
+  // Every chapter is a page, and every old lesson keeps its page too, so a link
+  // a student saved before the chapters still opens.
+  return [...KURS_CHAPTERS, ...KURS_LEKTIONEN].map((lektion) => ({ slug: lektion.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {

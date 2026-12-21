@@ -14,7 +14,7 @@ import { pathToFileURL } from "node:url";
 const ziel = join(mkdtempSync(join(tmpdir(), "pruffit-plan-")), "daten.mjs");
 
 buildSync({
-  entryPoints: ["lib/kurs.ts"],
+  entryPoints: ["lib/kurs-chapters.ts"],
   bundle: true,
   platform: "node",
   format: "esm",
@@ -32,7 +32,7 @@ buildSync({
   logLevel: "silent",
 });
 
-const { KURS_LEKTIONEN } = await import(pathToFileURL(ziel).href);
+const { KURS_CHAPTERS: KURS_LEKTIONEN } = await import(pathToFileURL(ziel).href);
 const { ALL_WORTBILDER } = await import(pathToFileURL(wortZiel).href);
 
 const level = (id) => String(id).slice(0, 2).toUpperCase();

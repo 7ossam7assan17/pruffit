@@ -36,11 +36,10 @@ export const LESSON_MINUTES = 25;
 export const HOEREN_MINUTES = 12;
 export const LESEN_MINUTES = 18;
 
-// The shortest a level can honestly be done in. Two lessons a day plus one
-// dialogue and one reading is about seventy-five minutes, which is a real
-// evening's work; a shorter plan would mean skipping the exercises, so the
-// platform says no instead of writing a plan nobody can follow.
-export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 14, A2: 14, B1: 16, B2: 18 };
+// The shortest a level can honestly be done in: one chapter a day. A chapter is
+// now a whole book chapter (several of the old lessons merged), so it carries
+// more words, a longer dialogue and more questions than a lesson used to.
+export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 12, A2: 12, B1: 12, B2: 10 };
 
 export function minDaysFor(level: PlanLevel): number {
   return MIN_PLAN_DAYS[level];

@@ -4,7 +4,15 @@
 // questions are carried into the chapter that owns it. That is why an old link
 // still opens, and why nothing a student already practised disappears.
 
-import { KURS_LEKTIONEN, type KursAbschnitt, type KursDialogZeile, type KursFrage, type KursKonjugation, type KursLektion } from "./kurs";
+import type { KursAbschnitt, KursDialogZeile, KursFrage, KursKonjugation, KursLektion } from "./kurs";
+import { KURS_A1 } from "./kurs-a1-data";
+import { KURS_A2 } from "./kurs-a2-data";
+import { KURS_B1 } from "./kurs-b1-data";
+import { KURS_B2 } from "./kurs-b2-data";
+
+// Read straight from the four level files: kurs.ts imports this module, so
+// going back through it would be a circle.
+const ALL_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
 import { CHAPTERS, LESSON_TO_CHAPTER } from "./chapters";
 
 const slugify = (text: string) =>
@@ -15,7 +23,7 @@ const slugify = (text: string) =>
     .replace(/^-|-$/g, "");
 
 function merge(chapterId: string, level: string, nummer: number, titelDe: string, titelAr: string): KursLektion {
-  const sources = KURS_LEKTIONEN.filter((lektion) => LESSON_TO_CHAPTER[lektion.id] === chapterId);
+  const sources = ALL_LEKTIONEN.filter((lektion) => LESSON_TO_CHAPTER[lektion.id] === chapterId);
 
   const kern: string[] = [];
   const extra: string[] = [];
