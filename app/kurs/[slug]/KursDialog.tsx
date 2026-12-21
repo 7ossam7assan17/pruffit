@@ -25,7 +25,7 @@ export default function KursDialog({
     <div className="dlg">
       <figure className="dlg-ort">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={bild} alt={ort} width={900} height={460} loading="lazy" decoding="async" />
+        <img src={bild} alt={ort} width={900} height={460} loading="eager" decoding="sync" />
         <figcaption className="dlg-ort-label">{ort}</figcaption>
       </figure>
 

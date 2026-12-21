@@ -1616,5 +1616,11 @@ main,
 .dlg-de { margin: 0; font-size: 14.5px; font-weight: 600; line-height: 1.55; color: var(--ink); text-align: start; }
 .dlg-ar { margin: 3px 0 0; font-size: 12.5px; line-height: 1.65; color: var(--ink-soft); }
 .dlg-line.is-b .dlg-de, .dlg-line.is-b .dlg-ar { text-align: right; }
-[data-theme="dark"] .dlg-line.is-a .dlg-name { color: var(--gold); }
-[data-theme="dark"] .dlg-line.is-b .dlg-name { color: var(--gold-soft); }
+/* In the dark theme --green turns gold, so the two speakers would collapse into
+   one colour. The first speaker keeps a mint green of his own, the second keeps
+   the gold, and the same logic holds in both themes: A is green, B is gold. */
+[data-theme="dark"] .dlg-line.is-a .dlg-name { color: #93d3b3; }
+[data-theme="dark"] .dlg-line.is-a .dlg-body { border-right-color: #93d3b3; }
+[data-theme="dark"] .dlg-line.is-b .dlg-name { color: var(--gold); }
+[data-theme="dark"] .dlg-line.is-b .dlg-body { border-left-color: var(--gold); }
+[data-theme="dark"] .dlg-ort { background: var(--paper-2); }
