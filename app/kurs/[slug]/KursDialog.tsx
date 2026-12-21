@@ -139,7 +139,9 @@ export default function KursDialog({
                       {zeile.de.split(luecke.wort).map((teil, i, alle) => (
                         <span key={i}>
                           {teil}
-                          {i < alle.length - 1 && <span className="dlg-loch">……</span>}
+                          {i < alle.length - 1 && (
+                            <span className="dlg-loch">{"·".repeat(luecke.wort.length)}</span>
+                          )}
                         </span>
                       ))}
                     </>
