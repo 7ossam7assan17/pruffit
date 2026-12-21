@@ -24,6 +24,18 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+// Every lesson gets one picture at the top of its dialogue: the phone for a
+// lesson about telephoning, the hallway for one about meeting people, and the
+// classroom for the rest. A picture that does not match the scene is worse than
+// the same one twice.
+function szeneFuer(lektion: { titelDe: string; slug: string }) {
+  const text = `${lektion.titelDe} ${lektion.slug}`.toLowerCase();
+  if (/begruessung/.test(lektion.slug)) return "/szenen/kurs.webp";
+  if (/telefon|anruf|handy|nummer/.test(text)) return "/szenen/telefon.webp";
+  if (/begr|vorstell|person|kennenlern|name/.test(text)) return "/szenen/vorstellen.webp";
+  return "/szenen/kurs.webp";
+}
+
 export function generateStaticParams() {
   // Every chapter is a page, and every old lesson keeps its page too, so a link
   // a student saved before the chapters still opens.
@@ -152,7 +164,7 @@ export default async function LektionPage({ params }: PageProps) {
                       B: lektion.personen?.B ?? "المتحدث ب",
                     }}
                     ort={lektion.titelDe}
-                    bild={lektion.id === "a1-01" ? "/szenen/kurs.webp" : "/szenen/kurs.webp"}
+                    bild={szeneFuer(lektion)}
                   />
                 </div>
               ),
