@@ -1,0 +1,13 @@
+import { buildSync } from "esbuild";
+import { mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+const out = join(mkdtempSync(join(tmpdir(), "k2-")), "k.mjs");
+buildSync({ entryPoints: ["lib/kurs.ts"], bundle: true, platform: "node", format: "esm", outfile: out, logLevel: "silent" });
+const { KURS_LEKTIONEN } = await import(pathToFileURL(out).href);
+const l = KURS_LEKTIONEN[0];
+console.log("dialog:", JSON.stringify(l.dialog).slice(0, 400));
+console.log("abschnitte keys:", l.abschnitte.map(a => a.art ?? Object.keys(a).join(",")).join(" | ").slice(0, 300));
+const quiz = l.abschnitte.find(a => a.fragen);
+if (quiz) console.log("quiz sample:", JSON.stringify(quiz.fragen).slice(0, 400));

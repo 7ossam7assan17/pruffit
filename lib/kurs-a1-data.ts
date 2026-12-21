@@ -12,7 +12,7 @@ export const KURS_A1: KursLektion[] = [
     kern: ["Adresse", "Alter", "Ausland", "Ehefrau", "Frau", "Geburtsjahr", "Geburtstag", "Hausfrau", "Herr", "Land", "Name", "Nummer", "Schalter", "Sprache", "Vorname", "ankommen", "bekommen", "bitte", "bitter", "danken"],
     extra: ["entschuldigen", "hallo", "heißen", "kommen", "mitkommen", "telefonieren", "tschüss", "willkommen", "wohnen", "Führung", "Kugelschreiber", "Pause"],
     dialog: [
-      { speaker: "A", de: "Hallo und herzlich willkommen! Wie heißen Sie, bitte?", ar: "أهلاً وأهلاً وسهلاً! اسم حضرتك إيه لو سمحت؟" },
+      { speaker: "A", de: "Hallo und herzlich willkommen! Wie heißen Sie, bitte?", ar: "أهلاً وسهلاً! اسم حضرتك إيه لو سمحت؟" },
       { speaker: "B", de: "Hallo! Mein Name ist Karim Mansour. Mein Vorname ist Karim.", ar: "أهلاً! اسمي كريم منصور. اسمي الأول كريم." },
       { speaker: "A", de: "Danke, Herr Mansour. Woher kommen Sie und in welchem Land wohnen Sie?", ar: "شكراً يا أستاذ منصور. حضرتك منين وساكن في أنهي بلد؟" },
       { speaker: "B", de: "Ich komme aus Ägypten, aber ich wohne jetzt hier in Berlin.", ar: "أنا من مصر، بس ساكن دلوقتي هنا في برلين." },
