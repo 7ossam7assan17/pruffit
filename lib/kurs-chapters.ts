@@ -37,7 +37,7 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
     // the student met twice, so the chapter keeps both lists as they were.
     kern.push(...source.kern);
     extra.push(...source.extra);
-    dialog.push(...source.dialog);
+    dialog.push(...(source.dialog ?? source.dialoge?.flatMap((teil) => teil.zeilen) ?? []));
     abschnitte.push(...source.abschnitte);
     for (const verb of source.konjugation) if (!konjugation.some((item) => item.verb === verb.verb)) konjugation.push(verb);
     fragen.push(...source.fragen);

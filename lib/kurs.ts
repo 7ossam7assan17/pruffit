@@ -33,6 +33,15 @@ export interface KursFrage {
   typ: "wort" | "regel" | "dialog" | "verb";
 }
 
+/** A lesson may hold more than one scene, the way a textbook prints two
+ *  dialogues on two pages: each one gets its own picture, number and title. */
+export interface KursDialogTeil {
+  titelDe: string;
+  titelAr: string;
+  bild: string;
+  zeilen: KursDialogZeile[];
+}
+
 export interface KursDialogZeile {
   speaker: "A" | "B";
   de: string;
@@ -58,6 +67,7 @@ export interface KursLektion {
   abschnitte: KursAbschnitt[];
   konjugation: KursKonjugation[];
   fragen: KursFrage[];
+  dialoge?: KursDialogTeil[];
 }
 
 export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];

@@ -150,22 +150,34 @@ export default async function LektionPage({ params }: PageProps) {
             {
               id: "dialog",
               titel: "الحوار",
-              zaehler: `${lektion.dialog.length} جمل`,
+              zaehler: `${(lektion.dialoge ?? [{ zeilen: lektion.dialog }]).reduce((n, teil) => n + teil.zeilen.length, 0)} جمل`,
               inhalt: (
                 <div>
                   <div className="lesson-listen">
                     <span>اسمع الحوار كامل بصوتين</span>
                     <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
                   </div>
-                  <KursDialog
-                    zeilen={lektion.dialog}
-                    namen={{
-                      A: lektion.personen?.A ?? "المتحدث أ",
-                      B: lektion.personen?.B ?? "المتحدث ب",
-                    }}
-                    ort={lektion.titelDe}
-                    bild={szeneFuer(lektion)}
-                  />
+                  {(lektion.dialoge ?? [
+                    {
+                      titelAr: lektion.titelAr,
+                      titelDe: lektion.titelDe,
+                      bild: szeneFuer(lektion),
+                      zeilen: lektion.dialog,
+                    },
+                  ]).map((teil, index, alle) => (
+                    <KursDialog
+                      key={index}
+                      zeilen={teil.zeilen}
+                      namen={{
+                        A: lektion.personen?.A ?? "المتحدث أ",
+                        B: lektion.personen?.B ?? "المتحدث ب",
+                      }}
+                      ort={teil.titelDe}
+                      bild={teil.bild}
+                      nummer={alle.length > 1 ? index + 1 : undefined}
+                      titel={teil.titelAr}
+                    />
+                  ))}
                 </div>
               ),
             },

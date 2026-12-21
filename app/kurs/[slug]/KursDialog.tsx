@@ -66,11 +66,15 @@ export default function KursDialog({
   namen,
   ort,
   bild,
+  nummer,
+  titel,
 }: {
   zeilen: DialogZeile[];
   namen: { A: string; B: string };
   ort: string;
   bild: string;
+  nummer?: number;
+  titel?: string;
 }) {
   const luecken = useMemo(() => baueLuecken(zeilen), [zeilen]);
   const [offen, setOffen] = useState<number[]>([]);
@@ -97,6 +101,13 @@ export default function KursDialog({
 
   return (
     <div className="dlg">
+      {nummer ? (
+        <h3 className="dlg-titel">
+          <span className="dlg-titel-num">{nummer}</span>
+          <span>{titel}</span>
+        </h3>
+      ) : null}
+
       <figure className="dlg-ort">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={bild} alt={ort} width={900} height={460} loading="eager" decoding="sync" />
