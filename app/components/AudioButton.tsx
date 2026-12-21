@@ -63,7 +63,7 @@ export default function AudioButton({
       aria-label={label}
       className={
         compact
-          ? "inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-blue-200 bg-white text-blue-700 disabled:text-slate-300"
+          ? "inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--card)] text-[var(--accent)] disabled:opacity-40"
           : "inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-blue-200 bg-white px-2.5 py-1 text-xs font-semibold text-blue-700 disabled:text-slate-400"
       }
     >

@@ -1,0 +1,10 @@
+import { buildSync } from "esbuild";
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+const out = join(mkdtempSync(join(tmpdir(), "w-")), "c.mjs");
+buildSync({ entryPoints: ["lib/wortbilder-data.ts"], bundle: true, platform: "node", format: "esm", outfile: out, logLevel: "silent" });
+const { ALL_WORTBILDER } = await import(pathToFileURL(out).href);
+writeFileSync("/tmp/deck-words.json", JSON.stringify(ALL_WORTBILDER.map(c => ({ id: c.id, wort: c.wort, icon: c.icon }))));
+console.log("cards", ALL_WORTBILDER.length, "distinct words", new Set(ALL_WORTBILDER.map(c => c.wort)).size);

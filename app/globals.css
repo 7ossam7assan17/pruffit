@@ -1303,3 +1303,113 @@ body[data-back="on"] header.sticky,
 body[data-back="on"] .sticky.top-0 {
   top: 46px;
 }
+
+/* ---------- Lektion page: sticky bar and dialogue rows ---------- */
+.lesson-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(8px + env(safe-area-inset-top)) 12px 8px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.lesson-bar-back,
+.lesson-bar-path {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lesson-bar-mid {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  line-height: 1.25;
+}
+.lesson-bar-num {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+.lesson-bar-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.lesson-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+.lesson-line {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 8px 10px;
+}
+.lesson-voice {
+  display: inline-flex;
+  height: 18px;
+  width: 18px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--line-soft);
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 800;
+}
+.lesson-voice.is-b {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.lesson-line-de {
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.lesson-line-ar {
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+[data-theme="dark"] .lesson-voice.is-b {
+  background: var(--green-lift);
+  color: var(--gold);
+}
+[data-theme="dark"] .lesson-line-de { color: var(--ink); }
+[data-theme="dark"] .lesson-line-ar { color: var(--ink-soft); }
+.lesson-listen {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 2px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.lesson-listen { justify-content: center; }

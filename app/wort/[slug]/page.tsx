@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { emojiFor } from "@/lib/wort-emoji";
+import { fluent3dSrc } from "@/lib/fluent3d";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -71,6 +72,7 @@ export default async function WortPage({ params }: PageProps) {
   const previous = index > 0 ? topicWords[index - 1] : null;
   const next = index < topicWords.length - 1 ? topicWords[index + 1] : null;
   const topic = THEMEN.find((item) => item.id === wort.thema);
+  const fluent3d = fluent3dSrc(wort.icon);
   const hasDrawing = fs.existsSync(path.join(process.cwd(), "public", "wortbilder", `${wort.icon}.svg`));
 
   return (
@@ -92,8 +94,8 @@ export default async function WortPage({ params }: PageProps) {
             <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
           <div className="rounded-xl bg-slate-50 p-2">
-            {hasDrawing ? (
-              <Image src={`/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
+            {fluent3d || hasDrawing ? (
+              <Image src={fluent3d ?? `/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
             ) : (
               // Generated words have no hand-drawn card yet: show the same emoji
               // the vocabulary grid falls back to instead of a broken image.

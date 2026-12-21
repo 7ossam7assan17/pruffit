@@ -97,21 +97,25 @@ export default async function LektionPage({ params }: PageProps) {
 
   return (
     <main dir="rtl" className="mx-auto w-full max-w-3xl px-4 py-8">
-      <div className="mb-4 flex items-center justify-between gap-3">
-        <Link href="/kurs" className="text-sm font-semibold text-slate-600 underline">
+      <div className="lesson-bar" dir="ltr">
+        <Link href="/kurs" className="lesson-bar-back">
+          <svg viewBox="0 0 24 24" width={14} height={14} fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+          رجوع
+        </Link>
+        <div className="lesson-bar-mid" dir="rtl">
+          <span className="lesson-bar-num">LEKTION {lektion.nummer}</span>
+          <h1 className="lesson-bar-name">{lektion.titelAr}</h1>
+        </div>
+        <Link href="/kurs" className="lesson-bar-path" dir="rtl">
           مسار المبتدئين
         </Link>
-        <span className="text-xs text-slate-500">
-          {lektion.id.slice(0, 2).toUpperCase()} · درس {lektion.nummer} من{" "}
-          {KURS_LEKTIONEN.filter((item) => item.id.startsWith(lektion.id.slice(0, 2))).length}
-        </span>
       </div>
 
       <KursGate level={stufe} vorheriges={vorherigeStufe}>
-        <header>
-          <p className="text-xs tracking-[0.16em] text-slate-500">LEKTION {lektion.nummer}</p>
-          <h1 className="mt-2 text-xl font-bold leading-8 text-slate-900">{lektion.titelAr}</h1>
-          <p dir="ltr" className="mt-1 text-sm text-slate-500">
+        <header className="mt-2">
+          <p dir="ltr" className="text-sm text-slate-500">
             {lektion.titelDe}
           </p>
           <p className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-base leading-7 text-slate-700">
@@ -129,25 +133,25 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${lektion.dialog.length} جمل`,
               inhalt: (
                 <div>
-                  <div className="flex items-center justify-between gap-3 rounded-xl bg-slate-50 px-3 py-2">
-                    <span className="text-xs font-semibold text-slate-600">اسمع الحوار كامل بصوتين</span>
+                  <div className="lesson-listen">
+                    <span>اسمع الحوار كامل بصوتين</span>
                     <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
                   </div>
-                  <ul className="mt-3 space-y-2">
+                  <ul className="lesson-dialog">
                     {lektion.dialog.map((zeile, index) => (
-                      <li
-                        key={index}
-                        className={`rounded-xl border p-3 ${
-                          zeile.speaker === "A" ? "border-slate-200 bg-white" : "border-emerald-100 bg-emerald-50/40"
-                        }`}
-                      >
+                      <li key={index} className="lesson-line">
                         <div className="flex items-start justify-between gap-2">
-                          <p dir="ltr" className="text-right text-[15px] font-medium leading-7 text-slate-900">
-                            {zeile.de}
-                          </p>
+                          <div className="flex min-w-0 items-start gap-2">
+                            <span className={`lesson-voice ${zeile.speaker === "A" ? "" : "is-b"}`}>
+                              {zeile.speaker}
+                            </span>
+                            <p dir="ltr" className="lesson-line-de text-right">
+                              {zeile.de}
+                            </p>
+                          </div>
                           <AudioButton text={zeile.de} label="اسمع" compact />
                         </div>
-                        <p className="mt-1 text-sm leading-7 text-slate-600">{zeile.ar}</p>
+                        <p className="lesson-line-ar">{zeile.ar}</p>
                       </li>
                     ))}
                   </ul>

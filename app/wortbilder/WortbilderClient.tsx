@@ -4,6 +4,7 @@ import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useMemo, useState, type KeyboardEvent } from "react";
 import { emojiFor } from "@/lib/wort-emoji";
+import { fluent3dSrc } from "@/lib/fluent3d";
 import Link from "next/link";
 
 import { wordSlug } from "@/lib/word-slug";
@@ -242,7 +243,7 @@ function WortImage({ icon, wort, thema }: { icon: string; wort: string; thema: s
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={`/wortbilder/${icon}.svg`}
+      src={fluent3dSrc(icon) ?? `/wortbilder/${icon}.svg`}
       alt=""
       width={80}
       height={80}
