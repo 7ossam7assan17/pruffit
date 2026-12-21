@@ -528,22 +528,22 @@ body {
 [data-theme="dark"] {
   /* Dark that reads as deep green, not as a black room: the page sits at 16241e
      and a card at 22362d, so the card edge is visible without a heavy outline. */
-  --paper: #16241e;
-  --paper-2: #1a2b23;
-  --card: #22362d;
-  --line: #33493c;
-  --line-soft: #2a3d33;
-  --ink: #eef4f0;
-  --ink-soft: #ccd8d1;
-  --muted: #a6b6ac;
-  --label: #9fb0a6;
+  --paper: #1f2523;
+  --paper-2: #242b28;
+  --card: #2e3633;
+  --line: #414b47;
+  --line-soft: #363f3b;
+  --ink: #eef2f0;
+  --ink-soft: #ccd5d1;
+  --muted: #a9b4af;
+  --label: #9aa6a1;
   --green: #d9b46a;
-  --green-deep: #12241d;
-  --green-lift: #1b3a30;
+  --green-deep: #1b211f;
+  --green-lift: #2b3330;
   --gold: #d9b46a;
   --gold-soft: #c8a35a;
   --gold-line: #8f7c4f;
-  --icon-bg: #26382e;
+  --icon-bg: #333c38;
 
   --map-bg: #17261f;
   --map-card: #22362d;
@@ -1561,71 +1561,60 @@ main,
 }
 .lesson-listen { justify-content: center; }
 
-/* The chapter's situation, and one face per speaker. The room is the brand's
-   cream and green, the figures are the same Fluent 3D art the cards use, and
-   everything is a few KB of WebP instead of a downloaded photograph. */
-.kurs-scene {
+/* The dialogue as a textbook prints it: a number to point at, the speaker's name
+   in his own colour, his turn on his own side, and the Arabic underneath in a
+   quieter voice. Two colours only, so a beginner's eye follows who is talking. */
+.dlg { margin-top: 8px; }
+.dlg-ort {
   position: relative;
-  height: 132px;
-  margin: 0 0 10px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 14px;
-  background: linear-gradient(160deg, var(--paper-2) 0%, var(--card) 100%);
+  border-radius: 12px;
+  margin: 0 0 12px;
+  line-height: 0;
 }
-.kurs-scene-wand {
+.dlg-ort img { display: block; width: 100%; height: 132px; object-fit: cover; }
+.dlg-ort-label {
   position: absolute;
-  inset: 0 0 34px 0;
-  background:
-    radial-gradient(120px 60px at 18% 18%, rgba(201, 162, 39, .16), transparent 70%),
-    radial-gradient(160px 80px at 82% 10%, rgba(15, 61, 46, .10), transparent 70%);
-}
-.kurs-scene-blase {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  max-width: 54%;
-  padding: 6px 11px;
-  border-radius: 12px 12px 12px 4px;
-  background: var(--green);
-  color: var(--paper);
-  font-size: 12.5px;
-  font-weight: 700;
-  line-height: 1.35;
-}
-.kurs-scene-blase span {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.kurs-scene-figur {
-  position: absolute;
-  bottom: 22px;
-  width: 92px;
-  height: 92px;
-  object-fit: contain;
-  filter: drop-shadow(0 6px 10px rgba(12, 51, 39, .18));
-}
-.kurs-scene-figur.is-a { right: 18px; }
-.kurs-scene-figur.is-b { right: 96px; }
-.kurs-scene-tisch {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 20px;
-  background: var(--line-soft);
-  border-top: 1px solid var(--line);
-}
-[data-theme="dark"] .kurs-scene-blase { background: var(--gold); color: #16241e; }
-.kurs-avatar {
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
+  top: 8px;
+  right: 10px;
+  padding: 2px 8px;
   border-radius: 999px;
-  overflow: hidden;
-  background: var(--icon-bg);
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.6;
 }
-.kurs-avatar img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.dlg-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.dlg-line { display: flex; gap: 8px; align-items: flex-start; }
+.dlg-line.is-a { flex-direction: row; }
+.dlg-line.is-b { flex-direction: row-reverse; }
+.dlg-num {
+  flex: none;
+  width: 20px;
+  padding-top: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--label);
+  text-align: center;
+}
+.dlg-body {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 11px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.dlg-line.is-a .dlg-body { border-right: 3px solid var(--green); }
+.dlg-line.is-b .dlg-body { border-left: 3px solid var(--gold); }
+.dlg-wer { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 0 0 2px; }
+.dlg-name { font-size: 11.5px; font-weight: 800; letter-spacing: .01em; }
+.dlg-line.is-a .dlg-name { color: var(--green); }
+.dlg-line.is-b .dlg-name { color: var(--gold-ink); }
+.dlg-de { margin: 0; font-size: 14.5px; font-weight: 600; line-height: 1.55; color: var(--ink); text-align: start; }
+.dlg-ar { margin: 3px 0 0; font-size: 12.5px; line-height: 1.65; color: var(--ink-soft); }
+.dlg-line.is-b .dlg-de, .dlg-line.is-b .dlg-ar { text-align: right; }
+[data-theme="dark"] .dlg-line.is-a .dlg-name { color: var(--gold); }
+[data-theme="dark"] .dlg-line.is-b .dlg-name { color: var(--gold-soft); }

@@ -17,8 +17,7 @@ import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
 import KursQuiz from "./KursQuiz";
 import KursWoerter, { type KursWort } from "./KursWoerter";
-import KursScene from "@/app/components/kurs/KursScene";
-import KursAvatar from "@/app/components/kurs/KursAvatar";
+import KursDialog from "./KursDialog";
 
 const BASE = "https://pruffit.vercel.app";
 interface PageProps {
@@ -142,37 +141,19 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${lektion.dialog.length} جمل`,
               inhalt: (
                 <div>
-                  <KursScene
-                    a={lektion.personen?.A ?? `${lektion.id}-A`}
-                    b={lektion.personen?.B ?? `${lektion.id}-B`}
-                    satz={(lektion.dialog[0]?.de ?? lektion.titelDe).split(/(?<=[!?])/)[0].slice(0, 34)}
-                  />
                   <div className="lesson-listen">
                     <span>اسمع الحوار كامل بصوتين</span>
                     <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
                   </div>
-                  <ul className="lesson-dialog">
-                    {lektion.dialog.map((zeile, index) => (
-                      <li key={index} className="lesson-line">
-                        <div className="flex items-start gap-2">
-                          <div className="flex flex-none flex-col items-center gap-1">
-                            <KursAvatar
-                              name={lektion.personen?.[zeile.speaker] ?? `${lektion.id}-${zeile.speaker}`}
-                              label={zeile.speaker}
-                            />
-                            <AudioButton text={zeile.de} label="اسمع" compact />
-                            <span className={`lesson-voice ${zeile.speaker === "A" ? "" : "is-b"}`}>
-                              {zeile.speaker}
-                            </span>
-                          </div>
-                          <p dir="ltr" className="lesson-line-de flex-1 text-right">
-                            {zeile.de}
-                          </p>
-                        </div>
-                        <p className="lesson-line-ar">{zeile.ar}</p>
-                      </li>
-                    ))}
-                  </ul>
+                  <KursDialog
+                    zeilen={lektion.dialog}
+                    namen={{
+                      A: lektion.personen?.A ?? "المتحدث أ",
+                      B: lektion.personen?.B ?? "المتحدث ب",
+                    }}
+                    ort={lektion.titelDe}
+                    bild={lektion.id === "a1-01" ? "/szenen/kurs.webp" : "/szenen/kurs.webp"}
+                  />
                 </div>
               ),
             },
