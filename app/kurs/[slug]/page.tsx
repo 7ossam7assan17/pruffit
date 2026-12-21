@@ -192,7 +192,7 @@ export default async function LektionPage({ params }: PageProps) {
                       namen={namenFuer(lektion)}
                       ort={teil.titelDe}
                       bild={teil.bild}
-                      nummer={alle.length > 1 ? index + 1 : undefined}
+                      nummer={alle.length > 1 ? index + 1 : 1}
                       titel={teil.titelAr}
                     />
                   ))}
