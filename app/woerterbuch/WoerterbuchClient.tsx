@@ -251,6 +251,12 @@ export default function WoerterbuchClient() {
                   </>
                 ) : null}
 
+                {!hasDictionaryMeaning && !hasMachine && entry.note_ar ? (
+                  <p className="mt-2 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm leading-6 text-slate-700">
+                    {entry.note_ar}
+                  </p>
+                ) : null}
+
                 {!hasDictionaryMeaning && hasMachine && machine && (
                   <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-4.5">
                     <p className="inline-flex items-center gap-2 text-xs font-bold text-slate-500 bg-white border border-slate-200 rounded-full px-2 py-2 mb-2">

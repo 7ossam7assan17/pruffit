@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 
 import { NextResponse } from "next/server";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase-config";
+import { ALL_WORTBILDER, hatPlural } from "@/lib/wortbilder-data";
 
 // Dictionary lookup with German Wiktionary as the only source of meaning.
 // Nothing here invents a translation: if Wiktionary has no Arabic translation
@@ -315,6 +316,24 @@ export async function GET(request: Request) {
   if (cached) return NextResponse.json({ entry: cached, cached: true });
 
   if (isArabic) {
+    // The platform already carries 4575 words with their Arabic meaning, so an
+    // Arabic search is answered from there before asking Wiktionary.
+    const local = ALL_WORTBILDER.find((card) => card.arabisch.includes(query));
+    if (local) {
+      const entry: Entry = {
+        word: local.wort,
+        article: local.artikel ?? null,
+        plural: hatPlural(local) ? local.plural ?? null : null,
+        meanings: [local.arabisch],
+        ipa: null,
+        examples: [{ de: local.beispiel, source: "pruffit" }],
+        source: "pruffit",
+        sourceUrl: `/wort/${local.wort.toLowerCase()}`,
+        found: true,
+        note_ar: "النتيجة دي من قاموس المنصة نفسه.",
+      };
+      return NextResponse.json({ entry, cached: false });
+    }
     const entry = await reverseLookup(query);
     if (entry) {
       const withArabic = { ...entry, payloadArabic: undefined };
