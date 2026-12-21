@@ -918,6 +918,8 @@ main.app-home + footer {
 [data-theme="dark"] .bg-slate-50 { background-color: #0f1c17; }
 [data-theme="dark"] .bg-slate-100 { background-color: #16241e; }
 [data-theme="dark"] .bg-slate-200 { background-color: #1c2b24; }
+/* A disabled button keeps white text, so its fill has to stay dark too. */
+[data-theme="dark"] .disabled\:bg-blue-300:disabled { background-color: #1c2b24; }
 [data-theme="dark"] .text-slate-900 { color: #e9efea; }
 [data-theme="dark"] .text-slate-800 { color: #dbe4de; }
 [data-theme="dark"] .text-slate-700 { color: #c8d4cc; }
