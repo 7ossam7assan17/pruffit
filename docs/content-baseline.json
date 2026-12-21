@@ -1,0 +1,14 @@
+{
+ "lessons": 80,
+ "lessonsPerLevel": {
+  "A1": 20,
+  "A2": 20,
+  "B1": 20,
+  "B2": 20
+ },
+ "lessonDialogLines": 842,
+ "lessonQuestions": 800,
+ "lessonWords": 2409,
+ "readingTexts": 714,
+ "readingQuestions": 4160
+}
