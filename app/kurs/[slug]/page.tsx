@@ -36,6 +36,27 @@ function szeneFuer(lektion: { titelDe: string; slug: string }) {
   return "/szenen/kurs.webp";
 }
 
+// Two speakers need two names. Lessons that do not name their people get a
+// pair from this list, picked by the lesson itself so the same lesson always
+// shows the same two people.
+const NAMEN_PAARE: { A: string; B: string }[] = [
+  { A: "Lena", B: "Karim" },
+  { A: "Sara", B: "Jonas" },
+  { A: "Mia", B: "Omar" },
+  { A: "Nour", B: "Felix" },
+  { A: "Hana", B: "David" },
+  { A: "Yara", B: "Tobias" },
+  { A: "Mona", B: "Lukas" },
+  { A: "Rania", B: "Jan" },
+];
+
+function namenFuer(lektion: { slug: string; personen?: { A: string; B: string } }) {
+  if (lektion.personen) return lektion.personen;
+  let h = 0;
+  for (let i = 0; i < lektion.slug.length; i++) h = (h * 31 + lektion.slug.charCodeAt(i)) % 9973;
+  return NAMEN_PAARE[h % NAMEN_PAARE.length];
+}
+
 export function generateStaticParams() {
   // Every chapter is a page, and every old lesson keeps its page too, so a link
   // a student saved before the chapters still opens.
@@ -168,10 +189,7 @@ export default async function LektionPage({ params }: PageProps) {
                     <KursDialog
                       key={index}
                       zeilen={teil.zeilen}
-                      namen={{
-                        A: lektion.personen?.A ?? "المتحدث أ",
-                        B: lektion.personen?.B ?? "المتحدث ب",
-                      }}
+                      namen={namenFuer(lektion)}
                       ort={teil.titelDe}
                       bild={teil.bild}
                       nummer={alle.length > 1 ? index + 1 : undefined}
