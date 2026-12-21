@@ -1347,6 +1347,19 @@ body[data-back="on"] .sticky.top-0 {
   border-inline-start: 3px solid var(--gold);
 }
 
+/* The bar at the bottom is 62px tall and it floats over the page, so every
+   page keeps room for it: the last card must sit above the bar, not under it. */
+:root {
+  --nav-h: 62px;
+  --nav-gap: 16px;
+}
+
+main,
+.app-shell,
+.pf-look > div {
+  padding-bottom: calc(var(--nav-h) + var(--nav-gap) + env(safe-area-inset-bottom));
+}
+
 /* ---------- One header for every inner page ---------- */
 /* Back on one side, the page name in the middle, one thing on the other side.
    The name wraps onto a second line instead of being cut with three dots. */
