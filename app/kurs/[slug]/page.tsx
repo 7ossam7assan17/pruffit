@@ -142,7 +142,11 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${lektion.dialog.length} جمل`,
               inhalt: (
                 <div>
-                  <KursScene lektionId={lektion.id} titel={lektion.titelAr} />
+                  <KursScene
+                    a={lektion.personen?.A ?? `${lektion.id}-A`}
+                    b={lektion.personen?.B ?? `${lektion.id}-B`}
+                    satz={(lektion.dialog[0]?.de ?? lektion.titelDe).split(/(?<=[!?])/)[0].slice(0, 34)}
+                  />
                   <div className="lesson-listen">
                     <span>اسمع الحوار كامل بصوتين</span>
                     <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
