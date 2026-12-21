@@ -46,7 +46,7 @@ export default function PreiseClient() {
       </p>
 
       {subscribed && (
-        <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
+        <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
           اشتراكك شغّال: باقة {planFromExpiry(access?.expiresAt) ?? access?.plan}
           {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
         </p>
@@ -69,7 +69,7 @@ export default function PreiseClient() {
           <section
             key={plan.id}
             className={`rounded-2xl border bg-white p-6 ${
-              plan.best ? "border-blue-500 ring-1 ring-blue-200" : "border-slate-200"
+              plan.best ? "border-[var(--green)] ring-1 ring-blue-200" : "border-slate-200"
             }`}
           >
             <div className="flex items-center justify-between">

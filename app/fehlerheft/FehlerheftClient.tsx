@@ -100,7 +100,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">
                   في الدفتر: <span dir="ltr">{entries.length}</span>
                 </span>
-                <span className="rounded-full bg-emerald-50 px-4 py-2 text-emerald-800">
+                <span className="rounded-full bg-[var(--icon-bg)] px-4 py-2 text-[var(--green)]">
                   اتراجعوا في الجلسة دي: <span dir="ltr">{reviewedThisRun}</span>
                 </span>
               </div>
@@ -108,7 +108,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 <button
                   type="button"
                   onClick={startQuiz}
-                  className="mt-4 rounded-xl bg-blue-700 px-6 py-4 text-sm font-bold text-white hover:bg-blue-800"
+                  className="mt-4 rounded-xl bg-[var(--green-deep)] px-6 py-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                 >
                   راجع أخطائي
                 </button>
@@ -121,7 +121,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   <div className="mt-4 flex flex-wrap gap-2">
                     <Link
                       href="/lesen"
-                      className="inline-flex min-h-11 items-center rounded-xl bg-emerald-700 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-800"
+                      className="inline-flex min-h-11 items-center rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
                       ابدأ تدريب قراءة
                     </Link>
@@ -182,7 +182,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 <span>{SKILL_META[current.skill].ar}</span>
               </div>
               <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-200">
-                <div className="h-full rounded-full bg-blue-600" style={{ width: `${((index + 1) / queue.length) * 100}%` }} />
+                <div className="h-full rounded-full bg-[var(--green-deep)]" style={{ width: `${((index + 1) / queue.length) * 100}%` }} />
               </div>
             </div>
 
@@ -194,9 +194,9 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   const isCorrect = i === current.correct;
                   const tone =
                     picked === null
-                      ? "border-slate-200 bg-slate-50 hover:border-blue-300 hover:bg-blue-50"
+                      ? "border-slate-200 bg-slate-50 hover:border-[var(--gold-soft)] hover:bg-[var(--icon-bg)]"
                       : isCorrect
-                        ? "border-emerald-400 bg-emerald-50"
+                        ? "border-emerald-400 bg-[var(--icon-bg)]"
                         : isPicked
                           ? "border-rose-400 bg-rose-50"
                           : "border-slate-200 bg-slate-50";

@@ -175,10 +175,10 @@ export default function SatzbauClient() {
       <header className="relative border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-4">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
+          <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
-            <Link href="/grammatik" className="hover:text-blue-600">خريطة الجرامر</Link>
-            <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
+            <Link href="/grammatik" className="hover:text-[var(--green)]">خريطة الجرامر</Link>
+            <Link href="/fortschritt" className="hover:text-[var(--green)]">تقدمي</Link>
           </div>
         </div>
       </header>
@@ -197,7 +197,7 @@ export default function SatzbauClient() {
               onClick={() => setFamilieId(item.id)}
               className={`rounded-xl border px-4 py-2 text-sm font-semibold transition ${
                 item.id === familieId
-                  ? "border-blue-600 bg-blue-600 text-white"
+                  ? "border-[var(--green)] bg-[var(--green-deep)] text-white"
                   : "border-slate-200 bg-white text-slate-700"
               }`}
             >
@@ -239,7 +239,7 @@ export default function SatzbauClient() {
             <p
               className={`mt-2 rounded-xl px-4 py-2 text-sm ${
                 verdict.ok
-                  ? "bg-emerald-50 text-emerald-800"
+                  ? "bg-[var(--icon-bg)] text-[var(--green)]"
                   : "bg-amber-50 text-amber-900"
               }`}
             >
@@ -260,7 +260,7 @@ export default function SatzbauClient() {
                   key={slot.id}
                   data-slot={index}
                   className={`flex min-h-[64px] flex-col items-center justify-center rounded-2xl border-2 border-dashed px-2 py-2 text-center transition ${
-                    isHover ? "border-blue-500 bg-blue-50" : "border-slate-300 bg-white"
+                    isHover ? "border-[var(--green)] bg-[var(--icon-bg)]" : "border-slate-300 bg-white"
                   }`}
                 >
                   <span className="mb-2 text-xs font-bold text-slate-500">
@@ -358,7 +358,7 @@ export default function SatzbauClient() {
                   ))}
                 </ul>
               ) : (
-                <p className="text-sm text-emerald-800">
+                <p className="text-sm text-[var(--green)]">
                   الفعل في المكان التاني، وبعده الزمن ثم الطريقة ثم المكان — ده الترتيب المحايد.
                 </p>
               )}

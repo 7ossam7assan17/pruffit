@@ -19,7 +19,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
           <button
             type="button"
             onClick={reset}
-            className="min-h-11 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-xl transition"
+            className="min-h-11 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-2 rounded-xl transition"
           >
             جرّب تاني
           </button>

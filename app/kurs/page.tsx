@@ -38,7 +38,7 @@ export default function KursPage() {
           الدرس فيه: هدف بسطر، حوار بصوتين، شرح بالعربي، جدول تصريف، كلمات الدرس بصوتها، وتمرين عشرة
           أسئلة بمزيج جديد كل محاولة. التمرين هو اللي بيعتبر الدرس خلص.
         </p>
-        <Link href="/grammatik" className="mt-2 inline-block text-sm font-semibold text-blue-700 underline">
+        <Link href="/grammatik" className="mt-2 inline-block text-sm font-semibold text-[var(--green)] underline">
           خريطة الجرامر — القواعد كاملة
         </Link>
       </div>

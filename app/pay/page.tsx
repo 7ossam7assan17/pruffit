@@ -50,7 +50,7 @@ export default function PayPage() {
           href={`${MANUAL_PAYMENT.whatsapp}?text=${encodeURIComponent("حولت ودي صورة التحويل")}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-3 flex min-h-12 w-full items-center justify-center rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800"
+          className="mt-3 flex min-h-12 w-full items-center justify-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           ابعت صورة التحويل على واتساب
         </a>
@@ -84,7 +84,7 @@ export default function PayPage() {
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">
-        <Link href="/einloesen" className="font-bold text-blue-700 underline">
+        <Link href="/einloesen" className="font-bold text-[var(--green)] underline">
           عندي كود — فعّله
         </Link>
         <Link href="/refund" className="font-semibold text-slate-600 underline">

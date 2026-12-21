@@ -135,19 +135,19 @@ export default function FehlerClient() {
         <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
+            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
             <span className="text-xs font-medium bg-rose-50 text-rose-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             خريطة الأخطاء
             </span>
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               تقدمي
             </Link>
-            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               خطتي
             </Link>
-            <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               بطاقاتي
             </Link>
           </div>
@@ -171,7 +171,7 @@ export default function FehlerClient() {
             </p>
             <Link
               href="/grader"
-              className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-xl transition"
+              className="inline-block bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-4 rounded-xl transition"
             >
               ابدأ بموضوع Schreiben
             </Link>
@@ -198,7 +198,7 @@ export default function FehlerClient() {
                     <Link href="/karten" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                       راجع البطاقات
                     </Link>
-                    <Link href="/grader" className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
+                    <Link href="/grader" className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                       اكتب موضوع جديد
                     </Link>
                   </div>
@@ -217,7 +217,7 @@ export default function FehlerClient() {
                       key={category}
                       type="button"
                       onClick={() => setSelected(isSelected ? null : category)}
-                      className={`w-full text-right rounded-xl px-4 py-2 transition border ${isSelected ? "bg-blue-50 border-blue-300" : "bg-slate-50 border-slate-200 hover:border-blue-200"}`}
+                      className={`w-full text-right rounded-xl px-4 py-2 transition border ${isSelected ? "bg-[var(--icon-bg)] border-[var(--line)]" : "bg-slate-50 border-slate-200 hover:border-[var(--line)]"}`}
                     >
                       <div className="flex items-center justify-between gap-4 mb-2">
                         <span className="text-sm font-semibold">
@@ -242,7 +242,7 @@ export default function FehlerClient() {
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="font-bold">{CATEGORIES[selected].ar} — {shown.length} خطأ</h2>
-                  <button type="button" onClick={() => setSelected(null)} className="text-xs text-slate-500 hover:text-blue-600">
+                  <button type="button" onClick={() => setSelected(null)} className="text-xs text-slate-500 hover:text-[var(--green)]">
                     اقفل
                   </button>
                 </div>

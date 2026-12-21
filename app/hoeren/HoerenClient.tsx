@@ -280,8 +280,8 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                     }}
                     className={`text-xs font-bold min-h-11 min-h-11 px-4 py-2 rounded-md border transition ${
                       level === option
-                        ? "bg-violet-600 border-violet-600 text-white"
-                        : "bg-white border-slate-300 text-slate-600 hover:border-violet-300"
+                        ? "bg-[var(--green-deep)] border-[var(--green)] text-white"
+                        : "bg-white border-slate-300 text-slate-600 hover:border-[var(--gold-soft)]"
                     }`}
                   >
                     {option}
@@ -336,7 +336,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
             <button
               type="button"
               onClick={reset}
-              className="text-sm font-semibold text-blue-600 hover:underline"
+              className="text-sm font-semibold text-[var(--green)] hover:underline"
             >
               إعادة المحاولة
             </button>
@@ -400,7 +400,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                           : `جاوبت ${answeredInPart(text)} من ${text.items.length}`}
                       </span>
                     </span>
-                    <span className="shrink-0 rounded-lg border border-blue-200 px-3 py-2 text-xs font-bold text-blue-700">
+                    <span className="shrink-0 rounded-lg border border-[var(--line)] px-3 py-2 text-xs font-bold text-[var(--green)]">
                       افتح
                     </span>
                   </button>
@@ -448,7 +448,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             type="button"
                             onClick={() => speak(text, 1)}
                             disabled={voiceUsed >= MAX_PLAYS}
-                            className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition bg-violet-600 text-white border-violet-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                            className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-xs font-semibold border transition bg-[var(--green-deep)] text-white border-[var(--green)] disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                           >
                             اسمع النص
                           </button>
@@ -460,7 +460,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                         type="button"
                         onClick={() => void play(text.id)}
                         disabled={used >= MAX_PLAYS}
-                        className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-sm font-semibold border transition bg-blue-600 text-white border-blue-600 disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
+                        className="min-h-11 min-h-11 px-4 py-2 rounded-xl text-sm font-semibold border transition bg-[var(--green-deep)] text-white border-[var(--green)] disabled:bg-slate-200 disabled:text-slate-500 disabled:border-slate-200"
                       >
                         {`شغّل التسجيل (${used}/${MAX_PLAYS})`}
                       </button>
@@ -495,7 +495,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                         </div>
                         <div className="mb-3 h-2 w-full overflow-hidden rounded-full bg-slate-100">
                           <div
-                            className="h-full rounded-full bg-blue-600 transition-all"
+                            className="h-full rounded-full bg-[var(--green-deep)] transition-all"
                             style={{
                               width: `${Math.round(
                                 (text.items.filter((q) => answers[q.id] !== undefined).length / total) * 100,
@@ -511,9 +511,9 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                             const isSelected = selected === index;
                             const isCorrect = key[item.id]?.correctIndex === index;
                             let style = "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100";
-                            if (!done && isSelected) style = "bg-blue-50 border-blue-600 text-blue-800 font-semibold";
+                            if (!done && isSelected) style = "bg-[var(--icon-bg)] border-[var(--green)] text-[var(--green)] font-semibold";
                             else if (done) {
-                              if (isCorrect) style = "bg-emerald-50 border-emerald-700 text-emerald-800 font-semibold";
+                              if (isCorrect) style = "bg-[var(--icon-bg)] border-emerald-700 text-[var(--green)] font-semibold";
                               else if (isSelected) style = "bg-red-50 border-red-500 text-red-700";
                             }
 
@@ -553,7 +553,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                               onClick={() =>
                                 setQIndex((prev) => ({ ...prev, [text.id]: Math.min(total - 1, shown + 1) }))
                               }
-                              className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                              className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                             >
                               التالي
                             </button>
@@ -575,7 +575,7 @@ export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenT
                         type="button"
                         onClick={() => void submitPart(text)}
                         disabled={sendingPart === text.id}
-                        className="w-full min-h-12 rounded-xl bg-blue-600 px-4 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:opacity-60"
+                        className="w-full min-h-12 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-semibold text-white transition hover:bg-[var(--green-lift)] disabled:opacity-60"
                       >
                         {sendingPart === text.id
                           ? "بنصحح النص ده…"

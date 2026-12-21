@@ -202,8 +202,8 @@ export default function SprechenClient() {
             <p className="text-xs text-slate-500 leading-relaxed mb-4 bg-slate-50 border border-slate-200 rounded-lg p-2">
               التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen، بس مش بيتحسب في الدرجة. الجزء
               الرسمي الأول اللي بيتحسب هو التخطيط المشترك (gemeinsam planen) — موجود في{" "}
-              <Link href="/sprechen/planen" className="text-blue-600 font-semibold">صفحة التخطيط</Link> وفي{" "}
-              <Link href="/pruefer" className="text-blue-600 font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
+              <Link href="/sprechen/planen" className="text-[var(--green)] font-semibold">صفحة التخطيط</Link> وفي{" "}
+              <Link href="/pruefer" className="text-[var(--green)] font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
               ترتيب الامتحان كامل.
             </p>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
@@ -218,7 +218,7 @@ export default function SprechenClient() {
               <button
                 type="button"
                 onClick={() => void speakGerman(TASK_DE)}
-                className="min-h-11 rounded-xl bg-blue-700 px-4 text-xs font-bold text-white hover:bg-blue-800"
+                className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-xs font-bold text-white hover:bg-[var(--green-lift)]"
               >
                 اسمع تاني
               </button>
@@ -249,7 +249,7 @@ export default function SprechenClient() {
               <button
                 type="button"
                 onClick={startRecording}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+                className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
               >
                 ابدأ التسجيل
               </button>
@@ -277,7 +277,7 @@ export default function SprechenClient() {
                     type="button"
                     onClick={submit}
                     disabled={status === "submitting"}
-                    className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
+                    className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
                   >
                     {status === "submitting" ? "بنصحح..." : "قيّم إجابتي"}
                   </button>
@@ -319,7 +319,7 @@ export default function SprechenClient() {
                 </div>
                 <span
                   className={`min-h-11 min-h-11 px-4 py-2 rounded-full text-sm font-bold ${
-                    result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
+                    result.passed ? "bg-[var(--icon-bg)] text-[var(--green)]" : "bg-amber-100 text-amber-800"
                   }`}
                 >
                   {result.passed ? "فوق حد النجاح في التدريب (60%+)" : "تحت حد النجاح في التدريب"}
@@ -332,7 +332,7 @@ export default function SprechenClient() {
                   <div key={key} className="bg-slate-50 p-4 rounded-xl">
                     <div className="flex justify-between text-sm font-semibold mb-2">
                       <span>{CRITERIA_LABELS[key] || key}</span>
-                      <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
+                      <span dir="ltr" className="text-[var(--green)]">{item.score} / {item.max}</span>
                     </div>
                     <p className="text-xs text-slate-600">{item.comment_ar}</p>
                   </div>
@@ -360,7 +360,7 @@ export default function SprechenClient() {
               )}
 
               {result.feedback_ar && (
-                <div className="p-4.5 rounded-xl bg-blue-50/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
+                <div className="p-4.5 rounded-xl bg-[var(--icon-bg)]/60 border border-blue-100 text-sm text-slate-700 leading-relaxed">
                   {result.feedback_ar}
                 </div>
               )}

@@ -97,7 +97,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
         ) : weakest ? (
           <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
             أضعف نقطة: الجزء <span dir="ltr">{weakest.part}</span> — {weakest.topicAr}.{" "}
-            <Link href={`/lesen#${weakest.testId}`} className="font-bold text-blue-700 underline">
+            <Link href={`/lesen#${weakest.testId}`} className="font-bold text-[var(--green)] underline">
               افتح الجزء ده
             </Link>
           </p>
@@ -106,10 +106,10 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي 15 سؤال بيدور على مستواك من A1 لـB2.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-blue-700 px-6 py-2 text-sm font-bold text-white hover:bg-blue-800">
+          <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-[var(--green-deep)] px-6 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]">
             اعمل حسابك وكمّل
           </Link>
-          <Link href="/einstufung" className="text-sm font-normal text-slate-600 underline hover:text-blue-700">
+          <Link href="/einstufung" className="text-sm font-normal text-slate-600 underline hover:text-[var(--green)]">
             اختبار المستوى الكامل
           </Link>
           <button
@@ -120,7 +120,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
               setPicked(null);
               setFinished(false);
             }}
-            className="text-sm font-normal text-slate-600 underline hover:text-blue-700"
+            className="text-sm font-normal text-slate-600 underline hover:text-[var(--green)]"
           >
             جرّب تاني
           </button>
@@ -156,12 +156,12 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           const isRight = answered ? answered.correctIndex === optionIndex : false;
           const tone = answered
             ? isRight
-              ? "border-emerald-700 bg-emerald-50 text-emerald-900"
+              ? "border-emerald-700 bg-[var(--icon-bg)] text-[var(--green)]"
               : isPicked
                 ? "border-rose-500 bg-rose-50 text-rose-900"
                 : "border-slate-200 bg-white text-slate-600"
             : isPicked
-              ? "border-blue-700 bg-blue-50 text-blue-900"
+              ? "border-[var(--green)] bg-[var(--icon-bg)] text-[var(--green)]"
               : "border-slate-200 bg-white text-slate-800 hover:border-slate-300";
           return (
             <button
@@ -184,7 +184,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           type="button"
           onClick={() => void check()}
           disabled={picked === null || loading}
-          className="mt-4 min-h-11 w-full rounded-lg bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800 disabled:bg-slate-200 disabled:text-slate-600 sm:w-auto"
+          className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:bg-slate-200 disabled:text-slate-600 sm:w-auto"
         >
           {loading ? "بنصحح…" : "شوف التصحيح"}
         </button>
@@ -197,7 +197,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           <button
             type="button"
             onClick={next}
-            className="mt-4 min-h-11 w-full rounded-lg bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800 sm:w-auto"
+            className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] sm:w-auto"
           >
             {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل 3 أسئله وشوف مستواك" : "السؤال اللي بعده"}
           </button>

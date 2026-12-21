@@ -27,10 +27,10 @@ export default function SprechenPage() {
       <div className="mx-auto w-full max-w-3xl px-4 pt-6">
         <Link
           href="/sprechen/aufgaben"
-          className="flex items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-900"
+          className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--line)] bg-[var(--icon-bg)] px-4 py-3 text-sm font-semibold text-[var(--green)]"
         >
           <span className="min-w-0 flex-1 leading-6">مهام المحادثة بنفس صيغة الامتحان: الجزء الأول والجزء الثاني لكل مستوى</span>
-          <span className="shrink-0 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-bold text-white">افتح المهام</span>
+          <span className="shrink-0 rounded-lg bg-[var(--green-deep)] px-3 py-1.5 text-xs font-bold text-white">افتح المهام</span>
         </Link>
       </div>
       <SprechenClient />

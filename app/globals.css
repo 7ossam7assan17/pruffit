@@ -526,30 +526,32 @@ body {
 }
 
 [data-theme="dark"] {
-  --paper: #0b1512;
-  --paper-2: #101d18;
-  --card: #12201b;
-  --line: #22322b;
-  --line-soft: #1a2a23;
-  --ink: #e9efea;
-  --ink-soft: #c3d0c8;
-  --muted: #93a49a;
-  --label: #8d9c93;
-  --green: #d8c48a;
-  --green-deep: #0a1915;
-  --green-lift: #10312a;
-  --gold: #d8c48a;
-  --gold-soft: #d8c48a;
-  --gold-line: #8a7c58;
-  --icon-bg: #17271f;
+  /* Dark that reads as deep green, not as a black room: the page sits at 16241e
+     and a card at 22362d, so the card edge is visible without a heavy outline. */
+  --paper: #16241e;
+  --paper-2: #1a2b23;
+  --card: #22362d;
+  --line: #33493c;
+  --line-soft: #2a3d33;
+  --ink: #eef4f0;
+  --ink-soft: #ccd8d1;
+  --muted: #a6b6ac;
+  --label: #9fb0a6;
+  --green: #d9b46a;
+  --green-deep: #12241d;
+  --green-lift: #1b3a30;
+  --gold: #d9b46a;
+  --gold-soft: #c8a35a;
+  --gold-line: #8f7c4f;
+  --icon-bg: #26382e;
 
-  --map-bg: #0d1a15;
-  --map-card: #12201b;
-  --map-grid: #1d2d26;
+  --map-bg: #17261f;
+  --map-card: #22362d;
+  --map-grid: #2c4034;
   --map-note: #8fa398;
   --map-ar: #a9b8ae;
-  --node-fill: #17271f;
-  --node-stroke: #33483c;
+  --node-fill: #26382e;
+  --node-stroke: #3b5245;
   --node-text: #e9efea;
   --node-good-fill: #123a2b;
   --node-good-stroke: #35a06a;
@@ -940,20 +942,20 @@ main.app-home + footer {
 }
 
 [data-theme="dark"] .bg-white { background-color: var(--card); }
-[data-theme="dark"] .bg-slate-50 { background-color: #0f1c17; }
-[data-theme="dark"] .bg-slate-100 { background-color: #16241e; }
-[data-theme="dark"] .bg-slate-200 { background-color: #1c2b24; }
+[data-theme="dark"] .bg-slate-50 { background-color: #1a2b23; }
+[data-theme="dark"] .bg-slate-100 { background-color: #22362d; }
+[data-theme="dark"] .bg-slate-200 { background-color: #2a3d33; }
 /* A disabled button keeps white text, so its fill has to stay dark too. */
-[data-theme="dark"] .disabled\:bg-blue-300:disabled { background-color: #1c2b24; }
+[data-theme="dark"] .disabled\:bg-blue-300:disabled { background-color: #2a3d33; }
 [data-theme="dark"] .text-slate-900 { color: #e9efea; }
 [data-theme="dark"] .text-slate-800 { color: #dbe4de; }
 [data-theme="dark"] .text-slate-700 { color: #c8d4cc; }
 [data-theme="dark"] .text-slate-600 { color: #a9b8ae; }
 [data-theme="dark"] .text-slate-500 { color: #93a49a; }
 [data-theme="dark"] .text-slate-400 { color: #7f9086; }
-[data-theme="dark"] .border-slate-200 { border-color: #22322b; }
-[data-theme="dark"] .border-slate-300 { border-color: #2b3d34; }
-[data-theme="dark"] .divide-slate-200 > * + * { border-color: #22322b; }
+[data-theme="dark"] .border-slate-200 { border-color: #33493c; }
+[data-theme="dark"] .border-slate-300 { border-color: #3b5245; }
+[data-theme="dark"] .divide-slate-200 > * + * { border-color: #33493c; }
 [data-theme="dark"] .hd-card,
 [data-theme="dark"] .hd-dial-panel,
 [data-theme="dark"] .hd-plan-strong,
@@ -1327,6 +1329,18 @@ body {
 body[data-back="on"] header.sticky,
 body[data-back="on"] .sticky.top-0 {
   top: 46px;
+}
+
+/* Gold is the second voice: a hairline under the header, a short bar before a
+   section title, and the edge of the card that is asking to be pressed. It
+   never becomes the page, only the accents on it. */
+.page-head {
+  box-shadow: inset 0 -2px 0 0 var(--gold-soft);
+}
+
+.app-section-title {
+  padding-inline-start: 10px;
+  border-inline-start: 3px solid var(--gold);
 }
 
 /* ---------- One header for every inner page ---------- */

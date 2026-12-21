@@ -338,7 +338,7 @@ export default function PanelClient() {
         <p className="mt-4 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
         <Link
           href="/login"
-          className="mt-6 inline-flex rounded-xl bg-blue-600 px-6 py-4 text-white hover:bg-blue-700"
+          className="mt-6 inline-flex rounded-xl bg-[var(--green-deep)] px-6 py-4 text-white hover:bg-[var(--green-lift)]"
         >
           تسجيل الدخول
         </Link>
@@ -662,7 +662,7 @@ export default function PanelClient() {
             <button
               onClick={save}
               disabled={busy}
-              className="min-h-11 rounded-xl bg-emerald-700 px-4 py-2 text-white hover:bg-emerald-800 disabled:opacity-50"
+              className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white hover:bg-[var(--green-lift)] disabled:opacity-50"
             >
               {draft.id ? "حفظ التعديل" : "إضافة"}
             </button>

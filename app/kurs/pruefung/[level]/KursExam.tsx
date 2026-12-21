@@ -94,9 +94,9 @@ export default function KursExam({
         </p>
 
         {prozent >= BESTEHEN ? (
-          <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-4">
-            <p className="text-sm font-bold text-emerald-900">عدّيت {level}</p>
-            <p className="mt-1 text-sm leading-7 text-emerald-900">
+          <div className="mt-4 rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] p-4">
+            <p className="text-sm font-bold text-[var(--green)]">عدّيت {level}</p>
+            <p className="mt-1 text-sm leading-7 text-[var(--green)]">
               {naechstes ? `المستوى ${naechstes} اتفتح لك.` : "ده آخر مستوى في المسار."}
             </p>
             {naechstes ? (

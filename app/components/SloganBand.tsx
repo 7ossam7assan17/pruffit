@@ -5,7 +5,7 @@ const SUB = "اتدرب على الألماني بشرح عربي، وكل غل�
 export default function SloganBand({ compact = false }: { compact?: boolean }) {
   return (
     <div
-      className={`rounded-3xl bg-blue-600 text-center shadow-sm ${
+      className={`rounded-3xl bg-[var(--green-deep)] text-center shadow-sm ${
         compact ? "px-6 py-6 md:px-8 md:py-8" : "px-6 py-8 md:px-12 md:py-10"
       }`}
     >

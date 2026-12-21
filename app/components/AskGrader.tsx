@@ -64,7 +64,7 @@ export default function AskGrader({
           value={question}
           onChange={(event) => setQuestion(event.target.value)}
           placeholder="مثال: ليه بنقول bin gegangen مش habe gegangen؟"
-          className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none"
+          className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm bg-white focus:ring-2 focus:ring-[var(--green)] outline-none"
         />
         <button
           type="submit"

@@ -60,7 +60,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
               </div>
               <div className="relative mt-2 h-2.5 overflow-hidden rounded-sm bg-slate-100">
                 <div
-                  className={`h-full rounded-sm transition-[width] duration-[600ms] ease-out ${scored ? "bg-blue-700" : "bg-slate-200"}`}
+                  className={`h-full rounded-sm transition-[width] duration-[600ms] ease-out ${scored ? "bg-[var(--green-deep)]" : "bg-slate-200"}`}
                   style={{ width: grown ? `${scored ? value : 0}%` : "0%" }}
                 />
                 <span

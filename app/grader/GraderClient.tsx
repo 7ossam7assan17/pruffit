@@ -138,15 +138,15 @@ export default function GraderClient() {
       <header className="relative bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
+          <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               محاكي المحادثة
             </Link>
-            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               محاكي القراءة
             </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               تقدمي
             </Link>
             {moduleMinutes > 0 && (
@@ -245,7 +245,7 @@ export default function GraderClient() {
               rows={3}
               value={taskPrompt}
               onChange={(e) => setTaskPrompt(e.target.value)}
-              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
               placeholder="اكتب سؤال الامتحان بالألمانية..."
             />
           </div>
@@ -275,7 +275,7 @@ export default function GraderClient() {
                 setStudentText(e.target.value);
                 if (!running && e.target.value.trim()) setRunning(true);
               }}
-              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
               placeholder="Liebe/r …, ich hoffe, es geht dir gut ..."
             />
           </div>
@@ -301,7 +301,7 @@ export default function GraderClient() {
               {limitHit && (
                 <Link
                   href="/preise"
-                  className="min-h-11 mt-2 inline-block rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+                  className="min-h-11 mt-2 inline-block rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white hover:bg-[var(--green-lift)]"
                 >
                   شوف الباقات
                 </Link>
@@ -312,7 +312,7 @@ export default function GraderClient() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
+            className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
           >
             {loading ? "بنصحح..." : "صحّح موضوعي"}
           </button>

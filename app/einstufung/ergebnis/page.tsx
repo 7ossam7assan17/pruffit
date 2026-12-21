@@ -44,7 +44,7 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
     <main dir="rtl" className="mx-auto max-w-xl px-4 py-10">
       <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-[0_18px_40px_-34px_rgba(10,18,32,0.45)]">
         <p className="text-sm text-slate-500">PrüfFit — اختبار تحديد المستوى</p>
-        <p className="mt-4 text-7xl font-extrabold text-blue-700" dir="ltr">{level}</p>
+        <p className="mt-4 text-7xl font-extrabold text-[var(--green)]" dir="ltr">{level}</p>
         <p className="mt-2 text-lg font-semibold text-slate-900">{LEVEL_AR[level]}</p>
         <p className="mt-6 text-base text-slate-700">
           <span dir="ltr">{correct}</span> من <span dir="ltr">{total}</span> صح
@@ -54,7 +54,7 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
       <div className="mt-4 flex flex-wrap justify-center gap-2">
         <Link
           href="/preise"
-          className="rounded-xl bg-blue-700 px-6 py-4 text-sm font-bold text-white hover:bg-blue-800"
+          className="rounded-xl bg-[var(--green-deep)] px-6 py-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           ابدأ من مستواك ({level}) — شوف الباقة
         </Link>

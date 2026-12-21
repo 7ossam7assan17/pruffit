@@ -78,9 +78,9 @@ export default async function WortPage({ params }: PageProps) {
   return (
     <main dir="rtl" className="mx-auto max-w-2xl px-4 py-8">
       <nav className="text-xs text-slate-500">
-        <Link href="/wortbilder" className="hover:text-blue-700">بطاقات الكلمات</Link>
+        <Link href="/wortbilder" className="hover:text-[var(--green)]">بطاقات الكلمات</Link>
         <span className="mx-2">·</span>
-        <Link href={`/wortbilder?thema=${wort.thema}`} className="hover:text-blue-700">
+        <Link href={`/wortbilder?thema=${wort.thema}`} className="hover:text-[var(--green)]">
           {topic?.ar ?? wort.thema}
         </Link>
       </nav>
@@ -143,10 +143,10 @@ export default async function WortPage({ params }: PageProps) {
         </div>
 
         <div className="mt-4 flex flex-wrap gap-2 text-sm">
-          <Link href={`/woerterbuch?q=${encodeURIComponent(wort.wort)}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+          <Link href={`/woerterbuch?q=${encodeURIComponent(wort.wort)}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-[var(--green)] hover:text-[var(--green)]">
             دوّر عليها في القاموس
           </Link>
-          <Link href={`/wortbilder?thema=${wort.thema}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-blue-600 hover:text-blue-700">
+          <Link href={`/wortbilder?thema=${wort.thema}`} className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 text-slate-700 hover:border-[var(--green)] hover:text-[var(--green)]">
             كل كلمات الموضوع
           </Link>
         </div>
@@ -154,12 +154,12 @@ export default async function WortPage({ params }: PageProps) {
 
       <nav className="mt-4 flex items-center justify-between gap-4 text-sm">
         {previous ? (
-          <Link href={`/wort/${wordSlug(previous.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-blue-600">
+          <Link href={`/wort/${wordSlug(previous.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-[var(--green)]">
             السابق: <span dir="ltr" lang="de">{previous.wort}</span>
           </Link>
         ) : <span />}
         {next ? (
-          <Link href={`/wort/${wordSlug(next.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-blue-600">
+          <Link href={`/wort/${wordSlug(next.wort)}`} className="min-h-11 rounded-lg border border-slate-200 px-4 py-2 text-slate-700 hover:border-[var(--green)]">
             التالي: <span dir="ltr" lang="de">{next.wort}</span>
           </Link>
         ) : <span />}
@@ -170,7 +170,7 @@ export default async function WortPage({ params }: PageProps) {
         <ul className="mt-2 flex flex-wrap gap-2 text-sm">
           {topicWords.filter((item) => item.id !== wort.id).slice(0, 12).map((item) => (
             <li key={item.id}>
-              <Link href={`/wort/${wordSlug(item.wort)}`} dir="ltr" lang="de" className="min-h-11 rounded-lg bg-slate-50 px-2 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700">
+              <Link href={`/wort/${wordSlug(item.wort)}`} dir="ltr" lang="de" className="min-h-11 rounded-lg bg-slate-50 px-2 py-2 text-slate-700 hover:bg-[var(--icon-bg)] hover:text-[var(--green)]">
                 {item.wort}
               </Link>
             </li>

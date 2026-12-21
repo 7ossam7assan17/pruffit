@@ -149,7 +149,7 @@ export default function ResetPasswordClient() {
           <button
             type="submit"
             disabled={phase !== "ready"}
-            className="w-full rounded-xl bg-blue-600 py-4 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
           >
             {phase === "saving" ? "بنحفظ…" : "احفظ كلمة السر"}
           </button>

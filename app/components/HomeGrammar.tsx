@@ -75,9 +75,9 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
           const isPicked = picked === index;
           const isRight = index === item.correctIndex;
           const tone = !answered
-            ? "border-slate-200 bg-white text-slate-800 hover:border-blue-500"
+            ? "border-slate-200 bg-white text-slate-800 hover:border-[var(--green)]"
             : isRight
-              ? "border-emerald-600 bg-emerald-50 font-semibold text-emerald-900"
+              ? "border-emerald-600 bg-[var(--icon-bg)] font-semibold text-[var(--green)]"
               : isPicked
                 ? "border-rose-500 bg-rose-50 font-semibold text-rose-900"
                 : "border-slate-200 bg-white text-slate-400";
@@ -102,7 +102,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
           </p>
           {item.erklaerung_ar}
           {picked === item.correctIndex && (
-            <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-emerald-800">
+            <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-[var(--green)]">
               {cheerFor(item.id.length).de} —{" "}
               <span dir="rtl" className="font-normal text-slate-600">{cheerFor(item.id.length).ar}</span>
             </p>
@@ -113,7 +113,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Link
           href="/einstufung"
-          className="flex min-h-12 items-center rounded-xl bg-blue-700 px-5 text-sm font-bold text-white hover:bg-blue-800"
+          className="flex min-h-12 items-center rounded-xl bg-[var(--green-deep)] px-5 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           اعرف مستواك في ١٥ سؤال
         </Link>

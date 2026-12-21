@@ -112,7 +112,7 @@ function Exercise({ row }: { row: Row }) {
                     const style = !answered
                       ? "border-slate-200 hover:bg-slate-50"
                       : isRight
-                        ? "border-emerald-300 bg-emerald-50"
+                        ? "border-emerald-300 bg-[var(--icon-bg)]"
                         : isChosen
                           ? "border-rose-300 bg-rose-50"
                           : "border-slate-200";

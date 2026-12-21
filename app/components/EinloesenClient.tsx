@@ -49,7 +49,7 @@ export default function EinloesenClient() {
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل اللي وصلك على واتساب بعد التحويل." />
         <p className="mt-4 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
-        <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-blue-600 px-4 py-2 text-white hover:bg-blue-700">
+        <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white hover:bg-[var(--green-lift)]">
           تسجيل الدخول
         </Link>
         <TransferInstructions />
@@ -65,7 +65,7 @@ export default function EinloesenClient() {
       </p>
 
       {access && access.plan !== "free" && (
-        <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
+        <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
           عندك اشتراك شغّال دلوقتي ({access.plan}). الكود الجديد بيضيف المدة على نهاية الاشتراك الحالي.
         </p>
       )}
@@ -85,7 +85,7 @@ export default function EinloesenClient() {
         <button
           type="submit"
           disabled={busy}
-          className="w-full rounded-xl bg-blue-600 py-4 font-semibold text-white disabled:opacity-60"
+          className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
         >
           {busy ? "بنفعّل…" : "فعّل الكود"}
         </button>

@@ -26,7 +26,7 @@ function Stufe({
         <span
           className={`rounded-lg border px-2.5 py-1 text-xs font-bold ${
             bestanden
-              ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+              ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
               : zustand === "offen"
                 ? "border-slate-900 bg-slate-900 text-white"
                 : "border-slate-200 text-slate-400"

@@ -161,7 +161,7 @@ export default function FortschrittClient() {
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
         <Link
           href="/start"
-          className="flex items-center justify-between gap-4 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4"
+          className="flex items-center justify-between gap-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4"
         >
           <div>
             <p className="font-semibold text-slate-900">أول أسبوع</p>
@@ -171,7 +171,7 @@ export default function FortschrittClient() {
                 : `${studyStats.tasks} تاسك خلصت في ${studyStats.days} ${studyStats.days === 1 ? "يوم" : "أيام"}، و${studyStats.grammar} تدريب جرامر${studyStats.grammarPct !== null ? ` بمتوسط ${studyStats.grammarPct}%` : ""}.`}
             </p>
           </div>
-          <span className="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white">افتح المسار</span>
+          <span className="rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white">افتح المسار</span>
         </Link>
 
         <Link
@@ -196,7 +196,7 @@ export default function FortschrittClient() {
             </p>
             <Link
               href="/modellsatz"
-              className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-xl transition"
+              className="inline-block bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-4 rounded-xl transition"
             >
               ابدأ تدريب بالوقت
             </Link>
@@ -232,7 +232,7 @@ export default function FortschrittClient() {
                   </p>
                   <Link
                     href="/zertifikat"
-                    className="mt-2 inline-block text-xs font-bold text-blue-700 underline"
+                    className="mt-2 inline-block text-xs font-bold text-[var(--green)] underline"
                   >
                     شهادة PrüfFit — بتتفتح عند ٦٠ في الأجزاء الأربعة
                   </Link>
@@ -274,7 +274,7 @@ export default function FortschrittClient() {
                 {weakest && (
                   <Link
                     href={SECTIONS[weakest].href}
-                    className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
+                    className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
                   >
                     اتمرن على {SECTIONS[weakest].de}
                   </Link>
@@ -325,7 +325,7 @@ export default function FortschrittClient() {
                       </span>
                       <span className="flex-1 h-2 rounded-full bg-slate-200 overflow-hidden">
                         <span
-                          className={`block h-full rounded-full ${stat && stat.pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                          className={`block h-full rounded-full ${stat && stat.pct >= 60 ? "bg-[var(--icon-bg)]0" : "bg-amber-400"}`}
                           style={{ width: `${stat ? Math.max(3, stat.pct) : 0}%` }}
                         />
                       </span>
@@ -351,7 +351,7 @@ export default function FortschrittClient() {
                     <div
                       key={result.id}
                       title={`${result.kind} — ${pct}%`}
-                      className={`flex-1 rounded-t ${pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                      className={`flex-1 rounded-t ${pct >= 60 ? "bg-[var(--icon-bg)]0" : "bg-amber-400"}`}
                       style={{ height: `${pct}%` }}
                     />
                   );

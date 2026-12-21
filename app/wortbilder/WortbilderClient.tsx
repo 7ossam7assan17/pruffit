@@ -51,7 +51,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         title={label}
         aria-pressed={active}
         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
-          active ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white text-slate-600 active:bg-slate-100"
+          active ? "border-[var(--green)] bg-[var(--green-deep)] text-white" : "border-slate-300 bg-white text-slate-600 active:bg-slate-100"
         }`}
       >
         <SpeakerIcon />
@@ -108,11 +108,11 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
           <div className="flex items-center gap-2">
             <div className="min-[1025px]:hidden"><MobileMenu /></div>
-            <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
+            <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
           </div>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
-            <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
-            <Link href="/start" className="hover:text-blue-600">أول أسبوع</Link>
+            <Link href="/karten" className="hover:text-[var(--green)]">بطاقاتي</Link>
+            <Link href="/start" className="hover:text-[var(--green)]">أول أسبوع</Link>
           </div>
         </div>
       </header>
@@ -132,7 +132,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
             onClick={() => void selectTheme("alle")}
             aria-pressed={thema === "alle"}
             className={`min-h-11 rounded-xl border px-4 text-xs font-semibold ${
-              thema === "alle" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
+              thema === "alle" ? "border-[var(--green)] bg-[var(--green-deep)] text-white" : "border-slate-200 bg-white text-slate-700"
             }`}
           >
             كل الكلمات
@@ -151,7 +151,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
               onClick={() => void selectTheme(item.id)}
               onKeyDown={(event) => void onTabKey(event, index)}
               className={`min-h-11 min-w-0 break-words rounded-xl border px-2 py-2 text-center text-xs font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
-                thema === item.id ? "border-blue-600 bg-blue-600 text-white" : "border-slate-200 bg-white text-slate-700"
+                thema === item.id ? "border-[var(--green)] bg-[var(--green-deep)] text-white" : "border-slate-200 bg-white text-slate-700"
               }`}
             >
               {item.ar}
@@ -201,7 +201,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
                   </span>
                 ) : null}
                 <span dir="ltr">{wort.niveau}</span>
-                <Link href={`/wort/${wordSlug(wort.wort)}`} className="font-semibold text-blue-700 underline">
+                <Link href={`/wort/${wordSlug(wort.wort)}`} className="font-semibold text-[var(--green)] underline">
                   صحح نطقك
                 </Link>
               </p>
@@ -215,7 +215,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         </div>
 
         {visible < shown.length && (
-          <button type="button" onClick={() => setVisible(visible + PAGE_SIZE)} className="mt-4 min-h-11 rounded-xl border border-blue-700 px-4 text-sm font-semibold text-blue-700">
+          <button type="button" onClick={() => setVisible(visible + PAGE_SIZE)} className="mt-4 min-h-11 rounded-xl border border-[var(--green)] px-4 text-sm font-semibold text-[var(--green)]">
             شوف كلمات أكتر ({Math.min(visible, shown.length)} / {shown.length})
           </button>
         )}

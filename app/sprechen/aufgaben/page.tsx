@@ -63,7 +63,7 @@ export default function SprechenAufgabenPage() {
               if (!partTasks.length) return null;
               return (
                 <div key={part} className="mt-5">
-                  <h3 className="text-base font-semibold text-emerald-800">
+                  <h3 className="text-base font-semibold text-[var(--green)]">
                     {PART_LABEL[`${level}-${part}`] ?? `Teil ${part}`}
                   </h3>
                   <div className="mt-3 space-y-4">
@@ -76,7 +76,7 @@ export default function SprechenAufgabenPage() {
                           <span className="text-sm font-semibold text-slate-500">
                             {index + 1}. {task.titleAr}
                           </span>
-                          <span className="shrink-0 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
+                          <span className="shrink-0 rounded-full bg-[var(--icon-bg)] px-3 py-1 text-xs font-semibold text-[var(--green)]">
                             {task.minutes} دقايق
                           </span>
                         </div>

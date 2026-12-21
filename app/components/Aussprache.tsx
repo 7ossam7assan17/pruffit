@@ -194,7 +194,7 @@ export default function Aussprache({
             type="button"
             onClick={() => void start()}
             disabled={status === "processing"}
-            className="min-h-11 rounded-xl bg-blue-700 px-4 text-sm font-bold text-white hover:bg-blue-800 disabled:opacity-50"
+            className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:opacity-50"
           >
             {status === "processing" ? "بنسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط بس" : "سجّل نطقك"}
           </button>
@@ -223,7 +223,7 @@ export default function Aussprache({
       {error && (
         <div className="mt-2">
           <p className="text-xs text-red-600">{error}</p>
-          <label className="mt-2 inline-flex min-h-11 cursor-pointer items-center rounded-xl border border-blue-300 bg-white px-4 text-xs font-bold text-blue-800">
+          <label className="mt-2 inline-flex min-h-11 cursor-pointer items-center rounded-xl border border-[var(--line)] bg-white px-4 text-xs font-bold text-[var(--green)]">
             أو سجّل من مسجل الموبايل
             <input
               type="file"
@@ -240,7 +240,7 @@ export default function Aussprache({
             />
           </label>
           <details className="mt-1">
-            <summary className="cursor-pointer text-xs font-semibold text-blue-700">
+            <summary className="cursor-pointer text-xs font-semibold text-[var(--green)]">
               إزاي أسمح بالميك على الآيفون؟
             </summary>
             <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
@@ -259,7 +259,7 @@ export default function Aussprache({
             <span
               className={`rounded-full px-4 py-2 text-sm font-bold ${
                 result.score >= 80
-                  ? "bg-emerald-100 text-emerald-800"
+                  ? "bg-[var(--icon-bg)] text-[var(--green)]"
                   : result.score >= 50
                     ? "bg-amber-100 text-amber-800"
                     : "bg-rose-100 text-rose-800"
@@ -285,7 +285,7 @@ export default function Aussprache({
                 <li
                   key={`${word.target}-${index}`}
                   className={`rounded-lg px-2 py-2 text-xs font-semibold ${
-                    word.ok ? "bg-emerald-50 text-emerald-800 ring-1 ring-emerald-200" : "bg-rose-50 text-rose-800 ring-1 ring-rose-200"
+                    word.ok ? "bg-[var(--icon-bg)] text-[var(--green)] ring-1 ring-emerald-200" : "bg-rose-50 text-rose-800 ring-1 ring-rose-200"
                   }`}
                 >
                   <span dir="ltr">{word.target}</span>

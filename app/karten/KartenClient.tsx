@@ -99,7 +99,7 @@ export default function KartenClient() {
             <span className="text-sm bg-slate-100 rounded-xl px-4 py-2">
               إجمالي البطاقات: <strong>{total}</strong>
             </span>
-            <span className="text-sm bg-blue-50 text-blue-700 rounded-xl px-4 py-2">
+            <span className="text-sm bg-[var(--icon-bg)] text-[var(--green)] rounded-xl px-4 py-2">
               مستحقة النهاردة: <strong>{due}</strong>
             </span>
           </div>
@@ -107,13 +107,13 @@ export default function KartenClient() {
 
         {ready && total === 0 && (
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-            <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-blue-600 underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-blue-600 underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
-            <p className="mt-4 rounded-xl bg-blue-50 p-4 text-sm text-blue-900">
+            <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-[var(--green)] underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-[var(--green)] underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
+            <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
               عندك النهاردة مجانًا: ٣ تصحيحات كتابة + قراءة من غير حد + نصين استماع.
             </p>
             <Link
               href="/preise"
-              className="min-h-11 mt-4 inline-block rounded-xl border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50"
+              className="min-h-11 mt-4 inline-block rounded-xl border border-[var(--green)] px-4 py-2 text-sm font-semibold text-[var(--green)] hover:bg-[var(--icon-bg)]"
             >
               شوف الباقات
             </Link>
@@ -127,7 +127,7 @@ export default function KartenClient() {
             <button
               type="button"
               onClick={restart}
-              className="mt-4 text-sm font-semibold text-blue-600 hover:underline"
+              className="mt-4 text-sm font-semibold text-[var(--green)] hover:underline"
             >
               تحديث
             </button>
@@ -159,14 +159,14 @@ export default function KartenClient() {
                     rows={3}
                     value={attempt}
                     onChange={(event) => setAttempt(event.target.value)}
-                    className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                    className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
                     placeholder="Schreib die richtige Version…"
                   />
                 </div>
                 <button
                   type="button"
                   onClick={reveal}
-                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+                  className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
                 >
                   شوف الإجابة
                 </button>
@@ -177,7 +177,7 @@ export default function KartenClient() {
               <div className="space-y-4">
                 <div>
                   <h2 className="text-sm font-semibold text-slate-700 mb-2">الجملة الصح:</h2>
-                  <p dir="ltr" className="p-4 rounded-xl bg-emerald-50 border border-emerald-100 text-slate-800 text-sm">
+                  <p dir="ltr" className="p-4 rounded-xl bg-[var(--icon-bg)] border border-emerald-100 text-slate-800 text-sm">
                     {current.right}
                   </p>
                 </div>
@@ -198,7 +198,7 @@ export default function KartenClient() {
                   <button
                     type="button"
                     onClick={() => rate("easy")}
-                    className="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-4 rounded-xl transition"
+                    className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
                   >
                     سهلة
                   </button>
@@ -234,7 +234,7 @@ export default function KartenClient() {
               </button>
               <Link
                 href="/grader"
-                className="min-h-11 min-h-11 min-h-11 px-4 py-2 rounded-xl bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700"
+                className="min-h-11 min-h-11 min-h-11 px-4 py-2 rounded-xl bg-[var(--green-deep)] text-white font-semibold text-sm hover:bg-[var(--green-lift)]"
               >
                 صحح موضوع جديد
               </Link>

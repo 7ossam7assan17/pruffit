@@ -108,8 +108,8 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <header className="relative bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
+          <Link href="/karten" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
             بطاقاتي
           </Link>
         </div>
@@ -132,7 +132,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
                 dir="ltr"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
-                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
                 placeholder="you@example.com"
                 autoComplete="email"
               />
@@ -144,19 +144,19 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
                 dir="ltr"
                 value={password}
                 onChange={(event) => setPassword(event.target.value)}
-                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+                className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
                 placeholder="6 حروف على الأقل"
                 autoComplete={isSignup ? "new-password" : "current-password"}
               />
             </div>
 
             {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg">{error}</p>}
-            {notice && <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg">{notice}</p>}
+            {notice && <p className="text-sm text-emerald-700 bg-[var(--icon-bg)] p-4 rounded-lg">{notice}</p>}
 
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-slate-200 disabled:text-slate-600 font-semibold py-4 rounded-xl transition"
+              className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-slate-200 disabled:text-slate-600 font-semibold py-4 rounded-xl transition"
             >
               {loading ? "لحظة…" : isSignup ? "اعمل الحساب" : "ادخل"}
             </button>
@@ -165,7 +165,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
                 type="button"
                 onClick={() => void sendReset()}
                 disabled={loading}
-                className="w-full text-sm text-blue-700 underline disabled:opacity-60"
+                className="w-full text-sm text-[var(--green)] underline disabled:opacity-60"
               >
                 نسيت كلمة السر؟
               </button>
@@ -174,9 +174,9 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
           <p className="text-sm text-slate-600 mt-4 text-center">
             {isSignup ? (
-              <>عندك حساب؟ <Link href="/login" className="text-blue-600 underline">ادخل</Link></>
+              <>عندك حساب؟ <Link href="/login" className="text-[var(--green)] underline">ادخل</Link></>
             ) : (
-              <>لسه معندكش حساب؟ <Link href="/signup" className="text-blue-600 underline">اعمل حساب</Link></>
+              <>لسه معندكش حساب؟ <Link href="/signup" className="text-[var(--green)] underline">اعمل حساب</Link></>
             )}
           </p>
 

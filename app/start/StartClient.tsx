@@ -235,10 +235,10 @@ export default function StartClient() {
       <header className="relative border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="shrink-0 text-lg font-bold text-blue-600">PrüfFit</Link>
+          <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
-            <Link href="/fortschritt" className="hover:text-blue-600">تقدمي</Link>
-            <Link href="/grammatik" className="hover:text-blue-600">خريطة الجرامر</Link>
+            <Link href="/fortschritt" className="hover:text-[var(--green)]">تقدمي</Link>
+            <Link href="/grammatik" className="hover:text-[var(--green)]">خريطة الجرامر</Link>
           </div>
         </div>
       </header>
@@ -251,7 +251,7 @@ export default function StartClient() {
 
         {step === "intro" && (
           <>
-            <section className="mt-4 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4">
+            <section className="mt-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
                 أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. هبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
                 من إجاباتك هطلع مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
@@ -282,7 +282,7 @@ export default function StartClient() {
                 setRemaining(TIME_LIMIT_SECONDS);
                 setRunning(true);
               }}
-              className="mt-6 w-full rounded-xl bg-blue-600 py-4 font-semibold text-white hover:bg-blue-700"
+              className="mt-6 w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white hover:bg-[var(--green-lift)]"
             >
               ابدأ امتحان المستوى
             </button>
@@ -300,7 +300,7 @@ export default function StartClient() {
               </span>
             </div>
             <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
-              <div className="h-full rounded-full bg-blue-600" style={{ width: `${(answeredCount / LEVEL_QUESTIONS.length) * 100}%` }} />
+              <div className="h-full rounded-full bg-[var(--green-deep)]" style={{ width: `${(answeredCount / LEVEL_QUESTIONS.length) * 100}%` }} />
             </div>
 
             <p dir="ltr" className="mt-4 text-right text-lg font-semibold leading-relaxed text-slate-900">
@@ -311,7 +311,7 @@ export default function StartClient() {
                 <button
                   key={option}
                   onClick={() => answer(index)}
-                  className="block w-full rounded-xl border border-slate-200 px-4 py-4 text-right text-sm font-medium text-slate-800 hover:border-blue-400 hover:bg-blue-50"
+                  className="block w-full rounded-xl border border-slate-200 px-4 py-4 text-right text-sm font-medium text-slate-800 hover:border-blue-400 hover:bg-[var(--icon-bg)]"
                 >
                   <span dir="ltr">{option}</span>
                 </button>
@@ -329,7 +329,7 @@ export default function StartClient() {
               <div className="flex items-center justify-between gap-4">
                 <div>
                   <p className="text-xs font-semibold text-slate-500">مستوى البداية</p>
-                  <p dir="ltr" className="text-3xl font-extrabold text-blue-600">{level ?? "—"}</p>
+                  <p dir="ltr" className="text-3xl font-extrabold text-[var(--green)]">{level ?? "—"}</p>
                 </div>
                 <div className="text-left text-xs text-slate-500">
                   <p>
@@ -350,7 +350,7 @@ export default function StartClient() {
                     <span
                       key={band}
                       className={`rounded-lg border px-2 py-2 text-xs font-semibold ${
-                        passes ? "border-emerald-300 bg-emerald-50 text-emerald-800" : "border-slate-200 bg-slate-50 text-slate-600"
+                        passes ? "border-emerald-300 bg-[var(--icon-bg)] text-[var(--green)]" : "border-slate-200 bg-slate-50 text-slate-600"
                       }`}
                     >
                       <span dir="ltr">
@@ -427,7 +427,7 @@ export default function StartClient() {
                   </div>
                 </div>
               ) : (
-                <p className="mt-4 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
+                <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
                   مفيش مجموعة تحت ١٠٠٪ — كل المجموعات اللي فيها إجابات كافية جاوبتها صح، فالخطة هتشتغل على الأقسام الأربعة بالتساوي.
                 </p>
               )}
@@ -456,11 +456,11 @@ export default function StartClient() {
                 <p className="mt-2 rounded-xl bg-rose-50 p-4 text-sm text-rose-900">{writingResult.error}</p>
               )}
               {writingResult && !writingResult.error && (
-                <div className="mt-4 rounded-xl bg-emerald-50 p-4">
-                  <p className="text-sm font-bold text-emerald-900">
+                <div className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4">
+                  <p className="text-sm font-bold text-[var(--green)]">
                     الدرجة: <span dir="ltr">{writingResult.score ?? "—"}</span> من ١٠٠
                   </p>
-                  {writingResult.comment_ar && <p className="mt-2 text-sm text-emerald-900">{writingResult.comment_ar}</p>}
+                  {writingResult.comment_ar && <p className="mt-2 text-sm text-[var(--green)]">{writingResult.comment_ar}</p>}
                 </div>
               )}
             </section>
@@ -477,10 +477,10 @@ export default function StartClient() {
               </p>
               <div className="mt-4 space-y-4">
                 {week.map((day) => (
-                  <div key={day.date} className={`rounded-xl border p-4 ${day.isToday ? "border-blue-300 bg-blue-50/40" : "border-slate-200"}`}>
+                  <div key={day.date} className={`rounded-xl border p-4 ${day.isToday ? "border-[var(--line)] bg-[var(--icon-bg)]/40" : "border-slate-200"}`}>
                     <p className="text-xs font-bold text-slate-500">
                       {day.weekday} · <span dir="ltr">{day.date}</span>
-                      {day.isToday && <span className="mr-2 rounded-full bg-blue-600 px-2 py-2 text-xs text-white">النهاردة</span>}
+                      {day.isToday && <span className="mr-2 rounded-full bg-[var(--green-deep)] px-2 py-2 text-xs text-white">النهاردة</span>}
                     </p>
                     <div className="mt-2 space-y-2">
                       {day.tasks.map((task) => {
@@ -497,14 +497,14 @@ export default function StartClient() {
                               </span>
                             </div>
                             <div className="mt-2 flex items-center gap-2">
-                              <Link href={task.href} className="min-h-11 rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white">
+                              <Link href={task.href} className="min-h-11 rounded-lg bg-[var(--green-deep)] px-4 py-2 text-xs font-semibold text-white">
                                 افتح
                               </Link>
                               <button
                                 onClick={() => tick(task.id)}
                                 disabled={done}
                                 className={`rounded-lg border px-4 py-2 text-xs font-semibold ${
-                                  done ? "border-emerald-300 bg-emerald-50 text-emerald-700" : "border-slate-300 text-slate-700"
+                                  done ? "border-emerald-300 bg-[var(--icon-bg)] text-emerald-700" : "border-slate-300 text-slate-700"
                                 }`}
                               >
                                 {done ? "خلصته ✓" : "خلصته"}
@@ -543,7 +543,7 @@ export default function StartClient() {
                   <p className="text-xs text-slate-500">
                     علامة النجاح في كل جزء (٦٠ من ١٠٠) هي علامة جوته الرسمية؛ العتبة {BAND_THRESHOLD_PCT}٪ بتاعة تصنيف المستوى بس.
                   </p>
-                  <p className="rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900">
+                  <p className="rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
                     الخطة فوق مبنية على أضعف أقسامك في المحاكاة.
                   </p>
                 </div>

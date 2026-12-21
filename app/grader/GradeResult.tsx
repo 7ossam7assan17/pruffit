@@ -62,7 +62,7 @@ export default function GradeResultPanel({
         </div>
         <span
           className={`min-h-11 min-h-11 px-4 py-2 rounded-full text-sm font-bold ${
-            result.passed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
+            result.passed ? "bg-[var(--icon-bg)] text-[var(--green)]" : "bg-amber-100 text-amber-800"
           }`}
         >
           {result.passed ? "فوق حد النجاح في التدريب (60%+)" : "تحت حد النجاح في التدريب"}
@@ -87,7 +87,7 @@ export default function GradeResultPanel({
           <div key={key} className="bg-slate-50 p-4 rounded-xl">
             <div className="flex justify-between text-sm font-semibold mb-2">
               <span>{CRITERIA_LABELS[key] || key}</span>
-              <span dir="ltr" className="text-blue-600">{item.score} / {item.max}</span>
+              <span dir="ltr" className="text-[var(--green)]">{item.score} / {item.max}</span>
             </div>
             <p className="text-xs text-slate-600">{item.comment_ar}</p>
           </div>
@@ -112,7 +112,7 @@ export default function GradeResultPanel({
           <h2 className="font-bold text-sm text-slate-700 mb-2">النسخة المحسّنة لمستوى {level}:</h2>
           <p
             dir="ltr"
-            className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 text-sm leading-relaxed text-slate-800 whitespace-pre-line"
+            className="p-4 rounded-xl bg-[var(--icon-bg)]/50 border border-blue-100 text-sm leading-relaxed text-slate-800 whitespace-pre-line"
           >
             {result.improved_version_de}
           </p>

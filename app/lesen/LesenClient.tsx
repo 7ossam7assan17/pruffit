@@ -249,7 +249,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
             <span className="min-w-0 flex-1 leading-6">
               {currentTest.level} · Teil {currentTest.part} · {topicOf(currentTest)}
             </span>
-            <span className="shrink-0 text-xs font-normal text-blue-700">غيّر النص</span>
+            <span className="shrink-0 text-xs font-normal text-[var(--green)]">غيّر النص</span>
           </summary>
           <div className="space-y-3 border-t border-slate-100 px-4 py-4">
             <div className="flex flex-wrap items-center gap-2">
@@ -263,7 +263,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                   }}
                   className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold transition ${
                     currentTest.level === level
-                      ? "border-blue-600 bg-blue-600 text-white"
+                      ? "border-[var(--green)] bg-[var(--green-deep)] text-white"
                       : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
                   }`}
                 >
@@ -300,7 +300,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                   onClick={() => handleSelectTest(test.id)}
                   className={`min-h-11 rounded-xl border px-3 py-2 text-right text-xs font-semibold transition ${
                     test.id === selectedTestId
-                      ? "border-blue-300 bg-blue-50 text-blue-700"
+                      ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
                       : "border-slate-200 bg-white text-slate-600 hover:bg-slate-100"
                   }`}
                 >
@@ -322,7 +322,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
         <div className="grid lg:grid-cols-12 gap-6">
           {/* Reading Passage */}
           <div className="lg:col-span-6 bg-white p-6 rounded-2xl border border-slate-200 h-fit">
-            <span className="inline-block text-xs font-bold bg-blue-50 text-blue-700 px-2 py-2 rounded-md mb-4">
+            <span className="inline-block text-xs font-bold bg-[var(--icon-bg)] text-[var(--green)] px-2 py-2 rounded-md mb-4">
               المستوى {currentTest.level}
             </span>
             <p className="text-sm text-slate-600 mb-4">{currentTest.instruction_ar}</p>
@@ -349,7 +349,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                 </div>
                 <button
                   onClick={() => handleSelectTest(selectedTestId)}
-                  className="text-sm font-semibold text-blue-600 hover:underline"
+                  className="text-sm font-semibold text-[var(--green)] hover:underline"
                 >
                   إعادة المحاولة
                 </button>
@@ -368,7 +368,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                 </div>
                 <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
                   <div
-                    className="h-full rounded-full bg-blue-600 transition-all"
+                    className="h-full rounded-full bg-[var(--green-deep)] transition-all"
                     style={{ width: `${Math.round(((index + (answeredHere ? 1 : 0)) / totalQ) * 100)}%` }}
                   />
                 </div>
@@ -386,9 +386,9 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                     const chosen = answers[current.id] === idx;
                     const revealed = Boolean(key[current.id]);
                     const isRight = key[current.id]?.correctIndex === idx;
-                    let style = "bg-white border-slate-300 text-slate-900 hover:border-blue-500";
-                    if (!revealed && chosen) style = "bg-blue-50 border-blue-600 text-blue-900 font-bold";
-                    if (revealed && isRight) style = "bg-emerald-50 border-emerald-600 text-emerald-900 font-bold";
+                    let style = "bg-white border-slate-300 text-slate-900 hover:border-[var(--green)]";
+                    if (!revealed && chosen) style = "bg-[var(--icon-bg)] border-[var(--green)] text-[var(--green)] font-bold";
+                    if (revealed && isRight) style = "bg-[var(--icon-bg)] border-emerald-600 text-[var(--green)] font-bold";
                     if (revealed && chosen && !isRight) style = "bg-red-50 border-red-500 text-red-800 font-bold";
                     return (
                       <button
@@ -416,7 +416,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       </p>
                     ) : null}
                     {answers[current.id] === key[current.id].correctIndex && (
-                      <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-emerald-800">
+                      <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-[var(--green)]">
                         {cheerFor(index).de} — <span dir="rtl" className="font-normal text-slate-600">{cheerFor(index).ar}</span>
                       </p>
                     )}
@@ -436,7 +436,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                     <button
                       type="button"
                       onClick={() => setIndex((i) => Math.min(totalQ - 1, i + 1))}
-                      className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                      className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
                       التالي
                     </button>
@@ -445,7 +445,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                     <button
                       type="button"
                       onClick={() => void finish()}
-                      className="min-h-12 flex-1 rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800"
+                      className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
                       خلصت — اعرض النتيجة
                     </button>
@@ -458,7 +458,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
               <button
                 type="button"
                 onClick={() => void finish()}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+                className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
               >
                 اعتماد الإجابات وعرض الشرح
               </button>

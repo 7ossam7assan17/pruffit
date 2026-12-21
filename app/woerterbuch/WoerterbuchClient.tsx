@@ -165,12 +165,12 @@ export default function WoerterbuchClient() {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="اكتب كلمة بالألماني أو بالعربي…"
-            className="flex-1 border border-slate-300 rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none bg-white"
+            className="flex-1 border border-slate-300 rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none bg-white"
           />
           <button
             type="submit"
             disabled={loading}
-            className="bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold px-6 py-4 rounded-xl transition"
+            className="bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold px-6 py-4 rounded-xl transition"
           >
             {loading ? "بيدوّر…" : "دوّر"}
           </button>
@@ -185,7 +185,7 @@ export default function WoerterbuchClient() {
                 setQuery(word);
                 void search(word);
               }}
-              className="text-xs min-h-11 min-h-11 px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-700 transition"
+              className="text-xs min-h-11 min-h-11 px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 hover:border-[var(--gold-soft)] hover:text-[var(--green)] transition"
             >
               {word}
             </button>
@@ -206,7 +206,7 @@ export default function WoerterbuchClient() {
                         setQuery(word);
                         void search(word);
                       }}
-                      className="min-h-11 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs text-slate-700 transition hover:border-emerald-300 hover:text-emerald-800"
+                      className="min-h-11 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs text-slate-700 transition hover:border-emerald-300 hover:text-[var(--green)]"
                       dir="ltr"
                     >
                       {word}
@@ -231,7 +231,7 @@ export default function WoerterbuchClient() {
                             setQuery(word);
                             void search(word);
                           }}
-                          className="min-h-9 rounded-lg bg-slate-50 px-3 py-1.5 text-xs text-slate-700 transition hover:bg-emerald-50 hover:text-emerald-800"
+                          className="min-h-9 rounded-lg bg-slate-50 px-3 py-1.5 text-xs text-slate-700 transition hover:bg-[var(--icon-bg)] hover:text-[var(--green)]"
                           dir="ltr"
                         >
                           {word}
@@ -253,7 +253,7 @@ export default function WoerterbuchClient() {
               <div className="flex items-start justify-between gap-4">
                 <div className="min-w-0">
                   <p dir="ltr" className="text-3xl md:text-[2.5rem] font-extrabold text-slate-900 leading-tight break-words">
-                    {entry.article && <span className="text-blue-600">{entry.article} </span>}
+                    {entry.article && <span className="text-[var(--green)]">{entry.article} </span>}
                     {entry.word}
                   </p>
                   <div className="flex flex-wrap items-center gap-2 mt-2 text-xs text-slate-600">
@@ -278,7 +278,7 @@ export default function WoerterbuchClient() {
                   type="button"
                   onClick={() => void play()}
                   disabled={voiceState === "loading"}
-                  className="shrink-0 inline-flex items-center gap-2 text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 min-h-11 min-h-11 px-4 py-2 rounded-lg disabled:text-slate-400 hover:bg-blue-100 transition"
+                  className="shrink-0 inline-flex items-center gap-2 text-xs font-semibold bg-[var(--icon-bg)] text-[var(--green)] border border-[var(--line)] min-h-11 min-h-11 px-4 py-2 rounded-lg disabled:text-slate-400 hover:bg-[var(--icon-bg)] transition"
                 >
                   {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
                 </button>
@@ -336,13 +336,13 @@ export default function WoerterbuchClient() {
                 type="button"
                 onClick={() => saveWord(entry, machine)}
                 disabled={!hasDictionaryMeaning && !hasMachine}
-                className="text-xs font-semibold bg-emerald-700 hover:bg-emerald-800 disabled:bg-slate-300 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
+                className="text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-slate-300 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
               >
                 {saved === entry.word ? "اتضافت لبطاقاتك ✓" : "ضيفها لبطاقات المراجعة"}
               </button>
               <div className="flex items-center gap-4 text-xs text-slate-400">
                 {saved === entry.word && (
-                  <Link href="/karten" className="text-blue-600 underline">
+                  <Link href="/karten" className="text-[var(--green)] underline">
                     افتح بطاقاتي
                   </Link>
                 )}

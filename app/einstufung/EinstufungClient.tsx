@@ -213,7 +213,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
         <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
+            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
             {stage === "question" ? (
             <span
             dir="ltr"
@@ -222,16 +222,16 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             {minutes}:{seconds}
             </span>
             ) : (
-            <span className="text-xs font-medium bg-indigo-50 text-indigo-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
+            <span className="text-xs font-medium bg-[var(--icon-bg)] text-[var(--green)] min-h-11 min-h-11 px-4 py-2 rounded-full">
             تحديد المستوى
             </span>
             )}
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               خطتي
             </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
               تقدمي
             </Link>
           </div>
@@ -264,7 +264,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 <button
                   type="button"
                   onClick={start}
-                  className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-xl transition"
+                  className="bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-4 rounded-xl transition"
                 >
                   ابدأ الامتحان
                 </button>
@@ -282,7 +282,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               </div>
               <div className="h-1.5 rounded-full bg-slate-200 overflow-hidden">
                 <div
-                  className="h-full rounded-full bg-blue-600 transition-all"
+                  className="h-full rounded-full bg-[var(--green-deep)] transition-all"
                   style={{ width: `${((answers.length + 1) / MAX_QUESTIONS) * 100}%` }}
                 />
               </div>
@@ -298,7 +298,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                     key={option}
                     type="button"
                     onClick={() => answer(index)}
-                    className="w-full text-right bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 rounded-xl px-4 py-4 text-sm font-medium transition"
+                    className="w-full text-right bg-slate-50 hover:bg-[var(--icon-bg)] border border-slate-200 hover:border-[var(--gold-soft)] rounded-xl px-4 py-4 text-sm font-medium transition"
                   >
                     <span dir="ltr" className="block">{option}</span>
                   </button>
@@ -316,7 +316,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft animate-rise">
               <p className="text-xs text-slate-500 mb-2">مستواك التقديري</p>
               <div className="flex items-end gap-4 mb-2">
-                <span dir="ltr" className="text-[2.5rem] font-extrabold text-blue-600">{verdict.level}</span>
+                <span dir="ltr" className="text-[2.5rem] font-extrabold text-[var(--green)]">{verdict.level}</span>
                 <span className="text-sm font-semibold text-slate-700 mb-2">{LEVEL_AR[verdict.level]}</span>
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
@@ -327,7 +327,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 {!verdict.enoughData && " عدد الأسئلة قليل، فخد الرقم ده كبداية مش حكم نهائي."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
-                <Link href="/preise" className="min-h-11 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
+                <Link href="/preise" className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   ابدأ من مستواك ({verdict.level}) — شوف الباقة
                 </Link>
                 <Link href="/mein-plan" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
@@ -384,7 +384,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                       <span dir="ltr" className="text-sm font-extrabold text-slate-700 w-8">{candidate}</span>
                       <span className="flex-1 h-2 rounded-full bg-slate-200 overflow-hidden">
                         <span
-                          className={`block h-full rounded-full ${pct >= 60 ? "bg-emerald-500" : "bg-amber-400"}`}
+                          className={`block h-full rounded-full ${pct >= 60 ? "bg-[var(--icon-bg)]0" : "bg-amber-400"}`}
                           style={{ width: `${stat.asked > 0 ? Math.max(4, pct) : 0}%` }}
                         />
                       </span>

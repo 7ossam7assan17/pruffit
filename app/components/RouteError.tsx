@@ -29,7 +29,7 @@ export default function RouteError({
         <button
           type="button"
           onClick={reset}
-          className="flex min-h-11 items-center rounded-lg bg-blue-700 px-6 py-2 text-sm font-bold text-white hover:bg-blue-800"
+          className="flex min-h-11 items-center rounded-lg bg-[var(--green-deep)] px-6 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           جرّب تاني
         </button>

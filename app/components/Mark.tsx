@@ -15,7 +15,7 @@ export default function Mark({
       viewBox="0 0 48 48"
       role="img"
       aria-label="PrüfFit"
-      className={`text-blue-600 ${className}`}
+      className={`text-[var(--green)] ${className}`}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >

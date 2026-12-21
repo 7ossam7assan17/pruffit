@@ -52,7 +52,7 @@ export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
               <span
                 className={`shrink-0 rounded-lg border px-3 py-1.5 text-xs font-bold ${
                   istFertig
-                    ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+                    ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
                     : "border-slate-900 bg-slate-900 text-white"
                 }`}
               >

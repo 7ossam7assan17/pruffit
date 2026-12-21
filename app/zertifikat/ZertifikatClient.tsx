@@ -87,8 +87,8 @@ export default function ZertifikatClient() {
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white print:hidden">
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="rounded-full bg-blue-50 px-4 py-2 text-xs font-medium text-blue-700">شهادة PrüfFit</span>
+          <Link href="/" className="text-lg font-bold text-[var(--green)]">PrüfFit</Link>
+          <span className="rounded-full bg-[var(--icon-bg)] px-4 py-2 text-xs font-medium text-[var(--green)]">شهادة PrüfFit</span>
         </div>
       </header>
 
@@ -224,7 +224,7 @@ export default function ZertifikatClient() {
 
             <p className="mt-4 text-center text-xs text-slate-500 print:hidden">
               عايز تشوف كل محاولاتك؟ صفحة{" "}
-              <Link href="/fortschritt" className="font-bold text-blue-700 underline">تقدمي</Link> فيها درجة PrüfFit وكل جزء.
+              <Link href="/fortschritt" className="font-bold text-[var(--green)] underline">تقدمي</Link> فيها درجة PrüfFit وكل جزء.
             </p>
           </>
         )}

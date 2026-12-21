@@ -255,13 +255,13 @@ export default function PrueferClient() {
         <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
+            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
             <SectionChip section="sprechen" />
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">Sprechen</Link>
-            <Link href="/gespraech" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">دروس المحادثة</Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">تقدمي</Link>
+            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">Sprechen</Link>
+            <Link href="/gespraech" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">دروس المحادثة</Link>
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">تقدمي</Link>
           </div>
         </div>
       </header>
@@ -290,7 +290,7 @@ export default function PrueferClient() {
                     key={option}
                     type="button"
                     onClick={() => beginLevel(option)}
-                    className="text-right bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-4 transition card-soft"
+                    className="text-right bg-white border border-slate-200 hover:border-[var(--gold-soft)] rounded-2xl p-4 transition card-soft"
                   >
                     <div className="flex items-center justify-between mb-2">
                       <span dir="ltr" className="text-xs font-bold bg-slate-100 text-slate-600 px-2 py-2 rounded-full">{option}</span>
@@ -318,7 +318,7 @@ export default function PrueferClient() {
                   <p className="font-bold">{phase.titleAr}</p>
                   <p dir="ltr" className="text-xs text-slate-500 text-left">{phase.titleDe}</p>
                 </div>
-                <button type="button" onClick={reset} className="text-xs text-slate-500 hover:text-blue-600 shrink-0">
+                <button type="button" onClick={reset} className="text-xs text-slate-500 hover:text-[var(--green)] shrink-0">
                   خروج
                 </button>
               </div>
@@ -344,7 +344,7 @@ export default function PrueferClient() {
                 <span className="text-xs text-slate-400">≈ {phase.minutes} دقيقة</span>
                 <div className="flex-1 h-1.5 rounded-full bg-slate-200 overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-indigo-500"
+                    className="h-full rounded-full bg-[var(--icon-bg)]0"
                     style={{ width: `${config ? ((phaseIndex + 1) / config.phases.length) * 100 : 0}%` }}
                   />
                 </div>
@@ -361,7 +361,7 @@ export default function PrueferClient() {
                 <div key={index} className={`flex ${item.role === "student" ? "justify-start" : "justify-end"}`}>
                   <div
                     className={`max-w-[85%] rounded-2xl px-4 py-2 text-sm ${
-                      item.role === "student" ? "bg-blue-600 text-white" : "bg-slate-100 text-slate-900"
+                      item.role === "student" ? "bg-[var(--green-deep)] text-white" : "bg-slate-100 text-slate-900"
                     }`}
                   >
                     {item.role === "partner" && item.kind && KIND_LABELS[item.kind] && (
@@ -371,7 +371,7 @@ export default function PrueferClient() {
                     )}
                     <p dir="ltr" className="text-left leading-relaxed">{item.text}</p>
                     {item.role === "partner" && !audioDown && (
-                      <button type="button" onClick={() => speak(item.text)} className="text-xs text-blue-600 mt-2 hover:underline">
+                      <button type="button" onClick={() => speak(item.text)} className="text-xs text-[var(--green)] mt-2 hover:underline">
                         اسمع
                       </button>
                     )}
@@ -399,7 +399,7 @@ export default function PrueferClient() {
                   type="button"
                   onClick={startRecording}
                   disabled={busy}
-                  className="w-full bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white font-semibold py-4 rounded-xl transition"
+                  className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:opacity-50 text-white font-semibold py-4 rounded-xl transition"
                 >
                   {finalArmed && isLastPhase ? "سجّل جملة الختام" : "سجّل إجابتك بالألماني"}
                 </button>
@@ -519,7 +519,7 @@ export default function PrueferClient() {
               <button
                 type="button"
                 onClick={() => beginLevel(level)}
-                className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+                className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
               >
                 جرّب تاني
               </button>

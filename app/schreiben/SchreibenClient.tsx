@@ -43,7 +43,7 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
                 onClick={() => setLevel(option)}
                 className={`min-h-11 px-4 py-2 rounded-md text-sm font-bold border transition ${
                   level === option
-                    ? "bg-emerald-700 border-emerald-700 text-white"
+                    ? "bg-[var(--green-deep)] border-emerald-700 text-white"
                     : "bg-white border-slate-300 text-slate-600 hover:border-emerald-300"
                 }`}
               >
@@ -104,7 +104,7 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
                 </ul>
 
                 <details className="mt-4">
-                  <summary className="cursor-pointer text-sm font-semibold text-emerald-800 hover:text-emerald-700">
+                  <summary className="cursor-pointer text-sm font-semibold text-[var(--green)] hover:text-emerald-700">
                     الإجابة النموذجية
                   </summary>
                   <p

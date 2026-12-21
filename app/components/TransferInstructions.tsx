@@ -50,7 +50,7 @@ export default function TransferInstructions() {
           هيرجعلك كود تفعيل على واتساب. افتح «فعّل اشتراكك» وسجّل الدخول بنفس الإيميل وحط الكود، والامتحانات الكاملة هتفتح على حسابك فورًا.
         </li>
       </ol>
-      <a href={MANUAL_PAYMENT.whatsapp} target="_blank" rel="noopener noreferrer" className="min-h-11 mt-4 inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 font-semibold text-white hover:bg-emerald-800">
+      <a href={MANUAL_PAYMENT.whatsapp} target="_blank" rel="noopener noreferrer" className="min-h-11 mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--green-deep)] px-4 py-2 font-semibold text-white hover:bg-[var(--green-lift)]">
         واتساب <span dir="ltr">{MANUAL_PAYMENT.wallet}</span>
       </a>
       <p className="mt-2 text-xs">

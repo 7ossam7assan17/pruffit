@@ -102,8 +102,8 @@ export default function KursQuiz({
 
   if (fertig) {
     return (
-      <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4">
-        <p className="text-sm font-bold text-emerald-900">
+      <div className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] p-4">
+        <p className="text-sm font-bold text-[var(--green)]">
           خلصت التمرين — {richtig} من {fragen.length} صح.
         </p>
         {naechsterSlug ? (
@@ -114,9 +114,9 @@ export default function KursQuiz({
             الدرس اللي بعده: {naechsterTitel}
           </Link>
         ) : (
-          <p className="mt-2 text-xs text-emerald-900">ده آخر درس منشور في المسار لحد دلوقتي.</p>
+          <p className="mt-2 text-xs text-[var(--green)]">ده آخر درس منشور في المسار لحد دلوقتي.</p>
         )}
-        <Link href="/kurs" className="mt-3 block text-center text-xs font-semibold text-emerald-900 underline">
+        <Link href="/kurs" className="mt-3 block text-center text-xs font-semibold text-[var(--green)] underline">
           رجوع لقايمة الدروس
         </Link>
       </div>
@@ -151,7 +151,7 @@ export default function KursQuiz({
           const style = !beantwortet
             ? "border-slate-200 bg-white text-slate-800 hover:border-slate-400"
             : istRichtig
-              ? "border-emerald-500 bg-emerald-50 text-emerald-900 font-bold"
+              ? "border-emerald-500 bg-[var(--icon-bg)] text-[var(--green)] font-bold"
               : istGewaehlt
                 ? "border-rose-500 bg-rose-50 text-rose-900 font-bold"
                 : "border-slate-200 bg-white text-slate-400";

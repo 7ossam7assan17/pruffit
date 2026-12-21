@@ -92,7 +92,7 @@ export default function KursLektion({
               >
                 <span
                   className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${
-                    erledigt ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-600"
+                    erledigt ? "bg-[var(--icon-bg)] text-emerald-700" : "bg-slate-100 text-slate-600"
                   }`}
                 >
                   {erledigt ? "✓" : index + 1}

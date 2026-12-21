@@ -252,7 +252,7 @@ export default function GrammatikClient() {
               aria-pressed={active}
               className={`min-h-11 rounded-xl border px-4 text-sm font-semibold ${
                 active
-                  ? "border-emerald-700 bg-emerald-700 text-white"
+                  ? "border-emerald-700 bg-[var(--green-deep)] text-white"
                   : "border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
               }`}
             >
@@ -517,13 +517,13 @@ export default function GrammatikClient() {
                         <button
                           type="button"
                           onClick={() => setExIndex((value) => Math.min(total - 1, value + 1))}
-                          className="min-h-12 flex-1 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-700"
+                          className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                         >
                           التالي
                         </button>
                       )}
                       {answered && shown === total - 1 && (
-                        <span className="min-h-12 flex-1 rounded-xl bg-emerald-50 px-4 py-3 text-center text-sm font-bold text-emerald-800">
+                        <span className="min-h-12 flex-1 rounded-xl bg-[var(--icon-bg)] px-4 py-3 text-center text-sm font-bold text-[var(--green)]">
                           خلصت تدريبات القاعدة ✓
                         </span>
                       )}

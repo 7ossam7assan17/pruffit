@@ -116,7 +116,7 @@ export default function PhotoGrader() {
               rows={3}
               value={taskPrompt}
               onChange={(event) => setTaskPrompt(event.target.value)}
-              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
               placeholder="اكتب سؤال الامتحان بالألمانية..."
             />
           </div>
@@ -129,7 +129,7 @@ export default function PhotoGrader() {
               accept="image/*"
               capture="environment"
               onChange={pickImage}
-              className="block w-full text-sm text-slate-600 file:mr-4 file:rounded-lg file:border-0 file:bg-blue-600 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-blue-700"
+              className="block w-full text-sm text-slate-600 file:mr-4 file:rounded-lg file:border-0 file:bg-[var(--green-deep)] file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-[var(--green-deep)]"
             />
             {preview && (
               <div className="mt-4 rounded-xl border border-slate-200 overflow-hidden">
@@ -145,7 +145,7 @@ export default function PhotoGrader() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
+            className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
           >
             {loading ? "بنقرا الخط وبنصحح..." : "قيّم الصورة"}
           </button>

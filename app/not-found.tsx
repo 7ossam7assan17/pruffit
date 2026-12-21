@@ -13,7 +13,7 @@ export default function NotFound() {
           يمكن اللينك قديم أو فيه غلطة. ارجع للصفحة الرئيسية واختار القسم اللي عايزه.
         </p>
         <div className="flex flex-col sm:flex-row gap-2 justify-center">
-          <Link href="/" className="min-h-11 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2 rounded-xl transition">
+          <Link href="/" className="min-h-11 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-2 rounded-xl transition">
             الرئيسية
           </Link>
           <Link href="/mein-plan" className="min-h-11 bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-6 py-2 rounded-xl transition">

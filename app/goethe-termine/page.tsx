@@ -101,7 +101,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
       <div className="mt-4 flex flex-wrap gap-2">
         <Link
           href="/mein-plan"
-          className="min-h-11 rounded-xl bg-blue-700 px-4 py-2 text-sm font-bold text-white hover:bg-blue-800"
+          className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           ابدأ خطة من دلوقتي
         </Link>
@@ -179,9 +179,9 @@ export default async function GoetheTerminePage() {
   return (
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-8">
       <nav className="text-xs text-slate-500">
-        <Link href="/" className="hover:text-blue-700">الرئيسية</Link>
+        <Link href="/" className="hover:text-[var(--green)]">الرئيسية</Link>
         <span className="mx-2">·</span>
-        <Link href="/pruefung" className="hover:text-blue-700">امتحان كامل</Link>
+        <Link href="/pruefung" className="hover:text-[var(--green)]">امتحان كامل</Link>
       </nav>
 
       <h1 className="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">

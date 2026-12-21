@@ -56,12 +56,12 @@ export default function DailyClient() {
         <div className="max-w-3xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
+            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
+            <span className="text-xs font-medium bg-[var(--icon-bg)] text-[var(--green)] min-h-11 min-h-11 px-4 py-2 rounded-full">تحدي اليوم</span>
           </div>
           <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">خطتي</Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">تقدمي</Link>
+            <Link href="/mein-plan" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">خطتي</Link>
+            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">تقدمي</Link>
           </div>
         </div>
       </header>
@@ -83,7 +83,7 @@ export default function DailyClient() {
             </div>
           </div>
           {doneToday && (
-            <p className="text-xs text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-2 mt-4">
+            <p className="text-xs text-emerald-700 bg-[var(--icon-bg)] border border-[var(--line)] rounded-lg p-2 mt-4">
               خلصت تحدي النهارده ✓ — تعال بكرة تكمّل الستريك.
             </p>
           )}
@@ -104,8 +104,8 @@ export default function DailyClient() {
                     const chosen = answers[question.id] === index;
                     const isCorrect = index === question.correctIndex;
                     let style = "bg-slate-50 border-slate-200 hover:bg-slate-100";
-                    if (!submitted && chosen) style = "bg-blue-50 border-blue-500 text-blue-800 font-semibold";
-                    if (submitted && isCorrect) style = "bg-emerald-50 border-emerald-500 text-emerald-800 font-semibold";
+                    if (!submitted && chosen) style = "bg-[var(--icon-bg)] border-[var(--green)] text-[var(--green)] font-semibold";
+                    if (submitted && isCorrect) style = "bg-[var(--icon-bg)] border-emerald-500 text-[var(--green)] font-semibold";
                     else if (submitted && chosen && !isCorrect) style = "bg-rose-50 border-rose-400 text-rose-700";
                     return (
                       <button
@@ -133,7 +133,7 @@ export default function DailyClient() {
               type="button"
               onClick={submit}
               disabled={answered < total}
-              className="w-full mt-4 bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white font-semibold py-4 rounded-xl transition"
+              className="w-full mt-4 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:opacity-40 text-white font-semibold py-4 rounded-xl transition"
             >
               {answered < total ? `جاوب ${total - answered} كمان` : "اعتمد الإجابات"}
             </button>
@@ -144,7 +144,7 @@ export default function DailyClient() {
                 <p dir="ltr" className="text-2xl font-extrabold">{correct} / {total}</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-2">
-                <Link href="/mein-plan" className="min-h-11 flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-xl transition">
+                <Link href="/mein-plan" className="min-h-11 flex-1 text-center bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-2 rounded-xl transition">
                   خطتي
                 </Link>
                 <Link href="/lesen" className="min-h-11 flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 font-semibold py-2 rounded-xl transition">

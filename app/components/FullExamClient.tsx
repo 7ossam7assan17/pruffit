@@ -755,13 +755,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
   return (
     <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8" {...(proctorActive ? { "data-exam-paper": "" } : {})}>
       <div className="mb-4 flex items-center justify-between gap-4">
-        <Link href="/" className="inline-flex min-h-11 items-center font-bold text-blue-600 text-lg">
+        <Link href="/" className="inline-flex min-h-11 items-center font-bold text-[var(--green)] text-lg">
           PrüfFit
         </Link>
         {stage !== "intro" ? (
           <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
         ) : (
-          <Link href="/" className="inline-flex min-h-11 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600">
+          <Link href="/" className="inline-flex min-h-11 items-center px-2 text-xs font-medium text-slate-600 hover:text-[var(--green)]">
             رجوع للصفحة الرئيسية
           </Link>
         )}
@@ -833,7 +833,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                 onClick={() => setModel(option)}
                 className={`min-h-11 rounded-xl border px-4 py-2 text-sm font-semibold ${
                   model === option
-                    ? "border-blue-600 bg-blue-600 text-white"
+                    ? "border-[var(--green)] bg-[var(--green-deep)] text-white"
                     : "border-slate-200 text-slate-700"
                 }`}
               >
@@ -902,14 +902,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           {access && access.plan === "free" ? (
             <Link
               href="/preise"
-              className="mt-6 block w-full rounded-xl bg-blue-600 py-4 text-center font-semibold text-white hover:bg-blue-700"
+              className="mt-6 block w-full rounded-xl bg-[var(--green-deep)] py-4 text-center font-semibold text-white hover:bg-[var(--green-lift)]"
             >
               الامتحان الكامل مع الاشتراك — شوف الباقات
             </Link>
           ) : (
             <button
               onClick={() => void start()}
-              className="mt-6 w-full rounded-xl bg-blue-600 py-4 font-semibold text-white hover:bg-blue-700"
+              className="mt-6 w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white hover:bg-[var(--green-lift)]"
             >
               ابدأ الامتحان
             </button>
@@ -918,8 +918,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       )}
 
       {resumed && stage !== "intro" && stage !== "report" && (
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-blue-200 bg-blue-50 px-4 py-2">
-          <p className="text-xs font-semibold text-blue-900">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-4 py-2">
+          <p className="text-xs font-semibold text-[var(--green)]">
             كمّلت من النقطة اللي وقفت عندها، والعداد ماشي على الوقت المتبقي.
           </p>
           <button
@@ -933,7 +933,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               setResumed(false);
               setStage("intro");
             }}
-            className="text-xs font-semibold text-blue-700 underline"
+            className="text-xs font-semibold text-[var(--green)] underline"
           >
             ابدأ من الأول
           </button>
@@ -979,7 +979,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                         onClick={() => setLesenAnswers((prev) => ({ ...prev, [question.id]: index }))}
                         className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${
                           lesenAnswers[question.id] === index
-                            ? "border-blue-500 bg-blue-50"
+                            ? "border-[var(--green)] bg-[var(--icon-bg)]"
                             : "border-slate-200 hover:bg-slate-50"
                         }`}
                       >
@@ -1102,7 +1102,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                           onClick={() => setHoerenAnswers((prev) => ({ ...prev, [item.id]: index }))}
                           className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${
                             hoerenAnswers[item.id] === index
-                              ? "border-blue-500 bg-blue-50"
+                              ? "border-[var(--green)] bg-[var(--icon-bg)]"
                               : "border-slate-200 hover:bg-slate-50"
                           }`}
                         >
@@ -1268,7 +1268,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   <button
                     onClick={() => void startRecording(sprechenPart)}
                     disabled={Boolean(busy)}
-                    className="rounded-xl bg-emerald-700 px-4 py-2 font-semibold text-white disabled:opacity-60"
+                    className="rounded-xl bg-[var(--green-deep)] px-4 py-2 font-semibold text-white disabled:opacity-60"
                   >
                     ابدأ التسجيل
                   </button>
@@ -1383,7 +1383,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </p>
             <p className="mt-2 text-xs text-slate-500">
               وصل 60 في الأجزاء الأربعة وهتفتح{" "}
-              <a href="/zertifikat" className="font-bold text-blue-700 underline">شهادة PrüfFit</a>.
+              <a href="/zertifikat" className="font-bold text-[var(--green)] underline">شهادة PrüfFit</a>.
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
@@ -1423,7 +1423,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               <h3 className="text-sm font-bold text-slate-900">المراقبة في المحاولة دي</h3>
               <span
                 className={`rounded-full px-3 py-1 text-xs font-bold ${
-                  proctorSummary.needsReview ? "bg-amber-100 text-amber-800" : "bg-emerald-100 text-emerald-800"
+                  proctorSummary.needsReview ? "bg-amber-100 text-amber-800" : "bg-[var(--icon-bg)] text-[var(--green)]"
                 }`}
               >
                 {proctorSummary.needsReview ? "محتاجة مراجعة بشرية" : "مفيش حاجة مسجلة"}

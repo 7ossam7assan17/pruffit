@@ -462,7 +462,7 @@ export default function ModellsatzClient({
     <header className="relative bg-white border-b border-slate-200 sticky top-0 z-20">
       <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-        <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
+        <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
         {stage !== "intro" && stage !== "done" ? (
           <div className="flex items-center gap-2">
             <span className="text-xs leading-tight text-slate-500 text-left">
@@ -480,7 +480,7 @@ export default function ModellsatzClient({
             </span>
           </div>
         ) : (
-          <span className="text-xs font-medium bg-blue-50 text-blue-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
+          <span className="text-xs font-medium bg-[var(--icon-bg)] text-[var(--green)] min-h-11 min-h-11 px-4 py-2 rounded-full">
             تدريب بالوقت — مش امتحان كامل
           </span>
         )}
@@ -509,8 +509,8 @@ export default function ModellsatzClient({
                   onClick={() => setLevel(option)}
                   className={`p-4 rounded-xl border text-right transition ${
                     level === option
-                      ? "border-blue-600 bg-blue-50 text-blue-800 font-bold"
-                      : "border-slate-200 bg-white text-slate-700 hover:border-blue-300"
+                      ? "border-[var(--green)] bg-[var(--icon-bg)] text-[var(--green)] font-bold"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-[var(--gold-soft)]"
                   }`}
                 >
                   <span className="block text-lg">{option}</span>
@@ -536,7 +536,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={start}
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+              className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
               ابدأ التدريب
             </button>
@@ -553,7 +553,7 @@ export default function ModellsatzClient({
         <div className="max-w-3xl mx-auto px-4 mt-8 space-y-4">
           <div
             className={`relative animate-rise p-6 rounded-2xl border text-center ${
-              passed ? "celebrate bg-emerald-50 border-emerald-200" : "bg-amber-50 border-amber-200"
+              passed ? "celebrate bg-[var(--icon-bg)] border-[var(--line)]" : "bg-amber-50 border-amber-200"
             }`}
           >
             <p className="text-sm text-slate-600 mb-2">مجموع التدريب</p>
@@ -624,7 +624,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={start}
-              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+              className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
               تدريب تاني
             </button>
@@ -668,7 +668,7 @@ export default function ModellsatzClient({
                         dir="ltr"
                         className={`text-xs min-h-11 min-h-11 px-4 py-2 rounded-lg border transition ${
                           lesenAnswers[question.id] === index
-                            ? "bg-blue-600 border-blue-600 text-white font-semibold"
+                            ? "bg-[var(--green-deep)] border-[var(--green)] text-white font-semibold"
                             : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
                         }`}
                       >
@@ -682,7 +682,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={goToHoeren}
-              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+              className="w-full mt-6 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
               خلّصت القراءة، التالي
             </button>
@@ -719,7 +719,7 @@ export default function ModellsatzClient({
                       void audio.play();
                     }}
                     disabled={(plays[text.id] ?? 0) >= MAX_PLAYS}
-                    className="text-xs bg-blue-50 text-blue-700 border border-blue-200 min-h-11 min-h-11 px-4 py-2 rounded-lg font-semibold disabled:bg-slate-100 disabled:text-slate-400 disabled:border-slate-200"
+                    className="text-xs bg-[var(--icon-bg)] text-[var(--green)] border border-[var(--line)] min-h-11 min-h-11 px-4 py-2 rounded-lg font-semibold disabled:bg-slate-100 disabled:text-slate-400 disabled:border-slate-200"
                   >
                     شغّل التسجيل ({plays[text.id] ?? 0}/{MAX_PLAYS})
                   </button>
@@ -735,7 +735,7 @@ export default function ModellsatzClient({
                               onClick={() => setHoerenAnswers((prev) => ({ ...prev, [item.id]: index }))}
                               className={`text-xs min-h-11 min-h-11 px-4 py-2 rounded-lg border transition ${
                                 hoerenAnswers[item.id] === index
-                                  ? "bg-blue-600 border-blue-600 text-white font-semibold"
+                                  ? "bg-[var(--green-deep)] border-[var(--green)] text-white font-semibold"
                                   : "bg-white border-slate-300 text-slate-700 hover:border-blue-400"
                               }`}
                             >
@@ -752,7 +752,7 @@ export default function ModellsatzClient({
             <button
               type="button"
               onClick={goToSchreiben}
-              className="w-full mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-xl transition"
+              className="w-full mt-6 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
               خلّصت الاستماع، التالي
             </button>
@@ -772,14 +772,14 @@ export default function ModellsatzClient({
               rows={10}
               dir="ltr"
               placeholder="Schreiben Sie hier…"
-              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-blue-500 outline-none"
+              className="w-full border border-slate-300 rounded-xl p-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none"
             />
             <p className="text-xs text-slate-500 mt-2">
               {schreibenText.trim() ? schreibenText.trim().split(/\s+/).length : 0} كلمة
             </p>
             {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-2">{schreibenError}</p>}
             {schreibenScore !== null && (
-              <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg mt-2">
+              <p className="text-sm text-emerald-700 bg-[var(--icon-bg)] p-4 rounded-lg mt-2">
                 اتصحح: {schreibenScore} / 100 — التصحيحات في آخر الامتحان.
               </p>
             )}
@@ -788,7 +788,7 @@ export default function ModellsatzClient({
                 type="button"
                 onClick={() => void submitSchreiben()}
                 disabled={schreibenLoading || schreibenScore !== null}
-                className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
+                className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
               >
                 {schreibenLoading ? "بيتصحح…" : schreibenScore !== null ? "اتصحح ✓" : "صحّح وسلّم"}
               </button>
@@ -814,7 +814,7 @@ export default function ModellsatzClient({
             </div>
             {sprechenError && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mb-4">{sprechenError}</p>}
             {sprechenScore !== null ? (
-              <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-lg mb-4">
+              <p className="text-sm text-emerald-700 bg-[var(--icon-bg)] p-4 rounded-lg mb-4">
                 اتقيّم: {sprechenScore} / 100 — التقييم في آخر الامتحان.
               </p>
             ) : sprechenStatus === "submitting" ? (
@@ -826,7 +826,7 @@ export default function ModellsatzClient({
                   type="button"
                   onClick={() => void startRecording()}
                   disabled={sprechenStatus === "submitting" || sprechenScore !== null}
-                  className="flex-1 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white font-semibold py-4 rounded-xl transition"
+                  className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
                 >
                   ابدأ التسجيل
                 </button>

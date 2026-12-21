@@ -107,7 +107,7 @@ export default function TapWords({
               <button
                 type="button"
                 onClick={() => void look(bare)}
-                className="rounded px-2 -mx-2 hover:bg-blue-100 active:bg-blue-200 transition-colors"
+                className="rounded px-2 -mx-2 hover:bg-[var(--icon-bg)] active:bg-[var(--line)] transition-colors"
               >
                 {bare}
               </button>
@@ -132,7 +132,7 @@ export default function TapWords({
               {entry?.ipa && <p className="text-xs text-slate-400">{entry.ipa}</p>}
               {entry?.plural && <p className="text-xs text-slate-400">Plural: {entry.plural}</p>}
             </div>
-            <button type="button" onClick={close} className="text-xs text-slate-500 hover:text-blue-600 shrink-0">
+            <button type="button" onClick={close} className="text-xs text-slate-500 hover:text-[var(--green)] shrink-0">
               اقفل
             </button>
           </div>
@@ -168,7 +168,7 @@ export default function TapWords({
                   type="button"
                   onClick={save}
                   disabled={!meaning || saved}
-                  className="min-h-11 flex-1 text-xs font-semibold bg-blue-600 disabled:bg-emerald-500 text-white py-2 rounded-lg transition"
+                  className="min-h-11 flex-1 text-xs font-semibold bg-[var(--green-deep)] disabled:bg-[var(--icon-bg)]0 text-white py-2 rounded-lg transition"
                 >
                   {saved ? "اتحفظت في البطاقات ✓" : "احفظ الكلمة في البطاقات"}
                 </button>

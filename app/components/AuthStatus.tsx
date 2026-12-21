@@ -64,14 +64,14 @@ export default function AuthStatus() {
         </span>
         <PremiumBadge />
         {author && (
-          <Link href="/panel" className="text-xs font-semibold text-blue-700 hover:underline">
+          <Link href="/panel" className="text-xs font-semibold text-[var(--green)] hover:underline">
             اللوحة
           </Link>
         )}
         <button
           type="button"
           onClick={signOut}
-          className="text-xs font-semibold text-slate-600 hover:text-blue-600"
+          className="text-xs font-semibold text-slate-600 hover:text-[var(--green)]"
         >
           خروج
         </button>
@@ -81,8 +81,8 @@ export default function AuthStatus() {
 
   return (
     <div className="flex items-center gap-4 text-xs font-semibold">
-      <Link href="/login" className="flex min-h-11 items-center px-2 text-slate-600 hover:text-blue-600">دخول</Link>
-      <Link href="/signup" className="flex min-h-11 items-center px-2 text-blue-600 hover:text-blue-700">حساب جديد</Link>
+      <Link href="/login" className="flex min-h-11 items-center px-2 text-slate-600 hover:text-[var(--green)]">دخول</Link>
+      <Link href="/signup" className="flex min-h-11 items-center px-2 text-[var(--green)] hover:text-[var(--green)]">حساب جديد</Link>
     </div>
   );
 }
