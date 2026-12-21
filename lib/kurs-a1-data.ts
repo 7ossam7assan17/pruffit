@@ -220,7 +220,7 @@ export const KURS_A1: KursLektion[] = [
         beispiele: [
           { de: "Guten Tag, wie geht es Ihnen?", ar: "نهارك سعيد، إزيك حضرتك؟" },
           { de: "Hallo Nina! Wie geht's dir?", ar: "أهلاً يا نينا! إزيك؟" },
-          { de: "Auf Wiedersehen, Herr Kern.", ar: "مع السلامة يا أستاذ هانسن (رسمي)." },
+          { de: "Auf Wiedersehen, Herr Kern.", ar: "مع السلامة يا أستاذ كيرن (رسمي)." },
           { de: "Tschüss, bis später!", ar: "سلام، أشوفك بعدين (ودي)." },
         ],
       },
