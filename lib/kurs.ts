@@ -63,7 +63,7 @@ export interface KursLektion {
   titelDe: string;
   kern: string[];
   extra: string[];
-  dialog: KursDialogZeile[];
+  dialog?: KursDialogZeile[];
   abschnitte: KursAbschnitt[];
   konjugation: KursKonjugation[];
   fragen: KursFrage[];

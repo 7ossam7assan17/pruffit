@@ -50,8 +50,8 @@ const NAMEN_PAARE: { A: string; B: string }[] = [
   { A: "Rania", B: "Jan" },
 ];
 
-function namenFuer(lektion: { slug: string; personen?: { A: string; B: string } }) {
-  if (lektion.personen) return lektion.personen;
+function namenFuer(lektion: { slug: string; personen?: { A?: string; B?: string } }) {
+  if (lektion.personen?.A && lektion.personen?.B) return { A: lektion.personen.A, B: lektion.personen.B };
   let h = 0;
   for (let i = 0; i < lektion.slug.length; i++) h = (h * 31 + lektion.slug.charCodeAt(i)) % 9973;
   return NAMEN_PAARE[h % NAMEN_PAARE.length];
@@ -171,7 +171,7 @@ export default async function LektionPage({ params }: PageProps) {
             {
               id: "dialog",
               titel: "الحوار",
-              zaehler: `${(lektion.dialoge ?? [{ zeilen: lektion.dialog }]).reduce((n, teil) => n + teil.zeilen.length, 0)} جمل`,
+              zaehler: `${(lektion.dialoge ?? [{ zeilen: lektion.dialog ?? [] }]).reduce((n, teil) => n + teil.zeilen.length, 0)} جمل`,
               inhalt: (
                 <div>
                   <div className="lesson-listen">
@@ -183,7 +183,7 @@ export default async function LektionPage({ params }: PageProps) {
                       titelAr: lektion.titelAr,
                       titelDe: lektion.titelDe,
                       bild: szeneFuer(lektion),
-                      zeilen: lektion.dialog,
+                      zeilen: lektion.dialog ?? [],
                     },
                   ]).map((teil, index, alle) => (
                     <KursDialog
