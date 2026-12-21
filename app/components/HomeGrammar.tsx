@@ -115,7 +115,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
           href="/einstufung"
           className="flex min-h-12 items-center rounded-xl bg-blue-700 px-5 text-sm font-bold text-white hover:bg-blue-800"
         >
-          اعرف مستواك في ٢٠ سؤال
+          اعرف مستواك في ١٥ سؤال
         </Link>
         <button
           type="button"

@@ -166,7 +166,7 @@ export default function TagesplanClient() {
             ))}
           </div>
           <p className="plan-hint">
-            مش عارف مستواك؟ <Link href="/einstufung">امتحان تحديد المستوى</Link> في 20 سؤال.
+            مش عارف مستواك؟ <Link href="/einstufung">امتحان تحديد المستوى</Link> في 15 سؤال.
           </p>
 
           {goal === "exam" ? (

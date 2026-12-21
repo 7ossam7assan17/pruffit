@@ -50,7 +50,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "امتحانات",
     links: [
       { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "65 دقيقة", icon: "timer" },
-      { href: "/einstufung", label: "تحديد المستوى", sub: "20 سؤال", icon: "gauge" },
+      { href: "/einstufung", label: "تحديد المستوى", sub: "15 سؤال", icon: "gauge" },
     ],
   },
   {

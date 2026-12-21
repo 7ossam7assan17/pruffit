@@ -7,6 +7,7 @@ import PlanCard from "@/app/components/home/PlanCard";
 import { NAV_GROUPS, type NavLink } from "@/lib/nav";
 import { KNOTEN } from "@/lib/grammatik";
 import { PLAN_WORDS } from "@/lib/plan-index";
+import HomeAccountLinks from "@/app/components/HomeAccountLinks";
 
 export const metadata: Metadata = {
   title: "PrüfFit — خطتك النهاردة",
@@ -72,13 +73,7 @@ export default function HomePage() {
           </section>
         ))}
 
-        <p className="app-links">
-          <Link href="/preise">الباقات</Link>
-          <span aria-hidden="true">·</span>
-          <Link href="/login">تسجيل الدخول</Link>
-          <span aria-hidden="true">·</span>
-          <Link href="/einloesen">فعّل كود</Link>
-        </p>
+        <HomeAccountLinks />
       </div>
 
     </main>
