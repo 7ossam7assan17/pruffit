@@ -1,31 +1,29 @@
 import Link from "next/link";
 
+// The contact lines sit in one column: a single row with a separator wrapped
+// badly on a phone and left a lone dot on the page.
 export default function SiteFooter() {
   return (
-    <footer dir="rtl" className="mt-16 border-t border-slate-200 bg-white">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-slate-500">
-        <div className="min-w-0">
-          <p>PrüfFit — منصة تدريب مستقلة، مش تابعة لمعهد جوته.</p>
-          <p className="mt-1 text-xs leading-6">بنها، محافظة القليوبية، مصر</p>
-          <p className="mt-1 text-xs leading-6">
-            للتواصل:{" "}
-            <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="hover:text-slate-800 hover:underline">
-              hossam.h.abdullah@gmail.com
-            </a>{" "}
-            ·{" "}
-            <a dir="ltr" href="tel:+201027806877" className="hover:text-slate-800 hover:underline">
-              01027806877
-            </a>
-          </p>
+    <footer dir="rtl" className="mt-10 border-t border-[var(--line)] bg-[var(--card)]">
+      <div className="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-5 text-[var(--ink-soft)]">
+        <p className="text-[13px]">PrüfFit — منصة تدريب مستقلة، مش تابعة لمعهد جوته.</p>
+        <div className="footer-contact flex flex-col items-start gap-1 text-xs leading-5">
+          <span>بنها، محافظة القليوبية، مصر</span>
+          <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="hover:underline">
+            hossam.h.abdullah@gmail.com
+          </a>
+          <a dir="ltr" href="tel:+201027806877" className="hover:underline">
+            01027806877
+          </a>
         </div>
-        <nav className="flex flex-wrap gap-4">
-          <Link href="/terms" className="inline-block py-2 hover:text-slate-800 hover:underline">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+          <Link href="/terms" className="hover:underline">
             شروط الاستخدام
           </Link>
-          <Link href="/privacy" className="inline-block py-2 hover:text-slate-800 hover:underline">
+          <Link href="/privacy" className="hover:underline">
             الخصوصية
           </Link>
-          <Link href="/refund" className="inline-block py-2 hover:text-slate-800 hover:underline">
+          <Link href="/refund" className="hover:underline">
             الاسترجاع والاستبدال
           </Link>
         </nav>

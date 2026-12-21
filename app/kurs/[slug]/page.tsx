@@ -140,16 +140,16 @@ export default async function LektionPage({ params }: PageProps) {
                   <ul className="lesson-dialog">
                     {lektion.dialog.map((zeile, index) => (
                       <li key={index} className="lesson-line">
-                        <div className="flex items-start justify-between gap-2">
-                          <div className="flex min-w-0 items-start gap-2">
+                        <div className="flex items-start gap-2">
+                          <div className="flex flex-none flex-col items-center gap-1">
+                            <AudioButton text={zeile.de} label="اسمع" compact />
                             <span className={`lesson-voice ${zeile.speaker === "A" ? "" : "is-b"}`}>
                               {zeile.speaker}
                             </span>
-                            <p dir="ltr" className="lesson-line-de text-right">
-                              {zeile.de}
-                            </p>
                           </div>
-                          <AudioButton text={zeile.de} label="اسمع" compact />
+                          <p dir="ltr" className="lesson-line-de flex-1 text-right">
+                            {zeile.de}
+                          </p>
                         </div>
                         <p className="lesson-line-ar">{zeile.ar}</p>
                       </li>

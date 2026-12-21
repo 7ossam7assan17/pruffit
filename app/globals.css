@@ -439,6 +439,14 @@ footer nav a {
   min-height: 2.75rem;
 }
 
+/* The contact lines are not navigation: they keep the normal line height so
+   the footer stays one short block instead of three 44px rows. */
+footer .footer-contact a {
+  display: inline-flex;
+  min-height: 0;
+  padding: 1px 0;
+}
+
 /* A 12px horizontal bleed on /goethe-termine widened the page on a 390 phone
    (scrollWidth 402). Nothing visible lives in that strip, so the document is
    clipped horizontally instead of growing a scrollbar. */
