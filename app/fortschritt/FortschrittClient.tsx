@@ -1,6 +1,6 @@
 "use client";
 
-import MobileMenu from "@/app/components/MobileMenu";
+import PageHeader from "@/app/components/PageHeader";
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
@@ -153,22 +153,12 @@ export default function FortschrittClient() {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
-            <Link href="/modellsatz" className="hover:text-blue-600">تدريب بالوقت</Link>
-            <Link href="/karten" className="hover:text-blue-600">بطاقاتي</Link>
-            <Link href="/mein-plan" className="hover:text-blue-600">خطتي</Link>
-            <Link href="/fehler" className="hover:text-blue-600">خريطة الأخطاء</Link>
-          </div>
-        </div>
-      </header>
+      <PageHeader
+        title="تقدمي"
+        crumbs={[{ href: "/", label: "الرئيسية" }, { label: "تقدمي" }]}
+      />
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
-        <h1 className="text-lg font-bold">تقدمي</h1>
-
         <Link
           href="/start"
           className="flex items-center justify-between gap-4 rounded-2xl border border-blue-200 bg-gradient-to-l from-blue-50 to-white p-4"

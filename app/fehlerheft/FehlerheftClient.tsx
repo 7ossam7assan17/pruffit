@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import MobileMenu from "@/app/components/MobileMenu";
+import PageHeader from "@/app/components/PageHeader";
 import {
   readFehler,
   reviewEntry,
@@ -89,19 +89,21 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
 
   return (
     <main dir="rtl" className={embedded ? "text-slate-900" : "min-h-screen bg-slate-50 pb-16 text-slate-900"}>
-      {!embedded && (<header className="sticky top-0 z-10 border-b border-slate-200 bg-white">
-        <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="text-lg font-bold text-blue-600">PrüfFit</Link>
-          <span className="rounded-full bg-indigo-50 px-4 py-2 text-xs font-medium text-indigo-700">دفتر الأخطاء</span>
-        </div>
-      </header>)}
+      {!embedded && (
+        <PageHeader
+          title="دفتر الأخطاء"
+          crumbs={[
+            { href: "/", label: "الرئيسية" },
+            { href: "/mein-plan", label: "خطتي" },
+            { label: "دفتر الأخطاء" },
+          ]}
+        />
+      )}
 
       <div className={embedded ? "" : "mx-auto mt-6 max-w-3xl px-4"}>
         {mode === "list" && (
           <div className="space-y-4">
             <div className="rounded-2xl border border-slate-200 bg-white p-6">
-              <h1 className="text-lg font-bold">دفتر الأخطاء</h1>
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 كل سؤال غلطت فيه في أي تدريب أو امتحان بيتسجل هنا لوحده، ومعاه إجابتك والإجابة الصح وسببها.
                 السؤال بيخرج من الدفتر لما تجاوب صح عليه مرتين ورا بعض.

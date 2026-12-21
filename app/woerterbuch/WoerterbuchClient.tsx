@@ -1,7 +1,6 @@
 "use client";
 
-import PageIntro from "@/app/components/PageIntro";
-import MobileMenu from "@/app/components/MobileMenu";
+import PageHeader from "@/app/components/PageHeader";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -125,30 +124,16 @@ export default function WoerterbuchClient() {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-          <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-2 text-xs font-semibold min-h-11 min-h-11 px-4 py-2 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
-              قاموس · Wörterbuch
-            </span>
-            <Link href="/karten" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
-              بطاقاتي
-            </Link>
-            <Link href="/fortschritt" className="inline-flex min-h-6 items-center px-2 text-xs font-medium text-slate-600 hover:text-blue-600 sm:text-xs">
-              تقدمي
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PageHeader
+        title="القاموس الألماني العربي"
+        crumbs={[
+          { href: "/", label: "الرئيسية" },
+          { href: "/woerterbuch", label: "القاموس" },
+        ]}
+      />
 
       <div className="max-w-3xl mx-auto px-4 mt-8">
-        <PageIntro
-          kicker="WÖRTERBUCH"
-          title="القاموس الألماني العربي"
-          lead="اكتب كلمة ألماني أو عربي، وخد معناها وأمثلتها."
-        />
+        <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">اكتب كلمة ألماني أو عربي، وخد معناها وأمثلتها.</p>
 
         <form
           onSubmit={(event) => {

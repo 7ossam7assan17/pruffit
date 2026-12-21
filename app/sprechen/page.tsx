@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SprechenClient from "./SprechenClient";
 import SubTabs from "@/app/components/SubTabs";
+import PageHeader from "@/app/components/PageHeader";
 
 export const metadata: Metadata = {
   title: "تمرين تقديم نفسك (Sich vorstellen) — تسخين قبل Sprechen",
@@ -12,6 +13,14 @@ export const metadata: Metadata = {
 export default function SprechenPage() {
   return (
     <>
+      <PageHeader
+        title="محاكي المحادثة"
+        crumbs={[
+          { href: "/", label: "الرئيسية" },
+          { href: "/kurs", label: "الدروس" },
+          { label: "محاكي المحادثة" },
+        ]}
+      />
       <div className="mx-auto w-full max-w-5xl px-4 pt-4">
         <SubTabs tabs={[{ href: "/sprechen", label: "محاكي المحادثة" }, { href: "/gespraech", label: "دروس المحادثة" }, { href: "/pruefer", label: "ممتحن Sprechen" }]} />
       </div>

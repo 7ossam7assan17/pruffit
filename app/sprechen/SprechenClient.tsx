@@ -1,7 +1,5 @@
 "use client";
 
-import PageIntro from "@/app/components/PageIntro";
-import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -9,7 +7,6 @@ import { PcmRecorder } from "@/lib/recorder";
 import { addCorrections } from "@/lib/cards";
 import { saveResult } from "@/lib/results";
 import AskGrader from "@/app/components/AskGrader";
-import { SectionChip } from "@/app/components/Section";
 import { micErrorMessage } from "@/lib/mic";
 import { speakGerman } from "@/lib/speech";
 
@@ -191,39 +188,8 @@ export default function SprechenClient() {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <header className="relative bg-white border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-blue-600 text-lg shrink-0">PrüfFit</Link>
-            <SectionChip section="sprechen" />
-          </div>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/grader" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              مصحح Schreiben
-            </Link>
-            <Link href="/sprechen/planen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              gemeinsam planen
-            </Link>
-            <Link href="/gespraech" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              دروس المحادثة
-            </Link>
-            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              محاكي القراءة
-            </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-blue-600">
-              تقدمي
-            </Link>
-          </div>
-        </div>
-      </header>
-
       <div className="max-w-5xl mx-auto px-4 mt-6">
-        <PageIntro
-          kicker="SPRECHEN"
-          title="قدّم نفسك بالألماني"
-          lead="سجّل صوتك وخد تقييم المعايير الأربعة بالعربي."
-        />
+        <p className="max-w-[46ch] text-sm leading-7 text-slate-600">سجّل صوتك وخد تقييم المعايير الأربعة بالعربي.</p>
       </div>
 
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">
