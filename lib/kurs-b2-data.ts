@@ -43,61 +43,115 @@ export const KURS_B2: KursLektion[] = [
       "Personalabteilung",
       "Gehaltsvorstellung"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Obwohl ich nach meiner Beförderung mehr Entscheidungsfreiheit habe, ist die Arbeitsbelastung deutlich gestiegen.",
-        "ar": "رغم إني بعد ترقيتي بقى عندي حرية قرار أكتر، إلا إن ضغط الشغل زاد بوضوح."
+        "titelDe": "Arbeit und Beruf (1)",
+        "titelAr": "الحوار ١ — الشغل",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Obwohl ich nach meiner Beförderung mehr Entscheidungsfreiheit habe, ist die Arbeitsbelastung deutlich gestiegen.",
+          "ar": "رغم إني بعد ترقيتي بقى عندي حرية قرار أكتر، إلا إن ضغط الشغل زاد بوضوح."
+        },
+        {
+          "speaker": "B",
+          "de": "Das überrascht mich nicht, denn durch den akuten Personalmangel wird kaum noch Rücksprache gehalten.",
+          "ar": "ده مش مفاجئ بالنسبالي، عشان بسبب النقص الحاد في الموظفين بقى نادراً ما يتم التشاور."
+        },
+        {
+          "speaker": "A",
+          "de": "Genau! Wäre die Einarbeitung besser strukturiert worden, hätten wir jetzt deutlich weniger Koordinationsaufwand.",
+          "ar": "بالظبط! لو كان التدريب الأولي اتنظم أحسن، كان زمان عندنا مجهود تنسيق أقل بكتير."
+        },
+        {
+          "speaker": "B",
+          "de": "Deshalb sollte die Personalabteilung unsere Vorgehensweise überprüfen, sodass eine echte Arbeitsentlastung entsteht.",
+          "ar": "عشان كده المفروض قسم الموارد البشرية يراجع أسلوب عملنا، بحيث يحصل تخفيف حقيقي لأعباء الشغل."
+        },
+        {
+          "speaker": "A",
+          "de": "Mein Kollege denkt bereits über eine Kündigung nach, sofern sich der Führungsstil nicht bald ändert.",
+          "ar": "زميلي بيفكر بالفعل في الاستقالة لو أسلوب الإدارة ما اتغيرش قريب."
+        },
+        {
+          "speaker": "B",
+          "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
+          "ar": "بس المفروض ياخد باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
+        },
+        {
+          "speaker": "A",
+          "de": "Stimmt, während er noch auf sein Arbeitszeugnis wartet, prüft er parallel eine interessante Stellenanzeige.",
+          "ar": "صح، وفي نفس الوقت اللي لسه مستني فيه شهادة الخبرة، بيراجع إعلان وظيفة مثير للاهتمام."
+        },
+        {
+          "speaker": "B",
+          "de": "Hat er seine Gehaltsvorstellung schon im Anschreiben genannt?",
+          "ar": "هل ذكر توقعاته للراتب بالفعل في خطاب التقديم؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, und eine gute Referenz aus dem letzten Verantwortungsbereich hat er auch beigelegt.",
+          "ar": "أيوه، وكمان أرفق توصية كويسة من آخر مجال مسؤولية كان ماسكه."
+        },
+        {
+          "speaker": "B",
+          "de": "Wenn das Zusammenwirken im Team verbessert wird, steigt am Ende auch die Wettbewerbsfähigkeit der Firma.",
+          "ar": "لو التعاون بين أعضاء الفريق اتحسّن، في الآخر القدرة التنافسية للشركة كمان هتزيد."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich hoffe es! Eine klare Auswertung des Erreichungsgrades wird morgen in der Sitzung vorgestellt.",
+          "ar": "أتمنى ده! التقييم الواضح لمستوى تحقيق الأهداف هيتعرض بكرة في الاجتماع."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Das überrascht mich nicht, denn durch den akuten Personalmangel wird kaum noch Rücksprache gehalten.",
-        "ar": "ده مش مفاجئ بالنسبالي، عشان بسبب النقص الحاد في الموظفين بقى نادراً ما يتم التشاور."
-      },
-      {
-        "speaker": "A",
-        "de": "Genau! Wäre die Einarbeitung besser strukturiert worden, hätten wir jetzt deutlich weniger Koordinationsaufwand.",
-        "ar": "بالظبط! لو كان التدريب الأولي اتنظم أحسن، كان زمان عندنا مجهود تنسيق أقل بكتير."
-      },
-      {
-        "speaker": "B",
-        "de": "Deshalb sollte die Personalabteilung unsere Vorgehensweise überprüfen, sodass eine echte Arbeitsentlastung entsteht.",
-        "ar": "عشان كده المفروض قسم الموارد البشرية يراجع أسلوب عملنا، بحيث يحصل تخفيف حقيقي لأعباء الشغل."
-      },
-      {
-        "speaker": "A",
-        "de": "Mein Kollege denkt bereits über eine Kündigung nach, sofern sich der Führungsstil nicht bald ändert.",
-        "ar": "زميلي بيفكر بالفعل في الاستقالة لو أسلوب الإدارة ما اتغيرش قريب."
-      },
-      {
-        "speaker": "B",
-        "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
-        "ar": "بس المفروض ياخد باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
-      },
-      {
-        "speaker": "A",
-        "de": "Stimmt, während er noch auf sein Arbeitszeugnis wartet, prüft er parallel eine interessante Stellenanzeige.",
-        "ar": "صح، وفي نفس الوقت اللي لسه مستني فيه شهادة الخبرة، بيراجع إعلان وظيفة مثير للاهتمام."
-      },
-      {
-        "speaker": "B",
-        "de": "Hat er seine Gehaltsvorstellung schon im Anschreiben genannt?",
-        "ar": "هل ذكر توقعاته للراتب بالفعل في خطاب التقديم؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, und eine gute Referenz aus dem letzten Verantwortungsbereich hat er auch beigelegt.",
-        "ar": "أيوه، وكمان أرفق توصية كويسة من آخر مجال مسؤولية كان ماسكه."
-      },
-      {
-        "speaker": "B",
-        "de": "Wenn das Zusammenwirken im Team verbessert wird, steigt am Ende auch die Wettbewerbsfähigkeit der Firma.",
-        "ar": "لو التعاون بين أعضاء الفريق اتحسّن، في الآخر القدرة التنافسية للشركة كمان هتزيد."
-      },
-      {
-        "speaker": "A",
-        "de": "Ich hoffe es! Eine klare Auswertung des Erreichungsgrades wird morgen in der Sitzung vorgestellt.",
-        "ar": "أتمنى ده! التقييم الواضح لمستوى تحقيق الأهداف هيتعرض بكرة في الاجتماع."
+        "titelDe": "Das Bewerbungsgespräch",
+        "titelAr": "الحوار ٢ — مقابلة التقديم",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Was hat Sie an unserer Ausschreibung angesprochen?",
+          "ar": "إيه اللي جذبك في إعلاننا؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Die Verantwortung und das internationale Team.",
+          "ar": "المسؤولية والفريق الدولي."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie gehen Sie mit Termindruck um?",
+          "ar": "بتتعامل إزاي مع ضغط المواعيد؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich plane früh und priorisiere klar.",
+          "ar": "بخطط بدري وبرتب الأولويات بوضوح."
+        },
+        {
+          "speaker": "A",
+          "de": "Welche Gehaltsvorstellung haben Sie?",
+          "ar": "توقعك للمرتب إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich orientiere mich am üblichen Rahmen.",
+          "ar": "بمشي على المتوسط المعتاد."
+        },
+        {
+          "speaker": "A",
+          "de": "Wir melden uns in zwei Wochen.",
+          "ar": "هنكلمك في أسبوعين."
+        },
+        {
+          "speaker": "B",
+          "de": "Vielen Dank für Ihre Zeit.",
+          "ar": "شكراً على وقتك."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -465,61 +519,115 @@ export const KURS_B2: KursLektion[] = [
       "Arbeitsmoral",
       "Arbeitspaket"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du das Protokoll der letzten Sitzung schon im Aktenschrank abgelegt?",
-        "ar": "حطيت محضر الاجتماع اللي فات في دولاب الملفات بالفعل؟"
+        "titelDe": "Arbeit und Beruf (2)",
+        "titelAr": "الحوار ١ — الفريق",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du das Protokoll der letzten Sitzung schon im Aktenschrank abgelegt?",
+          "ar": "حطيت محضر الاجتماع اللي فات في دولاب الملفات بالفعل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, nachdem ich die überflüssigen Entwürfe durch den Aktenvernichter gejagt hatte.",
+          "ar": "أيوه، بعد ما فرمت المسودات الزيادة في مفرمة الورق."
+        },
+        {
+          "speaker": "A",
+          "de": "Gut! Die Tagesordnung für das nächste Einstellungsgespräch liegt schon im Besprechungsraum auf dem Flipchart.",
+          "ar": "كويس! جدول الأعمال لمقابلة التوظيف الجاية موجود بالفعل في قاعة الاجتماعات على الفليب شارت."
+        },
+        {
+          "speaker": "B",
+          "de": "Übrigens bewirbt sich heute ein Quereinsteiger mit einer sehr überzeugenden Bewerbungsmappe.",
+          "ar": "على فكرة النهاردة بيقدم واحد من تخصص تاني (Quereinsteiger) بملف تقديم مقنع جداً."
+        },
+        {
+          "speaker": "A",
+          "de": "Wirklich? Ich dachte, er hätte eine Initiativbewerbung für die Teilzeitstelle geschickt.",
+          "ar": "بجد؟ كنت فاكر إنه بعت تقديم تلقائي (من غير إعلان) للوظيفة بدوام جزئي."
+        },
+        {
+          "speaker": "B",
+          "de": "Genau, und trotzdem würde ich ihn einstellen, sofern die Einarbeitungszeit realistisch geplant wird.",
+          "ar": "بالظبط، ومع ذلك هعيّنه بشرط إن فترة التدريب الأولي تتخطط بشكل واقعي."
+        },
+        {
+          "speaker": "A",
+          "de": "Auf meinem Tisch fehlen noch Büroklammer, Locher und Tacker — hast du sie vielleicht gesehen?",
+          "ar": "على مكتبي لسه ناقصين دبوس ورق وخرامة ودباسة — شفتهم يمكن؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Die liegen neben der Schreibtischlampe. Achte auch darauf, dass der Arbeitsschutz in jedem Aufgabengebiet eingehalten wird.",
+          "ar": "دول جنب أباجورة المكتب. وخد بالك كمان إن السلامة المهنية بتتطبق في كل مجال عمل."
+        },
+        {
+          "speaker": "A",
+          "de": "Kein Problem! Durch die Gleitarbeitszeit kann ich mein Überstundenkonto bald endlich abbauen.",
+          "ar": "مفيش مشكلة! بفضل الدوام المرن هقدر أخيراً أصفّي رصيد الساعات الإضافية بتاعي قريب."
+        },
+        {
+          "speaker": "B",
+          "de": "Sobald deine Gehaltsabrechnung erstellt wird, kannst du auch die Lohnsteuer genau prüfen.",
+          "ar": "أول ما كشف الراتب بتاعك يتعمل، هتقدر كمان تراجع ضريبة الدخل بدقة."
+        },
+        {
+          "speaker": "A",
+          "de": "Perfekt! Ein Zwischenzeugnis brauche ich erst, falls ich über einen Arbeitsplatzwechsel nachdenke.",
+          "ar": "مثالي! هحتاج شهادة خبرة مرحلية بس لو فكرت في تغيير مكان الشغل."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, nachdem ich die überflüssigen Entwürfe durch den Aktenvernichter gejagt hatte.",
-        "ar": "أيوه، بعد ما فرمت المسودات الزيادة في مفرمة الورق."
-      },
-      {
-        "speaker": "A",
-        "de": "Gut! Die Tagesordnung für das nächste Einstellungsgespräch liegt schon im Besprechungsraum auf dem Flipchart.",
-        "ar": "كويس! جدول الأعمال لمقابلة التوظيف الجاية موجود بالفعل في قاعة الاجتماعات على الفليب شارت."
-      },
-      {
-        "speaker": "B",
-        "de": "Übrigens bewirbt sich heute ein Quereinsteiger mit einer sehr überzeugenden Bewerbungsmappe.",
-        "ar": "على فكرة النهاردة بيقدم واحد من تخصص تاني (Quereinsteiger) بملف تقديم مقنع جداً."
-      },
-      {
-        "speaker": "A",
-        "de": "Wirklich? Ich dachte, er hätte eine Initiativbewerbung für die Teilzeitstelle geschickt.",
-        "ar": "بجد؟ كنت فاكر إنه بعت تقديم تلقائي (من غير إعلان) للوظيفة بدوام جزئي."
-      },
-      {
-        "speaker": "B",
-        "de": "Genau, und trotzdem würde ich ihn einstellen, sofern die Einarbeitungszeit realistisch geplant wird.",
-        "ar": "بالظبط، ومع ذلك هعيّنه بشرط إن فترة التدريب الأولي تتخطط بشكل واقعي."
-      },
-      {
-        "speaker": "A",
-        "de": "Auf meinem Tisch fehlen noch Büroklammer, Locher und Tacker — hast du sie vielleicht gesehen?",
-        "ar": "على مكتبي لسه ناقصين دبوس ورق وخرامة ودباسة — شفتهم يمكن؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Die liegen neben der Schreibtischlampe. Achte auch darauf, dass der Arbeitsschutz in jedem Aufgabengebiet eingehalten wird.",
-        "ar": "دول جنب أباجورة المكتب. وخد بالك كمان إن السلامة المهنية بتتطبق في كل مجال عمل."
-      },
-      {
-        "speaker": "A",
-        "de": "Kein Problem! Durch die Gleitarbeitszeit kann ich mein Überstundenkonto bald endlich abbauen.",
-        "ar": "مفيش مشكلة! بفضل الدوام المرن هقدر أخيراً أصفّي رصيد الساعات الإضافية بتاعي قريب."
-      },
-      {
-        "speaker": "B",
-        "de": "Sobald deine Gehaltsabrechnung erstellt wird, kannst du auch die Lohnsteuer genau prüfen.",
-        "ar": "أول ما كشف الراتب بتاعك يتعمل، هتقدر كمان تراجع ضريبة الدخل بدقة."
-      },
-      {
-        "speaker": "A",
-        "de": "Perfekt! Ein Zwischenzeugnis brauche ich erst, falls ich über einen Arbeitsplatzwechsel nachdenke.",
-        "ar": "مثالي! هحتاج شهادة خبرة مرحلية بس لو فكرت في تغيير مكان الشغل."
+        "titelDe": "Die Gehaltsverhandlung",
+        "titelAr": "الحوار ٢ — التفاوض على المرتب",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Sie möchten über das Gehalt sprechen?",
+          "ar": "حضرتك عايز تتكلم عن المرتب؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja. Die Aufgabe ist größer geworden.",
+          "ar": "أيوه. المهام بقت أكبر."
+        },
+        {
+          "speaker": "A",
+          "de": "Was stellen Sie sich konkret vor?",
+          "ar": "متوقع رقم كام بالتحديد؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Zehn Prozent mehr, verteilt auf zwei Jahre.",
+          "ar": "عشرة في المية زيادة على سنتين."
+        },
+        {
+          "speaker": "A",
+          "de": "Das ist viel. Fünf Prozent wären möglich.",
+          "ar": "ده كتير. خمسة في المية ممكن."
+        },
+        {
+          "speaker": "B",
+          "de": "Können wir das mit Weiterbildung verbinden?",
+          "ar": "ينفع نربطها بتدريب؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, das lässt sich besprechen.",
+          "ar": "أيوه، ده ينفع نناقشه."
+        },
+        {
+          "speaker": "B",
+          "de": "Gut, dann warten wir die Personalrunde ab.",
+          "ar": "تمام، يبقى نستنى جلسة الموارد البشرية."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -887,61 +995,115 @@ export const KURS_B2: KursLektion[] = [
       "Kfz-Zulassung",
       "Aktenzeichen"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du deinen Bewilligungsbescheid vom Amt schon erhalten?",
-        "ar": "استلمت قرار الموافقة بتاعك من المصلحة بالفعل؟"
+        "titelDe": "Behörden und Dokumente (1)",
+        "titelAr": "الحوار ١ — المصلحة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du deinen Bewilligungsbescheid vom Amt schon erhalten?",
+          "ar": "استلمت قرار الموافقة بتاعك من المصلحة بالفعل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, obwohl die Verfahrensdauer wegen der Bürokratie deutlich länger war als angekündigt.",
+          "ar": "أيوه، رغم إن مدة الإجراءات بسبب البيروقراطية كانت أطول بوضوح من اللي أُعلن."
+        },
+        {
+          "speaker": "A",
+          "de": "Wenigstens wurde die Genehmigung ohne weitere Nachweispflicht erteilt.",
+          "ar": "على الأقل التصريح اتمنح من غير إلزام بإثباتات إضافية."
+        },
+        {
+          "speaker": "B",
+          "de": "Trotzdem habe ich auf die Widerspruchsfrist geachtet, falls ich doch noch Einspruch einlegen müsste.",
+          "ar": "مع ذلك خدت بالي من مهلة الاعتراض، لو اضطريت فعلاً أقدم طعن/اعتراض."
+        },
+        {
+          "speaker": "A",
+          "de": "Auf welcher Rechtsgrundlage wurde die Entscheidung eigentlich getroffen?",
+          "ar": "على أي أساس قانوني القرار ده اتاخد أصلاً؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Das steht genau in der Begründung unter dem Aktenzeichen oben rechts.",
+          "ar": "ده مكتوب بالظبط في التعليل تحت رقم الملف فوق على اليمين."
+        },
+        {
+          "speaker": "A",
+          "de": "Musstest du auch eine aktuelle Meldebescheinigung vom Einwohnermeldeamt vorlegen?",
+          "ar": "اضطريت كمان تقدم شهادة قيد سكن حديثة من مكتب تسجيل السكان؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, zusammen mit meiner Aufenthaltsgenehmigung und dem Beleg über die Bearbeitungsgebühr.",
+          "ar": "أيوه، مع تصريح الإقامة وإيصال رسوم المعالجة."
+        },
+        {
+          "speaker": "A",
+          "de": "Das klingt nach großem Verwaltungsaufwand! Aber ein Förderprogramm lohnt sich meistens.",
+          "ar": "ده شكله عبء إداري كبير! بس برامج الدعم غالباً بتستاهل."
+        },
+        {
+          "speaker": "B",
+          "de": "Genau, sofern die Verhältnismäßigkeit gewahrt bleibt und alle Voraussetzungen erfüllt sind.",
+          "ar": "بالظبط، بشرط إن التناسب يتراعى وكل الشروط تكون متوفرة."
+        },
+        {
+          "speaker": "A",
+          "de": "Vergiss nicht, das Dokument auf das Dienstsiegel zu prüfen, bevor du den Steuerbescheid ablegst!",
+          "ar": "ما تنساش تتأكد إن المستند عليه الختم الرسمي قبل ما تحفظ القرار الضريبي!"
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, obwohl die Verfahrensdauer wegen der Bürokratie deutlich länger war als angekündigt.",
-        "ar": "أيوه، رغم إن مدة الإجراءات بسبب البيروقراطية كانت أطول بوضوح من اللي أُعلن."
-      },
-      {
-        "speaker": "A",
-        "de": "Wenigstens wurde die Genehmigung ohne weitere Nachweispflicht erteilt.",
-        "ar": "على الأقل التصريح اتمنح من غير إلزام بإثباتات إضافية."
-      },
-      {
-        "speaker": "B",
-        "de": "Trotzdem habe ich auf die Widerspruchsfrist geachtet, falls ich doch noch Einspruch einlegen müsste.",
-        "ar": "مع ذلك خدت بالي من مهلة الاعتراض، لو اضطريت فعلاً أقدم طعن/اعتراض."
-      },
-      {
-        "speaker": "A",
-        "de": "Auf welcher Rechtsgrundlage wurde die Entscheidung eigentlich getroffen?",
-        "ar": "على أي أساس قانوني القرار ده اتاخد أصلاً؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Das steht genau in der Begründung unter dem Aktenzeichen oben rechts.",
-        "ar": "ده مكتوب بالظبط في التعليل تحت رقم الملف فوق على اليمين."
-      },
-      {
-        "speaker": "A",
-        "de": "Musstest du auch eine aktuelle Meldebescheinigung vom Einwohnermeldeamt vorlegen?",
-        "ar": "اضطريت كمان تقدم شهادة قيد سكن حديثة من مكتب تسجيل السكان؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, zusammen mit meiner Aufenthaltsgenehmigung und dem Beleg über die Bearbeitungsgebühr.",
-        "ar": "أيوه، مع تصريح الإقامة وإيصال رسوم المعالجة."
-      },
-      {
-        "speaker": "A",
-        "de": "Das klingt nach großem Verwaltungsaufwand! Aber ein Förderprogramm lohnt sich meistens.",
-        "ar": "ده شكله عبء إداري كبير! بس برامج الدعم غالباً بتستاهل."
-      },
-      {
-        "speaker": "B",
-        "de": "Genau, sofern die Verhältnismäßigkeit gewahrt bleibt und alle Voraussetzungen erfüllt sind.",
-        "ar": "بالظبط، بشرط إن التناسب يتراعى وكل الشروط تكون متوفرة."
-      },
-      {
-        "speaker": "A",
-        "de": "Vergiss nicht, das Dokument auf das Dienstsiegel zu prüfen, bevor du den Steuerbescheid ablegst!",
-        "ar": "ما تنساش تتأكد إن المستند عليه الختم الرسمي قبل ما تحفظ القرار الضريبي!"
+        "titelDe": "Der fehlende Nachweis",
+        "titelAr": "الحوار ٢ — الورقة الناقصة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Ihr Antrag ist unvollständig.",
+          "ar": "طلبك ناقص."
+        },
+        {
+          "speaker": "B",
+          "de": "Welche Unterlage fehlt denn?",
+          "ar": "أنهي ورقة ناقصة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Die aktuelle Meldebescheinigung.",
+          "ar": "شهادة السكن الحالية."
+        },
+        {
+          "speaker": "B",
+          "de": "Kann ich sie nachreichen?",
+          "ar": "ينفع أجيبها بعدين؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Bis Freitag ja, sonst wird der Antrag geschlossen.",
+          "ar": "لحد الجمعة أيوه، غير كده الطلب بيتقفل."
+        },
+        {
+          "speaker": "B",
+          "de": "Reicht eine Kopie?",
+          "ar": "نسخة تكفي؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Nein, im Original.",
+          "ar": "لأ، الأصل."
+        },
+        {
+          "speaker": "B",
+          "de": "Dann bringe ich sie morgen vorbei.",
+          "ar": "يبقى هجيبهالك بكرة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -1309,61 +1471,115 @@ export const KURS_B2: KursLektion[] = [
       "Finanzamt",
       "Gebührenfreiheit"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Mein Behördengang zur Ausländerbehörde hat gestern fast den ganzen Vormittag gedauert.",
-        "ar": "مشواري لمصلحة الأجانب امبارح أخد الصبح كله تقريباً."
+        "titelDe": "Behörden und Dokumente (2)",
+        "titelAr": "الحوار ١ — الاعتراض",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Mein Behördengang zur Ausländerbehörde hat gestern fast den ganzen Vormittag gedauert.",
+          "ar": "مشواري لمصلحة الأجانب امبارح أخد الصبح كله تقريباً."
+        },
+        {
+          "speaker": "B",
+          "de": "Konntest du deinen Antrag für die Niederlassungserlaubnis wenigstens abgeben?",
+          "ar": "قدرت على الأقل تسلم طلبك للإقامة الدائمة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, die Antragsannahme hat mir sofort eine Bearbeitungsnummer und den Antragseingang bestätigt.",
+          "ar": "أيوه، قسم استلام الطلبات أكّدلي فوراً رقم المعالجة وتاريخ استلام الطلب."
+        },
+        {
+          "speaker": "B",
+          "de": "Hast du auch die Wohnungsgeberbestätigung und den Einkommensnachweis dabei gehabt?",
+          "ar": "هل كان معاك كمان إقرار صاحب السكن وإثبات الدخل؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Selbstverständlich! Ohne die Steueridentifikationsnummer und die Personalausweisnummer wäre nichts bearbeitet worden.",
+          "ar": "بالتأكيد! من غير الرقم الضريبي ورقم البطاقة الشخصية ما كانش في حاجة هتتعالج."
+        },
+        {
+          "speaker": "B",
+          "de": "Stimmt, die Behörde hat ja eine Auskunftspflicht, aber ohne vollständige Unterlagen droht die Einspruchsfrist.",
+          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، بس من غير ورق كامل ممكن تحتاج تتابع مهلة الاعتراض."
+        },
+        {
+          "speaker": "A",
+          "de": "Sobald meine neue Aufenthaltskarte fertig ist, muss ich noch beim Finanzamt vorsprechen.",
+          "ar": "أول ما كارت الإقامة الجديد يجهز، لازم كمان أعدّي على مصلحة الضرائب."
+        },
+        {
+          "speaker": "B",
+          "de": "Mein Bekannter hat gerade erst den Einbürgerungstest bestanden und sich über die Gebührenfreiheit gefreut.",
+          "ar": "واحد معرفة لسه ناجح في اختبار الجنسية وفرح بالإعفاء من الرسوم."
+        },
+        {
+          "speaker": "A",
+          "de": "Hat er denn schon einen Eigentumsnachweis oder braucht er noch eine Abmeldebescheinigung?",
+          "ar": "طب معاه إثبات ملكية ولا لسه محتاج شهادة إلغاء قيد سكن؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Die Abmeldebescheinigung bekam er schon mit dem Abteilungsstempel, sodass alles im Amtsblatt registriert wurde.",
+          "ar": "شهادة إلغاء القيد خدها بالفعل بختم القسم، بحيث إن كل حاجة اتسجلت في الجريدة الرسمية."
+        },
+        {
+          "speaker": "A",
+          "de": "Perfekt! Dann machen wir uns eine kurze Aktennotiz mit dem Bescheiddatum, damit nichts verloren geht.",
+          "ar": "ممتاز! يبقى نعمل ملاحظة ملف قصيرة بتاريخ القرار عشان ما فيش حاجة تضيع."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Konntest du deinen Antrag für die Niederlassungserlaubnis wenigstens abgeben?",
-        "ar": "قدرت على الأقل تسلم طلبك للإقامة الدائمة؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, die Antragsannahme hat mir sofort eine Bearbeitungsnummer und den Antragseingang bestätigt.",
-        "ar": "أيوه، قسم استلام الطلبات أكّدلي فوراً رقم المعالجة وتاريخ استلام الطلب."
-      },
-      {
-        "speaker": "B",
-        "de": "Hast du auch die Wohnungsgeberbestätigung und den Einkommensnachweis dabei gehabt?",
-        "ar": "هل كان معاك كمان إقرار صاحب السكن وإثبات الدخل؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Selbstverständlich! Ohne die Steueridentifikationsnummer und die Personalausweisnummer wäre nichts bearbeitet worden.",
-        "ar": "بالتأكيد! من غير الرقم الضريبي ورقم البطاقة الشخصية ما كانش في حاجة هتتعالج."
-      },
-      {
-        "speaker": "B",
-        "de": "Stimmt, die Behörde hat ja eine Auskunftspflicht, aber ohne vollständige Unterlagen droht die Einspruchsfrist.",
-        "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، بس من غير ورق كامل ممكن تحتاج تتابع مهلة الاعتراض."
-      },
-      {
-        "speaker": "A",
-        "de": "Sobald meine neue Aufenthaltskarte fertig ist, muss ich noch beim Finanzamt vorsprechen.",
-        "ar": "أول ما كارت الإقامة الجديد يجهز، لازم كمان أعدّي على مصلحة الضرائب."
-      },
-      {
-        "speaker": "B",
-        "de": "Mein Bekannter hat gerade erst den Einbürgerungstest bestanden und sich über die Gebührenfreiheit gefreut.",
-        "ar": "واحد معرفة لسه ناجح في اختبار الجنسية وفرح بالإعفاء من الرسوم."
-      },
-      {
-        "speaker": "A",
-        "de": "Hat er denn schon einen Eigentumsnachweis oder braucht er noch eine Abmeldebescheinigung?",
-        "ar": "طب معاه إثبات ملكية ولا لسه محتاج شهادة إلغاء قيد سكن؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Die Abmeldebescheinigung bekam er schon mit dem Abteilungsstempel, sodass alles im Amtsblatt registriert wurde.",
-        "ar": "شهادة إلغاء القيد خدها بالفعل بختم القسم، بحيث إن كل حاجة اتسجلت في الجريدة الرسمية."
-      },
-      {
-        "speaker": "A",
-        "de": "Perfekt! Dann machen wir uns eine kurze Aktennotiz mit dem Bescheiddatum, damit nichts verloren geht.",
-        "ar": "ممتاز! يبقى نعمل ملاحظة ملف قصيرة بتاريخ القرار عشان ما فيش حاجة تضيع."
+        "titelDe": "Der Widerspruch",
+        "titelAr": "الحوار ٢ — الاعتراض على قرار",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Sie möchten Widerspruch einlegen?",
+          "ar": "حضرتك عايز تعترض؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, die Entscheidung ist für mich nicht nachvollziehbar.",
+          "ar": "أيوه، القرار مش مفهوم بالنسبالي."
+        },
+        {
+          "speaker": "A",
+          "de": "Haben Sie die Begründung schriftlich?",
+          "ar": "معاك الأسباب مكتوبة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, mit allen Nachweisen.",
+          "ar": "أيوه، مع كل المستندات."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann gilt eine Frist von einem Monat.",
+          "ar": "يبقى المدة شهر."
+        },
+        {
+          "speaker": "B",
+          "de": "Und was passiert in der Zeit?",
+          "ar": "وبيحصل إيه في الفترة دي؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Der Bescheid bleibt vorläufig gültig.",
+          "ar": "القرار يفضل ساري مؤقتاً."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke, das hilft mir weiter.",
+          "ar": "شكراً، ده بيساعدني."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -1731,61 +1947,115 @@ export const KURS_B2: KursLektion[] = [
       "Anlageberater",
       "Bargeldabhebung"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Mein Anlageberater hat mir empfohlen, wegen der Kostensteigerung mehr für die Altersvorsorge zu sparen.",
-        "ar": "مستشار الاستثمار بتاعي نصحني بسبب ارتفاع التكاليف أوفر أكتر لمعاش التقاعد."
+        "titelDe": "Bank und Versicherung (1)",
+        "titelAr": "الحوار ١ — البنك",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Mein Anlageberater hat mir empfohlen, wegen der Kostensteigerung mehr für die Altersvorsorge zu sparen.",
+          "ar": "مستشار الاستثمار بتاعي نصحني بسبب ارتفاع التكاليف أوفر أكتر لمعاش التقاعد."
+        },
+        {
+          "speaker": "B",
+          "de": "Das halte ich für sinnvoll, zumal der Zinssatz beim Tagesgeldkonto wieder etwas gestiegen ist.",
+          "ar": "شايف ده منطقي، خصوصاً إن سعر الفايدة على حساب التوفير اليومي زاد شوية تاني."
+        },
+        {
+          "speaker": "A",
+          "de": "Allerdings ärgert mich die neue Kontoführungsgebühr. Wird sie bald durch eine Einsparung ausgeglichen?",
+          "ar": "بس رسوم إدارة الحساب الجديدة مضايقاني. هل هتتعوّض قريب بأي توفير؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Sofern du einen festen Sparplan per Dauerauftrag einrichtest, entfallen bei meiner Bank viele Gebühren.",
+          "ar": "بشرط إنك تعمل خطة ادخار ثابتة بأمر دفع مستمر، عند بنكي رسوم كتيرة بتتلغي."
+        },
+        {
+          "speaker": "A",
+          "de": "Klingt gut! Wie funktioniert das genau mit dem Lastschriftverfahren?",
+          "ar": "ده كلام كويس! نظام الخصم المباشر بيشتغل إزاي بالظبط؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Du erteilst eine Erlaubnis, sodass die Miete oder der Rentenbeitrag automatisch abgebucht wird.",
+          "ar": "إنت بتدي إذن، بحيث إن الإيجار أو اشتراك التقاعد يتخصم أوتوماتيك."
+        },
+        {
+          "speaker": "A",
+          "de": "Praktisch! Wenn die Liquidität mal knapp ist, kann man ja immer noch auf eine Rücklage zurückgreifen.",
+          "ar": "عملي أوي! لو السيولة ضاقت شوية، الواحد يقدر برضه يرجع لاحتياطي مالي."
+        },
+        {
+          "speaker": "B",
+          "de": "Genau! Für den Notfall habe ich meinen Online-Banking-Zugang aktiviert, damit ich sogar eine Eilüberweisung senden kann.",
+          "ar": "بالظبط! للطوارئ فعّلت دخول الأونلاين بانكينج عشان أقدر حتى أبعت تحويل عاجل."
+        },
+        {
+          "speaker": "A",
+          "de": "Bewahrst du jeden Überweisungsbeleg auf oder prüfst du nur die Buchungszeile?",
+          "ar": "بتحتفظ بكل إيصال تحويل ولا بتراجع سطر القيد بس؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ich archiviere alles digital. Durch das Bankgeheimnis sind meine Daten ja gut geschützt.",
+          "ar": "بأرشف كل حاجة ديجيتال. بفضل السرية المصرفية بياناتي محمية كويس."
+        },
+        {
+          "speaker": "A",
+          "de": "Das beruhigt! Und für größere Projekte vergleiche ich vorher jedes Finanzierungsmodell genau.",
+          "ar": "ده مطمئن! وللمشاريع الكبيرة بقارن قبلها كل نموذج تمويل بدقة."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Das halte ich für sinnvoll, zumal der Zinssatz beim Tagesgeldkonto wieder etwas gestiegen ist.",
-        "ar": "شايف ده منطقي، خصوصاً إن سعر الفايدة على حساب التوفير اليومي زاد شوية تاني."
-      },
-      {
-        "speaker": "A",
-        "de": "Allerdings ärgert mich die neue Kontoführungsgebühr. Wird sie bald durch eine Einsparung ausgeglichen?",
-        "ar": "بس رسوم إدارة الحساب الجديدة مضايقاني. هل هتتعوّض قريب بأي توفير؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Sofern du einen festen Sparplan per Dauerauftrag einrichtest, entfallen bei meiner Bank viele Gebühren.",
-        "ar": "بشرط إنك تعمل خطة ادخار ثابتة بأمر دفع مستمر، عند بنكي رسوم كتيرة بتتلغي."
-      },
-      {
-        "speaker": "A",
-        "de": "Klingt gut! Wie funktioniert das genau mit dem Lastschriftverfahren?",
-        "ar": "ده كلام كويس! نظام الخصم المباشر بيشتغل إزاي بالظبط؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Du erteilst eine Erlaubnis, sodass die Miete oder der Rentenbeitrag automatisch abgebucht wird.",
-        "ar": "إنت بتدي إذن، بحيث إن الإيجار أو اشتراك التقاعد يتخصم أوتوماتيك."
-      },
-      {
-        "speaker": "A",
-        "de": "Praktisch! Wenn die Liquidität mal knapp ist, kann man ja immer noch auf eine Rücklage zurückgreifen.",
-        "ar": "عملي أوي! لو السيولة ضاقت شوية، الواحد يقدر برضه يرجع لاحتياطي مالي."
-      },
-      {
-        "speaker": "B",
-        "de": "Genau! Für den Notfall habe ich meinen Online-Banking-Zugang aktiviert, damit ich sogar eine Eilüberweisung senden kann.",
-        "ar": "بالظبط! للطوارئ فعّلت دخول الأونلاين بانكينج عشان أقدر حتى أبعت تحويل عاجل."
-      },
-      {
-        "speaker": "A",
-        "de": "Bewahrst du jeden Überweisungsbeleg auf oder prüfst du nur die Buchungszeile?",
-        "ar": "بتحتفظ بكل إيصال تحويل ولا بتراجع سطر القيد بس؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ich archiviere alles digital. Durch das Bankgeheimnis sind meine Daten ja gut geschützt.",
-        "ar": "بأرشف كل حاجة ديجيتال. بفضل السرية المصرفية بياناتي محمية كويس."
-      },
-      {
-        "speaker": "A",
-        "de": "Das beruhigt! Und für größere Projekte vergleiche ich vorher jedes Finanzierungsmodell genau.",
-        "ar": "ده مطمئن! وللمشاريع الكبيرة بقارن قبلها كل نموذج تمويل بدقة."
+        "titelDe": "Die Versicherung",
+        "titelAr": "الحوار ٢ — التأمين",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Welche Versicherung empfehlen Sie mir?",
+          "ar": "تنصحني بأنهي تأمين؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Für Sie wäre eine private Haftpflicht sinnvoll.",
+          "ar": "بالنسبة لك تأمين المسؤولية الخاصة مناسب."
+        },
+        {
+          "speaker": "A",
+          "de": "Was deckt sie ab?",
+          "ar": "بيغطي إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Schäden, die Sie anderen zufügen.",
+          "ar": "الأضرار اللي تسببها للغير."
+        },
+        {
+          "speaker": "A",
+          "de": "Und was kostet der Beitrag?",
+          "ar": "والقسط بكام؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Etwa sechzig Euro im Jahr.",
+          "ar": "حوالي ستين يورو في السنة."
+        },
+        {
+          "speaker": "A",
+          "de": "Gibt es eine Selbstbeteiligung?",
+          "ar": "في نسبة يتحملها العميل؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, dreihundert Euro.",
+          "ar": "أيوه، تلتماية يورو."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -2153,61 +2423,115 @@ export const KURS_B2: KursLektion[] = [
       "Hitzewelle",
       "Erziehung"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Nachdem ich meine Kontoübersicht geprüft hatte, fiel mir eine unerklärliche Rückbuchung auf.",
-        "ar": "بعد ما راجعت كشف حسابي، لفت نظري استرداد مالي غير مبرر."
+        "titelDe": "Bank und Versicherung (2)",
+        "titelAr": "الحوار ١ — القرض",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Nachdem ich meine Kontoübersicht geprüft hatte, fiel mir eine unerklärliche Rückbuchung auf.",
+          "ar": "بعد ما راجعت كشف حسابي، لفت نظري استرداد مالي غير مبرر."
+        },
+        {
+          "speaker": "B",
+          "de": "Hattest du vielleicht eine Teilzahlung vereinbart oder wurde der Sicherheitscode falsch eingegeben?",
+          "ar": "يمكن كنت اتفقت على دفع بالتقسيط ولا كود الأمان اتكتب غلط؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Nein, das betrifft unser Gemeinschaftskonto. Ich fürchte, ich muss sofort eine Kartensperrung veranlassen.",
+          "ar": "لأ، ده يخص حسابنا المشترك. خايف إني لازم فوراً أطلب إيقاف الكارت."
+        },
+        {
+          "speaker": "B",
+          "de": "Das wäre sicher besser, damit kein weiterer Buchungsbetrag ohne Erlaubnis abgebucht wird.",
+          "ar": "ده أكيد هيكون أحسن، عشان ما يتخصمش أي مبلغ تاني من غير إذن."
+        },
+        {
+          "speaker": "A",
+          "de": "Wenigstens liegt der hohe Kreditrahmen nicht bei diesem Girokonto, sondern auf dem Nebenkonto.",
+          "ar": "على الأقل الحد الائتماني العالي مش على الحساب الجاري ده، لكن على الحساب الفرعي."
+        },
+        {
+          "speaker": "B",
+          "de": "Achte auch darauf, den Überziehungszins zu vermeiden, sofern der Zahlungseingang verspätet kommt.",
+          "ar": "خلي بالك كمان تتجنب فايدة السحب على المكشوف لو تحويل الفلوس وصل متأخر."
+        },
+        {
+          "speaker": "A",
+          "de": "Genau! Für unsere nächste größere Geldanlage möchten wir einen Teil in Festgeld anlegen.",
+          "ar": "بالظبط! لاستثمارنا الكبير الجاي عايزين نحط جزء في وديعة ثابتة."
+        },
+        {
+          "speaker": "B",
+          "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
+          "ar": "فكرة حلوة! بس عند فتح الحساب المفروض الأول يتعمل فحص جدارة ائتمانية عادل."
+        },
+        {
+          "speaker": "A",
+          "de": "Und weißt du, ob die Bank bei Reisen in eine Fremdwährung hohe Gebühren für den Karteninhaber verlangt?",
+          "ar": "وتعرف لو البنك في السفر بعملة أجنبية بيطلب رسوم عالية من صاحب الكارت؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, das steht meistens in der Jahresabrechnung. Vergiss auch die Zahlungsfrist für deine Kreditrate nicht!",
+          "ar": "أيوه، ده غالباً بيكون مكتوب في كشف الحساب السنوي. وما تنساش مهلة السداد لقسط القرض بتاعك!"
+        },
+        {
+          "speaker": "A",
+          "de": "Keine Sorge, meine monatliche Sparrate ist im Finanzplan fest eingeplant.",
+          "ar": "ما تقلقش، قسط التحويش الشهري بتاعي متخطط له بشكل ثابت في الخطة المالية."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Hattest du vielleicht eine Teilzahlung vereinbart oder wurde der Sicherheitscode falsch eingegeben?",
-        "ar": "يمكن كنت اتفقت على دفع بالتقسيط ولا كود الأمان اتكتب غلط؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Nein, das betrifft unser Gemeinschaftskonto. Ich fürchte, ich muss sofort eine Kartensperrung veranlassen.",
-        "ar": "لأ، ده يخص حسابنا المشترك. خايف إني لازم فوراً أطلب إيقاف الكارت."
-      },
-      {
-        "speaker": "B",
-        "de": "Das wäre sicher besser, damit kein weiterer Buchungsbetrag ohne Erlaubnis abgebucht wird.",
-        "ar": "ده أكيد هيكون أحسن، عشان ما يتخصمش أي مبلغ تاني من غير إذن."
-      },
-      {
-        "speaker": "A",
-        "de": "Wenigstens liegt der hohe Kreditrahmen nicht bei diesem Girokonto, sondern auf dem Nebenkonto.",
-        "ar": "على الأقل الحد الائتماني العالي مش على الحساب الجاري ده، لكن على الحساب الفرعي."
-      },
-      {
-        "speaker": "B",
-        "de": "Achte auch darauf, den Überziehungszins zu vermeiden, sofern der Zahlungseingang verspätet kommt.",
-        "ar": "خلي بالك كمان تتجنب فايدة السحب على المكشوف لو تحويل الفلوس وصل متأخر."
-      },
-      {
-        "speaker": "A",
-        "de": "Genau! Für unsere nächste größere Geldanlage möchten wir einen Teil in Festgeld anlegen.",
-        "ar": "بالظبط! لاستثمارنا الكبير الجاي عايزين نحط جزء في وديعة ثابتة."
-      },
-      {
-        "speaker": "B",
-        "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
-        "ar": "فكرة حلوة! بس عند فتح الحساب المفروض الأول يتعمل فحص جدارة ائتمانية عادل."
-      },
-      {
-        "speaker": "A",
-        "de": "Und weißt du, ob die Bank bei Reisen in eine Fremdwährung hohe Gebühren für den Karteninhaber verlangt?",
-        "ar": "وتعرف لو البنك في السفر بعملة أجنبية بيطلب رسوم عالية من صاحب الكارت؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, das steht meistens in der Jahresabrechnung. Vergiss auch die Zahlungsfrist für deine Kreditrate nicht!",
-        "ar": "أيوه، ده غالباً بيكون مكتوب في كشف الحساب السنوي. وما تنساش مهلة السداد لقسط القرض بتاعك!"
-      },
-      {
-        "speaker": "A",
-        "de": "Keine Sorge, meine monatliche Sparrate ist im Finanzplan fest eingeplant.",
-        "ar": "ما تقلقش، قسط التحويش الشهري بتاعي متخطط له بشكل ثابت في الخطة المالية."
+        "titelDe": "Der Kredit",
+        "titelAr": "الحوار ٢ — القرض والفوائد",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "B",
+          "de": "Ich interessiere mich für einen Kredit.",
+          "ar": "مهتم بقرض."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie hoch soll die Summe sein?",
+          "ar": "المبلغ قد إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Zehn Tausend Euro über drei Jahre.",
+          "ar": "عشرة آلاف يورو على تلات سنين."
+        },
+        {
+          "speaker": "A",
+          "de": "Ihre Bonität sieht gut aus.",
+          "ar": "تقييمك الائتماني كويس."
+        },
+        {
+          "speaker": "B",
+          "de": "Welcher Zinssatz wäre möglich?",
+          "ar": "أنهي فايدة ممكنة؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Derzeit vier Komma zwei Prozent.",
+          "ar": "دلوقتي أربعة فاصلة اتنين في المية."
+        },
+        {
+          "speaker": "B",
+          "de": "Können Sie das schriftlich festhalten?",
+          "ar": "تقدر تكتب ده في عرض؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Selbstverständlich, ich schicke es heute.",
+          "ar": "طبعاً، هبعته النهاردة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -2575,61 +2899,115 @@ export const KURS_B2: KursLektion[] = [
       "Wiedervorlage",
       "Pünktlichkeit"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Durch die ständige Umbruchphase im Team ist unsere Planungssicherheit deutlich gesunken.",
-        "ar": "بسبب مرحلة التحول المستمرة في الفريق، ثبات التخطيط عندنا قلّ بوضوح."
+        "titelDe": "Alltag und Organisation (1)",
+        "titelAr": "الحوار ١ — تنظيم اليوم",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Durch die ständige Umbruchphase im Team ist unsere Planungssicherheit deutlich gesunken.",
+          "ar": "بسبب مرحلة التحول المستمرة في الفريق، ثبات التخطيط عندنا قلّ بوضوح."
+        },
+        {
+          "speaker": "B",
+          "de": "Da hast du recht! Ohne ein klares Zeitfenster besteht akuter Handlungsbedarf bei der Verteilung der Aufgaben.",
+          "ar": "عندك حق! من غير فترة زمنية واضحة فيه حاجة ملحة للتصرف في توزيع المهام."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich habe deshalb eine kurze Terminverschiebung vorgeschlagen, obwohl die Dringlichkeit eigentlich hoch ist.",
+          "ar": "عشان كده اقترحت تأجيل قصير للميعاد، رغم إن الاستعجال عالي فعلاً."
+        },
+        {
+          "speaker": "B",
+          "de": "Eine Fristverlängerung würde uns auch helfen, sofern die Kunden ihre Zusage heute noch schicken.",
+          "ar": "تمديد المهلة كمان هيساعدنا، بشرط إن العملاء يبعتوا موافقتهم النهاردة."
+        },
+        {
+          "speaker": "A",
+          "de": "Und falls eine unerwartete Absage kommt, greifen wir einfach auf unsere Ersatzliste zurück.",
+          "ar": "ولو جه إلغاء غير متوقع، هنرجع ببساطة لقائمة البدائل عندنا."
+        },
+        {
+          "speaker": "B",
+          "de": "Das beweist echte Anpassungsfähigkeit! Welche Zielsetzung verfolgen wir eigentlich im nächsten Monat?",
+          "ar": "ده بيثبت قدرة حقيقية على التكيف! إيه الهدف اللي بنسعى ليه أصلاً الشهر الجاي؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Eine sorgfältige Abwägung zeigt, dass Qualität und Pünktlichkeit die beste Entscheidungsgrundlage sind.",
+          "ar": "الموازنة الدقيقة بتبيّن إن الجودة والالتزام بالمواعيد هما أحسن أساس للقرار."
+        },
+        {
+          "speaker": "B",
+          "de": "Stimmt, diese Haltung hat auch eine positive Auswirkung auf die Aufmerksamkeit der ganzen Gruppe.",
+          "ar": "صح، الموقف ده كمان ليه تأثير إيجابي على انتباه المجموعة كلها."
+        },
+        {
+          "speaker": "A",
+          "de": "Wichtig ist nur, dass wir die Vorlaufzeit bei jedem neuen Terminslot nicht unterschätzen.",
+          "ar": "المهم بس إننا ما نستهينش بفترة التحضير المسبقة في كل ميعاد متاح جديد."
+        },
+        {
+          "speaker": "B",
+          "de": "Genau! Ich lege das Projekt direkt auf Wiedervorlage für Montag, sodass wir den Lösungsraum gemeinsam prüfen.",
+          "ar": "بالظبط! هحط المشروع فوراً في قائمة المتابعة ليوم الاتنين عشان نفحص مساحة الحلول سوا."
+        },
+        {
+          "speaker": "A",
+          "de": "Super, die Wechselwirkung zwischen guter Gewohnheit und klarer Struktur ist wirklich nicht zu übersehen.",
+          "ar": "ممتاز، التفاعل المتبادل بين العادة الكويسة والتنظيم الواضح فعلاً ما يتنكرش."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Da hast du recht! Ohne ein klares Zeitfenster besteht akuter Handlungsbedarf bei der Verteilung der Aufgaben.",
-        "ar": "عندك حق! من غير فترة زمنية واضحة فيه حاجة ملحة للتصرف في توزيع المهام."
-      },
-      {
-        "speaker": "A",
-        "de": "Ich habe deshalb eine kurze Terminverschiebung vorgeschlagen, obwohl die Dringlichkeit eigentlich hoch ist.",
-        "ar": "عشان كده اقترحت تأجيل قصير للميعاد، رغم إن الاستعجال عالي فعلاً."
-      },
-      {
-        "speaker": "B",
-        "de": "Eine Fristverlängerung würde uns auch helfen, sofern die Kunden ihre Zusage heute noch schicken.",
-        "ar": "تمديد المهلة كمان هيساعدنا، بشرط إن العملاء يبعتوا موافقتهم النهاردة."
-      },
-      {
-        "speaker": "A",
-        "de": "Und falls eine unerwartete Absage kommt, greifen wir einfach auf unsere Ersatzliste zurück.",
-        "ar": "ولو جه إلغاء غير متوقع، هنرجع ببساطة لقائمة البدائل عندنا."
-      },
-      {
-        "speaker": "B",
-        "de": "Das beweist echte Anpassungsfähigkeit! Welche Zielsetzung verfolgen wir eigentlich im nächsten Monat?",
-        "ar": "ده بيثبت قدرة حقيقية على التكيف! إيه الهدف اللي بنسعى ليه أصلاً الشهر الجاي؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Eine sorgfältige Abwägung zeigt, dass Qualität und Pünktlichkeit die beste Entscheidungsgrundlage sind.",
-        "ar": "الموازنة الدقيقة بتبيّن إن الجودة والالتزام بالمواعيد هما أحسن أساس للقرار."
-      },
-      {
-        "speaker": "B",
-        "de": "Stimmt, diese Haltung hat auch eine positive Auswirkung auf die Aufmerksamkeit der ganzen Gruppe.",
-        "ar": "صح، الموقف ده كمان ليه تأثير إيجابي على انتباه المجموعة كلها."
-      },
-      {
-        "speaker": "A",
-        "de": "Wichtig ist nur, dass wir die Vorlaufzeit bei jedem neuen Terminslot nicht unterschätzen.",
-        "ar": "المهم بس إننا ما نستهينش بفترة التحضير المسبقة في كل ميعاد متاح جديد."
-      },
-      {
-        "speaker": "B",
-        "de": "Genau! Ich lege das Projekt direkt auf Wiedervorlage für Montag, sodass wir den Lösungsraum gemeinsam prüfen.",
-        "ar": "بالظبط! هحط المشروع فوراً في قائمة المتابعة ليوم الاتنين عشان نفحص مساحة الحلول سوا."
-      },
-      {
-        "speaker": "A",
-        "de": "Super, die Wechselwirkung zwischen guter Gewohnheit und klarer Struktur ist wirklich nicht zu übersehen.",
-        "ar": "ممتاز، التفاعل المتبادل بين العادة الكويسة والتنظيم الواضح فعلاً ما يتنكرش."
+        "titelDe": "Der Tagesplan",
+        "titelAr": "الحوار ٢ — خطة اليوم",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Wie organisierst du deinen Tag?",
+          "ar": "بتنظم يومك إزاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Morgens die wichtigen Aufgaben, nachmittags Termine.",
+          "ar": "الصبح المهام المهمة، وبعد الضهر المواعيد."
+        },
+        {
+          "speaker": "A",
+          "de": "Und wenn etwas dazwischenkommt?",
+          "ar": "ولو حصل حاجة في النص؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Dann verschiebe ich das Unwichtige.",
+          "ar": "يبقى أأجل اللي مش مهم."
+        },
+        {
+          "speaker": "A",
+          "de": "Schaffst du alles?",
+          "ar": "بتخلص كل حاجة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nicht immer, aber ich plane Puffer ein.",
+          "ar": "مش دايماً، بس بسيب وقت احتياطي."
+        },
+        {
+          "speaker": "A",
+          "de": "Das sollte ich auch versuchen.",
+          "ar": "لازم أجرب ده أنا كمان."
+        },
+        {
+          "speaker": "B",
+          "de": "Fang mit einer Liste an.",
+          "ar": "ابدأ بقائمة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -2997,61 +3375,115 @@ export const KURS_B2: KursLektion[] = [
       "Schnittmuster",
       "Nahtzugabe"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Im Rahmen unseres neuen Ordnungssystems habe ich alle wichtigen Termine im Terminkalender aktualisiert.",
-        "ar": "في إطار نظام التنظيم الجديد بتاعنا حدّثت كل المواعيد المهمة في أجندة المواعيد."
+        "titelDe": "Alltag und Organisation (2)",
+        "titelAr": "الحوار ١ — المشاوير",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Im Rahmen unseres neuen Ordnungssystems habe ich alle wichtigen Termine im Terminkalender aktualisiert.",
+          "ar": "في إطار نظام التنظيم الجديد بتاعنا حدّثت كل المواعيد المهمة في أجندة المواعيد."
+        },
+        {
+          "speaker": "B",
+          "de": "Sehr gut! Dabei solltest du auch die Feiertagsregelung und die nächste Uhrenumstellung berücksichtigen.",
+          "ar": "كويس أوي! وفي ده المفروض تراعي كمان لائحة الأعياد وتغيير الساعة الجاي."
+        },
+        {
+          "speaker": "A",
+          "de": "Das habe ich bereits erledigt. Übrigens wurde der Fluchtweg heute geprüft, sodass der Notausgang frei bleibt.",
+          "ar": "خلصت ده بالفعل. وعلى فكرة مسار الهروب اتفحص النهاردة بحيث إن مخرج الطوارئ يفضل فاضي."
+        },
+        {
+          "speaker": "B",
+          "de": "Und stehen Feuerlöscher und Verbandskasten griffbereit? Die Sicherheit gehört ja zum Pflichtprogramm.",
+          "ar": "وهل طفاية الحريق وشنطة الإسعافات في متناول الإيد؟ الأمان طبعاً جزء من البرنامج الإلزامي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ja! Im Auto liegen außerdem Warndreieck, Warnweste und eine Schutzbrille für den Notfall.",
+          "ar": "أيوه! في العربية فيه كمان مثلث التحذير والفيست العاكس ونضارة الحماية للطوارئ."
+        },
+        {
+          "speaker": "B",
+          "de": "Vorbildlich! Auf der Straße ist ein ausreichender Sicherheitsabstand oft wichtiger als jede Geschwindigkeit.",
+          "ar": "مثالي! على الطريق مسافة الأمان الكافية غالباً أهم من أي سرعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Da stimme ich zu. Zu Hause haben wir jetzt sogar eine Alarmanlage und einen besseren Diebstahlschutz.",
+          "ar": "موافقك. في البيت عندنا دلوقتي حتى جهاز إنذار وحماية أحسن من السرقة."
+        },
+        {
+          "speaker": "B",
+          "de": "Braucht man dafür einen neuen Zugangscode? Ich hoffe, mein Hausschlüsselbund geht nie verloren!",
+          "ar": "لازم عشانها كود دخول جديد؟ أتمنى سلسلة مفاتيح البيت عمرها ما تضيع!"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, den Code bekommst du per Posteingang. Übrigens freut mich die Versöhnung nach eurer letzten Meinungsverschiedenheit.",
+          "ar": "أيوه، الكود هيوصلك في صندوق الوارد. وعلى فكرة فرحتليكم بالمصالحة بعد آخر خلاف رأي بينكم."
+        },
+        {
+          "speaker": "B",
+          "de": "Danke! Echte Hilfsbereitschaft und gutes Zeitmanagement helfen bei fast jeder Gewohnheitsänderung.",
+          "ar": "شكراً! الاستعداد الحقيقي للمساعدة وإدارة الوقت الكويسة بيساعدوا في كل تغيير للعادة تقريباً."
+        },
+        {
+          "speaker": "A",
+          "de": "Absolut! Und bevor ich den Schrank aufbaue, lese ich diesmal wirklich zuerst die Gebrauchsanweisung.",
+          "ar": "تماماً! وقبل ما أركّب الدولاب، هقرا المرة دي بجد دليل الاستخدام الأول."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Sehr gut! Dabei solltest du auch die Feiertagsregelung und die nächste Uhrenumstellung berücksichtigen.",
-        "ar": "كويس أوي! وفي ده المفروض تراعي كمان لائحة الأعياد وتغيير الساعة الجاي."
-      },
-      {
-        "speaker": "A",
-        "de": "Das habe ich bereits erledigt. Übrigens wurde der Fluchtweg heute geprüft, sodass der Notausgang frei bleibt.",
-        "ar": "خلصت ده بالفعل. وعلى فكرة مسار الهروب اتفحص النهاردة بحيث إن مخرج الطوارئ يفضل فاضي."
-      },
-      {
-        "speaker": "B",
-        "de": "Und stehen Feuerlöscher und Verbandskasten griffbereit? Die Sicherheit gehört ja zum Pflichtprogramm.",
-        "ar": "وهل طفاية الحريق وشنطة الإسعافات في متناول الإيد؟ الأمان طبعاً جزء من البرنامج الإلزامي."
-      },
-      {
-        "speaker": "A",
-        "de": "Ja! Im Auto liegen außerdem Warndreieck, Warnweste und eine Schutzbrille für den Notfall.",
-        "ar": "أيوه! في العربية فيه كمان مثلث التحذير والفيست العاكس ونضارة الحماية للطوارئ."
-      },
-      {
-        "speaker": "B",
-        "de": "Vorbildlich! Auf der Straße ist ein ausreichender Sicherheitsabstand oft wichtiger als jede Geschwindigkeit.",
-        "ar": "مثالي! على الطريق مسافة الأمان الكافية غالباً أهم من أي سرعة."
-      },
-      {
-        "speaker": "A",
-        "de": "Da stimme ich zu. Zu Hause haben wir jetzt sogar eine Alarmanlage und einen besseren Diebstahlschutz.",
-        "ar": "موافقك. في البيت عندنا دلوقتي حتى جهاز إنذار وحماية أحسن من السرقة."
-      },
-      {
-        "speaker": "B",
-        "de": "Braucht man dafür einen neuen Zugangscode? Ich hoffe, mein Hausschlüsselbund geht nie verloren!",
-        "ar": "لازم عشانها كود دخول جديد؟ أتمنى سلسلة مفاتيح البيت عمرها ما تضيع!"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, den Code bekommst du per Posteingang. Übrigens freut mich die Versöhnung nach eurer letzten Meinungsverschiedenheit.",
-        "ar": "أيوه، الكود هيوصلك في صندوق الوارد. وعلى فكرة فرحتليكم بالمصالحة بعد آخر خلاف رأي بينكم."
-      },
-      {
-        "speaker": "B",
-        "de": "Danke! Echte Hilfsbereitschaft und gutes Zeitmanagement helfen bei fast jeder Gewohnheitsänderung.",
-        "ar": "شكراً! الاستعداد الحقيقي للمساعدة وإدارة الوقت الكويسة بيساعدوا في كل تغيير للعادة تقريباً."
-      },
-      {
-        "speaker": "A",
-        "de": "Absolut! Und bevor ich den Schrank aufbaue, lese ich diesmal wirklich zuerst die Gebrauchsanweisung.",
-        "ar": "تماماً! وقبل ما أركّب الدولاب، هقرا المرة دي بجد دليل الاستخدام الأول."
+        "titelDe": "Termine verbinden",
+        "titelAr": "الحوار ٢ — ربط المواعيد",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die Termine für nächste Woche?",
+          "ar": "عندك مواعيد الأسبوع الجاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, Arzt am Montag, Amt am Mittwoch.",
+          "ar": "أيوه، دكتور الاثنين، مصلحة الأربع."
+        },
+        {
+          "speaker": "A",
+          "de": "Liegt beides weit auseinander?",
+          "ar": "الاتنين بعيد عن بعض؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, beide in der Innenstadt.",
+          "ar": "لأ، الاتنين في وسط البلد."
+        },
+        {
+          "speaker": "A",
+          "de": "Kannst du das verbinden?",
+          "ar": "تقدر تربطهم؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Gute Idee, ich mache alles an einem Tag.",
+          "ar": "فكرة حلوة، هعمل كل حاجة في يوم واحد."
+        },
+        {
+          "speaker": "A",
+          "de": "Brauchst du Unterlagen dafür?",
+          "ar": "محتاج أوراق؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, ich kopiere alles vorher.",
+          "ar": "أيوه، هصوّر كل حاجة قبلها."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -3419,61 +3851,115 @@ export const KURS_B2: KursLektion[] = [
       "Umweltinitiative",
       "Mülltrennungssystem"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Angesichts des fortschreitenden Klimawandels fragen sich viele, wie die Wärmewende gelingen kann.",
-        "ar": "في ظل التغير المناخي المتسارع، ناس كتير بتسأل إزاي التحول الحراري ممكن ينجح."
+        "titelDe": "Umwelt und Nachhaltigkeit (1)",
+        "titelAr": "الحوار ١ — الطاقة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Angesichts des fortschreitenden Klimawandels fragen sich viele, wie die Wärmewende gelingen kann.",
+          "ar": "في ظل التغير المناخي المتسارع، ناس كتير بتسأل إزاي التحول الحراري ممكن ينجح."
+        },
+        {
+          "speaker": "B",
+          "de": "Entscheidend ist, dass jedes Treibhausgas und jede unnötige Emission deutlich reduziert werden.",
+          "ar": "الحاسم إن كل غاز من غازات الدفيئة وكل انبعاث ملوش لازمة يقلّوا بوضوح."
+        },
+        {
+          "speaker": "A",
+          "de": "Leider führen Abholzung und hoher Ressourcenverbrauch gleichzeitig zu Dürre und Überschwemmung.",
+          "ar": "للأسف إزالة الغابات والاستهلاك العالي للموارد بيؤدوا في نفس الوقت لجفاف وفيضانات."
+        },
+        {
+          "speaker": "B",
+          "de": "Deshalb spielt die Kreislaufwirtschaft bei der Ressourcenschonung und Müllvermeidung eine zentrale Rolle.",
+          "ar": "عشان كده الاقتصاد الدائري بيلعب دور محوري في الحفاظ على الموارد وتقليل الزبالة."
+        },
+        {
+          "speaker": "A",
+          "de": "Wusstest du, dass sogar Mikroplastik unseren Wasserkreislauf und den Bodenschutz stark belastet?",
+          "ar": "كنت تعرف إن حتى الميكروبلاستيك بيأثر بشدة على دورة المياه وحماية التربة عندنا؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
+          "ar": "أيوه، وفي الوقت اللي المدن بتقلّل فيه استهلاك المية، لازم كمان حماية الأنواع تتقوى."
+        },
+        {
+          "speaker": "A",
+          "de": "Bei uns im Viertel wurde gerade eine neue Umweltinitiative mit einem strengen Mülltrennungssystem gestartet.",
+          "ar": "عندنا في الحي لسه بدأت مبادرة بيئية جديدة بنظام صارم لفصل القمامة."
+        },
+        {
+          "speaker": "B",
+          "de": "Großartig! Wenn wir zusätzlich LED-Strahler nutzen, fördern wir Energiegewinnung und Klimaneutralität.",
+          "ar": "رائع! لو استخدمنا كمان كشافات LED، بندعم إنتاج الطاقة والحياد المناخي."
+        },
+        {
+          "speaker": "A",
+          "de": "Hältst du den aktuellen Emissionsgrenzwert für die Industrie für streng genug?",
+          "ar": "هل شايف الحد الأقصى الحالي للانبعاثات في الصناعة صارم كفاية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, er sollte weiter verschärft werden, sofern die Umweltverträglichkeit langfristig gesichert bleiben soll.",
+          "ar": "لأ، المفروض يتشدّد أكتر، لو عايزين التوافق البيئي يفضل مضمون على المدى الطويل."
+        },
+        {
+          "speaker": "A",
+          "de": "Da bin ich ganz deiner Meinung — echte Nachhaltigkeit verlangt heute konsequentes Handeln.",
+          "ar": "موافقك تماماً في الرأي — الاستدامة الحقيقية بتحتاج النهاردة تصرف حازم."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Entscheidend ist, dass jedes Treibhausgas und jede unnötige Emission deutlich reduziert werden.",
-        "ar": "الحاسم إن كل غاز من غازات الدفيئة وكل انبعاث ملوش لازمة يقلّوا بوضوح."
-      },
-      {
-        "speaker": "A",
-        "de": "Leider führen Abholzung und hoher Ressourcenverbrauch gleichzeitig zu Dürre und Überschwemmung.",
-        "ar": "للأسف إزالة الغابات والاستهلاك العالي للموارد بيؤدوا في نفس الوقت لجفاف وفيضانات."
-      },
-      {
-        "speaker": "B",
-        "de": "Deshalb spielt die Kreislaufwirtschaft bei der Ressourcenschonung und Müllvermeidung eine zentrale Rolle.",
-        "ar": "عشان كده الاقتصاد الدائري بيلعب دور محوري في الحفاظ على الموارد وتقليل الزبالة."
-      },
-      {
-        "speaker": "A",
-        "de": "Wusstest du, dass sogar Mikroplastik unseren Wasserkreislauf und den Bodenschutz stark belastet?",
-        "ar": "كنت تعرف إن حتى الميكروبلاستيك بيأثر بشدة على دورة المياه وحماية التربة عندنا؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
-        "ar": "أيوه، وفي الوقت اللي المدن بتقلّل فيه استهلاك المية، لازم كمان حماية الأنواع تتقوى."
-      },
-      {
-        "speaker": "A",
-        "de": "Bei uns im Viertel wurde gerade eine neue Umweltinitiative mit einem strengen Mülltrennungssystem gestartet.",
-        "ar": "عندنا في الحي لسه بدأت مبادرة بيئية جديدة بنظام صارم لفصل القمامة."
-      },
-      {
-        "speaker": "B",
-        "de": "Großartig! Wenn wir zusätzlich LED-Strahler nutzen, fördern wir Energiegewinnung und Klimaneutralität.",
-        "ar": "رائع! لو استخدمنا كمان كشافات LED، بندعم إنتاج الطاقة والحياد المناخي."
-      },
-      {
-        "speaker": "A",
-        "de": "Hältst du den aktuellen Emissionsgrenzwert für die Industrie für streng genug?",
-        "ar": "هل شايف الحد الأقصى الحالي للانبعاثات في الصناعة صارم كفاية؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Nein, er sollte weiter verschärft werden, sofern die Umweltverträglichkeit langfristig gesichert bleiben soll.",
-        "ar": "لأ، المفروض يتشدّد أكتر، لو عايزين التوافق البيئي يفضل مضمون على المدى الطويل."
-      },
-      {
-        "speaker": "A",
-        "de": "Da bin ich ganz deiner Meinung — echte Nachhaltigkeit verlangt heute konsequentes Handeln.",
-        "ar": "موافقك تماماً في الرأي — الاستدامة الحقيقية بتحتاج النهاردة تصرف حازم."
+        "titelDe": "Ökostrom",
+        "titelAr": "الحوار ٢ — كهربا نظيفة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du den Stromanbieter gewechselt?",
+          "ar": "غيّرت شركة الكهربا؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, zu einem Anbieter mit Ökostrom.",
+          "ar": "أيوه، لشركة كهربا نظيفة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ist das teurer?",
+          "ar": "ده أغلى؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nur wenig, etwa fünf Euro im Monat.",
+          "ar": "شوية بس، حوالي خمسة يورو في الشهر."
+        },
+        {
+          "speaker": "A",
+          "de": "Und der Verbrauch?",
+          "ar": "والاستهلاك؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Wir sparen jetzt mit LED und Zeitschaltuhr.",
+          "ar": "بنوفر دلوقتي بـLED ومؤقت."
+        },
+        {
+          "speaker": "A",
+          "de": "Klingt sinnvoll.",
+          "ar": "ده منطقي."
+        },
+        {
+          "speaker": "B",
+          "de": "Kleinigkeiten summieren sich.",
+          "ar": "الحاجات الصغيرة بتتجمع."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -3841,61 +4327,115 @@ export const KURS_B2: KursLektion[] = [
       "Sehne",
       "Trommelfell"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Im neuen Klimaabkommen wird betont, dass die Energiewende ohne bessere Dämmstoffe kaum zu schaffen ist.",
-        "ar": "في اتفاقية المناخ الجديدة بيتم التأكيد إن تحول الطاقة صعب جداً يتحقق من غير مواد عزل أحسن."
+        "titelDe": "Umwelt und Nachhaltigkeit (2)",
+        "titelAr": "الحوار ١ — فرز الزبالة",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Im neuen Klimaabkommen wird betont, dass die Energiewende ohne bessere Dämmstoffe kaum zu schaffen ist.",
+          "ar": "في اتفاقية المناخ الجديدة بيتم التأكيد إن تحول الطاقة صعب جداً يتحقق من غير مواد عزل أحسن."
+        },
+        {
+          "speaker": "B",
+          "de": "Richtig! Deshalb beantragen viele Hauseigentümer einen Förderkredit für Solarthermie oder Fernwärme.",
+          "ar": "صح! عشان كده ملاك بيوت كتير بيقدموا على قرض دعم للطاقة الشمسية الحرارية أو التدفئة المركزية."
+        },
+        {
+          "speaker": "A",
+          "de": "Wird durch Naturstrom und eine strengere Abgasnorm die CO2-Bilanz tatsächlich verbessert?",
+          "ar": "هل فعلاً الكهرباء النظيفة ومعيار العوادم الأشد بيحسّنوا البصمة الكربونية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, allerdings muss auch der Plastikverbrauch sinken, indem wir konsequent auf ein Mehrwegsystem setzen.",
+          "ar": "أيوه، بس برضه استهلاك البلاستيك لازم يقل، من خلال إننا نعتمد بجدية على نظام العبوات القابلة لإعادة الاستخدام."
+        },
+        {
+          "speaker": "A",
+          "de": "Unser Pfandsystem funktioniert ja schon gut, und in die Wertstofftonne kommt nur richtig sortierter Müll.",
+          "ar": "نظام الوديعة على الزجاجات شغال عندنا كويس أصلاً، وفي سلة التدوير بيتحط بس الزبالة المفروزة صح."
+        },
+        {
+          "speaker": "B",
+          "de": "Für die Gärten empfehle ich außerdem einen Regenwasserspeicher, weil er den Gewässerschutz aktiv unterstützt.",
+          "ar": "للجناين بنصح كمان بخزان مياه مطر، عشان بيدعم حماية المياه بفاعلية."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie hängt das alles mit der Biodiversität zusammen?",
+          "ar": "ده كله مرتبط إزاي بالتنوع البيولوجي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Sobald wir unsere Klimabilanz verbessern, schützen wir Lebensräume seltener Arten wie Gürteltier, Schnabeltier oder Seepferdchen.",
+          "ar": "أول ما نحسّن رصيدنا المناخي، بنحمي مواطن أنواع نادرة زي المدرّع وخلد الماء وفرس البحر."
+        },
+        {
+          "speaker": "A",
+          "de": "Auch die Libellenlarve im Teich reagiert empfindlich auf schlechte Wasserqualität!",
+          "ar": "حتى يرقة اليعسوب في البركة بتتأثر بحساسية من جودة المية الوحشة!"
+        },
+        {
+          "speaker": "B",
+          "de": "Genau! Deshalb spielt frühe Umweltbildung eine wichtige Rolle bei der langfristigen Klimaanpassung.",
+          "ar": "بالظبط! عشان كده التعليم البيئي المبكر بيلعب دور مهم في التكيف المناخي على المدى الطويل."
+        },
+        {
+          "speaker": "A",
+          "de": "Wer im Labor an Dämmstoffen arbeitet, sollte übrigens immer passende Schutzkleidung tragen.",
+          "ar": "واللي بيشتغل في المعمل على مواد العزل، المفروض على فكرة يلبس دايماً ملابس وقاية مناسبة."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Richtig! Deshalb beantragen viele Hauseigentümer einen Förderkredit für Solarthermie oder Fernwärme.",
-        "ar": "صح! عشان كده ملاك بيوت كتير بيقدموا على قرض دعم للطاقة الشمسية الحرارية أو التدفئة المركزية."
-      },
-      {
-        "speaker": "A",
-        "de": "Wird durch Naturstrom und eine strengere Abgasnorm die CO2-Bilanz tatsächlich verbessert?",
-        "ar": "هل فعلاً الكهرباء النظيفة ومعيار العوادم الأشد بيحسّنوا البصمة الكربونية؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, allerdings muss auch der Plastikverbrauch sinken, indem wir konsequent auf ein Mehrwegsystem setzen.",
-        "ar": "أيوه، بس برضه استهلاك البلاستيك لازم يقل، من خلال إننا نعتمد بجدية على نظام العبوات القابلة لإعادة الاستخدام."
-      },
-      {
-        "speaker": "A",
-        "de": "Unser Pfandsystem funktioniert ja schon gut, und in die Wertstofftonne kommt nur richtig sortierter Müll.",
-        "ar": "نظام الوديعة على الزجاجات شغال عندنا كويس أصلاً، وفي سلة التدوير بيتحط بس الزبالة المفروزة صح."
-      },
-      {
-        "speaker": "B",
-        "de": "Für die Gärten empfehle ich außerdem einen Regenwasserspeicher, weil er den Gewässerschutz aktiv unterstützt.",
-        "ar": "للجناين بنصح كمان بخزان مياه مطر، عشان بيدعم حماية المياه بفاعلية."
-      },
-      {
-        "speaker": "A",
-        "de": "Wie hängt das alles mit der Biodiversität zusammen?",
-        "ar": "ده كله مرتبط إزاي بالتنوع البيولوجي؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Sobald wir unsere Klimabilanz verbessern, schützen wir Lebensräume seltener Arten wie Gürteltier, Schnabeltier oder Seepferdchen.",
-        "ar": "أول ما نحسّن رصيدنا المناخي، بنحمي مواطن أنواع نادرة زي المدرّع وخلد الماء وفرس البحر."
-      },
-      {
-        "speaker": "A",
-        "de": "Auch die Libellenlarve im Teich reagiert empfindlich auf schlechte Wasserqualität!",
-        "ar": "حتى يرقة اليعسوب في البركة بتتأثر بحساسية من جودة المية الوحشة!"
-      },
-      {
-        "speaker": "B",
-        "de": "Genau! Deshalb spielt frühe Umweltbildung eine wichtige Rolle bei der langfristigen Klimaanpassung.",
-        "ar": "بالظبط! عشان كده التعليم البيئي المبكر بيلعب دور مهم في التكيف المناخي على المدى الطويل."
-      },
-      {
-        "speaker": "A",
-        "de": "Wer im Labor an Dämmstoffen arbeitet, sollte übrigens immer passende Schutzkleidung tragen.",
-        "ar": "واللي بيشتغل في المعمل على مواد العزل، المفروض على فكرة يلبس دايماً ملابس وقاية مناسبة."
+        "titelDe": "Mülltrennung",
+        "titelAr": "الحوار ٢ — إعادة التدوير",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Wie trennt ihr den Müll?",
+          "ar": "بتفصلوا الزبالة إزاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Papier, Plastik, Glas und Restmüll.",
+          "ar": "ورق، بلاستيك، إزاز، وباقي."
+        },
+        {
+          "speaker": "A",
+          "de": "Ist das nicht aufwendig?",
+          "ar": "ده مش متعب؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Am Anfang ja, jetzt ist es Routine.",
+          "ar": "في الأول أيوه، دلوقتي بقى عادة."
+        },
+        {
+          "speaker": "A",
+          "de": "Und der Biomüll?",
+          "ar": "والزبالة العضوية؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Kommt in den Garten.",
+          "ar": "بتروح للجنينة."
+        },
+        {
+          "speaker": "A",
+          "de": "Ich sollte damit anfangen.",
+          "ar": "لازم أبدأ أنا كمان."
+        },
+        {
+          "speaker": "B",
+          "de": "Fang mit einer Tonne an.",
+          "ar": "ابدأ بسلة واحدة."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -4263,61 +4803,115 @@ export const KURS_B2: KursLektion[] = [
       "Pressesprecher",
       "Pressefreiheit"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Angesichts der täglichen Informationsflut wird Medienkompetenz immer wichtiger, damit wir Fakten richtig einordnen.",
-        "ar": "في ظل سيل المعلومات اليومي، الثقافة الإعلامية بتبقى أهم وأهم عشان نرتب الحقائق صح."
+        "titelDe": "Medien und Meinung (1)",
+        "titelAr": "الحوار ١ — الأخبار",
+        "bild": "/szenen/telefon.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Angesichts der täglichen Informationsflut wird Medienkompetenz immer wichtiger, damit wir Fakten richtig einordnen.",
+          "ar": "في ظل سيل المعلومات اليومي، الثقافة الإعلامية بتبقى أهم وأهم عشان نرتب الحقائق صح."
+        },
+        {
+          "speaker": "B",
+          "de": "Da hast du vollkommen recht! Ohne konsequente Quellenkritik verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit.",
+          "ar": "عندك حق تماماً! من غير نقد منهجي للمصادر حتى الصحافة الجادة بتفقد مصداقيتها بسرعة."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie siehst du das Verhältnis zwischen Pressefreiheit und strengem Datenschutz?",
+          "ar": "شايف إزاي العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Beides muss gewahrt werden, sodass weder der Informationszugang noch die Datensicherheit darunter leiden.",
+          "ar": "الاتنين لازم يتحافظ عليهم، بحيث لا الوصول للمعلومات ولا أمان البيانات يتضرروا."
+        },
+        {
+          "speaker": "A",
+          "de": "Übrigens hat der Pressesprecher unseres Verlags gestern eine klare Stellungnahme zur Netzneutralität veröffentlicht.",
+          "ar": "على فكرة المتحدث الإعلامي لدار النشر عندنا نشر امبارح بيان واضح عن حيادية الشبكة."
+        },
+        {
+          "speaker": "B",
+          "de": "Wurde dabei auch auf das Urheberrecht beim Streamingdienst eingegangen?",
+          "ar": "هل اتطرق فيه كمان لحقوق الملكية الفكرية على منصة البث؟"
+        },
+        {
+          "speaker": "A",
+          "de": "Ja, und in der anschließenden Berichterstattung wurde der ruhige Tonfall besonders gelobt.",
+          "ar": "أيوه، وفي التغطية الإعلامية اللي بعدها اتمدح جداً أسلوب الكلام الهادي."
+        },
+        {
+          "speaker": "B",
+          "de": "Das überrascht mich nicht, denn Körpersprache und feine Zwischentöne verhindern oft ein unnötiges Missverständnis.",
+          "ar": "ده مش مفاجئ بالنسبالي، عشان لغة الجسد والنبرات الخفية غالباً بتمنع سوء فهم ملوش لازمة."
+        },
+        {
+          "speaker": "A",
+          "de": "Im Wissenschaftsjournalismus achten gute Autoren deshalb auf präzise Formulierung und passende Wortwahl.",
+          "ar": "في الصحافة العلمية الكتّاب الكويسين عشان كده بيهتموا بالصياغة الدقيقة واختيار الكلمات المناسب."
+        },
+        {
+          "speaker": "B",
+          "de": "Stimmt! Eine offene Gesprächskultur fördert den Austausch, insbesondere wenn es um Verhandlungsgeschick geht.",
+          "ar": "صح! ثقافة الحوار المنفتحة بتدعم التبادل، خصوصاً لما الموضوع يتعلق بمهارة التفاوض."
+        },
+        {
+          "speaker": "A",
+          "de": "Und bevor ich mein altes Abonnement kündige, schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz.",
+          "ar": "وقبل ما ألغي اشتراكي القديم، هبعت الأول لدار النشر استفسار قصير عن الشفافية."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Da hast du vollkommen recht! Ohne konsequente Quellenkritik verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit.",
-        "ar": "عندك حق تماماً! من غير نقد منهجي للمصادر حتى الصحافة الجادة بتفقد مصداقيتها بسرعة."
-      },
-      {
-        "speaker": "A",
-        "de": "Wie siehst du das Verhältnis zwischen Pressefreiheit und strengem Datenschutz?",
-        "ar": "شايف إزاي العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Beides muss gewahrt werden, sodass weder der Informationszugang noch die Datensicherheit darunter leiden.",
-        "ar": "الاتنين لازم يتحافظ عليهم، بحيث لا الوصول للمعلومات ولا أمان البيانات يتضرروا."
-      },
-      {
-        "speaker": "A",
-        "de": "Übrigens hat der Pressesprecher unseres Verlags gestern eine klare Stellungnahme zur Netzneutralität veröffentlicht.",
-        "ar": "على فكرة المتحدث الإعلامي لدار النشر عندنا نشر امبارح بيان واضح عن حيادية الشبكة."
-      },
-      {
-        "speaker": "B",
-        "de": "Wurde dabei auch auf das Urheberrecht beim Streamingdienst eingegangen?",
-        "ar": "هل اتطرق فيه كمان لحقوق الملكية الفكرية على منصة البث؟"
-      },
-      {
-        "speaker": "A",
-        "de": "Ja, und in der anschließenden Berichterstattung wurde der ruhige Tonfall besonders gelobt.",
-        "ar": "أيوه، وفي التغطية الإعلامية اللي بعدها اتمدح جداً أسلوب الكلام الهادي."
-      },
-      {
-        "speaker": "B",
-        "de": "Das überrascht mich nicht, denn Körpersprache und feine Zwischentöne verhindern oft ein unnötiges Missverständnis.",
-        "ar": "ده مش مفاجئ بالنسبالي، عشان لغة الجسد والنبرات الخفية غالباً بتمنع سوء فهم ملوش لازمة."
-      },
-      {
-        "speaker": "A",
-        "de": "Im Wissenschaftsjournalismus achten gute Autoren deshalb auf präzise Formulierung und passende Wortwahl.",
-        "ar": "في الصحافة العلمية الكتّاب الكويسين عشان كده بيهتموا بالصياغة الدقيقة واختيار الكلمات المناسب."
-      },
-      {
-        "speaker": "B",
-        "de": "Stimmt! Eine offene Gesprächskultur fördert den Austausch, insbesondere wenn es um Verhandlungsgeschick geht.",
-        "ar": "صح! ثقافة الحوار المنفتحة بتدعم التبادل، خصوصاً لما الموضوع يتعلق بمهارة التفاوض."
-      },
-      {
-        "speaker": "A",
-        "de": "Und bevor ich mein altes Abonnement kündige, schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz.",
-        "ar": "وقبل ما ألغي اشتراكي القديم، هبعت الأول لدار النشر استفسار قصير عن الشفافية."
+        "titelDe": "Falschnachrichten",
+        "titelAr": "الحوار ٢ — الأخبار الكاذبة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Glaubst du alles, was im Netz steht?",
+          "ar": "بتصدق كل حاجة على النت؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Nein, ich prüfe die Quelle zuerst.",
+          "ar": "لأ، براجع المصدر الأول."
+        },
+        {
+          "speaker": "A",
+          "de": "Wie erkennst du Falschnachrichten?",
+          "ar": "بتعرف الأخبار الكاذبة إزاي؟"
+        },
+        {
+          "speaker": "B",
+          "de": "An reißerischen Überschriften und fehlenden Belegen.",
+          "ar": "من العناوين المثيرة وغياب المصادر."
+        },
+        {
+          "speaker": "A",
+          "de": "Und wenn du unsicher bist?",
+          "ar": "ولو مش متأكد؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Dann suche ich eine zweite Quelle.",
+          "ar": "يبقى أدور على مصدر تاني."
+        },
+        {
+          "speaker": "A",
+          "de": "Das sollte Schule machen.",
+          "ar": "لازم الناس تتعلم ده."
+        },
+        {
+          "speaker": "B",
+          "de": "Genau, kritisches Lesen hilft.",
+          "ar": "بالظبط، القراءة النقدية بتساعد."
+        },
+        ]
       }
     ],
     "abschnitte": [
@@ -4685,61 +5279,115 @@ export const KURS_B2: KursLektion[] = [
       "Reiseveranstalter",
       "Aufenthaltsdauer"
     ],
-    "dialog": [
+    "dialoge": [
       {
-        "speaker": "A",
-        "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-        "ar": "شفت عنوان المقال المبالغ فيه على بوابة الأخبار دي؟ ده شكله خبر كاذب."
+        "titelDe": "Medien und Meinung (2)",
+        "titelAr": "الحوار ١ — النقاش",
+        "bild": "/szenen/kurs.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
+          "ar": "شفت عنوان المقال المبالغ فيه على بوابة الأخبار دي؟ ده شكله خبر كاذب."
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, und es fehlte sogar jede Quellenangabe! Eine seriöse Nachrichtenagentur würde so etwas nie senden.",
+          "ar": "أيوه، وحتى كان ناقص أي ذكر للمصدر! وكالة أنباء جادة عمرها ما تبعت حاجة زي كده."
+        },
+        {
+          "speaker": "A",
+          "de": "Trotzdem schützt die Meinungsfreiheit auch kritische Beiträge, sofern sie einen klaren Quellennachweis haben.",
+          "ar": "مع ذلك حرية الرأي بتحمي كمان المقالات النقدية، بشرط يكون ليها إثبات مصدر واضح."
+        },
+        {
+          "speaker": "B",
+          "de": "Stimmt! Ich höre morgens lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature statt dem Nachrichtenticker.",
+          "ar": "صح! الصبح بفضل أسمع تقرير صوتي معمول ببحث كويس أو برنامج إذاعي بدل شريط الأخبار العاجلة."
+        },
+        {
+          "speaker": "A",
+          "de": "Mein altes Tageszeitungsabo habe ich durch eine Streamingplattform mit Sendungsarchiv ersetzt.",
+          "ar": "استبدلت اشتراكي القديم في الجرنال اليومي بمنصة بث فيها أرشيف برامج."
+        },
+        {
+          "speaker": "B",
+          "de": "Sehr praktisch! Auf dem Unternehmensblog wird heute übrigens über die neue Elternzeit diskutiert.",
+          "ar": "عملي جداً! على مدونة الشركة النهاردة على فكرة بيتناقشوا عن إجازة الأبوة/الأمومة الجديدة."
+        },
+        {
+          "speaker": "A",
+          "de": "Wirklich? Ich dachte, es ginge um die Verkehrsanbindung und das steigende Verkehrsaufkommen in der Stadt.",
+          "ar": "بجد؟ كنت فاكر الموضوع عن ربط المواصلات وحركة المرور المتزايدة في المدينة."
+        },
+        {
+          "speaker": "B",
+          "de": "Das war gestern im Magazinbeitrag! Ohne moderne Infrastruktur leidet sogar unsere Reisegewohnheit.",
+          "ar": "ده كان امبارح في تقرير المجلة! من غير بنية تحتية حديثة حتى عادة سفرنا بتتضرر."
+        },
+        {
+          "speaker": "A",
+          "de": "Jeder Mausklick auf dem Portal speichert Daten — hast du den Datenschutzhinweis genau gelesen?",
+          "ar": "كل نقرة ماوس على البوابة بتحفظ بيانات — قريت تنويه حماية البيانات بدقة؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, und vor einer Buchung beim Reiseveranstalter prüfe ich immer genau die Aufenthaltsdauer und alle Kosten.",
+          "ar": "أيوه، وقبل أي حجز مع شركة السياحة دايماً براجع بدقة مدة الإقامة وكل التكاليف."
+        },
+        {
+          "speaker": "A",
+          "de": "Vernünftig! Ein guter Archivbeitrag liefert oft mehr Ruhe als eine schnelle Pressemitteilung.",
+          "ar": "عاقل! مقال الأرشيف الكويس غالباً بيدي هدوء أكتر من بيان صحفي سريع."
+        },
+        ]
       },
       {
-        "speaker": "B",
-        "de": "Ja, und es fehlte sogar jede Quellenangabe! Eine seriöse Nachrichtenagentur würde so etwas nie senden.",
-        "ar": "أيوه، وحتى كان ناقص أي ذكر للمصدر! وكالة أنباء جادة عمرها ما تبعت حاجة زي كده."
-      },
-      {
-        "speaker": "A",
-        "de": "Trotzdem schützt die Meinungsfreiheit auch kritische Beiträge, sofern sie einen klaren Quellennachweis haben.",
-        "ar": "مع ذلك حرية الرأي بتحمي كمان المقالات النقدية، بشرط يكون ليها إثبات مصدر واضح."
-      },
-      {
-        "speaker": "B",
-        "de": "Stimmt! Ich höre morgens lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature statt dem Nachrichtenticker.",
-        "ar": "صح! الصبح بفضل أسمع تقرير صوتي معمول ببحث كويس أو برنامج إذاعي بدل شريط الأخبار العاجلة."
-      },
-      {
-        "speaker": "A",
-        "de": "Mein altes Tageszeitungsabo habe ich durch eine Streamingplattform mit Sendungsarchiv ersetzt.",
-        "ar": "استبدلت اشتراكي القديم في الجرنال اليومي بمنصة بث فيها أرشيف برامج."
-      },
-      {
-        "speaker": "B",
-        "de": "Sehr praktisch! Auf dem Unternehmensblog wird heute übrigens über die neue Elternzeit diskutiert.",
-        "ar": "عملي جداً! على مدونة الشركة النهاردة على فكرة بيتناقشوا عن إجازة الأبوة/الأمومة الجديدة."
-      },
-      {
-        "speaker": "A",
-        "de": "Wirklich? Ich dachte, es ginge um die Verkehrsanbindung und das steigende Verkehrsaufkommen in der Stadt.",
-        "ar": "بجد؟ كنت فاكر الموضوع عن ربط المواصلات وحركة المرور المتزايدة في المدينة."
-      },
-      {
-        "speaker": "B",
-        "de": "Das war gestern im Magazinbeitrag! Ohne moderne Infrastruktur leidet sogar unsere Reisegewohnheit.",
-        "ar": "ده كان امبارح في تقرير المجلة! من غير بنية تحتية حديثة حتى عادة سفرنا بتتضرر."
-      },
-      {
-        "speaker": "A",
-        "de": "Jeder Mausklick auf dem Portal speichert Daten — hast du den Datenschutzhinweis genau gelesen?",
-        "ar": "كل نقرة ماوس على البوابة بتحفظ بيانات — قريت تنويه حماية البيانات بدقة؟"
-      },
-      {
-        "speaker": "B",
-        "de": "Ja, und vor einer Buchung beim Reiseveranstalter prüfe ich immer genau die Aufenthaltsdauer und alle Kosten.",
-        "ar": "أيوه، وقبل أي حجز مع شركة السياحة دايماً براجع بدقة مدة الإقامة وكل التكاليف."
-      },
-      {
-        "speaker": "A",
-        "de": "Vernünftig! Ein guter Archivbeitrag liefert oft mehr Ruhe als eine schnelle Pressemitteilung.",
-        "ar": "عاقل! مقال الأرشيف الكويس غالباً بيدي هدوء أكتر من بيان صحفي سريع."
+        "titelDe": "Das Gegenargument",
+        "titelAr": "الحوار ٢ — الحجة المضادة",
+        "bild": "/szenen/vorstellen.webp",
+        "zeilen": [
+        {
+          "speaker": "A",
+          "de": "Hast du den Artikel gelesen?",
+          "ar": "قريت المقال؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, aber ich sehe das anders.",
+          "ar": "أيوه، بس أنا شايف غير كده."
+        },
+        {
+          "speaker": "A",
+          "de": "Was ist dein Gegenargument?",
+          "ar": "حجتك المضادة إيه؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Die Zahlen sind unvollständig.",
+          "ar": "الأرقام ناقصة."
+        },
+        {
+          "speaker": "A",
+          "de": "Hast du bessere Daten?",
+          "ar": "عندك أرقام أحسن؟"
+        },
+        {
+          "speaker": "B",
+          "de": "Ja, von einer Studie aus diesem Jahr.",
+          "ar": "أيوه، من دراسة السنة دي."
+        },
+        {
+          "speaker": "A",
+          "de": "Dann lass uns das vergleichen.",
+          "ar": "يبقى نقارنهم."
+        },
+        {
+          "speaker": "B",
+          "de": "Gern, sachlich bleibt es interessanter.",
+          "ar": "بكل سرور، الهدوء بيخلي النقاش أحلى."
+        },
+        ]
       }
     ],
     "abschnitte": [
