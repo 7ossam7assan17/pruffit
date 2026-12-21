@@ -79,7 +79,7 @@ export default function KartenClient() {
   }
 
   return (
-    <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
+    <main dir="rtl" className="bg-slate-50 text-slate-900">
       <PageHeader
         title="بطاقاتي"
         side={<AuthStatus />}
@@ -107,10 +107,17 @@ export default function KartenClient() {
 
         {ready && total === 0 && (
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-            <p className="text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-[var(--green)] underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-[var(--green)] underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
+            <p className="text-base font-bold text-slate-800">لسه مفيش بطاقات محفوظة</p>
+            <p className="mt-2 text-slate-600">لسه مفيش بطاقات. صحح موضوع في <Link href="/grader" className="text-[var(--green)] underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-[var(--green)] underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
             <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
               عندك النهاردة مجانًا: ٣ تصحيحات كتابة + قراءة من غير حد + نصين استماع.
             </p>
+            <Link
+              href="/lesen"
+              className="min-h-11 mt-4 inline-block rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
+            >
+              ابدأ من هنا — تدريب قراءة
+            </Link>
             <Link
               href="/preise"
               className="min-h-11 mt-4 inline-block rounded-xl border border-[var(--green)] px-4 py-2 text-sm font-semibold text-[var(--green)] hover:bg-[var(--icon-bg)]"

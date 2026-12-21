@@ -1347,6 +1347,11 @@ body[data-back="on"] .sticky.top-0 {
   border-inline-start: 3px solid var(--gold);
 }
 
+/* A jump to an anchor lands below the sticky header, not under it. */
+html {
+  scroll-padding-top: 84px;
+}
+
 /* The bar at the bottom is 62px tall and it floats over the page, so every
    page keeps room for it: the last card must sit above the bar, not under it. */
 :root {
