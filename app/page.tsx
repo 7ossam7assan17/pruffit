@@ -60,6 +60,12 @@ export default function HomePage() {
           <input type="search" name="q" placeholder="ابحث عن درس أو كلمة أو قاعدة" aria-label="ابحث عن درس أو كلمة أو قاعدة" />
         </form>
 
+        <figure className="app-hero">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/hero-pokal.webp" alt="كأس ذهبي وعليه علم ألمانيا وجنبه شهادة" width={1200} height={700} loading="eager" />
+          <figcaption>هدفك في الآخر: شهادة نجاح</figcaption>
+        </figure>
+
         <PlanCard />
 
         {NAV_GROUPS.map((group) => (

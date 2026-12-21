@@ -1638,3 +1638,7 @@ main,
 [data-theme="dark"] .dlg-line.is-b .dlg-name { color: var(--gold); }
 [data-theme="dark"] .dlg-line.is-b .dlg-body { border-left-color: var(--gold); }
 [data-theme="dark"] .dlg-ort { background: var(--paper-2); }
+
+.app-hero { position: relative; margin: 12px 0 4px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.app-hero img { display: block; width: 100%; height: auto; }
+.app-hero figcaption { position: absolute; inset-inline-start: 12px; bottom: 10px; background: rgba(255, 255, 255, .86); color: #1c2a22; font-size: 12px; font-weight: 800; padding: 4px 11px; border-radius: 999px; }
