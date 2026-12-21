@@ -19,7 +19,7 @@ export default function AppChrome() {
   const isLesson = /^\/kurs\/[^/]+$/.test(path);
   // A page that brings its own header (back, title, one side element) does not
   // get the plain strip as well.
-  const hasOwnHeader = /^\/(lesen|hoeren|karten|mein-plan|fortschritt|woerterbuch|fehlerheft|sprechen)(\/|$)/.test(path);
+  const hasOwnHeader = /^\/(lesen|hoeren|karten|mein-plan|fortschritt|woerterbuch|fehlerheft|sprechen|konto|schreiben)(\/|$)/.test(path);
 
   // The strip is in the flow, but a page's own sticky header has to know it is
   // there, or it parks on top of it while scrolling.

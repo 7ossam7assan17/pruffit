@@ -29,8 +29,8 @@ export default function SprechenPage() {
           href="/sprechen/aufgaben"
           className="flex items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-900"
         >
-          <span>مهام Sprechen بنفس صيغة الامتحان — Teil 1 و Teil 2 لكل مستوى</span>
-          <span aria-hidden>←</span>
+          <span className="min-w-0 flex-1 leading-6">مهام المحادثة بنفس صيغة الامتحان: الجزء الأول والجزء الثاني لكل مستوى</span>
+          <span className="shrink-0 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-bold text-white">افتح المهام</span>
         </Link>
       </div>
       <SprechenClient />

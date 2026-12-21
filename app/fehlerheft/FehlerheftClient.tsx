@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import PageHeader from "@/app/components/PageHeader";
 import {
   readFehler,
   reviewEntry,
@@ -89,17 +88,6 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
 
   return (
     <main dir="rtl" className={embedded ? "text-slate-900" : "min-h-screen bg-slate-50 pb-16 text-slate-900"}>
-      {!embedded && (
-        <PageHeader
-          title="دفتر الأخطاء"
-          crumbs={[
-            { href: "/", label: "الرئيسية" },
-            { href: "/mein-plan", label: "خطتي" },
-            { label: "دفتر الأخطاء" },
-          ]}
-        />
-      )}
-
       <div className={embedded ? "" : "mx-auto mt-6 max-w-3xl px-4"}>
         {mode === "list" && (
           <div className="space-y-4">
@@ -125,9 +113,33 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   راجع أخطائي
                 </button>
               ) : (
-                <p className="mt-4 rounded-xl bg-slate-50 p-4 text-sm text-slate-600">
-                  الدفتر فاضي. أول ما تغلط في سؤال في أي تدريب، هيتسجل هنا لوحده.
-                </p>
+                <div className="mt-4 rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-5">
+                  <p className="text-sm font-bold text-slate-800">الدفتر فاضي لسه</p>
+                  <p className="mt-2 max-w-[52ch] text-sm leading-6 text-slate-600">
+                    أي سؤال تغلط فيه في القراءة أو الاستماع أو الجرامر بيتسجل هنا لوحده، ومعاه إجابتك والصح وسببه.
+                    السؤال بيخرج لوحده لما تجاوب صح عليه مرتين ورا بعض.
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    <Link
+                      href="/lesen"
+                      className="inline-flex min-h-11 items-center rounded-xl bg-emerald-700 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-800"
+                    >
+                      ابدأ تدريب قراءة
+                    </Link>
+                    <Link
+                      href="/hoeren"
+                      className="inline-flex min-h-11 items-center rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100"
+                    >
+                      تدريب استماع
+                    </Link>
+                    <Link
+                      href="/grammatik"
+                      className="inline-flex min-h-11 items-center rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100"
+                    >
+                      تدريب جرامر
+                    </Link>
+                  </div>
+                </div>
               )}
             </div>
 

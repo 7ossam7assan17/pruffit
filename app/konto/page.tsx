@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-import MenuIcon, { ChevronLeft } from "@/app/components/home/MenuIcon";
+import PageHeader from "@/app/components/PageHeader";
+import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import ThemeToggle from "@/app/components/ThemeToggle";
 import { usePlanState } from "@/app/components/PlanState";
 import { supabase } from "@/lib/supabase";
@@ -40,20 +41,12 @@ export default function KontoPage() {
   return (
     <main dir="rtl" className="app-home">
       <div className="app-shell">
-        <header className="app-brand">
-          <div className="app-brand-wrap">
-            <Link href="/" className="app-brand-name" dir="ltr">
-              Prü<span>Fit</span>
-            </Link>
-            <span className="app-brand-rule" aria-hidden="true" />
-          </div>
-          <Link href="/" className="app-round" aria-label="رجوع للرئيسية">
-            <MenuIcon name="book-open" className="h-[18px] w-[18px]" />
-          </Link>
-        </header>
+        <PageHeader
+          title="حسابي"
+          crumbs={[{ href: "/", label: "الرئيسية" }, { label: "حسابي" }]}
+        />
 
         <section className="app-section">
-          <h1 className="app-section-title">حسابي</h1>
           <div className="app-card app-pad">
             {!ready ? (
               <p className="app-row-sub">بنجيب بيانات حسابك…</p>

@@ -1,6 +1,5 @@
 "use client";
 
-import PageHeader from "@/app/components/PageHeader";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -30,6 +29,17 @@ interface Machine {
 
 const SUGGESTIONS = ["Termin", "Wohnung", "Bewerbung", "Verspätung", "Behörde", "Krankenkasse"];
 
+// A page that opens on an empty search box needs something to press. These are
+// the themes a B1/B2 student meets every week, and every word here is in the
+// platform's own dictionary.
+const TOPICS: { title: string; words: string[] }[] = [
+  { title: "الشغل", words: ["Bewerbung", "Ausbildung", "Vertrag", "Termin"] },
+  { title: "السكن والفلوس", words: ["Miete", "Rechnung", "Konto", "Versicherung"] },
+  { title: "المدينة والبيئة", words: ["Umwelt", "Verkehr", "Nachbar", "Krankmeldung"] },
+];
+
+const LAST_KEY = "pruffit.dict.last";
+
 // One short Arabic line, only when a tap did not play the file.
 const REASONS: Record<string, string> = {
   quota: "خدمة الصوت مشغولة دلوقتي",
@@ -45,6 +55,15 @@ export default function WoerterbuchClient() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState<string | null>(null);
+  const [recent, setRecent] = useState<string[]>([]);
+
+  useEffect(() => {
+    try {
+      setRecent(JSON.parse(window.localStorage.getItem(LAST_KEY) ?? "[]"));
+    } catch {
+      setRecent([]);
+    }
+  }, []);
   const [voiceState, setVoiceState] = useState<"idle" | "loading" | "failed">("idle");
   const [voiceNote, setVoiceNote] = useState("");
   const [limitNote, setLimitNote] = useState("");
@@ -59,6 +78,14 @@ export default function WoerterbuchClient() {
   async function search(term: string) {
     const value = term.trim();
     if (!value) return;
+    try {
+      const list: string[] = JSON.parse(window.localStorage.getItem(LAST_KEY) ?? "[]");
+      const next = [value, ...list.filter((item) => item !== value)].slice(0, 5);
+      window.localStorage.setItem(LAST_KEY, JSON.stringify(next));
+      setRecent(next);
+    } catch {
+      // a browser with no storage still searches, it just does not remember
+    }
     const gate = await consumeLimit("woerterbuch");
     if (!gate.allowed) {
       setLimitNote(gate.message ?? "");
@@ -124,14 +151,6 @@ export default function WoerterbuchClient() {
 
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <PageHeader
-        title="القاموس الألماني العربي"
-        crumbs={[
-          { href: "/", label: "الرئيسية" },
-          { href: "/woerterbuch", label: "القاموس" },
-        ]}
-      />
-
       <div className="max-w-3xl mx-auto px-4 mt-8">
         <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">اكتب كلمة ألماني أو عربي، وخد معناها وأمثلتها.</p>
 
@@ -172,6 +191,59 @@ export default function WoerterbuchClient() {
             </button>
           ))}
         </div>
+
+        {!entry && !loading && (
+          <div className="mt-6 space-y-5">
+            {recent.length > 0 && (
+              <section>
+                <h2 className="mb-2 text-sm font-bold text-slate-800">آخر بحث</h2>
+                <div className="flex flex-wrap gap-2">
+                  {recent.map((word) => (
+                    <button
+                      key={word}
+                      type="button"
+                      onClick={() => {
+                        setQuery(word);
+                        void search(word);
+                      }}
+                      className="min-h-11 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs text-slate-700 transition hover:border-emerald-300 hover:text-emerald-800"
+                      dir="ltr"
+                    >
+                      {word}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <section>
+              <h2 className="mb-2 text-sm font-bold text-slate-800">مواضيع تبدأ بيها</h2>
+              <div className="grid gap-3 sm:grid-cols-3">
+                {TOPICS.map((topic) => (
+                  <div key={topic.title} className="rounded-2xl border border-slate-200 bg-white p-4">
+                    <p className="mb-2 text-xs font-bold text-slate-700">{topic.title}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {topic.words.map((word) => (
+                        <button
+                          key={word}
+                          type="button"
+                          onClick={() => {
+                            setQuery(word);
+                            void search(word);
+                          }}
+                          className="min-h-9 rounded-lg bg-slate-50 px-3 py-1.5 text-xs text-slate-700 transition hover:bg-emerald-50 hover:text-emerald-800"
+                          dir="ltr"
+                        >
+                          {word}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </div>
+        )}
 
         {error && <p className="mt-4 text-sm text-red-600 bg-red-50 p-4 rounded-xl">{error}</p>}
 

@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 
+import PageHeader from "@/app/components/PageHeader";
+
 export interface PublicSchreibenTask {
   id: string;
   level: "A1" | "A2" | "B1" | "B2";
@@ -22,24 +24,14 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
 
   return (
     <div className="pf-look min-h-screen">
-      <header className="bg-white border-b border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between gap-3">
-          <Link href="/" className="text-sm font-bold text-slate-800">
-            PrüFit
-          </Link>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link href="/grader" className="text-xs font-medium text-slate-600 hover:text-blue-600">
-              صحّح كتابتك
-            </Link>
-            <Link href="/lesen" className="text-xs font-medium text-slate-600 hover:text-blue-600">
-              محاكي القراءة
-            </Link>
-            <Link href="/hoeren" className="text-xs font-medium text-slate-600 hover:text-blue-600">
-              محاكي الاستماع
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PageHeader
+        title="مهام الكتابة"
+        crumbs={[
+          { href: "/", label: "الرئيسية" },
+          { href: "/kurs", label: "الدروس" },
+          { label: "مهام الكتابة" },
+        ]}
+      />
 
       <div className="max-w-4xl mx-auto px-4 mt-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6">
@@ -59,7 +51,7 @@ export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[
               </button>
             ))}
           </div>
-          <h1 className="text-lg font-bold">{list.length} مهمة كتابة — مستوى {level}</h1>
+          <p className="text-base font-bold">{list.length} مهمة كتابة — مستوى {level}</p>
           <p className="text-sm text-slate-600 mt-2 leading-relaxed">
             كل مهمة فيها الموقف بالألماني، والنقاط اللي لازم تغطيها، وأقل عدد كلمات. اكتب إجابتك الأول
             (على ورقة أو في المصحح)، وبعدين افتح الإجابة النموذجية وقارن.
