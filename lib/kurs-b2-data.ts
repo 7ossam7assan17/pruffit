@@ -5555,10 +5555,10 @@ export const KURS_B2: KursLektion[] = [
         "de": "Vergiss im Sommer auch Feige, Pflaume und Nektarine nicht — die schmecken regional am besten.",
         "ar": "وما تنساش في الصيف التين والبرقوق والنكتارين — طعمهم محلي بيبقى أحلى حاجة."
       },
-      {
+            {
         "speaker": "B",
-        "de": "Und beim Gemüse? Kochst du heute mit Aubergine, Zucchini und Blumenkohl?",
-        "ar": "وبالنسبة للخضار؟ هتطبخ النهاردة بباذنجان وكوسة وقرنبيط؟"
+        "de": "Kochst du heute mit Aubergine, Zucchini und Blumenkohl?",
+        "ar": "هتطبخ النهاردة بباذنجان وكوسة وقرنبيط؟"
       },
       {
         "speaker": "A",
@@ -6394,10 +6394,20 @@ export const KURS_B2: KursLektion[] = [
         "de": "Sehr vernünftig! Gerade im Auto nutze ich außerdem immer die Freisprechanlage, sodass beide Hände frei bleiben.",
         "ar": "عاقل جداً! بالذات في العربية بستخدم كمان دايماً السبيكر/الهاندفري عشان إيدي الاتنين يفضلوا فاضيين."
       },
+            {
+        "speaker": "A",
+        "de": "Hast du deinen Vertrag gewechselt?",
+        "ar": "غيّرت عقدك؟"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, letzten Monat.",
+        "ar": "أيوه، الشهر اللي فات."
+      },
       {
         "speaker": "A",
-        "de": "Hast du deinen Vertrag gewechselt? Wie lief die Rufnummernmitnahme ab?",
-        "ar": "غيّرت عقدك؟ نقل الرقم مشي إزاي؟"
+        "de": "Wie lief die Rufnummernmitnahme ab?",
+        "ar": "ونقل الرقم مشي إزاي؟"
       },
       {
         "speaker": "B",
@@ -7243,10 +7253,10 @@ export const KURS_B2: KursLektion[] = [
         "de": "Wir sind gestern über einen hohen Gebirgspass gefahren und haben am Meer sogar die Gezeiten beobachtet.",
         "ar": "عدّينا امبارح من ممر جبلي عالي وراقبنا كمان عند البحر المد والجزر."
       },
-      {
+            {
         "speaker": "B",
-        "de": "Und zu Hause? Kümmerst du dich am Wochenende um deinen Garten?",
-        "ar": "وفي البيت؟ بتهتم في الويك إند بحديقتك؟"
+        "de": "Kümmerst du dich am Wochenende um deinen Garten?",
+        "ar": "بتهتم في الويك إند بحديقتك؟"
       },
       {
         "speaker": "A",

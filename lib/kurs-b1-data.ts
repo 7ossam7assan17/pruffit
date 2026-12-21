@@ -2587,10 +2587,20 @@ export const KURS_B1: KursLektion[] = [
         "de": "Ja, ich habe sofort dort angerufen, weil das Haus direkt neben dem Rathaus liegt.",
         "ar": "أيوه، اتصلت بيهم فوراً عشان البيت جنب مبنى البلدية مباشرة."
       },
+            {
+        "speaker": "A",
+        "de": "Und hat es geklappt?",
+        "ar": "ونجحت؟"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, endlich!",
+        "ar": "أيوه، أخيراً!"
+      },
       {
         "speaker": "A",
-        "de": "Und hat es geklappt? Kannst du dir die Zimmer heute Abend ansehen?",
-        "ar": "ونجحت؟ تقدر تشوف الأوض النهاردة بالليل؟"
+        "de": "Kannst du dir die Zimmer heute Abend ansehen?",
+        "ar": "تقدر تشوف الأوض النهاردة بالليل؟"
       },
       {
         "speaker": "B",
@@ -3426,10 +3436,20 @@ export const KURS_B1: KursLektion[] = [
         "de": "Ich muss heute noch kurz einkaufen gehen, weil ich fast kein Essen mehr im Kühlschrank habe.",
         "ar": "لازم النهاردة أروح أشتري شوية حاجات بسرعة عشان معنديش أكل تقريباً في التلاجة."
       },
+            {
+        "speaker": "B",
+        "de": "Hast du deine Bankomat-Karte dabei?",
+        "ar": "معاك كارت البنك؟"
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, immer.",
+        "ar": "أيوه، دايماً."
+      },
       {
         "speaker": "B",
-        "de": "Hast du deine Bankomat-Karte dabei? Oder zahlst du lieber bar?",
-        "ar": "معاك كارت البنك؟ ولا بتفضل تدفع كاش؟"
+        "de": "Zahlst du lieber bar?",
+        "ar": "بتفضل تدفع كاش؟"
       },
       {
         "speaker": "A",
@@ -5139,10 +5159,15 @@ export const KURS_B1: KursLektion[] = [
         "de": "Da hast du recht. Heute habe ich aber sogar eine ausgezeichnete Stelle als Aushilfe im Ausland gefunden.",
         "ar": "عندك حق. بس النهاردة لقيت حتى شغلانة ممتازة كمساعد في الخارج."
       },
-      {
+            {
         "speaker": "A",
-        "de": "Echt? Willst du deshalb bald ausziehen und eine eigene Wohnung suchen?",
-        "ar": "بجد؟ عايز عشان كده تنقل قريب وتدور على شقة لوحدك؟"
+        "de": "Willst du deshalb bald ausziehen?",
+        "ar": "عشان كده عايز تنقل قريب؟"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, und eine eigene Wohnung suchen.",
+        "ar": "أيوه، وأدور على شقة لوحدي."
       },
       {
         "speaker": "B",
@@ -7264,10 +7289,20 @@ export const KURS_B1: KursLektion[] = [
         "de": "Stimmt! Ich habe mich lange bemüht, das alte Problem mit meinem Fahrrad zu lösen.",
         "ar": "صح! حاولت كتير أوي أحل المشكلة القديمة بتاعت عجلتي."
       },
+            {
+        "speaker": "B",
+        "de": "Und hat es geklappt?",
+        "ar": "ونجحت؟"
+      },
+      {
+        "speaker": "A",
+        "de": "Ja!",
+        "ar": "أيوه!"
+      },
       {
         "speaker": "B",
-        "de": "Und hat es geklappt? Bist du bereits fertig?",
-        "ar": "ونجحت؟ خلّصت بالفعل؟"
+        "de": "Bist du bereits fertig?",
+        "ar": "خلّصت بالفعل؟"
       },
       {
         "speaker": "A",
