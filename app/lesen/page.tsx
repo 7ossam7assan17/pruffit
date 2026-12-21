@@ -16,6 +16,7 @@ import { BANK17_LESEN } from "@/lib/bank17-lesen";
 import { BANK18_LESEN } from "@/lib/bank18-lesen";
 import { BANK19_LESEN } from "@/lib/bank19-lesen";
 import { BANK20_LESEN } from "@/lib/bank20-lesen";
+import { BANK21_LESEN } from "@/lib/bank21-lesen";
 
 import LesenClient, { type PublicTest } from "./LesenClient";
 
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
 // The answer key stays on the server: the browser gets the passage, the
 // questions and the options, and asks for the key after it answers.
 function publicTests(): PublicTest[] {
-  return [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN, ...BANK2_LESEN, ...BANK3_LESEN, ...BANK4_LESEN, ...BANK6_LESEN, ...BANK13_LESEN, ...BANK14_LESEN, ...BANK15_LESEN, ...BANK16_LESEN, ...BANK17_LESEN, ...BANK18_LESEN, ...BANK19_LESEN, ...BANK20_LESEN].map((test) => ({
+  return [...READING_TESTS, ...READING_EXTRA, ...READING_EXTRA_3, ...BANK_LESEN, ...BANK2_LESEN, ...BANK3_LESEN, ...BANK4_LESEN, ...BANK6_LESEN, ...BANK13_LESEN, ...BANK14_LESEN, ...BANK15_LESEN, ...BANK16_LESEN, ...BANK17_LESEN, ...BANK18_LESEN, ...BANK19_LESEN, ...BANK20_LESEN, ...BANK21_LESEN].map((test) => ({
     id: test.id,
     level: test.level,
     part: test.part,

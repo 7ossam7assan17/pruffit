@@ -1,0 +1,65 @@
+// The course as the book builds it: one lesson per chapter of the book the level
+// follows (Netzwerk neu A1/A2/B1, Aspekte neu B2). The older lessons are not
+// deleted: each one keeps its id and slug, and its words, dialogue, notes and
+// questions are carried into the chapter that owns it. That is why an old link
+// still opens, and why nothing a student already practised disappears.
+
+import { KURS_LEKTIONEN, type KursAbschnitt, type KursDialogZeile, type KursFrage, type KursKonjugation, type KursLektion } from "./kurs";
+import { CHAPTERS, LESSON_TO_CHAPTER } from "./chapters";
+
+const slugify = (text: string) =>
+  text
+    .toLowerCase()
+    .replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+function merge(chapterId: string, level: string, nummer: number, titelDe: string, titelAr: string): KursLektion {
+  const sources = KURS_LEKTIONEN.filter((lektion) => LESSON_TO_CHAPTER[lektion.id] === chapterId);
+
+  const kern: string[] = [];
+  const extra: string[] = [];
+  const dialog: KursDialogZeile[] = [];
+  const abschnitte: KursAbschnitt[] = [];
+  const konjugation: KursKonjugation[] = [];
+  const fragen: KursFrage[] = [];
+
+  for (const source of sources) {
+    // Nothing is dropped: a word that two lessons share is still the same word
+    // the student met twice, so the chapter keeps both lists as they were.
+    kern.push(...source.kern);
+    extra.push(...source.extra);
+    dialog.push(...source.dialog);
+    abschnitte.push(...source.abschnitte);
+    for (const verb of source.konjugation) if (!konjugation.some((item) => item.verb === verb.verb)) konjugation.push(verb);
+    fragen.push(...source.fragen);
+  }
+
+  return {
+    id: chapterId,
+    slug: `${chapterId}-${slugify(titelDe)}`,
+    nummer,
+    titelAr,
+    titelDe,
+    kern,
+    extra,
+    dialog,
+    abschnitte,
+    konjugation,
+    fragen,
+  };
+}
+
+export const KURS_CHAPTERS: KursLektion[] = CHAPTERS.map((chapter) =>
+  merge(chapter.id, chapter.level, chapter.nummer, chapter.titelDe, chapter.titelAr),
+);
+
+export function chapterBySlug(slug: string): KursLektion | undefined {
+  return KURS_CHAPTERS.find((chapter) => chapter.slug === slug);
+}
+
+/** The chapter a lesson id belongs to, or undefined for an unknown id. */
+export function chapterOfLesson(lessonId: string): KursLektion | undefined {
+  const chapterId = LESSON_TO_CHAPTER[lessonId];
+  return chapterId ? KURS_CHAPTERS.find((chapter) => chapter.id === chapterId) : undefined;
+}
