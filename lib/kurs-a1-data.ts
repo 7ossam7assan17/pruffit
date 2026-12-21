@@ -145,9 +145,13 @@ export const KURS_A1: KursLektion[] = [
     nummer: 1,
     titelAr: "التحيات والتعريف بالنفس",
     titelDe: "Begrüßung und Person",
-    kern: ["Adresse", "Alter", "Ausland", "Ehefrau", "Frau", "Geburtsjahr", "Geburtstag", "Hausfrau", "Herr", "Land", "Name", "Nummer", "Schalter", "Sprache", "Vorname", "ankommen", "bekommen", "bitte", "bitter", "danken"],
-    extra: ["entschuldigen", "hallo", "heißen", "kommen", "mitkommen", "telefonieren", "tschüss", "willkommen", "wohnen", "Führung", "Kugelschreiber", "Pause"],
+    kern: ["Adresse", "Alter", "Ausland", "Ehefrau", "Frau", "Geburtsjahr", "Geburtstag", "Hausfrau", "Herr", "Land", "Name", "Nummer", "Schalter", "Sprache", "Vorname", "ankommen", "bekommen", "bitte", "bitter", "danken", "Guten Tag", "Guten Morgen", "Guten Abend", "Gute Nacht", "Auf Wiedersehen", "Deutschland", "Österreich", "Schweiz", "Ägypten", "Deutsch", "Arabisch", "Englisch", "Sprache", "E-Mail-Adresse"],
+    extra: ["entschuldigen", "hallo", "heißen", "kommen", "mitkommen", "telefonieren", "tschüss", "willkommen", "wohnen", "Führung", "Kugelschreiber", "Pause", "E-Mail", "Telefonnummer"],
     dialog: [
+      { speaker: "A", de: "Hallo Nina! Wie geht's?", ar: "أهلاً يا نينا! إزيك؟" },
+      { speaker: "B", de: "Danke, sehr gut! Und dir?", ar: "شكراً، كويس جداً! وإنت؟" },
+      { speaker: "A", de: "Guten Tag, wie geht es Ihnen?", ar: "نهارك سعيد، إزيك حضرتك؟" },
+      { speaker: "B", de: "Danke, gut. Und Ihnen?", ar: "شكراً، كويس. وحضرتك؟" },
       { speaker: "A", de: "Hallo und herzlich willkommen! Wie heißen Sie, bitte?", ar: "أهلاً وسهلاً! اسم حضرتك إيه لو سمحت؟" },
       { speaker: "B", de: "Hallo! Mein Name ist Karim Mansour. Mein Vorname ist Karim.", ar: "أهلاً! اسمي كريم منصور. اسمي الأول كريم." },
       { speaker: "A", de: "Danke, Herr Mansour. Woher kommen Sie und in welchem Land wohnen Sie?", ar: "شكراً يا أستاذ منصور. حضرتك منين وساكن في أنهي بلد؟" },
@@ -159,6 +163,10 @@ export const KURS_A1: KursLektion[] = [
       { speaker: "A", de: "Der Schalter ist dort nach der Pause wieder auf.", ar: "الشباك هناك هيفتح تاني بعد الاستراحة." },
       { speaker: "B", de: "Vielen Dank! Kommen Sie morgen zur Führung mit? Tschüss!", ar: "ألف شكر! هتيجي بكرة معانا الجولة؟ سلام!" },
       { speaker: "A", de: "Ja, ich komme gerne mit! Tschüss, Herr Mansour!", ar: "أيوه، هاجي بكل سرور! سلام يا أستاذ منصور!" },
+      { speaker: "A", de: "Sprechen Sie auch Englisch oder nur Arabisch?", ar: "بتتكلم إنجليزي كمان ولا عربي بس؟" },
+      { speaker: "B", de: "Ich spreche Arabisch, Deutsch und ein bisschen Englisch.", ar: "بتكلم عربي وألماني وشوية إنجليزي." },
+      { speaker: "A", de: "Und wie ist Ihre E-Mail-Adresse?", ar: "وإيميل حضرتك إيه؟" },
+      { speaker: "B", de: "Karim ät beispiel Punkt de. Danke und auf Wiedersehen!", ar: "كريم آت بيسشبيل نقطة دي إي. شكراً ومع السلامة!" },
     ],
     abschnitte: [
       { punktAr: "في الألماني الفعل دايماً بيقف في المركز التاني في الجملة العادية.", beispiele: [{ de: "Ich wohne jetzt in Kairo.", ar: "أنا ساكن دلوقتي في القاهرة." }, { de: "Heute kommt mein Freund an.", ar: "النهاردة صاحبي بيوصل." }] },
@@ -166,6 +174,67 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "للسؤال عن البلد الأصلي بنستخدم Woher ودايماً بيجي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "حضرتك منين أصلاً؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو جاي من برّه البلد." }] },
       { punktAr: "الأسماء في الألماني كلها بتبدأ بحرف كبير زي Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي حلوة جداً." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "معاك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen بينفصل: mit بتروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "هتيجي معانا النهاردة بالليل؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو بيحب ييجي معانا في البريك." }] },
+      {
+        punktAr: "السؤال بـ W: أول كلمة W-Wort (Wie, Wo, Woher, Was, Wer)، وبعدها الفعل على طول، وبعدها الشخص.",
+        beispiele: [
+          { de: "Wie heißen Sie?", ar: "اسم حضرتك إيه؟" },
+          { de: "Woher kommen Sie?", ar: "حضرتك منين؟" },
+          { de: "Wo wohnen Sie?", ar: "حضرتك ساكن فين؟" },
+          { de: "Was sprechen Sie?", ar: "بتتكلم أنهي لغة؟" },
+        ],
+      },
+      {
+        punktAr: "الجملة العادية (Aussagesatz): الفاعل أول، والفعل تاني دايماً، وبعدها باقي الجملة.",
+        beispiele: [
+          { de: "Ich komme aus Ägypten.", ar: "أنا من مصر." },
+          { de: "Meine Adresse ist Parkstraße 12.", ar: "عنواني شارع بارك ١٢." },
+          { de: "Sie wohnt in Berlin.", ar: "هي ساكنة في برلين." },
+        ],
+      },
+      {
+        punktAr: "الفعل المنتظم مع الضمائر: ich komme، du kommst، er/sie/es kommt، wir kommen، ihr kommt، sie/Sie kommen. وفيه أفعال بتغيّر حرف العلة: sprechen ← du sprichst، er spricht.",
+        beispiele: [
+          { de: "Ich komme aus Kairo, und du kommst aus Bonn.", ar: "أنا من القاهرة، وإنت من بون." },
+          { de: "Wir wohnen in Hamburg.", ar: "إحنا ساكنين في هامبورج." },
+          { de: "Sprichst du Deutsch?", ar: "بتتكلم ألماني؟" },
+          { de: "Er spricht sehr gut Arabisch.", ar: "هو بيتكلم عربي كويس جداً." },
+        ],
+      },
+      {
+        punktAr: "البلاد واللغات: من بلد بنقول aus، وساكن في بلد بنقول in. وفيه بلاد بأداة: in der Schweiz، in der Türkei.",
+        beispiele: [
+          { de: "Ich komme aus Ägypten.", ar: "أنا من مصر." },
+          { de: "Ich wohne in Deutschland.", ar: "أنا ساكن في ألمانيا." },
+          { de: "Sie wohnt in der Schweiz.", ar: "هي ساكنة في سويسرا." },
+          { de: "Ich spreche Arabisch und ein bisschen Englisch.", ar: "بتكلم عربي وشوية إنجليزي." },
+        ],
+      },
+      {
+        punktAr: "الأرقام لحد ٢٠ في درس الحروف، ورقم التليفون بنقوله رقم رقم، وبنقول @ = ät و . = Punkt في الإيميل.",
+        beispiele: [
+          { de: "Meine Nummer ist 0176 44 32 10.", ar: "رقمي ٠١٧٦ ٤٤ ٣٢ ١٠." },
+          { de: "Sieben und zwölf ist neunzehn.", ar: "سبعة واتناشر يساوي تسعتاشر." },
+          { de: "Meine E-Mail-Adresse ist karim ät beispiel Punkt de.", ar: "إيميلي: كريم آت بيسشبيل نقطة دي إي." },
+        ],
+      },
+      {
+        punktAr: "في الألماني طريقتين للتحية: رسمي مع الغرب (Guten Tag / Guten Morgen) وبنقول Ihnen، وودي مع الأصحاب (Hallo) وبنقول dir.",
+        beispiele: [
+          { de: "Guten Tag, wie geht es Ihnen?", ar: "نهارك سعيد، إزيك حضرتك؟" },
+          { de: "Hallo Nina! Wie geht's dir?", ar: "أهلاً يا نينا! إزيك؟" },
+          { de: "Auf Wiedersehen, Herr Hansen.", ar: "مع السلامة يا أستاذ هانسن (رسمي)." },
+          { de: "Tschüss, bis bald!", ar: "سلام، أشوفك قريب (ودي)." },
+        ],
+      },
+      {
+        punktAr: "لو مفهمتش حاجة، دي الجمل اللي بتقولها: Wie bitte? / Entschuldigung, noch einmal bitte. / Das verstehe ich nicht. / Bitte ein bisschen langsamer.",
+        beispiele: [
+          { de: "Wie bitte? Können Sie das wiederholen?", ar: "معلش؟ ممكن تعيد تاني؟" },
+          { de: "Entschuldigung, noch einmal bitte.", ar: "معلش، تاني لو سمحت." },
+          { de: "Das verstehe ich nicht.", ar: "ده أنا مش فاهمه." },
+          { de: "Bitte ein bisschen langsamer.", ar: "بالراحة شوية لو سمحت." },
+        ],
+      },
     ],
     konjugation: [
       { verb: "heißen", ich: "heiße", du: "heißt", er: "heißt", wir: "heißen", ihr: "heißt", sie: "heißen" },
@@ -184,6 +253,11 @@ export const KURS_A1: KursLektion[] = [
       { q: "Wo wohnt Karim Mansour jetzt?", options: ["In Ägypten", "In Berlin", "In München", "In Hamburg"], optionsAr: ["في مصر", "في برلين", "في ميونخ", "في هامبورج"], correct: 1, whyWrong: ["هو من مصر أصلاً بس ساكن في برلين", "", "مذكرتش في الحوار", "مذكرتش في الحوار"], typ: "dialog" },
       { q: "Wann ist der Schalter wieder auf?", options: ["Am Sonntag", "Morgen früh", "Nach der Pause", "Um acht Uhr"], optionsAr: ["يوم الحد", "بكرة الصبح", "بعد الاستراحة", "الساعة تمانية"], correct: 2, whyWrong: ["مذكرتش يوم الأحد", "الجولة هي اللي بكرة", "", "مذكرتش الساعة في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'wir'-Form von 'wohnen'?", options: ["wohne", "wohnen", "wohnst", "wohnt"], optionsAr: ["بسكن (أنا)", "بيسكنوا (هم)", "بتسكن (انت)", "بيسكن (هو)"], correct: 1, whyWrong: ["ده تصريف ich", "", "ده تصريف du", "ده تصريف er أو ihr"], typ: "verb" },
+      { q: "Wie fragt man höflich nach dem Namen?", options: ["Woher kommen Sie?", "Wie heißen Sie?", "Wo wohnen Sie?", "Was sprechen Sie?"], optionsAr: ["حضرتك منين؟", "اسم حضرتك إيه؟", "حضرتك ساكن فين؟", "بتتكلم أنهي لغة؟"], correct: 1, whyWrong: ["ده سؤال عن البلد", "", "ده سؤال عن السكن", "ده سؤال عن اللغة"], typ: "regel" },
+      { q: "Ich ___ aus Ägypten, aber ich wohne in Berlin.", options: ["komme", "kommt", "kommen", "kommst"], optionsAr: ["باجي (أنا)", "بيجي (هو)", "بييجوا (هم)", "بتيجي (أنت)"], correct: 0, whyWrong: ["", "ده تصريف er/sie/es", "ده تصريف wir/sie", "ده تصريف du"], typ: "verb" },
+      { q: "Welcher Satz ist richtig?", options: ["Ich komme aus Deutschland.", "Komme ich aus Deutschland.", "Aus Deutschland ich komme.", "Ich aus Deutschland komme."], optionsAr: ["الترتيب صح", "ده ترتيب سؤال", "الفعل لازم يبقى تاني", "الفعل اتأخر"], correct: 0, whyWrong: ["", "ده ترتيب سؤال مش جملة", "الفعل لازم يقف في المركز التاني", "الفعل لازم يقف تاني مش آخر"], typ: "regel" },
+      { q: "Wie sagt man „@“ auf Deutsch?", options: ["ät", "Punkt", "Strich", "Raute"], optionsAr: ["آت", "نقطة", "شرطة", "هاش"], correct: 0, whyWrong: ["", "ده معناه نقطة", "دي شرطة", "ده الهاش"], typ: "wort" },
+      { q: "Am ersten Tag im Kurs: Was sagst du dem Lehrer?", options: ["Guten Tag, ich heiße Karim.", "Gute Nacht, ich heiße Karim.", "Tschüss, ich heiße Karim.", "Auf Wiedersehen, ich heiße Karim."], optionsAr: ["نهارك سعيد، اسمي كريم", "تصبح على خير، اسمي كريم", "سلام، اسمي كريم", "مع السلامة، اسمي كريم"], correct: 0, whyWrong: ["", "دي وقت النوم", "دي وقت المشي", "دي وقت الوداع"], typ: "dialog" },
     ],
   },
   {

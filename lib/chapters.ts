@@ -67,7 +67,7 @@ export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwe
 export const LESSON_TO_CHAPTER: Record<string, string> = {
  "a1-00": "a1-01",
  "a1-01": "a1-01",
- "a1-02": "a1-01",
+ "a1-02": "a1-05",
  "a1-03": "a1-05",
  "a1-04": "a1-04",
  "a1-05": "a1-11",
