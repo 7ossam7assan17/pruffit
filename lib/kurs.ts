@@ -46,6 +46,8 @@ export interface KursFrageMitKey extends KursFrage {
 
 export interface KursLektion {
   id: string;
+  /** Who speaks, so the same character keeps the same face in every chapter. */
+  personen?: { A?: string; B?: string };
   slug: string;
   nummer: number;
   titelAr: string;

@@ -142,11 +142,12 @@ export const KURS_A1: KursLektion[] = [
   {
     id: "a1-01",
     slug: "a1-01-begruessung-und-person",
+    personen: { A: "ليلى", B: "توبياس" },
     nummer: 1,
     titelAr: "التحيات والتعريف بالنفس",
     titelDe: "Begrüßung und Person",
-    kern: ["Adresse", "Alter", "Ausland", "Ehefrau", "Frau", "Geburtsjahr", "Geburtstag", "Hausfrau", "Herr", "Land", "Name", "Nummer", "Schalter", "Sprache", "Vorname", "ankommen", "bekommen", "bitte", "bitter", "danken", "Guten Tag", "Guten Morgen", "Guten Abend", "Gute Nacht", "Auf Wiedersehen", "Deutschland", "Österreich", "Schweiz", "Ägypten", "Deutsch", "Arabisch", "Englisch", "Sprache", "E-Mail-Adresse"],
-    extra: ["entschuldigen", "hallo", "heißen", "kommen", "mitkommen", "telefonieren", "tschüss", "willkommen", "wohnen", "Führung", "Kugelschreiber", "Pause", "E-Mail", "Telefonnummer"],
+    kern: ["Adresse", "Alter", "Ausland", "Ehefrau", "Frau", "Geburtsjahr", "Geburtstag", "Hausfrau", "Herr", "Land", "Name", "Nummer", "Schalter", "Sprache", "Vorname", "ankommen", "bekommen", "bitte", "bitter", "danken", "Guten Tag", "Guten Morgen", "Guten Abend", "Gute Nacht", "Auf Wiedersehen", "Deutschland", "Österreich", "Schweiz", "Ägypten", "Deutsch", "Arabisch", "Englisch", "Sprache", "E-Mail-Adresse", "Bulgarisch", "Indonesisch", "Italienisch", "Japanisch", "Russisch", "Serbisch", "Türkisch", "Ungarisch", "Spanisch", "Französisch", "Portugiesisch", "Polnisch", "Rätoromanisch", "international", "Algerien", "Brasilien", "Japan", "USA", "Griechenland", "Italien", "Mexiko", "Portugal", "Thailand", "Polen", "Russland", "Spanien", "Türkei", "Ukraine", "Entschuldigung", "ganz", "sehr", "ein bisschen", "langsam", "nicht", "noch einmal", "formell", "informell", "mein", "dein", "dir", "auch", "Person", "Situation", "Nachname", "Antwort", "Gespräch", "Dialog", "Interview", "Partner", "Partnerin", "Wort", "Stadt", "Text", "Punkt", "minus", "Unterstrich", "Handynummer", "null", "sechzehn", "ciao", "andere", "welche", "verschieden", "Kranke"],
+    extra: ["entschuldigen", "hallo", "heißen", "kommen", "mitkommen", "telefonieren", "tschüss", "willkommen", "wohnen", "Führung", "Kugelschreiber", "Pause", "E-Mail", "Telefonnummer", "grüßen", "sagen", "schreiben", "hören", "lesen", "spielen", "fragen", "machen", "können", "bekannt", "Befinden", "zuerst", "man", "variieren", "zuordnen", "sammeln", "notieren", "reagieren", "raten", "Tabelle", "Kursplakat", "Kindergarten", "Koffer", "Flasche", "Handtuch", "Nudel", "Würstchen", "Butterbrot", "Autobahn", "Reiseführer", "Reiseführerin", "zusammengehören", "Würstel", "darauf", "mitlesen", "sprechen", "dann", "Übung"],
     dialog: [
       { speaker: "A", de: "Guten Morgen! Ich bin Leila. Und Sie?", ar: "صباح الخير! أنا ليلى. وحضرتك؟" },
       { speaker: "B", de: "Guten Morgen, Leila. Mein Name ist Tobias Kern.", ar: "صباح الخير يا ليلى. اسمي توبياس كيرن." },

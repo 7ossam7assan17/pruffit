@@ -1560,3 +1560,26 @@ main,
   color: var(--ink-soft);
 }
 .lesson-listen { justify-content: center; }
+
+/* The chapter's situation as a flat picture, and one face per speaker. Both are
+   inline SVG in the brand colours: no download, sharp at any size, and the same
+   look in every chapter. */
+.kurs-scene {
+  margin: 0 0 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-2);
+  line-height: 0;
+}
+.kurs-scene svg { display: block; width: 100%; height: auto; }
+.kurs-avatar {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--line-soft);
+}
+.kurs-avatar svg { display: block; width: 100%; height: 100%; }

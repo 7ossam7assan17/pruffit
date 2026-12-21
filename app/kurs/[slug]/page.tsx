@@ -17,6 +17,8 @@ import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
 import KursQuiz from "./KursQuiz";
 import KursWoerter, { type KursWort } from "./KursWoerter";
+import KursScene from "@/app/components/kurs/KursScene";
+import KursAvatar from "@/app/components/kurs/KursAvatar";
 
 const BASE = "https://pruffit.vercel.app";
 interface PageProps {
@@ -140,6 +142,7 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${lektion.dialog.length} جمل`,
               inhalt: (
                 <div>
+                  <KursScene lektionId={lektion.id} titel={lektion.titelAr} />
                   <div className="lesson-listen">
                     <span>اسمع الحوار كامل بصوتين</span>
                     <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
@@ -149,6 +152,10 @@ export default async function LektionPage({ params }: PageProps) {
                       <li key={index} className="lesson-line">
                         <div className="flex items-start gap-2">
                           <div className="flex flex-none flex-col items-center gap-1">
+                            <KursAvatar
+                              name={lektion.personen?.[zeile.speaker] ?? `${lektion.id}-${zeile.speaker}`}
+                              label={zeile.speaker}
+                            />
                             <AudioButton text={zeile.de} label="اسمع" compact />
                             <span className={`lesson-voice ${zeile.speaker === "A" ? "" : "is-b"}`}>
                               {zeile.speaker}
