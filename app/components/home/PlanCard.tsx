@@ -91,7 +91,7 @@ export default function PlanCard() {
     <section className={`plan-card${settings ? "" : " plan-card-empty"}`} aria-label="خطة اليوم">
       <div className="plan-top">
         <div>
-          <h2 className="plan-title">خطتك النهاردة</h2>
+          <h1 className="plan-title">خطتك النهاردة</h1>
           <p className="plan-line">
             {!ready ? (
               "بنجهز خطة النهاردة…"

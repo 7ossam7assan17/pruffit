@@ -70,14 +70,9 @@ for (const file of files) {
   }
 }
 
-// 4 — every page needs an h1.
-for (const file of walk(path.join(ROOT, "app"))) {
-  if (!file.endsWith("page.tsx")) continue;
-  const text = fs.readFileSync(file, "utf8");
-  results.checks += 1;
-  const hasHeading = /<h1|PageIntro|title=/.test(text);
-  if (!hasHeading) results.warnings.push(`${path.relative(ROOT, file)}: مفيش عنوان واضح`);
-}
+// 4 — no h1 rule here: most pages mount their heading from a client component,
+// so reading the file alone only produces noise. The h1 check runs against the
+// rendered pages instead.
 
 // 5 — prices and durations must come from lib/plans.ts.
 const plans = fs.readFileSync(path.join(ROOT, "lib", "plans.ts"), "utf8");
