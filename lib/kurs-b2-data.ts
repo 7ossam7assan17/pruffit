@@ -3596,7 +3596,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Regenschirmständer هذا مكان تضع فيه المظلة",
+          "Regenschirmständer هذا مكان وضع المظلة",
           "Verbandskasten للجروح لا للحريق",
           "Zugangscode رمز سري للدخول"
         ],
@@ -3885,7 +3885,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
-          "ar": "نعم، وبينما تقلّل المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
+          "ar": "نعم، وفيما تقلّل المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
         },
         {
           "speaker": "A",
@@ -4812,12 +4812,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Angesichts der täglichen Informationsflut wird Medienkompetenz immer wichtiger, damit wir Fakten richtig einordnen.",
-          "ar": "في ظل سيل المعلومات اليومي، الثقافة الإعلامية بتبقى أهم وأهم عشان نرتب الحقائق صح."
+          "ar": "في ظل سيل المعلومات اليومي، تصبح الثقافة الإعلامية أكثر أهمية لنرتب الحقائق صحيحًا."
         },
         {
           "speaker": "B",
           "de": "Da hast du vollkommen recht! Ohne konsequente Quellenkritik verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit.",
-          "ar": "عندك حق تماماً! من غير نقد منهجي للمصادر حتى الصحافة الجادة بتفقد مصداقيتها بسرعة."
+          "ar": "أنت محق تمامًا! من غير نقد منهجي للمصادر حتى الصحافة الجادة تفقد مصداقيتها بسرعة."
         },
         {
           "speaker": "A",
@@ -4837,32 +4837,32 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wurde dabei auch auf das Urheberrecht beim Streamingdienst eingegangen?",
-          "ar": "هل اتطرق فيه كمان لحقوق الملكية الفكرية على منصة البث؟"
+          "ar": "هل تطرّق أيضًا إلى حقوق الملكية الفكرية على منصة البث؟"
         },
         {
           "speaker": "A",
           "de": "Ja, und in der anschließenden Berichterstattung wurde der ruhige Tonfall besonders gelobt.",
-          "ar": "أيوه، وفي التغطية الإعلامية اللي بعدها اتمدح جداً أسلوب الكلام الهادي."
+          "ar": "نعم، وفي التغطية الإعلامية التالية اُمدح جدًا أسلوب الكلام الهادئ."
         },
         {
           "speaker": "B",
           "de": "Das überrascht mich nicht, denn Körpersprache und feine Zwischentöne verhindern oft ein unnötiges Missverständnis.",
-          "ar": "ده مش مفاجئ بالنسبالي، عشان لغة الجسد والنبرات الخفية غالباً بتمنع سوء فهم ملوش لازمة."
+          "ar": "هذا ليس مفاجئًا بالنسبة لي، لأن لغة الجسد والنبرات الخفية غالبًا تمنع سوء فهم لا لزوم له."
         },
         {
           "speaker": "A",
           "de": "Im Wissenschaftsjournalismus achten gute Autoren deshalb auf präzise Formulierung und passende Wortwahl.",
-          "ar": "في الصحافة العلمية الكتّاب الكويسين عشان كده بيهتموا بالصياغة الدقيقة واختيار الكلمات المناسب."
+          "ar": "في الصحافة العلمية يهتم الكتاب الجيدون لهذا السبب بالصياغة الدقيقة واختيار الكلمات المناسب."
         },
         {
           "speaker": "B",
           "de": "Stimmt! Eine offene Gesprächskultur fördert den Austausch, insbesondere wenn es um Verhandlungsgeschick geht.",
-          "ar": "صح! ثقافة الحوار المنفتحة بتدعم التبادل، خصوصاً لما الموضوع يتعلق بمهارة التفاوض."
+          "ar": "صحيح! ثقافة الحوار المنفتحة تدعم التبادل، خصوصًا حين يتعلق الموضوع بمهارة التفاوض."
         },
         {
           "speaker": "A",
           "de": "Und bevor ich mein altes Abonnement kündige, schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz.",
-          "ar": "وقبل ما ألغي اشتراكي القديم، هبعت الأول لدار النشر استفسار قصير عن الشفافية."
+          "ar": "وقبل أن ألغي اشتراكي القديم، سأرسل أولًا إلى دار النشر استفسارًا قصيرًا عن الشفافية."
         },
         ]
       },
@@ -4874,7 +4874,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Glaubst du alles, was im Netz steht?",
-          "ar": "بتصدق كل حاجة على النت؟"
+          "ar": "هل تصدق كل شيء على الإنترنت؟"
         },
         {
           "speaker": "B",
@@ -4884,7 +4884,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie erkennst du Falschnachrichten?",
-          "ar": "بتعرف الأخبار الكاذبة إزاي؟"
+          "ar": "كيف تعرف الأخبار الكاذبة؟"
         },
         {
           "speaker": "B",
@@ -4894,7 +4894,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und wenn du unsicher bist?",
-          "ar": "ولو مش متأكد؟"
+          "ar": "ولو لم تكن متأكدًا؟"
         },
         {
           "speaker": "B",
@@ -4904,19 +4904,19 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das sollte Schule machen.",
-          "ar": "لازم الناس تتعلم ده."
+          "ar": "يجب أن يتعلم الناس هذا."
         },
         {
           "speaker": "B",
           "de": "Genau, kritisches Lesen hilft.",
-          "ar": "بالظبط، القراءة النقدية بتساعد."
+          "ar": "بالضبط، القراءة النقدية تساعد."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الربط المزدوج weder ... noch معناه لا ... ولا، وبنستخدمه للنفي المزدوج الراقي في B2.",
+        "punktAr": "الربط المزدوج weder ... noch معناه لا ... ولا، ونستخدمه للنفي المزدوج الراقي في B2.",
         "beispiele": [
           {
             "de": "Weder die Presse noch der Verlag wollten sich äußern.",
@@ -4933,7 +4933,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Auf diese Rückfrage wurde schnell eingegangen.",
-            "ar": "اتم الرد/التطرق للاستفسار ده بسرعة."
+            "ar": "تمت الإجابة عن هذا الاستفسار/التطرق إليه بسرعة."
           },
           {
             "de": "In der Sitzung wurde über Transparenz gesprochen.",
@@ -4942,15 +4942,15 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل leiden بياخد unter + Dativ لما نتكلم عن معاناة أو تضرر بسبب شيء.",
+        "punktAr": "الفعل leiden يأخذ unter + Dativ حين نتكلم عن معاناة أو تضرر بسبب شيء.",
         "beispiele": [
           {
             "de": "Die Glaubwürdigkeit leidet unter Fehlern.",
-            "ar": "المصداقية بتتضرر بسبب الأخطاء."
+            "ar": "المصداقية تتضرر بسبب الأخطاء."
           },
           {
             "de": "Der Austausch leidet unter Missverständnissen.",
-            "ar": "التبادل بيتضرر بسبب سوء الفهم."
+            "ar": "التبادل يتضرر بسبب سوء الفهم."
           }
         ]
       },
@@ -4959,11 +4959,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Datenschutz regelt, wer Daten nutzen darf.",
-            "ar": "حماية البيانات بتنظم مين يحقله يستخدم البيانات."
+            "ar": "حماية البيانات تنظّم من يحق له استخدام البيانات."
           },
           {
             "de": "Datensicherheit schützt Server vor Angriffen.",
-            "ar": "أمان البيانات بيحمي السيرفرات من الهجمات."
+            "ar": "أمان البيانات يحمي السيرفرات من الهجمات."
           }
         ]
       }
@@ -5025,7 +5025,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "",
           "Netzneutralität مبدأ تقني للإنترنت",
-          "Öffentlichkeitsarbeit ده شغل العلاقات العامة والتسويق",
+          "Öffentlichkeitsarbeit هذا عمل العلاقات العامة والتسويق",
           "Körpersprache لغة الحركة والإيماءات"
         ],
         "typ": "wort"
@@ -5046,10 +5046,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Missverständnis يعني فهم غلط",
-          "Abonnement يعني اشتراك دوري",
+          "Missverständnis تعني فهمًا خاطئًا",
+          "Abonnement تعني اشتراكًا دوريًا",
           "",
-          "Verhandlungsgeschick يعني شطارة في النقاش"
+          "Verhandlungsgeschick تعني مهارة في التفاوض"
         ],
         "typ": "wort"
       },
@@ -5070,7 +5070,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Zwischenton معنى مبطّن",
-          "Pressesprecher ده الشخص المسؤول عن الإعلام",
+          "Pressesprecher هذا الشخص المسؤول عن الإعلام",
           "Streamingdienst لبث الفيديو أو الصوت",
           ""
         ],
@@ -5115,9 +5115,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "وجود noch في النص التاني بيفرض weder",
-          "وجود noch في النص التاني بيفرض weder",
-          "وجود noch في النص التاني بيفرض weder",
+          "وجود noch في النص الثاني يفرض weder",
+          "وجود noch في النص الثاني يفرض weder",
+          "وجود noch في النص الثاني يفرض weder",
           ""
         ],
         "typ": "regel"
@@ -5138,9 +5138,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الفعل leiden بياخد دايماً unter + Dativ للمتسبب في الضرر",
-          "الفعل leiden بياخد دايماً unter + Dativ للمتسبب في الضرر",
-          "الفعل leiden بياخد دايماً unter + Dativ للمتسبب في الضرر",
+          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
+          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
+          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
           ""
         ],
         "typ": "regel"
@@ -5161,10 +5161,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الفعل eingehen بمعنى يتطرق لنقطة بياخد دايماً auf + Akkusativ",
-          "الفعل eingehen بمعنى يتطرق لنقطة بياخد دايماً auf + Akkusativ",
+          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ",
+          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ",
           "",
-          "الفعل eingehen بمعنى يتطرق لنقطة بياخد دايماً auf + Akkusativ"
+          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -5288,12 +5288,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-          "ar": "شفت عنوان المقال المبالغ فيه على بوابة الأخبار دي؟ ده شكله خبر كاذب."
+          "ar": "هل رأيت عنوان المقال المبالغ فيه على بوابة الأخبار هذه؟ هذا يبدو خبرًا كاذبًا."
         },
         {
           "speaker": "B",
           "de": "Ja, und es fehlte sogar jede Quellenangabe! Eine seriöse Nachrichtenagentur würde so etwas nie senden.",
-          "ar": "أيوه، وحتى كان ناقص أي ذكر للمصدر! وكالة أنباء جادة عمرها ما تبعت حاجة زي كده."
+          "ar": "نعم، وحتى كان ناقصًا أي ذكر للمصدر! وكالة أنباء جادة لا ترسل شيئًا كهذا أبدًا."
         },
         {
           "speaker": "A",
@@ -5774,7 +5774,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gut, dass wir einen gut sortierten Werkzeugkoffer mit Schraubenzieher, Zange und Schraubenschlüssel haben!",
-          "ar": "جيد أن لدينا صندوق عدة مرتب فيه مفك وزرجينة ومفتاح ربط!"
+          "ar": "جيد أن لدينا صندوق عدة مرتب يحتوي على مفك وزرجينة ومفتاح ربط!"
         },
         {
           "speaker": "B",
@@ -5814,7 +5814,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Perfekt! Ein bisschen Spülmittel und ein mildes Reinigungsmittel reichen dann völlig aus.",
-          "ar": "مثالي! قليل من صابون الأطباق ومنظف خفيف سيكفيان حينها تمامًا."
+          "ar": "مثالي! قليل من صابون الأطباق ومنظف خفيف سيكفيان عند ذلك تمامًا."
         },
         ]
       },
@@ -5856,27 +5856,27 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das hoffe ich auch.",
-          "ar": "ده اللي بتمناه."
+          "ar": "هذا ما أتمناه."
         },
         {
           "speaker": "B",
           "de": "Sonst lohnt sich ein neuer Hahn.",
-          "ar": "غير كده يبقى حنفية جديدة أوفر."
+          "ar": "وإلا فحنفية جديدة أوفر."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة damit بتوضح الغرض، ومع المبني للمجهول (kein Kabel getroffen wird) بتدل على هدف وقائي.",
+        "punktAr": "الأداة damit توضح الغرض، ومع المبني للمجهول (kein Kabel getroffen wird) تدل على هدف وقائي.",
         "beispiele": [
           {
             "de": "Ich messe mit dem Maßband, damit es genau passt.",
-            "ar": "بقيس بشريط القياس عشان تظبط بالظبط."
+            "ar": "أقيس بشريط القياس لتكون مضبوطة بالضبط."
           },
           {
             "de": "Achte beim Bohren auf, damit keine Leitung beschädigt wird.",
-            "ar": "خد بالك وإنت بتخرّم عشان ما يتضررش أي سلك."
+            "ar": "احرص وأنت تثقب ألا يتضرر أي سلك."
           }
         ]
       },
@@ -5889,7 +5889,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Wir achten beim Kauf auf die Reparaturfreundlichkeit.",
-            "ar": "بنراعي وقت الشراء سهولة التصليح."
+            "ar": "نراعي وقت الشراء سهولة الإصلاح."
           }
         ]
       },
@@ -5898,24 +5898,24 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Wartung des Geräts erfolgt einmal jährlich.",
-            "ar": "صيانة الجهاز بتتم مرة في السنة."
+            "ar": "صيانة الجهاز تُجرى مرة في السنة."
           },
           {
             "de": "Das fehlende Ersatzteil wurde sofort bestellt.",
-            "ar": "قطعة الغيار الناقصة اتطلبت فوراً."
+            "ar": "قطعة الغيار الناقصة طُلبت فورًا."
           }
         ]
       },
       {
-        "punktAr": "المفعلات والأدوات: der Schraubenzieher (مفك)، die Zange (بنسة)، die Wasserwaage (ميزان مية)، die Säge (منشار).",
+        "punktAr": "المفعلات والأدوات: der Schraubenzieher (مفك)، die Zange (زرجينة)، die Wasserwaage (ميزان ماء)، die Säge (منشار).",
         "beispiele": [
           {
             "de": "Ohne Wasserwaage hängt das Bild oft schief.",
-            "ar": "من غير ميزان مية الصورة غالباً بتتعلق مايلة."
+            "ar": "من غير ميزان ماء غالبًا تعلق الصورة مائلة."
           },
           {
             "de": "Mit der Zange löst er die feste Mutter.",
-            "ar": "بالبنسة بيفك الصامولة المشدودة."
+            "ar": "بالزرجينة يفك الصامولة المشدودة."
           }
         ]
       }
@@ -5975,9 +5975,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Durchlauferhitzer بيسخن المية",
+          "Durchlauferhitzer يسخّن الماء",
           "Staubwedel لتنفيض التراب",
-          "Wasserzähler بيقيس استهلاك المية",
+          "Wasserzähler يقيس استهلاك الماء",
           ""
         ],
         "typ": "wort"
@@ -6023,7 +6023,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Haushaltsbudget مصاريف البيت",
           "",
-          "Dübelloch ده الخرم في الحيطة",
+          "Dübelloch هذا الثقب في الحائط",
           "Wohnkomfort مستوى الراحة"
         ],
         "typ": "wort"
@@ -6091,9 +6091,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "مع muss + ... werden بنحتاج Partizip II ومن غير ge مع er-",
-          "مع muss + ... werden بنحتاج Partizip II ومن غير ge مع er-",
-          "مع muss + ... werden بنحتاج Partizip II ومن غير ge مع er-"
+          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-",
+          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-",
+          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-"
         ],
         "typ": "regel"
       },
@@ -6113,10 +6113,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الفعل achten بياخد دايماً auf + Akkusativ",
+          "الفعل achten يأخذ دائمًا auf + Akkusativ",
           "",
-          "الفعل achten بياخد دايماً auf + Akkusativ",
-          "الفعل achten بياخد دايماً auf + Akkusativ"
+          "الفعل achten يأخذ دائمًا auf + Akkusativ",
+          "الفعل achten يأخذ دائمًا auf + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -6155,14 +6155,14 @@ export const KURS_B2: KursLektion[] = [
           "سفنجة وفوطة ميكروفايبر وممسحة",
           "مفتاح ألن وشريط قياس",
           "لزق وميزان مية",
-          "بنسة ومنشار"
+          "زرجينة ومنشار"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار ذكر التلاتة التانيين كأدوات شغل مش تنضيف",
-          "الحوار ذكر التلاتة التانيين كأدوات شغل مش تنضيف",
-          "الحوار ذكر التلاتة التانيين كأدوات شغل مش تنضيف"
+          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف",
+          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف",
+          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف"
         ],
         "typ": "dialog"
       },
@@ -6185,7 +6185,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "هذا تصريف wir/sie",
           "هذا تصريف ich",
-          "بعد z مش بنضيف s زيادة"
+          "بعد z لا تُضاف s زيادة"
         ],
         "typ": "verb"
       }
@@ -6240,12 +6240,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Durch steigendes Ernährungsbewusstsein achten heute viel mehr Menschen auf Regionalität und hohe Nährstoffdichte.",
-          "ar": "بفضل زيادة الوعي الغذائي، ناس أكتر بكتير اليوم بتهتم بالمنتجات المحلية والقيمة الغذائية العالية."
+          "ar": "بفضل زيادة الوعي الغذائي، يهتم كثير من الناس اليوم بالمنتجات المحلية والقيمة الغذائية العالية."
         },
         {
           "speaker": "B",
           "de": "Das stimmt! Wenn wir Lebensmittelverschwendung vermeiden, stärken wir langfristig auch die Versorgungssicherheit.",
-          "ar": "ده صح! لو تجنبنا إهدار الطعام، بنقوي على المدى الطويل كمان الأمن الغذائي."
+          "ar": "هذا صحيح! لو تجنبنا إهدار الطعام، نقوّي على المدى الطويل أيضًا الأمن الغذائي."
         },
         {
           "speaker": "A",
@@ -6255,42 +6255,42 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Klingt köstlich! Ich bevorzuge Obst mit langer Haltbarkeit wie Granatapfel, Quitte oder Mandarine.",
-          "ar": "شكله لذيذ جدًا! أنا بفضّل الفاكهة اللي عمرها طويل زي الرمان والسفرجل واليوسفي."
+          "ar": "يبدو لذيذًا جدًا! أنا أفضل الفاكهة التي عمرها طويل مثل الرمان والسفرجل واليوسفي."
         },
         {
           "speaker": "A",
           "de": "Vergiss im Sommer auch Feige, Pflaume und Nektarine nicht — die schmecken regional am besten.",
-          "ar": "وما تنساش في الصيف التين والبرقوق والنكتارين — طعمهم محلي بيبقى أحلى حاجة."
+          "ar": "ولا تنسَ في الصيف التين والبرقوق والنكتارين: طعمها المحلي يصبح أطيب شيء."
         },
         {
           "speaker": "B",
           "de": "Kochst du heute mit Aubergine, Zucchini und Blumenkohl?",
-          "ar": "هتطبخ اليوم بباذنجان وكوسة وقرنبيط؟"
+          "ar": "هل ستطبخ اليوم بالباذنجان والكوسة والقرنبيط؟"
         },
         {
           "speaker": "A",
           "de": "Ja, außerdem gebe ich Brokkoli, Fenchel und etwas Spargel dazu. Kohlrabi und Kürbis sind auch schon geschnitten.",
-          "ar": "أيوه، وكمان هضيف بروكلي وشمر وشوية هليون. الكرنب الساقي واليقطين كمان اتقطعوا بالفعل."
+          "ar": "نعم، وسأضيف أيضًا بروكلي وشمرًا وقليلًا من الهليون. الكرنب الساقي واليقطين قُطعا بالفعل أيضًا."
         },
         {
           "speaker": "B",
           "de": "Wofür brauchst du denn Lauch, Rettich und Sellerie?",
-          "ar": "أمال محتاج الكرات والفجل والكرفس لإيه؟"
+          "ar": "إذن لماذا تحتاج الكرات والفجل والكرفس؟"
         },
         {
           "speaker": "A",
           "de": "Für eine kräftige Brühe! Sie wird ohne künstliche Zusätze gekocht, obwohl das etwas länger dauert.",
-          "ar": "لشوربة غنية! بتتطبخ من غير إضافات صناعية، رغم إن ده بياخد وقت أطول قليلًا."
+          "ar": "لشوربة غنية! تُطبخ من غير إضافات صناعية، رغم أن هذا يأخذ وقتًا أطول قليلًا."
         },
         {
           "speaker": "B",
           "de": "Isst du dazu lieber Rindfleisch oder Lammfleisch?",
-          "ar": "بتحب تاكل معاها لحم بقري ولا لحم ضاني؟"
+          "ar": "هل تحب أن تأكل معها لحم بقري أم لحم ضأن؟"
         },
         {
           "speaker": "A",
           "de": "Heute gar keins — wir wollen unsere Ernährungsgewohnheit hin zu mehr pflanzlicher Erzeugung umstellen.",
-          "ar": "اليوم ولا واحد — عايزين نغيّر عادتنا الغذائية ناحية إنتاج نباتي أكتر."
+          "ar": "اليوم ولا واحد: نريد أن نغيّر عادتنا الغذائية نحو إنتاج نباتي أكثر."
         },
         ]
       },
@@ -6302,12 +6302,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie ernährst du dich im Moment?",
-          "ar": "بتاكل إزاي الآن؟"
+          "ar": "كيف تأكل الآن؟"
         },
         {
           "speaker": "B",
           "de": "Mehr Gemüse, weniger Fleisch.",
-          "ar": "خضار أكتر، لحمة أقل."
+          "ar": "خضار أكثر، لحم أقل."
         },
         {
           "speaker": "A",
@@ -6317,7 +6317,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Manchmal, aber ich koche selbst.",
-          "ar": "ساعات، بس أنا بطبح بنفسي."
+          "ar": "أحيانًا، لكنني أطبخ بنفسي."
         },
         {
           "speaker": "A",
@@ -6332,7 +6332,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Klingt machbar.",
-          "ar": "ده ممكن."
+          "ar": "هذا ممكن."
         },
         {
           "speaker": "B",
@@ -6344,7 +6344,7 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة indem أو جملة الشرط بـ wenn بتوضّح علاقة السبب والنتيجة في مواضيع التغذية والزراعة.",
+        "punktAr": "الأداة indem أو جملة الشرط بـ wenn توضّح علاقة السبب والنتيجة في مواضيع التغذية والزراعة.",
         "beispiele": [
           {
             "de": "Wenn wir regional einkaufen, sinkt der Transportweg.",
