@@ -14,7 +14,7 @@ import { pathToFileURL } from "node:url";
 const ziel = join(mkdtempSync(join(tmpdir(), "pruffit-plan-")), "daten.mjs");
 
 buildSync({
-  entryPoints: ["lib/kurs-chapters.ts"],
+  entryPoints: ["lib/plan-source.ts"],
   bundle: true,
   platform: "node",
   format: "esm",

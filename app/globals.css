@@ -1677,3 +1677,10 @@ main,
 .tafel-person:last-child { border-bottom: 0; padding-bottom: 0; }
 .tafel-de { font-weight: 800; font-size: 14px; color: var(--ink); min-width: 42px; }
 .tafel-ar { flex: 1; font-size: 13px; color: var(--ink-soft); }
+
+.tafel-kopf { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.tafel-kopf .tafel-titel { margin: 0; flex: 1; }
+.tafel-alle { border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 11.5px; font-weight: 800; padding: 5px 10px; border-radius: 999px; cursor: pointer; }
+.tafel-alle.is-stop { border-color: #c0453b; color: #c0453b; }
+.tafel-buchstabe.is-aktiv, .tafel-person.is-aktiv { background: #f2e6c8; border-color: var(--gold-ink); }
+[data-theme="dark"] .tafel-buchstabe.is-aktiv, [data-theme="dark"] .tafel-person.is-aktiv { background: #3a3a2a; border-color: var(--gold); }
