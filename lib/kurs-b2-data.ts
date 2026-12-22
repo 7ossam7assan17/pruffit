@@ -5288,7 +5288,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-          "ar": "هل رأيت عنوان المقال المبالغ فيه على بوابة الأخبار هذه؟ هذا يبدو خبرًا كاذبًا."
+          "ar": "هل رأيت عنوان المقال المبالغ فيه على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
         },
         {
           "speaker": "B",
@@ -6317,7 +6317,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Manchmal, aber ich koche selbst.",
-          "ar": "أحيانًا، لكنني أطبخ بنفسي."
+          "ar": "أحيانًا، لكنني أطبخ وحدي."
         },
         {
           "speaker": "A",
@@ -6348,29 +6348,29 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Wenn wir regional einkaufen, sinkt der Transportweg.",
-            "ar": "لو اشترينا محلي، مسافة النقل بتقل."
+            "ar": "لو اشترينا محليًا، تقل مسافة النقل."
           },
           {
             "de": "Wir verbessern unsere Gesundheit durch mehr Nährstoffdichte.",
-            "ar": "بنحسّن صحتنا بزيادة القيمة الغذائية."
+            "ar": "نحسّن صحتنا بزيادة القيمة الغذائية."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول البسيط (wird gekocht / sind geschnitten) بيستخدم لوصف وصفات وتجهيزات الأكل.",
+        "punktAr": "المبني للمجهول البسيط (wird gekocht / sind geschnitten) يُستخدم لوصف وصفات وتجهيزات الطعام.",
         "beispiele": [
           {
             "de": "Der Kürbis wird in kleine Würfel geschnitten.",
-            "ar": "اليقطين بيتقطّع مكعبات صغيرة."
+            "ar": "اليقطين يُقطَّع مكعبات صغيرة."
           },
           {
             "de": "Die Suppe wird ohne künstliche Zusätze gekocht.",
-            "ar": "الشوربة بتتطبخ من غير إضافات صناعية."
+            "ar": "الشوربة تُطبخ من غير إضافات صناعية."
           }
         ]
       },
       {
-        "punktAr": "كثير من أسماء الفواكه بتنتهي بـ -e وبتكون مؤنثة (die): die Feige, die Pflaume, die Quitte, die Nektarine, die Mandarine, die Aubergine.",
+        "punktAr": "كثير من أسماء الفواكه تنتهي بـ -e وتكون مؤنثة (die): die Feige, die Pflaume, die Quitte, die Nektarine, die Mandarine, die Aubergine.",
         "beispiele": [
           {
             "de": "Die frische Feige schmeckt sehr süß.",
@@ -6387,7 +6387,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der frische Brokkoli enthält viele Vitamine.",
-            "ar": "البروكلي الطازج فيه فيتامينات كثيرة."
+            "ar": "البروكلي الطازج يحتوي على فيتامينات كثيرة."
           },
           {
             "de": "Der weiße Spargel ist im Frühling sehr beliebt.",
@@ -6841,7 +6841,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Während sie als Notarin arbeitet, studiert er weiter.",
-            "ar": "وفي الوقت الذي تعمل فيه موثّقة، هو يكمل الدراسة."
+            "ar": "وفيما تعمل موثّقة، هو يكمل الدراسة."
           }
         ]
       },
@@ -7790,12 +7790,12 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Wir lassen die Heizkostenabrechnung kontrollieren.",
-            "ar": "بنخلّي فاتورة التدفئة تتراجع."
+            "ar": "نجعل فاتورة التدفئة تُراجَع."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط sofern (بشرط أن/لو) بتيجي في جمل الشروط الرسمية وبتودي الفعل آخر الجملة.",
+        "punktAr": "أداة الربط sofern (بشرط أن/لو) تأتي في جمل الشروط الرسمية وتؤدي بالفعل إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Ein Untermietvertrag gilt, sofern der Eigentümer zustimmt.",
@@ -7808,7 +7808,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "المبني للمجهول في الماضي البسيط (wurde geprüft / wurden protokolliert) بيستخدم كتير في وصف إجراءات تسليم الشقق.",
+        "punktAr": "المبني للمجهول في الماضي البسيط (wurde geprüft / wurden protokolliert) يُستخدم كثيرًا في وصف إجراءات تسليم الشقق.",
         "beispiele": [
           {
             "de": "Jedes Heizungsventil wurde genau geprüft.",
@@ -7825,7 +7825,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Bei einer Staffelmiete steigt die Miete planmäßig.",
-            "ar": "في الإيجار المتدرج الإيجار بيزيد بخطة ثابتة."
+            "ar": "في الإيجار المتدرج يزيد الإيجار بخطة ثابتة."
           },
           {
             "de": "Wegen Lärm oder Schimmel ist eine Mietminderung möglich.",
@@ -7913,7 +7913,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Eigentümer ده صاحب العقار",
+          "Eigentümer هذا صاحب العقار",
           "Mietspiegel متوسط أسعار الإيجارات",
           "Abflussrohr جزء من السباكة"
         ],
@@ -7982,9 +7982,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "الفاعل جمع (alle Fenster und Ventile) فبياخد wurden",
-          "الفاعل جمع (alle Fenster und Ventile) فبياخد wurden",
-          "الفاعل جمع (alle Fenster und Ventile) فبياخد wurden"
+          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden",
+          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden",
+          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden"
         ],
         "typ": "regel"
       },
@@ -8027,10 +8027,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "بعد Modalverb (sollte) مع فعل تاني بنحط مصدر lassen",
+          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen",
           "",
-          "بعد Modalverb (sollte) مع فعل تاني بنحط مصدر lassen",
-          "بعد Modalverb (sollte) مع فعل تاني بنحط مصدر lassen"
+          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen",
+          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen"
         ],
         "typ": "regel"
       },
@@ -8066,10 +8066,10 @@ export const KURS_B2: KursLektion[] = [
           "Weil die Heizkostenabrechnung viel zu hoch war"
         ],
         "optionsAr": [
-          "عشان الإيجار قلّ",
-          "عشان شهادة الطاقة ناقصة",
-          "عشان مفيش مستأجر بديل",
-          "عشان فاتورة التدفئة كانت عالية جدًا"
+          "لأن الإيجار قلّ",
+          "لأن شهادة الطاقة ناقصة",
+          "لأنه لا يوجد مستأجر بديل",
+          "لأن فاتورة التدفئة كانت عالية جدًا"
         ],
         "correct": 3,
         "whyWrong": [
@@ -8098,7 +8098,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "هذا تصريف du",
           "هذا تصريف ich",
-          "ده تصريف er/ihr",
+          "هذا تصريف er/ihr",
           ""
         ],
         "typ": "verb"
@@ -8154,12 +8154,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im Urlaub haben wir nicht nur einen großen Gletscher und eine tiefe Gletscherspalte gesehen, sondern auch ein weites Flussdelta.",
-          "ar": "في الإجازة ما شفناش بس نهر جليدي كبير وشق جليدي عميق، ده كمان شفنا دلتا نهر واسعة."
+          "ar": "في الإجازة لم نرَ فقط نهرًا جليديًا كبيرًا وشقًا جليديًا عميقًا، بل رأينا أيضًا دلتا نهر واسعة."
         },
         {
           "speaker": "B",
           "de": "Faszinierend! Gerade so ein empfindliches Ökosystem braucht gezielte Wiederaufforstung und jede sinnvolle Ausgleichsmaßnahme.",
-          "ar": "مذهل! خصوصاً نظام بيئي حساس زي ده محتاج إعادة تشجير موجهة وكل إجراء تعويضي مفيد."
+          "ar": "مذهل! خصوصًا أن نظامًا بيئيًا حساسًا كهذا يحتاج إلى إعادة تشجير موجهة، وكل إجراء تعويضي مفيد."
         },
         {
           "speaker": "A",
@@ -8169,7 +8169,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Selbst eine kleine Moorlandschaft oder ein geschütztes Feuchtgebiet verbessert unsere gesamte Ökobilanz.",
-          "ar": "حتى منطقة مستنقعات صغيرة أو أرض رطبة محمية بتحسّن بصمتنا البيئية كلها."
+          "ar": "حتى منطقة مستنقعات صغيرة أو أرض رطبة محمية تحسّن بصمتنا البيئية كلها."
         },
         {
           "speaker": "A",
@@ -8179,7 +8179,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Kümmerst du dich am Wochenende um deinen Garten?",
-          "ar": "بتهتم في الويك إند بحديقتك؟"
+          "ar": "هل تهتم في عطلة نهاية الأسبوع بحديقتك؟"
         },
         {
           "speaker": "A",
@@ -8189,22 +8189,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Hast du schon den Rasenmäher und den langen Gartenschlauch herausgeholt?",
-          "ar": "طلّعت خلاص ماكينة قص النجيل وخرطوم الجنينة الطويل؟"
+          "ar": "هل أخرجت بالفعل ماكينة قص النجيل وخرطوم الحديقة الطويل؟"
         },
         {
           "speaker": "A",
           "de": "Klar! Dazu liegen Spaten, Rechen, Gartenschere und die Schubkarre neben dem Blumentopf bereit.",
-          "ar": "طبعاً! وكمان الجاروف والمشط ومقص الجنينة وعربية اليد جاهزين جنب القصيص."
+          "ar": "طبعًا! وكذلك المجرفة والمشط ومقص الحديقة وعربة اليد جاهزة بجوار الأصيص."
         },
         {
           "speaker": "B",
           "de": "Vorbildlich! So entsteht eine wunderschöne Kulturlandschaft, selbst wenn sie nur im eigenen Garten beginnt.",
-          "ar": "مثالي! كده بتتكون بيئة طبيعية جميلة، حتى لو بتبدأ بس في جنينتك الخاصة."
+          "ar": "مثالي! بهذا تتكون بيئة طبيعية جميلة، حتى لو كانت تبدأ فقط في حديقتك الخاصة."
         },
         {
           "speaker": "A",
           "de": "Stimmt! Ein kleines Biotop im Garten zieht sofort Vögel und Insekten an.",
-          "ar": "صح! موطن حيوي صغير في الجنينة بيجذب فوراً الطيور والحشرات."
+          "ar": "صحيح! موطن حيوي صغير في الحديقة يجذب فورًا الطيور والحشرات."
         },
         ]
       },
@@ -8216,12 +8216,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Merkst du den Klimawandel hier?",
-          "ar": "حاسس بتغير المناخ هنا؟"
+          "ar": "هل تشعر بتغير المناخ هنا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, die Sommer sind trockener.",
-          "ar": "أيوه، الصيف بقى أنشف."
+          "ar": "نعم، أصبح الصيف أكثر جفافًا."
         },
         {
           "speaker": "A",
@@ -8231,12 +8231,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Er kommt seltener, aber heftiger.",
-          "ar": "بقى أقل، بس أغزر."
+          "ar": "أصبح أقل، لكن أغزر."
         },
         {
           "speaker": "A",
           "de": "Was bedeutet das für die Landwirtschaft?",
-          "ar": "ده معناه إيه للزراعة؟"
+          "ar": "ماذا يعني هذا للزراعة؟"
         },
         {
           "speaker": "B",
@@ -8251,27 +8251,27 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, mehr Bäume und weniger Versiegelung.",
-          "ar": "أيوه، شجر أكتر وأرض مكشوفة أكتر."
+          "ar": "نعم، أشجار أكثر وأرض مكشوفة أكثر."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الربط المزدوج nicht nur ..., sondern auch (مش بس ... ده كمان) بيرفع مستوى الأسلوب في B2 بشكل واضح.",
+        "punktAr": "الربط المزدوج nicht nur ..., sondern auch (ليس فقط ... بل أيضًا) يرفع مستوى الأسلوب في B2 بشكل واضح.",
         "beispiele": [
           {
             "de": "Er kauft nicht nur Saatgut, sondern auch Pflanzenerde.",
-            "ar": "هو مش بس بيشتري بذور، ده كمان تربة زراعية."
+            "ar": "هو لا يشتري بذورًا فقط، بل تربة زراعية أيضًا."
           },
           {
             "de": "Wir schützen nicht nur das Biotop, sondern auch das Flussdelta.",
-            "ar": "إحنا مش بس بنحمي الموطن الحيوي، ده كمان دلتا النهر."
+            "ar": "نحن لا نحمي الموطن الحيوي فقط، بل دلتا النهر أيضًا."
           }
         ]
       },
       {
-        "punktAr": "الربط المزدوج weder ... noch (لا ... ولا) مع فعل جمع لو كان فيه فاعلين أو واحد منهم جمع.",
+        "punktAr": "الربط المزدوج weder ... noch (لا ... ولا) مع فعل جمع لو كان هناك فاعلان أو أحدهما جمع.",
         "beispiele": [
           {
             "de": "Weder der Gletscher noch der Wald sollen verschwinden.",
@@ -8284,15 +8284,15 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "أداة الربط selbst wenn معناها حتى لو، والفعل المتصرف بيروح آخر الجملة.",
+        "punktAr": "أداة الربط selbst wenn معناها حتى لو، والفعل المتصرف يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Das Biotop hilft, selbst wenn es sehr klein ist.",
-            "ar": "الموطن الحيوي بيساعد حتى لو صغير جداً."
+            "ar": "الموطن الحيوي يساعد حتى لو كان صغيرًا جدًا."
           },
           {
             "de": "Er arbeitet im Garten, selbst wenn es leicht regnet.",
-            "ar": "هو بيشتغل في الجنينة حتى لو بتمطر خفيف."
+            "ar": "هو يعمل في الحديقة حتى لو أمطرت قليلًا."
           }
         ]
       },
@@ -8301,11 +8301,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Mit der Schubkarre transportiert er die Pflanzenerde.",
-            "ar": "بعربية اليد بينقل تربة الزراعة."
+            "ar": "بعربة اليد ينقل تربة الزراعة."
           },
           {
             "de": "Mit der Gartenschere schneidet sie alte Zweige.",
-            "ar": "بمقص الجنينة بتقص الأغصان القديمة."
+            "ar": "بمقص الحديقة تقص الأغصان القديمة."
           }
         ]
       }
@@ -8451,7 +8451,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "أو",
-          "بل/ده كمان (مع nicht nur)",
+          "بل/وأيضًا (مع nicht nur)",
           "لأن",
           "لكن"
         ],
@@ -8572,7 +8572,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "بعد ß مش بنضيف s زيادة",
+          "بعد ß لا تُضاف s زيادة",
           "هذا تصريف wir/sie",
           "هذا تصريف ich",
           ""
