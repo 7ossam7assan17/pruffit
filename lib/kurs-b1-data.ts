@@ -5304,7 +5304,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Feste und Formalitäten",
         "titelAr": "الحوار ١ — الدعوة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-12a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -5366,7 +5366,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Einladung",
         "titelAr": "الحوار ٢ — تفاصيل الدعوة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-12b.webp",
         "zeilen": [
         {
           "speaker": "A",
