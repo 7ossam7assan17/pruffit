@@ -39,7 +39,12 @@ def main():
         hits = []
         for m in re.finditer(r'"((?:[^"\\]|\\.)*)"', text):
             s = m.group(1)
-            found = sorted({x.group(0) for x in PATTERN.finditer(s)})
+            found = sorted({
+                x.group(0)
+                for x in PATTERN.finditer(s)
+                # «(انتم)» is a conjugation label, not a sentence
+                if not (s[x.start() - 1: x.start()] == "(" and s[x.end(): x.end() + 1] == ")")
+            })
             if found:
                 hits.append((found, s))
         if hits:

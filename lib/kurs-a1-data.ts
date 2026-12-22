@@ -954,7 +954,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Und was machst du am Wochenende gern?", ar: "وماذا تحب أن تفعل في عطلة نهاية الأسبوع؟" },
         { speaker: "B", de: "Ich gehe oft schwimmen.", ar: "أذهب للسباحة كثيرًا." },
         { speaker: "A", de: "Cool! Ich laufe lieber im Park oder sehe abends gern fern.", ar: "جيد جدًا! أحب أن أجري أكثر في الحديقة أو أشاهد التلفزيون ليلًا." },
-        { speaker: "B", de: "Hast du auch Lust auf eine Party am Samstag bei mir?", ar: "هل لديك رغبة في حضور حفلة يوم السبت عندي؟" },
+        { speaker: "B", de: "Hast du auch Lust auf eine Party am Samstag bei mir?", ar: "هل لديك رغبة في حضور حفلة يوم السبت في بيتي؟" },
         { speaker: "A", de: "Ja, sehr gerne! Ich bringe ein kleines Geschenk und Tee mit.", ar: "نعم بكل سرور! سأحضر هدية صغيرة وشايًا معي." },
         { speaker: "B", de: "Toll! Wir machen ein schönes Foto zusammen und tanzen viel.", ar: "رائع! سنلتقط صورة جميلة معًا ونرقص كثيرًا." },
       ],
@@ -964,7 +964,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ٢ — دعوة لحفلة",
         bild: "/szenen/a1-12b.webp",
         zeilen: [
-        { speaker: "A", de: "Kommst du am Samstag zu meiner Party?", ar: "هل ستأتي السبت إلى الحفلة عندي؟" },
+        { speaker: "A", de: "Kommst du am Samstag zu meiner Party?", ar: "هل ستأتي السبت إلى الحفلة في بيتي؟" },
         { speaker: "B", de: "Ja, gern! Wann fängt sie an?", ar: "أيوه بكل سرور! تبدأ متى؟" },
         { speaker: "A", de: "Um sieben. Bringst du Musik mit?", ar: "الساعة سبعة. ستجيب موسيقى؟" },
         { speaker: "B", de: "Klar, ich habe viele Lieder.", ar: "بالتأكيد، لديّ أغانٍ كثيرة." },
