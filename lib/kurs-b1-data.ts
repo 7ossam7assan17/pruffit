@@ -1425,7 +1425,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "لازم حرف العلة يتغير من e لـ i مع du",
-          "ده تصريف ich مش du",
+          "هذا تصريف ich لا du",
           "ده تصريف er مش du"
         ],
         "typ": "verb"
@@ -3247,8 +3247,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "الفاعل Die Frau فـ mich غلط",
           "",
-          "dich مع du مش مع sie",
-          "uns مع wir مش المفرد"
+          "dich مع du لا مع sie",
+          "uns مع wir لا المفرد"
         ],
         "typ": "regel"
       },
@@ -3268,7 +3268,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "السياق هنا شخص ساكن مش مالك — الاتنين صح صرفياً بس gemietet الأشهر للسكن",
+          "السياق هنا شخص ساكن لا مالك، والاثنان صحيحان صرفيًا لكن gemietet الأشهر للسكن",
           "المضارع التام يحتاج Partizip II",
           "هذا Präteritum لا Perfekt",
           ""
@@ -3284,7 +3284,7 @@ export const KURS_B1: KursLektion[] = [
           "Auf dem Land"
         ],
         "optionsAr": [
-          "ورا السينما",
+          "خلف السينما",
           "جنب المحطة",
           "جنب مبنى البلدية مباشرة",
           "في الريف"
@@ -3337,10 +3337,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف du مش wir",
-          "ده تصريف ich مش wir",
+          "هذا تصريف du لا wir",
+          "هذا تصريف ich لا wir",
           "",
-          "ده تصريف er/ihr مش wir"
+          "هذا تصريف er/ihr لا wir"
         ],
         "typ": "verb"
       }
@@ -3395,12 +3395,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wir planen am Wochenende einen Ausflug, aber ich weiß nicht, ob wir mit dem Auto oder der Bahn reisen sollen.",
-          "ar": "إحنا بنخطط لرحلة في الويك إند، بس مش عارف نسافر بالعربية ولا بالقطر."
+          "ar": "نحن نخطط لرحلة في عطلة نهاية الأسبوع، لكنني لا أعرف هل نسافر بالسيارة أم بالقطار."
         },
         {
           "speaker": "B",
           "de": "Mit der Eisenbahn ist es oft stressfreier, weil es auf der Autobahn manchmal einen langen Stau gibt.",
-          "ar": "بالقطر غالباً أهدى وأريح، عشان على الطريق السريع أحياناً بيبقى فيه زحمة طويلة."
+          "ar": "بالقطار غالبًا أهدأ وأكثر راحة، لأن على الطريق السريع أحيانًا تكون هناك زحمة طويلة."
         },
         {
           "speaker": "A",
@@ -3410,17 +3410,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Habt ihr denn schon das Ticket am Automaten gekauft?",
-          "ar": "طب اشتريتوا بالفعل التذكرة من المكنة؟"
+          "ar": "حسنًا، هل اشتريتم التذكرة بالفعل من الماكينة؟"
         },
         {
           "speaker": "A",
           "de": "Noch nicht. Zuerst muss ich Geld am Geldautomat holen, weil ich kaum Bargeld habe.",
-          "ar": "لسه. الأول لازم أسحب مال من مكنة الـ ATM عشان معيش كاش تقريباً."
+          "ar": "ليس بعد. أولًا يجب أن أسحب مالًا من ماكينة الـ ATM لأنني لا أملك نقدًا تقريبًا."
         },
         {
           "speaker": "B",
           "de": "Achte darauf, dass du rechtzeitig am Bahnsteig bist. Manche Züge haben leider Verspätung.",
-          "ar": "خلي بالك تكون على الرصيف في المعاد. في قطارات للأسف بتتأخر."
+          "ar": "احرص على أن تكون على الرصيف في الموعد. فهناك قطارات للأسف تتأخر."
         },
         {
           "speaker": "A",
@@ -3430,17 +3430,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Oh je, dann war der Anwalt sicher gleich anwesend! Und wo übernachtet ihr?",
-          "ar": "يا ساتر، يبقى المحامي أكيد كان موجود فوراً! وهتباتوا فين؟"
+          "ar": "يا إلهي، إذن المحامي كان موجودًا فورًا بالتأكيد! وأين ستنامون؟"
         },
         {
           "speaker": "A",
           "de": "In einem kleinen Hotel, und abends gehen wir in ein bekanntes Restaurant in der Altstadt.",
-          "ar": "في فندق صغير، وبالليل هنروح مطعم معروف في المدينة القديمة."
+          "ar": "في فندق صغير، وفي الليل سنذهب إلى مطعم معروف في المدينة القديمة."
         },
         {
           "speaker": "B",
           "de": "Klingt super! Habt ihr die U-Bahn-App installiert? Dann könnt ihr das System gut anwenden.",
-          "ar": "ده كلام ممتاز! نزّلتوا تطبيق المترو؟ ساعتها هتقدروا تستخدموا النظام كويس."
+          "ar": "هذا كلام ممتاز! هل نزّلتم تطبيق المترو؟ حينها ستستطيعون استخدام النظام جيدًا."
         },
         {
           "speaker": "A",
@@ -3457,7 +3457,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du das Hotel schon gebucht?",
-          "ar": "حجزت الفندق خلاص؟"
+          "ar": "هل حجزت الفندق بالفعل؟"
         },
         {
           "speaker": "B",
@@ -3487,7 +3487,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Super, dann kann ich morgen packen.",
-          "ar": "تحفة، يبقى هحزم غدًا."
+          "ar": "رائع، إذن سأحزم الحقائب غدًا."
         },
         {
           "speaker": "B",
@@ -3499,7 +3499,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل umsteigen بياخد sein في الماضي التام لأنه بيعبر عن حركة وتغيير وسيلة مواصلات.",
+        "punktAr": "الفعل umsteigen يأخذ sein في الماضي التام لأنه يعبّر عن حركة وتغيير وسيلة مواصلات.",
         "beispiele": [
           {
             "de": "Wir sind in München umgestiegen.",
@@ -3507,7 +3507,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Er steigt an der nächsten Station um.",
-            "ar": "هو بيغيّر في المحطة الجاية."
+            "ar": "هو يغيّر في المحطة القادمة."
           }
         ]
       },
@@ -3516,29 +3516,29 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Auf der Straße gibt es einen langen Stau.",
-            "ar": "في الشارع فيه زحمة مرور طويلة."
+            "ar": "في الشارع توجد زحمة مرور طويلة."
           },
           {
             "de": "Auf dem Tisch liegt sehr viel Staub.",
-            "ar": "على الترابيزة فيه تراب كتير."
+            "ar": "على الطاولة تراب كثير."
           }
         ]
       },
       {
-        "punktAr": "مع وسائل المواصلات بنستخدم mit + Dativ زي mit der Bahn وmit dem Auto وmit der U-Bahn.",
+        "punktAr": "مع وسائل المواصلات نستخدم mit + Dativ مثل mit der Bahn وmit dem Auto وmit der U-Bahn.",
         "beispiele": [
           {
             "de": "Sie fährt jeden Tag mit der U-Bahn.",
-            "ar": "هي بتروح كل يوم بالمترو."
+            "ar": "هي تذهب كل يوم بالمترو."
           },
           {
             "de": "Wir reisen gern mit der Eisenbahn.",
-            "ar": "إحنا بنحب نسافر بالقطر."
+            "ar": "نحن نحب أن نسافر بالقطار."
           }
         ]
       },
       {
-        "punktAr": "الأفعال المبدوءة بـ ver- زي verreisen بتاخد sein في الماضي التام (مع إنها حركة) من غير ge.",
+        "punktAr": "الأفعال المبدوءة بـ ver- مثل verreisen تأخذ sein في الماضي التام (مع أنها حركة) دون ge.",
         "beispiele": [
           {
             "de": "Meine Eltern sind nach Wien verreist.",
@@ -3546,7 +3546,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Die Familie verreist im Sommer ans Meer.",
-            "ar": "العيلة بتسافر في الصيف للبحر."
+            "ar": "العائلة تسافر في الصيف إلى البحر."
           }
         ]
       }
@@ -3606,9 +3606,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Bahnsteig للمحطة مش العربية",
-          "Geldautomat لسحب الفلوس مش السواقة",
-          "Staub يعني تراب مش رخصة",
+          "Bahnsteig للمحطة لا السيارة",
+          "Geldautomat لسحب النقود لا القيادة",
+          "Staub تعني تراب لا رخصة",
           ""
         ],
         "typ": "wort"
@@ -3630,9 +3630,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Flug يعني طيران",
-          "Autor يعني كاتب",
-          "Staub يعني تراب أو غبار"
+          "Flug تعني طيران",
+          "Autor تعني كاتب",
+          "Staub تعني تراب أو غبار"
         ],
         "typ": "wort"
       },
@@ -3652,7 +3652,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "verreisen معناها يسافر مش تبديل القطار",
+          "verreisen معناها يسافر لا تبديل القطار",
           "",
           "antworten معناها يرد على سؤال",
           "anwenden معناها يطبّق قاعدة أو طريقة"
@@ -3676,8 +3676,8 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "U-Bahn ده المترو",
-          "Eisenbahn ده القطار مش الشارع",
+          "U-Bahn هذا المترو",
+          "Eisenbahn هذا القطار لا الشارع",
           "Verspätung معناها تأخير"
         ],
         "typ": "wort"
@@ -3700,8 +3700,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "لا الفاعل ولا الفعل يمشوا مع hat",
-          "الفاعل wir مش er",
-          "umsteigen فعل حركة بياخد sein مش haben"
+          "الفاعل wir لا er",
+          "umsteigen فعل حركة يأخذ sein لا haben"
         ],
         "typ": "regel"
       },
@@ -3721,10 +3721,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "aus مش بتتقال مع وسيلة المواصلات",
-          "وسائل المواصلات دايماً بتاخد mit + Dativ",
+          "aus لا تُقال مع وسيلة المواصلات",
+          "وسائل المواصلات دائمًا تأخذ mit + Dativ",
           "",
-          "bei للمكان مش وسيلة التنقل"
+          "bei للمكان لا وسيلة التنقل"
         ],
         "typ": "regel"
       },
@@ -3744,9 +3744,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Gepäck يعني شنط مش وقت",
-          "مع القطار والوقت بنقول Verspätung haben",
-          "Unfall ما بتتقالش بعد zwanzig Minuten",
+          "Gepäck تعني حقائب لا وقت",
+          "مع القطار والوقت نقول Verspätung haben",
+          "Unfall لا تُقال بعد zwanzig Minuten",
           ""
         ],
         "typ": "regel"
@@ -3760,17 +3760,17 @@ export const KURS_B1: KursLektion[] = [
           "Weil der Bahnsteig im Hotel ist"
         ],
         "optionsAr": [
-          "عشان التذكرة مجانية",
-          "عشان الطريق السريع بيبقى فيه زحمة",
-          "عشان مش محتاج تبدّل القطار",
-          "عشان الرصيف داخل الفندق"
+          "لأن التذكرة مجانية",
+          "لأن الطريق السريع تكون فيه زحمة",
+          "لأنك لا تحتاج إلى تبديل القطار",
+          "لأن الرصيف داخل الفندق"
         ],
         "correct": 1,
         "whyWrong": [
           "ما قالتش إن التذكرة ببلاش",
           "",
           "بالعكس لازم يغيّروا مرتين",
-          "الرصيف في المحطة مش في الفندق"
+          "الرصيف في المحطة لا في الفندق"
         ],
         "typ": "dialog"
       },
@@ -3783,16 +3783,16 @@ export const KURS_B1: KursLektion[] = [
           "Auf dem Bahnsteig"
         ],
         "optionsAr": [
-          "عند مكنة الـ ATM",
+          "عند ماكينة الـ ATM",
           "في الشارع اتجاه واحد جنب الفندق",
           "في المطعم",
           "على رصيف المحطة"
         ],
         "correct": 1,
         "whyWrong": [
-          "مكنة الفلوس لسحب الكاش",
+          "ماكينة النقود لسحب النقد",
           "",
-          "المطعم هيروحوه بالليل",
+          "المطعم سيذهبون إليه في الليل",
           "ما حصلتش حادثة على الرصيف"
         ],
         "typ": "dialog"
@@ -3813,10 +3813,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف ich مش du",
+          "هذا تصريف ich لا du",
           "",
-          "ده تصريف wir/sie مش du",
-          "بعد s مش بنضيف s تانية مع du"
+          "هذا تصريف wir/sie لا du",
+          "بعد s لا نضيف s ثانية مع du"
         ],
         "typ": "verb"
       }
@@ -3871,7 +3871,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich muss heute noch kurz einkaufen gehen, weil ich fast kein Essen mehr im Kühlschrank habe.",
-          "ar": "لازم اليوم أروح أشتري قليلًا حاجات بسرعة عشان معنديش أكل تقريباً في التلاجة."
+          "ar": "يجب اليوم أن أذهب لأشتري بعض الأشياء بسرعة لأنني لا أملك طعامًا تقريبًا في الثلاجة."
         },
         {
           "speaker": "B",
@@ -4778,7 +4778,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "ده تصريف er/ihr مش du",
           "بعد -tm لازم e زيادة قبل -st",
-          "ده تصريف ich مش du"
+          "هذا تصريف ich لا du"
         ],
         "typ": "verb"
       }
@@ -6210,7 +6210,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "ده تصريف er مش du",
-          "ده تصريف ich مش du",
+          "هذا تصريف ich لا du",
           "لازم تغير e إلى ie مع du"
         ],
         "typ": "verb"
@@ -6687,7 +6687,7 @@ export const KURS_B1: KursLektion[] = [
           "ده تصريف er/ihr مش du",
           "",
           "مع -d في آخر الجذر لازم e زيادة قبل -st",
-          "ده تصريف ich مش du"
+          "هذا تصريف ich لا du"
         ],
         "typ": "verb"
       }
@@ -9536,8 +9536,8 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف wir/sie مش du",
-          "ده تصريف ich مش du",
+          "هذا تصريف wir/sie لا du",
+          "هذا تصريف ich لا du",
           "بعد s مش بنضيف s زيادة مع du"
         ],
         "typ": "verb"
