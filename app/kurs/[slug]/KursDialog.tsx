@@ -53,7 +53,7 @@ function baueLuecken(zeilen: DialogZeile[]): Luecke[] {
     // The three options must be the same kind of word, or the answer is given
     // away by shape: a noun is filled by nouns, a verb by verbs.
     const istNomen = /^[A-ZÄÖÜ]/.test(wort);
-    const funktionswort = /^(ein|eine|einen|einem|einer|der|die|das|den|dem|und|oder|in|im|am|an|auf|mit|zu|zum|zur|für|von|vom|ist|sind|war|hat|habe|nicht|auch|sehr|ich|du|er|sie|es|wir|ihr)$/i;
+    const funktionswort = /^(ein|eine|einen|einem|einer|der|die|das|den|dem|und|oder|in|im|am|an|auf|mit|zu|zum|zur|für|von|vom|ist|sind|war|hat|habe|nicht|auch|sehr|ich|du|er|sie|es|wir|ihr|Sie|mein|meine|dein|deine|Ihnen|Ihre|ihren|uns|mich|mir|dir|dich|man|hier|dort|dann|aber|noch|schon|bitte)$/i;
     const falsch = alle
       .filter(
         (w) =>
