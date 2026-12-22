@@ -272,7 +272,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Auf dem Amt",
         titelAr: "الحوار ١ — الاستمارة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-05a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Wo muss ich dieses Formular im Erdgeschoss abgeben?", ar: "نهارك سعيد! أسلّم الاستمارة دي فين في الدور الأرضي؟" },
         { speaker: "B", de: "Dort links an der Ecke. Haben Sie Ihren Ausweis dabei?", ar: "هناك شمال على الناصية. مع حضرتك بطاقتك؟" },
@@ -287,7 +287,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Der Ausweis ist abgelaufen",
         titelAr: "الحوار ٢ — البطاقة منتهية",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-05b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Mein Ausweis ist abgelaufen.", ar: "نهارك سعيد! بطاقتي منتهية." },
         { speaker: "A", de: "Dann brauchen Sie einen neuen Termin.", ar: "يبقى محتاج ميعاد جديد." },
