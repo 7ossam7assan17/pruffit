@@ -21,7 +21,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden Samstag von sechzehn Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المكان بيفتح كل ثلاثاء من الساعة أربعة (ستة عشر) لستة مساءً.",
+        "explanation_ar": "المكان يفتح كل ثلاثاء من الساعة الرابعة (السادسة عشرة) حتى السادسة مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -45,7 +45,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist völlig kostenlos hier"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، بس الشاي والبسكوت بيوروّين.",
+        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت بيوروان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -57,7 +57,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man zahlt sechs Euro zusammen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الشاي والبسكوت مع بعض سعرهم اتنين يورو.",
+        "explanation_ar": "سعر الشاي والبسكوت معًا يوروان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -69,7 +69,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein eigenes deutsches Wörterbuch"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مش محتاج تسجيل مسبق، بس تجيب مزاج حلو وتيجي.",
+        "explanation_ar": "لا تحتاج تسجيلًا مسبقًا، لكن أحضر مزاجًا جيدًا وتعالَ.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -115,7 +115,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwischen acht und zwölf Jahre"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأطفال اللي بيلعبوا هناك عمرهم من سنة لأربع سنين.",
+        "explanation_ar": "الأطفال الذين يلعبون هناك أعمارهم من سنة إلى أربع سنوات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -161,7 +161,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im großen Rathaus am Marktplatz"
         ],
         "correctIndex": 1,
-        "explanation_ar": "معرض السكن هيتعمل في الكانتين الجنوبي.",
+        "explanation_ar": "سيُقام معرض السكن في الكانتين الجنوبي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -185,7 +185,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Vierhundertfünfzig Euro im Monat"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإيجار بيبدأ من تلتمية وعشرين يورو في الشهر.",
+        "explanation_ar": "يبدأ الإيجار من ثلاثمئة وعشرين يورو في الشهر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -197,7 +197,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Das Frühstück ist dort enthalten"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكهرباء والمياه داخلين جوه سعر الإيجار.",
+        "explanation_ar": "الكهرباء والمياه داخلتان في سعر الإيجار.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -231,7 +231,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am kommenden Samstag bis zwei Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "السوق يوم الأحد الجاي من عشرة الصبح لأربعة العصر.",
+        "explanation_ar": "السوق يوم الأحد القادم من العاشرة صباحًا حتى الرابعة بعد الظهر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -255,7 +255,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwischen drei und fünfzehn Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أسعار الهدوم كلها بين تلاتة وخمستاشر يورو.",
+        "explanation_ar": "أسعار الملابس كلها بين ثلاثة وخمسة عشر يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -267,7 +267,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil der Eintritt sonst teurer ist"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المكان مش بيدي شنط بلاستيك فالمشتري يجيب شنطة قماش.",
+        "explanation_ar": "المكان لا يعطي حقائب بلاستيكية فيحضر المشتري حقيبة قماشية.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -313,7 +313,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie öffnet ab dreizehn Uhr genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفترة المسائية بتفتح الساعة اتنين (أربعة عشر) الظهر.",
+        "explanation_ar": "الفترة المسائية تفتح الساعة الثانية (الرابعة عشرة) ظهرًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -325,7 +325,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Dienstag bis achtzehn Uhr dreißig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم الخميس الفرع بيفضل فاتح لستة ونص مساءً.",
+        "explanation_ar": "يوم الخميس يبقى الفرع مفتوحًا حتى السادسة والنصف مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -349,7 +349,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man braucht zwei alte Karten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تاخد ميعاد مسبق لو عايز بطاقة جديدة.",
+        "explanation_ar": "يجب أن تأخذ موعدًا مسبقًا إن أردت بطاقة جديدة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -383,7 +383,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dauert fünfundzwanzig Minuten"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرحلة للمطار بتاخد خمسة وعشرين دقيقة من غير توقفات.",
+        "explanation_ar": "الرحلة إلى المطار تستغرق خمسًا وعشرين دقيقة دون توقفات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -605,7 +605,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man arbeitet sechs Stunden täglich"
         ],
         "correctIndex": 0,
-        "explanation_ar": "من سبعة ونص لإحدى عشر ونص دول أربع ساعات في اليوم.",
+        "explanation_ar": "من السابعة والنصف إلى الحادية عشرة والنصف، أي أربع ساعات في اليوم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -629,7 +629,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nein, man zeigt alles in Ruhe"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مفيش شرط خبرة سابقة، الفندق هيعلمك كل حاجة.",
+        "explanation_ar": "لا شرط لخبرة سابقة، الفندق سيعلمك كل شيء.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -651,7 +651,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil sie nach Berlin umziehen will"
         ],
         "correctIndex": 0,
-        "explanation_ar": "منى بتعمل حفلة عشان عيد ميلادها يوم السبت الجاي.",
+        "explanation_ar": "تقيم منى حفلة لعيد ميلادها يوم السبت القادم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -663,7 +663,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie startet um neunzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التجمع بيبدأ الساعة خمسة (سبعة عشر) مساءً.",
+        "explanation_ar": "يبدأ التجمع الساعة الخامسة (السابعة عشرة) مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -675,7 +675,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Gute Musik auf ihrem Handy"
         ],
         "correctIndex": 2,
-        "explanation_ar": "منى مش طالبة أكل، بس مزيكا حلوة على الموبايل.",
+        "explanation_ar": "منى لا تطلب طعامًا، بل موسيقى جيدة على الهاتف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -699,7 +699,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis zum nächsten Sonntag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "منى طالبة رد لحد يوم الخميس.",
+        "explanation_ar": "تطلب منى ردًا حتى يوم الخميس.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       }
     ]
@@ -757,7 +757,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet zwei Euro achtzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "سعر التذكرة اتنين يورو وتمانين سنت.",
+        "explanation_ar": "سعر التذكرة يوروان وثمانون سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -769,7 +769,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Das Ticket immer doppelt falten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تختم التذكرة جوه الترام مباشرةً.",
+        "explanation_ar": "يجب ختم التذكرة داخل الترام مباشرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       }
     ]
@@ -778,7 +778,7 @@ export const BANK14_LESEN: ReadingPart[] = [
     "id": "gb14-l-a1-012",
     "level": "A1",
     "part": 3,
-    "title": "رسالة: نصيحة للجو البارد والمطر بكرة (اختيار من متعدد)",
+    "title": "رسالة: نصيحة للجو البارد والمطر غدًا (اختيار من متعدد)",
     "instruction_ar": "اقرأ النص ثم اختر الإجابة الصحيحة.",
     "passage": "Hallo Tariq, ich habe gerade den Wetterbericht für morgen gehört. Leider wird es sehr windig und am Vormittag regnet es stark. Es soll nur acht Grad warm werden! Deshalb fahren wir morgen besser nicht mit dem Fahrrad in den Park. Lass uns stattdessen um elf Uhr ins neue Kunstmuseum gehen. Dort ist es warm und trocken. Bitte nimm einen Regenschirm und eine dicke Jacke mit. Wir treffen uns am Eingang. Bis morgen, Jonas",
     "questions": [
@@ -791,7 +791,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es wird kalt mit viel Schnee"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الطقس بكرة هيكون عاصف ومطر قوي الصبح.",
+        "explanation_ar": "سيكون الطقس غدًا عاصفًا مع مطر قوي صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -803,7 +803,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es werden nur acht Grad warm"
         ],
         "correctIndex": 2,
-        "explanation_ar": "درجة الحرارة تمانية فقط.",
+        "explanation_ar": "درجة الحرارة ثماني فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -827,7 +827,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie treffen sich um zwölf Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الميعاد الساعة حداشر الصبح.",
+        "explanation_ar": "الموعد الساعة الحادية عشرة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -861,7 +861,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Mit einem Brief per normaler Post"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الحجز بيكون بمكالمة تليفون قصيرة.",
+        "explanation_ar": "يكون الحجز بمكالمة هاتف قصيرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -873,7 +873,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er bleibt dreißig Minuten lang frei"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الطاولة بتفضل محجوزة لمدة عشرين دقيقة بعد الميعاد.",
+        "explanation_ar": "تبقى الطاولة محجوزة عشرين دقيقة بعد الموعد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -897,7 +897,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nirgendwo im ganzen Restaurant"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الكلاب مسموح بيها في المنطقة الخارجية بس، مش جوه.",
+        "explanation_ar": "الكلاب مسموح بها في المنطقة الخارجية فقط، لا في الداخل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -931,7 +931,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Für die Anmeldung der Wohnung"
         ],
         "correctIndex": 2,
-        "explanation_ar": "عمر رايح مكتب المواطنين عشان تسجيل السكن الجديد.",
+        "explanation_ar": "يذهب عمر إلى مكتب المواطنين لتسجيل السكن الجديد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -943,7 +943,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein Foto von der Haustür"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم الورقة الموقعة من صاحب البيت وإلا مش هيسجلوا.",
+        "explanation_ar": "يلزم المستند الموقّع من صاحب البيت وإلا لن يسجلوا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -955,7 +955,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im zweiten Stock in Zimmer zehn"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشباك في الدور الأول، غرفة اتناشر.",
+        "explanation_ar": "الشباك في الدور الأول، الغرفة الثانية عشرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1001,7 +1001,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie besucht eine alte Freundin"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأم عندها كورس ألماني لحد الساعة تمانية بالليل.",
+        "explanation_ar": "الأم عندها دورة ألمانية حتى الساعة الثامنة مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1025,7 +1025,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis neunzehn Uhr am Abend"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مطلوب تخلص الواجب لحد الساعة ستة (تمانية عشر).",
+        "explanation_ar": "مطلوب إنهاء الواجب حتى الساعة السادسة (الثامنة عشرة).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1049,7 +1049,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um halb zehn am Abend dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ميعاد النوم الساعة تسعة ونص بالليل.",
+        "explanation_ar": "موعد النوم الساعة التاسعة والنصف مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       }
     ]
@@ -1071,7 +1071,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "In zwei Wochen per E-Mail an"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الرقم السري هيوصل في جواب تاني بعد تلات أيام.",
+        "explanation_ar": "سيصل الرقم السري في رسالة أخرى بعد ثلاثة أيام.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1095,7 +1095,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die Geheimzahl auf die Karte schreiben"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ممنوع تكتب الرقم السري على البطاقة أو على ورقة في الشنطة.",
+        "explanation_ar": "ممنوع كتابة الرقم السري على البطاقة أو على ورقة في الحقيبة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1141,7 +1141,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie hat eine starke Erkältung"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السيدة فيبر عندها دور برد قوي ومش قادرة تنزل.",
+        "explanation_ar": "السيدة فيبر عندها نوبة برد قوية ولا تستطيع النزول.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1165,7 +1165,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Kaffee, Zucker und einen Kuchen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "هيجيب لها دواء كحة وشاي وعيش صغير (اتنين).",
+        "explanation_ar": "سيجلب لها دواء سعال وشايًا ورغيفي خبز صغيرين (اثنين).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1235,7 +1235,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man darf immer laut telefonieren"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الموبايلات لازم تكون على الصامت جوه الفصل.",
+        "explanation_ar": "يجب أن تكون الهواتف على الصامت داخل الفصل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1281,7 +1281,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine Einladung zum nächsten Meeting"
         ],
         "correctIndex": 0,
-        "explanation_ar": "داليا كانت هتبعت التقرير الشهري للمشروع النهاردة بعد الظهر.",
+        "explanation_ar": "كانت داليا سترسل التقرير الشهري للمشروع اليوم بعد الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1293,7 +1293,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil Herr Braun im Urlaub ist"
         ],
         "correctIndex": 1,
-        "explanation_ar": "برنامج الحسابات فيه مشكلة تقنية من الصبح.",
+        "explanation_ar": "برنامج الحسابات فيه مشكلة تقنية منذ الصباح.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1305,7 +1305,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Morgen Vormittag um zehn Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "قسم الدعم التقني قال إن كل حاجة هترجع تشتغل بكرة الساعة عشرة.",
+        "explanation_ar": "قال قسم الدعم التقني إن كل شيء سيعود للعمل غدًا الساعة العاشرة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1317,7 +1317,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis Freitag um sechzehn Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طلبت تبعت التقرير الجاهز بكرة لحد الساعة اتنين الظهر.",
+        "explanation_ar": "طلبت إرسال التقرير الجاهز غدًا حتى الساعة الثانية ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1329,7 +1329,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie schreibt alles per Hand auf"
         ],
         "correctIndex": 1,
-        "explanation_ar": "قالت لو محتاج نظرة عامة سريعة قبل كده، ممكن تتصل بيه.",
+        "explanation_ar": "قالت إنه إن احتاج نظرة عامة سريعة قبل ذلك يمكنه الاتصال بها.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1387,7 +1387,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dürfen keine Rohre öffnen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ممنوع فتح المواسير بنفسك عشان المية متتسربش.",
+        "explanation_ar": "ممنوع فتح المواسير بنفسك حتى لا يتسرب الماء.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1421,7 +1421,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Dienstag um neun Uhr fünfzehn"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ميعاد سحب الدم يوم الثلاثاء الساعة تمانية وربع الصبح.",
+        "explanation_ar": "موعد سحب الدم يوم الثلاثاء الساعة الثامنة والربع صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1433,7 +1433,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ab zwanzig Uhr am Vorabend"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم الصيام عن الأكل يبدأ من الساعة تمانية مساءً اليوم اللي قبله.",
+        "explanation_ar": "يجب أن يبدأ الصيام عن الطعام من الساعة الثامنة مساءً في اليوم السابق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1469,7 +1469,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Drei Tage später beim Gespräch"
         ],
         "correctIndex": 2,
-        "explanation_ar": "النتائج بتاخدها بعد تلات أيام في مقابلة قصيرة مع الدكتورة.",
+        "explanation_ar": "تأخذ النتائج بعد ثلاثة أيام في مقابلة قصيرة مع الطبيبة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1539,7 +1539,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie fährt mit einer Straßenbahn"
         ],
         "correctIndex": 1,
-        "explanation_ar": "هتاخد تاكسي من المحطة عشان توفر وقت.",
+        "explanation_ar": "ستأخذ سيارة أجرة من المحطة لتوفر وقتًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1573,7 +1573,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man wartet genau fünf Minuten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تفصل الفيشة وتستنى تلاتين ثانية بالضبط.",
+        "explanation_ar": "يجب فصل القابس والانتظار ثلاثين ثانية بالضبط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1655,7 +1655,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Einen Ausflug in die Berge"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عزمهم على قهوة وكيك في بيته الأسبوع الجاي.",
+        "explanation_ar": "دعاهم إلى قهوة وكعك في بيته الأسبوع القادم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1701,7 +1701,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Donnerstagabend bis sechs Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ميعاد التوصيل يوم الخميس من تسعة الصبح لواحدة الظهر.",
+        "explanation_ar": "موعد التوصيل يوم الخميس من التاسعة صباحًا حتى الواحدة ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1749,7 +1749,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nein, alte Möbel nie im Leben"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأثاث القديم بيتاخد بس لو تم حجز الخدمة دي قبلها.",
+        "explanation_ar": "يُؤخذ الأثاث القديم فقط إن حُجزت هذه الخدمة قبلها.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1795,7 +1795,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine zweite warme Regenjacke"
         ],
         "correctIndex": 1,
-        "explanation_ar": "باول بينصح يلبسوا خوذة رغم إنها مش إجبارية.",
+        "explanation_ar": "ينصح باول بلبس خوذة رغم أنها ليست إجبارية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1807,7 +1807,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Getränke und belegte Brote mit"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كل واحد يجيب معاه حاجة يشربها وسندوتشات.",
+        "explanation_ar": "كل واحد يجلب معه شيئًا ليشربه وسندوتشات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1853,7 +1853,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Maximal drei Stunden an jedem Tag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أقصى مدة حجز تلات ساعات في اليوم.",
+        "explanation_ar": "أقصى مدة حجز ثلاث ساعات في اليوم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1911,7 +1911,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er endet am zehnten Juli genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الكورس الحالي بيخلص يوم تلاتين يونيو.",
+        "explanation_ar": "تنتهي الدورة الحالية يوم ثلاثين يونيو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1923,7 +1923,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis zum ersten Juli am Morgen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لازم تبلغ الخزينة قبل يوم عشرين يونيو عشان تحفظ مكانها.",
+        "explanation_ar": "يجب إبلاغ الخزينة قبل يوم عشرين يونيو للحفاظ على مكانها.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1947,7 +1947,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Hundertfünf Euro für acht Termine"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سعر التمن حصص خمسة وتمانين يورو.",
+        "explanation_ar": "سعر ثماني حصص خمسة وثمانون يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1959,7 +1959,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Einen großen Gutschein für Eis"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اللي يسجل بدري بياخد تذكرتين مجانيتين للمسبح الخارجي.",
+        "explanation_ar": "من يسجل مبكرًا يأخذ تذكرتين مجانيتين للمسبح الخارجي.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -2005,7 +2005,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Samstag bis achtzehn Uhr genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "السبت الورشة بتفتح لحد الساعة واحدة الظهر.",
+        "explanation_ar": "السبت تفتح الورشة حتى الساعة الواحدة ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2029,7 +2029,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ja, immer über eine eigene App"
         ],
         "correctIndex": 0,
-        "explanation_ar": "للتصليحات الصغيرة مش محتاج حجز مسبق.",
+        "explanation_ar": "للتصليحات الصغيرة لا حاجة إلى حجز مسبق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2063,7 +2063,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dauert zwanzig Minuten lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرحلة كلها من الميدان للحي الشمالي بتاخد عشرين دقيقة.",
+        "explanation_ar": "الرحلة كلها من الميدان إلى الحي الشمالي تستغرق عشرين دقيقة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2075,7 +2075,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er fährt bis zwei Uhr morgens noch"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ليلة السبت والأحد في باص إضافي شغال لحد تلاتة الفجر.",
+        "explanation_ar": "ليلة السبت والأحد هناك حافلة إضافية تعمل حتى الثالثة فجرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2087,7 +2087,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ja, nur eine Jahreskarte ist gültig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "نفس التذاكر العادية بتاعة النهار صالحة بالليل.",
+        "explanation_ar": "التذاكر العادية نفسها الخاصة بالنهار صالحة في الليل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2099,7 +2099,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bei gefährlichem Glatteis dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو في جليد على الطريق المحطة دي ممكن تتلغي مؤقتًا.",
+        "explanation_ar": "إن كان هناك جليد على الطريق فقد تُلغى هذه المحطة مؤقتًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2133,7 +2133,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um zehn Uhr dreißig morgens"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بيبدأ الساعة تسعة ونص الصبح.",
+        "explanation_ar": "يبدأ الساعة التاسعة والنصف صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2157,7 +2157,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet achtundachtzig Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الرسوم تمانية وستين يورو شاملة كتيب التدريبات.",
+        "explanation_ar": "الرسوم ثمانية وستون يورو شاملة كتيب التدريبات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2169,7 +2169,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwei Monate vor dem Kursbeginn"
         ],
         "correctIndex": 1,
-        "explanation_ar": "آخر ميعاد للتسجيل أونلاين قبل بداية الكورس بأسبوع.",
+        "explanation_ar": "آخر موعد للتسجيل عبر الإنترنت قبل بداية الدورة بأسبوع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2191,7 +2191,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie öffnet bis vierzehn Uhr genau"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السبت الميعاد العادي لحد الساعة اتنين الظهر.",
+        "explanation_ar": "السبت الموعد المعتاد حتى الساعة الثانية ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2227,7 +2227,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwei Euro fünfzig zusätzlich"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في رسم قانوني اتنين يورو ونص للخدمة الليلية.",
+        "explanation_ar": "هناك رسم قانوني يوروان ونصف للخدمة الليلية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2239,7 +2239,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Den neuen Reisepass als Kopie"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأدوية اللي بوصفة طبية لازم تجيب الروشتة معاك.",
+        "explanation_ar": "الأدوية التي بوصفة طبية يجب إحضار الوصفة معك.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2273,7 +2273,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten einen oder zwei Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو اتنين يورو فقط.",
+        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو يوروين فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2285,7 +2285,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die Miete kostet zwölf Euro genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "إيجار الترابيزة للي عايز يبيع بتمانية يورو.",
+        "explanation_ar": "إيجار الطاولة لمن يريد البيع ثمانية يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2297,7 +2297,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie beginnen schon um zehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تجهيز الترابيزات بيبدأ الساعة اتناشر الظهر.",
+        "explanation_ar": "يبدأ تجهيز الطاولات الساعة الثانية عشرة ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2379,7 +2379,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur am Sonntag von acht bis zwölf"
         ],
         "correctIndex": 1,
-        "explanation_ar": "رمي الزجاج مسموح في أيام العمل من تمانية الصبح لسبعة مساءً فقط.",
+        "explanation_ar": "رمي الزجاج مسموح في أيام العمل من الثامنة صباحًا حتى السابعة مساءً فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2401,7 +2401,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden Donnerstagnachmittag halb vier"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الجولة كل خميس الساعة تلاتة ونص بعد الظهر.",
+        "explanation_ar": "الجولة كل خميس الساعة الثالثة والنصف بعد الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2437,7 +2437,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten neun Euro zusammen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدخول بسبعة يورو + اتنين يورو للجولة = تسعة يورو.",
+        "explanation_ar": "الدخول بسبعة يورو + يوروين للجولة = تسعة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2471,7 +2471,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil die Stadt größer geworden ist"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب اتنقل مؤقتًا عشان أعمال تجديد وتصليح.",
+        "explanation_ar": "انتقل المكتب مؤقتًا بسبب أعمال تجديد وتصليح.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2483,7 +2483,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Etwa vier ganze Monate lang dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المدخل القديم هيفضل مقفول حوالي أربع شهور.",
+        "explanation_ar": "سيبقى المدخل القديم مغلقًا نحو أربعة أشهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2495,7 +2495,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie verschieben sich um eine Woche"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كل المواعيد المحجوزة لسه شغالة بس تروح العنوان الجديد.",
+        "explanation_ar": "كل المواعيد المحجوزة ما زالت قائمة لكن في العنوان الجديد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2519,7 +2519,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nein, die bekannte Nummer gilt weiter"
         ],
         "correctIndex": 2,
-        "explanation_ar": "رقم التليفون المعروف لسه شغال من غير تغيير.",
+        "explanation_ar": "رقم الهاتف المعروف ما زال يعمل دون تغيير.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2565,7 +2565,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ungefähr zwei ganze Stunden lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الجولة بتاخد حوالي ساعتين وبتخلص عند النهر.",
+        "explanation_ar": "تستغرق الجولة نحو ساعتين وتنتهي عند النهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2589,7 +2589,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie wird sofort ganz gestrichen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو الدنيا بتمطر باستمرار، بتتأجل للجمعة اللي بعدها.",
+        "explanation_ar": "إن كان المطر مستمرًا تُؤجل إلى الجمعة التالية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2611,7 +2611,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden zweiten Dienstag im Monat"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الاستشارة بتتعمل تلات كل أسبوعين (كل تاني ثلاثاء في الشهر).",
+        "explanation_ar": "تُقام الاستشارة ثلاث مرات كل أسبوعين (كل ثاني ثلاثاء في الشهر).",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2647,7 +2647,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Wichtige Briefe und Rechnungen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تجيب كل الجوابات والفواتير المهمة في ملف عشان يساعدوك بسرعة.",
+        "explanation_ar": "تحضر كل الرسائل والفواتير المهمة في ملف ليساعدوك بسرعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2751,7 +2751,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es gibt vier Fahrten jeden Tag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في تلات رحلات كل يوم: ١١ و٢ و٥.",
+        "explanation_ar": "هناك ثلاث رحلات كل يوم: ١١ و٢ و٥.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2763,7 +2763,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Vom Anleger Nummer zwei im Süden"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المركب بتتحرك من الرصيف رقم تلاتة.",
+        "explanation_ar": "يتحرك القارب من الرصيف رقم ثلاثة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2775,7 +2775,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dauert neunzig Minuten lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرحلة الدائرية بتاخد تسعين دقيقة (ساعة ونص).",
+        "explanation_ar": "تستغرق الرحلة الدائرية تسعين دقيقة (ساعة ونصفًا).",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2845,7 +2845,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeder darf gleich fünf Geräte bringen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بيفحصوا جهاز واحد لكل زائر في الأول عشان الكل يلحق.",
+        "explanation_ar": "يفحصون جهازًا واحدًا لكل زائر أولًا ليلحق الجميع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2903,7 +2903,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis zwölf Uhr dreißig am Mittag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الكافيه الصغير بيقفل الساعة اتناشر ونص الظهر.",
+        "explanation_ar": "يغلق المقهى الصغير الساعة الثانية عشرة والنصف ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2915,7 +2915,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet sechsundzwanzig Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فطار العيلة (اتنين كبار واتنين أطفال) باتنين وعشرين يورو.",
+        "explanation_ar": "فطور العائلة (شخصان كبيران وطفلان) باثنين وعشرين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2927,7 +2927,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Erst am Sonntag um acht Uhr früh"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو المجموعة ست أشخاص أو أكتر، يفضل الحجز لحد ظهر السبت.",
+        "explanation_ar": "إن كانت المجموعة ستة أشخاص أو أكثر يُفضل الحجز حتى ظهر السبت.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2961,7 +2961,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Für lange Verträge mit Banken"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التطبيق معمول عشان الجيران يساعدوا بعض في حاجات يومية بسيطة.",
+        "explanation_ar": "التطبيق مصمم ليساعد الجيران بعضهم في أمور يومية بسيطة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2973,7 +2973,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dauert einen ganzen Tag lang"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التسجيل بياخد دقيقتين بس ومجاني.",
+        "explanation_ar": "التسجيل يستغرق دقيقتين فقط وهو مجاني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2985,7 +2985,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Durch einen Briefcode per Post"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لحماية البيانات بيتأكدوا من العنوان بكود بيتبعت بالبريد.",
+        "explanation_ar": "لحماية البيانات يتحققون من العنوان برمز يُرسل بالبريد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3031,7 +3031,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden Montag von drei bis fünf Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مجموعة المبتدئين بتتقابل كل إثنين من تلاتة لخمسة العصر.",
+        "explanation_ar": "مجموعة المبتدئين تلتقي كل اثنين من الثالثة إلى الخامسة بعد الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3067,7 +3067,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "In den ganzen Herbstferien dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مفيش حصص دعم في إجازة الخريف.",
+        "explanation_ar": "لا حصص دعم في إجازة الخريف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3100,7 +3100,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدكتورة كلاوديا مؤيدة للفكرة وقالت إن تجارب دول تانية أثبتت إنها بتقلل الاستهلاك.",
+        "explanation_ar": "الدكتورة كلاوديا مؤيدة للفكرة وقالت إن تجارب دول أخرى أثبتت أنها تقلل الاستهلاك.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3144,7 +3144,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ميريام أكدت إن الأكل الصحي لازم يكون بنفس سعر وسرعة الوجبات الجاهزة عشان يبقى واقعي.",
+        "explanation_ar": "أكدت ميريام أن الأكل الصحي يجب أن يكون بسعر الوجبات الجاهزة وسرعتها نفسها ليكون واقعيًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3165,7 +3165,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مارتن قال طالما الكرتون أرخص وأسهل للتجار، مش هيحصل تغيير لوحده.",
+        "explanation_ar": "قال مارتن إنه ما دام الكرتون أرخص وأسهل للتجار فلن يحدث تغيير من تلقاء نفسه.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3209,7 +3209,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "آراؤهم مختلفة: مارتن عايز إلزام، بترا عايزة تدرج ودعم، وشتيفن بيركز على سلوك العميل.",
+        "explanation_ar": "آراؤهم مختلفة: مارتن يريد الإلزام، وبترا تريد التدرج والدعم، وشتيفن يركز على سلوك العميل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3241,7 +3241,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فعلاً قال إن التغطية المحلية المستقلة محتاجة تمويل وخبرة.",
+        "explanation_ar": "فعلًا قال إن التغطية المحلية المستقلة تحتاج تمويلًا وخبرة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3252,7 +3252,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سارة قالت إن القنوات الرقمية بتوصل للشباب اللي عمرهم ما اشتركوا في جريدة.",
+        "explanation_ar": "قالت سارة إن القنوات الرقمية تصل إلى الشباب الذين لم يشتركوا في جريدة قط.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3295,7 +3295,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لوكاس قال إن المكالمات المزعجة لسه بتحصل رغم منعها، ومحتاجة غرامات أكبر.",
+        "explanation_ar": "قال لوكاس إن المكالمات المزعجة ما زالت تحدث رغم منعها، وتحتاج غرامات أكبر.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3339,7 +3339,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "هورست شايف إن المنع التلقائي إلا بموافقة صريحة أعدل بكتير.",
+        "explanation_ar": "يرى هورست أن المنع التلقائي إلا بموافقة صريحة أعدل بكثير.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3360,7 +3360,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "آن قالت إن الحدائق مش ديكور بس، دي بتبرد الأحياء وتخزن مية المطر.",
+        "explanation_ar": "قالت آن إن الحدائق ليست ديكورًا فقط، بل تبرد الأحياء وتخزن ماء المطر.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3404,7 +3404,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ليلى أكدت إن الحركة في المساحات الخضراء بتقلل التوتر وبتوفر تكاليف صحية.",
+        "explanation_ar": "أكدت ليلى أن الحركة في المساحات الخضراء تقلل التوتر وتوفر تكاليف صحية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3436,7 +3436,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كاترين أكدت إن الضمان الطويل مالوش قيمة لو قطع الغيار مش موجودة أو غالية.",
+        "explanation_ar": "أكدت كاترين أن الضمان الطويل لا قيمة له إن لم تكن قطع الغيار متوفرة أو كانت غالية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3447,7 +3447,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بالعكس قالت إن أحيانًا بطارية بسيطة مش بتتلاقي بعد تلات سنين.",
+        "explanation_ar": "على العكس قالت إن بطارية بسيطة أحيانًا لا تُوجد بعد ثلاث سنوات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3491,7 +3491,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Mindestens acht Wochen vorher genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو الإجازة أكتر من خمس أيام شغل، لازم الطلب يتقدم قبلها بأربع أسابيع على الأقل.",
+        "explanation_ar": "إن كانت الإجازة أكثر من خمسة أيام عمل يجب تقديم الطلب قبلها بأربعة أسابيع على الأقل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3503,7 +3503,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Der Antrag gilt nicht als bewilligt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "اللائحة صريحة: عدم الرد مش معناه موافقة تلقائية.",
+        "explanation_ar": "اللائحة صريحة: عدم الرد لا يعني موافقة تلقائية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3515,7 +3515,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis spätestens neun Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التبليغ عن المرض لازم يكون قبل تمانية ونص الصبح في أول يوم غياب.",
+        "explanation_ar": "يجب أن يكون التبليغ عن المرض قبل الثامنة والنصف صباحًا في أول يوم غياب.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3527,7 +3527,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis Ende Juni im nächsten Jahr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأيام المتبقية بتترحل لحد ٣١ مارس في السنة اللي بعدها في الحالات المبررة.",
+        "explanation_ar": "تُرحَّل الأيام المتبقية حتى ٣١ مارس في السنة التالية في الحالات المبررة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3585,7 +3585,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "An die amtlich gemeldete Anschrift"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المستندات الأصلية بتتبعت فقط بالبريد على العنوان المسجل رسميًا.",
+        "explanation_ar": "تُرسل المستندات الأصلية بالبريد فقط إلى العنوان المسجل رسميًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3609,7 +3609,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Täglich von acht bis zwanzig Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "خدمة التليفون شغالة من الإثنين للجمعة من تمانية الصبح لستة مساءً.",
+        "explanation_ar": "خدمة الهاتف تعمل من الاثنين إلى الجمعة من الثامنة صباحًا حتى السادسة مساءً.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]
@@ -3631,7 +3631,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es liegt bei eintausend Euro genau"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الحد اليومي الافتراضي للإنفاق ألف يورو ويمكن رفعه لحد تلات آلاف.",
+        "explanation_ar": "الحد اليومي الافتراضي للإنفاق ألف يورو ويمكن رفعه حتى ثلاثة آلاف.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3655,7 +3655,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet genau fünf Euro extra"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بدءًا من السحبة الخامسة في رسم اتنين يورو لكل عملية.",
+        "explanation_ar": "بدءًا من السحبة الخامسة هناك رسم يوروان لكل عملية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3701,7 +3701,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis dreißig Tage vor dem Start"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الإلغاء المجاني متاح لحد واحد وعشرين يوم تقويمي قبل بداية الدورة.",
+        "explanation_ar": "الإلغاء المجاني متاح حتى واحد وعشرين يومًا تقويميًا قبل بداية الدورة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3713,7 +3713,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Dreißig Prozent der vollen Gebühr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "من ٢١ لحد ٧ أيام قبل البدء بيتخصم تلاتين في المية بس.",
+        "explanation_ar": "من ٢١ حتى ٧ أيام قبل البدء يُخصم ثلاثون في المئة فقط.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3737,7 +3737,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Mindestens neunzig Prozent der Zeit"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الحصول على الشهادة محتاج حضور تمانين في المية على الأقل مع اجتياز المشروع.",
+        "explanation_ar": "الحصول على الشهادة يحتاج حضور ثمانين في المئة على الأقل مع اجتياز المشروع.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3771,7 +3771,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Rund um die Uhr unbegrenzt lang"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الواي فاي متاح للزوار لحد ست ساعات يوميًا مجانًا.",
+        "explanation_ar": "الواي فاي متاح للزوار حتى ست ساعات يوميًا مجانًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3865,7 +3865,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie müssen in Tüten verpackt sein"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكراتين لازم تتطبق مسطحة عشان الصناديق متتمليش بسرعة.",
+        "explanation_ar": "يجب طي الكراتين مسطحة حتى لا تمتلئ الصناديق بسرعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3935,7 +3935,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Von Mitternacht bis sieben Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "وقت الهدوء الإلزامي من الساعة ١١ بالليل لحد ٦ الصبح.",
+        "explanation_ar": "وقت الهدوء الإلزامي من الساعة ١١ مساءً حتى ٦ صباحًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -4017,7 +4017,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um die Größe genau zu notieren"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عشان الخامات غير المناسبة متتلفش فلاتر الأجهزة.",
+        "explanation_ar": "حتى لا تتلف فلاتر الأجهزة بالمواد غير المناسبة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -4075,7 +4075,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur wenn man eine Jahreskarte hat"
         ],
         "correctIndex": 1,
-        "explanation_ar": "خدمة الاستبدال مجانية لو العطل جوه نطاق عشرة كيلومتر.",
+        "explanation_ar": "خدمة الاستبدال مجانية إن كان العطل داخل نطاق عشرة كيلومترات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -4099,7 +4099,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis genau eine Woche vor Mietbeginn"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإلغاء المجاني متاح لحد ٤٨ ساعة قبل بداية الإيجار.",
+        "explanation_ar": "الإلغاء المجاني متاح حتى ٤٨ ساعة قبل بداية الإيجار.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]
@@ -4121,7 +4121,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur am Wochenende von neun bis fünf"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدخول بأيام العمل من سبعة ونص الصبح لحد تمانية بالليل.",
+        "explanation_ar": "الدخول في أيام العمل من السابعة والنصف صباحًا حتى الثامنة مساءً.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
