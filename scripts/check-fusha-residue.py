@@ -39,6 +39,26 @@ WORDS = re.compile(
 FEM_NOUNS = "صيغة|نهاية|أداة|درجة|كلمة|حالة|جملة|صفة|مقارنة|قاعدة|حاجة"
 THIS_FEM = re.compile(r"هذا (" + FEM_NOUNS + ")")
 DOUBLE_AL = re.compile(r"ال\s+ال(?![A-Za-z])")
+# Egyptian verb forms the fixed word list cannot enumerate (بيحمي، بتقلل، هتوصل…).
+# Prefix-driven so new conjugations are caught; ALLOW holds MSA words that share
+# the same shape and must not be flagged.
+EGY_VERB = re.compile(
+    r"(?<![\u0621-\u064A])(?:و)?(?:بي|بت|هي|هت|هن|حي|حت|ه)([\u0621-\u064A]{2,})(?![\u0621-\u064A])"
+)
+VERB_ALLOW = set("""
+وهذا وهذه وهذاك هذا هذه هذان هاتان هؤلاء هنا وهنا هكذا هنالك وهناك هذي هناك هاتف وهاتف هاتفي هاتفك هاتفه هاتفها هاتفهم هاتفين هاتفية هدية وهبة هدايا هدوء وهدوء هادئ هادية هادئة
+هامة هام هامش هوية هويات هيئة هيئات هيكل هياكل هدف أهداف هجوم هجرة هطول هبوط هرم هرمي
+بيان بيانات بيانك بيضة بيض بيضاء بيرة بيانو بيئة بيئي بيئية بيورو بيتزا بيسك بينما
+حيوان حيوانات بتوقيت بتقديم بتصوير بتدريب بتأخير بتأجيل بتحديد بتجديد بتطبيق بتفعيل بتصنيف بتصريح بتخفيض
+بتكلفة بتوفير بتعليم بتعويض بتقليص بتقارير بتقرير بترجمة بتراكيب بتركيب بتجربة بتجارب بتذكرة
+بتسليم بتسعين بتسعة بتلاتة بتمانية بتلاتين بتمانتاشر بتقد بتحديث بتجهيز بتجميع بتشكيل بتغطية
+بتخزين بتحويل بتسجيل بتصرف بتعامل بتعبير بتحليل بتقييم بتخطيط بتطوير بتقليل بتوسيع بتقدير
+بتأمين بتوزيع بتدريس بتصنيع بتبسيط بتعميم بتوصيل بتسويق بتحضير بتغليف
+هدفي هدفك هدفه هدفنا هدفهم أهداف هواء هوائي هواية هوايتك هوايتي هواة هيكل هياكل هندسة هندسي
+هليون هامستر هامبرجر هانوفر هايكي هايكنج هيو هوفمان هورست هريس هارد حياة حياته حياتك حياتها
+حياتي حيوي حيوية حيادية بيولوجي بيومترية بيولي بياض بياتة بيجاما بيكنج بيطري بيطرية
+بيروقراطية بيضة بيوض بيته بيتنا بيتها بيتهم بيوت هوايات هيمنة هيكلية هيمنة هاتفيًا بيتهوفن بتاء بترخيص هامبورج هامبورغ هدوءها هاتفهم هيلمان هيو هيئة
+""".split())
 ARABIC = re.compile(r"[\u0621-\u064A]")
 
 
@@ -57,7 +77,12 @@ def arabic_strings(obj):
 def main():
     quiet = "--quiet" in sys.argv
     findings = []
-    for path in sorted(glob.glob("lib/*.ts")) + sorted(glob.glob("app/**/*.tsx", recursive=True)):
+    paths = (
+        sorted(glob.glob("lib/*.ts"))
+        + sorted(glob.glob("app/**/*.tsx", recursive=True))
+        + sorted(glob.glob("app/**/*.ts", recursive=True))
+    )
+    for path in paths:
         try:
             lines = open(path, encoding="utf-8").read().splitlines()
         except OSError:
@@ -72,10 +97,19 @@ def main():
             else:
                 payload = stripped
             for text in arabic_strings(payload):
-                for pattern, kind in ((WORDS, "word"), (THIS_FEM, "grammar"), (DOUBLE_AL, "grammar")):
+                for pattern, kind in (
+                    (WORDS, "word"),
+                    (EGY_VERB, "verb"),
+                    (THIS_FEM, "grammar"),
+                    (DOUBLE_AL, "grammar"),
+                ):
                     m = pattern.search(text)
-                    if m:
-                        findings.append((path, no, kind, m.group(0), text[:120]))
+                    if not m:
+                        continue
+                    if kind == "verb" and m.group(0) in VERB_ALLOW:
+                        continue
+                    findings.append((path, no, kind, m.group(0), text[:120]))
+                    break
     for path, no, kind, hit, text in findings:
         if not quiet:
             print(f"{path}:{no} [{kind}] {hit!r} :: {text}")
