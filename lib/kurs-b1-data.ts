@@ -8165,7 +8165,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Geld und Rechnungen",
         "titelAr": "الحوار ١ — الحساب",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-18a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -8237,7 +8237,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Rechnung stimmt nicht",
         "titelAr": "الحوار ٢ — الفاتورة غلط",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-18b.webp",
         "zeilen": [
         {
           "speaker": "B",
