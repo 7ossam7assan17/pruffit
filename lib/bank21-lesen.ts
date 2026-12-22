@@ -127,7 +127,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفندق يطلب الاتصال هاتفيًا قبل الوصول لو هيتأخر عن ٢٢.",
+        "explanation_ar": "الفندق يطلب الاتصال هاتفيًا قبل الوصول لو سيتأخر عن ٢٢.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -170,7 +170,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فيليكس بيفكر علي يجيب القاموس وقلم رصاص.",
+        "explanation_ar": "فيليكس يفكر علي يجيب القاموس وقلم رصاص.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -315,7 +315,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Sofort in fünf Minuten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأعمال الصغيرة بتخلص غالبًا في اليوم التالي.",
+        "explanation_ar": "الأعمال الصغيرة تخلص غالبًا في اليوم التالي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -327,7 +327,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Mit einem Gutschein"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدفع عند الاستلام بيكون نقدًا فقط.",
+        "explanation_ar": "الدفع عند الاستلام يكون نقدًا فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -397,7 +397,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Drei Tage vorher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التورتات الكبيرة تُطلب قبلها بيومين.",
+        "explanation_ar": "التورتات الكبيرة تُطلب قبلها يومين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -501,7 +501,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Nur Fische aus dem See"
         ],
         "correctIndex": 1,
-        "explanation_ar": "النحل والفراشات والطيور بتكتشفها بسرعة كمصدر شرب.",
+        "explanation_ar": "النحل والفراشات والطيور تكتشفها بسرعة كمصدر شرب.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -641,7 +641,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Tiere füttern und Eier holen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأطفال بيساعدوا في إطعام الحيوانات وجمع البيض الطازج.",
+        "explanation_ar": "الأطفال يساعدوا في إطعام الحيوانات وجمع البيض الطازج.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -863,7 +863,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Einen Monat im Voraus"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التسجيل في قائمة الاستقبال يكون قبلها بيومين على الأقل.",
+        "explanation_ar": "التسجيل في قائمة الاستقبال يكون قبلها يومين على الأقل.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -1213,7 +1213,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Drei große Kuchen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لينا هتجهز سلطتين كبار وتجيب الأطباق.",
+        "explanation_ar": "لينا ستجهز سلطتين كبار وتجيب الأطباق.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -1237,7 +1237,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Man verschiebt auf Montag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو الدنيا مطرت جامد هيتنقلوا للقاعة المشتركة بالدور الأرضي.",
+        "explanation_ar": "لو الدنيا مطرت جامد سيتنقلوا للقاعة المشتركة بالدور الأرضي.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       }
     ]
@@ -1398,7 +1398,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كاترين ترى إنه مكان آمن ومفيد للشباب خصوصًا لو الدنيا بتمطر يوم الأحد.",
+        "explanation_ar": "كاترين ترى إنه مكان آمن ومفيد للشباب خصوصًا لو الدنيا تمطر يوم الأحد.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -1409,7 +1409,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بتطالب بأن يكون العمل مدفوعًا بعدالة وليس على المتطوعين فقط.",
+        "explanation_ar": "تطالب بأن يكون العمل مدفوعًا بعدالة وليس على المتطوعين فقط.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -1451,7 +1451,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b1-016",
     "level": "B1",
     "part": 4,
-    "title": "منتدى: هل يجب استبدال التذاكر الورقية بتذاكر الهاتف فقط؟ (صح/خطأ)",
+    "title": "منتدى: هل يجب استبدال التذاكر الورقية تذاكر الهاتف فقط؟ (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lesermeinung: Sollte es im Nahverkehr nur noch digitale Tickets geben? Leonie, sechsundzwanzig: Eine App ist für mich viel praktischer. Ich verliere keine kleinen Papierkarten mehr und kann spontan ein Ticket kaufen, kurz bevor der Bus kommt. Außerdem spart man damit enorme Mengen Papier und Druckfarbe. Walter, siebzig: Nicht jeder Mensch besitzt ein modernes Smartphone oder möchte seine Bankdaten in eine App eingeben. Und was passiert, wenn der Akku im Winter plötzlich leer ist? Bei einer Kontrolle zahlt man dann schnell eine hohe Strafe, obwohl man ehrlich bezahlt hat. Deshalb plädiere ich klar dafür, Automaten und gedruckte Karten weiterhin anzubieten. Digitale Angebote dürfen gerne ausgebaut werden, solange niemand dadurch ausgeschlossen wird. Eine einfache Wahlmöglichkeit zwischen digitalem und gedrucktem Ticket gilt für die meisten Fahrgäste als fairste Lösung.",
     "questions": [
@@ -1507,7 +1507,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يرحب بتطويرها طالما لا يُستبعد أحد من الخدمة.",
+        "explanation_ar": "يرحب تطويرها طالما لا يُستبعد أحد من الخدمة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       }
     ]
@@ -1615,7 +1615,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يرى أن الحظر التام لا يجدي لأن الطلاب هيشتروها من السوبرماركت.",
+        "explanation_ar": "يرى أن الحظر التام لا يجدي لأن الطلاب سيشتروها من السوبرماركت.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -1626,7 +1626,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو البدائل الصحية أرخص وأشهى، الطلاب هيختاروها برضاهم.",
+        "explanation_ar": "لو البدائل الصحية أرخص وأشهى، الطلاب سيختاروها برضاهم.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -1788,7 +1788,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يرى إن الأحاديث العفوية بتطلع أفكار حلوة وتساعد الموظفين الجدد.",
+        "explanation_ar": "يرى إن الأحاديث العفوية تطلع أفكار حلوة وتساعد الموظفين الجدد.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -1821,7 +1821,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بتحافظ على التواصل عبر الاجتماعات المرئية والدردشة المشتركة.",
+        "explanation_ar": "تحافظ على التواصل عبر الاجتماعات المرئية والدردشة المشتركة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -2814,7 +2814,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سُمح له بسرعة بتولي مهام فرعية بشكل مستقل.",
+        "explanation_ar": "سُمح له بسرعة تولي مهام فرعية بشكل مستقل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -2825,7 +2825,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المراجعات الأسبوعية القصيرة مع السيدة بيرجر كانت مفيدة جدًا.",
+        "explanation_ar": "المراجعات الأسبوعية القصيرة مع السيدة يرجر كانت مفيدة جدًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -3023,7 +3023,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Es fehlen hohe Gewinnziele"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الجمعيات السكنية لا تسعى لتحقيق هوامش ربح عالية.",
+        "explanation_ar": "الجمعيات السكنية لا تسعى لتحقيق سوامش ربح عالية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {

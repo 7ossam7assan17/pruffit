@@ -120,7 +120,7 @@ f) Jonas, Praktikant: Ich arbeite am liebsten im Büro. Wenn ich einem Kollegen 
         text: "12. Diese Person geht bewusst jeden Tag ins Büro, weil ihr der persönliche Austausch fehlt.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — تذهب بيترا إلى المكتب كل يوم رغم المواصلات لأن الكلام العابر في الممر ليس بديلًا له مكالمة فيديو.",
+        explanation_ar: "الإجابة (c) — تذهب يترا إلى المكتب كل يوم رغم المواصلات لأن الكلام العابر في الممر ليس بديلًا له مكالمة فيديو.",
       },
       {
         id: "b2-q4",
@@ -187,7 +187,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
         text: "4. Sie arbeitet von Dienstag bis Samstag.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — بتشتغل من الثلاثاء للسبت، والاتنين إجازتها.",
+        explanation_ar: "صح — تشتغل من الثلاثاء للسبت، والاتنين إجازتها.",
       },
       {
         id: "b1b-q5",

@@ -71,7 +71,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
     id: "x3-b1-teil2-sparen",
     level: "B1",
     part: 2,
-    title: "مقال: إزاي عيلتين بيوفروا من مرتب بسيط",
+    title: "مقال: إزاي عيلتين يوفروا من مرتب بسيط",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Sparen mit wenig Geld
@@ -113,7 +113,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) Sie gibt sie ihren Eltern.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بتحوّل ٨٠ يورو أول الشهر لحساب تاني.",
+        explanation_ar: "الإجابة (b) — تحوّل ٨٠ يورو أول الشهر لحساب تاني.",
       },
       {
         id: "x3-b1-t2-q4",
@@ -314,7 +314,7 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
     id: "x3-b2-teil2-nachtzug",
     level: "B2",
     part: 2,
-    title: "مقال: القطارات الليلية بترجع تاني في أوروبا",
+    title: "مقال: القطارات الليلية ترجع تاني في أوروبا",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Die Rückkehr der Nachtzüge
@@ -371,7 +371,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) weil sie weniger Strom brauchen als Busse",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الطيارة بتطلع حوالي ٢٠ ضعف ثاني أكسيد الكربون لنفس المسافة.",
+        explanation_ar: "الإجابة (b) — الطيارة تطلع حوالي ٢٠ ضعف ثاني أكسيد الكربون لنفس المسافة.",
       },
       {
         id: "x3-b2-t2-q5",
@@ -434,7 +434,7 @@ Schäden, die während der Ausleihe entstehen, meldet man sofort unter der Numme
           "c) den Vorstand fragen",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — أكثر من يوم يجب الحجز بالهاتف قبلها بيومين.",
+        explanation_ar: "الإجابة (b) — أكثر من يوم يجب الحجز بالهاتف قبلها يومين.",
       },
       {
         id: "x3-b2-t5-q3",
@@ -445,7 +445,7 @@ Schäden, die während der Ausleihe entstehen, meldet man sofort unter der Numme
           "c) Man verliert die Mitgliedschaft im Verein.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — التأخير بعد ٢١ يمنعك من الاستعارة ٤ أسابيع. الـ١٠ يورو بتاعت المكان التاني.",
+        explanation_ar: "الإجابة (b) — التأخير بعد ٢١ يمنعك من الاستعارة ٤ أسابيع. الـ١٠ يورو تاعت المكان التاني.",
       },
     ],
   },

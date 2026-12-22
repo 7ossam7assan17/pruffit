@@ -165,7 +165,7 @@ j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. 
         text: "13. Sie möchten am Wochenende Ihr Fahrrad reparieren lassen.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ورشة العجل بتفتح السبت من ١٠ لـ٢.",
+        explanation_ar: "الإجابة (a) — ورشة العجل تفتح السبت من ١٠ لـ٢.",
       },
       {
         id: "m2-b1t3-q2",
@@ -186,14 +186,14 @@ j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. 
         text: "16. Sie möchten am Samstag mit Hunden spazieren gehen und haben keine Erfahrung.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 5,
-        explanation_ar: "الإجابة (f) — ملجأ الحيوانات بيطلب متطوعين السبت، ومن غير خبرة سابقة.",
+        explanation_ar: "الإجابة (f) — ملجأ الحيوانات يطلب متطوعين السبت، ومن غير خبرة سابقة.",
       },
       {
         id: "m2-b1t3-q5",
         text: "17. Sie möchten ein gebrauchtes Fahrrad mit Garantie kaufen.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الورشة بتبيع عجل مستعمل بضمان سنة.",
+        explanation_ar: "الإجابة (a) — الورشة تبيع عجل مستعمل بضمان سنة.",
       },
       {
         id: "m2-b1t3-q6",
@@ -207,7 +207,7 @@ j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. 
         text: "19. Sie möchten mit Ihrer achtjährigen Tochter einen Film sehen.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — السينما بتقبل الأطفال تحت ١٢ سنة مع شخص بالغ.",
+        explanation_ar: "الإجابة (b) — السينما تقبل الأطفال تحت ١٢ سنة مع شخص بالغ.",
       },
     ],
   },
@@ -259,7 +259,7 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
         text: "24. Karim möchte klare Regeln und ein Schulfach „Medien“.",
         options: ["Ja", "Nein"], optionsAr: ["رأيه مطابق للجملة", "رأيه مخالف للجملة"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (Ja) — كريم بيطالب بقواعد واضحة ومادة للميديا بدل المنع.",
+        explanation_ar: "الإجابة (Ja) — كريم يطالب بقواعد واضحة ومادة للميديا بدل المنع.",
       },
       {
         id: "m2-b1t4-q6",

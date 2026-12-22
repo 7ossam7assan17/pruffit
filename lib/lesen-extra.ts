@@ -27,7 +27,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "1. Diese Person repariert ehrenamtlich alte Geräte.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — السيد كالب كهربائي متقاعد بيصلح في Repair-Café كل سبت تاني.",
+        explanation_ar: "الإجابة (a) — السيد كالب كهربائي متقاعد يصلح في Repair-Café كل سبت تاني.",
       },
       {
         id: "x-b2-t1-q2",
@@ -55,7 +55,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "5. Diese Person fordert gesetzliche Regeln für Reparaturen.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — المستشارة البيئية بتطالب بحق في الإصلاح وقطع غيار ١٠ سنين.",
+        explanation_ar: "الإجابة (d) — المستشارة البيئية تطالب بحق في الإصلاح وقطع غيار ١٠ سنين.",
       },
       {
         id: "x-b2-t1-q6",
@@ -69,7 +69,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "7. Diese Person bietet selbst einen Reparaturservice an.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — نيلس عنده محل كهرباء وبيصلح غسالات وتلاجات.",
+        explanation_ar: "الإجابة (c) — نيلس عنده محل كهرباء ويصلح غسالات وتلاجات.",
       },
       {
         id: "x-b2-t1-q8",
@@ -124,7 +124,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) Sie brauchen keinen Platz.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بتكبر بسرعة وخشبها كويس.",
+        explanation_ar: "الإجابة (b) — تكبر بسرعة وخشبها كويس.",
       },
       {
         id: "x-b2-t3-q3",
@@ -146,7 +146,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) Sie verkaufen die Flächen an Banken.",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بيقطعوا ويبيعوا الخشب قبل ما قيمته تقل.",
+        explanation_ar: "الإجابة (a) — يقطعوا ويبيعوا الخشب قبل ما قيمته تقل.",
       },
       {
         id: "x-b2-t3-q5",
@@ -157,7 +157,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) ob Förster weiterarbeiten dürfen",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — السؤال المفتوح هو هل الغابة الجديدة هتقدر تعمل نفس الوظايف.",
+        explanation_ar: "الإجابة (b) — السؤال المفتوح هو هل الغابة الجديدة ستقدر تعمل نفس الوظايف.",
       },
       {
         id: "x-b2-t3-q6",
@@ -272,7 +272,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "5. Ihre Mitbewohner ärgern sich über ihre Fehler.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — بيصححوا لها بلطف (korrigieren mich freundlich).",
+        explanation_ar: "خطأ — يصححوا لها بلطف (korrigieren mich freundlich).",
       },
       {
         id: "x-b1-t1-q6",
@@ -314,7 +314,7 @@ Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine
         text: "2. Sie möchten mit Ihrer zwölfjährigen Tochter etwas mit Holz bauen.",
         options: ["a) Anzeige A mit Begleitung eines Erwachsenen", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الورشة بتسمح لأقل من ١٤ سنة بمرافقة شخص كبير.",
+        explanation_ar: "الإجابة (a) — الورشة تسمح لأقل من ١٤ سنة بمرافقة شخص كبير.",
       },
       {
         id: "x-b1-t3-q3",
@@ -619,7 +619,7 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
         text: "14. Diese Person sagt, dass ihr Betrieb sich das nicht leisten kann.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — السيد بيترز عنده 12 شخصًا، وليس قادرًا على ترك أحد بمرتب.",
+        explanation_ar: "الإجابة (d) — السيد يترز عنده 12 شخصًا، وليس قادرًا على ترك أحد بمرتب.",
       },
       {
         id: "x-b2-t2-q6",

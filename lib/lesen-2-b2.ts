@@ -41,7 +41,7 @@ Aussagen:
         text: "2. Diese Person braucht es beruflich, weil sich Pläne kurzfristig ändern.",
         options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — توبياس ممرض وجدول الشغل بيتغير دايمًا، فلازم يكون متاح.",
+        explanation_ar: "الإجابة (b) — توبياس ممرض وجدول الشغل يتغير دايمًا، فلازم يكون متاح.",
       },
       {
         id: "m2-b2t1-q3",
@@ -83,7 +83,7 @@ Aussagen:
         text: "8. Diese Person schläft besser, seit sie das Gerät nicht mehr nutzt.",
         options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ميريام بتنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل بالليل.",
+        explanation_ar: "الإجابة (a) — ميريام تنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل بالليل.",
       },
       {
         id: "m2-b2t1-q9",
