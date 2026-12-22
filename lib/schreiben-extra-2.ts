@@ -12,7 +12,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
       "Ihre Freundin Sara hat Ihnen Fotos von ihrer neuen Wohnung geschickt und schreibt, dass sie am Wochenende einzieht. Antworten Sie ihr: Bedanken Sie sich für die Fotos, sagen Sie, was Ihnen besonders gefällt, und schlagen Sie vor, wann Sie beim Umzug helfen können.",
     points_ar: [
       "اشكرها على الصور ورد على الرسالة",
-      "قول إيه اللي عجبك في الشقة",
+      "اذكر ما أعجبك في الشقة",
       "اعرض المساعدة في النقل وحدد يوم",
     ],
     minWords: 80,
@@ -40,9 +40,9 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
       "Sie haben bei einem Online-Shop Kopfhörer bestellt. Die Lieferung ist gekommen, aber im Paket war ein anderes Modell, und die Verpackung war beschädigt. Schreiben Sie eine E-Mail an den Shop: Beschreiben Sie das Problem, sagen Sie, was Sie bestellt haben, und bitten Sie um eine Lösung bis zu einem Termin.",
     points_ar: [
       "تحية رسمية ورقم الطلب",
-      "اشرح إن اللي وصل موديل تاني والتغليف مكسور",
-      "قول إيه اللي انت طالبه (استبدال أو استرداد)",
-      "حدد ميعاد للرد وخاتمة رسمية",
+      "اشرح أن الذي وصل موديل آخر والتغليف مكسور",
+      "اذكر ما تطالب به (استبدال أو استرداد)",
+      "حدد موعدًا للرد وخاتمة رسمية",
     ],
     minWords: 40,
     model_de:
@@ -74,7 +74,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
       "In Ihrer Wohnung bildet sich seit drei Wochen Schimmel an der Badezimmerdecke. Sie haben zweimal angerufen, aber niemand hat sich gemeldet. Schreiben Sie eine E-Mail an die Hausverwaltung: Beschreiben Sie den Schaden und den bisherigen Verlauf, erklären Sie, welche Folgen das für Sie hat, und fordern Sie eine Frist mit einer klaren Konsequenz.",
     points_ar: [
       "تحية رسمية وبيانات الشقة",
-      "وصف الشامواه والمدة والاتصالات اللي عملتها",
+      "صف الشامواه والمدة والاتصالات التي أجريتها",
       "قول تأثيرها عليك (صحة/استخدام الحمام)",
       "اطلب حل خلال مدة محددة واذكر إنك هتخفض الإيجار لو مردوش",
     ],
@@ -90,10 +90,10 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     task_de:
       "Sie haben in einer Stellenanzeige gelesen, dass die Firma TransLog in Dortmund ein Praktikum im Bereich Lagerlogistik für sechs Monate anbietet. Schreiben Sie ein Bewerbungsschreiben: Stellen Sie sich vor, erklären Sie, warum Sie sich für diese Stelle interessieren, und nennen Sie Ihre Erfahrungen und Ihren frühesten Starttermin.",
     points_ar: [
-      "تحية رسمية واذكر الوظيفة اللي بتقدم عليها",
+      "تحية رسمية واذكر الوظيفة التي تتقدم لها",
       "عرّف بنفسك (دراستك وخبرتك)",
-      "اشرح ليه الشركة دي والفرع ده",
-      "اذكر ميعاد البداية المتاح عندك وخاتمة رسمية",
+      "اشرح لماذا هذه الشركة وهذا الفرع",
+      "اذكر موعد البداية المتاح عندك وخاتمة رسمية",
     ],
     minWords: 100,
     model_de:

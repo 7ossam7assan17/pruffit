@@ -21,7 +21,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 1 — E-Mail an eine Freundin",
     task_de:
       "Ihre Freundin Julia hat Ihnen geschrieben, dass sie im Sommer in eine andere Stadt ziehen will. Antworten Sie ihr. Bedanken Sie sich für die Nachricht, erklären Sie, wie Sie sich fühlen, und schlagen Sie vor, sich vor dem Umzug noch einmal zu treffen.",
-    points_ar: ["رد على الرسالة واشكرها", "قول إحساسك من الخبر", "اقترح ميعاد ومكان قبل النقل"],
+    points_ar: ["رد على الرسالة واشكرها", "قول إحساسك من الخبر", "اقترح موعدًا ومكانًا قبل النقل"],
     minWords: 80,
     model_de:
       "Liebe Julia,\n\nvielen Dank für deine Nachricht. Ich freue mich, dass du mir geschrieben hast, aber ich bin auch ein bisschen traurig. Du wohnst seit drei Jahren hier, und wir haben so viel zusammen gemacht. Natürlich verstehe ich, dass die neue Stadt dir mehr Chancen gibt, und das wünsche ich dir von ganzem Herzen.\n\nBevor du umziehst, möchte ich dich gern noch einmal sehen. Hast du am Samstag Zeit? Wir könnten ins Café am Markt gehen oder zusammen kochen.\n\nLiebe Grüße\nHossam",
@@ -69,7 +69,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 2 — E-Mail an eine Firma",
     task_de:
       "Sie haben bei der Firma TechnoMarkt einen Laptop gekauft. Nach zwei Wochen funktioniert der Akku nicht mehr richtig, und die Reparatur dauert laut Hotline vier Wochen. Schreiben Sie eine E-Mail an die Firma: Beschreiben Sie das Problem, äußern Sie Ihre Unzufriedenheit mit dem Service und fordern Sie eine konkrete Lösung (Ersatzgerät oder Geld zurück).",
-    points_ar: ["وصف المشكلة بدقة", "عبّر عن عدم الرضا عن الخدمة", "اطلب حل واضح (بديل أو استرداد)", "اذكر ميعاد وتوقّع رد"],
+    points_ar: ["وصف المشكلة بدقة", "عبّر عن عدم الرضا عن الخدمة", "اطلب حل واضح (بديل أو استرداد)", "اذكر موعدًا وتوقع ردًا"],
     minWords: 100,
     model_de:
       "Sehr geehrte Damen und Herren,\n\nam 20. November habe ich in Ihrer Filiale in Nürnberg einen Laptop der Marke TechnoMarkt X14 gekauft (Rechnung Nr. 44821). Bereits nach zwei Wochen hielt der Akku nur noch etwa eine Stunde. Ich habe mich sofort an Ihre Hotline gewandt, und mir wurde gesagt, dass die Reparatur vier Wochen dauern kann.\n\nFür ein Gerät, das ich beruflich jeden Tag brauche, ist das keine akzeptable Lösung. Ich erwarte, dass Sie mir innerhalb der nächsten sieben Tage ein Ersatzgerät zur Verfügung stellen oder den Kaufpreis erstatten.\n\nIch bitte um eine schriftliche Antwort bis zum 20. Dezember und behalte mir vor, mich an die Verbraucherzentrale zu wenden.\n\nMit freundlichen Grüßen\nHossam Hassan",

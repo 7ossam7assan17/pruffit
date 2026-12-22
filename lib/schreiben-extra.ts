@@ -75,9 +75,9 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
       "Sie haben an der Sprachschule Wortwerk einen Kurs „B2 Konversation“ gebucht und bezahlt. Am ersten Tag zeigt sich, dass die Gruppe deutlich auf B1-Niveau arbeitet. Schreiben Sie eine E-Mail an die Schulleitung: Beschreiben Sie den Unterschied zwischen Ankündigung und Realität, erklären Sie, warum das für Sie ein Problem ist, und fordern Sie eine konkrete Lösung.",
     points_ar: [
       "وصف الفرق بين الإعلان والواقع",
-      "اشرح ليه ده مشكلة (موعد الامتحان مثلًا)",
+      "اشرح لماذا هذا مشكلة (موعد الامتحان مثلًا)",
       "اطلب حل محدد (كورس تاني أو استرداد)",
-      "اذكر ميعاد متوقع للرد وخاتمة رسمية",
+      "اذكر موعدًا متوقعًا للرد وخاتمة رسمية",
     ],
     minWords: 100,
     model_de:
