@@ -1331,7 +1331,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "المفرد الغائب بياخد hat مش haben",
+          "المفرد الغائب يأخذ hat لا haben",
           "sie هنا مفرد مؤنث مش جمع",
           "abonnieren بياخد haben مش sein",
           ""
@@ -5092,7 +5092,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "Aufgabe هذا واجب أو تمرين",
           "",
-          "الكتاب فيه نصوص لا صالات عرض",
+          "الكتاب يحتوي على نصوص لا صالات عرض",
           "Auftrag هذا طلب أو تكليف عمل"
         ],
         "typ": "wort"
@@ -5184,7 +5184,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "von ليس حرف الجر الصحيح هنا",
           "aus لا تأتي مع aufregen",
-          "sich aufregen بياخد دايماً über + Akkusativ",
+          "sich aufregen يأخذ دائمًا über + Akkusativ",
           ""
         ],
         "typ": "regel"
@@ -5205,10 +5205,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الواجب بتاع الشخص A",
+          "واجب الشخص A",
           "شحن الموبايل كان آخر الحوار",
           "",
-          "الكتاب اتذكر بعدين"
+          "الكتاب ذُكر بعد ذلك"
         ],
         "typ": "dialog"
       },
@@ -5251,9 +5251,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده تصريف wir/sie مش ihr",
-          "ده تصريف du مش ihr",
-          "ده تصريف ich مش ihr",
+          "هذا تصريف wir/sie لا ihr",
+          "هذا تصريف du لا ihr",
+          "هذا تصريف ich لا ihr",
           ""
         ],
         "typ": "verb"
@@ -5309,12 +5309,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Stimmt es, dass deine Familie bald zur Hochzeit deiner Schwester kommt?",
-          "ar": "صح إن عيلتك قريب هتيجي لفرح أختك؟"
+          "ar": "صحيح أن عائلتك ستأتي قريبًا لحفل زفاف أختك؟"
         },
         {
           "speaker": "B",
           "de": "Ja, alle Generationen feiern zusammen, denn sie will ihren Partner endlich heiraten.",
-          "ar": "أيوه، كل الأجيال هتحتفل معًا، عشان هي أخيراً هتتجوز شريكها."
+          "ar": "نعم، كل الأجيال ستحتفل معًا، لأنها أخيرًا ستتزوج شريكها."
         },
         {
           "speaker": "A",
@@ -5329,22 +5329,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gibt es manchmal auch einen kleinen Konflikt zwischen den Eltern und dem Paar?",
-          "ar": "بيحصل أحياناً كمان خلاف صغير بين الأهل والعرسان؟"
+          "ar": "هل يحدث أحيانًا أيضًا خلاف صغير بين الأهل والعرسان؟"
         },
         {
           "speaker": "B",
           "de": "Kaum, weil sie einander wirklich vertrauen und sich auch bei Problemen lieben.",
-          "ar": "بالكاد، عشان هما بيثقوا في بعض بجد وبيحبوا بعض حتى وقت المشاكل."
+          "ar": "بالكاد، لأنهم يثقون في بعضهم حقًا ويحبون بعضهم حتى وقت المشاكل."
         },
         {
           "speaker": "A",
           "de": "Ist dein Freund denn den ganzen Abend bei der Feier geblieben?",
-          "ar": "طب صاحبك فضل طول الليل في الحفلة؟"
+          "ar": "حسنًا، هل بقي صاحبك طوال الليل في الحفلة؟"
         },
         {
           "speaker": "B",
           "de": "Ja, bis zum letzten Augenblick! Aber morgen früh müssen wir das Formular für das Kind noch ausfüllen.",
-          "ar": "أيوه، لحد آخر لحظة! بس غدًا الصباح لازم لسه نملا الاستمارة بتاعت الطفل."
+          "ar": "نعم، إلى آخر لحظة! لكن غدًا صباحًا ما زال علينا أن نملأ استمارة الطفل."
         },
         {
           "speaker": "A",
@@ -5354,12 +5354,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Keine Sorge, das mache ich gleich. Der Aufzug im Haus funktioniert heute zum Glück wieder.",
-          "ar": "ما تقلقش، هعمل ده فوراً. لحسن الحظ الأسانسير في البيت رجع يشتغل اليوم."
+          "ar": "لا تقلق، سأفعل هذا فورًا. لحسن الحظ عاد المصعد في البيت للعمل اليوم."
         },
         {
           "speaker": "A",
           "de": "Super, ich wache morgen früh auf und bringe den Blumenstrauß mit.",
-          "ar": "ممتاز، هصحى غدًا الصباح مبكرًا وأجيب بوكيه الورد معايا."
+          "ar": "ممتاز، سأستيقظ غدًا صباحًا مبكرًا وأحضر باقة الورد معي."
         },
         ]
       },
@@ -5396,7 +5396,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, bitte bis Donnerstag.",
-          "ar": "أيوه، لحد الخميس لو سمحت."
+          "ar": "نعم، إلى الخميس لو سمحت."
         },
         {
           "speaker": "A",
@@ -5406,14 +5406,14 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Steht auf der Karte.",
-          "ar": "مكتوب في الكارت."
+          "ar": "مكتوب في البطاقة."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل sich verlieben فعل انعكاسي وبياخد in + Akkusativ لتحديد الشخص.",
+        "punktAr": "الفعل sich verlieben فعل انعكاسي ويأخذ in + Akkusativ لتحديد الشخص.",
         "beispiele": [
           {
             "de": "Er hat sich in eine nette Partnerin verliebt.",
@@ -5421,16 +5421,16 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie verlieben sich sofort in diese Stadt.",
-            "ar": "هما بيحبوا المدينة دي فوراً."
+            "ar": "هما يحبون هذه المدينة فورًا."
           }
         ]
       },
       {
-        "punktAr": "الفعل vertrauen بياخد Dativ دايماً مع الشخص أو الشيء اللي بتثق فيه.",
+        "punktAr": "الفعل vertrauen يأخذ Dativ دائمًا مع الشخص أو الشيء الذي تثق فيه.",
         "beispiele": [
           {
             "de": "Das Kind vertraut seinen Eltern sehr.",
-            "ar": "الطفل بيثق في والديه جداً."
+            "ar": "الطفل يثق في والديه جدًا."
           },
           {
             "de": "Ich vertraue dir und deinem Freund.",
@@ -5439,11 +5439,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل bleiben بياخد sein في الماضي التام: ist geblieben.",
+        "punktAr": "الفعل bleiben يأخذ sein في الماضي التام: ist geblieben.",
         "beispiele": [
           {
             "de": "Der Freund ist bis zehn Uhr geblieben.",
-            "ar": "الصاحب فضل لحد الساعة عشرة."
+            "ar": "بقي الصاحب إلى الساعة العاشرة."
           },
           {
             "de": "Warum bist du zu Hause geblieben?",
@@ -5452,11 +5452,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل ausfallen معناه يتلغي أو يفشل في الانعقاد، وهو فعل منفصل بياخد sein في الماضي.",
+        "punktAr": "الفعل ausfallen معناه يتلغي أو يفشل في الانعقاد، وهو فعل منفصل يأخذ sein في الماضي.",
         "beispiele": [
           {
             "de": "Der Ausflug fällt wegen Regen aus.",
-            "ar": "الرحلة بتتلغي بسبب المطر."
+            "ar": "الرحلة تُلغى بسبب المطر."
           },
           {
             "de": "Die Sitzung ist gestern ausgefallen.",
@@ -5520,10 +5520,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Aufzug ده مصعد",
+          "Aufzug هذا مصعد",
           "",
           "Augenblick معناها لحظة زمنية قصيرة",
-          "Ausfahrt ده مخرج طريق"
+          "Ausfahrt هذا مخرج طريق"
         ],
         "typ": "wort"
       },
@@ -5566,10 +5566,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الطفل مش خلاف",
+          "الطفل ليس خلافًا",
           "",
-          "Ausgabe يعني إصدار أو مصروف",
-          "Generation يعني جيل من الناس"
+          "Ausgabe تعني إصدار أو مصروف",
+          "Generation تعني جيل من الناس"
         ],
         "typ": "wort"
       },
@@ -5589,10 +5589,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Partner يعني شريك حياة أو شغل",
+          "Partner تعني شريك حياة أو عمل",
           "",
-          "Augenblick يعني لحظة",
-          "Auge يعني عين مش وسيلة طلوع"
+          "Augenblick تعني لحظة",
+          "Auge تعني عين لا وسيلة صعود"
         ],
         "typ": "wort"
       },
@@ -5612,10 +5612,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "المفرد الغائب بياخد hat مش haben",
-          "الأفعال الانعكاسية دايماً بتاخد haben",
+          "المفرد الغائب يأخذ hat لا haben",
+          "الأفعال الانعكاسية دائمًا تأخذ haben",
           "",
-          "Bruder مفرد مش جمع"
+          "Bruder مفرد لا جمع"
         ],
         "typ": "regel"
       },
@@ -5635,10 +5635,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مش مطابقة لـ Dativ الجمع",
-          "ihrem للمذكر/المحايد المفرد مش الجمع",
+          "غير مطابقة لـ Dativ الجمع",
+          "ihrem للمذكر/المحايد المفرد لا الجمع",
           "",
-          "Eltern جمع وvertrauen بياخد Dativ فبتاخد -n"
+          "Eltern جمع وvertrauen يأخذ Dativ فتأخذ -n"
         ],
         "typ": "regel"
       },
@@ -5658,10 +5658,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "bleiben من الأفعال اللي بتاخد sein في الماضي",
+          "bleiben من الأفعال التي تأخذ sein في الماضي",
           "لا الفاعل ولا الفعل يمشوا مع haben",
           "",
-          "Freund مفرد مش جمع"
+          "Freund مفرد لا جمع"
         ],
         "typ": "regel"
       },
@@ -5674,14 +5674,14 @@ export const KURS_B1: KursLektion[] = [
           "Weil sie einander vertrauen und sich lieben"
         ],
         "optionsAr": [
-          "عشان الحفلة اتلغت",
-          "عشان ساكنين بعيد",
-          "عشان الأسانسير بايظ",
-          "عشان بيثقوا في بعض وبيحبوا بعض"
+          "لأن الحفلة أُلغيت",
+          "لأنهم يسكنون بعيدًا",
+          "لأن المصعد معطل",
+          "لأنهم يثقون في بعضهم ويحبون بعضهم"
         ],
         "correct": 3,
         "whyWrong": [
-          "الحفلة هتتعمل مش ملغية",
+          "الحفلة ستُقام لا ملغاة",
           "ما جابوش سيرة بعد السكن",
           "الأسانسير اشتغل تاني اليوم",
           ""
@@ -5795,17 +5795,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Super! Hast du am Anfang gar keine Angst gehabt?",
-          "ar": "ممتاز! ما كانش عندك خوف خالص في البداية؟"
+          "ar": "ممتاز! ألم يكن لديك خوف على الإطلاق في البداية؟"
         },
         {
           "speaker": "B",
           "de": "Doch, ein bisschen, aber die Chefin war so höflich und zuverlässig, dass ich mich bald entspannt habe.",
-          "ar": "لأ كان فيه قليلًا، بس المديرة كانت مهذبة جداً وموثوق فيها لدرجة إني ارتحت بسرعة."
+          "ar": "لا، كان هناك قليل منه، لكن المديرة كانت مهذبة جدًا وموثوقة لدرجة أنني ارتحت بسرعة."
         },
         {
           "speaker": "A",
           "de": "Das freut mich! Manchmal ärgere ich mich darüber, wenn eine Auskunft zu lange dauert.",
-          "ar": "فرحتلك! أحياناً بتضايق لما معلومة أو استعلام يطوّل جدًا."
+          "ar": "فرحت لك! أحيانًا أتضايق حين تطول معلومة أو استعلام كثيرًا."
         },
         {
           "speaker": "B",
@@ -5815,7 +5815,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Willst du deshalb bald ausziehen?",
-          "ar": "عشان كده عايز تنقل قريب؟"
+          "ar": "لهذا السبب تريد أن تنتقل قريبًا؟"
         },
         {
           "speaker": "B",
@@ -5825,7 +5825,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich hoffe, mein Geld wird ausreichen, damit ich nicht zu viel ausgeben muss.",
-          "ar": "أيوه، أتمنى فلوسي تكفي عشان ما اضطرش أصرف كتير جدًا."
+          "ar": "نعم، أتمنى أن تكفي نقودي حتى لا أضطر إلى الإنفاق الكثير جدًا."
         },
         {
           "speaker": "A",
@@ -5835,18 +5835,18 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Keine Sorge! Und heute Abend machen wir eine Ausnahme und gehen schick aus.",
-          "ar": "ما تقلقش! والنهاردة بالليل هنعمل استثناء ونخرج خروجة شيك."
+          "ar": "لا تقلق! والليلة سنعمل استثناء ونخرج في نزهة أنيقة."
         },
         {
           "speaker": "A",
           "de": "Gute Idee! Vorher will ich mich aber noch eine Stunde auf dem Sofa ausruhen.",
-          "ar": "فكرة حلوة! بس قبلها عايز أرتاح ساعة على الكنبة."
+          "ar": "فكرة جميلة! لكن قبلها أريد أن أرتاح ساعة على الأريكة."
         },
         ]
       },
       {
         "titelDe": "Die Familie wächst",
-        "titelAr": "الحوار ٢ — العيلة بتكبر",
+        "titelAr": "الحوار ٢، العائلة تكبر",
         "bild": "/szenen/b1-13b.webp",
         "zeilen": [
         {
@@ -5857,7 +5857,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Meine Schwester bekommt ein Baby.",
-          "ar": "أختي هتخلف."
+          "ar": "أختي ستُرزق بمولود."
         },
         {
           "speaker": "A",
