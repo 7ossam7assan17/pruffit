@@ -1106,7 +1106,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Gefühle",
         titelAr: "الحوار ١ — قلق",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-18a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Karim! Du siehst heute traurig aus. Hast du ein Problem?", ar: "أهلاً يا كريم! شكلك زعلان النهاردة. عندك مشكلة؟" },
         { speaker: "B", de: "Ja, ich bin nervös und habe etwas Angst vor dem großen Projekt.", ar: "أيوه، أنا متوتر وعندي شوية خوف من المشروع الكبير." },
@@ -1121,7 +1121,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Vor der Prüfung",
         titelAr: "الحوار ٢ — قبل الامتحان",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-18b.webp",
         zeilen: [
         { speaker: "A", de: "Bist du nervös?", ar: "إنت متوتر؟" },
         { speaker: "B", de: "Ja, ich habe Angst vor der Prüfung.", ar: "أيوه، خايف من الامتحان." },
