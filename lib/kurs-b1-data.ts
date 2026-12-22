@@ -2428,7 +2428,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Studium und Ausbildung",
         "titelAr": "الحوار ١ — الدراسة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-06a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -2490,7 +2490,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Bewerbung",
         "titelAr": "الحوار ٢ — التقديم",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-06b.webp",
         "zeilen": [
         {
           "speaker": "A",
