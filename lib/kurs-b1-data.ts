@@ -53,7 +53,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du gehört, dass unsere Firma neue Mitarbeiter einstellen will?",
-          "ar": "سمعت إن شركتنا عايزة تعيّن موظفين جدد؟"
+          "ar": "سمعت أن شركتنا تريد أن تعين موظفين جددًا؟"
         },
         {
           "speaker": "B",
@@ -63,42 +63,42 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein Kollege überlegt schon, ob er kündigen soll, weil das Gehalt zu niedrig ist.",
-          "ar": "زميلي بيفكر أصلاً يستقيل عشان المرتب قليل جدًا."
+          "ar": "زميلي يفكر أصلًا في الاستقالة لأن الراتب قليل جدًا."
         },
         {
           "speaker": "B",
           "de": "Bevor er kündigt, sollte er zuerst feststellen, welche Qualifikation die andere Firma braucht.",
-          "ar": "قبل ما يستقيل، المفروض الأول يتأكد إيه المؤهل اللي الشركة التانية محتاجاه."
+          "ar": "قبل أن يستقيل، يجب أولًا أن يتأكد ما المؤهل الذي تحتاجه الشركة الأخرى."
         },
         {
           "speaker": "A",
           "de": "Da hast du recht. Er hat früher ein langes Praktikum in diesem Beruf gemacht.",
-          "ar": "عندك حق. هو قبل كده عمل تدريب عملي طويل في المهنة دي."
+          "ar": "معك حق. هو أجرى قبل ذلك تدريبًا عمليًا طويلًا في هذه المهنة."
         },
         {
           "speaker": "B",
           "de": "Hast du schon mit der Kollegin gesprochen, die die neuen Berichte erstellen muss?",
-          "ar": "اتكلمت مع الزميلة اللي لازم تعمل التقارير الجديدة؟"
+          "ar": "هل تكلمت مع الزميلة التي يجب أن تُعد التقارير الجديدة؟"
         },
         {
           "speaker": "A",
           "de": "Ja, sie arbeitete gestern bis spät, weil wir unsere Produkte bald ausstellen.",
-          "ar": "أيوه، هي اشتغلت أمس لحد متأخر عشان هنعرض منتجاتنا قريب."
+          "ar": "نعم، هي عملت أمس حتى وقت متأخر لأننا سنعرض منتجاتنا قريبًا."
         },
         {
           "speaker": "B",
           "de": "Wie lange dauert es noch, bis die Firma die neuen Geräte herstellen kann?",
-          "ar": "لسه فاضل قد إيه لحد ما الشركة تقدر تصنّع الأجهزة الجديدة؟"
+          "ar": "كم ما زال متبقيًا حتى تتمكن الشركة من تصنيع الأجهزة الجديدة؟"
         },
         {
           "speaker": "A",
           "de": "Der Chef hat eine kurze Rede gehalten und gesagt, dass alles nächsten Monat startet.",
-          "ar": "المدير ألقى كلمة قصيرة وقال إن كل حاجة هتبدأ الشهر الجاي."
+          "ar": "المدير ألقى كلمة قصيرة وقال إن كل شيء سيبدأ الشهر القادم."
         },
         {
           "speaker": "B",
           "de": "Das klingt gut! Wenn die Produkte fertig sind, können wir sie professionell darstellen.",
-          "ar": "ده كلام ممتاز! لما المنتجات تجهز، هنقدر نعرضها بشكل احترافي."
+          "ar": "هذا كلام ممتاز! حين تجهز المنتجات، سنتمكن من عرضها بشكل احترافي."
         },
         {
           "speaker": "A",
@@ -125,7 +125,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Warum möchten Sie bei uns arbeiten?",
-          "ar": "ليه عايز تشتغل معانا؟"
+          "ar": "لماذا تريد أن تعمل معنا؟"
         },
         {
           "speaker": "B",
@@ -145,7 +145,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gut. Wir melden uns nächste Woche.",
-          "ar": "تمام. هنكلمك الأسبوع الجاي."
+          "ar": "حسنًا. سنكلمك الأسبوع القادم."
         },
         {
           "speaker": "B",
@@ -157,20 +157,20 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأفعال المنفصلة زي ankündigen وeinstellen وausstellen بتتفصل في المضارع، والمقطع الأول بيروح آخر الجملة.",
+        "punktAr": "الأفعال المنفصلة مثل ankündigen وeinstellen وausstellen تنفصل في المضارع، والمقطع الأول يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Die Chefin stellt heute zwei neue Mitarbeiter ein.",
-            "ar": "المديرة بتعيّن اليوم موظفين جدد."
+            "ar": "المديرة تعين اليوم موظفين جددًا."
           },
           {
             "de": "Die Firma kündigt ein großes Projekt an.",
-            "ar": "الشركة بتعلن عن مشروع كبير."
+            "ar": "الشركة تعلن عن مشروع كبير."
           }
         ]
       },
       {
-        "punktAr": "في المضارع التام (Perfekt) للأفعال المنفصلة بتتحط ge بين المقطع والفعل زي hat angekündigt.",
+        "punktAr": "في المضارع التام (Perfekt) للأفعال المنفصلة تُوضع ge بين المقطع والفعل مثل hat angekündigt.",
         "beispiele": [
           {
             "de": "Der Chef hat den neuen Plan angekündigt.",
@@ -183,28 +183,28 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "جمل السبب والشرط بـ weil وob وbevor بتخلّي الفعل المتصرف يروح آخر الجملة الفرعية.",
+        "punktAr": "جمل السبب والشرط بـ weil وob وbevor تجعل الفعل المتصرف يذهب إلى آخر الجملة الفرعية.",
         "beispiele": [
           {
             "de": "Er will kündigen, weil das Gehalt niedrig ist.",
-            "ar": "هو عايز يستقيل عشان المرتب قليل."
+            "ar": "هو يريد أن يستقيل لأن الراتب قليل."
           },
           {
             "de": "Sie fragt, ob die Firma Praktikanten sucht.",
-            "ar": "هي بتسأل لو الشركة بتدور على متدربين."
+            "ar": "هي تسأل إن كانت الشركة تبحث عن متدربين."
           }
         ]
       },
       {
-        "punktAr": "الأفعال المنتهية بـ -t أو -d في الجذر زي arbeiten بتاخد e زيادة قبل النهايات مع du وer وihr.",
+        "punktAr": "الأفعال المنتهية بـ -t أو -d في الجذر مثل arbeiten تأخذ e زائدة قبل النهايات مع du وer وihr.",
         "beispiele": [
           {
             "de": "Mein Kollege arbeitet seit drei Jahren hier.",
-            "ar": "زميلي بيشتغل هنا من ثلاث سنين."
+            "ar": "زميلي يعمل هنا منذ ثلاث سنوات."
           },
           {
             "de": "Du arbeitest sehr schnell und genau.",
-            "ar": "أنت بتشتغل بسرعة ودقة جداً."
+            "ar": "أنت تعمل بسرعة ودقة شديدة."
           }
         ]
       }
@@ -264,10 +264,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده امتحان في المدرسة مش مقابل شغل",
-          "دي قصة أو تاريخ مش مال",
+          "هذا امتحان في المدرسة لا مقابلة عمل",
+          "هذه قصة أو تاريخ لا مال",
           "",
-          "ده تدريب عملي مش مرتب شهري"
+          "هذا تدريب عملي لا راتب شهري"
         ],
         "typ": "wort"
       },
@@ -310,9 +310,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الشركة مكان الشغل مش فترة التأهيل",
-          "ده الشخص المسؤول مش التأهيل",
-          "دي زميلة في الشغل",
+          "الشركة مكان العمل لا فترة التأهيل",
+          "هذا الشخص المسؤول لا التأهيل",
+          "هذه زميلة في العمل",
           ""
         ],
         "typ": "wort"
@@ -333,7 +333,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "معناها يعرض في معرض مش يصنّع",
+          "معناها يعرض في معرض لا يصنّع",
           "",
           "معناها يوضح أو يجسّد فكرة",
           "معناها يتحقق من معلومة أو يكتشف"
@@ -356,9 +356,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "في المنفصل ge بتتحط في النص مش في الأول",
-          "المضارع التام محتاج Partizip II",
-          "ده Präteritum مش Perfekt مع hat",
+          "في المنفصل تُوضع ge في الوسط لا في الأول",
+          "المضارع التام يحتاج Partizip II",
+          "هذا Präteritum لا Perfekt مع hat",
           ""
         ],
         "typ": "regel"
@@ -379,10 +379,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف du في الماضي",
+          "هذا تصريف du في الماضي",
           "",
-          "Gehalt مفرد فمش بتاخد sind",
-          "ده تصريف ich مش Gehalt"
+          "Gehalt مفرد فلا تأخذ sind",
+          "هذا تصريف ich لا Gehalt"
         ],
         "typ": "regel"
       },
@@ -403,9 +403,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "weil للسبب مش لسؤال غير مباشر",
-          "und للعطف مش سؤال غير مباشر",
-          "aber للاستدراك مش سؤال"
+          "weil للسبب لا لسؤال غير مباشر",
+          "und للعطف لا سؤال غير مباشر",
+          "aber للاستدراك لا سؤال"
         ],
         "typ": "regel"
       },
@@ -418,17 +418,17 @@ export const KURS_B1: KursLektion[] = [
           "Weil er eine Klassenarbeit hat"
         ],
         "optionsAr": [
-          "عشان المديرة في إجازة",
-          "عشان المرتب قليل جدًا",
-          "عشان الشركة بتقفل",
-          "عشان عنده امتحان مدرسي"
+          "لأن المديرة في إجازة",
+          "لأن الراتب قليل جدًا",
+          "لأن الشركة تُغلق",
+          "لأن عنده امتحانًا مدرسيًا"
         ],
         "correct": 1,
         "whyWrong": [
           "المديرة كانت موجودة وأعلنت عن وظائف",
           "",
-          "الحوار ما قالش إن الشركة بتقفل",
-          "مفيش كلام عن امتحان مدرسي ليه"
+          "الحوار لم يقل إن الشركة تُغلق",
+          "لا كلام عن امتحان مدرسي له"
         ],
         "typ": "dialog"
       },
@@ -448,9 +448,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "المدير هو اللي ألقى الكلمة مش الزميل",
+          "المدير هو الذي ألقى الكلمة لا الزميل",
           "ما قالوش يطلب منتجات",
-          "التدريب ده كان عمله زمان مش الآن",
+          "هذا التدريب أجراه في الماضي لا الآن",
           ""
         ],
         "typ": "dialog"
@@ -471,10 +471,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف wir/sie مش er",
+          "هذا تصريف wir/sie لا er",
           "",
-          "ده تصريف du مش er",
-          "ده تصريف ich مش er"
+          "هذا تصريف du لا er",
+          "هذا تصريف ich لا er"
         ],
         "typ": "verb"
       }
@@ -529,7 +529,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die Nachrichten gesehen? Viele Jugendliche haben gestern für das Klima protestiert.",
-          "ar": "شفت الأخبار؟ شباب كتير اتظاهروا أمس عشان المناخ."
+          "ar": "هل رأيت الأخبار؟ شباب كثيرون تظاهروا أمس من أجل المناخ."
         },
         {
           "speaker": "B",
@@ -539,32 +539,32 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Die Abgase von alten Autos schaden der Natur und auch den Tieren im Wald.",
-          "ar": "عوادم العربيات القديمة بتضر الطبيعة وكمان الحيوانات في الغابة."
+          "ar": "عوادم السيارات القديمة تضر الطبيعة وكذلك الحيوانات في الغابة."
         },
         {
           "speaker": "B",
           "de": "Deshalb will die Stadt mehr Strom aus Wind und Sonne nutzen und alte Busse ersetzen.",
-          "ar": "عشان كده المدينة عايزة تستخدم كهرباء أكتر من الرياح والشمس وتبدّل الأتوبيسات القديمة."
+          "ar": "لذلك المدينة تريد أن تستخدم كهرباء أكثر من الرياح والشمس وأن تبدل الحافلات القديمة."
         },
         {
           "speaker": "A",
           "de": "Aber können die Firmen garantieren, dass ihre Produkte ohne viel Müll hergestellt werden?",
-          "ar": "بس هل الشركات تقدر تضمن إن منتجاتها تتصنع من غير زبالة كتير؟"
+          "ar": "لكن هل تستطيع الشركات أن تضمن أن منتجاتها تُصنع دون قمامة كثيرة؟"
         },
         {
           "speaker": "B",
           "de": "Viele akzeptieren das noch nicht, weil neue Maschinen teuer sind und Geld kosten.",
-          "ar": "كتير لسه مش موافقين على ده عشان المكن الجديد غالي وبيكلف مال."
+          "ar": "كثيرون ما زالوا غير موافقين على هذا لأن الآلات الجديدة غالية وتكلف مالًا."
         },
         {
           "speaker": "A",
           "de": "In unserem Quartier haben die Nachbarn letzte Woche dreißig junge Bäume gepflanzt.",
-          "ar": "في حيّنا الجيران زرعوا الأسبوع اللي فات ثلاثين شجرة صغيرة."
+          "ar": "في حيّنا زرع الجيران الأسبوع الماضي ثلاثين شجرة صغيرة."
         },
         {
           "speaker": "B",
           "de": "Das ist ein tolles Abenteuer für die Kinder! Ich habe die Idee sofort notiert.",
-          "ar": "دي مغامرة حلوة جدًا للأطفال! أنا سجلت الفكرة فوراً."
+          "ar": "هذه مغامرة جميلة جدًا للأطفال! أنا سجلت الفكرة فورًا."
         },
         {
           "speaker": "A",
@@ -1900,9 +1900,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف du مش er"
+          "هذا تصريف du لا er"
         ],
         "typ": "verb"
       }
@@ -2375,10 +2375,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "",
           "ده تصريف ihr من غير إمالة",
-          "ده تصريف du مش er"
+          "هذا تصريف du لا er"
         ],
         "typ": "verb"
       }
@@ -2851,10 +2851,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف du مش er",
+          "هذا تصريف du لا er",
           "",
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف ich مش er"
+          "هذا تصريف ich لا er"
         ],
         "typ": "verb"
       }
@@ -3224,7 +3224,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "مع -t في آخر الجذر لازم e زيادة",
-          "ده تصريف du مش er",
+          "هذا تصريف du لا er",
           "المفرد الغائب بياخد antwortet"
         ],
         "typ": "regel"
@@ -3269,7 +3269,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "السياق هنا شخص ساكن مش مالك — الاتنين صح صرفياً بس gemietet الأشهر للسكن",
-          "المضارع التام محتاج Partizip II",
+          "المضارع التام يحتاج Partizip II",
           "ده Präteritum مش Perfekt",
           ""
         ],
@@ -4299,10 +4299,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف wir/sie مش er",
+          "هذا تصريف wir/sie لا er",
           "",
-          "ده تصريف ich مش er",
-          "ده تصريف du مش er"
+          "هذا تصريف ich لا er",
+          "هذا تصريف du لا er"
         ],
         "typ": "verb"
       }
@@ -4684,7 +4684,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "Er مفرد مش جمع",
           "installieren بياخد haben مش sein"
         ],
@@ -5137,7 +5137,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "في المنفصل ge بتتحط في النص مش في الأول",
+          "في المنفصل تُوضع ge في الوسط لا في الأول",
           "ده Präteritum مش Perfekt",
           "مع bin لازم Partizip II"
         ],
@@ -5727,9 +5727,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف wir/sie مش er",
+          "هذا تصريف wir/sie لا er",
           "",
-          "ده تصريف du مش er",
+          "هذا تصريف du لا er",
           "مع -t في آخر الجذر لازم e زيادة"
         ],
         "typ": "verb"
@@ -6139,10 +6139,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف du مش er",
+          "هذا تصريف du لا er",
           "",
           "مع er بيتغير حرف العلة من e لـ i",
-          "ده تصريف ich مش er"
+          "هذا تصريف ich لا er"
         ],
         "typ": "regel"
       },
@@ -7071,7 +7071,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "ده Präteritum مش Perfekt",
           "في المنفصل ge بتتحط بين المقطع والفعل (vorbereitet هنا بلا ge عشان آخرها -t/be)",
-          "المضارع التام محتاج Partizip II"
+          "المضارع التام يحتاج Partizip II"
         ],
         "typ": "regel"
       },
@@ -7160,9 +7160,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده تصريف ich مش er",
-          "ده تصريف wir/sie مش er",
-          "ده تصريف du مش er",
+          "هذا تصريف ich لا er",
+          "هذا تصريف wir/sie لا er",
+          "هذا تصريف du لا er",
           ""
         ],
         "typ": "verb"
@@ -7637,7 +7637,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع er بيتغير حرف العلة من e لـ i",
-          "ده تصريف wir/sie مش er",
+          "هذا تصريف wir/sie لا er",
           "",
           "misse صيغة غلط؛ مع ich بنقول messe"
         ],
@@ -8112,9 +8112,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف du مش er",
+          "هذا تصريف du لا er",
           ""
         ],
         "typ": "verb"
@@ -8531,7 +8531,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "beraten فعل قوي مش منتظم",
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "الأحداث في الماضي البسيط مع فعل قوي: beriet"
         ],
         "typ": "regel"
@@ -8600,8 +8600,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف du مش er",
-          "ده تصريف ich مش er"
+          "هذا تصريف du لا er",
+          "هذا تصريف ich لا er"
         ],
         "typ": "verb"
       }
@@ -9075,9 +9075,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "بعد z مش بنضيف s زيادة",
-          "ده تصريف wir/sie مش er"
+          "هذا تصريف wir/sie لا er"
         ],
         "typ": "verb"
       }
@@ -9466,7 +9466,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "beweisen فعل قوي وماضيه البسيط bewies",
           "السياق في الماضي مع gestern",
           ""
