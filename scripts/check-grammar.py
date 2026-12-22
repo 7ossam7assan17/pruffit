@@ -80,6 +80,12 @@ def scan(path, text):
         for m in NUMERALS.finditer(s):
             hits.append(("numeral", m.group(0), s))
         for m in EGY_WORDS.finditer(s):
+            # «إيه» is also the Arabic name of the letter E, inside «…» or a
+            # spelled-out word like H-A-S-S-A-N.
+            before = s[m.start() - 1] if m.start() else ""
+            after = s[m.end()] if m.end() < len(s) else ""
+            if m.group(0) == "إيه" and (before in "«-" or after in "»-"):
+                continue
             hits.append(("word", m.group(0), s))
     return hits
 
