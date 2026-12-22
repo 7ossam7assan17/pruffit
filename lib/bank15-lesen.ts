@@ -649,7 +649,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الساعة واحدة الظهر سياكلوا شوربة سخنة سوا.",
+        "explanation_ar": "الساعة واحدة الظهر سيأكلون شوربة سخنة سوا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]

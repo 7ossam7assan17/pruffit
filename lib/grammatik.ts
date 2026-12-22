@@ -209,7 +209,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الملكية",
     gruppe: "faelle",
     level: "B2",
-    kurz_ar: "الملكية: des/der/des/der، وييجي بعد حروف جر زي wegen, trotz, während, statt.",
+    kurz_ar: "الملكية: des/der/des/der، ويأتي بعد حروف جر زي wegen, trotz, während, statt.",
     beispiele: [
       { de: "Das Auto des Nachbarn ist neu.", ar: "سيارة الجار جديدة." },
       { de: "Wegen des Regens blieben wir zu Hause.", ar: "بسبب المطر قعدنا في البيت." },

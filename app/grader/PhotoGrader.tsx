@@ -154,7 +154,7 @@ export default function PhotoGrader() {
         <div className="lg:col-span-6">
           {!result && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              ارفع صورة كتابتك، وستلاقي هنا النص الذي قُرئ والدرجة والأخطاء.
+              ارفع صورة كتابتك، وستجد هنا النص الذي قُرئ والدرجة والأخطاء.
             </div>
           )}
           {result && (

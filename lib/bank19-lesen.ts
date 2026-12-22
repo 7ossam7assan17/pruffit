@@ -2271,7 +2271,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "An das schwarze Brett"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تسجل ياناتك في الدفتر الأزرق قبل ما تاخد العدة.",
+        "explanation_ar": "تسجل بياناتك في الدفتر الأزرق قبل ما تاخد العدة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

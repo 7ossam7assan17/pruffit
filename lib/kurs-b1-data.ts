@@ -1025,7 +1025,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, das stimmt. Mein alter Apparat ist auch bald kaputt und die Zeit ist knapp.",
-          "ar": "أيوه، صح. جهازي القديم كمان قرب يبوظ والوقت ضيق."
+          "ar": "أيوه، صح. جهازي القديم كمان قرب يتعطل والوقت ضيق."
         },
         {
           "speaker": "B",

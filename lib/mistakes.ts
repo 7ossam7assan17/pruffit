@@ -25,7 +25,7 @@ export interface CategoryMeta {
 }
 
 export const CATEGORIES: Record<MistakeCategory, CategoryMeta> = {
-  artikel: { de: "Artikel / Kasus", ar: "أدوات التعريف والحالات", hint: "der/die/das و den/dem تاعهم" },
+  artikel: { de: "Artikel / Kasus", ar: "أدوات التعريف والحالات", hint: "der/die/das و den/dem الخاص به" },
   grossschreibung: { de: "Großschreibung", ar: "الحروف الكبيرة", hint: "الأسماء في الألماني بحرف كبير" },
   wortstellung: { de: "Wortstellung", ar: "ترتيب الكلمات", hint: "مكان الفعل في الجملة" },
   zeitform: { de: "Zeitform", ar: "الأزمنة", hint: "haben/sein والفعل التاني في الماضي" },
