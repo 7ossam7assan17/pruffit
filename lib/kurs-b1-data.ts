@@ -9131,59 +9131,44 @@ export const KURS_B1: KursLektion[] = [
         "zeilen": [
         {
           "speaker": "A",
-          "de": "Bevor du die Bibliothek verlässt, solltest du bestätigen, dass du alle Bücher abgegeben hast.",
-          "ar": "قبل ما تسيب المكتبة، المفروض تأكد إنك سلّمت كل الكتب."
+          "de": "Hallo Samir! Hast du die Nachricht aus der Bibliothek gelesen? Sie will im Mai einen Abend für alle Bewohner anbieten.",
+          "ar": "أهلاً سامر! قريت الرسالة بتاعة المكتبة؟ عايزة تعمل أمسية في مايو لكل سكان الحي."
         },
         {
           "speaker": "B",
-          "de": "Ja, ich habe schon den Betrag für das kopierte Bild bezahlt und alles bestätigt.",
-          "ar": "أيوه، دفعت بالفعل المبلغ بتاع الصورة المنسوخة وأكدت كل حاجة."
+          "de": "Ja, ich habe sofort bestätigt. Bevor ich bezahle, wollte ich dich kurz fragen: Hilfst du mir beim Aufräumen?",
+          "ar": "أيوه، أكدت على طول. بس قبل ما أدفع حبيت أسألك بسرعة: هتساعدني في الترتيب؟"
         },
         {
           "speaker": "A",
-          "de": "Gut! Unser Betrieb will nächsten Monat neue Kurse für die Bevölkerung anbieten.",
-          "ar": "كويس! شركتنا/مؤسستنا عايزة الشهر الجاي تقدّم كورسات جديدة للسكان."
+          "de": "Bestimmt. Wir räumen am Freitag den kleinen Saal auf und hängen ein paar Bilder auf.",
+          "ar": "أكيد. هنرتّب القاعة الصغيرة يوم الجمعة وهنعلّق شوية صور."
         },
         {
           "speaker": "B",
-          "de": "Das ist eine tolle Idee! Die Bewohner und Bewohnerinnen können so neue Fähigkeiten beweisen.",
-          "ar": "دي فكرة هايلة! السكان والساكنات هيقدروا كده يثبتوا مهارات جديدة."
+          "de": "Gute Idee. Aber auf der Liste steht mein Name zweimal, und ich will nicht zweimal zahlen.",
+          "ar": "فكرة حلوة. بس اسمي مكتوب مرتين في اللستة، وأنا مش عايز أدفع مرتين."
         },
         {
           "speaker": "A",
-          "de": "Hast du gehört, dass der Chef den Mitarbeiter gestern betreuen musste?",
-          "ar": "سمعت إن المدير اضطر يرعى/يشرف على الموظف امبارح؟"
+          "de": "Oh, das tut mir leid. Ich schaue nach und bestätige deinen Platz nur einmal.",
+          "ar": "آه، أنا آسف. هراجع وأأكد مكانك مرة واحدة بس."
         },
         {
           "speaker": "B",
-          "de": "Ja, aber es war bestimmt nichts Schlimmes. Wir wollen die Menschen ja gut unterstützen, nicht bestrafen.",
-          "ar": "أيوه، بس أكيد ما كانتش حاجة وحشة. إحنا عايزين ندعم الناس كويس مش نعاقبهم."
+          "de": "Danke. Und danach trinken wir einen Tee im Café nebenan, das ist billig und ruhig.",
+          "ar": "شكراً. وبعدها هنشرب شاي في الكافيه اللي جنبنا، رخيص وهادي."
         },
         {
           "speaker": "A",
-          "de": "Stimmt! Jemand wollte gestern sogar das System betrügen, aber der Fehler wurde schnell bemerkt.",
-          "ar": "صح! في حد امبارح حتى حاول يغش/يخدع النظام، بس الغلطة اتلاحظت بسرعة."
+          "de": "Gerne, aber nur kurz. Ich war den ganzen Tag unterwegs und will früh ins Bett.",
+          "ar": "بكل سرور، بس بسرعة. كنت مشغول طول اليوم وعايز أنام بدري."
         },
         {
           "speaker": "B",
-          "de": "Oh je! Nach der Arbeit will ich heute nur noch ins Bett gehen, weil ich den ganzen Tag unterwegs war.",
-          "ar": "يا ساتر! بعد الشغل النهاردة عايز بس أروح السرير عشان كنت طول اليوم بره."
-        },
-        {
-          "speaker": "A",
-          "de": "Lass uns vorher noch kurz in einem billigen Café ein Bier oder einen Tee trinken!",
-          "ar": "خلينا قبلها نشرب بسرعة بيرة أو شاي في كافيه رخيص!"
-        },
-        {
-          "speaker": "B",
-          "de": "Gerne, aber bitte nicht zu viel — ich will nicht betrunken nach Hause gehen!",
-          "ar": "بكل سرور، بس مش كتير أوي — مش عايز أروح البيت سكران!"
-        },
-        {
-          "speaker": "A",
-          "de": "Haha, abgemacht! Wir bewegen uns ein bisschen an der frischen Luft und besuchen dann unseren Freund.",
-          "ar": "هاها، اتفقنا! نتحرك شوية في الهوا النضيف وبعدين نزور صاحبنا."
-        },
+          "de": "Abgemacht. Dann sehen die Leute, dass die Bibliothek mehr als nur Bücher bietet.",
+          "ar": "اتفقنا. كده الناس هتشوف إن المكتبة بتقدّم أكتر من كتب بس."
+        }
         ]
       },
       {
@@ -9489,48 +9474,48 @@ export const KURS_B1: KursLektion[] = [
         "typ": "regel"
       },
       {
-        "q": "Was will Person B nach der Arbeit am liebsten tun?",
+        "q": "Was ist das Problem auf der Liste?",
         "options": [
-          "Ins Bett gehen",
-          "Das System betrügen",
-          "Die Bibliothek aufräumen",
-          "Den Chef bestrafen"
+          "Der Name von Person B steht zweimal darauf",
+          "Die Bibliothek ist im Mai geschlossen",
+          "Der Saal ist schon besetzt",
+          "Der Tee im Café ist zu teuer"
         ],
         "optionsAr": [
-          "تروح السرير",
-          "تغش النظام",
-          "ترتّب المكتبة",
-          "تعاقب المدير"
+          "اسم الشخص التاني مكتوب مرتين",
+          "المكتبة مقفولة في مايو",
+          "القاعة محجوزة خلاص",
+          "الشاي في الكافيه غالي أوي"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الغش كان عن شخص تاني امبارح",
-          "المكتبة اتذكرت بس في أول جملة",
-          "ما قالش هيعاقب المدير"
+          "المكتبة هتعمل أمسية في مايو، مش مقفولة",
+          "القاعة محتاجة ترتيب بس، محدش حجزها",
+          "الشاي رخيص مش غالي"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was bietet der Betrieb nächsten Monat für die Bevölkerung an?",
+        "q": "Was will die Bibliothek im Mai anbieten?",
         "options": [
-          "Billige Betten",
-          "Alte Bücher",
-          "Kostenloses Bier",
-          "Neue Kurse"
+          "Neue Bücher",
+          "Einen Abend für alle Bewohner",
+          "Einen Deutschkurs",
+          "Ein Konzert"
         ],
         "optionsAr": [
-          "سرر رخيصة",
-          "كتب قديمة",
-          "بيرة مجانية",
-          "كورسات جديدة"
+          "كتب جديدة",
+          "أمسية لكل سكان الحي",
+          "كورس ألماني",
+          "حفلة موسيقية"
         ],
-        "correct": 3,
+        "correct": 1,
         "whyWrong": [
-          "ما جابوش سيرة بيع سرر",
-          "الكتب من المكتبة",
-          "البيرة كانت اقتراح خروجة بينهم",
-          ""
+          "الكتب مش الموضوع، الأمسية هي الموضوع",
+          "",
+          "محدش قال كورس",
+          "محدش قال حفلة"
         ],
         "typ": "dialog"
       },
