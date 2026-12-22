@@ -833,7 +833,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "بعد nachdem مع جملة رئيسية ماضية بنستخدم Plusquamperfekt",
           "بعد nachdem مع جملة رئيسية ماضية بنستخدم Plusquamperfekt",
-          "prüfen بياخد haben مش sein",
+          "prüfen يأخذ haben لا sein",
           ""
         ],
         "typ": "regel"
@@ -947,9 +947,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع er لازم إمالة a إلى ä بدون إضافة t تانية",
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "",
-          "ده تصريف du"
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -1898,10 +1898,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "مع er بيتغير حرف العلة من e لـ i",
           "",
-          "ده تصريف du"
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -2345,16 +2345,16 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "عشان تمسح التوكيل",
-          "عشان تبعت تحويل عاجل في الطوارئ",
-          "عشان توقف الفايدة",
-          "عشان تطبع مال ورق"
+          "لإرسال تحويل عاجل في الطوارئ",
+          "لإيقاف الفائدة",
+          "لطباعة نقود ورقية"
         ],
         "correct": 1,
         "whyWrong": [
-          "التلاتة التانيين مش منطقيين ومش في الحوار",
+          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار",
           "",
-          "التلاتة التانيين مش منطقيين ومش في الحوار",
-          "التلاتة التانيين مش منطقيين ومش في الحوار"
+          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار",
+          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار"
         ],
         "typ": "dialog"
       },
@@ -2375,8 +2375,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف du",
-          "ده تصريف ich",
+          "هذا تصريف du",
+          "هذا تصريف ich",
           "مع er لازم إمالة a إلى ä"
         ],
         "typ": "verb"
@@ -2442,17 +2442,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Nein, das betrifft unser Gemeinschaftskonto. Ich fürchte, ich muss sofort eine Kartensperrung veranlassen.",
-          "ar": "لأ، ده يخص حسابنا المشترك. خايف إني لازم فوراً أطلب إيقاف الكارت."
+          "ar": "لا، هذا يخص حسابنا المشترك. أخشى أنني يجب أن أطلب فورًا إيقاف البطاقة."
         },
         {
           "speaker": "B",
           "de": "Das wäre sicher besser, damit kein weiterer Buchungsbetrag ohne Erlaubnis abgebucht wird.",
-          "ar": "ده أكيد هيكون أحسن، عشان ما يتخصمش أي مبلغ تاني من غير إذن."
+          "ar": "هذا سيكون أفضل بالتأكيد، حتى لا يُخصم أي مبلغ آخر من غير إذن."
         },
         {
           "speaker": "A",
           "de": "Wenigstens liegt der hohe Kreditrahmen nicht bei diesem Girokonto, sondern auf dem Nebenkonto.",
-          "ar": "على الأقل الحد الائتماني العالي مش على الحساب الجاري ده، لكن على الحساب الفرعي."
+          "ar": "على الأقل الحد الائتماني العالي ليس على هذا الحساب الجاري، لكن على الحساب الفرعي."
         },
         {
           "speaker": "B",
@@ -2462,7 +2462,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Genau! Für unsere nächste größere Geldanlage möchten wir einen Teil in Festgeld anlegen.",
-          "ar": "بالظبط! لاستثمارنا الكبير الجاي عايزين نحط جزء في وديعة ثابتة."
+          "ar": "بالضبط! لاستثمارنا الكبير القادم نريد أن نضع جزءًا في وديعة ثابتة."
         },
         {
           "speaker": "B",
@@ -2472,17 +2472,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und weißt du, ob die Bank bei Reisen in eine Fremdwährung hohe Gebühren für den Karteninhaber verlangt?",
-          "ar": "وتعرف لو البنك في السفر بعملة أجنبية بيطلب رسوم عالية من صاحب الكارت؟"
+          "ar": "وهل تعرف أن البنك في السفر بعملة أجنبية يطلب رسومًا عالية من صاحب البطاقة؟"
         },
         {
           "speaker": "B",
           "de": "Ja, das steht meistens in der Jahresabrechnung. Vergiss auch die Zahlungsfrist für deine Kreditrate nicht!",
-          "ar": "أيوه، ده غالباً بيكون مكتوب في كشف الحساب السنوي. وما تنساش مهلة السداد لقسط القرض بتاعك!"
+          "ar": "نعم، هذا غالبًا يكون مكتوبًا في كشف الحساب السنوي. ولا تنسَ مهلة السداد لقسط قرضك!"
         },
         {
           "speaker": "A",
           "de": "Keine Sorge, meine monatliche Sparrate ist im Finanzplan fest eingeplant.",
-          "ar": "ما تقلقش، قسط التحويش الشهري بتاعي متخطط له بشكل ثابت في الخطة المالية."
+          "ar": "لا تقلق، قسط الادخار الشهري الخاص بي مخطط له بشكل ثابت في الخطة المالية."
         },
         ]
       },
@@ -2524,23 +2524,23 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Können Sie das schriftlich festhalten?",
-          "ar": "تقدر تكتب ده في عرض؟"
+          "ar": "هل يمكنك كتابة هذا في عرض؟"
         },
         {
           "speaker": "A",
           "de": "Selbstverständlich, ich schicke es heute.",
-          "ar": "طبعاً، هبعته اليوم."
+          "ar": "طبعًا، سأرسله اليوم."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة nachdem بتفرض فرق زمني: مع ماضي بسيط في الجملة الرئيسية بنستخدم Plusquamperfekt في الجملة الفرعية.",
+        "punktAr": "الأداة nachdem تفرض فرقًا زمنيًا: مع ماضٍ بسيط في الجملة الرئيسية نستخدم Plusquamperfekt في الجملة الفرعية.",
         "beispiele": [
           {
             "de": "Nachdem die Karte gesperrt worden war, rief ich an.",
-            "ar": "بعد ما الكارت اتوقف، اتصلت."
+            "ar": "بعد ما أُوقفت البطاقة، اتصلت."
           },
           {
             "de": "Nachdem er die Jahresabrechnung gelesen hatte, zahlte er.",
@@ -2549,7 +2549,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "في B2 بنستخدم المبني للمجهول مع الفعل المساعد (Modalverb): sollte durchgeführt werden.",
+        "punktAr": "في B2 نستخدم المبني للمجهول مع الفعل المساعد (Modalverb): sollte durchgeführt werden.",
         "beispiele": [
           {
             "de": "Die Bonitätsprüfung muss sorgfältig durchgeführt werden.",
@@ -2557,7 +2557,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die Kartensperrung sollte sofort veranlasst werden.",
-            "ar": "إيقاف الكارت المفروض يتم فوراً."
+            "ar": "إيقاف البطاقة يفترض أن يتم فورًا."
           }
         ]
       },
@@ -2566,24 +2566,24 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Einzahlung erscheint sofort auf dem Girokonto.",
-            "ar": "الإيداع بيظهر فوراً على الحساب الجاري."
+            "ar": "الإيداع يظهر فورًا على الحساب الجاري."
           },
           {
             "de": "Durch eine Teilzahlung sinkt die monatliche Belastung.",
-            "ar": "عن طريق الدفع الجزئي العبء الشهري بيقل."
+            "ar": "عن طريق الدفع الجزئي يقل العبء الشهري."
           }
         ]
       },
       {
-        "punktAr": "كلمة damit بتعبّر عن الغرض لما الفاعلين في الجملتين مختلفين، والفعل بيروح آخر الجملة.",
+        "punktAr": "كلمة damit تعبّر عن الغرض حين يكون الفاعلان في الجملتين مختلفين، والفعل يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Er sperrt die Karte, damit niemand Geld abhebt.",
-            "ar": "هو بيوقف الكارت عشان محدش يسحب مال."
+            "ar": "هو يوقف البطاقة حتى لا يسحب أحد مالًا."
           },
           {
             "de": "Wir erstellen einen Finanzplan, damit jede Sparrate passt.",
-            "ar": "إحنا بنعمل خطة مالية عشان كل قسط تحويش يظبط."
+            "ar": "نحن نضع خطة مالية حتى ينتظم كل قسط ادخار."
           }
         ]
       }
@@ -2644,9 +2644,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Grundbetrag ده المبلغ الأصلي قبل الفوائد أو الإضافات",
+          "Grundbetrag هذا المبلغ الأصلي قبل الفوائد أو الإضافات",
           "Nebenkonto حساب ثانوي منفصل",
-          "Festgeld ده استثمار مقفول لمدة محددة"
+          "Festgeld هذا استثمار مقفول لمدة محددة"
         ],
         "typ": "wort"
       },
@@ -2661,13 +2661,13 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "فتح حساب",
           "إيداع",
-          "إيقاف الكارت",
+          "إيقاف البطاقة",
           "عملة أجنبية"
         ],
         "correct": 2,
         "whyWrong": [
-          "Kontoeröffnung يعني فتح حساب جديد",
-          "Einzahlung يعني تحط مال في الحساب",
+          "Kontoeröffnung تعني فتح حساب جديد",
+          "Einzahlung تعني تضع مالًا في الحساب",
           "",
           "Fremdwährung عملة دولة تانية"
         ],
@@ -2715,7 +2715,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "Buchungsbetrag قيمة عملية واحدة",
           "Zahlungseingang وصول مال للحساب",
-          "Überziehungszins دي الفايدة لو الحساب دخل بالسالب"
+          "Überziehungszins هي الفائدة لو دخل الحساب بالسالب"
         ],
         "typ": "wort"
       },
@@ -2738,7 +2738,7 @@ export const KURS_B2: KursLektion[] = [
           "مع nachdem وجملة رئيسية ماضية لازم Plusquamperfekt",
           "",
           "مع nachdem وجملة رئيسية ماضية لازم Plusquamperfekt",
-          "prüfen بياخد haben مش sein"
+          "prüfen يأخذ haben لا sein"
         ],
         "typ": "regel"
       },
@@ -2758,9 +2758,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "بعد Modalverb (muss) في المبني للمجهول بنحط Partizip II + werden",
-          "بعد Modalverb (muss) في المبني للمجهول بنحط Partizip II + werden",
-          "بعد Modalverb (muss) في المبني للمجهول بنحط Partizip II + werden",
+          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
+          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
+          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
           ""
         ],
         "typ": "regel"
@@ -2851,9 +2851,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف du"
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -2913,37 +2913,37 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Da hast du recht! Ohne ein klares Zeitfenster besteht akuter Handlungsbedarf bei der Verteilung der Aufgaben.",
-          "ar": "عندك حق! من غير فترة زمنية واضحة فيه حاجة ملحة للتصرف في توزيع المهام."
+          "ar": "أنت محق! من غير فترة زمنية واضحة هناك حاجة ملحة للتصرف في توزيع المهام."
         },
         {
           "speaker": "A",
           "de": "Ich habe deshalb eine kurze Terminverschiebung vorgeschlagen, obwohl die Dringlichkeit eigentlich hoch ist.",
-          "ar": "عشان كده اقترحت تأجيل قصير للميعاد، رغم إن الاستعجال عالي فعلاً."
+          "ar": "لهذا السبب اقترحت تأجيلًا قصيرًا للموعد، رغم أن الاستعجال عالٍ فعلًا."
         },
         {
           "speaker": "B",
           "de": "Eine Fristverlängerung würde uns auch helfen, sofern die Kunden ihre Zusage heute noch schicken.",
-          "ar": "تمديد المهلة كمان هيساعدنا، بشرط إن العملاء يبعتوا موافقتهم اليوم."
+          "ar": "تمديد المهلة سيساعدنا أيضًا، بشرط أن يرسل العملاء موافقتهم اليوم."
         },
         {
           "speaker": "A",
           "de": "Und falls eine unerwartete Absage kommt, greifen wir einfach auf unsere Ersatzliste zurück.",
-          "ar": "ولو جه إلغاء غير متوقع، هنرجع ببساطة لقائمة البدائل عندنا."
+          "ar": "ولو جاء إلغاء غير متوقع، سنرجع ببساطة إلى قائمة البدائل لدينا."
         },
         {
           "speaker": "B",
           "de": "Das beweist echte Anpassungsfähigkeit! Welche Zielsetzung verfolgen wir eigentlich im nächsten Monat?",
-          "ar": "ده بيثبت قدرة حقيقية على التكيف! إيه الهدف اللي بنسعى ليه أصلاً الشهر الجاي؟"
+          "ar": "هذا يثبت قدرة حقيقية على التكيف! ما الهدف الذي نسعى إليه أصلًا الشهر القادم؟"
         },
         {
           "speaker": "A",
           "de": "Eine sorgfältige Abwägung zeigt, dass Qualität und Pünktlichkeit die beste Entscheidungsgrundlage sind.",
-          "ar": "الموازنة الدقيقة بتبيّن إن الجودة والالتزام بالمواعيد هما أحسن أساس للقرار."
+          "ar": "الموازنة الدقيقة تبيّن أن الجودة والالتزام بالمواعيد هما أفضل أساس للقرار."
         },
         {
           "speaker": "B",
           "de": "Stimmt, diese Haltung hat auch eine positive Auswirkung auf die Aufmerksamkeit der ganzen Gruppe.",
-          "ar": "صح، الموقف ده كمان ليه تأثير إيجابي على انتباه المجموعة كلها."
+          "ar": "صحيح، هذا الموقف له أيضًا تأثير إيجابي على انتباه المجموعة كلها."
         },
         {
           "speaker": "A",
@@ -2953,7 +2953,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau! Ich lege das Projekt direkt auf Wiedervorlage für Montag, sodass wir den Lösungsraum gemeinsam prüfen.",
-          "ar": "بالظبط! هحط المشروع فوراً في قائمة المتابعة ليوم الاتنين عشان نفحص مساحة الحلول معًا."
+          "ar": "بالضبط! سأضع المشروع فورًا في قائمة المتابعة ليوم الاثنين لنفحص مساحة الحلول معًا."
         },
         {
           "speaker": "A",
@@ -2970,7 +2970,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie organisierst du deinen Tag?",
-          "ar": "بتنظم يومك إزاي؟"
+          "ar": "كيف تنظّم يومك؟"
         },
         {
           "speaker": "B",
@@ -2985,22 +2985,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Dann verschiebe ich das Unwichtige.",
-          "ar": "يبقى أأجل اللي مش مهم."
+          "ar": "إذن أؤجل ما ليس مهمًا."
         },
         {
           "speaker": "A",
           "de": "Schaffst du alles?",
-          "ar": "بتخلص كل حاجة؟"
+          "ar": "هل تنجز كل شيء؟"
         },
         {
           "speaker": "B",
           "de": "Nicht immer, aber ich plane Puffer ein.",
-          "ar": "مش دايماً، بس بسيب وقت احتياطي."
+          "ar": "ليس دائمًا، لكنني أترك وقتًا احتياطيًا."
         },
         {
           "speaker": "A",
           "de": "Das sollte ich auch versuchen.",
-          "ar": "لازم أجرب ده أنا كمان."
+          "ar": "يجب أن أجرب هذا أنا أيضًا."
         },
         {
           "speaker": "B",
@@ -3012,7 +3012,7 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب sein + zu + Infinitiv في B2 بيدي معنى المبني للمجهول (ممكن/لازم يتعمل).",
+        "punktAr": "التركيب sein + zu + Infinitiv في B2 يعطي معنى المبني للمجهول (ممكن/لازم يُعمل).",
         "beispiele": [
           {
             "de": "Die Wechselwirkung ist nicht zu übersehen.",
@@ -3020,7 +3020,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die Dringlichkeit dieser Aufgabe ist sofort zu erkennen.",
-            "ar": "استعجال المهمة دي باين فوراً."
+            "ar": "استعجال هذه المهمة ظاهر فورًا."
           }
         ]
       },
@@ -3029,11 +3029,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Bei einer Absage greifen wir auf die Ersatzliste zurück.",
-            "ar": "عند الإلغاء بنلجأ لقائمة البدائل."
+            "ar": "عند الإلغاء نلجأ إلى قائمة البدائل."
           },
           {
             "de": "Er greift oft auf alte Gewohnheiten zurück.",
-            "ar": "هو بيرجع كتير لعاداته القديمة."
+            "ar": "هو يرجع كثيرًا إلى عاداته القديمة."
           }
         ]
       },
@@ -3327,8 +3327,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "مع er لازم إمالة a إلى ä",
-          "ده تصريف ich",
-          "ده تصريف du",
+          "هذا تصريف ich",
+          "هذا تصريف du",
           ""
         ],
         "typ": "verb"
@@ -3802,9 +3802,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف du",
+          "هذا تصريف du",
           "",
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "ده تصريف wir/sie"
         ],
         "typ": "verb"
@@ -4279,8 +4279,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف du",
-          "ده تصريف ich",
+          "هذا تصريف du",
+          "هذا تصريف ich",
           "ده تصريف er أو ihr"
         ],
         "typ": "verb"
@@ -4756,8 +4756,8 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "ده تصريف wir/sie",
           "",
-          "ده تصريف ich",
-          "ده تصريف du"
+          "هذا تصريف ich",
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -5231,9 +5231,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "ده تصريف wir/sie",
-          "ده تصريف du",
+          "هذا تصريف du",
           "",
-          "ده تصريف ich"
+          "هذا تصريف ich"
         ],
         "typ": "verb"
       }
@@ -5706,10 +5706,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف du",
+          "هذا تصريف du",
           "ده تصريف wir/sie",
           "",
-          "ده تصريف ich"
+          "هذا تصريف ich"
         ],
         "typ": "verb"
       }
@@ -6184,7 +6184,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "",
           "ده تصريف wir/sie",
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "بعد z مش بنضيف s زيادة"
         ],
         "typ": "verb"
@@ -7134,10 +7134,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف ich",
+          "هذا تصريف ich",
           "مع er لازم إمالة a إلى ä",
           "",
-          "ده تصريف du"
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -7622,8 +7622,8 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "",
           "مع er لازم إمالة au إلى äu",
-          "ده تصريف ich",
-          "ده تصريف du"
+          "هذا تصريف ich",
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -8096,8 +8096,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده تصريف du",
-          "ده تصريف ich",
+          "هذا تصريف du",
+          "هذا تصريف ich",
           "ده تصريف er/ihr",
           ""
         ],
@@ -8574,7 +8574,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "بعد ß مش بنضيف s زيادة",
           "ده تصريف wir/sie",
-          "ده تصريف ich",
+          "هذا تصريف ich",
           ""
         ],
         "typ": "verb"
@@ -9050,8 +9050,8 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "ده تصريف wir/sie",
           "",
-          "ده تصريف ich",
-          "ده تصريف du"
+          "هذا تصريف ich",
+          "هذا تصريف du"
         ],
         "typ": "verb"
       }
@@ -9524,8 +9524,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف ich",
-          "ده تصريف du",
+          "هذا تصريف ich",
+          "هذا تصريف du",
           "",
           "مع er بيتغير حرف العلة من e لـ i"
         ],
