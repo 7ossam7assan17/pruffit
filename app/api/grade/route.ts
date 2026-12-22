@@ -139,7 +139,7 @@ function parseBody(raw: unknown): { body: GradeBody } | { error: string } {
 
   const wordCount = cleanText.split(/\s+/).filter(Boolean).length;
   if (wordCount < MIN_WORDS) {
-    return { error: `اكتب ${MIN_WORDS} كلمة على الأقل باللغة الألمانية عشان نقدر نقيم موضوعك بدقة.` };
+    return { error: `اكتب ${MIN_WORDS} كلمة على الأقل باللغة الألمانية لنتمكن من تقييم موضوعك بدقة.` };
   }
 
   const cleanLevel = typeof level === "string" ? level.trim().toUpperCase() : "";
@@ -251,7 +251,7 @@ function normalizeGrade(
     wordCount < minWords;
   const advice = asString(root.summary_advice_ar);
   const lengthNote = tooShort
-    ? `النص ${wordCount} كلمة والطول المطلوب ${minWords} كلمة على الأقل، فده مش نجاح حتى لو الدرجة عدّت الحد.`
+    ? `النص ${wordCount} كلمة والطول المطلوب ${minWords} كلمة على الأقل، فهذا ليس نجاحًا حتى لو تجاوزت الدرجة الحد.`
     : "";
 
   return {

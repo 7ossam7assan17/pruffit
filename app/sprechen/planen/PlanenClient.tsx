@@ -339,7 +339,7 @@ export default function Teil2Client() {
                           disabled={voiceState === "loading"}
                           className="text-xs font-semibold text-[var(--green)] hover:underline disabled:text-slate-400 disabled:no-underline"
                         >
-                          {voiceState === "loading" ? "بنجهز الصوت…" : "اسمع تاني"}
+                          {voiceState === "loading" ? "نجهز الصوت…" : "اسمع تاني"}
                         </button>
                       )}
                     </div>
@@ -388,7 +388,7 @@ export default function Teil2Client() {
               </button>
             )}
 
-            {busy && <p className="text-sm text-slate-500 text-center py-4">بنجهز رد الشريك…</p>}
+            {busy && <p className="text-sm text-slate-500 text-center py-4">نجهز رد الشريك…</p>}
 
             {result && (
               <button

@@ -98,7 +98,7 @@ export default function ResetPasswordClient() {
       return;
     }
     setPhase("done");
-    setMessage("كلمة السر اتغيرت. بنوديك على لوحة التأليف…");
+    setMessage("كلمة السر اتغيرت. نأخذك على لوحة التأليف…");
     setTimeout(() => {
       router.push("/panel");
     }, 1200);
@@ -108,7 +108,7 @@ export default function ResetPasswordClient() {
     <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
       <h1 className="text-2xl font-bold text-slate-900">كلمة سر جديدة</h1>
 
-      {phase === "checking" && <p className="mt-4 text-slate-600">بنتأكد من اللينك…</p>}
+      {phase === "checking" && <p className="mt-4 text-slate-600">نتأكد من اللينك…</p>}
 
       {(phase === "expired" || phase === "error") && (
         <div className="mt-4 space-y-4">
@@ -151,7 +151,7 @@ export default function ResetPasswordClient() {
             disabled={phase !== "ready"}
             className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
           >
-            {phase === "saving" ? "بنحفظ…" : "احفظ كلمة السر"}
+            {phase === "saving" ? "نحفظ…" : "احفظ كلمة السر"}
           </button>
         </form>
       )}

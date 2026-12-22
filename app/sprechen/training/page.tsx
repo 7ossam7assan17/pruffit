@@ -31,9 +31,9 @@ const AUFGABEN: Aufgabe[] = [
       { de: "ich komme aus", ar: "أنا من" },
       { de: "ich wohne in", ar: "أنا ساكن في" },
       { de: "ich arbeite als", ar: "بشتغل" },
-      { de: "ich spreche", ar: "بتكلم" },
+      { de: "ich spreche", ar: "تكلم" },
       { de: "mein Hobby ist", ar: "هوايتي" },
-      { de: "ich lerne Deutsch", ar: "بتعلم ألماني" },
+      { de: "ich lerne Deutsch", ar: "تعلم ألماني" },
     ],
     modell:
       "Ich heiße Lena und ich komme aus Polen. Ich wohne seit drei Jahren in Hamburg. Ich arbeite als Verkäuferin und ich spreche Polnisch, Englisch und ein bisschen Deutsch. Ich bin verheiratet und habe eine Tochter. Mein Hobby ist Schwimmen. Ich lerne Deutsch, weil ich hier eine Ausbildung machen möchte.",

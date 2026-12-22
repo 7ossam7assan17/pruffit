@@ -76,18 +76,18 @@ export default function KursQuiz({
   }
 
   if (!fragen) {
-    return <p className="text-sm text-slate-500">بنجهّز الأسئلة…</p>;
+    return <p className="text-sm text-slate-500">نجهّز الأسئلة…</p>;
   }
 
   if (!frage) {
-    return <p className="text-sm text-slate-500">بنجهّز الأسئلة…</p>;
+    return <p className="text-sm text-slate-500">نجهّز الأسئلة…</p>;
   }
 
   if (!gestartet) {
     return (
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
         <p className="text-sm leading-7 text-slate-600">
-          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، بترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وبتشوف التصحيح بعد كل إجابة.
+          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، ترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وتشوف التصحيح بعد كل إجابة.
         </p>
         <button
           type="button"

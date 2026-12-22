@@ -14,7 +14,7 @@ import SubTabs from "@/app/components/SubTabs";
 export const metadata: Metadata = {
   title: "تدريب الكتابة (Schreiben) — A1 · A2 · B1 · B2",
   description:
-    "مهام كتابة بنمط امتحان جوته من A1 لـB2: المهمة بالألماني، النقاط المطلوب تغطيتها بالعربي، عدد الكلمات، وإجابة نموذجية تقارن بيها شغلك.",
+    "مهام كتابة بنمط امتحان جوته من A1 لـB2: المهمة بالألماني، النقاط المطلوب تغطيتها بالعربي، عدد الكلمات، وإجابة نموذجية تقارن بها شغلك.",
 };
 
 function publicTasks(): PublicSchreibenTask[] {

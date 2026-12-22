@@ -380,7 +380,7 @@ export default function PrueferClient() {
               ))}
               {busy && (
                 <p className="text-xs text-slate-500 text-center py-2">
-                  {status === "processing" ? "بنجهز التسجيل…" : "الممتحن بيرد…"}
+                  {status === "processing" ? "نجهز التسجيل…" : "الممتحن يرد…"}
                 </p>
               )}
             </div>
@@ -449,7 +449,7 @@ export default function PrueferClient() {
                   </button>
                 )}
                 {finalArmed && isLastPhase && (
-                  <span className="text-xs text-indigo-600 font-semibold py-2">سجّل جملة الختام وهنجهز التقييم</span>
+                  <span className="text-xs text-indigo-600 font-semibold py-2">سجّل جملة الختام وسنجهز التقييم</span>
                 )}
               </div>
 

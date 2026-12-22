@@ -50,7 +50,7 @@ export default function VorschauHome() {
             <span className="pf2-h1-line2">بنفس شكل الورقة، وقبل ما تدخل.</span>
           </h1>
           <p className="pf2-lead">
-            قراءة واستماع وكتابة ومحادثة، وكل إجابة بتتصحح بالعربي وتقولك غلطت فين.
+            قراءة واستماع وكتابة ومحادثة، وكل إجابة تتصحح بالعربي وتقولك غلطت فين.
           </p>
           <Link href="/lesen" className="pf2-btn">
             ابدأ مجانًا

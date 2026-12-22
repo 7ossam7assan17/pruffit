@@ -44,7 +44,7 @@ export default function KursExam({
   if (!fragen) {
     return (
       <p className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-500">
-        بنجهّز ورقة الامتحان…
+        نجهّز ورقة الامتحان…
       </p>
     );
   }

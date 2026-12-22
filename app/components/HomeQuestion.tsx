@@ -103,7 +103,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           </p>
         ) : null}
         <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
-          هذا ليس امتحانًا رسميًا ولا تقدير مستوى كاملًا. الاختبار الحقيقي 15 سؤال بيدور على مستواك من A1 لـB2.
+          هذا ليس امتحانًا رسميًا ولا تقدير مستوى كاملًا. الاختبار الحقيقي 15 سؤال يدور على مستواك من A1 لـB2.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
           <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-[var(--green-deep)] px-6 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]">
@@ -186,7 +186,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           disabled={picked === null || loading}
           className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:bg-slate-200 disabled:text-slate-600 sm:w-auto"
         >
-          {loading ? "بنصحح…" : "شوف التصحيح"}
+          {loading ? "نصحح…" : "شوف التصحيح"}
         </button>
       ) : (
         <div className="mt-4 rounded-lg bg-slate-50 p-4">

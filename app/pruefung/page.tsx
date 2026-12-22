@@ -9,7 +9,7 @@ import SubTabs from "@/app/components/SubTabs";
 export const metadata: Metadata = {
   title: "امتحان كامل بالوقت",
   description:
-    "امتحان تجريبي كامل بترتيب جوته: قراءة ثم استماع ثم كتابة ثم محادثة، بمؤقت واحد متواصل وتقرير نهائي بنقاط كل جزء وحد النجاح.",
+    "امتحان تجريبي كامل ترتيب جوته: قراءة ثم استماع ثم كتابة ثم محادثة، بمؤقت واحد متواصل وتقرير نهائي بنقاط كل جزء وحد النجاح.",
 };
 
 // The answer key stays on the server: every paper is built here and stripped of

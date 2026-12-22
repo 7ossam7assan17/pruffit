@@ -181,7 +181,7 @@ export default function FortschrittClient() {
           <div>
             <p className="font-semibold text-slate-900">خريطة الجرامر</p>
             <p className="text-xs text-slate-600">
-              كل قواعد B1 وB2 على خريطة واحدة، والعقدة بتتلون حسب مستواك فيها.
+              كل قواعد B1 وB2 على خريطة واحدة، والعقدة تتلون حسب مستواك فيها.
             </p>
           </div>
           <span className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white">افتح الخريطة</span>
@@ -234,7 +234,7 @@ export default function FortschrittClient() {
                     href="/zertifikat"
                     className="mt-2 inline-block text-xs font-bold text-[var(--green)] underline"
                   >
-                    شهادة PrüfFit — بتتفتح عند ٦٠ في الأجزاء الأربعة
+                    شهادة PrüfFit — تتفتح عند ٦٠ في الأجزاء الأربعة
                   </Link>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">

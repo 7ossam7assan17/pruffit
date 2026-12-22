@@ -770,7 +770,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         <div className="mb-4 rounded-2xl border-2 border-rose-300 bg-rose-50 p-4" role="alert">
           <p className="text-sm font-bold text-rose-900">خرجت من وضع الشاشة الكاملة</p>
           <p className="mt-1 text-xs leading-6 text-rose-800">
-            الامتحان في جوته بيتعمل في قاعة واحدة قدام مراقب. الخروج من الشاشة الكاملة بيتسجل في تقرير
+            الامتحان في جوته يتعمل في قاعة واحدة قدام مراقب. الخروج من الشاشة الكاملة يتسجل في تقرير
             هذه المحاولة.
             {EXIT_LIMIT > 0 && (
               <>
@@ -793,7 +793,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       {proctorActive && !proctor.fullscreenLost && (
         <p className="mb-4 rounded-xl bg-slate-50 px-4 py-2 text-xs text-slate-600">
           وضع الامتحان شغال: الشاشة الكاملة إجبارية، والنسخ واللصق والكليك اليمين مغلقة داخل الورقة.
-          {EXIT_LIMIT > 0 ? ` بعد ${EXIT_LIMIT} خروجات المحاولة بتتقفل.` : ""}
+          {EXIT_LIMIT > 0 ? ` بعد ${EXIT_LIMIT} خروجات المحاولة تتقفل.` : ""}
         </p>
       )}
 
@@ -1297,7 +1297,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               </div>
               {typeof sprechenScores[sprechenPart.key] === "number" && (
                 <p className="mt-4 rounded-xl bg-slate-100 p-4 text-sm text-slate-700">
-                  التسجيل اتحفظ. الدرجة هتظهر في تقرير آخر الامتحان مع باقي الأقسام.
+                  التسجيل اتحفظ. الدرجة ستظهر في تقرير آخر الامتحان مع باقي الأقسام.
                 </p>
               )}
               {sprechenScores[sprechenPart.key] === null && (
@@ -1382,7 +1382,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               متوسط أجزائك، وحد النجاح الرسمي 60 من 100 في كل جزء على حدة.
             </p>
             <p className="mt-2 text-xs text-slate-500">
-              وصل 60 في الأجزاء الأربعة وهتفتح{" "}
+              وصل 60 في الأجزاء الأربعة وستفتح{" "}
               <a href="/zertifikat" className="font-bold text-[var(--green)] underline">شهادة PrüfFit</a>.
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (

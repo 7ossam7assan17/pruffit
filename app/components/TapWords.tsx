@@ -137,7 +137,7 @@ export default function TapWords({
             </button>
           </div>
 
-          {loading && <p className="text-xs text-slate-500 py-2">بندوّر على الكلمة…</p>}
+          {loading && <p className="text-xs text-slate-500 py-2">ندوّر على الكلمة…</p>}
           {error && <p className="text-xs text-rose-600 py-2">{error}</p>}
 
           {!loading && !error && (

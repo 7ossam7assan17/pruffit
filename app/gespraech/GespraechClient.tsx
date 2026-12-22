@@ -266,7 +266,7 @@ export default function GespraechClient() {
                   <p className="text-sm text-slate-600 leading-relaxed">
                     مواقف حقيقية من الحياة في ألمانيا. الـAI يلعب الطرف الآخر بالألمانية، وأنت ترد بصوتك، وهو يرد
                     عليك في الشخصية كما يحدث فعلًا. في الآخر تأخذ تصحيحًا كاملًا: هل تم الموقف أم لا، وكل خطأ
-                    بالصح بتاعها.
+                    بالصح تاعها.
                   </p>
                 </div>
               </div>
@@ -347,7 +347,7 @@ export default function GespraechClient() {
               ))}
               {busy && (
                 <p className="text-xs text-slate-500 text-center py-2">
-                  {status === "processing" ? "بنجهز التسجيل…" : "بنسأل الطرف التاني…"}
+                  {status === "processing" ? "نجهز التسجيل…" : "نسأل الطرف التاني…"}
                 </p>
               )}
             </div>

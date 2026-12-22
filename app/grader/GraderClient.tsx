@@ -108,7 +108,7 @@ export default function GraderClient() {
       const data = await res.json();
       if (!res.ok) {
         if (data?.limit) setLimitHit(true);
-        throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
+        throw new Error(data.error || "حصلت مشكلة وإحنا نصحح. جرّب تاني.");
       }
       setResult(data);
       // A graded text is the plan's writing task actually done.
@@ -291,7 +291,7 @@ export default function GraderClient() {
 
           <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
             هذه الدرجة <strong>تدريب</strong>، ليست درجة جوته. التصحيح مبني على معايير التقييم الأربعة التي تقيسها جوته
-            بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
+            بها الكتابة، لكن الدرجة الرسمية تتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
           </p>
 
           {limitNote ? <LimitNote text={limitNote} /> : null}
@@ -314,14 +314,14 @@ export default function GraderClient() {
             disabled={loading}
             className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
           >
-            {loading ? "بنصحح..." : "صحّح موضوعي"}
+            {loading ? "نصحح..." : "صحّح موضوعي"}
           </button>
         </form>
 
         <div className="lg:col-span-6 space-y-4">
           {!result && !loading && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              اكتب موضوعك واضغط «صحّح موضوعي»، وهتلاقي درجتك وأخطاءك هنا.
+              اكتب موضوعك واضغط «صحّح موضوعي»، وستلاقي درجتك وأخطاءك هنا.
             </div>
           )}
 

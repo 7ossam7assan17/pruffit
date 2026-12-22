@@ -93,7 +93,7 @@ export default function KartenClient() {
       <div className="max-w-3xl mx-auto px-4 mt-8 space-y-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200">
           <p className="text-sm text-slate-600 leading-relaxed">
-            كل خطأ بيتصحح في أي مصحح على الموقع بيتحفظ هنا لوحده. راجع البطاقات المستحقة، اكتب الجملة الصحيحة، وبعدها قيّم نفسك: سهلة ولا صعبة.
+            كل خطأ يتصحح في أي مصحح على الموقع يتحفظ هنا لوحده. راجع البطاقات المستحقة، اكتب الجملة الصحيحة، وبعدها قيّم نفسك: سهلة ولا صعبة.
           </p>
           <div className="flex flex-wrap gap-4 mt-4">
             <span className="text-sm bg-slate-100 rounded-xl px-4 py-2">
@@ -108,7 +108,7 @@ export default function KartenClient() {
         {ready && total === 0 && (
           <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
             <p className="text-base font-bold text-slate-800">لا توجد بطاقات محفوظة بعد</p>
-            <p className="mt-2 text-slate-600">لا توجد بطاقات بعد. صحح موضوعًا في <Link href="/grader" className="text-[var(--green)] underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-[var(--green)] underline">محاكي المحادثة</Link>، وهتلاقي الأخطاء هنا.</p>
+            <p className="mt-2 text-slate-600">لا توجد بطاقات بعد. صحح موضوعًا في <Link href="/grader" className="text-[var(--green)] underline">مصحح Schreiben</Link> أو سجّل كلامك في <Link href="/sprechen" className="text-[var(--green)] underline">محاكي المحادثة</Link>، وستلاقي الأخطاء هنا.</p>
             <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
               لديك اليوم مجانًا: ٣ تصحيحات كتابة + قراءة من غير حد + نصين استماع.
             </p>

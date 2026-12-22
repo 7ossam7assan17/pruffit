@@ -96,7 +96,7 @@ export function FreePlanCard() {
         </div>
         <p className="mt-2 text-sm font-normal text-[var(--muted)]">
           حسابك على الباقة الكاملة، من غير حدود يومية في أي قسم.
-          {plan.expiresAt ? ` بيتجدد أو بينتهي في ${new Date(plan.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}.` : ""}
+          {plan.expiresAt ? ` يتجدد أو ينتهي في ${new Date(plan.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}.` : ""}
         </p>
         <Link href="/mein-plan" className="hd-btn mt-6 w-full">
           افتح خطتي

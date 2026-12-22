@@ -94,7 +94,7 @@ export default function ZertifikatClient() {
 
       <div className="mx-auto mt-6 max-w-3xl px-4 print:mt-0 print:max-w-none print:px-0">
         {parts === null ? (
-          <p className="text-sm text-slate-600">بنقرا نتايجك…</p>
+          <p className="text-sm text-slate-600">نقرأ نتايجك…</p>
         ) : (
           <>
             <div className="certificate-sheet relative overflow-hidden rounded-sm border border-[#d9c690] bg-[#fffdf7] px-8 py-10 print:flex print:flex-col print:border-[#c9b273] print:px-6 print:py-7">

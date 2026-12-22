@@ -145,7 +145,7 @@ export default function TagesplanClient() {
   const percent = today && today.total > 0 ? Math.round((finished / today.total) * 100) : 0;
 
   if (!ready) {
-    return <p className="mt-8 text-sm text-[var(--muted)]">بنجهز خطتك…</p>;
+    return <p className="mt-8 text-sm text-[var(--muted)]">نجهز خطتك…</p>;
   }
 
   if (!settings || editing) {
@@ -158,7 +158,7 @@ export default function TagesplanClient() {
               عندي امتحان جوته
             </button>
             <button type="button" className={`plan-choice${goal === "learn" ? " is-on" : ""}`} onClick={() => setGoal("learn")}>
-              بتعلم من الصفر
+              تعلم من الصفر
             </button>
           </div>
 

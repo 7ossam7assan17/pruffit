@@ -65,7 +65,7 @@ export default function FoundingOfferCounter() {
           <input required type="email" dir="ltr" value={email} onChange={(e) => setEmail(e.target.value)} className="mt-2 block w-full rounded-lg border border-slate-300 px-4 py-2" />
         </label>
         <button disabled={busy || count === null} className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white disabled:opacity-60">
-          {busy ? "بنسجّل…" : "ثبّت أو راجع سعر الحساب"}
+          {busy ? "نسجّل…" : "ثبّت أو راجع سعر الحساب"}
         </button>
       </form>
       {message && <p role="status" className="mt-2 text-sm text-slate-700">{message}</p>}

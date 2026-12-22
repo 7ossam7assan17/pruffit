@@ -177,7 +177,7 @@ export default function Aussprache({
       <p dir="ltr" className="mt-2 text-sm font-semibold text-slate-900">{activeTarget}</p>
 
       <p className="mt-2 text-xs leading-5 text-slate-500">
-        قبل ما تسجل: المتصفح هيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، 20 ثانية بحد أقصى.
+        قبل ما تسجل: المتصفح سيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرا النص بصوت واضح، 20 ثانية بحد أقصى.
       </p>
 
       <div className="mt-2 flex flex-wrap gap-2">
@@ -196,7 +196,7 @@ export default function Aussprache({
             disabled={status === "processing"}
             className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:opacity-50"
           >
-            {status === "processing" ? "بنسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط بس" : "سجّل نطقك"}
+            {status === "processing" ? "نسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط بس" : "سجّل نطقك"}
           </button>
         )}
         {repeatTarget && (

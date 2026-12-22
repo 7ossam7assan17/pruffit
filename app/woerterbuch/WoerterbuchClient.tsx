@@ -172,7 +172,7 @@ export default function WoerterbuchClient() {
             disabled={loading}
             className="bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold px-6 py-4 rounded-xl transition"
           >
-            {loading ? "بيدوّر…" : "دوّر"}
+            {loading ? "يبحث…" : "دوّر"}
           </button>
         </form>
 
@@ -217,7 +217,7 @@ export default function WoerterbuchClient() {
             )}
 
             <section>
-              <h2 className="mb-2 text-sm font-bold text-slate-800">مواضيع تبدأ بيها</h2>
+              <h2 className="mb-2 text-sm font-bold text-slate-800">مواضيع تبدأ بها</h2>
               <div className="grid gap-3 sm:grid-cols-3">
                 {TOPICS.map((topic) => (
                   <div key={topic.title} className="rounded-2xl border border-slate-200 bg-white p-4">
@@ -280,7 +280,7 @@ export default function WoerterbuchClient() {
                   disabled={voiceState === "loading"}
                   className="shrink-0 inline-flex items-center gap-2 text-xs font-semibold bg-[var(--icon-bg)] text-[var(--green)] border border-[var(--line)] min-h-11 min-h-11 px-4 py-2 rounded-lg disabled:text-slate-400 hover:bg-[var(--icon-bg)] transition"
                 >
-                  {voiceState === "loading" ? "بيجهز…" : "🔊 اسمع"}
+                  {voiceState === "loading" ? "يجهز…" : "🔊 اسمع"}
                 </button>
               </div>
               {limitNote ? <LimitNote text={limitNote} /> : null}

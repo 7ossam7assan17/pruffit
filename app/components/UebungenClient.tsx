@@ -189,11 +189,11 @@ export default function UebungenClient() {
         lead="قراءة واستماع وكتابة ومحادثة، مع الإجابة وشرحها بالعربي."
       />
 
-      {rows === null && <p className="mt-8 text-slate-500">بنحمّل…</p>}
+      {rows === null && <p className="mt-8 text-slate-500">نحمّل…</p>}
       {error && <p className="mt-8 text-rose-700">مشكلة في التحميل: {error}</p>}
       {rows && rows.length === 0 && (
         <p className="mt-8 rounded-2xl border border-dashed border-slate-300 p-6 text-slate-500">
-          لا توجد تمارين منشورة بعد. أول ما تنشر تمرين من اللوحة هيظهر هنا.
+          لا توجد تمارين منشورة بعد. أول ما تنشر تمرين من اللوحة سيظهر هنا.
         </p>
       )}
 

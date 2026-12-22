@@ -70,7 +70,7 @@ export default function PhotoGrader() {
       const response = await fetch("/api/grade-photo", { method: "POST", body: form });
       const data = await response.json();
 
-      if (!response.ok) throw new Error(data.error || "حصلت مشكلة وإحنا بنصحح. جرّب تاني.");
+      if (!response.ok) throw new Error(data.error || "حصلت مشكلة وإحنا نصحح. جرّب تاني.");
 
       setResult(data as GradeResultData);
     } catch (err: unknown) {
@@ -147,14 +147,14 @@ export default function PhotoGrader() {
             disabled={loading}
             className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
           >
-            {loading ? "بنقرا الخط وبنصحح..." : "قيّم الصورة"}
+            {loading ? "نقرأ الخط ونصحح..." : "قيّم الصورة"}
           </button>
         </form>
 
         <div className="lg:col-span-6">
           {!result && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              ارفع صورة كتابتك، وهتلاقي هنا النص الذي قُرئ والدرجة والأخطاء.
+              ارفع صورة كتابتك، وستلاقي هنا النص الذي قُرئ والدرجة والأخطاء.
             </div>
           )}
           {result && (

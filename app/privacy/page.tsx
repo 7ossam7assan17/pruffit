@@ -27,10 +27,10 @@ export default function PrivacyPage() {
       <p className="mt-2">
         حين تطلب تصحيح موضوع أو محادثة، يُرسل نصك إلى مزوّد خدمة الذكاء الاصطناعي
         (Google Gemini) ليرجع التصحيح. والصوت في تمارين الاستماع يُولّد من نص نكتبه نحن،
-        لا من صوتك. نحن لا نبيع بياناتك، ولا توجد إعلانات ولا متتبعات من شركات أخرى.
+        لا من صوتك. نحن لا نبيع ياناتك، ولا توجد إعلانات ولا متتبعات من شركات أخرى.
       </p>
 
-      <h2 className="mt-8 text-lg font-semibold text-slate-900">من يرى بياناتك</h2>
+      <h2 className="mt-8 text-lg font-semibold text-slate-900">من يرى ياناتك</h2>
       <p className="mt-2">
         حسابك ونتائجك تراها أنت فقط. صاحب المنصة يرى إجماليات مجهولة (مثلًا عدد الزيارات)
         ليعرف ما يحتاج إلى تحسين.
@@ -38,11 +38,11 @@ export default function PrivacyPage() {
 
       <h2 className="mt-8 text-lg font-semibold text-slate-900">المدة والحذف</h2>
       <p className="mt-2">
-        بنحفظ بياناتك طول ما الحساب موجود. إن أردت حذف كل شيء، أرسل إلى{" "}
+        نحفظ ياناتك طول ما الحساب موجود. إن أردت حذف كل شيء، أرسل إلى{" "}
         <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-sky-700 hover:underline">
           hossam.h.abdullah@gmail.com
         </a>{" "}
-        وهنمسح الحساب والنتايج المرتبطة بيه. وتقدر في أي وقت تمسح بيانات المتصفح بنفسك.
+        وسنمسح الحساب والنتايج المرتبطة بيه. وتقدر في أي وقت تمسح بيانات المتصفح بنفسك.
       </p>
 
       <h2 className="mt-8 text-lg font-semibold text-slate-900">ملفات تعريف الارتباط</h2>

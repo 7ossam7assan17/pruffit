@@ -5,7 +5,7 @@ export default function Loading() {
         <div className="h-6 w-40 rounded-lg bg-slate-200 animate-pulse" />
         <div className="h-28 rounded-2xl bg-slate-200 animate-pulse" />
         <div className="h-40 rounded-2xl bg-slate-200 animate-pulse" />
-        <p className="text-xs text-slate-400 text-center">بنجهز الصفحة…</p>
+        <p className="text-xs text-slate-400 text-center">نجهز الصفحة…</p>
       </div>
     </main>
   );

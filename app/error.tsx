@@ -13,7 +13,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
       <div className="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
         <h1 className="text-lg font-bold mb-2">حصلت مشكلة في الصفحة</h1>
         <p className="text-sm text-slate-600 leading-relaxed mb-6">
-          بياناتك محفوظة، لم يضع شيء. جرّب تحميل الصفحة مرة أخرى، وإن استمرت المشكلة فارجع إلى الرئيسية.
+          ياناتك محفوظة، لم يضع شيء. جرّب تحميل الصفحة مرة أخرى، وإن استمرت المشكلة فارجع إلى الرئيسية.
         </p>
         <div className="flex flex-col sm:flex-row gap-2 justify-center">
           <button

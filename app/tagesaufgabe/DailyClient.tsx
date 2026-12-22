@@ -73,7 +73,7 @@ export default function DailyClient() {
               <p className="text-xs text-slate-500 mb-2">{task.date}</p>
               <h1 className="text-lg font-bold mb-2">تحدي اليوم</h1>
               <p className="text-sm text-slate-600 leading-relaxed">
-                أربع أسئلة من نص قراءة حقيقي. بيتغير كل يوم، والستريك بيزيد لما تحله كل يوم.
+                أربع أسئلة من نص قراءة حقيقي. يتغير كل يوم، والستريك يزيد لما تحله كل يوم.
               </p>
             </div>
             <div className="text-center shrink-0">

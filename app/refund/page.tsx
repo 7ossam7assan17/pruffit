@@ -11,8 +11,8 @@ export default function RefundPage() {
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-10 text-slate-800">
       <h1 className="text-2xl font-bold text-slate-900">سياسة الاسترجاع والاستبدال</h1>
       <p className="mt-3 text-sm leading-7 text-slate-600">
-        PrüfFit منصة تدريب على امتحان جوته B1 و B2. الاشتراك بيتدفع مرة واحدة لمدة 3 شهور، وبيتفعّل بكود
-        تفعيل بيتسلّم بعد تأكيد الدفع.
+        PrüfFit منصة تدريب على امتحان جوته B1 و B2. الاشتراك يتدفع مرة واحدة لمدة 3 شهور، ويتفعّل بكود
+        تفعيل يتسلّم بعد تأكيد الدفع.
       </p>
 
       <section className="mt-6 space-y-4 text-sm leading-7">
@@ -29,7 +29,7 @@ export default function RefundPage() {
           <h2 className="text-base font-bold text-slate-900">لا استرجاع بعد التفعيل</h2>
           <p className="mt-2">
             بعد تفعيل الكود على حساب، يُعتبر الاشتراك مستخدمًا، ولا استرجاع للمبلغ في هذه الحالة — لأن المحتوى
-            والتصحيح بيتفتحوا بالكامل من لحظة التفعيل.
+            والتصحيح يتفتحوا بالكامل من لحظة التفعيل.
           </p>
         </div>
 

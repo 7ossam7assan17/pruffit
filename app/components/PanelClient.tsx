@@ -326,7 +326,7 @@ export default function PanelClient() {
   if (!ready) {
     return (
       <main dir="rtl" className="mx-auto max-w-3xl px-4 py-16 text-slate-500">
-        بنحمّل…
+        نحمّل…
       </main>
     );
   }
@@ -363,7 +363,7 @@ export default function PanelClient() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
           <p className="mt-2 text-sm text-slate-500">
-            التمارين بتتحفظ في قاعدة البيانات. المنشور فقط هو الذي يظهر للناس.
+            التمارين تتحفظ في قاعدة البيانات. المنشور فقط هو الذي يظهر للناس.
           </p>
         </div>
         <button
@@ -573,7 +573,7 @@ export default function PanelClient() {
               : "لا توجد بيانات بعد."}
           </p>
           <p className="mt-2 text-xs text-slate-400">
-            كل طلب للمزوّد بياكل من حصة المفتاح، والكاش بيوفّر الطلبات المتكررة.
+            كل طلب للمزوّد ياكل من حصة المفتاح، والكاش يوفّر الطلبات المتكررة.
           </p>
         </section>
 

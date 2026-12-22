@@ -32,7 +32,7 @@ export default function KursKonjugation({
   }, [lektionId, eigene, pool, anzahl]);
 
   if (!liste) {
-    return <p className="text-sm text-slate-500">بنجهّز الأفعال…</p>;
+    return <p className="text-sm text-slate-500">نجهّز الأفعال…</p>;
   }
 
   return (

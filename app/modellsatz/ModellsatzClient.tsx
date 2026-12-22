@@ -497,7 +497,7 @@ export default function ModellsatzClient({
             <h1 className="text-lg font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               هذا <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
-              Sprechen، وكل قسم بيتقفل لما وقته يخلص. الأوقات هنا مضغوطة لتتمكن من الإنهاء في نصف ساعة تقريبًا،
+              Sprechen، وكل قسم يتقفل لما وقته يخلص. الأوقات هنا مضغوطة لتتمكن من الإنهاء في نصف ساعة تقريبًا،
               <span className="font-bold"> وليست أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
               الدرجة في الآخر تدريب، ليست درجة جوته ولا تنبؤًا بنتيجتك.
             </p>
@@ -693,7 +693,7 @@ export default function ModellsatzClient({
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <h1 className="font-bold text-lg mb-4">القسم 2: Hören</h1>
             <p className="text-sm text-slate-600 mb-4">
-              كل نص بيتسمع مرتين بس، زي الامتحان. اسمع أولًا ثم أجب.
+              كل نص يتسمع مرتين بس، زي الامتحان. اسمع أولًا ثم أجب.
             </p>
             <div className="space-y-6">
               {hoerenTexts.map((text) => (
@@ -818,7 +818,7 @@ export default function ModellsatzClient({
                 اتقيّم: {sprechenScore} / 100 — التقييم في آخر الامتحان.
               </p>
             ) : sprechenStatus === "submitting" ? (
-              <p className="text-sm text-slate-500 mb-4">بيتقيّم…</p>
+              <p className="text-sm text-slate-500 mb-4">يتقيّم…</p>
             ) : null}
             <div className="flex flex-col sm:flex-row gap-2">
               {!recording ? (

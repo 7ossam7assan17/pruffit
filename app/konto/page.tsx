@@ -49,7 +49,7 @@ export default function KontoPage() {
         <section className="app-section">
           <div className="app-card app-pad">
             {!ready ? (
-              <p className="app-row-sub">بنجيب بيانات حسابك…</p>
+              <p className="app-row-sub">نجلب بيانات حسابك…</p>
             ) : email ? (
               <>
                 <p className="app-row-label" dir="ltr">

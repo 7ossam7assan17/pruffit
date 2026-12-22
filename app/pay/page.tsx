@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 const STEPS = [
   "حوّل المبلغ إلى رقم فودافون كاش أعلاه.",
   "ابعت صورة التحويل على واتساب بنفس الرقم.",
-  "هيبعتلك كود التفعيل على واتساب.",
-  "افتح صفحة تفعيل الكود واكتبه، والاشتراك بيتفتح فورًا.",
+  "سيبعتلك كود التفعيل على واتساب.",
+  "افتح صفحة تفعيل الكود واكتبه، والاشتراك يتفتح فورًا.",
 ];
 
 export default function PayPage() {
@@ -40,7 +40,7 @@ export default function PayPage() {
             هذا سعر أول {founding.accountLimit} حساب. بعد ذلك السعر {price} ج.م لنفس الباقة.
           </p>
         ) : null}
-        <p className="mt-1 text-xs leading-6 text-slate-500">السعر النهائي بيتأكد على واتساب قبل التحويل.</p>
+        <p className="mt-1 text-xs leading-6 text-slate-500">السعر النهائي يتأكد على واتساب قبل التحويل.</p>
 
         <div className="mt-5">
           <CopyWallet number={MANUAL_PAYMENT.wallet} />
@@ -77,10 +77,10 @@ export default function PayPage() {
       </section>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        هيبعتلك كود التفعيل أول ما نتأكد من التحويل.
+        سيبعتلك كود التفعيل أول ما نتأكد من التحويل.
       </p>
       <p className="mt-1 text-xs leading-6 text-slate-500">
-        بتراجع التحويلات يدويًا — لو اتأخر عليك الكود اكتب على نفس رقم الواتساب.
+        تراجع التحويلات يدويًا — لو اتأخر عليك الكود اكتب على نفس رقم الواتساب.
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">

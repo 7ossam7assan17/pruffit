@@ -253,8 +253,8 @@ export default function StartClient() {
           <>
             <section className="mt-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
-                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. هبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
-                من إجاباتك هطلع مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
+                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
+                من إجاباتك سأصعد مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
               </p>
             </section>
 
@@ -263,7 +263,7 @@ export default function StartClient() {
                 "امتحان المستوى (٢٠ سؤال + كتابة قصيرة)",
                 "نتيجتك: مستواك + أضعف ٣ نقاط",
                 "خطتي: جرامر ١٠ دقايق كل يوم + تدريب واحد",
-                "محاكاة كاملة بعد الأسبوع، والخطة بتتحدث لوحدها على نتيجتها",
+                "محاكاة كاملة بعد الأسبوع، والخطة تتحدث لوحدها على نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">
@@ -412,7 +412,7 @@ export default function StartClient() {
                   <p className="text-sm font-bold">
                     أضعف مجموعة: {weakestGroup.ar} (<span dir="ltr">{weakestGroup.pct}%</span>)
                   </p>
-                  <p className="mt-2 text-xs text-slate-300">الخطة بتبدأ من هنا، والنقاط الفرعية جواها:</p>
+                  <p className="mt-2 text-xs text-slate-300">الخطة تبدأ من هنا، والنقاط الفرعية جواها:</p>
                   <div className="mt-2 space-y-2">
                     {weakSpots.map((spot) => (
                       <Link
@@ -450,7 +450,7 @@ export default function StartClient() {
                 disabled={writingBusy}
                 className="mt-2 w-full rounded-xl bg-slate-900 py-2 text-sm font-semibold text-white disabled:opacity-60"
               >
-                {writingBusy ? "بتتصحح…" : `صحح كتابتي مع ${LEIL_DE}`}
+                {writingBusy ? "تتصحح…" : `صحح كتابتي مع ${LEIL_DE}`}
               </button>
               {writingResult?.error && (
                 <p className="mt-2 rounded-xl bg-rose-50 p-4 text-sm text-rose-900">{writingResult.error}</p>
@@ -473,7 +473,7 @@ export default function StartClient() {
                 </span>
               </div>
               <p className="mt-2 text-xs text-slate-500">
-                كل يوم: جرامر ١٠ دقايق على نقطة ضعف + تدريب واحد. كل تاسك بتخلصه بيتسجل في حسابك ويظهر في «تقدمي».
+                كل يوم: جرامر ١٠ دقايق على نقطة ضعف + تدريب واحد. كل تاسك تخلصه يتسجل في حسابك ويظهر في «تقدمي».
               </p>
               <div className="mt-4 space-y-4">
                 {week.map((day) => (
@@ -522,7 +522,7 @@ export default function StartClient() {
             <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
               <h2 className="font-bold">بعد الأسبوع: محاكاة كاملة</h2>
               <p className="mt-2 text-sm text-slate-700">
-                امتحان كامل بالوقت من غير أي مساعدة. نتيجته بتدخل «تقدمي» وبتعيد بناء الخطة على أضعف الأقسام الجديدة.
+                امتحان كامل بالوقت من غير أي مساعدة. نتيجته تدخل «تقدمي» وتعيد بناء الخطة على أضعف الأقسام الجديدة.
               </p>
               {simulationDone && simulation ? (
                 <div className="mt-2 space-y-2">
@@ -532,7 +532,7 @@ export default function StartClient() {
                     <span dir="ltr">{simulation.sections}</span> أقسام —{" "}
                     {simulation.qualifies ? (
                       <span className="font-semibold text-emerald-700">
-                        عدّت عتبة {BAND_THRESHOLD_PCT}٪، فالمحاكاة بتدعم مستوى {simulation.band}.
+                        عدّت عتبة {BAND_THRESHOLD_PCT}٪، فالمحاكاة تدعم مستوى {simulation.band}.
                       </span>
                     ) : (
                       <span className="font-semibold text-amber-700">

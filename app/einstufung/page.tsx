@@ -7,7 +7,7 @@ import EinstufungClient, { type PublicPlacementQuestion } from "./EinstufungClie
 export const metadata: Metadata = {
   title: "تحديد المستوى",
   description:
-    "امتحان تحديد مستوى في عشر دقايق: عشرة أسئلة بتتغير حسب إجاباتك من A1 لـ B2، وفي الآخر حكم واضح بمستواك مع تفصيل كل مستوى وأجوبة الأسئلة.",
+    "امتحان تحديد مستوى في عشر دقايق: عشرة أسئلة تتغير حسب إجاباتك من A1 لـ B2، وفي الآخر حكم واضح بمستواك مع تفصيل كل مستوى وأجوبة الأسئلة.",
 };
 
 // The answer key stays on the server: the browser gets the questions and the

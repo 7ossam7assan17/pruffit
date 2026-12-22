@@ -266,7 +266,7 @@ export default function SprechenClient() {
             )}
 
             {status === "processing" && (
-              <p className="text-sm text-slate-500 text-center py-4">بنجهز التسجيل…</p>
+              <p className="text-sm text-slate-500 text-center py-4">نجهز التسجيل…</p>
             )}
 
             {(status === "ready" || status === "submitting") && audioUrl && (
@@ -279,7 +279,7 @@ export default function SprechenClient() {
                     disabled={status === "submitting"}
                     className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
                   >
-                    {status === "submitting" ? "بنصحح..." : "قيّم إجابتي"}
+                    {status === "submitting" ? "نصحح..." : "قيّم إجابتي"}
                   </button>
                   <button
                     type="button"

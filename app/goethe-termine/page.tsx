@@ -223,7 +223,7 @@ export default async function GoetheTerminePage() {
         <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (زي ما منشور في بيانات
         المعهد، والرسوم ممكن تتغير).
         <div className="mt-2 text-xs text-amber-800">
-          المواعيد والرسوم بتيجي من المعهد وبتتغير. تأكد من صفحة المعهد الرسمية قبل أن تحوّل مالًا أو
+          المواعيد والرسوم تأتي من المعهد وتتغير. تأكد من صفحة المعهد الرسمية قبل أن تحوّل مالًا أو
           تحجز.
         </div>
       </div>
@@ -242,7 +242,7 @@ export default async function GoetheTerminePage() {
             <a href={GOETHE_SOURCE_URL} target="_blank" rel="noreferrer" className="underline">
               صفحة امتحانات معهد جوته القاهرة
             </a>{" "}
-            وبيانات البحث عن الامتحانات بتاعته، اتقرأت يوم {GOETHE_READ_AT_LABEL}.
+            وبيانات البحث عن الامتحانات تاعته، اتقرأت يوم {GOETHE_READ_AT_LABEL}.
           </li>
           <li>
             صفحة <span dir="ltr" lang="de">B1</span>:{" "}
@@ -272,7 +272,7 @@ export default async function GoetheTerminePage() {
 
       <p className="mt-6 text-xs text-slate-500">
         PrüfFit منصة تدريب مستقلة، وغير تابعة لمعهد جوته. المواعيد والرسوم هنا منقولة من المعهد للعرض
-        بس، والحجز بيتم عند المعهد نفسه.
+        بس، والحجز يتم عند المعهد نفسه.
       </p>
     </main>
   );

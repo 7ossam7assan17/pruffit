@@ -48,7 +48,7 @@ export default function EinloesenClient() {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل الذي وصلك على واتساب بعد التحويل." />
-        <p className="mt-4 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
+        <p className="mt-4 text-slate-600">الكود يتفعل على حسابك، فسجّل الدخول الأول.</p>
         <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white hover:bg-[var(--green-lift)]">
           تسجيل الدخول
         </Link>
@@ -87,7 +87,7 @@ export default function EinloesenClient() {
           disabled={busy}
           className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
         >
-          {busy ? "بنفعّل…" : "فعّل الكود"}
+          {busy ? "نفعّل…" : "فعّل الكود"}
         </button>
       </form>
 
