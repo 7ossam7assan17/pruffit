@@ -569,7 +569,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und weißt du, wie unsere Waren in andere Städte transportiert werden?",
-          "ar": "وتعرف بضاعتنا بتتنقل لمدن تانية إزاي؟"
+          "ar": "وتعرف كيف تُنقل بضاعتنا إلى مدن أخرى؟"
         },
         {
           "speaker": "B",
@@ -579,7 +579,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wenn das Wetter morgen gut ist, gehe ich zu Fuß in den Wald und biege nicht mehr mit dem Auto ab.",
-          "ar": "لو الجو غدًا كويس، هروح الغابة مشي ومش هلف بالعربية تاني."
+          "ar": "إن كان الجو غدًا جيدًا، سأذهب إلى الغابة سيرًا ولن أدور بالسيارة مرة أخرى."
         },
         ]
       },
@@ -606,22 +606,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Was ändert sich dadurch?",
-          "ar": "ده هيغيّر إيه؟"
+          "ar": "ما الذي سيغيّره هذا؟"
         },
         {
           "speaker": "A",
           "de": "Die Steuern werden niedriger.",
-          "ar": "الضرايب هتقل."
+          "ar": "ستقل الضرائب."
         },
         {
           "speaker": "B",
           "de": "Das klingt gut, aber ich glaube es erst später.",
-          "ar": "ده يبان حلو، بس هصدّق بعدين."
+          "ar": "هذا يبدو جيدًا، لكنني سأصدق بعد ذلك."
         },
         {
           "speaker": "A",
           "de": "Wir lesen morgen mehr.",
-          "ar": "هنقرأ غدًا أكتر."
+          "ar": "سنقرأ غدًا أكثر."
         },
         {
           "speaker": "B",
@@ -633,11 +633,11 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأفعال المنتهية بـ -ieren زي diskutieren وprotestieren وtransportieren مش بتاخد ge في التصريف التالت.",
+        "punktAr": "الأفعال المنتهية بـ -ieren مثل diskutieren وprotestieren وtransportieren لا تأخذ ge في التصريف الثالث.",
         "beispiele": [
           {
             "de": "Viele Bürger haben gegen Abgase protestiert.",
-            "ar": "مواطنين كتير اتظاهروا ضد العوادم."
+            "ar": "مواطنون كثيرون تظاهروا ضد العوادم."
           },
           {
             "de": "Die Firma hat die Pakete schnell transportiert.",
@@ -646,11 +646,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل diskutieren بياخد حرف الجر über وبعده Akkusativ لما نحدد الموضوع.",
+        "punktAr": "الفعل diskutieren يأخذ حرف الجر über وبعده Akkusativ حين نحدد الموضوع.",
         "beispiele": [
           {
             "de": "Wir diskutieren oft über die Umwelt.",
-            "ar": "إحنا بنتناقش كتير عن البيئة."
+            "ar": "نحن نتناقش كثيرًا عن البيئة."
           },
           {
             "de": "Sie diskutierte über den neuen Strom.",
@@ -659,24 +659,24 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "بعد كلمات الربط زي dass وweil وwenn الفعل المتصرف دايماً بيروح في آخر الجملة.",
+        "punktAr": "بعد كلمات الربط مثل dass وweil وwenn يذهب الفعل المتصرف دائمًا إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Er garantiert, dass der Plan klappt.",
-            "ar": "هو بيضمن إن الخطة هتنجح."
+            "ar": "هو يضمن أن الخطة ستنجح."
           },
           {
             "de": "Wir pflanzen Bäume, weil die Natur wichtig ist.",
-            "ar": "إحنا بنزرع أشجار عشان الطبيعة مهمة."
+            "ar": "نحن نزرع أشجارًا لأن الطبيعة مهمة."
           }
         ]
       },
       {
-        "punktAr": "حرف الجر ab مع الأفعال المنفصلة زي abbiegen بيبقى آخر الجملة في المضارع.",
+        "punktAr": "حرف الجر ab مع الأفعال المنفصلة مثل abbiegen يبقى آخر الجملة في المضارع.",
         "beispiele": [
           {
             "de": "An der Ampel biegt der Fahrer rechts ab.",
-            "ar": "عند الإشارة السواق بيلف يمين."
+            "ar": "عند الإشارة ينعطف السائق يمينًا."
           },
           {
             "de": "Bitte biegen Sie hier nicht links ab!",
@@ -740,10 +740,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "دي مغامرة مش تلوث",
-          "ده حي أو منطقة سكنية",
+          "هذه مغامرة لا تلوث",
+          "هذا حي أو منطقة سكنية",
           "",
-          "الطاقة مش هي الدخان اللي بيطلع من العربية"
+          "الطاقة ليست الدخان الذي يخرج من السيارة"
         ],
         "typ": "wort"
       },
@@ -787,9 +787,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "الطقس مش نفايات",
+          "الطقس ليس نفايات",
           "المناخ حالة الجو العامة",
-          "الكهرباء مش حاجة بتترمي في الغابة"
+          "الكهرباء ليست شيئًا يُرمى في الغابة"
         ],
         "typ": "wort"
       },
@@ -832,8 +832,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الأفعال اللي آخرها -ieren مش بتاخد ge",
-          "ده Präteritum مش Perfekt",
+          "الأفعال التي آخرها -ieren لا تأخذ ge",
+          "هذا Präteritum لا Perfekt",
           "مع haben لازم Partizip II",
           ""
         ],
@@ -856,9 +856,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "aus مش حرف الجر بتاع diskutieren",
-          "مع الموضوع بنستخدم über مش mit",
-          "diskutieren بياخد über + Akkusativ"
+          "aus ليس حرف الجر الخاص بـ diskutieren",
+          "مع الموضوع نستخدم über لا mit",
+          "diskutieren يأخذ über + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -878,8 +878,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الفعل anbiegen مش موجود للمنعطف",
-          "einbiegen مش الكلمة المستهدفة هنا؛ الصح abbiegen",
+          "الفعل anbiegen غير موجود للمنعطف",
+          "einbiegen ليست الكلمة المستهدفة هنا؛ الصحيح abbiegen",
           "",
           "aufbiegen معناه يتني لفوق"
         ],
@@ -904,7 +904,7 @@ export const KURS_B1: KursLektion[] = [
           "ما جابوش سيرة بيع أتوبيسات",
           "ما قفلوش الغابة، بالعكس زرعوا أشجار",
           "",
-          "ما بنوش محطة كهرباء"
+          "لم يبنوا محطة كهرباء"
         ],
         "typ": "dialog"
       },
@@ -917,10 +917,10 @@ export const KURS_B1: KursLektion[] = [
           "Weil neue Maschinen teuer sind"
         ],
         "optionsAr": [
-          "عشان مفيش كهرباء",
-          "عشان الجو وحش",
-          "عشان القطار مش بيشتغل",
-          "عشان المكن الجديد غالي"
+          "لأنه لا توجد كهرباء",
+          "لأن الجو سيئ",
+          "لأن القطار لا يعمل",
+          "لأن الآلات الجديدة غالية"
         ],
         "correct": 3,
         "whyWrong": [
@@ -947,10 +947,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف du",
-          "ده تصريف er أو ihr",
+          "هذا تصريف du",
+          "هذا تصريف er أو ihr",
           "",
-          "ده تصريف ich"
+          "هذا تصريف ich"
         ],
         "typ": "verb"
       }
@@ -1005,12 +1005,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die Zeitung heute schon gelesen oder hörst du lieber Radio?",
-          "ar": "قريت الجرنال اليوم ولا بتفضل تسمع راديو؟"
+          "ar": "هل قرأت الجريدة اليوم أم تفضل أن تسمع الراديو؟"
         },
         {
           "speaker": "B",
           "de": "Ich lese meistens online, weil ich eine bekannte Zeitung auf meinem Handy abonniert habe.",
-          "ar": "بقرأ غالباً أونلاين عشان اشتركت في جرنال معروف على موبايلي."
+          "ar": "أقرأ غالبًا عبر الإنترنت لأنني اشتركت في جريدة معروفة على هاتفي."
         },
         {
           "speaker": "A",
@@ -1020,7 +1020,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Pass aber auf deine Daten auf! Manche Apps zeigen sehr viel Werbung.",
-          "ar": "بس خلي بالك من بياناتك! في تطبيقات بتعرض إعلانات كتير جدًا."
+          "ar": "لكن انتبه لبياناتك! هناك تطبيقات تعرض إعلانات كثيرة جدًا."
         },
         {
           "speaker": "A",
@@ -1030,32 +1030,32 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wann musst du deine Mappe für den Kurs abgeben?",
-          "ar": "امتى لازم تسلّم الملف بتاعك للكورس؟"
+          "ar": "متى يجب أن تسلم ملفك للدورة؟"
         },
         {
           "speaker": "A",
           "de": "Heute vor der Abfahrt des Zuges. Ich muss noch Geld am Automaten abheben.",
-          "ar": "اليوم قبل ما القطار يمشي. لسه لازم أسحب مال من المكنة."
+          "ar": "اليوم قبل أن يمشي القطار. ما زال عليّ أن أسحب مالًا من الماكينة."
         },
         {
           "speaker": "B",
           "de": "Hat es denn geklappt, deinen Bruder vom Bahnhof abzuholen?",
-          "ar": "طب نجح إنك تاخد أخوك من المحطة؟"
+          "ar": "حسنًا، هل نجحت في أخذ أخيك من المحطة؟"
         },
         {
           "speaker": "A",
           "de": "Leider nicht, ich musste das Treffen absagen, weil ich noch den ersten Abschnitt schreiben musste.",
-          "ar": "للأسف لأ، اضطريت ألغي المقابلة عشان كان لازم أكتب أول فقرة."
+          "ar": "للأسف لا، اضطررت إلى إلغاء المقابلة لأنني كان يجب أن أكتب الفقرة الأولى."
         },
         {
           "speaker": "B",
           "de": "Kein Problem! Wenn wir heute Abend zusammen fernsehen, reden wir über alles in Ruhe.",
-          "ar": "مفيش مشكلة! لما نتفرج على التلفزيون معًا بالليل، هنتكلم في كل حاجة بهدوء."
+          "ar": "لا مشكلة! حين نشاهد التلفزيون معًا ليلًا، سنتكلم في كل شيء بهدوء."
         },
         {
           "speaker": "A",
           "de": "Gerne! Aber zuerst mache ich mir etwas zu essen, ich habe großen Appetit.",
-          "ar": "بكل سرور! بس الأول هعمل لنفسي حاجة أكلها، نفسي مفتوحة جدًا."
+          "ar": "بكل سرور! لكن أولًا سأعد لنفسي شيئًا آكله، نفسي مفتوحة جدًا."
         },
         ]
       },
@@ -1067,17 +1067,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kaufen Sie noch Wasser in Plastikflaschen?",
-          "ar": "لسه بتشتري مية في إزاز بلاستيك؟"
+          "ar": "هل ما زلت تشتري ماء في زجاجات بلاستيك؟"
         },
         {
           "speaker": "B",
           "de": "Ja, leider. Es ist bequem.",
-          "ar": "أيوه للأسف. ده أسهل."
+          "ar": "نعم للأسف. هذا أسهل."
         },
         {
           "speaker": "A",
           "de": "Aber der Müll wächst jeden Tag.",
-          "ar": "بس الزبالة بتزيد كل يوم."
+          "ar": "لكن القمامة تزيد كل يوم."
         },
         {
           "speaker": "B",
@@ -1097,19 +1097,19 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Eine Tasche aus Stoff hilft auch.",
-          "ar": "شنطة قماش بتساعد كمان."
+          "ar": "حقيبة القماش تساعد أيضًا."
         },
         {
           "speaker": "B",
           "de": "Gut, ich probiere es.",
-          "ar": "تمام، هجرب."
+          "ar": "حسنًا، سأجرب."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل abholen وabgeben وabheben وabsagen كلها أفعال منفصلة بتاخد المقطع ab في آخر الجملة.",
+        "punktAr": "الأفعال abholen وabgeben وabheben وabsagen كلها أفعال منفصلة تأخذ المقطع ab في آخر الجملة.",
         "beispiele": [
           {
             "de": "Ich gebe die Mappe morgen im Büro ab.",
@@ -1117,12 +1117,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Er hebt hundert Euro am Automaten ab.",
-            "ar": "هو بيسحب مية يورو من المكنة."
+            "ar": "هو يسحب مئة يورو من الماكينة."
           }
         ]
       },
       {
-        "punktAr": "مع zu + Infinitiv في الأفعال المنفصلة بتتحط zu في النص زي abzuholen.",
+        "punktAr": "مع zu + Infinitiv في الأفعال المنفصلة تُوضع zu في الوسط مثل abzuholen.",
         "beispiele": [
           {
             "de": "Ich habe vergessen, die Mappe abzugeben.",
@@ -1130,12 +1130,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Er versucht, seinen Freund abzuholen.",
-            "ar": "هو بيحاول ياخد صاحبه."
+            "ar": "هو يحاول أن يأخذ صديقه."
           }
         ]
       },
       {
-        "punktAr": "الفعل abonniert من الأفعال اللي آخرها -ieren، ففي الماضي التام بيبقى hat abonniert من غير ge.",
+        "punktAr": "الفعل abonniert من الأفعال التي آخرها -ieren، ففي الماضي التام يصبح hat abonniert دون ge.",
         "beispiele": [
           {
             "de": "Sie hat eine neue Zeitschrift abonniert.",
@@ -1785,7 +1785,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع haben لازم Partizip II",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "",
           "الأفعال المبدوءة بـ ver- مش بتاخد ge"
         ],
@@ -2263,7 +2263,7 @@ export const KURS_B1: KursLektion[] = [
           "مع hat لازم Partizip II",
           "الفعل غير المنفصل المبدوء بـ unter مش بياخد ge",
           "",
-          "ده Präteritum مش Perfekt"
+          "هذا Präteritum لا Perfekt"
         ],
         "typ": "regel"
       },
@@ -2760,7 +2760,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "unter- هنا مقطع غير منفصل فمفيش ge",
           "مع hat لازم Partizip II"
         ],
@@ -3270,7 +3270,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "السياق هنا شخص ساكن مش مالك — الاتنين صح صرفياً بس gemietet الأشهر للسكن",
           "المضارع التام يحتاج Partizip II",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           ""
         ],
         "typ": "regel"
@@ -4210,7 +4210,7 @@ export const KURS_B1: KursLektion[] = [
           "مع hat لازم Partizip II",
           "sparen فعل منتظم فتصريفه التالت gespart",
           "",
-          "ده Präteritum مش Perfekt"
+          "هذا Präteritum لا Perfekt"
         ],
         "typ": "regel"
       },
@@ -4661,7 +4661,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "الأفعال المنتهية بـ -ieren مش بتاخد ge",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "",
           "مع hat لازم Partizip II"
         ],
@@ -5138,7 +5138,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "في المنفصل تُوضع ge في الوسط لا في الأول",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "مع bin لازم Partizip II"
         ],
         "typ": "regel"
@@ -5159,7 +5159,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "مع hat لازم Partizip II",
           "التذاكر بتتحجز مش بتتهجّى",
           ""
@@ -6572,7 +6572,7 @@ export const KURS_B1: KursLektion[] = [
           "الأفعال المبدوءة بـ be- مش بتاخد ge",
           "مع hat لازم Partizip II",
           "",
-          "ده Präteritum مش Perfekt"
+          "هذا Präteritum لا Perfekt"
         ],
         "typ": "regel"
       },
@@ -6615,10 +6615,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف du",
+          "هذا تصريف du",
           "",
           "الفاعل حاجتين (Termin und Frist) فبياخد جمع fehlen",
-          "ده تصريف ich"
+          "هذا تصريف ich"
         ],
         "typ": "regel"
       },
@@ -7048,7 +7048,7 @@ export const KURS_B1: KursLektion[] = [
           "الأفعال المنتهية بـ -ieren مش بتاخد ge",
           "مع hat لازم Partizip II",
           "",
-          "ده Präteritum مش Perfekt"
+          "هذا Präteritum لا Perfekt"
         ],
         "typ": "regel"
       },
@@ -7069,7 +7069,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "في المنفصل ge بتتحط بين المقطع والفعل (vorbereitet هنا بلا ge عشان آخرها -t/be)",
           "المضارع التام يحتاج Partizip II"
         ],
@@ -7093,7 +7093,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "مع hat لازم Partizip II",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "الأفعال المبدوءة بـ be- مش بتاخد ge"
         ],
         "typ": "regel"
@@ -7521,7 +7521,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "",
           "sitzen فعل شاذ وتصريفه التالت gesessen",
           "مع haben لازم Partizip II"
@@ -7567,7 +7567,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "مع hat لازم Partizip II",
           "",
           "messen فعل شاذ وتصريفه التالت gemessen"
@@ -8508,7 +8508,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "مع hat لازم Partizip II",
           "الأفعال المبدوءة بـ be- مش بتاخد ge",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           ""
         ],
         "typ": "regel"
@@ -9444,7 +9444,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع hat لازم Partizip II",
-          "ده Präteritum مش Perfekt",
+          "هذا Präteritum لا Perfekt",
           "",
           "الأفعال المبدوءة بـ be- مش بتاخد ge"
         ],
