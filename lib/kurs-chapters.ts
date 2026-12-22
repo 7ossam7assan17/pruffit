@@ -4,7 +4,7 @@
 // questions are carried into the chapter that owns it. That is why an old link
 // still opens, and why nothing a student already practised disappears.
 
-import type { KursAbschnitt, KursDialogZeile, KursFrage, KursKonjugation, KursLektion } from "./kurs";
+import type { KursAbschnitt, KursDialogTeil, KursDialogZeile, KursFrage, KursKonjugation, KursLektion } from "./kurs";
 import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
@@ -28,6 +28,9 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
   const kern: string[] = [];
   const extra: string[] = [];
   const dialog: KursDialogZeile[] = [];
+  // Each scene keeps its own picture and title, so a chapter that took three
+  // lessons still shows three different situations instead of one stock photo.
+  const dialoge: KursDialogTeil[] = [];
   const abschnitte: KursAbschnitt[] = [];
   const konjugation: KursKonjugation[] = [];
   const fragen: KursFrage[] = [];
@@ -38,6 +41,7 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
     kern.push(...source.kern);
     extra.push(...source.extra);
     dialog.push(...(source.dialog ?? source.dialoge?.flatMap((teil) => teil.zeilen) ?? []));
+    for (const teil of source.dialoge ?? []) dialoge.push(teil);
     abschnitte.push(...source.abschnitte);
     for (const verb of source.konjugation) if (!konjugation.some((item) => item.verb === verb.verb)) konjugation.push(verb);
     fragen.push(...source.fragen);
@@ -52,6 +56,7 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
     kern,
     extra,
     dialog,
+    dialoge: dialoge.length > 0 ? dialoge : undefined,
     abschnitte,
     konjugation,
     fragen,
