@@ -168,24 +168,26 @@ export default async function LektionPage({ params }: PageProps) {
         </header>
 
         {(() => {
-          const uebung = uebungFuer({ slug: lektion.slug, level: lektion.id.slice(0, 2).toUpperCase(), kern: lektion.kern });
+          const uebung = uebungFuer({ id: lektion.id, slug: lektion.slug });
           return (
+            uebung.hoeren === undefined && uebung.schreiben === undefined ? null : (
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
-              <Link
+              {uebung.hoeren ? (<Link
                 href={`/hoeren?level=${lektion.id.slice(0, 2).toUpperCase()}`}
                 className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-3 py-2.5 text-sm leading-6 text-[var(--green)]"
               >
-                <span className="block text-xs font-bold opacity-70">استماع إضافي · {lektion.id.slice(0, 2).toUpperCase()}</span>
-                {uebung.hoeren ? <span dir="ltr" className="block font-semibold">{uebung.hoeren.title}</span> : <span>استماع {lektion.id.slice(0, 2).toUpperCase()}</span>}
-              </Link>
-              <Link
+                <span className="block text-xs font-bold opacity-70">استماع على نفس الموضوع</span>
+                <span dir="ltr" className="block font-semibold">{uebung.hoeren.title}</span>
+              </Link>) : null}
+              {uebung.schreiben ? (<Link
                 href={`/schreiben?level=${lektion.id.slice(0, 2).toUpperCase()}`}
                 className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-3 py-2.5 text-sm leading-6 text-[var(--green)]"
               >
-                <span className="block text-xs font-bold opacity-70">كتابة إضافية · {lektion.id.slice(0, 2).toUpperCase()}</span>
-                {uebung.schreiben ? <span dir="ltr" className="block font-semibold">{uebung.schreiben.title}</span> : <span>كتابة {lektion.id.slice(0, 2).toUpperCase()}</span>}
-              </Link>
+                <span className="block text-xs font-bold opacity-70">كتابة على نفس الموضوع</span>
+                <span dir="ltr" className="block font-semibold">{uebung.schreiben.title}</span>
+              </Link>) : null}
             </div>
+            )
           );
         })()}
 

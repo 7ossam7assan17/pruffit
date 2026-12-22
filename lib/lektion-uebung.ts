@@ -40,50 +40,45 @@ const SCHREIBEN = [
   ...BANK4_SCHREIBEN,
 ];
 
+export const ALLE_HOEREN = HOEREN;
+export const ALLE_SCHREIBEN = SCHREIBEN;
+
 function stabil(slug: string) {
   let h = 0;
   for (let i = 0; i < slug.length; i += 1) h = (h * 31 + slug.charCodeAt(i)) % 100003;
   return h;
 }
 
-function treffer(text: string, woerter: string[]) {
-  const klein = text.toLowerCase();
-  let n = 0;
-  for (const wort of woerter) {
-    const stamm = wort.toLowerCase().replace(/(en|er|es|e|n|s)$/, "");
-    if (stamm.length >= 4 && klein.includes(stamm)) n += 1;
-  }
-  return n;
-}
+// Hand-picked, lesson by lesson: the exercise has to be about what the lesson
+// teaches. A lesson with no honest match gets no card at all, which reads better
+// than a listening text about a car park inside a lesson about the alphabet.
+const ZUORDNUNG: Record<string, { hoeren?: string; schreiben?: string }> = {
+  "a1-01": { schreiben: "gb-s-a1-01" },
+  "a1-02": { hoeren: "gb-h-a1-10", schreiben: "gb-s-a1-10" },
+  "a1-03": { schreiben: "gb-s-a1-07" },
+  "a1-04": { schreiben: "gb-s-a1-20" },
+  "a1-05": { hoeren: "gb-h-a1-05", schreiben: "gb-s-a1-15" },
+  "a1-06": { schreiben: "gb-s-a1-13" },
+  "a1-07": { hoeren: "gb-h-a1-07", schreiben: "gb-s-a1-08" },
+  "a1-09": { hoeren: "gb-h-a1-03" },
+  "a1-10": { hoeren: "gb-h-a1-02", schreiben: "gb2-s-a1-04" },
+  "a1-11": { schreiben: "gb-s-a1-01" },
+  "a1-12": { schreiben: "gb-s-a1-12" },
+  "a1-13": { hoeren: "gb-h-a1-08" },
+  "a1-14": { schreiben: "gb-s-a1-14" },
+  "a1-15": { hoeren: "gb-h-a1-09", schreiben: "gb-s-a1-19" },
+  "a1-16": { hoeren: "gb-h-a1-04", schreiben: "gb-s-a1-10" },
+  "a1-18": { schreiben: "gb2-s-a1-01" },
+  "a1-19": { schreiben: "gb-s-a1-03" },
+  "a1-20": { schreiben: "gb-s-a1-02" },
+};
 
-export function uebungFuer(lektion: { slug: string; level?: string; kern?: string[] }) {
-  const stufe = (lektion.level ?? "A1") as Stufe;
-  const woerter = lektion.kern ?? [];
-  const h = stabil(lektion.slug);
-
-  // The exercise should sound like the lesson, so the words the lesson teaches
-  // decide which text and which task are picked; the slug only breaks ties.
-  const hoerenPool = HOEREN.filter((text) => text.level === stufe && Boolean(text.audioSrc));
-  const schreibenPool = SCHREIBEN.filter((task) => task.level === stufe);
-
-  const beste = <T,>(pool: T[], text: (item: T) => string): T | undefined => {
-    if (pool.length === 0) return undefined;
-    let best = pool[h % pool.length];
-    let bestScore = treffer(text(best), woerter);
-    for (const item of pool) {
-      const score = treffer(text(item), woerter);
-      if (score > bestScore) {
-        best = item;
-        bestScore = score;
-      }
-    }
-    return best;
-  };
-
+export function uebungFuer(lektion: { id?: string; slug: string; level?: string }) {
+  const schluessel = lektion.id ?? "";
+  const zu = ZUORDNUNG[schluessel];
+  if (!zu) return { hoeren: undefined, schreiben: undefined };
   return {
-    hoeren: beste(hoerenPool, (t) => `${t.title} ${t.transcript_de}`),
-    schreiben: beste(schreibenPool, (t) => `${t.title} ${t.task_de}`),
-    anzahlHoeren: hoerenPool.length,
-    anzahlSchreiben: schreibenPool.length,
+    hoeren: zu.hoeren ? HOEREN.find((text) => text.id === zu.hoeren) : undefined,
+    schreiben: zu.schreiben ? SCHREIBEN.find((task) => task.id === zu.schreiben) : undefined,
   };
 }
