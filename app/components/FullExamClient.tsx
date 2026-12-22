@@ -1004,8 +1004,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {lesenIdx < lesenGroups.length - 1
-              ? `خلصت الجزء ${lesenGroup.part} — التالي: الجزء ${lesenGroup.part + 1}`
-              : "خلصت القراءة — التالي: الاستماع"}
+              ? `خلصت الجزء ${lesenGroup.part} — روح للجزء ${lesenGroup.part + 1}`
+              : "خلصت القراءة — روح للاستماع"}
           </button>
         </section>
       )}
@@ -1128,8 +1128,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {hoerenIdx < hoerenGroups.length - 1
-              ? `خلصت الجزء ${hoerenGroup.part} — التالي: الجزء ${hoerenGroup.part + 1}`
-              : "خلصت الاستماع — التالي: الكتابة"}
+              ? `خلصت الجزء ${hoerenGroup.part} — روح للجزء ${hoerenGroup.part + 1}`
+              : "خلصت الاستماع — روح للكتابة"}
           </button>
         </section>
       )}
@@ -1198,8 +1198,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           >
             {busy ||
               (schreibenIdx < schreibenTasks.length - 1
-                ? `خلصت المهمة ${schreibenIdx + 1} — التالي: المهمة ${schreibenIdx + 2}`
-                : "خلصت الكتابة — التالي: المحادثة")}
+                ? `خلصت المهمة ${schreibenIdx + 1} — روح للمهمة ${schreibenIdx + 2}`
+                : "خلصت الكتابة — روح للمحادثة")}
           </button>
         </section>
       )}
@@ -1323,7 +1323,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
           >
             {sprechenIdx < sprechenParts.length - 1
-              ? `خلصت الجزء ${sprechenIdx + 1} — التالي: الجزء ${sprechenIdx + 2}`
+              ? `خلصت الجزء ${sprechenIdx + 1} — روح للجزء ${sprechenIdx + 2}`
               : "خلصت المحادثة — شوف التقرير"}
           </button>
         </section>

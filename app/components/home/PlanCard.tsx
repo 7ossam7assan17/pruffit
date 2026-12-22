@@ -140,7 +140,7 @@ export default function PlanCard() {
       {settings && streak > 1 ? <p className="plan-streak">{streak} أيام ورا بعض</p> : null}
 
       <Link href={settings ? (summary?.firstHref ?? "/mein-plan") : "/mein-plan"} className="plan-cta">
-        {settings ? "كمّل من حيث وقفت" : "اعمل خطتك"}
+        {settings ? "روح للجزء اللي وقفت عنده" : "اعمل خطتك"}
       </Link>
     </section>
   );
