@@ -336,7 +336,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Beim Einkaufen",
         titelAr: "الحوار ١ — في المحل",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-06a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Lena! Wo hast du dieses schöne Kleid gekauft?", ar: "أهلاً يا لينا! اشتريتي الفستان الحلو ده منين؟" },
         { speaker: "B", de: "Im neuen Kaufhaus! Der Laden hat heute alles sehr preiswert.", ar: "من المول الجديد! المحل عنده النهاردة كل حاجة بسعر مناسب جداً." },
@@ -351,7 +351,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Umtausch",
         titelAr: "الحوار ٢ — الاستبدال",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-06b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich möchte diese Jacke umtauschen.", ar: "نهارك سعيد! عايز أستبدل الجاكيت ده." },
         { speaker: "A", de: "Haben Sie den Kassenbon?", ar: "معاك الفاتورة؟" },
