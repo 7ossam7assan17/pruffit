@@ -47,28 +47,28 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
         text: "2. Anna hat dreimal pro Woche einen Deutschkurs besucht.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — النص بيقول: dreimal pro Woche einen B1-Deutschkurs.",
+        explanation_ar: "صح — النص يقول: dreimal pro Woche einen B1-Deutschkurs.",
       },
       {
         id: "b1-q3",
         text: "3. Am Nachmittag hatte Anna immer frei.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — الحرية كانت لحد الساعة 3 (bis 15 Uhr frei)، وبعد كده كانت بتلعب مع الأطفال أو تنزل الحديقة.",
+        explanation_ar: "خطأ — كانت الحرية حتى الساعة 3 (bis 15 Uhr frei)، وبعد ذلك كانت تلعب مع الأطفال أو تنزل إلى الحديقة.",
       },
       {
         id: "b1-q4",
         text: "4. Am Wochenende musste Anna auf die Kinder aufpassen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — النص بيقول صراحةً: Am Wochenende musste ich nicht arbeiten.",
+        explanation_ar: "خطأ — يقول النص صراحةً: Am Wochenende musste ich nicht arbeiten.",
       },
       {
         id: "b1-q5",
         text: "5. Am Wochenende hat Anna oft etwas mit anderen Au-pairs unternommen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — كانت بتروح الجبال مع au-pairs تانيين أو تزور متاحف ميونخ.",
+        explanation_ar: "صح — كانت تذهب إلى الجبال مع au-pairs آخرين أو تزور متاحف ميونخ.",
       },
       {
         id: "b1-q6",
@@ -86,7 +86,7 @@ Am Wochenende musste ich nicht arbeiten. Deshalb bin ich oft mit anderen Au-pair
     title:
       "نمط Goethe B2 – Lesen Teil 2 (ستة نصوص عن يوم العمل: مطابقة)",
     instruction_ar:
-      "اقرأ النصوص الستة (a–f) وبعدين حدد لكل جملة (10–15) النص اللي يناسبها. كل نص بيتختار مرة واحدة.",
+      "اقرأ النصوص الستة (a–f) ثم حدد لكل جملة (10–15) النص الذي يناسبها. كل نص يُختار مرة واحدة.",
     passage: `Sechs Menschen über ihre Arbeitstage
 
 a) Kathrin, Buchhalterin: Ich arbeite drei Tage im Büro und zwei zu Hause. Die Zahlen brauchen Ruhe, und zu Hause klingelt kein Telefon. Dienstag ist unser fester Teamtag, an dem alle im Büro sind; an den anderen Tagen arbeite ich lieber allein.
@@ -106,21 +106,21 @@ f) Jonas, Praktikant: Ich arbeite am liebsten im Büro. Wenn ich einem Kollegen 
         text: "10. Diese Person braucht zu Hause einen festen Platz, um konzentriert arbeiten zu können.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — إلياس بيقول إنه من ساعة ما عمل مكتب بحجرة لوحده في القبو الشغل بقى ماشي.",
+        explanation_ar: "الإجابة (b) — إلياس يقول إنه منذ أن أعدّ مكتبًا في غرفة وحده في القبو أصبح العمل يسير.",
       },
       {
         id: "b2-q2",
         text: "11. Diese Person arbeitet nur von zu Hause und spart dadurch jeden Tag viel Zeit.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — أحمد انتقل لمدينة صغيرة وبيشتغل من البيت بالكامل، وبيوفر ساعتين مواصلات يومياً.",
+        explanation_ar: "الإجابة (d) — انتقل أحمد إلى مدينة صغيرة ويعمل من المنزل بالكامل، ويوفر ساعتي مواصلات يوميًا.",
       },
       {
         id: "b2-q3",
         text: "12. Diese Person geht bewusst jeden Tag ins Büro, weil ihr der persönliche Austausch fehlt.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — بيترا بتروح المكتب كل يوم رغم المواصلات لأن الكلام العابر في الممر مش بديله مكالمة فيديو.",
+        explanation_ar: "الإجابة (c) — تذهب بيترا إلى المكتب كل يوم رغم المواصلات لأن الكلام العابر في الممر ليس بديلًا له مكالمة فيديو.",
       },
       {
         id: "b2-q4",
@@ -134,14 +134,14 @@ f) Jonas, Praktikant: Ich arbeite am liebsten im Büro. Wenn ich einem Kollegen 
         text: "14. Diese Person wechselt zwischen Büro und zu Hause, um ruhig arbeiten zu können.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — كاترين 3 أيام مكتب ويومين البيت، والأرقام محتاجة هدوء.",
+        explanation_ar: "الإجابة (a) — كاترين 3 أيام مكتب ويومان في البيت، والأرقام تحتاج هدوءًا.",
       },
       {
         id: "b2-q6",
         text: "15. Diese Person lernt im Büro schneller, weil sie anderen bei der Arbeit zusehen kann.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 5,
-        explanation_ar: "الإجابة (f) — يوناس بيقول إنه بيفهم في 10 دقايق حاجة كانت هتاخد ساعتين في البيت، من إنه يبص على زميل.",
+        explanation_ar: "الإجابة (f) — يوناس يقول إنه يفهم في 10 دقائق شيئًا كان سيستغرق ساعتين في البيت، بمجرد أن ينظر إلى زميل.",
       },
     ],
   },
@@ -166,7 +166,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
         text: "1. Die neue Wohnung ist teurer als die alte.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — النص بيقول إنها أرخص من شقتها القديمة في دورتموند (günstiger als meine alte Wohnung).",
+        explanation_ar: "خطأ — يقول النص إنها أرخص من شقته القديمة في دورتموند (günstiger als meine alte Wohnung).",
       },
       {
         id: "b1b-q2",
@@ -201,7 +201,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
         text: "6. Sie geht fast jeden Morgen im Park joggen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — بتجري كل صباح تقريباً في الحديقة اللي ورا البيت.",
+        explanation_ar: "صح — تجري كل صباح تقريبًا في الحديقة التي خلف البيت.",
       },
     ],
   },
@@ -241,7 +241,7 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
         text: "8. Was ist für Studenten kostenlos?",
         options: ["a) die Anmeldung", "b) der Lernraum", "c) die Getränke"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — Anmeldung للطلبة والدارسين مجانية، والباقي بيدفع ١٢ يورو في السنة.",
+        explanation_ar: "الإجابة (a) — Anmeldung للطلبة والدارسين مجانية، والبقية يدفعون ١٢ يورو في السنة.",
       },
       {
         id: "b1t2-q3",
@@ -255,7 +255,7 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
         text: "10. Wann muss man das Fahrrad reservieren?",
         options: ["a) mindestens einen Tag vorher", "b) am selben Tag", "c) nur im Geschäft"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الحجز أونلاين متاح لحد ٢٤ ساعة قبلها (bis 24 Stunden vorher).",
+        explanation_ar: "الإجابة (a) — الحجز عبر الإنترنت متاح حتى ٢٤ ساعة قبلها (bis 24 Stunden vorher).",
       },
       {
         id: "b1t2-q5",
@@ -269,7 +269,7 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
         text: "12. Was zahlen zwei Erwachsene und zwei Kinder beim Fahrradverleih zusammen?",
         options: ["a) 24 Euro", "b) 30 Euro", "c) 36 Euro"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — عرض العيلة: اتنين كبار واتنين أطفال بـ ٣٠ يورو في اليوم.",
+        explanation_ar: "الإجابة (b) — عرض العائلة: شخصان كبيران وطفلان بـ ٣٠ يورو في اليوم.",
       },
     ],
   },
@@ -317,14 +317,14 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
         text: "16. Sie sind A2 und suchen einen Intensivkurs am Abend für den Beruf.",
         options: ["a) Anzeige A passt, B und C nicht", "b) Anzeige C passt nicht, weil B1 verlangt wird", "c) Keine der Anzeigen passt"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — إعلان C بيطلب B1، فمش مناسب لمستوى A2.",
+        explanation_ar: "الإجابة (b) — إعلان C يطلب B1، فليس مناسبًا لمستوى A2.",
       },
       {
         id: "b1t3-q5",
         text: "17. Sie möchten, dass Ihr Kind samstags Nachhilfe bekommt.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — إعلان B فيه دروس يوم السبت كمان (auch samstags).",
+        explanation_ar: "الإجابة (b) — إعلان B فيه دروس يوم السبت أيضًا (auch samstags).",
       },
       {
         id: "b1t3-q6",
@@ -338,7 +338,7 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
         text: "19. Sie haben Niveau C1 und wollen kostenlos sprechen üben.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — إعلان A مجاني وللمستويات من A2 لحد C1.",
+        explanation_ar: "الإجابة (a) — إعلان A مجاني وللمستويات من A2 حتى C1.",
       },
     ],
   },
@@ -349,7 +349,7 @@ Intensivkurs für Erwachsene, die Deutsch im Beruf brauchen: Bewerbungen, E-Mail
     title:
       "نمط Goethe B2 – Lesen Teil 1 (أربع آراء عن التطوع: مطابقة)",
     instruction_ar:
-      "اقرأ النصوص الأربعة (a–d) وبعدين حدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+      "اقرأ النصوص الأربعة (a–d) ثم حدد لكل جملة (1–9) النص الذي تصفه الجملة. يمكن اختيار النص الواحد أكثر من مرة.",
     passage: `Vier Menschen über ihr Ehrenamt
 
 a) Sabine, 58, Freiwillige Feuerwehr: Seit zwanzig Jahren bin ich bei der Freiwilligen Feuerwehr in unserem Dorf. Ohne uns gäbe es hier keinen Brandschutz und keinen Sanitätsdienst beim Dorffest — die nächste Berufsfeuerwehr ist dreißig Kilometer entfernt. Was mich bedrückt: Wir werden immer weniger. Die Jüngeren ziehen weg, und wer bleibt, arbeitet im Schichtdienst. Bei einem Einsatz in der Woche sind wir oft nur zu sechst, obwohl wir zu zwölft sein müssten.
@@ -365,49 +365,49 @@ d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Ab
         text: "1. Diese Person engagiert sich, seit sie in die Stadt gezogen ist, und wollte vor allem Leute kennenlernen.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يوسف بيقول صراحةً إنه اشترك «vor allem, um Leute kennenzulernen».",
+        explanation_ar: "الإجابة (b) — يوسف يقول صراحةً إنه اشترك «vor allem, um Leute kennenzulernen».",
       },
       {
         id: "b2t1-q2",
         text: "2. Diese Person sammelt durch das Ehrenamt praktische Erfahrung für ihren Berufswunsch.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — ماريك بدأ في بيت الحيوانات لأنه محتاج خبرة عملية عشان يتقدم لدراسة الطب البيطري.",
+        explanation_ar: "الإجابة (c) — بدأ ماريك في بيت الحيوانات لأنه يحتاج خبرة عملية ليتقدم لدراسة الطب البيطري.",
       },
       {
         id: "b2t1-q3",
         text: "3. Diese Person sagt, dass es in ihrer Gegend zu wenige Freiwillige gibt.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — سابينه بتقول: Wir werden immer weniger، وفي الطلعة بيبقوا ستة بدل اتناشر.",
+        explanation_ar: "الإجابة (a) — سابينه تقول: Wir werden immer weniger، وفي الطلعة يصبحون ستة بدل اثني عشر.",
       },
       {
         id: "b2t1-q4",
         text: "4. Diese Person hat selbst einmal Unterstützung bekommen und gibt sie jetzt weiter.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — الست أوت بتفتكر الجارة اللي كانت بتقرأ لها وهي صغيرة، ودلوقتي بتروح تقرا مع ولاد.",
+        explanation_ar: "الإجابة (d) — السيدة أوت تتذكر الجارة التي كانت تقرأ لها وهي صغيرة، والآن تذهب لتقرأ مع الأطفال.",
       },
       {
         id: "b2t1-q5",
         text: "5. Diese Person ist unsicher, ob sie ihre Aufgabe richtig macht.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يوسف بيقول إنه بيقعد مش عارف إذا كان غلط في حاجة لما حد ما يجيش.",
+        explanation_ar: "الإجابة (b) — يوسف يقول إنه يبقى لا يعرف إن كان أخطأ في شيء حين لا يأتي أحد.",
       },
       {
         id: "b2t1-q6",
         text: "6. Diese Person lehnt es ab, dass Freiwillige Aufgaben von bezahlten Kräften übernehmen.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — بتقول إن المتطوعين بقوا بياخدوا مكان وظايف كانت مدفوعة، وده ما يصحش يبقى القاعدة.",
+        explanation_ar: "الإجابة (d) — تقول إن المتطوعين أصبحوا يحلون مكان وظائف كانت مدفوعة، وهذا لا يصح أن يكون القاعدة.",
       },
       {
         id: "b2t1-q7",
         text: "7. Diese Person meint, dass ohne das Ehrenamt wichtige Angebote im Ort verschwinden würden.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — من غيرهم مفيش حماية من الحريق ولا إسعاف في الحفلات، وأقرب مطافئ محترفة على 30 كم.",
+        explanation_ar: "الإجابة (a) — بدونهم لا حماية من الحريق ولا إسعاف في الحفلات، وأقرب مطافئ محترفة على 30 كم.",
       },
       {
         id: "b2t1-q8",
@@ -421,7 +421,7 @@ d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Ab
         text: "9. Diese Person sagt, dass feste Zeiten ihr helfen, das Engagement und den Alltag zu trennen.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — بتحرص إنها ساعة ثابتة في التقويم، وإلا كانت هتفضل تأجلها.",
+        explanation_ar: "الإجابة (d) — تحرص على أن تكون ساعة ثابتة في التقويم، وإلا بقيت تؤجلها.",
       },
     ],
   },
@@ -432,7 +432,7 @@ d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Ab
     title:
       "نمط Goethe B2 – Lesen Teil 1 (أربع أصوات عن الذكاء الاصطناعي: مطابقة)",
     instruction_ar:
-      "اقرأ النصوص الأربعة (a–d) وبعدين حدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+      "اقرأ النصوص الأربعة (a–d) ثم حدد لكل جملة (1–9) النص الذي تصفه الجملة. يمكن اختيار النص الواحد أكثر من مرة.",
     passage: `Vier Stimmen: Künstliche Intelligenz im Alltag
 
 a) Frau Weber, Krankenschwester: In unserer Klinik hilft eine Software, Röntgenbilder vorzusortieren. Das entlastet wirklich: Was früher eine halbe Stunde gedauert hat, ist in fünf Minuten markiert. Aber niemand hat uns Zeit gegeben, die Markierungen zu prüfen — der nächste Patient wartet schon. Ich bestehe darauf, dass am Ende ein Mensch entscheidet: Ich trage die Verantwortung, nicht das Programm.
@@ -448,56 +448,56 @@ d) Tobias, Softwareentwickler: Ich entwickle solche Systeme selbst, und ich sage
         text: "1. Diese Person hat durch das Programm mehr Zeit für schwierige Fälle.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — السيد دورن بقى بيعالج الحالات اللي فيها مشكلة بس، وده وقته الأهم.",
+        explanation_ar: "الإجابة (b) — أصبح السيد دورن يعالج الحالات التي فيها مشكلة فقط، وهذا أهم وقته.",
       },
       {
         id: "b2t1b-q2",
         text: "2. Diese Person wurde selbst von einem Programm benachteiligt.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — ليلى اتقفلت طلبها في يومين من غير مقابلة، والبرنامج هو اللي رتّب الطلبات.",
+        explanation_ar: "الإجابة (c) — أُغلق طلب ليلى في يومين دون مقابلة، والبرنامج هو الذي رتّب الطلبات.",
       },
       {
         id: "b2t1b-q3",
         text: "3. Diese Person sagt, dass im Alltag die Zeit fehlt, die Ergebnisse zu prüfen.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الممرضة بتقول محدش إداهم وقت يراجعوا علامات البرنامج والمريض اللي بعده مستني.",
+        explanation_ar: "الإجابة (a) — الممرضة تقول إن أحدًا لم يعطهم وقتًا لمراجعة علامات البرنامج، والمريض التالي منتظر.",
       },
       {
         id: "b2t1b-q4",
         text: "4. Diese Person besteht darauf, dass am Ende ein Mensch entscheidet.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بتقول بصراحة: Ich bestehe darauf, dass am Ende ein Mensch entscheidet.",
+        explanation_ar: "الإجابة (a) — تقول بصراحة: Ich bestehe darauf, dass am Ende ein Mensch entscheidet.",
       },
       {
         id: "b2t1b-q5",
         text: "5. Diese Person entwickelt selbst solche Systeme.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — توبياس بيقول: Ich entwickle solche Systeme selbst.",
+        explanation_ar: "الإجابة (d) — توبياس يقول: Ich entwickle solche Systeme selbst.",
       },
       {
         id: "b2t1b-q6",
         text: "6. Diese Person nennt einseitige Daten als Grund für falsche Ergebnisse.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — ليلى شايفة إن المشكلة في الداتا: اللي مش موجود فيها كفاية بيتعرّف عليه أسوأ.",
+        explanation_ar: "الإجابة (c) — ترى ليلى أن المشكلة في البيانات: من ليس ممثلًا فيها بما يكفي يُعرَف عليه بشكل أسوأ.",
       },
       {
         id: "b2t1b-q7",
         text: "7. Diese Person findet ihre Arbeit seit der Umstellung interessanter.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — دورن بيقول الشغل بقى «deutlich interessanter» لأنه رجع يتكلم مع ناس مش أرقام.",
+        explanation_ar: "الإجابة (b) — دورن يقول إن العمل أصبح «deutlich interessanter» لأنه عاد يتكلم مع الناس لا الأرقام.",
       },
       {
         id: "b2t1b-q8",
         text: "8. Diese Person sagt, dass ältere Kolleginnen und Kollegen mehr Schulung brauchen.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — توبياس بيقول الكبار في الفريق أقل ناس لقوا وقت يتدربوا.",
+        explanation_ar: "الإجابة (d) — توبياس يقول إن الكبار في الفريق أقل من وجدوا وقتًا للتدريب.",
       },
       {
         id: "b2t1b-q9",
@@ -514,7 +514,7 @@ d) Tobias, Softwareentwickler: Ich entwickle solche Systeme selbst, und ich sage
     part: 4,
     title: "نمط Goethe B1 – Lesen Teil 4 (رسايل قراء: Ja/Nein)",
     instruction_ar:
-      "اقرأ الرسايل السبعة (a–g) وبعدين جاوب على كل سؤال بـJa أو Nein: هل صاحب الرسالة مع إن السوبر ماركت يفتح يوم الأحد؟",
+      "اقرأ الرسائل السبعة (a–g) ثم أجب عن كل سؤال بـJa أو Nein: هل صاحب الرسالة مع أن السوبر ماركت يفتح يوم الأحد؟",
     passage: `Sieben Leserinnen und Leser schreiben zum Thema „Supermärkte am Sonntag öffnen?“
 
 a) Frau Berger, Verkäuferin: Ich arbeite seit fünfzehn Jahren im Supermarkt. Sonntag ist der einzige Tag, an dem ich meine Kinder sehe. Bitte nicht!
@@ -536,49 +536,49 @@ g) Frau Neumann, Krankenschwester: Ich arbeite im Krankenhaus auch sonntags, abe
         text: "20. Ist Frau Berger dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — هي شغالة في السوبر ماركت وبتقول الأحد يومها الوحيد مع ولادها.",
+        explanation_ar: "Nein — هي تعمل في السوبر ماركت وتقول إن الأحد يومها الوحيد مع أولادها.",
       },
       {
         id: "b1t4-q2",
         text: "21. Ist Herr Yilmaz dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — بيشتغل ستة أيام وبيرجع متأخر، فمحتاج حد يفتح له يوم الأحد.",
+        explanation_ar: "Ja — يعمل ستة أيام ويعود متأخرًا، فيحتاج من يفتح له يوم الأحد.",
       },
       {
         id: "b1t4-q3",
         text: "22. Ist Frau Kruse dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — عندها 72 سنة ومعندهاش عربية، وبنتها بتقدر توصلها الويك إند بس.",
+        explanation_ar: "Ja — عمرها 72 سنة وليس لديها سيارة، وابنتها تستطيع إيصالها في نهاية الأسبوع فقط.",
       },
       {
         id: "b1t4-q4",
         text: "23. Ist Herr Petrov dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — بيقول إن العدد ناقص أصلاً، والأحد هيزوّد الغياب ويضر عيل العمال.",
+        explanation_ar: "Nein — يقول إن العدد ناقص أصلًا، والأحد سيزيد الغياب ويضر عائلات العمال.",
       },
       {
         id: "b1t4-q5",
         text: "24. Ist Frau Sommer dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — طالبة وبتشتغل في كافيه طول الأسبوع، فمش لاقية وقت غير الأحد.",
+        explanation_ar: "Ja — طالبة وتعمل في مقهى طوال الأسبوع، فلا تجد وقتًا غير الأحد.",
       },
       {
         id: "b1t4-q6",
         text: "25. Ist Herr Baumann dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — القرية بتاعته بقى فيها من غير محل من سنتين، وده هيساعد كبار السن.",
+        explanation_ar: "Ja — قريته بقيت بدون متجر منذ سنتين، وهذا سيساعد كبار السن.",
       },
       {
         id: "b1t4-q7",
         text: "26. Ist Frau Neumann dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — بتقول إنها بتشتغل في المستشفى يوم الأحد، بس ده مش معناه إن كله لازم يشتغل؛ البياعين محتاجين يوم راحة.",
+        explanation_ar: "Nein — تقول إنها تعمل في المستشفى يوم الأحد، لكن هذا لا يعني أن على الجميع العمل؛ البائعون يحتاجون يوم راحة.",
       },
     ],
   },
@@ -586,7 +586,7 @@ g) Frau Neumann, Krankenschwester: Ich arbeite im Krankenhaus auch sonntags, abe
     id: "b1-teil5",
     level: "B1",
     part: 5,
-    title: "نمط Goethe B1 – Lesen Teil 5 (تعليمات: اختار الإجابة الصح)",
+    title: "نمط Goethe B1 – Lesen Teil 5 (تعليمات: اختر الإجابة الصحيحة)",
     instruction_ar: "اقرأ التعليمات التالية ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال:",
     passage: `Informationen für Teilnehmerinnen und Teilnehmer des Abendkurses
 
@@ -611,7 +611,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
           "c) am Ende des Kurses",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — النص بيقول إن التسجيل سليم بس لو الرسوم اتحوّلت خلال ٧ أيام.",
+        explanation_ar: "الإجابة (b) — النص يقول إن التسجيل سليم فقط إن حُوّلت الرسوم خلال ٧ أيام.",
       },
       {
         id: "b1t5-q2",
@@ -622,7 +622,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
           "c) Er muss eine Strafe zahlen.",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الغياب أكتر من ٤ مرات معناه مفيش شهادة حضور في الآخر.",
+        explanation_ar: "الإجابة (a) — الغياب أكثر من ٤ مرات يعني عدم الحصول على شهادة حضور في النهاية.",
       },
       {
         id: "b1t5-q3",
@@ -633,7 +633,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
           "c) Es muss selbst gekauft werden.",
         ],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — الكتاب مش داخل في الرسوم ولازم الطالب يشتريه بنفسه.",
+        explanation_ar: "الإجابة (c) — الكتاب غير داخل في الرسوم ويجب أن يشتريه الطالب بنفسه.",
       },
       {
         id: "b1t5-q4",
@@ -654,7 +654,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
     part: 3,
     title: "B2 – Lesen Teil 3 (تدريب بنمط الامتحان): عودة القطارات الليلية",
     instruction_ar:
-      "اقرأ المقال من جريدة ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ المقال من جريدة ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Die Rückkehr der Nachtzüge
 
 Lange Zeit sah es so aus, als würden Nachtzüge in Europa verschwinden. In den neunziger Jahren stellten viele Bahngesellschaften ihre Schlafwagen ein: Schnelle Verbindungen am Tag und billige Flüge machten das Reisen im Liegen unrentabel. Wer von Wien nach Berlin wollte, nahm den Flieger oder den ICE – und kam am selben Tag an.
@@ -675,7 +675,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         ],
         correctIndex: 1,
         explanation_ar:
-          "الإجابة (b) — المقال بيقول إن القطارات السريعة بالنهار والطيران الرخيص خلّوا السفر بالليل مش مربح.",
+          "الإجابة (b) — المقال يقول إن القطارات السريعة بالنهار والطيران الرخيص جعلا السفر بالليل غير مربح.",
       },
       {
         id: "b2t3-q2",
@@ -687,7 +687,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         ],
         correctIndex: 0,
         explanation_ar:
-          "الإجابة (a) — النقطتين اللي اتنقدوا: الأسعار بتتغير بشدة، والأسرّة الشعبية بتبقى محجوزة لشهور.",
+          "الإجابة (a) — النقطتان المنتقدتان: الأسعار تتغير بشدة، والأسرّة الشعبية تبقى محجوزة لأشهر.",
       },
       {
         id: "b2t3-q3",
@@ -699,7 +699,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         ],
         correctIndex: 1,
         explanation_ar:
-          "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ٣ دول حاليًا محتاج ٣ مواقع ودفع مزدوج.",
+          "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ٣ دول حاليًا يحتاج ٣ مواقع ودفعًا مزدوجًا.",
       },
       {
         id: "b2t3-q4",
@@ -713,7 +713,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         text: "20. Warum sind beliebte Abteile oft Monate vorher ausgebucht?",
         options: ["a) weil es zu wenige Wagen gibt", "b) weil die Preise besonders niedrig sind", "c) weil die Züge zu langsam fahren"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — عدد العربيات قليل، وطلب العربيات الجديدة بياخد سنين.",
+        explanation_ar: "الإجابة (a) — عدد العربات قليل، وطلب العربات الجديدة يستغرق سنوات.",
       },
       {
         id: "b2t3-q6",
@@ -731,7 +731,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
     title:
       "B2 – Lesen Teil 4 (تدريب بنمط الامتحان): أربعة أيام عمل في الأسبوع",
     instruction_ar:
-      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي اللي يناسبها. رأيين مش هتستخدمهم.",
+      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي الذي يناسبها. رأيان لن تستخدمهما.",
     passage: `Acht Meinungen: Vier Tage arbeiten, fünf bezahlt bekommen?
 
 a) Vier Tage arbeiten, aber dieselbe Menge schaffen – das halte ich für eine Illusion. In meinem Beruf kann ich Aufgaben nicht schneller erledigen, nur weil ich weniger Zeit habe. Am Ende nimmt man die Arbeit mit nach Hause, und niemand bezahlt sie. (Marek, Leipzig)
@@ -755,42 +755,42 @@ h) Ich studiere und arbeite zwanzig Stunden pro Woche. Vier Arbeitstage passen p
         text: "22. Der freie Tag entlastet den Alltag mit Kindern.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — تانيا بتتكلم عن ابنها ومواعيد الروضة والدكتور، والراحة اللي بقت حاسة بيها.",
+        explanation_ar: "الإجابة (b) — تانيا تتكلم عن ابنها ومواعيد الروضة والطبيب، والراحة التي أصبحت تشعر بها.",
       },
       {
         id: "b2t4-q2",
         text: "23. Die Umstellung muss mit den Mitarbeitenden abgestimmt werden.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — رولف بيقول القرار اتاخد من غير سؤال الفرق، والنتيجة استقالات وروح سيئة.",
+        explanation_ar: "الإجابة (c) — رولف يقول إن القرار اتُّخذ دون سؤال الفرق، والنتيجة استقالات وروح سيئة.",
       },
       {
         id: "b2t4-q3",
         text: "24. Wer weniger arbeitet, verdient auch weniger.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — إينيس بتقول صريح إن دخلها قل ٢٠٪ وهي اختارت كده بنفسها.",
+        explanation_ar: "الإجابة (d) — إينيس تقول صراحة إن دخلها قل ٢٠٪ وهي اختارت ذلك بنفسها.",
       },
       {
         id: "b2t4-q4",
         text: "25. In kleinen Handwerksbetrieben ist das Modell kaum umsetzbar.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 4,
-        explanation_ar: "الإجابة (e) — بيرند بيشرح إن العميل عايز حد متاح من الاتنين للجمعة، والقفل بيخسّره شغل.",
+        explanation_ar: "الإجابة (e) — بيرند يشرح أن العميل يريد من يكون متاحًا من الاثنين إلى الجمعة، والإغلاق يخسّره عملًا.",
       },
       {
         id: "b2t4-q5",
         text: "26. Wer weniger arbeitet, nimmt am Ende Arbeit mit nach Hause, die niemand bezahlt.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ماريك بيقول إن الشغل مش بيخلص أسرع، فبيتاخد البيت من غير مقابل.",
+        explanation_ar: "الإجابة (a) — ماريك يقول إن العمل لا ينتهي أسرع، فيُؤخذ البيت دون مقابل.",
       },
       {
         id: "b2t4-q6",
         text: "27. Diese Person sagt, dass für das Modell zusätzliches Personal nötig wäre.",
         options: ["a) Marek", "b) Tanja", "c) Rolf", "d) Ines", "e) Bernd", "f) Sonja", "g) Paul", "h) Aylin"],
         correctIndex: 5,
-        explanation_ar: "الإجابة (f) — سونيا بتقول إن أربع أيام ممكنة بس بـ«zusätzlichem Personal» ومحدش بيدفع له.",
+        explanation_ar: "الإجابة (f) — سونيا تقول إن أربعة أيام ممكنة فقط بـ«zusätzlichem Personal» ولا أحد يدفع له.",
       },
     ],
   },
@@ -800,7 +800,7 @@ h) Ich studiere und arbeite zwanzig Stunden pro Woche. Vier Arbeitstage passen p
     part: 5,
     title: "B2 – Lesen Teil 5 (تدريب بنمط الامتحان): لائحة استخدام مكتبة",
     instruction_ar:
-      "اقرأ البنود من لائحة المكتبة، واختار العنوان المناسب لكل بند من العناوين a إلى h. خمس عناوين مش هتستخدم.",
+      "اقرأ البنود من لائحة المكتبة، واختر العنوان المناسب لكل بند من العناوين a إلى h. خمسة عناوين لن تُستخدم.",
     passage: `Inhaltsverzeichnis der Benutzungsordnung
 
 a) Öffnungszeiten
@@ -837,7 +837,7 @@ h) Datenschutz
         text: "30. § 14",
         options: ["a) Öffnungszeiten", "b) Anmeldung und Bibliotheksausweis", "c) Ausleihe und Leihfristen", "d) Rückgabe und Mahngebühren", "e) Arbeitsplätze und Gruppenräume", "f) Kopieren und Drucken", "g) Veranstaltungen", "h) Datenschutz"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البند عن كارنيه المكتبة وإنه مش ينتقل لغيره = Anmeldung und Bibliotheksausweis.",
+        explanation_ar: "الإجابة (b) — البند عن بطاقة المكتبة وأنها لا تنتقل إلى غير صاحبها = Anmeldung und Bibliotheksausweis.",
       },
     ],
   },
