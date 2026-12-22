@@ -270,6 +270,61 @@ function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void, url?:
   }
 }
 
+// A stored clip is started on the shared element. play() rejects with AbortError
+// whenever our own load interrupts a request that was still starting, which is
+// what happens right after the silent unlock clip on the same element: the sound
+// is on its way, so the rejection says nothing about the file. Only an error on
+// the element, or a file that never starts, is a reason to record the line again.
+async function starteClip(
+  el: HTMLAudioElement,
+  clip: string | null,
+  rate: number,
+  onDone?: () => void,
+): Promise<"playing" | "failed"> {
+  let dateiFehler = false;
+  const merkeFehler = () => {
+    dateiFehler = true;
+  };
+  el.addEventListener("error", merkeFehler);
+  try {
+    if (clip) {
+      el.pause();
+      el.src = clip;
+      el.load();
+    }
+    el.currentTime = 0;
+    el.playbackRate = rate;
+    el.onended = () => onDone?.();
+    usePlaybackSession();
+    try {
+      await el.play();
+      return "playing";
+    } catch (error) {
+      const name = error instanceof Error ? error.name : "";
+      // Interrupted by our own load, or refused because the tap no longer counts
+      // as activation: the element may still be playing, so look before judging.
+      if (name === "AbortError" && !el.paused) return "playing";
+    }
+    if (dateiFehler) return "failed";
+    // Give the file three seconds to make a sound. Nothing audible by then is a
+    // file that does not play on this device.
+    const gestartet = await new Promise<boolean>((fertig) => {
+      const uhr = window.setTimeout(() => fertig(!el.paused && !el.ended), 3000);
+      el.addEventListener(
+        "playing",
+        () => {
+          window.clearTimeout(uhr);
+          fertig(true);
+        },
+        { once: true },
+      );
+    });
+    return gestartet ? "playing" : "failed";
+  } finally {
+    el.removeEventListener("error", merkeFehler);
+  }
+}
+
 async function clipFor(text: string): Promise<string | null> {
   if (typeof window === "undefined") return null;
   if (!clipManifest && !clipManifestLoading) {
@@ -325,19 +380,14 @@ export async function speakGerman(
     // a clip the button already fetched: play that element, not a fresh load
     const bereit = vorgeladen.get(clip);
     const quelle = bereit ?? el;
-    if (!bereit) el.src = clip;
-    quelle.currentTime = 0;
-    quelle.playbackRate = options.rate ?? 1;
-    quelle.onended = () => onDone?.();
-    try {
-      usePlaybackSession();
-      await quelle.play();
+    const gestartet = await starteClip(quelle, bereit ? null : clip, options.rate ?? 1, onDone);
+    if (gestartet === "playing") {
       speechDetail = "played-clip";
       return "audio";
-    } catch {
-      speechDetail = "refused";
-      // fall through to the runtime voice
     }
+    speechDetail = "refused";
+    // The file itself did not start. That is the only case that may record the
+    // line again.
   }
 
   if (Date.now() < ttsDownUntil) {
