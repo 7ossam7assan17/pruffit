@@ -167,7 +167,7 @@ export default function FortschrittClient() {
             <p className="font-semibold text-slate-900">أول أسبوع</p>
             <p className="text-xs text-slate-600">
               {studyStats.tasks === 0
-                ? "لسه مبدأتش. امتحان مستوى قصير وبعده خطة أسبوع على أضعف نقاطك."
+                ? "لم تبدأ بعد. امتحان مستوى قصير وبعده خطة أسبوع على أضعف نقاطك."
                 : `${studyStats.tasks} تاسك خلصت في ${studyStats.days} ${studyStats.days === 1 ? "يوم" : "أيام"}، و${studyStats.grammar} تدريب جرامر${studyStats.grammarPct !== null ? ` بمتوسط ${studyStats.grammarPct}%` : ""}.`}
             </p>
           </div>

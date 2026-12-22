@@ -81,12 +81,12 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
   const shareImage = useCallback(async () => {
     const canvas = await draw();
     if (!canvas) {
-      setNote("مش قادر أجهّز الصورة على المتصفح ده.");
+      setNote("لا أستطيع تجهيز الصورة على هذا المتصفح.");
       return;
     }
     const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
     if (!blob) {
-      setNote("مش قادر أجهّز الصورة على المتصفح ده.");
+      setNote("لا أستطيع تجهيز الصورة على هذا المتصفح.");
       return;
     }
     const file = new File([blob], `pruffit-${level}.png`, { type: "image/png" });

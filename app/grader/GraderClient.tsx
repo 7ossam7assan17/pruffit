@@ -78,7 +78,7 @@ export default function GraderClient() {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (wordCount < 15) {
-      setError("اكتب ١٥ كلمة على الأقل بالألماني عشان نقدر نصحح.");
+      setError("اكتب ١٥ كلمة على الأقل بالألمانية لنتمكن من التصحيح.");
       return;
     }
     // Anonymous visitors are counted on the device; a signed-in account is
@@ -127,7 +127,7 @@ export default function GraderClient() {
         },
       });
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setLoading(false);
     }
@@ -285,7 +285,7 @@ export default function GraderClient() {
               موديول الكتابة في جوته <bdi dir="ltr">{moduleMinutes}</bdi> دقيقة للمهام كلها (
               <bdi dir="ltr">{TASK_MINUTES[level].map((m, i) => `Aufgabe ${i + 1}: ${m}`).join(" · ")}</bdi>).
               المؤقت فوق بيبدأ من أول ما تكتب، وبيقف لو خلص الوقت — زي الامتحان.
-              {secondsLeft === 0 ? " خلص الوقت: كمّل براحتك، بس دي مش محاولة بالوقت." : ""}
+              {secondsLeft === 0 ? "انتهى الوقت: واصل كما تشاء، لكن هذه ليست محاولة موقوتة." : ""}
             </p>
           )}
 

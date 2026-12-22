@@ -47,7 +47,7 @@ export default function EinloesenClient() {
   if (email === null) {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
-        <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل اللي وصلك على واتساب بعد التحويل." />
+        <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل الذي وصلك على واتساب بعد التحويل." />
         <p className="mt-4 text-slate-600">الكود بيتفعل على حسابك، فسجّل الدخول الأول.</p>
         <Link href="/login" className="min-h-11 mt-6 inline-flex rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white hover:bg-[var(--green-lift)]">
           تسجيل الدخول
@@ -59,7 +59,7 @@ export default function EinloesenClient() {
 
   return (
     <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
-      <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل اللي وصلك على واتساب بعد التحويل." />
+      <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل الذي وصلك على واتساب بعد التحويل." />
       <p className="mt-2 text-sm text-slate-600">
         مسجّل دخول بـ <span dir="ltr">{email}</span>. اكتب الكود اللي معاك.
       </p>

@@ -414,7 +414,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       {
         key: "hoeren",
         points: items.length ? points : null,
-        detail: items.length ? `${correct} من ${items.length} صح` : "مفيش نص متاح",
+        detail: items.length ? `${correct} من ${items.length} صح` : "لا يوجد نص متاح",
         note:
           emptyParts.length || items.length !== 30
             ? `الورقة الرسمية 30 سؤال على 4 أجزاء؛ الامتحان ده ${items.length} سؤال${
@@ -447,14 +447,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
     });
     const data = (await response.json()) as { total_score?: number; error?: string };
     if (!response.ok || typeof data.total_score !== "number") {
-      throw new Error(data.error ?? "التصحيح مش شغال دلوقتي");
+      throw new Error(data.error ?? "التصحيح لا يعمل الآن");
     }
     return data.total_score;
   }
 
   async function scoreSchreiben() {
     if (!schreibenTasks.length) {
-      setResults((list) => [...list, { key: "schreiben", points: null, detail: "مفيش مهمة متاحة" }]);
+      setResults((list) => [...list, { key: "schreiben", points: null, detail: "لا توجد مهمة متاحة" }]);
       setStage("sprechen");
       return;
     }
@@ -551,7 +551,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
   function speakExaminer(part: { examiner_de: string[] }) {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-      setSpeakingNote("المتصفح ده مش بيدعم النطق. اقرا أسئلة الممتحن ورد عليها بصوت عالي.");
+      setSpeakingNote("هذا المتصفح لا يدعم النطق. اقرأ أسئلة الممتحن ورد عليها بصوت عالٍ.");
       return;
     }
     const synth = window.speechSynthesis;
@@ -684,11 +684,11 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       );
       const data = (await response.json()) as { total_score?: number; error?: string };
       if (!response.ok || typeof data.total_score !== "number") {
-        throw new Error(data.error ?? "تصحيح المحادثة مش شغال دلوقتي");
+        throw new Error(data.error ?? "تصحيح المحادثة لا يعمل الآن");
       }
       setSprechenScores((prev) => ({ ...prev, [part.key]: data.total_score as number }));
     } catch (error) {
-      setSpeakingNote(error instanceof Error ? error.message : "مفيش تسجيل اتصحح");
+      setSpeakingNote(error instanceof Error ? error.message : "لا يوجد تسجيل تم تصحيحه");
       setSprechenScores((prev) => ({ ...prev, [part.key]: null }));
     } finally {
       setBusy("");
@@ -1426,7 +1426,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   proctorSummary.needsReview ? "bg-amber-100 text-amber-800" : "bg-[var(--icon-bg)] text-[var(--green)]"
                 }`}
               >
-                {proctorSummary.needsReview ? "محتاجة مراجعة بشرية" : "مفيش حاجة مسجلة"}
+                {proctorSummary.needsReview ? "تحتاج مراجعة بشرية" : "لا يوجد شيء مسجل"}
               </span>
             </div>
 

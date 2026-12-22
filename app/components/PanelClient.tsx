@@ -114,7 +114,7 @@ export default function PanelClient() {
   useEffect(() => {
     const sb = supabase();
     if (!sb) {
-      setStatus("سوبابيز مش متظبط.");
+      setStatus("سوبابيز غير مهيأ.");
       setReady(true);
       return;
     }
@@ -266,7 +266,7 @@ export default function PanelClient() {
     try {
       payload = JSON.parse(payloadText) as Record<string, unknown>;
     } catch {
-      setStatus("المحتوى مش JSON صحيح. صلّح الأقواس الأول.");
+      setStatus("المحتوى ليس JSON صحيحًا. أصلح الأقواس أولًا.");
       return;
     }
     if (!draft.title.trim()) {
@@ -310,7 +310,7 @@ export default function PanelClient() {
   async function remove() {
     const sb = supabase();
     if (!sb || !draft.id) return;
-    if (!window.confirm("هتمسح التمرين ده نهائي. متأكد؟")) return;
+    if (!window.confirm("ستحذف هذا التمرين نهائيًا. متأكد؟")) return;
     setBusy(true);
     const { error } = await sb.from("exercises").delete().eq("id", draft.id);
     setBusy(false);
@@ -503,7 +503,7 @@ export default function PanelClient() {
                       </td>
                       <td className="p-2 text-slate-600">
                         {row.redemptions.length === 0
-                          ? "لسه"
+                          ? "ليس بعد"
                           : row.redemptions
                               .map((r) => `${r.email ?? "—"} (${new Date(r.at).toLocaleDateString("ar-EG-u-nu-latn")})`)
                               .join("، ")}
@@ -549,7 +549,7 @@ export default function PanelClient() {
         <section className="rounded-2xl border border-slate-200 bg-white p-6">
           <h2 className="text-lg font-semibold text-slate-900">الزيارات — آخر 7 أيام</h2>
           <p className="mt-2 text-sm text-slate-500">
-            {viewsTotal > 0 ? `${viewsTotal} زيارة` : "مفيش زيارات مسجّلة لسه."}
+            {viewsTotal > 0 ? `${viewsTotal} زيارة` : "لا توجد زيارات مسجلة بعد."}
           </p>
           {views.length > 0 && (
             <ul className="mt-4 space-y-2 text-sm">
@@ -570,7 +570,7 @@ export default function PanelClient() {
           <p className="mt-2 text-sm text-slate-500">
             {audioStats
               ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الكاش، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`
-              : "مفيش بيانات لسه."}
+              : "لا توجد بيانات بعد."}
           </p>
           <p className="mt-2 text-xs text-slate-400">
             كل طلب للمزوّد بياكل من حصة المفتاح، والكاش بيوفّر الطلبات المتكررة.

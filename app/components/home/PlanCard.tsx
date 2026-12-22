@@ -94,9 +94,9 @@ export default function PlanCard() {
           <h1 className="plan-title">خطتك النهاردة</h1>
           <p className="plan-line">
             {!ready ? (
-              "بنجهز خطة النهاردة…"
+              "نجهز خطة اليوم…"
             ) : !settings ? (
-              "لسه مفيش خطة — حدد هدفك ومستواك في دقيقة"
+              "لا توجد خطة بعد — حدد هدفك ومستواك في دقيقة"
             ) : summary ? (
               <>
                 <span>{summary.lessons} دروس</span>
@@ -106,7 +106,7 @@ export default function PlanCard() {
                 <span>{summary.minutes} دقيقة</span>
               </>
             ) : (
-              "خطتك محفوظة، بنحسب النهاردة…"
+              "خطتك محفوظة، نحسب اليوم…"
             )}
           </p>
         </div>
@@ -140,7 +140,7 @@ export default function PlanCard() {
       {settings && streak > 1 ? <p className="plan-streak">{streak} أيام ورا بعض</p> : null}
 
       <Link href={settings ? (summary?.firstHref ?? "/mein-plan") : "/mein-plan"} className="plan-cta">
-        {settings ? "روح للجزء اللي وقفت عنده" : "اعمل خطتك"}
+        {settings ? "اذهب إلى الجزء الذي توقفت عنده" : "اعمل خطتك"}
       </Link>
     </section>
   );

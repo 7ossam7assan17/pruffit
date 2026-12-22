@@ -148,7 +148,7 @@ export default function GespraechClient() {
       try {
         await sendTurn(recorder.wav());
       } catch {
-        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setError("لا نستطيع تجهيز التسجيل. جرّب أن تسجل مرة أخرى.");
         setStatus("idle");
       }
     };
@@ -221,7 +221,7 @@ export default function GespraechClient() {
 
       setStatus("idle");
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setStatus("idle");
     }
   }
@@ -339,7 +339,7 @@ export default function GespraechClient() {
                         onClick={() => speak(item.text)}
                         className="text-xs text-[var(--green)] mt-2 hover:underline"
                       >
-                        {voiceState === "playing" ? "بيتكلم…" : "اسمع تاني"}
+                        {voiceState === "playing" ? "يتكلم…" : "اسمع تاني"}
                       </button>
                     )}
                   </div>
@@ -362,7 +362,7 @@ export default function GespraechClient() {
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft">
               <div className="flex items-center justify-between text-xs text-slate-500 mb-4">
                 <span>دور {Math.min(turn + 1, MAX_TURNS)} من {MAX_TURNS}</span>
-                <span>{finalArmed ? "دي آخر جملة" : `فاضل ${remaining} أدوار`}</span>
+                <span>{finalArmed ? "هذه آخر جملة" : `فاضل ${remaining} أدوار`}</span>
               </div>
 
               {status === "recording" ? (
@@ -433,7 +433,7 @@ export default function GespraechClient() {
                 <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">{result.total_score}</span>
                 <span className="text-sm text-slate-400 mb-2">/ 100</span>
                 <span className={`text-sm font-bold mb-2 ${result.passed ? "text-emerald-600" : "text-amber-600"}`}>
-                  {result.passed ? "مستوى كويس" : "محتاج تمرين أكتر"}
+                  {result.passed ? "مستوى كويس" : "يحتاج تمرينًا أكثر"}
                 </span>
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">

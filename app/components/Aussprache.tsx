@@ -77,7 +77,7 @@ export default function Aussprache({
     setError(null);
     setResult(null);
     if (!PcmRecorder.supported()) {
-      setError("المتصفح ده مش بيسجل صوت. جرّب من Chrome أو Safari.");
+      setError("هذا المتصفح لا يسجل الصوت. جرّب من Chrome أو Safari.");
       return;
     }
 
@@ -135,7 +135,7 @@ export default function Aussprache({
       const response = await fetch("/api/aussprache", { method: "POST", body: form });
       const data = await response.json().catch(() => null);
       if (!response.ok || !data || typeof data.score !== "number") {
-        setError(data?.error || "مش عارفين نسمع التسجيل. جرّب تاني.");
+        setError(data?.error || "لا نستطيع سماع التسجيل. حاول مرة أخرى.");
         setStatus("idle");
         return;
       }
@@ -145,8 +145,8 @@ export default function Aussprache({
     } catch (error) {
       setError(
         error instanceof Error && error.name === "RecorderError"
-          ? "التسجيل مجاش من الميك. اقفل أي تطبيق تاني بيستخدم الميك وجرّب تاني."
-          : "التسجيل مش وصل. جرّب تاني.",
+          ? "لم يصل التسجيل من الميكروفون. أغلق أي تطبيق آخر يستخدم الميكروفون وحاول مرة أخرى."
+          : "لم يصل التسجيل. حاول مرة أخرى.",
       );
       setStatus("idle");
     }
@@ -170,7 +170,7 @@ export default function Aussprache({
           onClick={() => void hear()}
           className="rounded-lg border border-slate-300 px-2 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
         >
-          {speaking ? "بيتكلم…" : "اسمع الصح"}
+          {speaking ? "يتكلم…" : "اسمع الصحيح"}
         </button>
       </div>
 

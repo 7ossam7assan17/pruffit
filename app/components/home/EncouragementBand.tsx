@@ -9,10 +9,10 @@ import { CertificateMark } from "./SuccessMark";
 // so it never feels like a frozen slogan.
 
 const LINES = [
-  { de: "Weiter so", ar: "كمّل كده" },
+  { de: "Weiter so", ar: "واصل هكذا" },
   { de: "Du schaffst das", ar: "انت هتقدر" },
   { de: "Schritt für Schritt", ar: "خطوة خطوة" },
-  { de: "Übung macht den Meister", ar: "التدريب هو اللي بيعمل الفرق" },
+  { de: "Übung macht den Meister", ar: "التدريب هو الذي يصنع الفرق" },
 ];
 
 export default function EncouragementBand() {

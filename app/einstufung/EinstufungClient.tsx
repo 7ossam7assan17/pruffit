@@ -324,7 +324,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة جاوبت فيها
                 <span dir="ltr" className="font-bold"> 3 </span> أسئلة على الأقل بنسبة
                 <span dir="ltr" className="font-bold"> 70٪ </span> أو أكتر، وكل درجة تحتها نصها صح على الأقل.
-                {!verdict.enoughData && " عدد الأسئلة قليل، فخد الرقم ده كبداية مش حكم نهائي."}
+                {!verdict.enoughData && "عدد الأسئلة قليل، فخذ هذا الرقم كبداية لا حكمًا نهائيًا."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
                 <Link href="/preise" className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">

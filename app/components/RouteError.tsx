@@ -9,7 +9,7 @@ import Link from "next/link";
 export default function RouteError({
   error,
   reset,
-  title = "الصفحة دي وقعت",
+  title = "هذه الصفحة تعطلت",
 }: {
   error: Error & { digest?: string };
   reset: () => void;

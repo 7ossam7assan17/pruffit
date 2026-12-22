@@ -77,7 +77,7 @@ export default function AudioButton({
         <path d="M16 9a4 4 0 0 1 0 6" />
         <path d="M18.5 6.5a8 8 0 0 1 0 11" />
       </svg>
-      {compact ? null : <span>{state === "loading" ? "بيشتغل…" : label}</span>}
+      {compact ? null : <span>{state === "loading" ? "جارٍ التشغيل…" : label}</span>}
     </button>
   );
 }

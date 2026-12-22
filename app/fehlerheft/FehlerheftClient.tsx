@@ -67,8 +67,8 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
     setMessage(
       correct
         ? result.cleared
-          ? "صح — والسؤال خرج من الدفتر بعد إجابتين صح ورا بعض."
-          : "صح. محتاج إجابة صح تانية عشان السؤال يخرج من الدفتر."
+          ? "صحيح — والسؤال خرج من الدفتر بعد إجابتين صحيحتين متتاليتين."
+          : "صحيح. يحتاج إجابة صحيحة أخرى ليخرج السؤال من الدفتر."
         : "غلط تاني — السؤال فضل في الدفتر وهيرجعلك.",
     );
     refresh();
@@ -226,7 +226,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   disabled={picked === null}
                   className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
                 >
-                  {index + 1 >= queue.length ? "خلصت المراجعة" : "السؤال اللي بعده"}
+                  {index + 1 >= queue.length ? "خلصت المراجعة" : "السؤال التالي"}
                 </button>
                 <button
                   type="button"

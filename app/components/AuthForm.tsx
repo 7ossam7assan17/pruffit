@@ -10,8 +10,8 @@ import { syncCardsQuietly } from "@/lib/cards-sync";
 
 const AR_ERRORS: Record<string, string> = {
   "Invalid login credentials": "الإيميل أو كلمة السر غلط.",
-  "Email not confirmed": "لازم تأكد الإيميل الأول من الرسالة اللي بعتناها.",
-  "User already registered": "الإيميل ده عليه حساب بالفعل. جرّب تسجيل الدخول.",
+  "Email not confirmed": "يجب أن تؤكد البريد أولًا من الرسالة التي أرسلناها.",
+  "User already registered": "هذا البريد عليه حساب بالفعل. جرّب تسجيل الدخول.",
   "Password should be at least 6 characters": "كلمة السر لازم تكون 6 حروف على الأقل.",
 };
 
@@ -36,7 +36,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
     event.preventDefault();
     const sb = supabase();
     if (!sb) {
-      setError("الحسابات مش متظبطة على الموقع دلوقتي.");
+      setError("الحسابات غير مهيأة على الموقع الآن.");
       return;
     }
     if (!email.trim() || password.length < 6) {
@@ -82,11 +82,11 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
   async function sendReset() {
     const sb = supabase();
     if (!sb) {
-      setError("الحسابات مش متظبطة على الموقع دلوقتي.");
+      setError("الحسابات غير مهيأة على الموقع الآن.");
       return;
     }
     if (!email.trim()) {
-      setError("اكتب إيميلك الأول عشان نبعتلك لينك.");
+      setError("اكتب بريدك أولًا لنرسل لك رابطًا.");
       return;
     }
     setLoading(true);
@@ -120,8 +120,8 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
           <h1 className="text-lg font-bold mb-2">{isSignup ? "حساب جديد" : "تسجيل الدخول"}</h1>
           <p className="text-sm text-slate-600 mb-6 leading-relaxed">
             {isSignup
-              ? "حسابك بيحفظ بطاقاتك، فتفتح من أي موبايل أو كمبيوتر."
-              : "ادخل عشان تلاقي بطاقاتك على أي جهاز."}
+              ? "حسابك يحفظ بطاقاتك، فتفتحها من أي هاتف أو كمبيوتر."
+              : "ادخل لتجد بطاقاتك على أي جهاز."}
           </p>
 
           <form onSubmit={submit} className="space-y-4">

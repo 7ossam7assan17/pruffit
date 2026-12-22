@@ -33,7 +33,7 @@ export default function PhotoGrader() {
     }
 
     if (picked.size > 4 * 1024 * 1024) {
-      setError("الصورة كبيرة أوي (أكتر من ٤ ميجا). صوّرها بجودة أقل وجرّب تاني.");
+      setError("الصورة كبيرة جدًا (أكثر من ٤ ميجا). صوّرها بجودة أقل وحاول مرة أخرى.");
       setFile(null);
       setPreview("");
       return;
@@ -74,7 +74,7 @@ export default function PhotoGrader() {
 
       setResult(data as GradeResultData);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setLoading(false);
     }

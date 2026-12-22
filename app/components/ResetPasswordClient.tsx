@@ -23,7 +23,7 @@ export default function ResetPasswordClient() {
     const client = supabase();
     if (!client) {
       setPhase("error");
-      setMessage("الحسابات مش متظبطة على الموقع دلوقتي.");
+      setMessage("الحسابات غير مهيأة على الموقع الآن.");
       return;
     }
     const auth = client.auth;
@@ -39,8 +39,8 @@ export default function ResetPasswordClient() {
       setPhase("expired");
       setMessage(
         errorCode === "otp_expired"
-          ? "اللينك ده انتهت صلاحيته أو اتستخدم قبل كده. اطلب لينك جديد."
-          : "اللينك مش صالح. اطلب لينك جديد.",
+          ? "هذا الرابط انتهت صلاحيته أو استُخدم من قبل. اطلب رابطًا جديدًا."
+          : "الرابط غير صالح. اطلب رابطًا جديدًا.",
       );
       return;
     }
@@ -50,7 +50,7 @@ export default function ResetPasswordClient() {
         const { error } = await auth.exchangeCodeForSession(code);
         if (error) {
           setPhase("expired");
-          setMessage("اللينك ده انتهت صلاحيته أو اتستخدم قبل كده. اطلب لينك جديد.");
+          setMessage("هذا الرابط انتهت صلاحيته أو استُخدم من قبل. اطلب رابطًا جديدًا.");
           return;
         }
       }
@@ -71,7 +71,7 @@ export default function ResetPasswordClient() {
         return;
       }
       setPhase("expired");
-      setMessage("اللينك مش صالح أو انتهت صلاحيته. اطلب لينك جديد من صفحة تسجيل الدخول.");
+      setMessage("الرابط غير صالح أو انتهت صلاحيته. اطلب رابطًا جديدًا من صفحة تسجيل الدخول.");
     }
 
     void prepare();
@@ -86,7 +86,7 @@ export default function ResetPasswordClient() {
       return;
     }
     if (password !== confirm) {
-      setMessage("الخانتين مش متطابقين.");
+      setMessage("الخانتان غير متطابقتين.");
       return;
     }
     setPhase("saving");

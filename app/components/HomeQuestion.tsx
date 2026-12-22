@@ -52,7 +52,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
       const data = await response.json().catch(() => null);
       const entry = data?.key?.[item.id];
       if (!response.ok || !entry) {
-        setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
+        setError(data?.error || "لا نستطيع التصحيح الآن. حاول مرة أخرى.");
         setLoading(false);
         return;
       }
@@ -66,7 +66,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
         },
       }));
     } catch {
-      setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError("لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     }
     setLoading(false);
   }
@@ -199,7 +199,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
             onClick={next}
             className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] sm:w-auto"
           >
-            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل 3 أسئله وشوف مستواك" : "السؤال اللي بعده"}
+            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل 3 أسئله وشوف مستواك" : "السؤال التالي"}
           </button>
         </div>
       )}

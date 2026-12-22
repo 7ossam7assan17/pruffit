@@ -36,7 +36,7 @@ export default function FoundingOfferCounter() {
         setMessage(`سعر الحساب متسجل: ${number.format(offer.priceEGP)} جنيه. أكّد المبلغ لصاحب الحساب قبل التحويل.`);
         setEmail("");
       } else if (data?.status === "no_account") {
-        setMessage("مفيش حساب بالإيميل ده. راجع الإيميل أو اطلب من الطالب يسجّل الأول.");
+        setMessage("لا يوجد حساب بهذا البريد. راجع البريد أو اطلب من الطالب أن يسجل أولًا.");
       } else if (data?.status === "full") {
         setMessage(`العرض خلص. السعر ${number.format(SUBSCRIPTION_PLAN.priceEGP)} جنيه.`);
       } else {

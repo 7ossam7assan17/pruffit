@@ -64,11 +64,11 @@ export default function TapWords({
         headers: token ? { Authorization: `Bearer ${token}` } : undefined,
       });
       const data = await response.json();
-      if (!response.ok) throw new Error(data.error || "مش عارفين نجيب معنى الكلمة");
+      if (!response.ok) throw new Error(data.error || "لا نستطيع إحضار معنى الكلمة");
       setEntry((data.entry as DictEntry) ?? null);
       setMachine((data.machine as Machine) ?? null);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مش عارفين نجيب معنى الكلمة");
+      setError(err instanceof Error ? err.message : "لا نستطيع إحضار معنى الكلمة");
     } finally {
       setLoading(false);
     }

@@ -46,10 +46,10 @@ export default function AskGrader({
         body: JSON.stringify({ question: clean, text, level, corrections }),
       });
       const data = await response.json();
-      if (!response.ok) throw new Error(data.error || "مش عارفين نجاوب دلوقتي");
+      if (!response.ok) throw new Error(data.error || "لا نستطيع الإجابة الآن");
       setAnswer(data as AskAnswer);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setLoading(false);
     }
@@ -63,7 +63,7 @@ export default function AskGrader({
           type="text"
           value={question}
           onChange={(event) => setQuestion(event.target.value)}
-          placeholder="مثال: ليه بنقول bin gegangen مش habe gegangen؟"
+          placeholder="مثال: لماذا نقول bin gegangen لا habe gegangen؟"
           className="w-full border border-slate-300 rounded-xl px-4 py-2 text-sm bg-white focus:ring-2 focus:ring-[var(--green)] outline-none"
         />
         <button
@@ -71,7 +71,7 @@ export default function AskGrader({
           disabled={loading}
           className="min-h-11 w-full bg-slate-900 hover:bg-slate-800 disabled:bg-slate-200 disabled:text-slate-600 text-sm font-semibold py-2 rounded-xl transition"
         >
-          {loading ? "بيسأل…" : "اسأل"}
+          {loading ? "يسأل…" : "اسأل"}
         </button>
       </form>
 
