@@ -50,8 +50,19 @@ function baueLuecken(zeilen: DialogZeile[]): Luecke[] {
       .sort((a, b) => b.length - a.length);
     const wort = kandidaten[0];
     if (!wort) continue;
+    // The three options must be the same kind of word, or the answer is given
+    // away by shape: a noun is filled by nouns, a verb by verbs.
+    const istNomen = /^[A-ZÄÖÜ]/.test(wort);
+    const funktionswort = /^(ein|eine|einen|einem|einer|der|die|das|den|dem|und|oder|in|im|am|an|auf|mit|zu|zum|zur|für|von|vom|ist|sind|war|hat|habe|nicht|auch|sehr|ich|du|er|sie|es|wir|ihr)$/i;
     const falsch = alle
-      .filter((w) => w !== wort && !zeilen[i].de.includes(w) && Math.abs(w.length - wort.length) <= 2)
+      .filter(
+        (w) =>
+          w !== wort &&
+          !zeilen[i].de.includes(w) &&
+          Math.abs(w.length - wort.length) <= 3 &&
+          /^[A-ZÄÖÜ]/.test(w) === istNomen &&
+          !funktionswort.test(w),
+      )
       .sort((a, b) => streuung(wort + a) - streuung(wort + b))
       .slice(0, 2);
     if (falsch.length < 2) continue;

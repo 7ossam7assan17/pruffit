@@ -309,7 +309,12 @@ export async function speakGerman(
   const el = getAudioElement();
 
   // A line the platform already recorded: play the file, no server in the way.
-  const clip = await clipFor(text);
+  // The tap must make a sound now. If the clip list is slow, the device voice
+  // starts instead of leaving the button waiting on a file that may not exist.
+  const clip = await Promise.race([
+    clipFor(text),
+    new Promise<null>((fertig) => window.setTimeout(() => fertig(null), 1200)),
+  ]);
   if (clip) {
     // decoded into memory already: start it with no network and no element
     const buf = pufferFuer(clip);
@@ -343,7 +348,7 @@ export async function speakGerman(
   let blob: Blob;
   try {
     const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), 4000);
+    const timer = window.setTimeout(() => controller.abort(), 1800);
     let response: Response;
     try {
       response = await fetch("/api/tts", {

@@ -47,7 +47,12 @@ export default function AudioButton({
   async function play() {
     unlockAudio();
     setState("loading");
+    // A button that stays grey reads as broken, so the loading state never
+    // outlives the sound: after 2.2 s the button is usable again whatever
+    // the voice did.
+    const ruhe = window.setTimeout(() => setState("idle"), 2200);
     const outcome = await speakGerman(text, () => setState("idle"));
+    window.clearTimeout(ruhe);
     setState(outcome === "failed" ? "failed" : "idle");
   }
 
