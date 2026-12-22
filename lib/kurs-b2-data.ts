@@ -52,27 +52,27 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Obwohl ich nach meiner Beförderung mehr Entscheidungsfreiheit habe, ist die Arbeitsbelastung deutlich gestiegen.",
-          "ar": "رغم إني بعد ترقيتي بقى عندي حرية قرار أكتر، إلا إن ضغط الشغل زاد بوضوح."
+          "ar": "رغم أنني بعد ترقيتي أصبح لديّ حرية قرار أكبر، فإن ضغط العمل زاد بوضوح."
         },
         {
           "speaker": "B",
           "de": "Das überrascht mich nicht, denn durch den akuten Personalmangel wird kaum noch Rücksprache gehalten.",
-          "ar": "ده مش مفاجئ بالنسبالي، عشان بسبب النقص الحاد في الموظفين بقى نادراً ما يتم التشاور."
+          "ar": "هذا ليس مفاجئًا بالنسبة لي، لأنه بسبب النقص الحاد في الموظفين أصبح التشاور نادرًا."
         },
         {
           "speaker": "A",
           "de": "Genau! Wäre die Einarbeitung besser strukturiert worden, hätten wir jetzt deutlich weniger Koordinationsaufwand.",
-          "ar": "بالظبط! لو كان التدريب الأولي اتنظم أحسن، كان زمان عندنا مجهود تنسيق أقل بكتير."
+          "ar": "بالضبط! لو كان التدريب الأولي قد نُظّم أفضل، لكان لدينا جهد تنسيق أقل بكثير."
         },
         {
           "speaker": "B",
           "de": "Deshalb sollte die Personalabteilung unsere Vorgehensweise überprüfen, sodass eine echte Arbeitsentlastung entsteht.",
-          "ar": "عشان كده المفروض قسم الموارد البشرية يراجع أسلوب عملنا، بحيث يحصل تخفيف حقيقي لأعباء الشغل."
+          "ar": "لهذا السبب يفترض أن يراجع قسم الموارد البشرية أسلوب عملنا، بحيث يحدث تخفيف حقيقي لأعباء العمل."
         },
         {
           "speaker": "A",
           "de": "Mein Kollege denkt bereits über eine Kündigung nach, sofern sich der Führungsstil nicht bald ändert.",
-          "ar": "زميلي بيفكر بالفعل في الاستقالة لو أسلوب الإدارة ما اتغيرش قريب."
+          "ar": "زميلي يفكر بالفعل في الاستقالة لو لم يتغير أسلوب الإدارة قريبًا."
         },
         {
           "speaker": "B",
@@ -82,7 +82,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Stimmt, während er noch auf sein Arbeitszeugnis wartet, prüft er parallel eine interessante Stellenanzeige.",
-          "ar": "صح، وفي نفس الوقت اللي لسه مستني فيه شهادة الخبرة، بيراجع إعلان وظيفة مثير للاهتمام."
+          "ar": "صحيح، وفي الوقت نفسه الذي ما زال ينتظر خلاله شهادة الخبرة، يراجع إعلان وظيفة مثيرًا للاهتمام."
         },
         {
           "speaker": "B",
@@ -97,12 +97,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wenn das Zusammenwirken im Team verbessert wird, steigt am Ende auch die Wettbewerbsfähigkeit der Firma.",
-          "ar": "لو التعاون بين أعضاء الفريق اتحسّن، في الآخر القدرة التنافسية للشركة كمان هتزيد."
+          "ar": "لو تحسّن التعاون بين أعضاء الفريق، فستزيد في النهاية القدرة التنافسية للشركة أيضًا."
         },
         {
           "speaker": "A",
           "de": "Ich hoffe es! Eine klare Auswertung des Erreichungsgrades wird morgen in der Sitzung vorgestellt.",
-          "ar": "أتمنى ده! التقييم الواضح لمستوى تحقيق الأهداف هيتعرض غدًا في الاجتماع."
+          "ar": "أتمنى ذلك! التقييم الواضح لمستوى تحقيق الأهداف سيُعرض غدًا في الاجتماع."
         },
         ]
       },
@@ -114,7 +114,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was hat Sie an unserer Ausschreibung angesprochen?",
-          "ar": "إيه اللي جذبك في إعلاننا؟"
+          "ar": "ما الذي جذبك في إعلاننا؟"
         },
         {
           "speaker": "B",
@@ -124,7 +124,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie gehen Sie mit Termindruck um?",
-          "ar": "بتتعامل إزاي مع ضغط المواعيد؟"
+          "ar": "كيف تتعامل مع ضغط المواعيد؟"
         },
         {
           "speaker": "B",
@@ -144,7 +144,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wir melden uns in zwei Wochen.",
-          "ar": "هنكلمك في أسبوعين."
+          "ar": "سنتصل بك بعد أسبوعين."
         },
         {
           "speaker": "B",
@@ -156,24 +156,24 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "في مستوى B2 بنستخدم Konjunktiv II للماضي (wäre ... worden / hätten) عشان نعبّر عن افتراضات غير حقيقية.",
+        "punktAr": "في مستوى B2 نستخدم Konjunktiv II للماضي (wäre ... worden / hätten) لنعبّر عن افتراضات غير حقيقية.",
         "beispiele": [
           {
             "de": "Wäre die Einarbeitung klarer gewesen, gäbe es weniger Fehler.",
-            "ar": "لو كان التدريب الأولي أوضح، كان هيبقى فيه أخطاء أقل."
+            "ar": "لو كان التدريب الأولي أوضح، لكانت هناك أخطاء أقل."
           },
           {
             "de": "Hätten wir mehr Flexibilität, stiege die Arbeitsproduktivität.",
-            "ar": "لو عندنا مرونة أكتر، إنتاجية العمل هتزيد."
+            "ar": "لو كانت لدينا مرونة أكبر، لزادت إنتاجية العمل."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط sofern بتعبّر عن الشرط (بشرط أن / لو) وبتودي الفعل المتصرف لآخر الجملة الفرعية.",
+        "punktAr": "أداة الربط sofern تعبّر عن الشرط (بشرط أن / لو) وتؤدي بالفعل المتصرف إلى آخر الجملة الفرعية.",
         "beispiele": [
           {
             "de": "Er bleibt, sofern die Arbeitsbelastung sinkt.",
-            "ar": "هو هيفضل بشرط إن ضغط الشغل يقل."
+            "ar": "هو سيبقى بشرط أن يقل ضغط العمل."
           },
           {
             "de": "Die Einigung gilt, sofern beide Seiten zustimmen.",
@@ -182,15 +182,15 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "المبني للمجهول (Passiv) بنبنيه بـ werden + Partizip II عشان نركز على الحدث مش الفاعل.",
+        "punktAr": "المبني للمجهول (Passiv) نبنيه بـ werden + Partizip II لنركز على الحدث لا الفاعل.",
         "beispiele": [
           {
             "de": "Die Auswertung wird morgen präsentiert.",
-            "ar": "التقييم هيتعرض غدًا."
+            "ar": "التقييم سيُعرض غدًا."
           },
           {
             "de": "Durch den Personalmangel wird kaum Rücksprache gehalten.",
-            "ar": "بسبب نقص الموظفين نادراً ما بيحصل تشاور."
+            "ar": "بسبب نقص الموظفين نادرًا ما يحدث تشاور."
           }
         ]
       },
@@ -199,11 +199,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Das Team arbeitet effizient, sodass die Einigung gelingt.",
-            "ar": "الفريق بيشتغل بكفاءة لدرجة إن الاتفاق بينجح."
+            "ar": "الفريق يعمل بكفاءة لدرجة أن الاتفاق ينجح."
           },
           {
             "de": "Während sie das Anschreiben schreibt, prüft er die Referenz.",
-            "ar": "وهي بتكتب خطاب التقديم، هو بيراجع التوصية."
+            "ar": "وهي تكتب خطاب التقديم، هو يراجع التوصية."
           }
         ]
       }
@@ -263,8 +263,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Zielgruppe دي الفئة المستهدفة تسويقياً",
-          "Einarbeitung دي فترة التأهيل في بداية الشغل",
+          "Zielgruppe هي الفئة المستهدفة تسويقيًا",
+          "Einarbeitung هي فترة التأهيل في بداية العمل",
           "",
           "Beförderung معناها ترقية لمنصب أعلى"
         ],
@@ -287,9 +287,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Stellenanzeige ده الإعلان عن وظيفة شاغرة",
-          "Anschreiben ده الخطاب اللي بتبعته مع الـ CV",
-          "Personalmangel يعني قلة عدد الموظفين"
+          "Stellenanzeige هذا الإعلان عن وظيفة شاغرة",
+          "Anschreiben هذا الخطاب الذي ترسله مع الـ CV",
+          "Personalmangel تعني قلة عدد الموظفين"
         ],
         "typ": "wort"
       },
@@ -309,9 +309,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Entscheidungsfreiheit يعني استقلالية اتخاذ القرار",
-          "Verbindlichkeit يعني الجدية والالتزام",
-          "Rücksprache يعني مراجعة أو استشارة زميل/مدير",
+          "Entscheidungsfreiheit تعني استقلالية اتخاذ القرار",
+          "Verbindlichkeit تعني الجدية والالتزام",
+          "Rücksprache تعني مراجعة أو استشارة زميل/مدير",
           ""
         ],
         "typ": "wort"
@@ -333,8 +333,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Arbeitsentlastung عكس المعنى تماماً (تخفيف)",
-          "Einigung يعني الوصول لحل مشترك",
-          "Vermittlung يعني توفيق أو وساطة",
+          "Einigung تعني الوصول إلى حل مشترك",
+          "Vermittlung تعني توفيق أو وساطة",
           ""
         ],
         "typ": "wort"
@@ -355,10 +355,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "trotzdem وdeshalb بييجوا في جملة رئيسية والفعل وراهم",
+          "trotzdem وdeshalb يأتيان في جملة رئيسية والفعل بعدهما",
           "",
-          "trotzdem وdeshalb بييجوا في جملة رئيسية والفعل وراهم",
-          "sodass للنتيجة مش للشرط"
+          "trotzdem وdeshalb يأتيان في جملة رئيسية والفعل بعدهما",
+          "sodass للنتيجة لا للشرط"
         ],
         "typ": "regel"
       },
@@ -380,8 +380,8 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "",
           "التركيب الصحيح wäre ... gewesen",
-          "في Konjunktiv II للماضي مع wäre بنحتاج Partizip II (gewesen)",
-          "في Konjunktiv II للماضي مع wäre بنحتاج Partizip II (gewesen)"
+          "في Konjunktiv II للماضي مع wäre نحتاج Partizip II (gewesen)",
+          "في Konjunktiv II للماضي مع wäre نحتاج Partizip II (gewesen)"
         ],
         "typ": "regel"
       },
@@ -401,10 +401,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Passiv المضارع بيتكون من werden + Partizip II",
-          "Auswertung مفرد غائب فبياخد wird مش werdet",
+          "Passiv المضارع يتكون من werden + Partizip II",
+          "Auswertung مفرد غائب فيأخذ wird لا werdet",
           "",
-          "Passiv المضارع بيتكون من werden + Partizip II"
+          "Passiv المضارع يتكون من werden + Partizip II"
         ],
         "typ": "regel"
       },
@@ -417,17 +417,17 @@ export const KURS_B2: KursLektion[] = [
           "Weil die Einarbeitung zu kurz war"
         ],
         "optionsAr": [
-          "عشان خد ترقية",
-          "عشان الفريق كبير جدًا",
+          "لأنه نال ترقية",
+          "لأن الفريق كبير جدًا",
           "لو أسلوب الإدارة ما اتغيرش",
-          "عشان التدريب الأولي قصير"
+          "لأن التدريب الأولي قصير"
         ],
         "correct": 2,
         "whyWrong": [
-          "A هو اللي خد الترقية مش الزميل",
-          "A هو اللي خد الترقية مش الزميل",
+          "A هو الذي نال الترقية لا الزميل",
+          "A هو الذي نال الترقية لا الزميل",
           "",
-          "بالعكس فيه نقص حاد في الموظفين"
+          "بالعكس هناك نقص حاد في الموظفين"
         ],
         "typ": "dialog"
       },
@@ -447,10 +447,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الحوار قال إن die Auswertung هتتعرض غدًا",
+          "الحوار قال إن die Auswertung ستُعرض غدًا",
           "",
-          "الحوار قال إن die Auswertung هتتعرض غدًا",
-          "الزميل لسه بيفكر وما قدمش استقالة"
+          "الحوار قال إن die Auswertung ستُعرض غدًا",
+          "الزميل ما زال يفكر ولم يقدم استقالة"
         ],
         "typ": "dialog"
       },
@@ -470,10 +470,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "",
-          "ده تصريف du مش er",
-          "ده تصريف wir/sie مش er"
+          "هذا تصريف du لا er",
+          "هذا تصريف wir/sie لا er"
         ],
         "typ": "verb"
       }
@@ -528,7 +528,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du das Protokoll der letzten Sitzung schon im Aktenschrank abgelegt?",
-          "ar": "حطيت محضر الاجتماع اللي فات في دولاب الملفات بالفعل؟"
+          "ar": "هل وضعت محضر الاجتماع الماضي في خزانة الملفات بالفعل؟"
         },
         {
           "speaker": "B",
@@ -543,7 +543,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Übrigens bewirbt sich heute ein Quereinsteiger mit einer sehr überzeugenden Bewerbungsmappe.",
-          "ar": "على فكرة اليوم بيقدم واحد من تخصص تاني (Quereinsteiger) بملف تقديم مقنع جداً."
+          "ar": "بالمناسبة اليوم يتقدم شخص من تخصص آخر (Quereinsteiger) بملف تقديم مقنع جدًا."
         },
         {
           "speaker": "A",
@@ -553,12 +553,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau, und trotzdem würde ich ihn einstellen, sofern die Einarbeitungszeit realistisch geplant wird.",
-          "ar": "بالظبط، ومع ذلك هعيّنه بشرط إن فترة التدريب الأولي تتخطط بشكل واقعي."
+          "ar": "بالضبط، ومع ذلك سأعيّنه بشرط أن تُخطط فترة التدريب الأولي بشكل واقعي."
         },
         {
           "speaker": "A",
           "de": "Auf meinem Tisch fehlen noch Büroklammer, Locher und Tacker — hast du sie vielleicht gesehen?",
-          "ar": "على مكتبي لسه ناقصين دبوس ورق وخرامة ودباسة — شفتهم يمكن؟"
+          "ar": "على مكتبي ما زالت ناقصة دبابيس ورق وخرامة ودباسة، هل رأيتها ربما؟"
         },
         {
           "speaker": "B",
@@ -1422,10 +1422,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف ich مش er",
+          "هذا تصريف ich لا er",
           "",
-          "ده تصريف wir/sie مش er",
-          "ده تصريف du مش er"
+          "هذا تصريف wir/sie لا er",
+          "هذا تصريف du لا er"
         ],
         "typ": "verb"
       }
