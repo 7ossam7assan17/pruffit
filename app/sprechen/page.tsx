@@ -26,6 +26,13 @@ export default function SprechenPage() {
       </div>
       <div className="mx-auto w-full max-w-3xl px-4 pt-6">
         <Link
+          href="/sprechen/training"
+          className="mb-3 flex items-center justify-between gap-3 rounded-2xl border border-[var(--line)] bg-[var(--icon-bg)] px-4 py-3 text-sm font-semibold text-[var(--green)]"
+        >
+          <span className="min-w-0 flex-1 leading-6">اتكلم واتصحّح في نفس اللحظة: العبارات اللي قالها الممتحن، السرعة، والوقت</span>
+          <span className="shrink-0 rounded-lg bg-[var(--green-deep)] px-3 py-1.5 text-xs font-bold text-white">جرّب</span>
+        </Link>
+        <Link
           href="/sprechen/aufgaben"
           className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--line)] bg-[var(--icon-bg)] px-4 py-3 text-sm font-semibold text-[var(--green)]"
         >
