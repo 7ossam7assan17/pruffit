@@ -34,7 +34,7 @@ export const CATEGORIES: Record<MistakeCategory, CategoryMeta> = {
   plural: { de: "Plural / Endung", ar: "الجمع والنهايات", hint: "جمع الاسم ونهاية الحالة" },
   rechtschreibung: { de: "Rechtschreibung", ar: "الإملاء", hint: "حرف ناقص أو زيادة في الكلمة" },
   satzzeichen: { de: "Satzzeichen", ar: "علامات الترقيم", hint: "النقطة والفاصلة" },
-  wortschatz: { de: "Wortschatz", ar: "اختيار الكلمة", hint: "الكلمة نفسها مش المناسبة" },
+  wortschatz: { de: "Wortschatz", ar: "اختيار الكلمة", hint: "الكلمة نفسها غير المناسبة" },
   sonstiges: { de: "Sonstiges", ar: "حاجات تانية", hint: "أخطاء مش داخلة في تصنيف" },
 };
 
