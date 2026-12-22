@@ -188,7 +188,7 @@ export default function KursDialog({
                         {wort}
                       </button>
                     ))}
-                    {fertig && <span className="dlg-richtig">تمام</span>}
+                    {fertig && <span className="dlg-richtig" aria-label="صحيح">✓</span>}
                   </div>
                 )}
 
