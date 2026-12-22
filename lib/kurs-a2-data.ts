@@ -159,7 +159,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Die Ergebnisse",
         titelAr: "الحوار ٢ — النتايج",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-03b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich komme wegen der Ergebnisse.", ar: "نهارك سعيد! جاي عشان النتايج." },
         { speaker: "B", de: "Ihre Werte sind besser geworden.", ar: "نتايجك بقت أحسن." },
@@ -223,7 +223,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Die Prüfung",
         titelAr: "الحوار ٢ — يوم الامتحان",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-04b.webp",
         zeilen: [
         { speaker: "A", de: "Wann ist die Prüfung?", ar: "الامتحان إمتى؟" },
         { speaker: "B", de: "Am Montag um neun.", ar: "الاثنين الساعة تسعة." },
