@@ -4807,7 +4807,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Medien und Meinung (1)",
         "titelAr": "الحوار ١ — الأخبار",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b2-11a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -4869,7 +4869,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Falschnachrichten",
         "titelAr": "الحوار ٢ — الأخبار الكاذبة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-11b.webp",
         "zeilen": [
         {
           "speaker": "A",
