@@ -563,7 +563,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die liegen neben der Schreibtischlampe. Achte auch darauf, dass der Arbeitsschutz in jedem Aufgabengebiet eingehalten wird.",
-          "ar": "هذه بجوار مصباح المكتب. وانتبه أيضًا إلى أن السلامة المهنية تُطبَّق في كل مجال عمل."
+          "ar": "هذه بجوار مصباح المكتب. وانتبه أيضًا إلى أن السلامة المهنية تُنفَّذ في كل مجال عمل."
         },
         {
           "speaker": "A",
@@ -1530,7 +1530,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Perfekt! Dann machen wir uns eine kurze Aktennotiz mit dem Bescheiddatum, damit nichts verloren geht.",
-          "ar": "ممتاز! إذن نكتب ملاحظة ملف قصيرة بتاريخ القرار حتى لا يضيع شيء."
+          "ar": "ممتاز! إذن نكتب ملاحظة ملف قصيرة تحمل تاريخ القرار حتى لا يضيع شيء."
         },
         ]
       },
@@ -1991,7 +1991,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau! Für den Notfall habe ich meinen Online-Banking-Zugang aktiviert, damit ich sogar eine Eilüberweisung senden kann.",
-          "ar": "بالضبط! للطوارئ فعّلت الدخول إلى الأونلاين بانكينج حتى أستطيع حتى إرسال تحويل عاجل."
+          "ar": "بالضبط! للطوارئ فعّلت الدخول إلى الخدمة المصرفية عبر الإنترنت حتى أستطيع حتى إرسال تحويل عاجل."
         },
         {
           "speaker": "A",
@@ -2001,7 +2001,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ich archiviere alles digital. Durch das Bankgeheimnis sind meine Daten ja gut geschützt.",
-          "ar": "أؤرشف كل شيء رقميًا. بفضل السرية المصرفية بياناتي محمية جيدًا."
+          "ar": "أؤرشف كل شيء رقميًا. بفضل السرية المصرفية معلوماتي محمية جيدًا."
         },
         {
           "speaker": "A",
@@ -2236,9 +2236,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Lastschrift بتسحبه الجهة الدائنة",
+          "Lastschrift تسحبه الجهة الدائنة",
           "",
-          "Banknote دي الفلوس الورق (كاش)",
+          "Banknote هي النقود الورقية (نقدًا)",
           "Kaufkraft قدرة الفلوس على الشراء"
         ],
         "typ": "wort"
@@ -2260,9 +2260,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "التلاتة التانيين مش بيعملوا كده",
-          "zumal بتودي الفعل لآخر الجملة الفرعية لتأكيد السبب",
-          "zumal بتودي الفعل لآخر الجملة الفرعية لتأكيد السبب"
+          "الثلاثة الآخرون لا يفعلون ذلك",
+          "zumal تؤدي بالفعل إلى آخر الجملة الفرعية لتأكيد السبب",
+          "zumal تؤدي بالفعل إلى آخر الجملة الفرعية لتأكيد السبب"
         ],
         "typ": "regel"
       },
@@ -2283,7 +2283,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "التعبير الثابت هو etwas für + Adjektiv halten",
-          "als مش بتيجي مع halten هنا",
+          "als لا تأتي مع halten هنا",
           "",
           "التعبير الثابت هو etwas für + Adjektiv halten"
         ],
@@ -2305,10 +2305,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "sofern بتعبر عن الشرط وبتودي الفعل آخر الجملة",
-          "sofern بتعبر عن الشرط وبتودي الفعل آخر الجملة",
+          "sofern تعبّر عن الشرط وتؤدي بالفعل إلى آخر الجملة",
+          "sofern تعبّر عن الشرط وتؤدي بالفعل إلى آخر الجملة",
           "",
-          "denn وsondern مش بيغيروا مكان الفعل"
+          "denn وsondern لا يغيران مكان الفعل"
         ],
         "typ": "regel"
       },
@@ -2344,7 +2344,7 @@ export const KURS_B2: KursLektion[] = [
           "Um Banknoten zu drucken"
         ],
         "optionsAr": [
-          "عشان تمسح التوكيل",
+          "لمسح التوكيل",
           "لإرسال تحويل عاجل في الطوارئ",
           "لإيقاف الفائدة",
           "لطباعة نقود ورقية"
@@ -3046,7 +3046,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Es gibt eine enge Wechselwirkung zwischen Zeit und Qualität.",
-            "ar": "فيه تفاعل وثيق بين الوقت والجودة."
+            "ar": "هناك تفاعل وثيق بين الوقت والجودة."
           }
         ]
       },
@@ -3119,10 +3119,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Haltung يعني موقف أو طريقة تفكير",
+          "Haltung تعني موقفًا أو طريقة تفكير",
           "",
-          "Gewohnheit يعني عادة متكررة",
-          "Zielsetzung يعني رسم الهدف"
+          "Gewohnheit تعني عادة متكررة",
+          "Zielsetzung تعني رسم الهدف"
         ],
         "typ": "wort"
       },
@@ -3142,10 +3142,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Einschränkung يعني وضع قيود",
-          "Absage يعني رفض أو إلغاء",
+          "Einschränkung تعني وضع قيود",
+          "Absage تعني رفضًا أو إلغاء",
           "",
-          "Umbruchphase يعني فترة تغيرات كبيرة"
+          "Umbruchphase تعني فترة تغيرات كبيرة"
         ],
         "typ": "wort"
       },
@@ -3166,9 +3166,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Aufmerksamkeit يعني التركيز",
-          "Pünktlichkeit يعني توصل في معادك",
-          "Dringlichkeit يعني حاجة عاجلة"
+          "Aufmerksamkeit تعني التركيز",
+          "Pünktlichkeit تعني أن تصل في موعدك",
+          "Dringlichkeit تعني شيئًا عاجلًا"
         ],
         "typ": "wort"
       },
@@ -3188,9 +3188,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Bereitschaft يعني قبول أو استعداد",
-          "Überzeugung يعني إيمان بفكرة",
-          "Verteilung يعني تقسيم المهام أو الحاجات",
+          "Bereitschaft تعني قبولًا أو استعدادًا",
+          "Überzeugung تعني إيمانًا بفكرة",
+          "Verteilung تعني تقسيم المهام أو الأشياء",
           ""
         ],
         "typ": "wort"
@@ -3211,9 +3211,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "في تركيب sein + zu + Infinitiv بتيجي zu قبل المصدر مباشرة",
-          "في تركيب sein + zu + Infinitiv بتيجي zu قبل المصدر مباشرة",
-          "في تركيب sein + zu + Infinitiv بتيجي zu قبل المصدر مباشرة",
+          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
+          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
+          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
           ""
         ],
         "typ": "regel"
@@ -3234,9 +3234,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الفعل zurückgreifen بياخد دايماً auf + Akkusativ",
-          "الفعل zurückgreifen بياخد دايماً auf + Akkusativ",
-          "الفعل zurückgreifen بياخد دايماً auf + Akkusativ",
+          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
+          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
+          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
           ""
         ],
         "typ": "regel"
@@ -3273,10 +3273,10 @@ export const KURS_B2: KursLektion[] = [
           "Sie streichen die Zielsetzung"
         ],
         "optionsAr": [
-          "بيطولوا الراحة",
-          "بيوقفوا المشروع كله",
-          "بيرجعوا لقائمة البدائل",
-          "بيلغوا الهدف"
+          "يطيلون الراحة",
+          "يوقفون المشروع كله",
+          "يرجعون إلى قائمة البدائل",
+          "يلغون الهدف"
         ],
         "correct": 2,
         "whyWrong": [
@@ -3299,7 +3299,7 @@ export const KURS_B2: KursLektion[] = [
           "للإجازة",
           "ليوم الاتنين",
           "لامبارح",
-          "للشهر الجاي"
+          "للشهر القادم"
         ],
         "correct": 1,
         "whyWrong": [
@@ -3384,27 +3384,27 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im Rahmen unseres neuen Ordnungssystems habe ich alle wichtigen Termine im Terminkalender aktualisiert.",
-          "ar": "في إطار نظام التنظيم الجديد بتاعنا حدّثت كل المواعيد المهمة في أجندة المواعيد."
+          "ar": "في إطار نظام التنظيم الجديد الخاص بنا حدّثت كل المواعيد المهمة في أجندة المواعيد."
         },
         {
           "speaker": "B",
           "de": "Sehr gut! Dabei solltest du auch die Feiertagsregelung und die nächste Uhrenumstellung berücksichtigen.",
-          "ar": "كويس جدًا! وفي ده المفروض تراعي كمان لائحة الأعياد وتغيير الساعة الجاي."
+          "ar": "جيد جدًا! وفي هذا يفترض أن تراعي أيضًا لائحة الأعياد وتغيير الساعة القادم."
         },
         {
           "speaker": "A",
           "de": "Das habe ich bereits erledigt. Übrigens wurde der Fluchtweg heute geprüft, sodass der Notausgang frei bleibt.",
-          "ar": "خلصت ده بالفعل. وعلى فكرة مسار الهروب اتفحص اليوم بحيث إن مخرج الطوارئ يفضل فاضي."
+          "ar": "أنجزت هذا بالفعل. وبالمناسبة فُحص مسار الهروب اليوم بحيث يبقى مخرج الطوارئ فارغًا."
         },
         {
           "speaker": "B",
           "de": "Und stehen Feuerlöscher und Verbandskasten griffbereit? Die Sicherheit gehört ja zum Pflichtprogramm.",
-          "ar": "وهل طفاية الحريق وشنطة الإسعافات في متناول الإيد؟ الأمان طبعاً جزء من البرنامج الإلزامي."
+          "ar": "وهل طفاية الحريق وحقيبة الإسعافات في متناول اليد؟ الأمان طبعًا جزء من البرنامج الإلزامي."
         },
         {
           "speaker": "A",
           "de": "Ja! Im Auto liegen außerdem Warndreieck, Warnweste und eine Schutzbrille für den Notfall.",
-          "ar": "أيوه! في العربية فيه كمان مثلث التحذير والفيست العاكس ونضارة الحماية للطوارئ."
+          "ar": "نعم! في السيارة هناك أيضًا مثلث التحذير والسترة العاكسة ونظارة الحماية للطوارئ."
         },
         {
           "speaker": "B",
@@ -3424,17 +3424,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, den Code bekommst du per Posteingang. Übrigens freut mich die Versöhnung nach eurer letzten Meinungsverschiedenheit.",
-          "ar": "أيوه، الكود هيوصلك في صندوق الوارد. وعلى فكرة فرحتليكم بالمصالحة بعد آخر خلاف رأي بينكم."
+          "ar": "نعم، الكود سيصلك في صندوق الوارد. وبالمناسبة فرحت لكم بالمصالحة بعد آخر خلاف رأي بينكم."
         },
         {
           "speaker": "B",
           "de": "Danke! Echte Hilfsbereitschaft und gutes Zeitmanagement helfen bei fast jeder Gewohnheitsänderung.",
-          "ar": "شكراً! الاستعداد الحقيقي للمساعدة وإدارة الوقت الكويسة بيساعدوا في كل تغيير للعادة تقريباً."
+          "ar": "شكرًا! الاستعداد الحقيقي للمساعدة وإدارة الوقت الجيدة يساعدان في كل تغيير للعادة تقريبًا."
         },
         {
           "speaker": "A",
           "de": "Absolut! Und bevor ich den Schrank aufbaue, lese ich diesmal wirklich zuerst die Gebrauchsanweisung.",
-          "ar": "تماماً! وقبل ما أركّب الدولاب، هقرا المرة دي بجد دليل الاستخدام الأول."
+          "ar": "تمامًا! وقبل أن أركّب الدولاب، سأقرأ هذه المرة بجد دليل الاستخدام أولًا."
         },
         ]
       },
@@ -3446,7 +3446,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die Termine für nächste Woche?",
-          "ar": "عندك مواعيد الأسبوع الجاي؟"
+          "ar": "هل لديك مواعيد الأسبوع القادم؟"
         },
         {
           "speaker": "B",
@@ -3471,17 +3471,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee, ich mache alles an einem Tag.",
-          "ar": "فكرة حلوة، هعمل كل حاجة في يوم واحد."
+          "ar": "فكرة جميلة، سأفعل كل شيء في يوم واحد."
         },
         {
           "speaker": "A",
           "de": "Brauchst du Unterlagen dafür?",
-          "ar": "محتاج أوراق؟"
+          "ar": "هل تحتاج أوراقًا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich kopiere alles vorher.",
-          "ar": "أيوه، هصوّر كل حاجة قبلها."
+          "ar": "نعم، سأصوّر كل شيء قبلها."
         },
         ]
       }
@@ -3492,16 +3492,16 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Im Rahmen des Ordnungssystems werden alle Akten sortiert.",
-            "ar": "في إطار نظام التنظيم كل الملفات بتترتب."
+            "ar": "في إطار نظام التنظيم تُرتَّب كل الملفات."
           },
           {
             "de": "Im Rahmen der Feiertagsregelung gelten andere Zeiten.",
-            "ar": "في إطار لائحة الأعياد بتسري أوقات تانية."
+            "ar": "في إطار لائحة الأعياد تسري أوقات أخرى."
           }
         ]
       },
       {
-        "punktAr": "الفعل berücksichtigen معناه ياخد في الاعتبار/يراعي، وما بياخدش ge في الماضي التام (hat berücksichtigt).",
+        "punktAr": "الفعل berücksichtigen معناه يأخذ في الاعتبار/يراعي، ولا يأخذ ge في الماضي التام (hat berücksichtigt).",
         "beispiele": [
           {
             "de": "Bitte berücksichtigen Sie den Sicherheitsabstand!",
@@ -3518,24 +3518,24 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich stimme dieser Meinung zu.",
-            "ar": "أنا موافق على الرأي ده."
+            "ar": "أنا موافق على هذا الرأي."
           },
           {
             "de": "Sie hat ihr Pflichtprogramm schon erledigt.",
-            "ar": "هي أنجزت برنامجها الإلزامي خلاص."
+            "ar": "هي أنجزت برنامجها الإلزامي بالفعل."
           }
         ]
       },
       {
-        "punktAr": "أدوات الأمان المهمة: der Feuerlöscher (طفاية حريق)، der Verbandskasten (شنطة إسعافات)، das Warndreieck (مثلث تحذير)، die Rettungsweste (سترة نجاة).",
+        "punktAr": "أدوات الأمان المهمة: der Feuerlöscher (طفاية حريق)، der Verbandskasten (حقيبة إسعافات)، das Warndreieck (مثلث تحذير)، die Rettungsweste (سترة نجاة).",
         "beispiele": [
           {
             "de": "Der Fluchtweg führt direkt zum Notausgang.",
-            "ar": "مسار الهروب بيوصل مباشرة لمخرج الطوارئ."
+            "ar": "مسار الهروب يوصل مباشرة إلى مخرج الطوارئ."
           },
           {
             "de": "Die Alarmanlage bietet guten Diebstahlschutz.",
-            "ar": "جهاز الإنذار بيوفّر حماية كويسة من السرقة."
+            "ar": "جهاز الإنذار يوفّر حماية جيدة من السرقة."
           }
         ]
       }
@@ -3590,14 +3590,14 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "طفاية الحريق",
           "حامل الشماسي",
-          "شنطة الإسعافات",
+          "حقيبة الإسعافات",
           "كود الدخول"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Regenschirmständer ده مكان تحط فيه الشمسية",
-          "Verbandskasten للجروح مش للحريق",
+          "Regenschirmständer هذا مكان تضع فيه المظلة",
+          "Verbandskasten للجروح لا للحريق",
           "Zugangscode رمز سري للدخول"
         ],
         "typ": "wort"
@@ -3621,7 +3621,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "Uhrenumstellung تغيير التوقيت الصيفي/الشتوي",
           "Feiertagsregelung خاصة بالإجازات",
-          "Meinungsverschiedenheit ده الخلاف نفسه"
+          "Meinungsverschiedenheit هذا الخلاف نفسه"
         ],
         "typ": "wort"
       },
@@ -3666,7 +3666,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Schnittmuster للخياطة",
           "",
-          "Rettungsweste بتتلبس في المية",
+          "Rettungsweste تُلبس في الماء",
           "Schutzbrille لحماية العينين"
         ],
         "typ": "wort"
@@ -3687,10 +3687,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Ordnungssystem محايد (das) وبعد im Rahmen بنحتاج Genitiv فبياخد des",
-          "Ordnungssystem محايد (das) وبعد im Rahmen بنحتاج Genitiv فبياخد des",
+          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des",
+          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des",
           "",
-          "Ordnungssystem محايد (das) وبعد im Rahmen بنحتاج Genitiv فبياخد des"
+          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des"
         ],
         "typ": "regel"
       },
@@ -3710,9 +3710,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الأفعال المبدوءة بـ be- مش بتاخد ge",
+          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "",
-          "الأفعال المبدوءة بـ be- مش بتاخد ge",
+          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "مع hat لازم Partizip II"
         ],
         "typ": "regel"
@@ -3752,7 +3752,7 @@ export const KURS_B2: KursLektion[] = [
           "الكود وسلسلة المفاتيح",
           "حامل الشماسي والأجندة",
           "النضارة ومثلث التحذير",
-          "طفاية الحريق وشنطة الإسعافات"
+          "طفاية الحريق وحقيبة الإسعافات"
         ],
         "correct": 3,
         "whyWrong": [
@@ -3860,7 +3860,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Angesichts des fortschreitenden Klimawandels fragen sich viele, wie die Wärmewende gelingen kann.",
-          "ar": "في ظل التغير المناخي المتسارع، ناس كتير بتسأل إزاي التحول الحراري ممكن ينجح."
+          "ar": "في ظل التغير المناخي المتسارع، يسأل كثير من الناس كيف يمكن أن ينجح التحول الحراري."
         },
         {
           "speaker": "B",
@@ -3870,22 +3870,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Leider führen Abholzung und hoher Ressourcenverbrauch gleichzeitig zu Dürre und Überschwemmung.",
-          "ar": "للأسف إزالة الغابات والاستهلاك العالي للموارد بيؤدوا في نفس الوقت لجفاف وفيضانات."
+          "ar": "للأسف إزالة الغابات والاستهلاك العالي للموارد يؤديان في الوقت نفسه إلى جفاف وفيضانات."
         },
         {
           "speaker": "B",
           "de": "Deshalb spielt die Kreislaufwirtschaft bei der Ressourcenschonung und Müllvermeidung eine zentrale Rolle.",
-          "ar": "عشان كده الاقتصاد الدائري بيلعب دور محوري في الحفاظ على الموارد وتقليل الزبالة."
+          "ar": "لهذا السبب يلعب الاقتصاد الدائري دورًا محوريًا في الحفاظ على الموارد وتقليل القمامة."
         },
         {
           "speaker": "A",
           "de": "Wusstest du, dass sogar Mikroplastik unseren Wasserkreislauf und den Bodenschutz stark belastet?",
-          "ar": "كنت تعرف إن حتى الميكروبلاستيك بيأثر بشدة على دورة المياه وحماية التربة عندنا؟"
+          "ar": "هل كنت تعرف أن حتى الميكروبلاستيك يؤثر بشدة على دورة المياه وحماية التربة عندنا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
-          "ar": "نعم، وفي الوقت الذي تقلّل فيه المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
+          "ar": "نعم، وبينما تقلّل المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
         },
         {
           "speaker": "A",
@@ -3981,11 +3981,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Während der Wasserverbrauch sinkt, steigt die Luftverschmutzung.",
-            "ar": "في الوقت الذي يقل فيه استهلاك الماء، يزيد تلوث الهواء."
+            "ar": "بينما يقل استهلاك الماء، يزيد تلوث الهواء."
           },
           {
             "de": "Während wir über Klimaneutralität reden, wächst der Müll.",
-            "ar": "وبينما نتكلم عن الحياد المناخي، تزيد القمامة."
+            "ar": "وفيما نتكلم عن الحياد المناخي، تزيد القمامة."
           }
         ]
       },
@@ -4662,10 +4662,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الفعل setzen بمعنى يعتمد على بياخد دايماً auf + Akkusativ",
-          "الفعل setzen بمعنى يعتمد على بياخد دايماً auf + Akkusativ",
+          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ",
+          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ",
           "",
-          "الفعل setzen بمعنى يعتمد على بياخد دايماً auf + Akkusativ"
+          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -4685,9 +4685,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "تركيب kaum + zu + Infinitiv بيعبر عن صعوبة حدوث الشيء",
-          "تركيب kaum + zu + Infinitiv بيعبر عن صعوبة حدوث الشيء",
-          "تركيب kaum + zu + Infinitiv بيعبر عن صعوبة حدوث الشيء",
+          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
+          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
+          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
           ""
         ],
         "typ": "regel"
