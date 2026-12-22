@@ -132,7 +132,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
     kind: "sprechen",
     title: teil2 ? "اتكلم مع الشريك (Teil 2)" : "قدّم نفسك بصوتك (Teil 1)",
     detail: teil2
-      ? "خطّط مهمة مع الشريك، وردّ عليه في نفس الحوار، وفي الآخر خد تقييم بالمعايير."
+      ? "خطّط مهمة مع الشريك، وردّ عليه في نفس الحوار، وفي النهاية احصل على تقييم بالمعايير."
       : "سجّل دقيقتين عن نفسك، واسمع نفسك، ثم أرسل التسجيل للمصحح.",
     href: teil2 ? "/sprechen/planen" : "/sprechen",
     minutes: 20,

@@ -22,7 +22,7 @@ export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Wohnen und Haushalt
   { id: "w3-staubsauger", wort: "Staubsauger", artikel: "der", plural: "Staubsauger", arabisch: "مكنسة كهربا", niveau: "A2", thema: "haushalt", icon: "haushalt-staubsauger", beispiel: "Der Staubsauger ist kaputt, wir brauchen einen neuen.", beispielAr: "المكنسة باظت، محتاجين واحدة جديدة." },
   { id: "w3-buegeleisen", wort: "Bügeleisen", artikel: "das", plural: "Bügeleisen", arabisch: "مكواة", niveau: "A2", thema: "haushalt", icon: "haushalt-buegeleisen", beispiel: "Das Bügeleisen steht im Schrank.", beispielAr: "المكواة في الدولاب." },
-  { id: "w3-muelltrennung", wort: "Mülltrennung", artikel: "die", plural: "-", arabisch: "فصل الزبالة", niveau: "B1", thema: "umwelt", icon: "muell", beispiel: "In Deutschland ist die Mülltrennung wichtig.", beispielAr: "في ألمانيا فصل الزبالة حاجة مهمة." },
+  { id: "w3-muelltrennung", wort: "Mülltrennung", artikel: "die", plural: "-", arabisch: "فصل الزبالة", niveau: "B1", thema: "umwelt", icon: "muell", beispiel: "In Deutschland ist die Mülltrennung wichtig.", beispielAr: "في ألمانيا يعد فصل النفايات أمرًا مهمًا." },
   { id: "w3-pfand", wort: "Pfand", artikel: "das", plural: "Pfänder", arabisch: "تأمين الزجاجة", niveau: "A2", thema: "umwelt", icon: "getraenk", beispiel: "Auf die Flasche gibt es 25 Cent Pfand.", beispielAr: "على الزجاجة ٢٥ سنتًا تأمينًا تُسترد." },
 
   // Geld und Einkaufen
@@ -38,5 +38,5 @@ export const WORTBILDER_EXTRA_2: Wortbild[] = [
   { id: "w3-mitgliedsbeitrag", wort: "Mitgliedsbeitrag", artikel: "der", plural: "Mitgliedsbeiträge", arabisch: "اشتراك العضوية", niveau: "B1", thema: "sport", icon: "geld", beispiel: "Der Mitgliedsbeitrag wird jeden Monat abgebucht.", beispielAr: "اشتراك العضوية يُخصم كل شهر." },
   { id: "w3-kita", wort: "Kita", artikel: "die", plural: "Kitas", arabisch: "حضانة", niveau: "A2", thema: "familie", icon: "kindergarten", beispiel: "Unser Sohn geht seit August in die Kita.", beispielAr: "ابننا يذهب إلى الحضانة من أغسطس." },
   { id: "w3-anprobe", wort: "Anprobe", artikel: "die", plural: "Anproben", arabisch: "قياس الهدوم", niveau: "A2", thema: "kleidung", icon: "kleidung-kleid", beispiel: "Die Anprobe ist dort hinten links.", beispielAr: "غرفة القياس هناك خلف على الشمال." },
-  { id: "w3-rueckenschmerzen", wort: "Rückenschmerzen", artikel: "die", plural: "-", arabisch: "وجع في الضهر", niveau: "A2", thema: "koerper", icon: "koerper-ruecken", beispiel: "Seit dem Umzug habe ich Rückenschmerzen.", beispielAr: "من ساعة الانتقال عندي وجع في ضهري." },
+  { id: "w3-rueckenschmerzen", wort: "Rückenschmerzen", artikel: "die", plural: "-", arabisch: "وجع في الضهر", niveau: "A2", thema: "koerper", icon: "koerper-ruecken", beispiel: "Seit dem Umzug habe ich Rückenschmerzen.", beispielAr: "أشعر بألم في ظهري منذ ساعة الانتقال." },
 ];

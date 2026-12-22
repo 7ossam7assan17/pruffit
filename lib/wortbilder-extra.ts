@@ -34,7 +34,7 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
 
   // Familie und Kinder
   { id: "familie", wort: "Familie", artikel: "die", plural: "Familien", arabisch: "عيلة", niveau: "A2", thema: "familie", icon: "familie", beispiel: "Meine Familie lebt in Kairo.", beispielAr: "عيلتي عايشة في القاهرة." },
-  { id: "geschwister", wort: "Geschwister", artikel: "die", plural: "-", arabisch: "أخوات", niveau: "A2", thema: "familie", icon: "gruppe", beispiel: "Hast du Geschwister?", beispielAr: "عندك أخوات؟" },
+  { id: "geschwister", wort: "Geschwister", artikel: "die", plural: "-", arabisch: "أخوات", niveau: "A2", thema: "familie", icon: "gruppe", beispiel: "Hast du Geschwister?", beispielAr: "هل لديك إخوة؟" },
   { id: "kita-platz", wort: "Kita-Platz", artikel: "der", plural: "Kita-Plätze", arabisch: "مكان حضانة", niveau: "B1", thema: "familie", icon: "kindergarten", beispiel: "Einen Kita-Platz zu finden ist sehr schwer.", beispielAr: "إيجاد مكان في الحضانة صعب جدًا." },
 
   // Arbeit und Bewerbung

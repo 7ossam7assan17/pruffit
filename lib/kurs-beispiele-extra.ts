@@ -38,7 +38,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Was kostet das Kilo Tomaten?", ar: "كيلو الطماطم بكام؟" }],
     1: [{ de: "Der Supermarkt hier ist ziemlich günstig.", ar: "السوبر ماركت الذي هنا رخيص قليلًا." }],
     2: [{ de: "Du musst die Rechnung morgen bezahlen.", ar: "لازم تدفع الفاتورة غدًا." }],
-    3: [{ de: "Ich habe heute leider kein Geld dabei.", ar: "للأسف معايا مال اليوم." }],
+    3: [{ de: "Ich habe heute leider kein Geld dabei.", ar: "للأسف، ليس معي مال اليوم." }],
   },
   "a1-06": {
     0: [{ de: "Ich arbeite als Ingenieur bei einer großen Firma.", ar: "أنا بشتغل مهندس في شركة كبيرة." }],
@@ -66,15 +66,15 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a1-10": {
     0: [{ de: "Mein Rücken tut mir heute sehr weh.", ar: "ظهري يوجعني جدًا اليوم." }],
-    1: [{ de: "Ich habe starke Kopfschmerzen.", ar: "عندي صداع قوي." }],
-    2: [{ de: "Seit einer Woche habe ich Husten.", ar: "من أسبوع عندي كحة." }],
+    1: [{ de: "Ich habe starke Kopfschmerzen.", ar: "أشعر بصداع شديد." }],
+    2: [{ de: "Seit einer Woche habe ich Husten.", ar: "أعاني من سعال منذ أسبوع." }],
     3: [{ de: "Diese Tabletten helfen schnell.", ar: "هذه الحبوب تساعد بسرعة." }],
   },
   "a1-11": {
     0: [{ de: "Um wie viel Uhr fängt der Kurs an?", ar: "متى يبدأ الكورس؟" }],
     1: [{ de: "Er trinkt oft Tee am Abend.", ar: "هو يشرب شايًا كثيرًا في الليل." }],
     2: [{ de: "Heute habe ich keine Zeit.", ar: "اليوم ليس لديّ وقت." }],
-    3: [{ de: "Wir freuen uns auf das Wochenende.", ar: "إحنا مستنيين الويك إند بفارغ الصبر." }],
+    3: [{ de: "Wir freuen uns auf das Wochenende.", ar: "نحن ننتظر عطلة نهاية الأسبوع بفارغ الصبر." }],
   },
   "a1-12": {
     0: [{ de: "Ich lese abends gern.", ar: "بحب أقرأ بالليل." }],
@@ -95,7 +95,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Wie wird das Wetter morgen?", ar: "كيف سيكون الجو غدًا؟" }],
   },
   "a1-15": {
-    0: [{ de: "Gehen Sie hier rechts.", ar: "خد يمين من هنا." }],
+    0: [{ de: "Gehen Sie hier rechts.", ar: "اتجه يمينًا من هنا." }],
     1: [{ de: "Die Toilette ist oben im ersten Stock.", ar: "الحمام فوق في الدور الأول." }],
     2: [{ de: "Das Café liegt zwischen dem Kino und der Schule.", ar: "الكافيه بين السينما والمدرسة." }],
     3: [{ de: "Kannst du das bitte wiederholen?", ar: "ممكن تعيدها لو سمحت؟" }],
@@ -113,7 +113,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Viele Leute zahlen heute mit Karte.", ar: "كثير من الناس يدفعون بالبطاقة اليوم." }],
   },
   "a1-18": {
-    0: [{ de: "Wir wollen heute draußen essen.", ar: "إحنا عايزين ناكل خارج اليوم." }],
+    0: [{ de: "Wir wollen heute draußen essen.", ar: "نريد أن نأكل خارج المنزل اليوم." }],
     1: [{ de: "Die Antwort ist richtig.", ar: "الإجابة صح." }],
     2: [{ de: "Ich muss den Vertrag heute unterschreiben.", ar: "لازم أمضي العقد اليوم." }],
     3: [{ de: "Was für ein Getränk möchten Sie?", ar: "ما حضرتك تريد أن تشرب؟" }],
@@ -132,12 +132,12 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-01": {
     0: [{ de: "Sie bewirbt sich um einen Platz im Kurs.", ar: "هي تتقدم على مقعد في الكورس." }],
-    1: [{ de: "Wir haben den ganzen Tag gearbeitet.", ar: "إحنا اشتغلنا طول اليوم." }],
+    1: [{ de: "Wir haben den ganzen Tag gearbeitet.", ar: "عملنا طوال اليوم." }],
     2: [{ de: "Seit wann wohnst du in Berlin?", ar: "ساكن في برلين من متى؟" }],
     3: [{ de: "Ich bleibe zu Hause, weil ich krank bin.", ar: "سأجلس في البيت لأنني مريض." }],
   },
   "a2-02": {
-    0: [{ de: "Wir haben die Wohnung für zwei Jahre gemietet.", ar: "إحنا أجرنا الشقة لمدة سنتين." }],
+    0: [{ de: "Wir haben die Wohnung für zwei Jahre gemietet.", ar: "استأجرنا الشقة لمدة سنتين." }],
     1: [{ de: "Ich brauche einen neuen Schrank.", ar: "أحتاج خزانة جديدة." }],
     2: [{ de: "Von Computern habe ich keine Ahnung.", ar: "أنا ماليش في الكمبيوتر." }],
     3: [{ de: "Das Badezimmer ist sehr klein.", ar: "الحمام صغير جداً." }],
@@ -163,7 +163,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-06": {
     0: [{ de: "Ich kaufe heute im Supermarkt ein.", ar: "سأشتري اليوم من السوبر ماركت." }],
     1: [{ de: "Ich habe das Programm heruntergeladen.", ar: "أنا نزّلت البرنامج." }],
-    2: [{ de: "Wir haben zwei Tickets bestellt.", ar: "إحنا طلبنا تذكرتين." }],
+    2: [{ de: "Wir haben zwei Tickets bestellt.", ar: "طلبنا تذكرتين." }],
     3: [{ de: "Dieses Handy ist wirklich preiswert.", ar: "سعر هذا الهاتف جيد فعلًا." }],
   },
   "a2-07": {
@@ -194,7 +194,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Ich habe das Rezept vergessen.", ar: "أنا نسيت الروشتة." }],
     1: [{ de: "Die Suppe schmeckt mir zu salzig.", ar: "الشوربة مالحة زيادة عليّا." }],
     2: [{ de: "Wir essen jeden Tag frisches Obst.", ar: "نحن نأكل فاكهة طازجة كل يوم." }],
-    3: [{ de: "Wir haben heute Tee getrunken.", ar: "إحنا شربنا شاي اليوم." }],
+    3: [{ de: "Wir haben heute Tee getrunken.", ar: "شربنا الشاي اليوم." }],
   },
   "a2-12": {
     0: [{ de: "Ich möchte deine Familie kennenlernen.", ar: "أريد أن أتعرف على عائلتك." }],
@@ -215,7 +215,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Ich brauche ein scharfes Messer.", ar: "أحتاج سكينًا حادًا." }],
   },
   "a2-15": {
-    0: [{ de: "Wir haben bis spät gefeiert.", ar: "إحنا احتفلنا لوقت متأخر." }],
+    0: [{ de: "Wir haben bis spät gefeiert.", ar: "احتفلنا حتى وقت متأخر." }],
     1: [{ de: "Sie sind im See geschwommen.", ar: "هم عاموا في البحيرة." }],
     2: [{ de: "Am Wochenende gehen wir ins Kino.", ar: "في عطلة نهاية الأسبوع سنذهب إلى السينما." }],
     3: [{ de: "Er hört gern klassische Musik.", ar: "هو يحب أن يسمع موسيقى كلاسيكية." }],
@@ -239,7 +239,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Diese Prüfung ist wirklich schwierig.", ar: "هذا الامتحان صعب فعلًا." }],
   },
   "a2-19": {
-    0: [{ de: "Wir sind gestern spät angekommen.", ar: "إحنا وصلنا متأخر أمس." }],
+    0: [{ de: "Wir sind gestern spät angekommen.", ar: "وصلنا متأخرين أمس." }],
     1: [{ de: "Ich habe die Rechnung schon abgegeben.", ar: "أنا سلّمت الفاتورة بالفعل." }],
     2: [{ de: "Er hat das Problem schnell erklärt.", ar: "هو شرح المشكلة بسرعة." }],
     3: [{ de: "Mach bitte das Licht aus.", ar: "اطفي النور لو سمحت." }],

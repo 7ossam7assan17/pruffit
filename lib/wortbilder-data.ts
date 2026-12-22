@@ -87,7 +87,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "arbeitszeit", wort: "Arbeitszeit", artikel: "die", plural: "Arbeitszeiten", arabisch: "وقت العمل", niveau: "B1", thema: "arbeit", icon: "uhr", beispiel: "Die Arbeitszeit beginnt um acht Uhr.", beispielAr: "وقت العمل يبدأ الساعة الثامنة." },
 
   // Gesundheit
-  { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
+  { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "أشعر بألم شديد في ظهري." },
 
   // Reisen
   { id: "fahrkarte", wort: "Fahrkarte", artikel: "die", plural: "Fahrkarten", arabisch: "تذكرة سفر", niveau: "A2", thema: "reisen", icon: "ticket", beispiel: "Eine Fahrkarte nach München kostet 25 Euro.", beispielAr: "التذكرة لميونخ بـ٢٥ يورو." },
