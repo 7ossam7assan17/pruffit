@@ -289,7 +289,7 @@ export default function PanelClient() {
       const { error } = await sb.from("exercises").update(body).eq("id", draft.id);
       setBusy(false);
       if (error) {
-        setStatus(`مش قادر أحفظ: ${error.message}`);
+        setStatus(`لا أستطيع الحفظ: ${error.message}`);
         return;
       }
       setRows((list) => list.map((row) => (row.id === draft.id ? { ...row, ...body } as ExerciseRow : row)));
@@ -299,7 +299,7 @@ export default function PanelClient() {
     const { data, error } = await sb.from("exercises").insert(body).select().single();
     setBusy(false);
     if (error) {
-      setStatus(`مش قادر أضيف: ${error.message}`);
+      setStatus(`لا أستطيع الإضافة: ${error.message}`);
       return;
     }
     setRows((list) => [...list, data as ExerciseRow]);
@@ -315,7 +315,7 @@ export default function PanelClient() {
     const { error } = await sb.from("exercises").delete().eq("id", draft.id);
     setBusy(false);
     if (error) {
-      setStatus(`مش قادر أمسح: ${error.message}`);
+      setStatus(`لا أستطيع الحذف: ${error.message}`);
       return;
     }
     setRows((list) => list.filter((row) => row.id !== draft.id));
@@ -335,7 +335,7 @@ export default function PanelClient() {
     return (
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
-        <p className="mt-4 text-slate-600">الصفحة دي لحساب واحد بس. سجّل الدخول الأول.</p>
+        <p className="mt-4 text-slate-600">هذه الصفحة لحساب واحد فقط. سجّل الدخول الأول.</p>
         <Link
           href="/login"
           className="mt-6 inline-flex rounded-xl bg-[var(--green-deep)] px-6 py-4 text-white hover:bg-[var(--green-lift)]"
@@ -351,7 +351,7 @@ export default function PanelClient() {
       <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
         <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
         <p className="mt-4 text-slate-600">
-          الحساب <span dir="ltr">{email}</span> مسجّل، بس مش من ضمن حسابات التأليف.
+          الحساب <span dir="ltr">{email}</span> مسجّل، لكنه ليس من ضمن حسابات التأليف.
         </p>
       </main>
     );
@@ -363,7 +363,7 @@ export default function PanelClient() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">لوحة التأليف</h1>
           <p className="mt-2 text-sm text-slate-500">
-            التمارين بتتحفظ في قاعدة البيانات. المنشور بس اللي بيظهر للناس.
+            التمارين بتتحفظ في قاعدة البيانات. المنشور فقط هو الذي يظهر للناس.
           </p>
         </div>
         <button
@@ -378,7 +378,7 @@ export default function PanelClient() {
         <aside className="space-y-4">
           {grouped.length === 0 && (
             <p className="rounded-2xl border border-dashed border-slate-300 p-4 text-sm text-slate-500">
-              مفيش تمارين في القاعدة لسه.
+              لا توجد تمارين في القاعدة بعد.
             </p>
           )}
           {grouped.map(([key, list]) => (
@@ -469,7 +469,7 @@ export default function PanelClient() {
               setCodeMessage("");
               const result = await createCodes(codePlan, codeCount, codeDays, codeUses);
               if (!result.ok) {
-                setCodeMessage(`مش قادر أولّد: ${result.reason ?? "خطأ"}`);
+                setCodeMessage(`لا أستطيع التوليد: ${result.reason ?? "خطأ"}`);
                 return;
               }
               setGenerated(result.codes ?? []);
@@ -517,7 +517,7 @@ export default function PanelClient() {
 
           {generated.length > 0 && (
             <div className="mt-4 rounded-xl bg-slate-50 p-4">
-              <p className="text-xs text-slate-500">انسخهم دلوقتي — مش هيتعرضوا تاني في الصفحة دي.</p>
+              <p className="text-xs text-slate-500">انسخهم الآن — لن يُعرضوا مرة أخرى في الصفحة دي.</p>
               <ul dir="ltr" className="mt-2 space-y-2 font-mono text-sm text-slate-800">
                 {generated.map((code) => (
                   <li key={code} className="flex items-center justify-between gap-2">
@@ -566,7 +566,7 @@ export default function PanelClient() {
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6">
-          <h2 className="text-lg font-semibold text-slate-900">الصوت — النهاردة</h2>
+          <h2 className="text-lg font-semibold text-slate-900">الصوت — اليوم</h2>
           <p className="mt-2 text-sm text-slate-500">
             {audioStats
               ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الكاش، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`

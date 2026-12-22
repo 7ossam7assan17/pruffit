@@ -94,7 +94,7 @@ export default function ResetPasswordClient() {
     const { error } = await sb.auth.updateUser({ password });
     if (error) {
       setPhase("ready");
-      setMessage(`مش قادر أحفظ كلمة السر: ${error.message}`);
+      setMessage(`لا أستطيع حفظ كلمة السر: ${error.message}`);
       return;
     }
     setPhase("done");

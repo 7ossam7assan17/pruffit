@@ -33,7 +33,7 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         <span>التاريخ</span>
         <span className="text-left text-[var(--ink)]">يوم ما تعدّي</span>
         <span>درجة PrüfFit</span>
-        <span className="text-left text-[var(--ink)]">60 من 100 أو أكتر</span>
+        <span className="text-left text-[var(--ink)]">60 من 100 أو أكثر</span>
       </div>
 
       <div className="mt-6 flex items-center justify-between gap-4">

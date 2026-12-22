@@ -91,7 +91,7 @@ export default function PlanCard() {
     <section className={`plan-card${settings ? "" : " plan-card-empty"}`} aria-label="خطة اليوم">
       <div className="plan-top">
         <div>
-          <h1 className="plan-title">خطتك النهاردة</h1>
+          <h1 className="plan-title">خطتك اليوم</h1>
           <p className="plan-line">
             {!ready ? (
               "نجهز خطة اليوم…"
@@ -116,7 +116,7 @@ export default function PlanCard() {
             className="plan-ring"
             style={{ background: `conic-gradient(#D8C48A 0 ${percent}%, rgba(255,255,255,0.12) ${percent}% 100%)` }}
             role="img"
-            aria-label={`خلصت ${percent}% من النهاردة`}
+            aria-label={`أنجزت ${percent}% من اليوم`}
           >
             <span>{percent}%</span>
           </div>
@@ -137,7 +137,7 @@ export default function PlanCard() {
         </div>
       ) : null}
 
-      {settings && streak > 1 ? <p className="plan-streak">{streak} أيام ورا بعض</p> : null}
+      {settings && streak > 1 ? <p className="plan-streak">{streak} أيام متتالية</p> : null}
 
       <Link href={settings ? (summary?.firstHref ?? "/mein-plan") : "/mein-plan"} className="plan-cta">
         {settings ? "اذهب إلى الجزء الذي توقفت عنده" : "اعمل خطتك"}

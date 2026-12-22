@@ -215,7 +215,7 @@ export default function Aussprache({
 
       {inApp && !error && (
         <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs leading-5 text-amber-900">
-          انت فاتح اللينك من جوه تطبيق (واتساب أو انستجرام). الميك مش بيشتغل جوه التطبيقات دي — اضغط على «…» فوق
+          أنت فاتح الرابط من داخل تطبيق (واتساب أو انستجرام). الميك مش بيشتغل جوه التطبيقات دي — اضغط على «…» فوق
           واختار «افتح في Safari»، وبعدها سجّل من هناك.
         </p>
       )}
@@ -245,9 +245,9 @@ export default function Aussprache({
             </summary>
             <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
               <li>لو اللينك مفتوح من واتساب أو انستجرام: اضغط «…» واختار «افتح في Safari».</li>
-              <li>في Safari دوس على «aA» جنب العنوان، بعدين «إعدادات الموقع»، بعدين الميكروفون، واختار «اسمح».</li>
-              <li>لو مش لاقيها: إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
-              <li>بعد السماح اعمل refresh للصفحة، وبعدين اضغط «سجّل نطقك» تاني.</li>
+              <li>في Safari دوس على «aA» جنب العنوان، ثم «إعدادات الموقع»، ثم الميكروفون، واختار «اسمح».</li>
+              <li>إن لم تجدها: إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
+              <li>بعد السماح اعمل refresh للصفحة، ثم اضغط «سجّل نطقك» تاني.</li>
             </ol>
           </details>
         </div>
@@ -276,7 +276,7 @@ export default function Aussprache({
 
           {result.verdict_ar && <p className="mt-2 text-xs leading-6 text-slate-700">{result.verdict_ar}</p>}
           <p className="mt-2 text-xs leading-5 text-slate-500">
-            التقدير ده من اللي الـAI سمعه في تسجيلك، مش تقييم رسمي من جوته.
+            هذا التقدير من الذي سمعه الـAI في تسجيلك، وليس تقييمًا رسميًا من جوته.
           </p>
 
           {result.words.length > 0 && (
@@ -305,7 +305,7 @@ export default function Aussprache({
                   {word.heard ? (
                     <span className="text-slate-500"> — طلعت <span dir="ltr">{word.heard}</span></span>
                   ) : (
-                    <span className="text-slate-500"> — مطلعتهاش خالص</span>
+                    <span className="text-slate-500"> — لم تنطقها إطلاقًا</span>
                   )}
                   {word.tip_ar ? ` · ${word.tip_ar}` : ""}
                 </p>
@@ -318,13 +318,13 @@ export default function Aussprache({
                 }}
                 className="mt-2 min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white hover:bg-slate-800"
               >
-                عيد اللي غلط بس
+                أعد ما هو خطأ فقط
               </button>
             </div>
           )}
 
           {wrong.length === 0 && (
-            <p className="mt-2 text-xs font-semibold text-emerald-700">كل الكلمات طلعت صح. جرّب جملة أطول بعدين.</p>
+            <p className="mt-2 text-xs font-semibold text-emerald-700">كل الكلمات طلعت صح. جرّب جملة أطول بعد ذلك.</p>
           )}
         </div>
       )}

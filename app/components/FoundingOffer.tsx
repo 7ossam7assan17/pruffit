@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import type { Plan } from "@/lib/plans";
 import { supabase } from "@/lib/supabase";
 
-// سعر واحد كبير، والرقم القديم مشطوب جنبه، والمدة مش هنا (فوق الكروت مرة واحدة).
+// سعر واحد كبير، والرقم القديم مشطوب جنبه، والمدة ليست هنا (فوق الكروت مرة واحدة).
 export default function FoundingOffer({ plan }: { plan: Plan }) {
   const [used, setUsed] = useState<number | null>(null);
   useEffect(() => {

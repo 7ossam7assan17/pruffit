@@ -146,7 +146,7 @@ export default function TapWords({
                 <p className="text-sm text-slate-800 leading-relaxed">{meaning}</p>
               ) : (
                 <p className="text-xs text-slate-500 leading-relaxed">
-                  مفيش معنى جاهز للكلمة دي في القاموس. جرّب الكلمة من غير نهاية (مثلاً Wohnung بدل Wohnungen).
+                  لا يوجد معنى جاهز لهذه الكلمة في القاموس. جرّب الكلمة من غير نهاية (مثلاً Wohnung بدل Wohnungen).
                 </p>
               )}
 

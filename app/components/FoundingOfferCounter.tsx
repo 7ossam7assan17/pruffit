@@ -53,7 +53,7 @@ export default function FoundingOfferCounter() {
     <section className="rounded-2xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-semibold text-slate-900">العرض التأسيسي</h2>
       {count === null ? (
-        <p className="mt-2 text-sm text-slate-600">العدد مش ظاهر دلوقتي. حدّث الصفحة قبل ما تأكد سعر.</p>
+        <p className="mt-2 text-sm text-slate-600">العدد غير ظاهر الآن. حدّث الصفحة قبل ما تأكد سعر.</p>
       ) : (
         <p className="mt-2 text-sm text-slate-700">
           {number.format(count)} من {number.format(offer.accountLimit)} حساب اتأكد له سعر {number.format(offer.priceEGP)} جنيه.

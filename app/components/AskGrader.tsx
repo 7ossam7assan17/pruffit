@@ -57,7 +57,7 @@ export default function AskGrader({
 
   return (
     <div className="rounded-2xl border border-slate-200 bg-slate-50/60 p-4">
-      <h2 className="font-bold text-sm text-slate-700 mb-2">اسأل المصحح ليه ده غلط</h2>
+      <h2 className="font-bold text-sm text-slate-700 mb-2">اسأل المصحح لماذا هذا خطأ</h2>
       <form onSubmit={ask} className="space-y-2">
         <input
           type="text"

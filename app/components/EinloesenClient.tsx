@@ -37,7 +37,7 @@ export default function EinloesenClient() {
     }
     setMessage(
       `اتفعّل. باقتك ${result.plan}` +
-        (result.expiresAt ? ` لحد ${new Date(result.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : "") +
+        (result.expiresAt ? ` حتى ${new Date(result.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : "") +
         ".",
     );
     setCode("");
@@ -61,12 +61,12 @@ export default function EinloesenClient() {
     <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
       <PageIntro kicker="AKTIVIERUNG" title="فعّل اشتراكك" lead="اكتب كود التفعيل الذي وصلك على واتساب بعد التحويل." />
       <p className="mt-2 text-sm text-slate-600">
-        مسجّل دخول بـ <span dir="ltr">{email}</span>. اكتب الكود اللي معاك.
+        مسجّل دخول بـ <span dir="ltr">{email}</span>. اكتب الكود الذي معك.
       </p>
 
       {access && access.plan !== "free" && (
         <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
-          عندك اشتراك شغّال دلوقتي ({access.plan}). الكود الجديد بيضيف المدة على نهاية الاشتراك الحالي.
+          لديك اشتراك شغّال الآن ({access.plan}). الكود الجديد يضيف المدة على نهاية الاشتراك الحالي.
         </p>
       )}
 
@@ -92,7 +92,7 @@ export default function EinloesenClient() {
       </form>
 
       <p className="mt-4 text-xs text-slate-500">
-        الكود بيشتغل مرة واحدة (أو حسب عدد الاستخدامات المحدد له)، ومش بيتحول لحساب تاني.
+        الكود يعمل مرة واحدة (أو حسب عدد الاستخدامات المحدد له)، ومش بيتحول لحساب تاني.
       </p>
       <TransferInstructions />
     </main>

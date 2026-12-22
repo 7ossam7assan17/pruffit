@@ -11,9 +11,9 @@ import { myAccess, type Access } from "@/lib/access";
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
 // page says that plainly and points at the activation code instead.
 
-// الباقة اللي بتظهر في السطر الأخضر بتتقرأ من نفس المصدر اللي بيحدد تاريخ
+// الباقة التي تظهر في السطر الأخضر تُقرأ من نفس المصدر اللي بيحدد تاريخ
 // الانتهاء: عدد الأيام الباقية بيتقارن بمدد الباقات المعرّفة في lib/plans.ts،
-// فلو الحساب 3 شهور بيكتب «3 شهور» مهما كانت القيمة الخام اللي راجعة من الداتابيز.
+// فلو كان الحساب 3 شهور يكتب «3 شهور» مهما كانت القيمة الخام اللي راجعة من الداتابيز.
 function planFromExpiry(expiresAt?: string): string | null {
   if (!expiresAt) return null;
   const ms = new Date(expiresAt).getTime() - Date.now();
@@ -48,7 +48,7 @@ export default function PreiseClient() {
       {subscribed && (
         <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
           اشتراكك شغّال: باقة {planFromExpiry(access?.expiresAt) ?? access?.plan}
-          {access?.expiresAt ? ` لحد ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
+          {access?.expiresAt ? ` حتى ${new Date(access.expiresAt).toLocaleDateString("ar-EG-u-nu-latn")}` : ""}.
         </p>
       )}
 
@@ -102,7 +102,7 @@ export default function PreiseClient() {
       </div>
 
       <p className="mt-4 text-xs text-slate-500">
-        الأسعار بالجنيه المصري. الاشتراك بيتفعّل على حسابك ومش بيتجدد تلقائيًا.
+        الأسعار بالجنيه المصري. الاشتراك يُفعّل على حسابك ولا يتجدد تلقائيًالقائيًا.
       </p>
 
       <TransferInstructions />

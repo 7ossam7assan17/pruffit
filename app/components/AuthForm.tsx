@@ -176,12 +176,12 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
             {isSignup ? (
               <>عندك حساب؟ <Link href="/login" className="text-[var(--green)] underline">ادخل</Link></>
             ) : (
-              <>لسه معندكش حساب؟ <Link href="/signup" className="text-[var(--green)] underline">اعمل حساب</Link></>
+              <>ليس لديك حساب بعد؟ <Link href="/signup" className="text-[var(--green)] underline">اعمل حساب</Link></>
             )}
           </p>
 
           <p className="text-xs text-slate-500 mt-4 leading-relaxed">
-            مش عايز حساب؟ كله شغال من غير تسجيل، وبطاقاتك بتتحفظ على جهازك بس.
+            لا تريد حسابًا؟ كل شيء يعمل دون تسجيل، وبطاقاتك تُحفظ على جهازك فقط.
           </p>
         </div>
       </div>

@@ -33,7 +33,7 @@ export default function EncouragementBand() {
           </p>
           <p className="mt-0.5 text-xs leading-6 text-[var(--muted)]">{line.ar}</p>
           <p className="mt-1 text-[11px] leading-5 text-[var(--muted)]">
-            الشهادة اللي بتشتغل عليها — نموذج توضيحي، مش شهادة جوته.
+            الشهادة التي تعمل عليها — نموذج توضيحي، ليست شهادة جوته.
           </p>
         </div>
       </div>

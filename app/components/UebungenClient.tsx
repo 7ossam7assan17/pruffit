@@ -193,7 +193,7 @@ export default function UebungenClient() {
       {error && <p className="mt-8 text-rose-700">مشكلة في التحميل: {error}</p>}
       {rows && rows.length === 0 && (
         <p className="mt-8 rounded-2xl border border-dashed border-slate-300 p-6 text-slate-500">
-          لسه مفيش تمارين منشورة. أول ما تنشر تمرين من اللوحة هيظهر هنا.
+          لا توجد تمارين منشورة بعد. أول ما تنشر تمرين من اللوحة هيظهر هنا.
         </p>
       )}
 

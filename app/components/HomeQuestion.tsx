@@ -98,12 +98,12 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
             أضعف نقطة: الجزء <span dir="ltr">{weakest.part}</span> — {weakest.topicAr}.{" "}
             <Link href={`/lesen#${weakest.testId}`} className="font-bold text-[var(--green)] underline">
-              افتح الجزء ده
+              افتح هذا الجزء
             </Link>
           </p>
         ) : null}
         <p className="mt-2 text-xs font-normal leading-6 text-slate-500">
-          ده مش امتحان رسمي ولا تقدير مستوى كامل. الاختبار الحقيقي 15 سؤال بيدور على مستواك من A1 لـB2.
+          هذا ليس امتحانًا رسميًا ولا تقدير مستوى كاملًا. الاختبار الحقيقي 15 سؤال بيدور على مستواك من A1 لـB2.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
           <Link href="/signup" className="flex min-h-11 items-center rounded-lg bg-[var(--green-deep)] px-6 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]">
@@ -199,7 +199,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
             onClick={next}
             className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] sm:w-auto"
           >
-            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "كمّل 3 أسئله وشوف مستواك" : "السؤال التالي"}
+            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "واصل 3 أسئلة وشاهد مستواك" : "السؤال التالي"}
           </button>
         </div>
       )}
