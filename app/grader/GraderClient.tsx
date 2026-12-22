@@ -284,13 +284,13 @@ export default function GraderClient() {
             <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
               موديول الكتابة في جوته <bdi dir="ltr">{moduleMinutes}</bdi> دقيقة للمهام كلها (
               <bdi dir="ltr">{TASK_MINUTES[level].map((m, i) => `Aufgabe ${i + 1}: ${m}`).join(" · ")}</bdi>).
-              المؤقت فوق بيبدأ من أول ما تكتب، وبيقف لو خلص الوقت — زي الامتحان.
+              المؤقت أعلاه يبدأ من أول ما تكتب، ويتوقف إن انتهى الوقت — مثل الامتحان.
               {secondsLeft === 0 ? "انتهى الوقت: واصل كما تشاء، لكن هذه ليست محاولة موقوتة." : ""}
             </p>
           )}
 
           <p className="text-xs leading-relaxed text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2">
-            الدرجة دي <strong>تدريب</strong>، مش درجة جوته. التصحيح مبني على معايير التقييم الأربعة اللي جوته بتقيس
+            هذه الدرجة <strong>تدريب</strong>، ليست درجة جوته. التصحيح مبني على معايير التقييم الأربعة التي تقيسها جوته
             بيها الكتابة، لكن الدرجة الرسمية بتتحسب بمصحح بشري وبطريقة مختلفة، فمتعتبرهاش نتيجة امتحان.
           </p>
 

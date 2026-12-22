@@ -27,7 +27,7 @@ export function BookStatus({ bookTo }: { bookTo: string }) {
   if (bookTo < today) {
     return <div className="text-xs text-slate-400">التسجيل قفل</div>;
   }
-  return <div className="text-xs text-emerald-700">لسه مفتوح</div>;
+  return <div className="text-xs text-emerald-700">ما زال مفتوحًا</div>;
 }
 
 export function OpenCount({ bookTos }: { bookTos: string[] }) {
@@ -43,7 +43,7 @@ export function OpenCount({ bookTos }: { bookTos: string[] }) {
   const open = bookTos.filter((item) => item >= today).length;
   return (
     <span className="rounded-full bg-[var(--icon-bg)] px-2 py-2 text-[var(--green)]">
-      لسه مفتوح للتسجيل: <span dir="ltr">{open}</span>
+      ما زال مفتوحًا للتسجيل: <span dir="ltr">{open}</span>
     </span>
   );
 }

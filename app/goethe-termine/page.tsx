@@ -67,7 +67,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
           <thead>
             <tr className="text-xs text-slate-500">
               <th className="pb-2 pl-2 font-normal">تاريخ الامتحان</th>
-              <th className="pb-2 pl-2 font-normal">آخر ميعاد للتسجيل</th>
+              <th className="pb-2 pl-2 font-normal">آخر موعد للتسجيل</th>
               <th className="pb-2 pl-2 font-normal">المكان</th>
               <th className="pb-2 pl-2 font-normal">باقي كام يوم</th>
             </tr>
@@ -103,7 +103,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
           href="/mein-plan"
           className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
-          ابدأ خطة من دلوقتي
+          ابدأ خطة من الآن
         </Link>
         <Link
           href="/pruefung"
@@ -188,8 +188,8 @@ export default async function GoetheTerminePage() {
         مواعيد امتحان جوته في مصر ورسومه
       </h1>
       <p className="mt-2 text-sm leading-7 text-slate-700">
-        دي مواعيد امتحانات معهد جوته المنشورة لمصر، بآخر ميعاد للتسجيل في كل موعد، والمكان، والرسوم
-        بالجنيه المصري. الأرقام كلها مسحوبة من بيانات المعهد نفسه مش من تقديرات، والصفحة بتوريك تاريخ
+        دي مواعيد امتحانات معهد جوته المنشورة لمصر، بآخر موعد للتسجيل في كل موعد، والمكان، والرسوم
+        بالجنيه المصري. الأرقام كلها مسحوبة من بيانات المعهد نفسه لا من تقديرات، والصفحة تُريك تاريخ
         آخر قراءة ليها.
       </p>
 
@@ -211,8 +211,8 @@ export default async function GoetheTerminePage() {
       {(!data.ok || stale) && (
         <div className="mt-4 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm leading-7 text-red-900">
           {data.ok
-            ? `المواعيد اللي تحت آخر تحديث ناجح ليها كان يوم ${updatedLabel} (${ageDays} يوم). المعهد بيغير المواعيد، فاتأكد من صفحته قبل ما تحجز.`
-            : `آخر محاولة تحديث للمواعيد فشلت، واللي معروض هو آخر نسخة ناجحة من يوم ${updatedLabel}. اتأكد من صفحة المعهد قبل ما تحجز.`}
+            ? `المواعيد أدناه كان آخر تحديث ناجح لها يوم ${updatedLabel} (${ageDays} يوم). المعهد يغيّر المواعيد، فتأكد من صفحةه قبل ما تحجز.`
+            : `آخر محاولة تحديث للمواعيد فشلت، والمعروض هو آخر نسخة ناجحة من يوم ${updatedLabel}. تأكد من صفحة المعهد قبل أن تحجزز.`}
         </div>
       )}
 
@@ -223,7 +223,7 @@ export default async function GoetheTerminePage() {
         <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (زي ما منشور في بيانات
         المعهد، والرسوم ممكن تتغير).
         <div className="mt-2 text-xs text-amber-800">
-          المواعيد والرسوم بتيجي من المعهد وبتتغير. اتأكد من صفحة المعهد الرسمية قبل ما تحوّل فلوس أو
+          المواعيد والرسوم بتيجي من المعهد وبتتغير. تأكد من صفحة المعهد الرسمية قبل أن تحوّل مالًا أو
           تحجز.
         </div>
       </div>
@@ -235,7 +235,7 @@ export default async function GoetheTerminePage() {
       })}
 
       <section className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700">
-        <h2 className="text-base font-bold text-slate-900">المصادر وإيه اللي متأكدين منه</h2>
+        <h2 className="text-base font-bold text-slate-900">المصادر وما نحن متأكدون منه</h2>
         <ul className="mt-2 list-disc space-y-2 pr-6">
           <li>
             المواعيد والرسوم ومواعيد قفل التسجيل من{" "}
@@ -257,21 +257,21 @@ export default async function GoetheTerminePage() {
           </li>
           <li>
             المكان مكتوب زي ما المعهد ناشره بالظبط: <span dir="ltr">Dokki</span> (الدقي، القاهرة) و
-            <span dir="ltr"> Hurghada</span> (الغردقة). لو المعهد ضاف فرع تاني، هيظهر في الصفحة دي بعد
-            التحديث الجاي.
+            <span dir="ltr"> Hurghada</span> (الغردقة). إن أضاف المعهد فرعًا آخر، فسيظهر في هذه الصفحة بعد
+            التحديث القادم.
           </li>
           <li>
-            عدد الأيام اللي فاضلة بيتحسب على جهازك من تاريخ الامتحان، فممكن يختلف يوم لو سافرت في
+            عدد الأيام المتبقية يُحسب على جهازك من تاريخ الامتحان، فقد يختلف يومًا إن سافرت في
             توقيت تاني.
           </li>
           <li>
-            الأسعار اللي فوق هي رسوم الامتحان المنشورة بس، ومش بتشمل أي رسوم إضافية أو شحن من المعهد.
+            الأسعار أعلاه هي رسوم الامتحان المنشورة فقط، ولا تشمل أي رسوم إضافية أو شحن من المعهد.
           </li>
         </ul>
       </section>
 
       <p className="mt-6 text-xs text-slate-500">
-        PrüfFit منصة تدريب مستقلة، ومش تابعة لمعهد جوته. المواعيد والرسوم هنا منقولة من المعهد للعرض
+        PrüfFit منصة تدريب مستقلة، وغير تابعة لمعهد جوته. المواعيد والرسوم هنا منقولة من المعهد للعرض
         بس، والحجز بيتم عند المعهد نفسه.
       </p>
     </main>

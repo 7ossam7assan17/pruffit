@@ -264,8 +264,8 @@ export default function GespraechClient() {
                 <div>
                   <h1 className="text-lg font-bold mb-2">دروس المحادثة</h1>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    مواقف حقيقية من الحياة في ألمانيا. الـAI بيلعب الطرف التاني بالألماني، وانت بترد بصوتك، وهو بيرد
-                    عليك في الشخصية زي ما بيحصل فعلاً. في الآخر بتاخد تصحيح كامل: الموقف اتعمل ولا لأ، وكل غلطة
+                    مواقف حقيقية من الحياة في ألمانيا. الـAI يلعب الطرف الآخر بالألمانية، وأنت ترد بصوتك، وهو يرد
+                    عليك في الشخصية كما يحدث فعلًا. في الآخر تأخذ تصحيحًا كاملًا: هل تم الموقف أم لا، وكل خطأ
                     بالصح بتاعها.
                   </p>
                 </div>
@@ -320,7 +320,7 @@ export default function GespraechClient() {
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft space-y-4">
               {audioDown && (
                 <p className="rounded-xl bg-amber-50 px-4 py-2 text-xs text-amber-800 text-center">
-                  الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.
+                  الصوت غير متاح الآن، النص مكتوب أسفل — واصل عاديًا.
                 </p>
               )}
               {history.map((item, index) => (
@@ -419,7 +419,7 @@ export default function GespraechClient() {
 
               {error && <p className="text-xs text-red-600 mt-4">{error}</p>}
               <p className="text-xs text-slate-400 mt-4 leading-relaxed">
-                اتكلم ألماني بس. الطرف التاني مش بيصحح في النص — التصحيح كله في الآخر عشان تفضل في جو المحادثة.
+                اتكلم ألماني بس. الطرف الآخر لا يصحح في النص — التصحيح كله في الآخر لتبقى في جو المحادثة.
               </p>
             </div>
           </div>
@@ -437,7 +437,7 @@ export default function GespraechClient() {
                 </span>
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">
-                دي درجة تدريب على موقف واحد، مش درجة جوته.
+                هذه درجة تدريب على موقف واحد، ليست درجة جوته.
               </p>
               {result.scene_ar && (
                 <p className="text-sm text-slate-700 leading-relaxed mt-4 bg-slate-50 rounded-xl p-4">{result.scene_ar}</p>

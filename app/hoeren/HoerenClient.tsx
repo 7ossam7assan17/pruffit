@@ -299,11 +299,11 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                 {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص ${level}، كل نص تسمعه مرتين`}
               </p>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-                كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تجاوب أسئلة النص دوس «صحّح إجاباتك» بتاعه عشان تشوف الصح والغلط والشرح ونص الاستماع — وباقي النصوص تفضل مفتوحة زي ما هي.
+                كل نص معاه سؤالين. استخدم زر التشغيل مرتين بس زي الامتحان، وبعد ما تجاوب أسئلة النص اضغط «صحّح إجاباتك» الخاص به لترىلصح والغلط والشرح ونص الاستماع — وباقي النصوص تفضل مفتوحة زي ما هي.
               </p>
               {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
-                  النصوص دي من تأليفنا على نمط امتحان {level}، مش تسجيلات جوته الرسمية. النصوص اللي تسجيلها لسه مش مرفوع بنقراها بصوت الجهاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
+                  هذه النصوص من تأليفنا على نمط امتحان {level}، مش تسجيلات جوته الرسمية. النصوص التي لم يُرفع تسجيلها بعد نقرأها بصوت الجهازاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>
               )}
             </div>
@@ -329,7 +329,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
               </span>
               {submittedTexts.length < texts.length && (
                 <span className="mt-1 block text-xs text-slate-500">
-                  فاضل {texts.length - submittedTexts.length} نص لسه ما اتصححش.
+                  يتبقى {texts.length - submittedTexts.length} نص لم يُصحح بعد.
                 </span>
               )}
             </div>
@@ -555,7 +555,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                               }
                               className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                             >
-                              السؤال اللي بعده
+                              السؤال التالي
                             </button>
                           )}
                         </div>
@@ -568,7 +568,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                   <div className="mt-4">
                     {answeredInPart(text) === 0 ? (
                       <p className="text-xs text-slate-500">
-                        جاوب سؤال واحد على الأقل في النص ده عشان تصححه.
+                        أجب عن سؤال واحد على الأقل في هذا النص لتصححه.
                       </p>
                     ) : (
                       <button
@@ -584,7 +584,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                     )}
                     {confirmPart === text.id && (
                       <div className="mt-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-6 text-amber-900">
-                        فاضل {unansweredInPart(text)} من غير إجابة، وهيتحسبوا غلط. تصحح برضه؟
+                        يتبقى {unansweredInPart(text)} دون إجابة، وستُحسب خطأ. أتصحح أيضًا؟
                         <div className="mt-2 flex flex-wrap gap-2">
                           <button
                             type="button"
@@ -608,7 +608,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
 
                 {done && (
                   <div className="mt-4">
-                    <h3 className="text-xs font-bold text-slate-500 mb-2">النص اللي اتسمع:</h3>
+                    <h3 className="text-xs font-bold text-slate-500 mb-2">النص الذي سُمع:</h3>
                     <TapWords
                       text={text.transcript_de}
                       className="text-sm leading-relaxed text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-4"

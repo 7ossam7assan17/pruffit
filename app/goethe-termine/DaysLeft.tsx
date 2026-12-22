@@ -27,7 +27,7 @@ export default function DaysLeft({ date }: { date: string }) {
     return <span className="text-xs text-slate-400">الموعد عدّى</span>;
   }
   if (days === 0) {
-    return <span className="text-xs font-bold text-red-600">النهاردة</span>;
+    return <span className="text-xs font-bold text-red-600">اليوم</span>;
   }
   return (
     <span className={`text-xs font-bold ${days <= 30 ? "text-amber-700" : "text-slate-700"}`}>

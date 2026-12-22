@@ -264,7 +264,7 @@ export default function GrammatikClient() {
 
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
         <span className="flex items-center gap-2">
-          <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لسه ما جربتهاش
+          <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لم تجربه بعد
         </span>
         <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-rose-600 bg-rose-100" /> تحت ٤٠٪
@@ -443,7 +443,7 @@ export default function GrammatikClient() {
             </div>
 
             <h3 className="mt-4 text-sm font-semibold text-slate-900">تدريبات</h3>
-            <p className="text-xs text-slate-500">الشرح والتدريبات دي من {LEIL_DE}.</p>
+            <p className="text-xs text-slate-500">هذا الشرح والتدريبات من {LEIL_DE}.</p>
             <div className="mt-2">
               {openNode.uebungen.length > 0 && (() => {
                 const total = openNode.uebungen.length;
@@ -519,7 +519,7 @@ export default function GrammatikClient() {
                           onClick={() => setExIndex((value) => Math.min(total - 1, value + 1))}
                           className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                         >
-                          التمرين اللي بعده
+                          التمرين التالي
                         </button>
                       )}
                       {answered && shown === total - 1 && (
