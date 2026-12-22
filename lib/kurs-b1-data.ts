@@ -4419,7 +4419,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Mein Laptop startet nicht mehr.",
-          "ar": "اللابتوب مش بيفتح تاني."
+          "ar": "اللابتوب لا يفتح مرة أخرى."
         },
         {
           "speaker": "A",
@@ -4444,12 +4444,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Dann bringen Sie ihn morgen vorbei.",
-          "ar": "يبقى هاته غدًا."
+          "ar": "إذن أحضره غدًا."
         },
         {
           "speaker": "B",
           "de": "Wie lange dauert die Reparatur?",
-          "ar": "التصليح بياخد قد إيه؟"
+          "ar": "كم يستغرق الإصلاح؟"
         },
         {
           "speaker": "A",
@@ -4461,11 +4461,11 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل funktionieren والفعل installieren من أفعال -ieren، ففي الماضي التام بيبقوا hat funktioniert / hat installiert بدون ge.",
+        "punktAr": "الفعل funktionieren والفعل installieren من أفعال -ieren، ففي الماضي التام يصبحان hat funktioniert / hat installiert بدون ge.",
         "beispiele": [
           {
             "de": "Das digitale Gerät hat sofort funktioniert.",
-            "ar": "الجهاز الرقمي اشتغل فوراً."
+            "ar": "بدأ الجهاز الرقمي العمل فورًا."
           },
           {
             "de": "Er hat das Programm gestern installiert.",
@@ -4487,11 +4487,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل auffordern معناه يطلب من شخص بحزم، وبيجي بعده غالباً جملة بـ zu + Infinitiv.",
+        "punktAr": "الفعل auffordern معناه يطلب من شخص بحزم، ويأتي بعده غالبًا جملة بـ zu + Infinitiv.",
         "beispiele": [
           {
             "de": "Die Chefin fordert ihn auf, pünktlich zu sein.",
-            "ar": "المديرة بتطلب منه يكون في المعاد."
+            "ar": "المديرة تطلب منه أن يكون في الموعد."
           },
           {
             "de": "Er forderte mich auf, ruhig zu atmen.",
@@ -4504,11 +4504,11 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Auf dem Bildschirm gibt es einen kleinen Fehler.",
-            "ar": "على الشاشة فيه خطأ صغير."
+            "ar": "على الشاشة خطأ صغير."
           },
           {
             "de": "Das ist eine moderne Art von Technik.",
-            "ar": "ده نوع حديث من التكنولوجيا."
+            "ar": "هذا نوع حديث من التكنولوجيا."
           }
         ]
       }
@@ -4568,10 +4568,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Apotheke ده مكان بيع الدواء",
+          "Apotheke هذا مكان بيع الدواء",
           "",
           "Aprikose نوع فاكهة",
-          "Architektin دي مهندسة مباني"
+          "Architektin هي مهندسة مباني"
         ],
         "typ": "wort"
       },
@@ -4615,8 +4615,8 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "الملف محتوى رقمي مش سطح العرض",
-          "المكنة مش الجزء اللي بتشوف عليه الصورة",
+          "الملف محتوى رقمي لا سطح العرض",
+          "الماكينة ليست الجزء الذي ترى عليه الصورة",
           "Asyl معناها لجوء سياسي"
         ],
         "typ": "wort"
@@ -4637,9 +4637,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Technik مش محل بيع دواء",
-          "Programm ده سوفتوير",
-          "Fehler يعني غلطة",
+          "Technik ليست محل بيع دواء",
+          "Programm هذا سوفتوير",
+          "Fehler تعني خطأ",
           ""
         ],
         "typ": "wort"
@@ -4660,7 +4660,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الأفعال المنتهية بـ -ieren مش بتاخد ge",
+          "الأفعال المنتهية بـ -ieren لا تأخذ ge",
           "هذا Präteritum لا Perfekt",
           "",
           "مع hat لازم Partizip II"
@@ -4685,8 +4685,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "هذا تصريف ich لا er",
-          "Er مفرد مش جمع",
-          "installieren بياخد haben مش sein"
+          "Er مفرد لا جمع",
+          "installieren يأخذ haben لا sein"
         ],
         "typ": "regel"
       },
@@ -4709,7 +4709,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "anfordern معناه يطلب مستند أو إمداد",
           "abfodern معناه يطالب بتحويل أو دفع",
-          "الصح هنا auffordern يعني يطلب من شخص سلوك"
+          "الصواب هنا أن auffordern تعني يطلب من شخص سلوكًا"
         ],
         "typ": "regel"
       },
@@ -4722,16 +4722,16 @@ export const KURS_B1: KursLektion[] = [
           "Die Datei wird gelöscht"
         ],
         "optionsAr": [
-          "المكنة بتعمل دوشة",
-          "بيظهر خطأ على الشاشة",
-          "الكمبيوتر بيطفي خالص",
-          "الملف بيتمسح"
+          "الماكينة تُحدث ضجيجًا",
+          "تظهر رسالة خطأ على الشاشة",
+          "الكمبيوتر ينطفئ تمامًا",
+          "الملف يُمحى"
         ],
         "correct": 1,
         "whyWrong": [
-          "المكنة بتاعت المكتب بس لطباعة المخططات",
+          "ماكينة المكتب مخصصة فقط لطباعة المخططات",
           "",
-          "ما قالتش إن الجهاز بيطفي",
+          "لم تقل إن الجهاز ينطفئ",
           "ما اتمسحش أي ملف"
         ],
         "typ": "dialog"
@@ -4745,10 +4745,10 @@ export const KURS_B1: KursLektion[] = [
           "Sie sucht eine Bedienungsanleitung"
         ],
         "optionsAr": [
-          "عايزة تشتري مشمش",
-          "محتاجة حاجة لزورها",
-          "هتقابل المهندسة المعمارية",
-          "بتدور على كتيب استخدام"
+          "تريد أن تشتري مشمشًا",
+          "تحتاج شيئًا لحلقها",
+          "ستقابل المهندسة المعمارية",
+          "تبحث عن كتيب استخدام"
         ],
         "correct": 1,
         "whyWrong": [
@@ -4776,7 +4776,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف er/ihr مش du",
+          "هذا تصريف er/ihr لا du",
           "بعد -tm لازم e زيادة قبل -st",
           "هذا تصريف ich لا du"
         ],
@@ -4853,22 +4853,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du gehört, dass die Gruppe auch ein altes Stück aus der Literatur aufführen wird?",
-          "ar": "سمعت إن الفرقة هتعرض كمان عمل قديم من الأدب؟"
+          "ar": "هل سمعت أن الفرقة ستعرض أيضًا عملًا قديمًا من الأدب؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich habe gestern im Radio einen interessanten Beitrag über diese Kultur gehört.",
-          "ar": "أيوه، سمعت أمس في الراديو فقرة حلوة عن الثقافة دي."
+          "ar": "نعم، سمعت أمس في الراديو فقرة جميلة عن هذه الثقافة."
         },
         {
           "speaker": "A",
           "de": "Ich muss aber noch mein Zimmer aufräumen und eine wichtige Aufgabe für den Kurs machen.",
-          "ar": "بس لسه لازم أرتّب أوضتي وأعمل مهمة مهمة للكورس."
+          "ar": "لكن ما زال عليّ أن أرتّب غرفتي وأنجز مهمة مهمة للدورة."
         },
         {
           "speaker": "B",
           "de": "Pass auf, dass du nicht zu früh aufgibst! Wenn du aufmerksam bist, schaffst du das schnell.",
-          "ar": "خلي بالك ما تستسلمش مبكرًا! لو كنت مركز هتخلص ده بسرعة."
+          "ar": "احرص على ألا تستسلم مبكرًا! لو كنت مركزًا ستنهي هذا بسرعة."
         },
         {
           "speaker": "A",
@@ -4878,7 +4878,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Natürlich! Ich muss jetzt nur noch mein Handy aufladen, weil der Akku fast leer ist.",
-          "ar": "طبعاً! الآن بس لازم أشحن موبايلي عشان البطارية قربت تفضى."
+          "ar": "طبعًا! الآن فقط يجب أن أشحن هاتفي لأن البطارية كادت تفرغ."
         },
         {
           "speaker": "A",
@@ -4895,12 +4895,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gibt es noch Karten für das Konzert?",
-          "ar": "في تذاكر لسه للحفلة؟"
+          "ar": "هل ما زالت هناك تذاكر للحفلة؟"
         },
         {
           "speaker": "B",
           "de": "Ja, aber nur noch hinten.",
-          "ar": "أيوه، بس ورا بس."
+          "ar": "نعم، لكن في الخلف فقط."
         },
         {
           "speaker": "A",
@@ -4915,7 +4915,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wann beginnt das Konzert?",
-          "ar": "الحفلة بتبدأ إمتى؟"
+          "ar": "متى تبدأ الحفلة؟"
         },
         {
           "speaker": "B",
@@ -4925,7 +4925,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich nehme zwei Karten.",
-          "ar": "هاخد تذكرتين."
+          "ar": "سآخذ تذكرتين."
         },
         {
           "speaker": "B",
@@ -4937,7 +4937,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل aufhören بياخد mit + Dativ لما نقول نبطّل حاجة، وبيجي بعده zu + Infinitiv لو فعل.",
+        "punktAr": "الفعل aufhören يأخذ mit + Dativ حين نقول نتوقف عن شيء، ويأتي بعده zu + Infinitiv لو كان فعلًا.",
         "beispiele": [
           {
             "de": "Er hört endlich mit dem Rauchen auf.",
@@ -4950,7 +4950,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل aufstehen بياخد sein في الماضي التام لأنه تغيير في الحالة/الوضعية.",
+        "punktAr": "الفعل aufstehen يأخذ sein في الماضي التام لأنه تغيير في الحالة/الوضعية.",
         "beispiele": [
           {
             "de": "Wir sind am Samstag früh aufgestanden.",
@@ -4958,7 +4958,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Stehst du jeden Tag um sieben auf?",
-            "ar": "بتصحى كل يوم الساعة سبعة؟"
+            "ar": "هل تستيقظ كل يوم الساعة السابعة؟"
           }
         ]
       },
@@ -4976,7 +4976,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich aufregen انعكاسي وبياخد über + Akkusativ لتحديد سبب العصبية.",
+        "punktAr": "الفعل sich aufregen انعكاسي ويأخذ über + Akkusativ لتحديد سبب العصبية.",
         "beispiele": [
           {
             "de": "Reg dich nicht über den Film auf!",
@@ -4984,7 +4984,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Er regt sich oft über laute Musik auf.",
-            "ar": "هو بيتعصب كتير من الموسيقى العالية."
+            "ar": "هو يتعصب كثيرًا من الموسيقى العالية."
           }
         ]
       }
@@ -5045,7 +5045,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "buchen يعني تحجز تذكرة أو غرفة",
+          "buchen تعني تحجز تذكرة أو غرفة",
           "aufladen لشحن البطارية",
           "aufräumen لترتيب الأوضة"
         ],
@@ -5090,10 +5090,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Aufgabe ده واجب أو تمرين",
+          "Aufgabe هذا واجب أو تمرين",
           "",
-          "الكتاب فيه نصوص مش صالات عرض",
-          "Auftrag ده طلب أو تكليف شغل"
+          "الكتاب فيه نصوص لا صالات عرض",
+          "Auftrag هذا طلب أو تكليف عمل"
         ],
         "typ": "wort"
       },
@@ -5113,10 +5113,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "aufpassen يعني تاخد بالك",
-          "auflösen يعني تحلّ عقدة أو تجمّع",
+          "aufpassen تعني تنتبه",
+          "auflösen تعني تحلّ عقدة أو تجمّع",
           "",
-          "aufstehen يعني تقف أو تصحى"
+          "aufstehen تعني تقف أو تستيقظ"
         ],
         "typ": "wort"
       },
@@ -5161,7 +5161,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "هذا Präteritum لا Perfekt",
           "مع hat لازم Partizip II",
-          "التذاكر بتتحجز مش بتتهجّى",
+          "التذاكر تُحجز لا تُتهجّى",
           ""
         ],
         "typ": "regel"
@@ -5182,8 +5182,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "von مش حرف الجر الصحيح هنا",
-          "aus مش بتيجي مع aufregen",
+          "von ليس حرف الجر الصحيح هنا",
+          "aus لا تأتي مع aufregen",
           "sich aufregen بياخد دايماً über + Akkusativ",
           ""
         ],
@@ -6684,7 +6684,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف er/ihr مش du",
+          "هذا تصريف er/ihr لا du",
           "",
           "مع -d في آخر الجذر لازم e زيادة قبل -st",
           "هذا تصريف ich لا du"
@@ -7045,7 +7045,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الأفعال المنتهية بـ -ieren مش بتاخد ge",
+          "الأفعال المنتهية بـ -ieren لا تأخذ ge",
           "مع hat لازم Partizip II",
           "",
           "هذا Präteritum لا Perfekt"
@@ -7546,7 +7546,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "المفرد الغائب بياخد hat",
-          "Er مفرد مش جمع",
+          "Er مفرد لا جمع",
           "vergessen بياخد haben مش sein"
         ],
         "typ": "regel"
@@ -8483,7 +8483,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Er مفرد مش جمع",
+          "Er مفرد لا جمع",
           "المفرد الغائب بياخد hat",
           "",
           "bekommen بياخد haben مش sein في الماضي"
