@@ -914,7 +914,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Freizeit",
         titelAr: "الحوار ١ — الدعوة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-15a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Amira! Danke für die schöne Einladung zu deiner Feier!", ar: "أهلاً يا أميرة! شكراً على الدعوة الحلوة لحفلتك!" },
         { speaker: "B", de: "Sehr gerne! Wir feiern ein großes Fest mit guter Musik im Park.", ar: "بكل سرور! هنعمل احتفال كبير بمزيكا حلوة في الحديقة." },
@@ -929,7 +929,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Im Fitnessstudio",
         titelAr: "الحوار ٢ — الجيم والسينما",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-15b.webp",
         zeilen: [
         { speaker: "A", de: "Was machst du heute Nachmittag?", ar: "هتعمل إيه النهاردة بعد الضهر؟" },
         { speaker: "B", de: "Ich gehe ins Fitnessstudio.", ar: "هروح الجيم." },
