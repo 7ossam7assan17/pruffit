@@ -15,7 +15,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Das Alphabet",
         titelAr: "الحوار ١ — الحروف والأرقام",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-00a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Wie heißen Sie?", ar: "نهارك سعيد! اسم حضرتك إيه؟" },
         { speaker: "B", de: "Ich heiße Karim. Mein Name ist Karim Mansour.", ar: "اسمي كريم. اسمي كريم منصور." },
@@ -32,7 +32,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Der Name wird buchstabiert",
         titelAr: "الحوار ٢ — تهجئة الاسم",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-00b.webp",
         zeilen: [
         { speaker: "A", de: "Wie schreibt man Ihren Namen?", ar: "اسمك بيتكتب إزاي؟" },
         { speaker: "B", de: "H-A-S-S-A-N.", ar: "إتش-إيه-إس-إس-إيه-إن." },
@@ -172,7 +172,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "An der Rezeption",
         titelAr: "الحوار ١ — استقبال الكورس",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-01a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Ich bin Leila Hassan.", ar: "صباح الخير! أنا ليلى حسن." },
         { speaker: "B", de: "Guten Morgen. Ich bin Tobias Kern.", ar: "صباح الخير. أنا توبياس كيرن." },
@@ -187,7 +187,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Am nächsten Morgen",
         titelAr: "الحوار ٢ — تاني يوم",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-01b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich bin wieder da.", ar: "نهارك سعيد! أنا رجعت." },
         { speaker: "B", de: "Hallo Frau Hassan. Wie war der erste Tag?", ar: "أهلاً يا مدام حسن. أول يوم كان إزاي؟" },
@@ -304,7 +304,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Das Foto",
         titelAr: "الحوار ١ — صورة العيلة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-02a.webp",
         zeilen: [
                 { speaker: "A", de: "Wer ist das auf dem Foto?", ar: "مين اللي في الصورة دي؟" },
                 { speaker: "B", de: "Das ist meine Familie.", ar: "دي عيلتي." },
@@ -317,7 +317,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Bruder, Schwester, Kinder",
         titelAr: "الحوار ٢ — الأخوات والأطفال",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-02b.webp",
         zeilen: [
                 { speaker: "A", de: "Hast du auch einen Bruder oder eine Schwester?", ar: "عندك أخ أو أخت كمان؟" },
                 { speaker: "B", de: "Ich habe eine Schwester. Ihr Ehemann ist Hausmann und kocht toll.", ar: "عندي أخت. جوزها متفرغ للبيت وبيطبخ تحفة." },
@@ -365,7 +365,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Szene 1",
         titelAr: "الحوار ١ — معاينة الشقة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-03a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Sie möchten die Wohnung mieten, richtig?", ar: "نهارك سعيد! حضرتك عايز تأجر الشقة، صح؟" },
         { speaker: "B", de: "Ja, genau. Gibt es hier einen Aufzug oder nur eine Treppe?", ar: "أيوه بالظبط. فيه هنا أسانسير ولا سلم بس؟" },
@@ -382,7 +382,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Szene 2",
         titelAr: "الحوار ٢ — الإيجار والتأمين",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-03b.webp",
         zeilen: [
         { speaker: "B", de: "Wie hoch ist die Miete?", ar: "الإيجار كام؟" },
         { speaker: "A", de: "Achthundert Euro im Monat.", ar: "تمنميت يورو في الشهر." },
@@ -432,7 +432,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Szene 1",
         titelAr: "الحوار ١ — إيه اللي هنعمله النهاردة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-04a.webp",
         zeilen: [
         { speaker: "A", de: "Ich habe großen Hunger! Wollen wir zur Bäckerei gehen?", ar: "أنا جعان جداً! تحب نروح الفرن؟" },
         { speaker: "B", de: "Ja, super Idee! Ich habe auch Durst und möchte einen Kaffee.", ar: "أيوه فكرة جامدة! أنا عطشان كمان وعايز قهوة." },
@@ -449,7 +449,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Szene 2",
         titelAr: "الحوار ٢ — في المخبز",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-04b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Was möchten Sie?", ar: "صباح الخير! تحب حاجة إيه؟" },
         { speaker: "B", de: "Zwei Brötchen und ein Brot, bitte.", ar: "اتنين عيش صغير وعيشة كبيرة لو سمحت." },
@@ -499,7 +499,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Geschäft",
         titelAr: "الحوار ١ — في المحل",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-05a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Kann ich Ihnen in diesem Geschäft helfen?", ar: "نهارك سعيد! أقدر أساعد حضرتك في المحل ده؟" },
         { speaker: "B", de: "Ja, ich möchte eine Flasche Wein und etwas Käse kaufen.", ar: "أيوه، عايز أشتري إزازة نبيذ وشوية جبنة." },
@@ -518,7 +518,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "An der Kasse",
         titelAr: "الحوار ٢ — عند الكاشير",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-05b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Zusammen oder getrennt?", ar: "نهارك سعيد! مع بعض ولا كل واحد لوحده؟" },
         { speaker: "B", de: "Zusammen, bitte.", ar: "مع بعض لو سمحت." },
@@ -568,7 +568,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Praktikum",
         titelAr: "الحوار ١ — في التدريب",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-06a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Tarek! Hast du schon einen neuen Job gefunden?", ar: "أهلاً يا طارق! لقيت شغل جديد خلاص؟" },
         { speaker: "B", de: "Ja! Ich mache seit Montag ein Praktikum bei einer großen Firma.", ar: "أيوه! بعمل تدريب عملي في شركة كبيرة من يوم الإتنين." },
@@ -587,7 +587,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Der erste Arbeitstag",
         titelAr: "الحوار ٢ — أول يوم شغل",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-06b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Morgen! Ich bin neu hier.", ar: "صباح الخير! أنا جديد هنا." },
         { speaker: "A", de: "Willkommen! Ich zeige Ihnen alles.", ar: "أهلاً بيك! هوريك كل حاجة." },
@@ -637,7 +637,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Kurs",
         titelAr: "الحوار ١ — في الكورس",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-07a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Wann fängt der Deutschkurs heute an?", ar: "صباح الخير! كورس الألماني بيبدأ إمتى النهاردة؟" },
         { speaker: "B", de: "Um neun Uhr. Wir haben heute eine wichtige Aufgabe im Buch.", ar: "الساعة تسعة. عندنا النهاردة تمرين مهم في الكتاب." },
@@ -655,7 +655,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Klassenzimmer",
         titelAr: "الحوار ٢ — في الفصل",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-07b.webp",
         zeilen: [
         { speaker: "A", de: "Entschuldigung, ist der Platz frei?", ar: "لو سمحت، المكان ده فاضي؟" },
         { speaker: "B", de: "Ja, bitte. Sind Sie neu im Kurs?", ar: "أيوه، اتفضل. حضرتك جديد في الكورس؟" },
@@ -705,7 +705,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Auf dem Amt",
         titelAr: "الحوار ١ — الأوراق والاستمارة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-08a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich möchte meine neue Wohnung hier anmelden.", ar: "نهارك سعيد! عايز أسجّل شقتي الجديدة هنا." },
         { speaker: "B", de: "Gerne! Haben Sie Ihren Pass und das Formular dabei?", ar: "بكل سرور! مع حضرتك الباسبور والاستمارة؟" },
@@ -722,7 +722,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Ein Termin beim Amt",
         titelAr: "الحوار ٢ — موعد في المصلحة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-08b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich brauche einen Termin.", ar: "نهارك سعيد! محتاج ميعاد." },
         { speaker: "A", de: "Worum geht es?", ar: "الموضوع عن إيه؟" },
@@ -772,7 +772,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Am Bahnhof",
         titelAr: "الحوار ١ — في المحطة",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-09a.webp",
         zeilen: [
         { speaker: "A", de: "Entschuldigung, wann fährt der nächste Zug zum Flughafen ab?", ar: "لو سمحت، القطر الجاي للمطار بيقوم إمتى؟" },
         { speaker: "B", de: "Der Zug fährt um zehn Uhr ab. Die Ankunft ist um elf.", ar: "القطر بيقوم الساعة عشرة. الوصول الساعة حداشر." },
@@ -789,7 +789,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Die Fahrkarte",
         titelAr: "الحوار ٢ — تذكرة القطر",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-09b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Wann fährt der nächste Zug?", ar: "نهارك سعيد! القطر الجاي بيقوم إمتى؟" },
         { speaker: "B", de: "Um vierzehn Uhr zwanzig.", ar: "الساعة اتنين وعشرين بالظهر." },
@@ -838,7 +838,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Beim Arzt",
         titelAr: "الحوار ١ — عند الدكتور",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-10a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag, Herr Doktor! Ich fühle mich sehr krank.", ar: "نهارك سعيد يا دكتور! أنا حاسس إني عيان جداً." },
         { speaker: "B", de: "Was tut Ihnen weh?", ar: "إيه اللي واجعك؟" },
@@ -853,7 +853,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "In der Apotheke",
         titelAr: "الحوار ٢ — في الصيدلية",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-10b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich habe ein Rezept.", ar: "نهارك سعيد! معايا روشتة." },
         { speaker: "A", de: "Bitte geben Sie mir das Rezept.", ar: "اديني الروشتة لو سمحت." },
@@ -903,7 +903,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Termine",
         titelAr: "الحوار ١ — المواعيد",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-11a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Mona! Wann hast du heute Zeit für mich?", ar: "أهلاً يا منى! عندك وقت ليا إمتى النهاردة؟" },
         { speaker: "B", de: "Jetzt gerade koche ich noch. Aber später um vier Uhr passt es mir gut.", ar: "دلوقتي حالا لسه بطبخ. بس بعدين الساعة أربعة مناسب ليا كويس." },
@@ -920,7 +920,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Ein Anruf für einen Termin",
         titelAr: "الحوار ٢ — مكالمة الميعاد",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-11b.webp",
         zeilen: [
         { speaker: "A", de: "Praxis Doktor Klein, guten Tag.", ar: "عيادة دكتور كلاين، نهارك سعيد." },
         { speaker: "B", de: "Guten Tag. Ich brauche einen Termin.", ar: "نهارك سعيد. محتاج ميعاد." },
@@ -970,7 +970,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Hobbys",
         titelAr: "الحوار ١ — الهوايات",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-12a.webp",
         zeilen: [
         { speaker: "A", de: "Was ist dein Hobby?", ar: "إيه هوايتك؟" },
         { speaker: "B", de: "Sport, vor allem Fußball.", ar: "الرياضة، وأكتر حاجة الكورة." },
@@ -989,7 +989,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Einladung zur Party",
         titelAr: "الحوار ٢ — دعوة لحفلة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-12b.webp",
         zeilen: [
         { speaker: "A", de: "Kommst du am Samstag zu meiner Party?", ar: "هتيجي السبت الحفلة عندي؟" },
         { speaker: "B", de: "Ja, gern! Wann fängt sie an?", ar: "أيوه بكل سرور! بتبدأ إمتى؟" },
@@ -1039,7 +1039,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Kleidung",
         titelAr: "الحوار ١ — الهدوم",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-13a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Sara! Suchst du eine neue Jacke für die Reise?", ar: "أهلاً يا سارة! بتدوري على جاكيت جديد للرحلة؟" },
         { speaker: "B", de: "Ja, ich brauche Hilfe! Welche Farbe findest du besser?", ar: "أيوه، محتاجة مساعدة! أنهي لون شايفاه أحسن؟" },
@@ -1056,7 +1056,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Geschäft",
         titelAr: "الحوار ٢ — القياس في المحل",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-13b.webp",
         zeilen: [
         { speaker: "B", de: "Haben Sie diese Jacke in Größe achtunddreißig?", ar: "عندكم الجاكيت ده مقاس تمانية وتلاتين؟" },
         { speaker: "A", de: "Einen Moment, ich schaue nach.", ar: "لحظة، هبص." },
@@ -1106,7 +1106,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Wetter",
         titelAr: "الحوار ١ — الطقس",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-14a.webp",
         zeilen: [
         { speaker: "A", de: "Wie ist das Wetter heute bei euch in Hamburg?", ar: "الجو عامل إيه النهاردة عندكم في هامبورج؟" },
         { speaker: "B", de: "Es ist leider nicht gut. Es gibt viel Wind und nur acht Grad.", ar: "للأسف مش حلو. فيه هوا جامد وتمانية درجة بس." },
@@ -1123,7 +1123,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Die Wettervorhersage",
         titelAr: "الحوار ٢ — توقعات الجو",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-14b.webp",
         zeilen: [
         { speaker: "A", de: "Wie wird das Wetter morgen?", ar: "الطقس بكرة هيبقى إيه؟" },
         { speaker: "B", de: "Es regnet am Vormittag.", ar: "هتمطر الصبح." },
@@ -1173,7 +1173,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "In der Stadt",
         titelAr: "الحوار ١ — الطريق للبوستة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-15a.webp",
         zeilen: [
         { speaker: "A", de: "Entschuldigung, können Sie mir helfen?", ar: "لو سمحت، ممكن تساعدني؟" },
         { speaker: "B", de: "Ja, gern.", ar: "أيوه بكل سرور." },
@@ -1192,7 +1192,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "An der Haltestelle",
         titelAr: "الحوار ٢ — في محطة الأتوبيس",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-15b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, welcher Bus fährt zum Bahnhof?", ar: "لو سمحت، أنهي أتوبيس بيروح المحطة؟" },
         { speaker: "A", de: "Die Linie fünf.", ar: "خط خمسة." },
@@ -1242,7 +1242,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Telefon",
         titelAr: "الحوار ١ — مكالمة فايتة",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a1-16a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Lina! Warum gehst du nicht an das Telefon?", ar: "أهلاً يا لينا! ليه مش بتردي على التليفون؟" },
         { speaker: "B", de: "Oh, tut mir leid.", ar: "أوه، معلش." },
@@ -1263,7 +1263,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Nachrichten auf dem Handy",
         titelAr: "الحوار ٢ — رسايل على الموبايل",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-16b.webp",
         zeilen: [
         { speaker: "A", de: "Hast du meine Nachricht gelesen?", ar: "قريت الرسالة بتاعتي؟" },
         { speaker: "B", de: "Ja, aber mein Handy war leer.", ar: "أيوه، بس موبايلي كان فاضي شحن." },
@@ -1313,7 +1313,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Geld und Bank",
         titelAr: "الحوار ١ — فتح حساب",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-17a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich möchte hier bei Ihrer Bank ein Konto eröffnen.", ar: "نهارك سعيد! عايز أفتح حساب هنا في بنككم." },
         { speaker: "B", de: "Sehr gerne! Haben Sie Ihren Ausweis dabei? Es kostet nichts.", ar: "بكل سرور! مع حضرتك بطاقتك؟ الموضوع مجاني." },
@@ -1330,7 +1330,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Am Geldautomaten",
         titelAr: "الحوار ٢ — عند الماكينة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-17b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحت، ماكينة الفلوس فين؟" },
         { speaker: "A", de: "Direkt neben dem Eingang.", ar: "على طول جنب المدخل." },
@@ -1380,7 +1380,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Im Restaurant",
         titelAr: "الحوار ١ — دور على ترابيزة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-18a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo! Haben Sie noch einen Tisch für zwei Personen frei?", ar: "أهلاً! لسه عندكم ترابيزة لشخصين فاضية؟" },
         { speaker: "B", de: "Ja, natürlich! Dort drüben ist ein ruhiger Tisch für Sie.", ar: "أيوه طبعاً! هناك فيه ترابيزة هادية ليكم." },
@@ -1397,7 +1397,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Die Bestellung",
         titelAr: "الحوار ٢ — الطلب",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-18b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Möchten Sie bestellen?", ar: "نهارك سعيد! تحب تطلب؟" },
         { speaker: "B", de: "Ja, eine Suppe und einen Salat, bitte.", ar: "أيوه، شوربة وسلطة لو سمحت." },
@@ -1447,7 +1447,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Feste",
         titelAr: "الحوار ١ — عيد ميلاد",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-19a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Omar! Herzlichen Glückwunsch zum Geburtstag!", ar: "أهلاً يا عمر! ألف مبروك على عيد ميلادك!" },
         { speaker: "B", de: "Vielen Dank! Wie schön, dass du mich heute besuchen kommst!", ar: "ألف شكر! قد إيه حلو إنك جاي تزورني النهاردة!" },
@@ -1464,7 +1464,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Vorbereitung für die Feier",
         titelAr: "الحوار ٢ — تحضير الحفلة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-19b.webp",
         zeilen: [
         { speaker: "A", de: "Kommst du am Samstag zur Feier?", ar: "هتيجي السبت الحفلة؟" },
         { speaker: "B", de: "Ja, gern. Was soll ich mitbringen?", ar: "أيوه بكل سرور. أجيب إيه معايا؟" },
@@ -1514,7 +1514,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Alltag",
         titelAr: "الحوار ١ — في مكتب البريد",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a1-20a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich möchte diesen Brief abgeben. Stimmt der Absender?", ar: "نهارك سعيد! عايز أسلّم الجواب ده. الراسل مظبوط؟" },
         { speaker: "B", de: "Ja, aber der Empfänger fehlt noch auf dem Bogen. Sie brauchen auch eine Briefmarke.", ar: "أيوه، بس المستلم لسه ناقص على الورقة. محتاج طابع بريد كمان." },
@@ -1531,7 +1531,7 @@ export const KURS_A1: KursLektion[] = [
       {
         titelDe: "Ein Brief nach Ägypten",
         titelAr: "الحوار ٢ — جواب لمصر",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a1-20b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich möchte diesen Brief schicken.", ar: "نهارك سعيد! عايز أبعت الجواب ده." },
         { speaker: "A", de: "Nach Ägypten?", ar: "لمصر؟" },
