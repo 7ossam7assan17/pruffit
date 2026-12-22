@@ -1426,7 +1426,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "لازم حرف العلة يتغير من e لـ i مع du",
           "هذا تصريف ich لا du",
-          "ده تصريف er مش du"
+          "هذا تصريف er لا du"
         ],
         "typ": "verb"
       }
@@ -5877,7 +5877,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Sehr, ich werde Onkel.",
-          "ar": "جداً، هبقى خال."
+          "ar": "جدًا، سأصبح خالًا."
         },
         {
           "speaker": "A",
@@ -5887,18 +5887,18 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke, das ist lieb.",
-          "ar": "شكراً، ده لطف."
+          "ar": "شكرًا، هذا لطف."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "نستخدم التعبير Angst haben vor + Dativ عشان نعبر عن الخوف من حاجة.",
+        "punktAr": "نستخدم التعبير Angst haben vor + Dativ لنعبّر عن الخوف من شيء.",
         "beispiele": [
           {
             "de": "Viele Leute haben Angst vor Fehlern.",
-            "ar": "ناس كتير بتخاف من الأخطاء."
+            "ar": "كثير من الناس يخافون من الأخطاء."
           },
           {
             "de": "Ich hatte Angst vor dem ersten Tag.",
@@ -5907,11 +5907,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich ärgern بياخد über + Akkusativ (وعشان نرجع لحاجة قبلها بنقول darüber).",
+        "punktAr": "الفعل sich ärgern يأخذ über + Akkusativ (وللرجوع إلى شيء سابق نقول darüber).",
         "beispiele": [
           {
             "de": "Er ärgert sich über den langen Weg.",
-            "ar": "هو بيتضايق من الطريق الطويل."
+            "ar": "هو يتضايق من الطريق الطويل."
           },
           {
             "de": "Sie ärgerte sich über die späte Auskunft.",
@@ -5928,16 +5928,16 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Ich bin ehrlich stolz auf diese Arbeit.",
-            "ar": "أنا فخور بصراحة بالشغل ده."
+            "ar": "أنا فخور بصراحة بهذا العمل."
           }
         ]
       },
       {
-        "punktAr": "الفعل ausgeben معناه يصرف مال، وهو فعل منفصل ومضارعه مع du وer بياخد i (gibst aus / gibt aus).",
+        "punktAr": "الفعل ausgeben معناه يصرف مالًا، وهو فعل منفصل ومضارعه مع du وer يأخذ i (gibst aus / gibt aus).",
         "beispiele": [
           {
             "de": "Er gibt zu viel Geld für Kleidung aus.",
-            "ar": "هو بيصرف مال كتير على الهدوم."
+            "ar": "هو يصرف مالًا كثيرًا على الملابس."
           },
           {
             "de": "Wie viel gibst du im Monat aus?",
@@ -5995,16 +5995,16 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "فخور",
-          "موثوق فيه/بيعتمد عليه",
+          "موثوق فيه/يُعتمد عليه",
           "صادق/أمين",
           "مهذب"
         ],
         "correct": 1,
         "whyWrong": [
-          "stolz يعني فخور",
+          "stolz تعني فخور",
           "",
-          "ehrlich يعني ما بيكدبش",
-          "höflich يعني مؤدب"
+          "ehrlich تعني لا يكذب",
+          "höflich تعني مؤدب"
         ],
         "typ": "wort"
       },
@@ -6024,9 +6024,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Ausnahme يعني حالة استثنائية",
-          "Ausland يعني خارج البلد",
-          "Ausgang ده باب الخروج",
+          "Ausnahme تعني حالة استثنائية",
+          "Ausland تعني خارج البلد",
+          "Ausgang هذا باب الخروج",
           ""
         ],
         "typ": "wort"
@@ -6050,7 +6050,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "ausgeben للصرف والمال",
           "aussprechen لنطق كلمة",
-          "ausziehen لنقل السكن أو خلع هدوم"
+          "ausziehen لنقل السكن أو خلع الملابس"
         ],
         "typ": "wort"
       },
@@ -6071,9 +6071,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Aushilfe شخص بيشتغل شغل مساعد",
-          "Angst ده شعور بالخوف",
-          "Auskunft دي معلومة أو مكتب استعلام"
+          "Aushilfe شخص يعمل عملًا مساعدًا",
+          "Angst هذا شعور بالخوف",
+          "Auskunft هي معلومة أو مكتب استعلام"
         ],
         "typ": "wort"
       },
@@ -6093,10 +6093,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "vor بتيجي مع Angst مش stolz",
+          "vor تأتي مع Angst لا stolz",
           "",
-          "über بتيجي مع ärgern مش stolz",
-          "stolz بياخد دايماً auf + Akkusativ"
+          "über تأتي مع ärgern لا stolz",
+          "stolz يأخذ دائمًا auf + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -6116,10 +6116,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Ausnahme مش بتيجي مع vor Prüfungen",
+          "Ausnahme لا تأتي مع vor Prüfungen",
           "",
           "التعبير الثابت هو Angst haben vor",
-          "Aussicht مش شعور داخلي"
+          "Aussicht ليست شعورًا داخليًا"
         ],
         "typ": "regel"
       },
@@ -6141,7 +6141,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "هذا تصريف du لا er",
           "",
-          "مع er بيتغير حرف العلة من e لـ i",
+          "مع er يتغير حرف العلة من e إلى i",
           "هذا تصريف ich لا er"
         ],
         "typ": "regel"
@@ -6155,17 +6155,17 @@ export const KURS_B1: KursLektion[] = [
           "Weil sie im Ausland wohnt"
         ],
         "optionsAr": [
-          "عشان المديرة كانت مهذبة وموثوق فيها",
-          "عشان مش محتاجة استعلام",
-          "عشان كان فيه استثناء",
-          "عشان عايشة خارج"
+          "لأن المديرة كانت مهذبة وموثوقة",
+          "لأنها لا تحتاج إلى استعلام",
+          "لأنه كان هناك استثناء",
+          "لأنها تعيش في الخارج"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "ما قالتش كده عن الاستعلام",
+          "لم تقل ذلك عن الاستعلام",
           "الاستثناء كان للخروجة بالليل",
-          "لسه هتدور على شقة وتنقل"
+          "ما زالت ستبحث عن شقة وتنتقل"
         ],
         "typ": "dialog"
       },
@@ -6186,7 +6186,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "البحث عن شقة كان لـ B",
-          "ما قالتش هتصرف مال قبل الخروج",
+          "لم تقل إنها ستصرف مالًا قبل الخروج",
           "ما ذكرتش الاتصال بالاستعلامات",
           ""
         ],
@@ -6209,7 +6209,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف er مش du",
+          "هذا تصريف er لا du",
           "هذا تصريف ich لا du",
           "لازم تغير e إلى ie مع du"
         ],
@@ -6266,7 +6266,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich muss morgen unbedingt zum Amt gehen, weil ich meinen Aufenthalt verlängern möchte.",
-          "ar": "لازم غدًا ضروري أروح المصلحة عشان عايز أمدّد إقامتي."
+          "ar": "يجب غدًا بالضرورة أن أذهب إلى المصلحة لأنني أريد أن أمدّد إقامتي."
         },
         {
           "speaker": "B",
@@ -6276,32 +6276,32 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, ich habe alles vorbereitet, außerdem nehme ich meinen Ausweis und meinen Führerausweis mit.",
-          "ar": "أيوه، جهزت كل حاجة، وكمان هاخد بطاقتي ورخصة السواقة معايا."
+          "ar": "نعم، جهزت كل شيء، وكذلك سآخذ بطاقتي ورخصة القيادة معي."
         },
         {
           "speaker": "B",
           "de": "Gut! Achte auf die Frist, damit du deinen Termin bei der Behörde nicht verpasst.",
-          "ar": "كويس! خلي بالك من الموعد النهائي عشان ما يفوتكش معادك في المصلحة."
+          "ar": "جيد! انتبه للموعد النهائي حتى لا يفوتك موعدك في المصلحة."
         },
         {
           "speaker": "A",
           "de": "Letzte Woche war eine sehr nette Beamtin dort. Sie hat mir erklärt, wie man die Steuer berechnet.",
-          "ar": "الأسبوع اللي فات كانت فيه موظفة لطيفة جدًا هناك. شرحتلي إزاي الضريبة بتتحسب."
+          "ar": "الأسبوع الماضي كانت هناك موظفة لطيفة جدًا. شرحت لي كيف تُحسب الضريبة."
         },
         {
           "speaker": "B",
           "de": "Echt? Die Mehrwertsteuer ist im Preis immer dabei, aber insgesamt zahlt man trotzdem viel.",
-          "ar": "بجد؟ ضريبة القيمة المضافة دايماً داخلة في السعر، بس إجمالاً الواحد برضه بيدفع كتير."
+          "ar": "حقًا؟ ضريبة القيمة المضافة داخلة دائمًا في السعر، لكن إجمالًا يدفع الشخص أيضًا كثيرًا."
         },
         {
           "speaker": "A",
           "de": "Hast du nach dem Termin bald Zeit? Ich will heute Nachmittag einen Kuchen backen.",
-          "ar": "عندك وقت قريب بعد المعاد؟ عايز اليوم العصر أخبز كيكة."
+          "ar": "هل لديك وقت قريب بعد الموعد؟ أريد اليوم بعد الظهر أن أخبز كيكة."
         },
         {
           "speaker": "B",
           "de": "Oh ja, außer es regnet! Sonst gehe ich vielleicht lieber Basketball spielen oder baden.",
-          "ar": "آه يا ريت، إلا لو مطرت! غير كده ممكن أفضل ألعب باسكت أو أستحمى/أسبح."
+          "ar": "آه يا ليت، إلا لو أمطرت! وإلا فقد أفضل أن ألعب كرة السلة أو أسبح."
         },
         {
           "speaker": "A",
@@ -6311,12 +6311,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Klingt super! Aber vorher schneide ich mir noch den Bart, sonst gehe ich nicht aus dem Haus.",
-          "ar": "ده كلام ممتاز! بس قبلها هحلق دقني، وإلا مش هخرج من البيت."
+          "ar": "هذا كلام ممتاز! لكن قبلها سأحلق ذقني، وإلا لن أخرج من البيت."
         },
         {
           "speaker": "A",
           "de": "Haha, alles klar! Dann sehen wir uns bald nach dem Termin in der Bar um die Ecke.",
-          "ar": "هاها، تمام! يبقى نتقابل قريب بعد المعاد في البار اللي على الناصية."
+          "ar": "هاها، تمام! إذن نتقابل قريبًا بعد الموعد في البار الذي على الناصية."
         },
         ]
       },
@@ -6328,7 +6328,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Guten Tag! Ich möchte meinen Aufenthalt verlängern.",
-          "ar": "نهارك سعيد! عايز أمدد إقامتي."
+          "ar": "يومك سعيد! أريد أن أمدّد إقامتي."
         },
         {
           "speaker": "A",
@@ -6343,7 +6343,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Der Antrag fehlt noch.",
-          "ar": "الطلب لسه ناقص."
+          "ar": "الطلب ما زال ناقصًا."
         },
         {
           "speaker": "B",
@@ -6358,7 +6358,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke. Wie lange dauert es?",
-          "ar": "شكراً. بياخد قد إيه؟"
+          "ar": "شكرًا. كم يستغرق؟"
         },
         {
           "speaker": "A",
@@ -6370,7 +6370,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل beantragen مش بياخد ge في الماضي التام لأنه مبدوء بـ be- (hat beantragt).",
+        "punktAr": "الفعل beantragen لا يأخذ ge في الماضي التام لأنه مبدوء بـ be- (hat beantragt).",
         "beispiele": [
           {
             "de": "Er hat seinen neuen Ausweis beantragt.",
@@ -6383,7 +6383,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "كلمة außerdem بتيجي في أول الجملة وبتاخد الفعل في المركز التاني (بتزق الفاعل بعد الفعل).",
+        "punktAr": "كلمة außerdem تأتي في أول الجملة وتأخذ الفعل في المركز الثاني (تدفع الفاعل بعد الفعل).",
         "beispiele": [
           {
             "de": "Ich nehme den Ausweis mit, außerdem bringe ich den Antrag.",
@@ -6396,7 +6396,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "كلمة insgesamt معناها إجمالاً/على بعضه، وبتلخّص المبلغ أو النتيجة.",
+        "punktAr": "كلمة insgesamt معناها إجمالًا، وتلخّص المبلغ أو النتيجة.",
         "beispiele": [
           {
             "de": "Insgesamt kostet die Steuer zwei hundert Euro.",
@@ -6409,7 +6409,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "حرف الجر außer بياخد Dativ لما نستخدمه كحرف جر بمعنى ما عدا/باستثناء.",
+        "punktAr": "حرف الجر außer يأخذ Dativ حين نستخدمه كحرف جر بمعنى ما عدا/باستثناء.",
         "beispiele": [
           {
             "de": "Außer dem Chef sind alle Beamten da.",
@@ -6477,10 +6477,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Bar مكان مش وقت",
+          "Bar مكان لا وقت",
           "",
-          "Unterschrift يعني التوقيع",
-          "Steuer معناها ضريبة مش موعد"
+          "Unterschrift تعني التوقيع",
+          "Steuer معناها ضريبة لا موعد"
         ],
         "typ": "wort"
       },
@@ -6549,7 +6549,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "Banane فاكهة",
           "Balkon جزء من الشقة",
-          "Antrag ده طلب رسمي"
+          "Antrag هذا طلب رسمي"
         ],
         "typ": "wort"
       },
@@ -6569,7 +6569,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الأفعال المبدوءة بـ be- مش بتاخد ge",
+          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "مع hat لازم Partizip II",
           "",
           "هذا Präteritum لا Perfekt"
@@ -7094,7 +7094,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "مع hat لازم Partizip II",
           "هذا Präteritum لا Perfekt",
-          "الأفعال المبدوءة بـ be- مش بتاخد ge"
+          "الأفعال المبدوءة بـ be- لا تأخذ ge"
         ],
         "typ": "regel"
       },
@@ -7636,7 +7636,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مع er بيتغير حرف العلة من e لـ i",
+          "مع er يتغير حرف العلة من e إلى i",
           "هذا تصريف wir/sie لا er",
           "",
           "misse صيغة غلط؛ مع ich بنقول messe"
@@ -8507,7 +8507,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "مع hat لازم Partizip II",
-          "الأفعال المبدوءة بـ be- مش بتاخد ge",
+          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "هذا Präteritum لا Perfekt",
           ""
         ],
@@ -8960,7 +8960,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "besprachen ماضي بسيط مش Perfekt",
-          "الأفعال المبدوءة بـ be- مش بتاخد ge",
+          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "",
           "مع haben لازم Partizip II"
         ],
@@ -9446,7 +9446,7 @@ export const KURS_B1: KursLektion[] = [
           "مع hat لازم Partizip II",
           "هذا Präteritum لا Perfekt",
           "",
-          "الأفعال المبدوءة بـ be- مش بتاخد ge"
+          "الأفعال المبدوءة بـ be- لا تأخذ ge"
         ],
         "typ": "regel"
       },
