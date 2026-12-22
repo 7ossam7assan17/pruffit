@@ -8982,9 +8982,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "vor بتيجي مع Angst مش beschweren",
-          "sich beschweren بياخد دايماً über + Akkusativ",
-          "von مش بتيجي مع beschweren",
+          "vor تأتي مع Angst لا beschweren",
+          "sich beschweren يأخذ دائمًا über + Akkusativ",
+          "von لا تأتي مع beschweren",
           ""
         ],
         "typ": "regel"
@@ -9005,9 +9005,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "bestehen فعل قوي مش منتظم",
+          "bestehen فعل قوي لا منتظم",
           "مع hat لازم Partizip II",
-          "be- مش بتاخد ge",
+          "be- لا تأخذ ge",
           ""
         ],
         "typ": "regel"
@@ -9030,7 +9030,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "الشباك سألوا لو اتكسر أو لأ",
           "",
-          "الامتحان نجح فيه خلاص",
+          "نجح في الامتحان بالفعل",
           "الجبل اتذكر بس في المقال"
         ],
         "typ": "dialog"
@@ -9044,7 +9044,7 @@ export const KURS_B1: KursLektion[] = [
           "Sie rief den Reporter an"
         ],
         "optionsAr": [
-          "قالت إنهم هيقللوا الموسيقى بالليل",
+          "قالت إنهم سيقللون الموسيقى في الليل",
           "ادته تذاكر",
           "اشترت غرفة جديدة",
           "اتصلت بالمراسل"
@@ -9076,7 +9076,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "هذا تصريف ich لا er",
-          "بعد z مش بنضيف s زيادة",
+          "بعد z لا نضيف s زيادة",
           "هذا تصريف wir/sie لا er"
         ],
         "typ": "verb"
@@ -9132,42 +9132,42 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hallo Samir! Hast du die Nachricht aus der Bibliothek gelesen? Sie will im Mai einen Abend für alle Bewohner anbieten.",
-          "ar": "أهلاً سامر! قريت الرسالة بتاعة المكتبة؟ عايزة تعمل أمسية في مايو لكل سكان الحي."
+          "ar": "أهلًا سامر! هل قرأت رسالة المكتبة؟ تريد أن تقيم أمسية في مايو لكل سكان الحي."
         },
         {
           "speaker": "B",
           "de": "Ja, ich habe sofort bestätigt. Bevor ich bezahle, wollte ich dich kurz fragen: Hilfst du mir beim Aufräumen?",
-          "ar": "أيوه، أكدت على طول. بس قبل ما أدفع حبيت أسألك بسرعة: هتساعدني في الترتيب؟"
+          "ar": "نعم، أكدت على الفور. لكن قبل أن أدفع أحببت أن أسألك سريعًا: هل ستساعدني في الترتيب؟"
         },
         {
           "speaker": "A",
           "de": "Bestimmt. Wir räumen am Freitag den kleinen Saal auf und hängen ein paar Bilder auf.",
-          "ar": "أكيد. هنرتّب القاعة الصغيرة يوم الجمعة وهنعلّق قليلًا صور."
+          "ar": "بالتأكيد. سنرتّب القاعة الصغيرة يوم الجمعة وسنعلّق بعض الصور."
         },
         {
           "speaker": "B",
           "de": "Gute Idee. Aber auf der Liste steht mein Name zweimal, und ich will nicht zweimal zahlen.",
-          "ar": "فكرة حلوة. بس اسمي مكتوب مرتين في اللستة، وأنا مش عايز أدفع مرتين."
+          "ar": "فكرة جميلة. لكن اسمي مكتوب مرتين في القائمة، وأنا لا أريد أن أدفع مرتين."
         },
         {
           "speaker": "A",
           "de": "Oh, das tut mir leid. Ich schaue nach und bestätige deinen Platz nur einmal.",
-          "ar": "آه، أنا آسف. هراجع وأأكد مكانك مرة واحدة بس."
+          "ar": "آه، أنا آسف. سأراجع وأؤكد مكانك مرة واحدة فقط."
         },
         {
           "speaker": "B",
           "de": "Danke. Und danach trinken wir einen Tee im Café nebenan, das ist billig und ruhig.",
-          "ar": "شكراً. وبعدها هنشرب شاي في الكافيه اللي جنبنا، رخيص وهادي."
+          "ar": "شكرًا. وبعدها سنشرب شايًا في المقهى الذي بجوارنا، رخيص وهادئ."
         },
         {
           "speaker": "A",
           "de": "Gerne, aber nur kurz. Ich war den ganzen Tag unterwegs und will früh ins Bett.",
-          "ar": "بكل سرور، بس بسرعة. كنت مشغول طول اليوم وعايز أنام مبكرًا."
+          "ar": "بكل سرور، لكن بسرعة. كنت مشغولًا طوال اليوم وأريد أن أنام مبكرًا."
         },
         {
           "speaker": "B",
           "de": "Abgemacht. Dann sehen die Leute, dass die Bibliothek mehr als nur Bücher bietet.",
-          "ar": "اتفقنا. كده الناس هتشوف إن المكتبة بتقدّم أكتر من كتب بس."
+          "ar": "اتفقنا. بهذا سيرى الناس أن المكتبة تقدّم أكثر من كتب فقط."
         }
         ]
       },
@@ -9189,7 +9189,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was gefällt dir am besten?",
-          "ar": "أكتر حاجة عاجبتك إيه؟"
+          "ar": "ما أكثر شيء أعجبك؟"
         },
         {
           "speaker": "B",
@@ -9209,7 +9209,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Fährst du oft nach Hause?",
-          "ar": "بتروح البلد كتير؟"
+          "ar": "هل تذهب إلى البلدة كثيرًا؟"
         },
         {
           "speaker": "B",
@@ -9221,24 +9221,24 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط bevor بتيجي في أول الجملة الفرعية وبتودي الفعل المتصرف لآخر الجملة.",
+        "punktAr": "أداة الربط bevor تأتي في أول الجملة الفرعية وتؤدي بالفعل المتصرف إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Bevor ich bezahle, prüfe ich den Betrag.",
-            "ar": "قبل ما أدفع، بتأكد من المبلغ."
+            "ar": "قبل أن أدفع، أتأكد من المبلغ."
           },
           {
             "de": "Er ruft an, bevor er uns besucht.",
-            "ar": "هو بيتصل قبل ما يزورنا."
+            "ar": "هو يتصل قبل أن يزورنا."
           }
         ]
       },
       {
-        "punktAr": "الأفعال bestätigen وbezahlen وbesuchen وbetreuen بتبدأ بـ be- وما بتاخدش ge في الماضي التام.",
+        "punktAr": "الأفعال bestätigen وbezahlen وbesuchen وbetreuen تبدأ بـ be- ولا تأخذ ge في الماضي التام.",
         "beispiele": [
           {
             "de": "Die Bank hat den Betrag sofort bestätigt.",
-            "ar": "البنك أكّد المبلغ فوراً."
+            "ar": "البنك أكّد المبلغ فورًا."
           },
           {
             "de": "Sie hat die Rechnung in der Bibliothek bezahlt.",
@@ -9264,11 +9264,11 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Das Buch ist bestimmt nicht teuer.",
-            "ar": "الكتاب بالتأكيد مش غالي."
+            "ar": "الكتاب بالتأكيد ليس غاليًا."
           },
           {
             "de": "In diesem Café ist der Tee sehr billig.",
-            "ar": "في الكافيه ده الشاي رخيص جداً."
+            "ar": "في هذا المقهى الشاي رخيص جدًا."
           }
         ]
       }
@@ -9329,9 +9329,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Bewohnerin مفرد مؤنث مش السكان كلهم",
-          "Bewegung معناها حركة مش بشر",
-          "Bibliothek مكان الكتب مش الناس"
+          "Bewohnerin مفرد مؤنث لا السكان كلهم",
+          "Bewegung معناها حركة لا بشر",
+          "Bibliothek مكان الكتب لا الناس"
         ],
         "typ": "wort"
       },
@@ -9354,7 +9354,7 @@ export const KURS_B1: KursLektion[] = [
           "Betrieb مكان شغل أو مؤسسة",
           "",
           "Bett للنوم",
-          "Bild يعني صورة"
+          "Bild تعني صورة"
         ],
         "typ": "wort"
       },
@@ -9398,9 +9398,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "betrunken يعني فاقد وعيه من الشرب",
-          "bestimmt يعني أكيد أو معيّن",
-          "bereit يعني جاهز"
+          "betrunken تعني فاقد وعيه من الشرب",
+          "bestimmt تعني أكيد أو معيّن",
+          "bereit تعني جاهز"
         ],
         "typ": "wort"
       },
@@ -9420,8 +9420,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "aber وund وdenn مش بيودوا الفعل آخر الجملة الفرعية زي bevor",
-          "aber مش للترتيب الزمني",
+          "aber وund وdenn لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل bevor",
+          "aber ليست للترتيب الزمني",
           "",
           "denn للسبب"
         ],
@@ -9484,15 +9484,15 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "اسم الشخص التاني مكتوب مرتين",
           "المكتبة مقفولة في مايو",
-          "القاعة محجوزة خلاص",
+          "القاعة محجوزة بالفعل",
           "الشاي في الكافيه غالي جدًا"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "المكتبة هتعمل أمسية في مايو، مش مقفولة",
-          "القاعة محتاجة ترتيب بس، محدش حجزها",
-          "الشاي رخيص مش غالي"
+          "المكتبة ستقيم أمسية في مايو، ليست مقفولة",
+          "القاعة تحتاج إلى ترتيب فقط، لم يحجزها أحد",
+          "الشاي رخيص لا غالي"
         ],
         "typ": "dialog"
       },
@@ -9512,7 +9512,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الكتب مش الموضوع، الأمسية هي الموضوع",
+          "الكتب ليست الموضوع، الأمسية هي الموضوع",
           "",
           "محدش قال كورس",
           "محدش قال حفلة"
@@ -9538,7 +9538,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "هذا تصريف wir/sie لا du",
           "هذا تصريف ich لا du",
-          "بعد s مش بنضيف s زيادة مع du"
+          "بعد s لا نضيف s زيادة مع du"
         ],
         "typ": "verb"
       }
