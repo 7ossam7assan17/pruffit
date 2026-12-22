@@ -524,7 +524,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Nachrichten",
         "titelAr": "الحوار ١ — الأخبار",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b1-02a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -586,7 +586,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Diskussion",
         "titelAr": "الحوار ٢ — نقاش",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-02b.webp",
         "zeilen": [
         {
           "speaker": "A",
