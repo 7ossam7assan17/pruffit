@@ -6787,7 +6787,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Das ist perfekt! Dann müssen wir nur noch beachten, dass jeder Gast einen Platz hat.",
-          "ar": "هذا مثالي! حينها يجب فقط أن ننتبه إلى أن لكل ضيف مكانًا."
+          "ar": "هذا مثالي! في هذه الحالة يجب فقط أن ننتبه إلى أن لكل ضيف مكانًا."
         },
         {
           "speaker": "A",
@@ -7238,7 +7238,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Oh nein! Was bedeutet das für den Geschmack des Gerichts?",
-          "ar": "يا للعجب! ماذا يعني هذا بالنسبة لطعم الأكلة؟"
+          "ar": "يا للعجب! ما معنى هذا بالنسبة لطعم الأكلة؟"
         },
         {
           "speaker": "B",
@@ -7432,7 +7432,7 @@ export const KURS_B1: KursLektion[] = [
           "Bedingung معناها شرط أو ظرف",
           "",
           "Bedarf تعني احتياج",
-          "Biologie مادة دراسية مش مكونات طبخ"
+          "Biologie مادة دراسية لا مكونات طبخ"
         ],
         "typ": "wort"
       },
@@ -7454,7 +7454,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "messen للقياس والوزن",
           "",
-          "trinken للشرب مش الأكل",
+          "trinken للشرب لا الأكل",
           "bedienen لخدمة الزبائن"
         ],
         "typ": "wort"
@@ -7475,8 +7475,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الوصفة دي ورقة الطريقة",
-          "الجرسون بيشتغل في مطعم",
+          "الوصفة هذه ورقة الطريقة",
+          "الجرسون يعمل في مطعم",
           "Biologie مادة علمية",
           ""
         ],
@@ -7491,7 +7491,7 @@ export const KURS_B1: KursLektion[] = [
           "beendet"
         ],
         "optionsAr": [
-          "يعني",
+          "أي",
           "يستعجل",
           "يمتلك",
           "ينهي"
@@ -7545,9 +7545,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "المفرد الغائب بياخد hat",
+          "المفرد الغائب يأخذ hat",
           "Er مفرد لا جمع",
-          "vergessen بياخد haben مش sein"
+          "vergessen يأخذ haben لا sein"
         ],
         "typ": "regel"
       },
@@ -7613,9 +7613,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الجرسون هو اللي بيخدم الضيوف",
+          "الجرسون هو الذي يخدم الضيوف",
           "الجزار بس اتذكر كمكان شراء",
-          "ما فيش الكلام ده عن السكر",
+          "لا يوجد هذا الكلام عن السكر",
           ""
         ],
         "typ": "dialog"
@@ -7639,7 +7639,7 @@ export const KURS_B1: KursLektion[] = [
           "مع er يتغير حرف العلة من e إلى i",
           "هذا تصريف wir/sie لا er",
           "",
-          "misse صيغة غلط؛ مع ich بنقول messe"
+          "misse صيغة خطأ؛ مع ich نقول messe"
         ],
         "typ": "verb"
       }
@@ -7694,7 +7694,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Welches Hobby machst du in deiner Freizeit am liebsten?",
-          "ar": "إيه أكتر هواية بتحب تعملها في وقت فراغك؟"
+          "ar": "ما أكثر هواية تحب أن تمارسها في وقت فراغك؟"
         },
         {
           "speaker": "B",
@@ -7704,12 +7704,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Spielst du noch in der alten Mannschaft?",
-          "ar": "لسه بتلعب في الفريق القديم؟"
+          "ar": "هل ما زلت تلعب في الفريق القديم؟"
         },
         {
           "speaker": "B",
           "de": "Ja, wir haben am Samstag ein wichtiges Spiel! Es begann letzte Woche mit einem harten Training.",
-          "ar": "أيوه، عندنا يوم السبت ماتش مهم! بدأ الأسبوع اللي فات بتمرين جامد."
+          "ar": "نعم، لدينا يوم السبت مباراة مهمة! بدأ الأسبوع الماضي بتمرين شاق."
         },
         {
           "speaker": "A",
@@ -7719,7 +7719,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Sehr gerne! Aber pass auf dein Bein auf, letztes Mal bist du beim Laufen einem Hund begegnet.",
-          "ar": "بكل سرور! بس خلي بالك على رجلك، المرة اللي فاتت وأنت بتجري قابلت كلب."
+          "ar": "بكل سرور! لكن انتبه لرجلك، المرة الماضية وأنت تجري قابلت كلبًا."
         },
         {
           "speaker": "A",
@@ -7734,17 +7734,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kann er das auch gut begründen?",
-          "ar": "طب بيقدر يبرّر ده كويس كمان؟"
+          "ar": "حسنًا، هل يستطيع أن يبرّر هذا جيدًا أيضًا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, weil eine kleine Gruppe viel besser zusammen trainiert und die Note dann sehr befriedigend ist.",
-          "ar": "أيوه، عشان المجموعة الصغيرة بتتمرن معًا أحسن بكتير والنتيجة ساعتها بتكون مُرضية جداً."
+          "ar": "نعم، لأن المجموعة الصغيرة تتمرن معًا أفضل بكثير والنتيجة حينها تكون مُرضية جدًا."
         },
         {
           "speaker": "A",
           "de": "Das klingt überzeugend! Ich will meine gute Laune auf jeden Fall behalten.",
-          "ar": "ده كلام مقنع! عايز على كل حال أحافظ على مزاجي الحلو."
+          "ar": "هذا كلام مقنع! أريد على كل حال أن أحافظ على مزاجي الجيد."
         },
         ]
       },
@@ -7756,7 +7756,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Spielst du noch Fußball?",
-          "ar": "لسه بتلعب كورة؟"
+          "ar": "هل ما زلت تلعب كرة القدم؟"
         },
         {
           "speaker": "B",
@@ -7781,7 +7781,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nicht die beste, aber wir haben Spaß.",
-          "ar": "مش أحسن واحد، بس بنستمتع."
+          "ar": "لست الأفضل، لكننا نستمتع."
         },
         {
           "speaker": "A",
@@ -7798,7 +7798,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل begegnen معناه يقابل صدفة، وبياخد Dativ مع الشخص وsein في الماضي التام.",
+        "punktAr": "الفعل begegnen معناه يقابل صدفة، ويأخذ Dativ مع الشخص وsein في الماضي التام.",
         "beispiele": [
           {
             "de": "Ich bin meinem Trainer im Park begegnet.",
@@ -7824,7 +7824,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الصفة begeistert بتاخد حرف الجر von + Dativ لتحديد سبب الحماس.",
+        "punktAr": "الصفة begeistert تأخذ حرف الجر von + Dativ لتحديد سبب الحماس.",
         "beispiele": [
           {
             "de": "Die Kinder sind begeistert von dem Hobby.",
@@ -7837,7 +7837,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الأفعال begleiten وbegrüßen وbegründen بتبدأ بـ be- فمش بتاخد ge في التصريف التالت.",
+        "punktAr": "الأفعال begleiten وbegrüßen وbegründen تبدأ بـ be- فلا تأخذ ge في التصريف الثالث.",
         "beispiele": [
           {
             "de": "Er hat seine Schwester zum Spiel begleitet.",
@@ -7905,10 +7905,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Begleitung يعني رفقة أو صحبة",
+          "Begleitung تعني رفقة أو صحبة",
           "",
-          "Begründung يعني سبب أو مبرر",
-          "Behauptung ده كلام أو ادعاء"
+          "Begründung تعني سبب أو مبرر",
+          "Behauptung هذا كلام أو ادعاء"
         ],
         "typ": "wort"
       },
@@ -7928,10 +7928,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "behalten يعني تخلي حاجة معاك",
-          "beenden يعني تخلص حاجة",
+          "behalten تعني تبقي شيئًا معك",
+          "beenden تعني تُنهي شيئًا",
           "",
-          "begründen يعني تدي سبب لقرار"
+          "begründen تعني تعطي سببًا لقرار"
         ],
         "typ": "wort"
       },
@@ -7947,7 +7947,7 @@ export const KURS_B1: KursLektion[] = [
           "يبرّرها/يدعمها بأسباب",
           "يمشي في الطبيعة",
           "يرافقها",
-          "يرحّب بيها"
+          "يرحّب بها"
         ],
         "correct": 0,
         "whyWrong": [
@@ -7974,10 +7974,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "befriedigend يعني مقبول أو مرضي",
-          "begeistert يعني فرحان ومتحمس",
+          "befriedigend تعني مقبول أو مرضي",
+          "begeistert تعني مسرور ومتحمس",
           "",
-          "befreit يعني متحرر أو معفي"
+          "befreit تعني متحرر أو معفي"
         ],
         "typ": "wort"
       },
@@ -8000,7 +8000,7 @@ export const KURS_B1: KursLektion[] = [
           "الفاعل ich لا er",
           "لا الفاعل ولا الفعل يمشوا مع hat",
           "",
-          "begegnen بياخد sein مش haben في الماضي التام"
+          "begegnen يأخذ sein لا haben في الماضي التام"
         ],
         "typ": "regel"
       },
@@ -8020,8 +8020,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "über مش حرف الجر بتاع begeistert",
-          "auf بتيجي مع stolz مش begeistert",
+          "über ليس حرف الجر الخاص بـ begeistert",
+          "auf تأتي مع stolz لا begeistert",
           "",
           "التعبير الثابت هو begeistert sein von + Dativ"
         ],
@@ -8043,9 +8043,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الفاعل مفرد (Spiel) مش جمع",
+          "الفاعل مفرد (Spiel) لا جمع",
           "beginnen فعل قوي وماضيه البسيط begann",
-          "beginnen مش فعل منتظم",
+          "beginnen ليس فعلًا منتظمًا",
           ""
         ],
         "typ": "regel"
@@ -8059,15 +8059,15 @@ export const KURS_B1: KursLektion[] = [
           "Weil die Plätze kostenlos sind"
         ],
         "optionsAr": [
-          "عشان مفيش كلاب",
-          "عشان بيسبحوا بس",
-          "عشان النتائج ساعتها بتكون مُرضية",
-          "عشان الأماكن ببلاش"
+          "لأنه لا توجد كلاب",
+          "لأنهم يسبحون فقط",
+          "لأن النتائج حينها تكون مُرضية",
+          "لأن الأماكن مجانية"
         ],
         "correct": 2,
         "whyWrong": [
           "الكلب كان قصة قديمة",
-          "المجموعة بتلعب في فريق مش سباحة بس",
+          "المجموعة تلعب في فريق لا سباحة فقط",
           "",
           "ما قالوش إن الكورس مجاني"
         ],
@@ -8170,22 +8170,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du bemerkt, dass das Benzin in diesem Bereich wieder teurer geworden ist?",
-          "ar": "لاحظت إن البنزين في المنطقة دي غلي تاني؟"
+          "ar": "هل لاحظت أن البنزين في هذه المنطقة غلا مرة أخرى؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich benötige mein Auto beinahe jeden Tag, deshalb habe ich die Kosten genau berechnet.",
-          "ar": "أيوه، بحتاج عربيتي تقريباً كل يوم، عشان كده حسبت التكاليف بالظبط."
+          "ar": "نعم، أحتاج سيارتي تقريبًا كل يوم، لهذا السبب حسبت التكاليف بدقة."
         },
         {
           "speaker": "A",
           "de": "Hast du den Beleg für die letzte Tankfüllung noch bekommen?",
-          "ar": "طب استلمت الإيصال بتاع آخر تفويلة؟"
+          "ar": "حسنًا، هل استلمت إيصال آخر تعبئة؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich bekam ihn sofort. Ein Freund hat mich außerdem sehr gut beraten, wie man spart.",
-          "ar": "أيوه، استلمته فوراً. وكمان صاحب ليّا نصحني كويس جدًا إزاي أوفر."
+          "ar": "نعم، استلمته فورًا. وكذلك صديق لي نصحني جيدًا جدًا كيف أوفّر."
         },
         {
           "speaker": "A",
@@ -8195,22 +8195,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zum Beispiel benutze ich eine App, um die billigsten Tankstellen zu beobachten.",
-          "ar": "مثلاً بستخدم تطبيق عشان أراقب أرخص محطات بنزين."
+          "ar": "مثلًا أستخدم تطبيقًا لأراقب أرخص محطات البنزين."
         },
         {
           "speaker": "A",
           "de": "Das ist eine bequeme Lösung! Ich habe gestern auch einen Beitrag darüber im Fernsehen gesehen.",
-          "ar": "ده حل مريح! أنا أمس كمان شفت تقرير عن ده في التلفزيون."
+          "ar": "هذا حل مريح! أنا أمس أيضًا شاهدت تقريرًا عن هذا في التلفزيون."
         },
         {
           "speaker": "B",
           "de": "Der Moderator war sehr beliebt, weil er niemand beleidigt hat und alle gut informiert hat.",
-          "ar": "المذيع كان محبوب جداً عشان ما أهِنش حد وعرّف الكل كويس."
+          "ar": "المذيع كان محبوبًا جدًا لأنه لم يهِن أحدًا وعرّف الجميع جيدًا."
         },
         {
           "speaker": "A",
           "de": "Stimmt! Ich habe mich lange bemüht, das alte Problem mit meinem Fahrrad zu lösen.",
-          "ar": "صح! حاولت كتير جدًا أحل المشكلة القديمة بتاعت عجلتي."
+          "ar": "صحيح! حاولت كثيرًا جدًا أن أحل المشكلة القديمة الخاصة بعجلتي."
         },
         {
           "speaker": "B",
@@ -8230,7 +8230,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Fast! Ich habe sogar das Essen für heute Abend schon vorbereitet.",
-          "ar": "تقريباً! حتى الأكل بتاع اليوم بالليل جهزته خلاص."
+          "ar": "تقريبًا! حتى طعام الليلة جهزته بالفعل."
         },
         ]
       },
@@ -8242,7 +8242,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Guten Tag! Diese Rechnung stimmt nicht.",
-          "ar": "نهارك سعيد! الفاتورة دي غلط."
+          "ar": "يومك سعيد! هذه الفاتورة خطأ."
         },
         {
           "speaker": "A",
@@ -8252,7 +8252,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ich habe nur einmal bezahlt, nicht zweimal.",
-          "ar": "أنا دفعت مرة، مش مرتين."
+          "ar": "أنا دفعت مرة، لا مرتين."
         },
         {
           "speaker": "A",
@@ -8484,7 +8484,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "Er مفرد لا جمع",
-          "المفرد الغائب بياخد hat",
+          "المفرد الغائب يأخذ hat",
           "",
           "bekommen بياخد haben مش sein في الماضي"
         ],
