@@ -615,7 +615,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Können wir das mit Weiterbildung verbinden?",
-          "ar": "ينفع نربطها بتدريب؟"
+          "ar": "هل يمكننا ربطها بتدريب؟"
         },
         {
           "speaker": "A",
@@ -640,7 +640,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Nachdem er das Zwischenzeugnis bekommen hatte, wechselte er.",
-            "ar": "بعد ما خد الشهادة المرحلية، غيّر شغله."
+            "ar": "بعد أن أخذ الشهادة المرحلية، غيّر عمله."
           }
         ]
       },
@@ -1034,7 +1034,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Musstest du auch eine aktuelle Meldebescheinigung vom Einwohnermeldeamt vorlegen?",
-          "ar": "اضطريت كمان تقدم شهادة قيد سكن حديثة من مكتب تسجيل السكان؟"
+          "ar": "هل اضطررت أيضًا إلى تقديم شهادة قيد سكن حديثة من مكتب تسجيل السكان؟"
         },
         {
           "speaker": "B",
@@ -1495,7 +1495,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Hast du auch die Wohnungsgeberbestätigung und den Einkommensnachweis dabei gehabt?",
-          "ar": "هل كان معاك كمان إقرار صاحب السكن وإثبات الدخل؟"
+          "ar": "هل كان معك أيضًا إقرار صاحب السكن وإثبات الدخل؟"
         },
         {
           "speaker": "A",
@@ -1525,7 +1525,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die Abmeldebescheinigung bekam er schon mit dem Abteilungsstempel, sodass alles im Amtsblatt registriert wurde.",
-          "ar": "شهادة إلغاء القيد خدها بالفعل بختم القسم، بحيث إن كل حاجة اتسجلت في الجريدة الرسمية."
+          "ar": "شهادة إلغاء القيد أخذها بالفعل بختم القسم، بحيث إن كل شيء سُجّل في الجريدة الرسمية."
         },
         {
           "speaker": "A",
@@ -1552,7 +1552,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Haben Sie die Begründung schriftlich?",
-          "ar": "معاك الأسباب مكتوبة؟"
+          "ar": "هل معك الأسباب مكتوبة؟"
         },
         {
           "speaker": "B",
@@ -2073,7 +2073,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "التركيب halten für + Akkusativ معناه يعتبر/يشوف إن حاجة كذا.",
+        "punktAr": "التركيب halten für + Akkusativ معناه يعتبر/يرى أن شيئًا كذا.",
         "beispiele": [
           {
             "de": "Ich halte diesen Sparplan für sehr sinnvoll.",
@@ -2457,7 +2457,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Achte auch darauf, den Überziehungszins zu vermeiden, sofern der Zahlungseingang verspätet kommt.",
-          "ar": "خلي بالك كمان تتجنب فايدة السحب على المكشوف لو تحويل الفلوس وصل متأخر."
+          "ar": "انتبه أيضًا إلى تجنب فائدة السحب على المكشوف لو وصل تحويل النقود متأخرًا."
         },
         {
           "speaker": "A",
@@ -2980,7 +2980,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und wenn etwas dazwischenkommt?",
-          "ar": "ولو حصل حاجة في النص؟"
+          "ar": "ولو حدث شيء في النص؟"
         },
         {
           "speaker": "B",
@@ -3051,7 +3051,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "كلمات التنظيم زي Fristverlängerung (تمديد مهلة)، وVorlaufzeit (مدة التحضير المسبق)، وWiedervorlage (المتابعة اللاحقة) أساسية في إيميلات B2.",
+        "punktAr": "كلمات التنظيم مثل Fristverlängerung (تمديد مهلة)، وVorlaufzeit (مدة التحضير المسبق)، وWiedervorlage (المتابعة اللاحقة) أساسية في رسائل B2.",
         "beispiele": [
           {
             "de": "Ich bitte um eine kurze Fristverlängerung.",
@@ -4011,7 +4011,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Nach dem Regen kam eine starke Überschwemmung.",
-            "ar": "بعد المطر حصل فيضان قوي."
+            "ar": "بعد المطر حدث فيضان قوي."
           }
         ]
       }
@@ -4428,7 +4428,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich sollte damit anfangen.",
-          "ar": "لازم أبدأ أنا كمان."
+          "ar": "يجب أن أبدأ أنا أيضًا."
         },
         {
           "speaker": "B",
@@ -5370,7 +5370,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du bessere Daten?",
-          "ar": "عندك أرقام أحسن؟"
+          "ar": "هل لديك أرقام أفضل؟"
         },
         {
           "speaker": "B",
@@ -6751,7 +6751,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Richtig, und für die Bewerbungsunterlagen nutzt man am besten eine übersichtliche Lebenslaufvorlage.",
-          "ar": "صح، ولمستندات التقديم أحسن حاجة تستخدم نموذج سيرة ذاتية واضح ومرتب."
+          "ar": "صحيح، ولمستندات التقديم أفضل شيء أن تستخدم نموذج سيرة ذاتية واضحًا ومرتبًا."
         },
         {
           "speaker": "A",
@@ -6793,7 +6793,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die Erlaubnis, etwas zu nutzen.",
-          "ar": "الموافقة على استخدام حاجة."
+          "ar": "الموافقة على استخدام شيء."
         },
         {
           "speaker": "A",
@@ -6820,7 +6820,7 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب lassen + Infinitiv معناه يخلّي حد يعمل حاجة (خدمة أو إجراء رسمي).",
+        "punktAr": "التركيب lassen + Infinitiv معناه يجعل أحدًا يفعل شيئًا (خدمة أو إجراء رسمي).",
         "beispiele": [
           {
             "de": "Sie hat ihre Qualifikation offiziell anerkennen lassen.",
@@ -7247,7 +7247,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und zum Schutz der Privatsphäre aktiviere ich neben der Bildschirmsperre auch jeden verfügbaren Abhörschutz.",
-          "ar": "أيوه، ولحماية الخصوصية بفعّل جنب قفل الشاشة كمان كل حماية ضد التنصت متاحة."
+          "ar": "نعم، ولحماية الخصوصية أفعّل بجوار قفل الشاشة أيضًا كل حماية متاحة ضد التنصت."
         },
         {
           "speaker": "A",
@@ -7349,7 +7349,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Sprachqualität ist gut, sodass man alles versteht.",
-            "ar": "جودة الصوت كويسة بحيث إن الواحد يفهم كل حاجة."
+            "ar": "جودة الصوت جيدة بحيث إن الشخص يفهم كل شيء."
           },
           {
             "de": "Ich schalte den Ton ab, damit ich Ruhe habe.",
@@ -8164,7 +8164,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Genau! Weder die Artenvielfalt noch die Bodenfruchtbarkeit dürfen unter dem menschlichen Eingriff leiden.",
-          "ar": "بالظبط! لا التنوع البيولوجي ولا خصوبة التربة ينفع يتضرروا من تدخل الإنسان."
+          "ar": "بالضبط! لا التنوع البيولوجي ولا خصوبة التربة يمكن أن يتضررا من تدخل الإنسان."
         },
         {
           "speaker": "B",
@@ -8174,7 +8174,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wir sind gestern über einen hohen Gebirgspass gefahren und haben am Meer sogar die Gezeiten beobachtet.",
-          "ar": "عدّينا أمس من ممر جبلي عالي وراقبنا كمان عند البحر المد والجزر."
+          "ar": "عبرنا أمس من ممر جبلي عالٍ وراقبنا أيضًا عند البحر المد والجزر."
         },
         {
           "speaker": "B",
