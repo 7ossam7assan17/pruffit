@@ -10,7 +10,7 @@ export const READING_EXTRA_3: ReadingPart[] = [
     part: 1,
     title: "مدونة: سنة شغل على الكاشير (صح/خطأ)",
     instruction_ar:
-      "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Ein Jahr an der Kasse
 
 Hallo, ich heiße Omar, bin 21 und studiere Informatik in Dortmund. Seit einem Jahr arbeite ich dreimal pro Woche an der Kasse in einem Supermarkt, immer von 17 bis 21 Uhr. Am Wochenende kommt manchmal eine Schicht am Samstagmorgen dazu.
@@ -28,7 +28,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
         text: "1. Omar arbeitet jeden Tag im Supermarkt.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — بيشتغل تلات مرات في الأسبوع بس (dreimal pro Woche).",
+        explanation_ar: "خطأ — يعمل ثلاث مرات في الأسبوع فقط (dreimal pro Woche).",
       },
       {
         id: "x3-b1-t1-q2",
@@ -42,7 +42,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
         text: "3. Omar verdient 15 Euro pro Stunde.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — الأجر ١٣ يورو في الساعة، مش ١٥.",
+        explanation_ar: "خطأ — الأجر ١٣ يورو في الساعة، لا ١٥.",
       },
       {
         id: "x3-b1-t1-q4",
@@ -63,7 +63,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
         text: "6. Nächstes Jahr möchte Omar weiter an der Kasse arbeiten.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — عايز يسيب الشغل ويعمل تدريب (Praktikum) في شركة.",
+        explanation_ar: "خطأ — يريد ترك العمل والقيام بتدريب (Praktikum) في شركة.",
       },
     ],
   },
@@ -73,7 +73,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
     part: 2,
     title: "مقال: إزاي عيلتين بيوفروا من مرتب بسيط",
     instruction_ar:
-      "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Sparen mit wenig Geld
 
 Lena ist 24 und arbeitet als Auszubildende in einer Zahnarztpraxis. Sie verdient im Monat 780 Euro. Trotzdem legt sie jeden Monat etwas zur Seite. „Ich schreibe jeden Abend in mein Heft, was ich ausgegeben habe, auch Kleinigkeiten wie einen Kaffee“, sagt sie. „Am Anfang war das peinlich, weil ich gesehen habe, wie viel Geld für Essen bestellen weggeht.“ Heute kocht sie fünfmal pro Woche selbst und bestellt nur am Wochenende. Außerdem überweist sie am Monatsanfang 80 Euro auf ein zweites Konto, an das sie nicht so leicht herankommt.
@@ -91,7 +91,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) was sie gekocht hat",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بتكتب كل حاجة صرفتها، حتى القهوة.",
+        explanation_ar: "الإجابة (b) — تكتب كل ما أنفقته، حتى القهوة.",
       },
       {
         id: "x3-b1-t2-q2",
@@ -102,7 +102,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) Ihre Kollegin hat mitgelesen.",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — اتفاجئت بمصاريف الأكل اللي بتطلبه من برة.",
+        explanation_ar: "الإجابة (a) — فوجئت بمصاريف الأكل الذي تطلبه من الخارج.",
       },
       {
         id: "x3-b1-t2-q3",
@@ -124,7 +124,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) Er wartet eine Woche und überlegt noch einmal.",
         ],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — بيستنى أسبوع، ولو لسه محتاجها بيشتريها.",
+        explanation_ar: "الإجابة (c) — ينتظر أسبوعًا، وإن كان ما زال بحاجتها يشتريها.",
       },
       {
         id: "x3-b1-t2-q5",
@@ -146,7 +146,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) Sparen lohnt sich nur mit einem Heft.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الاتنين بيقولوا لازم تعرف بتوفر عشان إيه (الفسحة مثلًا).",
+        explanation_ar: "الإجابة (b) — كلاهما يقول إن عليك معرفة الغرض من التوفير (الفسحة مثلًا).",
       },
     ],
   },
@@ -197,14 +197,14 @@ Bohrmaschinen, Sägen und Leitern können Sie bei uns tageweise leihen. Eine Boh
         text: "2. Ihr Fahrrad hat einen platten Reifen, aber Sie können es nicht wegbringen.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C", "d) Anzeige D", "e) Anzeige E", "f) Anzeige F", "g) Anzeige G"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (B) — خدمة العجلات بتيجي لحد عندك.",
+        explanation_ar: "الإجابة (B) — خدمة الدراجات تأتي إليك حيث أنت.",
       },
       {
         id: "x3-b1-t3-q3",
         text: "3. Sie ziehen nächste Woche um und brauchen zwei Helfer mit einem Transporter.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C", "d) Anzeige D", "e) Anzeige E", "f) Anzeige F", "g) Anzeige G"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (C) — اتنين مساعدين وعربية نقل للنقل.",
+        explanation_ar: "الإجابة (C) — مساعدان وشاحنة نقل للنقل.",
       },
       {
         id: "x3-b1-t3-q4",
@@ -264,21 +264,21 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
         text: "1. Diese Person ist der Meinung, dass gemeinsames Essen mit Kollegen gut für die Arbeit ist.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — السيدة ألبرز بتقول إن القعدة مع الزمايل على الطرابيزة أحسن من أي اجتماع.",
+        explanation_ar: "Ja — السيدة ألبرز تقول إن الجلوس مع الزملاء على الطاولة أفضل من أي اجتماع.",
       },
       {
         id: "x3-b1-t4-q2",
         text: "2. Diese Person findet es gut, wenn der Betrieb entscheidet, wo man in der Pause isst.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — السيد نوفاك عكس ده بالظبط: عايز هو اللي يختار ياكل فين.",
+        explanation_ar: "Nein — السيد نوفاك يقول العكس تمامًا: يريد أن يختار هو مكان الأكل.",
       },
       {
         id: "x3-b1-t4-q3",
         text: "3. Diese Person will kein warmes Essen, sondern etwas Leichtes.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — سلمى عايزة سلطة وزبادي، مش وجبة سخنة، لأن وقتها نص ساعة.",
+        explanation_ar: "Ja — سلمى تريد سلطة وزبادي، لا وجبة ساخنة، لأن وقتها نصف ساعة.",
       },
       {
         id: "x3-b1-t4-q4",
@@ -292,21 +292,21 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
         text: "5. Diese Person würde das Angebot nutzen, weil sie morgens keine Zeit hat, etwas vorzubereiten.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — نادية بتبدأ شغل الساعة ٧، فمش بتلحق تجهز أكل.",
+        explanation_ar: "Ja — نادية تبدأ العمل الساعة ٧، فلا تلحق إعداد الطعام.",
       },
       {
         id: "x3-b1-t4-q6",
         text: "6. Diese Person möchte lieber ein kostenloses Essen als mehr Freizeit.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — يوناس بيقول: مش محتاج أكل ببلاش، محتاج وقت أطول.",
+        explanation_ar: "Nein — يوناس يقول: لا أحتاج طعامًا مجانيًا، بل أحتاج وقتًا أطول.",
       },
       {
         id: "x3-b1-t4-q7",
         text: "7. Diese Person findet, dass Geld vom Betrieb mehr bringt als ein gemeinsames Essen.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — السيدة بيك شايفة العكس: الجمعة اللي بياكلوا فيها مع بعض بتعمل أكتر من أي بدل.",
+        explanation_ar: "Nein — السيدة بيك ترى العكس: الجمعة التي يأكلون فيها معًا تفعل أكثر من أي بدل.",
       },
     ],
   },
@@ -316,7 +316,7 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
     part: 2,
     title: "مقال: القطارات الليلية بترجع تاني في أوروبا",
     instruction_ar:
-      "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Die Rückkehr der Nachtzüge
 
 Zwanzig Jahre lang sah es so aus, als würde der Nachtzug in Europa verschwinden. Immer mehr Strecken wurden gestrichen, weil die Wagen alt waren und die Züge kaum Gewinn brachten. Wer von Berlin nach Wien wollte, nahm den Billigflieger oder fuhr am Tag.
@@ -338,7 +338,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) weil die Strecken zu kurz waren",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — العربيات كانت قديمة والقطارات مش بتكسب.",
+        explanation_ar: "الإجابة (b) — كانت العربات قديمة والقطارات لا تحقق أرباحًا.",
       },
       {
         id: "x3-b2-t2-q2",
@@ -349,7 +349,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) die EU-Kommission",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — السكك النمساوية هي اللي بنت الـNightjet.",
+        explanation_ar: "الإجابة (a) — السكك النمساوية هي التي بنت الـNightjet.",
       },
       {
         id: "x3-b2-t2-q3",
@@ -360,7 +360,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) Im Schlafwagen gibt es weniger Betten und ein Waschbecken.",
         ],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — عربية النوم فيها ٣ سرير بالكتير وحوض صغير، وبالتالي أغلى.",
+        explanation_ar: "الإجابة (c) — عربة النوم فيها ٣ أسرّة على الأكثر وحوض صغير، وبالتالي أغلى.",
       },
       {
         id: "x3-b2-t2-q4",
@@ -382,7 +382,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) Die Fahrgäste wollen nicht nachts reisen.",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — مفيش عربيات، وتصنيع عربيات جديدة بياخد سنين.",
+        explanation_ar: "الإجابة (a) — لا توجد عربات، وتصنيع عربات جديدة يستغرق سنوات.",
       },
       {
         id: "x3-b2-t2-q6",
@@ -393,7 +393,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) Es gebe zu wenige Haltestellen.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — سرير في عربية النوم أغلى من تذكرة طيارة أحيانًا، فالعيل بيسافر بالطيارة.",
+        explanation_ar: "الإجابة (b) — السرير في عربة النوم أغلى من تذكرة طيارة أحيانًا، فالعائلة تسافر بالطائرة.",
       },
     ],
   },
@@ -423,7 +423,7 @@ Schäden, die während der Ausleihe entstehen, meldet man sofort unter der Numme
           "c) eine Kaution in bar",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — التسجيل مجاني ومحتاج بطاقة ورقم تليفون.",
+        explanation_ar: "الإجابة (a) — التسجيل مجاني ويحتاج بطاقة ورقم هاتف.",
       },
       {
         id: "x3-b2-t5-q2",
@@ -434,7 +434,7 @@ Schäden, die während der Ausleihe entstehen, meldet man sofort unter der Numme
           "c) den Vorstand fragen",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — أكتر من يوم لازم تحجز بالتليفون قبلها بيومين.",
+        explanation_ar: "الإجابة (b) — أكثر من يوم يجب الحجز بالهاتف قبلها بيومين.",
       },
       {
         id: "x3-b2-t5-q3",

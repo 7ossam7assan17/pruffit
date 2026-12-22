@@ -11,7 +11,7 @@ export const READING_EXTRA: ReadingPart[] = [
     title:
       "أربع أصوات: إصلاح الأجهزة بدل رميها (مطابقة)",
     instruction_ar:
-      "اقرأ النصوص الأربعة (a–d) وحدد لكل جملة (1–9) النص اللي الجملة بتوصفه. النص الواحد ممكن يتختار أكتر من مرة.",
+      "اقرأ النصوص الأربعة (a–d) وحدد لكل جملة (1–9) النص الذي تصفه الجملة. يمكن اختيار النص الواحد أكثر من مرة.",
     passage: `Vier Stimmen: Reparieren statt wegwerfen
 
 a) Herr Kalb, Ehrenamtlicher im Repair-Café: Ich bin Elektriker im Ruhestand und repariere jeden zweiten Samstag im Bürgerhaus Toaster, Lampen und Kaffeemaschinen. Die Leute bringen ihre Geräte selbst mit, ich zeige ihnen, was kaputt ist. Das größte Hindernis sind die Ersatzteile: Manche Hersteller verkaufen sie nicht einzeln, und einige Geräte sind so verklebt, dass man sie kaum öffnen kann.
@@ -34,21 +34,21 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "2. Diese Person hat ein Gerät reparieren lassen und dabei etwas gelernt.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — سلمى غيّرت الهارد في الورشة واتعلمت شكل الجهاز من جوه.",
+        explanation_ar: "الإجابة (b) — غيّرت سلمى القرص الصلب في الورشة وتعلمت شكل الجهاز من الداخل.",
       },
       {
         id: "x-b2-t1-q3",
         text: "3. Diese Person sagt, dass Ersatzteile oft das Problem sind.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بيقول إن فيه شركات مش بتبيع قطع الغيار لوحدها، وفيه أجهزة ملزوقة مش بتتفتح.",
+        explanation_ar: "الإجابة (a) — يقول إن هناك شركات لا تبيع قطع الغيار وحدها، وهناك أجهزة ملصوقة لا تُفتح.",
       },
       {
         id: "x-b2-t1-q4",
         text: "4. Diese Person erklärt, warum Kundinnen und Kunden oft ein neues Gerät kaufen.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — نيلس بيقول إن سعر الإصلاح أعلى من سعر الجهاز الجديد، فالناس بتختار بالفلوس.",
+        explanation_ar: "الإجابة (c) — نيلس يقول إن سعر الإصلاح أعلى من سعر الجهاز الجديد، فيختار الناس بحسب المال.",
       },
       {
         id: "x-b2-t1-q5",
@@ -62,7 +62,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "6. Diese Person sagt, dass Reparaturen Arbeitsplätze vor Ort schaffen.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — بتقول ورش الإصلاح بتعمل شغل هنا مش في مصنع في قارة تانية.",
+        explanation_ar: "الإجابة (d) — تقول إن ورش الإصلاح تعمل هنا لا في مصنع في قارة أخرى.",
       },
       {
         id: "x-b2-t1-q7",
@@ -83,7 +83,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "9. Diese Person sagt, dass manche Geräte absichtlich schwer zu öffnen sind.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بيقول فيه أجهزة متلزقة صعب جداً تتفتح.",
+        explanation_ar: "الإجابة (a) — يقول إن هناك أجهزة ملصوقة يصعب جدًا فتحها.",
       },
     ],
   },
@@ -93,7 +93,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
     part: 3,
     title: "مقال من جريدة عن الغابة في أزمة المناخ",
     instruction_ar:
-      "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Der Wald unter Stress
 
 Wer heute durch einen Fichtenwald im Harz wandert, sieht braune Kronen und kahle Flächen. Drei trockene Sommer in Folge haben die Bäume so geschwächt, dass der Borkenkäfer leichtes Spiel hatte. Förster sprechen von einer Krise, die schneller kommt, als alle Modelle vorhergesagt hatten.
@@ -113,7 +113,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) weil es zu viel geregnet hat",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الصيف الجاف ضعّف الشجر فبقى سهل على الخنفساء.",
+        explanation_ar: "الإجابة (a) — الصيف الجاف أضعف الشجر فأصبح سهلًا على الخنفساء.",
       },
       {
         id: "x-b2-t3-q2",
@@ -135,7 +135,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) Sie vertragen kein Wasser.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — محتاجة عشرات السنين لحد ما تبقى مجدية اقتصاديًا.",
+        explanation_ar: "الإجابة (b) — تحتاج عشرات السنين حتى تصبح مجدية اقتصاديًا.",
       },
       {
         id: "x-b2-t3-q4",
@@ -164,7 +164,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
         text: "6. Welche Aufgaben des Waldes nennt der Text am Ende?",
         options: ["a) Wasser speichern, CO2 binden und Menschen erholen lassen", "b) Holz verkaufen und Straßen bauen", "c) Tiere züchten und Getreide anbauen"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — آخر سطر في النص بيسمّي التلات مهام دي بالظبط.",
+        explanation_ar: "الإجابة (a) — آخر سطر في النص يسمّي هذه المهام الثلاث بالضبط.",
       },
     ],
   },
@@ -174,7 +174,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
     part: 5,
     title: "لائحة استخدام ورشة الحي (عناوين للبنود)",
     instruction_ar:
-      "اقرأ البنود من لائحة الاستخدام، واختار العنوان المناسب لكل بند من العناوين a إلى h. أربع عناوين مش هتستخدم.",
+      "اقرأ البنود من لائحة الاستخدام، واختر العنوان المناسب لكل بند من العناوين a إلى h. أربعة عناوين لن تُستخدم.",
     passage: `Hausordnung des Stadtteilzentrums „Werkraum“
 
 a) Öffnungszeiten und Zugang
@@ -228,7 +228,7 @@ h) Haftung und Schäden
     part: 1,
     title: "مدونة عن أول أسبوع في مدينة جديدة",
     instruction_ar:
-      "اقرأ النص ثم اقرر لكل جملة: صح (Richtig) أم خطأ (Falsch). النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ النص ثم قرّر لكل جملة: صح (Richtig) أم خطأ (Falsch). النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Meine erste Woche in Freiburg
 
 Hallo! Ich bin Lina, 26, und komme aus Tunesien. Vor einer Woche bin ich nach Freiburg gezogen, weil ich hier eine Ausbildung als Krankenpflegerin anfange. Die Wohnung habe ich schon im Sommer gesucht — das war schwer, weil viele Vermieter kein Zimmer an jemanden ohne deutschen Arbeitsvertrag geben wollten. Am Ende habe ich über eine Kollegin ein kleines Zimmer in einer Dreier-WG gefunden.
@@ -251,7 +251,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "2. Viele Vermieter wollten ihr ohne deutschen Arbeitsvertrag kein Zimmer geben.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — النص بيقول إن ده اللي خلّى البحث صعب.",
+        explanation_ar: "صح — النص يقول إن ذلك هو ما جعل البحث صعبًا.",
       },
       {
         id: "x-b1-t1-q3",
@@ -265,7 +265,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "4. In ihrer Heimat erledigt man solche Termine oft am selben Tag.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — النص بيقول إن عندهم في بلدها بيخلصوا الحاجات دي في نفس اليوم.",
+        explanation_ar: "صح — النص يقول إنهم في بلدها ينهون هذه الأمور في اليوم نفسه.",
       },
       {
         id: "x-b1-t1-q5",
@@ -279,7 +279,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "6. Sie hört jeden Tag zwanzig Minuten Nachrichten auf Deutsch.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — ده اللي حطّته لنفسها كعادة يومية.",
+        explanation_ar: "صح — هذا ما وضعته لنفسها كعادة يومية.",
       },
     ],
   },
@@ -321,7 +321,7 @@ Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine
         text: "3. Sie suchen kostenlos Lesestoff für sich selbst.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — أتوبيس الكتب فيه استعارة مجانية للكبار بأربع أسابيع.",
+        explanation_ar: "الإجابة (b) — حافلة الكتب فيها استعارة مجانية للكبار بأربعة أسابيع.",
       },
       {
         id: "x-b1-t3-q4",
@@ -332,14 +332,14 @@ Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine
           "c) Keine der Anzeigen",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — إعلان C بيتدفع فيه ٨ يورو كل ليلة في الكورس نفسه.",
+        explanation_ar: "الإجابة (b) — إعلان C يُدفع فيه ٨ يورو كل ليلة في الدورة نفسها.",
       },
       {
         id: "x-b1-t3-q5",
         text: "5. Sie arbeiten bis 17 Uhr und können nur abends lernen.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — كورس C بيبدأ ٦:٣٠ بالليل، وده الوحيد اللي بعد الشغل.",
+        explanation_ar: "الإجابة (c) — دورة C تبدأ ٦:٣٠ مساءً، وهي الوحيدة بعد العمل.",
       },
       {
         id: "x-b1-t3-q6",
@@ -421,7 +421,7 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
     part: 2,
     title: "مقال عن الدراجة بدل العربية في بلدة صغيرة",
     instruction_ar:
-      "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، مش نص جوته الرسمي.",
+      "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Fahrrad statt Auto: Wie eine Kleinstadt sich verändert hat
 
 Vor drei Jahren gab es in Bad Riedenburg fast keine Radwege. Wer zur Arbeit wollte, nahm das Auto — auch für zwei Kilometer. Das hat sich geändert. Die Stadt hat 2019 beschlossen, zwei Straßen im Zentrum für Autos zu sperren und dafür breite Radwege zu bauen. Am Anfang waren viele Geschäftsleute dagegen. Sie hatten Angst, dass keine Kunden mehr kommen.
@@ -439,7 +439,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
           "c) Sie wollten mehr Parkplätze bauen.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — النص بيقول إنهم كانوا خايفين إن مفيش زباين هتيجي.",
+        explanation_ar: "الإجابة (b) — النص يقول إنهم كانوا يخافون من ألا يأتي زبائن.",
       },
       {
         id: "x-b1-t2-q2",
@@ -450,7 +450,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
           "c) Sie ist umgezogen.",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — بتبيع بروت أكتر من الأول لأن الناس بتمشي على رجليها.",
+        explanation_ar: "الإجابة (a) — تبيع خبزًا أكثر من قبل لأن الناس يسيرون على أقدامهم.",
       },
       {
         id: "x-b1-t2-q3",
@@ -461,7 +461,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
           "c) weil die Radwege zu kurz sind",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — اللي ساكنين برّه المدينة محتاجين عربية لأن الأتوبيس مرتين في اليوم بس.",
+        explanation_ar: "الإجابة (b) — الساكنون خارج المدينة يحتاجون سيارة لأن الحافلة مرتين في اليوم فقط.",
       },
       {
         id: "x-b1-t2-q4",
@@ -472,7 +472,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
           "c) die Radwege im Winter schließen",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — عايز يشتري أتوبيس كهربائي صغير بين القرى والمركز.",
+        explanation_ar: "الإجابة (b) — يريد شراء حافلة كهربائية صغيرة بين القرى والمركز.",
       },
       {
         id: "x-b1-t2-q5",
@@ -486,7 +486,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
         text: "6. Warum fahren im Winter nur wenige mit dem Rad?",
         options: ["a) weil die Wege nicht immer geräumt werden", "b) weil die Räder im Winter verboten sind", "c) weil es keine Beleuchtung gibt"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بيقول إن المسارات مش دايمًا بتتنضف من التلج في الشتا.",
+        explanation_ar: "الإجابة (a) — النص يقول إن المسارات لا تُنظَّف دائمًا من الثلج في الشتاء.",
       },
     ],
   },
@@ -496,7 +496,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
     part: 4,
     title: "سبع آراء عن الشغل من البيت (Ja/Nein)",
     instruction_ar:
-      "اقرأ آراء الأشخاص السبعة (a–g) وبعدين جاوب على كل سؤال بـJa أو Nein: هل الكلام في السؤال مطابق لرأي الشخص؟ النص تدريب على نمط الامتحان.",
+      "اقرأ آراء الأشخاص السبعة (a–g) ثم أجب عن كل سؤال بـJa أو Nein: هل الكلام في السؤال مطابق لرأي الشخص؟ النص تدريب على نمط الامتحان.",
     passage: `Sieben Meinungen: Arbeiten von zu Hause
 
 a) Anna (28, Grafikerin): Ich arbeite seit zwei Jahren von zu Hause und möchte es nicht mehr anders. Ich spare jeden Tag eine Stunde Fahrt und kann mittags mit meinem Sohn essen. Das Problem ist nur: Ich arbeite oft bis acht Uhr abends, weil ich kein klares Ende habe.
@@ -518,49 +518,49 @@ g) Tom (29, Lehrer): Homeoffice ist nichts für mich. Ich brauche den Weg zur Ar
         text: "1. Anna arbeitet zu Hause länger als geplant.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — بتشتغل لحد تمانية بالليل لأن مفيش حد لنهاية اليوم.",
+        explanation_ar: "Ja — تعمل حتى الثامنة مساءً لأنه لا يوجد حد لنهاية اليوم.",
       },
       {
         id: "x-b1-t4-q2",
         text: "2. Karim findet, dass er zu Hause besser arbeiten kann.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — بيقول الشغل من البيت مش نافع معاه، محتاج الكلام في المكتب.",
+        explanation_ar: "Nein — يقول إن العمل من المنزل لا ينفعه، ويحتاج الكلام في المكتب.",
       },
       {
         id: "x-b1-t4-q3",
         text: "3. Sofia möchte klare Regeln vom Chef.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — بتقول المهم إن المدير يحط قواعد واضحة للشغل من البيت.",
+        explanation_ar: "Ja — تقول إن المهم أن يضع المدير قواعد واضحة للعمل من المنزل.",
       },
       {
         id: "x-b1-t4-q4",
         text: "4. Jonas arbeitet lieber im Büro.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — بيفضل المكتب عشان يتعرف على ناس، وفي البيت بيتشتت.",
+        explanation_ar: "Ja — يفضل المكتب ليتعرف على الناس، وفي المنزل يتشتت.",
       },
       {
         id: "x-b1-t4-q5",
         text: "5. Mehmet möchte die ganze Woche zu Hause arbeiten.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — عايز يومين بس من البيت، وبيقوله إنه لو قعد طول الأسبوع هيحس بالوحدة.",
+        explanation_ar: "Nein — يريد يومين فقط من المنزل، ويقول إنه لو بقي طوال الأسبوع سيشعر بالوحدة.",
       },
       {
         id: "x-b1-t4-q6",
         text: "6. Lena vermisst den Kontakt zu den Kollegen.",
         options: ["Ja", "Nein"],
         correctIndex: 0,
-        explanation_ar: "Ja — بتقول عندها وقت أكتر لولادها، بس وحشها الزملاء.",
+        explanation_ar: "Ja — تقول إن لديها وقتًا أكثر لأولادها، لكنها تفتقد الزملاء.",
       },
       {
         id: "x-b1-t4-q7",
         text: "7. Tom kann zu Hause gut abschalten.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — بيقول محتاج طريق الشغل عشان يقدر يفصل بعد يوم العمل.",
+        explanation_ar: "Nein — يقول إنه يحتاج طريق العمل ليتمكن من الانفصال بعد يوم العمل.",
       },
     ],
   },
@@ -571,7 +571,7 @@ g) Tom (29, Lehrer): Homeoffice ist nichts für mich. Ich brauche den Weg zur Ar
     title:
       "ستة أصوات: التطوع والشغل (مطابقة)",
     instruction_ar:
-      "اقرأ النصوص الستة (a–f) وحدد لكل جملة (10–15) النص اللي يناسبها. كل نص بيتختار مرة واحدة.",
+      "اقرأ النصوص الستة (a–f) وحدد لكل جملة (10–15) النص الذي يناسبها. كل نص يُختار مرة واحدة.",
     passage: `Sechs Stimmen: Ehrenamt und Arbeitgeber
 
 a) Frau Seidel, Personalleiterin: Wir geben jedem Mitarbeiter zwei bezahlte Tage im Jahr für ein soziales Projekt. Das hilft dem Image, keine Frage. Aber es darf nicht zum Urlaub werden: Wer teilnimmt, entscheidet selbst, und die zwei Tage kommen zusätzlich — sie werden nicht vom Erholungsurlaub abgezogen.
@@ -591,14 +591,14 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
         text: "10. Diese Person sagt, dass das Engagement dem Team geholfen hat.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 5,
-        explanation_ar: "الإجابة (f) — طارق بيقول الفريق بقى يتكلم مع بعضه بشكل مختلف بعد اليوم في بنك الطعام.",
+        explanation_ar: "الإجابة (f) — طارق يقول إن الفريق أصبح يتكلم مع بعضه بشكل مختلف بعد اليوم في بنك الطعام.",
       },
       {
         id: "x-b2-t2-q2",
         text: "11. Diese Person findet, dass die Freistellung nicht auf Kosten des Urlaubs gehen darf.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — مديرة الموارد البشرية بتقول اليومين إضافيين ومش بيتخصموا من الإجازة.",
+        explanation_ar: "الإجابة (a) — مديرة الموارد البشرية تقول إن اليومين إضافيان ولا يُخصمان من الإجازة.",
       },
       {
         id: "x-b2-t2-q3",
@@ -612,21 +612,21 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
         text: "13. Diese Person hält Engagement unter Druck für problematisch.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — عايدة بتقول لو المدير سأل يبقى مش تطوع، وناس شاركت خوفاً من التقييم.",
+        explanation_ar: "الإجابة (c) — عايدة تقول إنه لو سأل المدير فهو ليس تطوعًا، وأناس شاركوا خوفًا من التقييم.",
       },
       {
         id: "x-b2-t2-q5",
         text: "14. Diese Person sagt, dass ihr Betrieb sich das nicht leisten kann.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — السيد بيترز عنده 12 واحد، ومش قادر يسيب حد بمرتب.",
+        explanation_ar: "الإجابة (d) — السيد بيترز عنده 12 شخصًا، وليس قادرًا على ترك أحد بمرتب.",
       },
       {
         id: "x-b2-t2-q6",
         text: "15. Diese Person hat dabei Fähigkeiten gelernt, die auch im Beruf helfen.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 4,
-        explanation_ar: "الإجابة (e) — ميرا اتعلمت تقود مجموعات وتتكلم قدام ناس، وده محتاجاه في العروض.",
+        explanation_ar: "الإجابة (e) — تعلمت ميرا قيادة المجموعات والتحدث أمام الناس، وهي تحتاج ذلك في العروض.",
       },
     ],
   },
@@ -637,7 +637,7 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
     title:
       "ثمانية آراء عن أسبوع العمل أربعة أيام (مطابقة)",
     instruction_ar:
-      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي اللي يناسبها. رأيين مش هتستخدموهم.",
+      "اقرأ الآراء الثمانية (a–h) وحدد لكل جملة (22–27) الرأي الذي يناسبها. رأيان لن تستخدموهما.",
     passage: `Acht Meinungen: Die Vier-Tage-Woche
 
 a) Miriam, Projektleiterin: Wir haben die Vier-Tage-Woche vor einem Jahr getestet. Die Produktivität ist gleich geblieben, weil wir weniger und kürzere Besprechungen machen. Zwei Kollegen sind allerdings ausgestiegen, weil sie an ihrem freien Tag ständig erreichbar sein mussten.
@@ -668,14 +668,14 @@ h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tag
         text: "23. Diese Person berichtet, dass längere Schichten zu mehr Fehlern führen.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — طارق: الشيفتات الطويلة بتزوّد الأخطاء (إيريكا بتقول نفس المعنى كمان في الشيفت، بس الأنسب هنا شغل اللوجستيك).",
+        explanation_ar: "الإجابة (b) — طارق: الورديات الطويلة تزيد الأخطاء (إيريكا تقول المعنى نفسه أيضًا في الوردية، لكن الأنسب هنا عمل اللوجستيك).",
       },
       {
         id: "x-b2-t4-q3",
         text: "24. Diese Person nutzt den freien Tag für private Termine.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — ليا بتستخدم اليوم الفاضي في مواعيد الدكتور والمصالح.",
+        explanation_ar: "الإجابة (c) — ليا تستخدم اليوم الفارغ في مواعيد الطبيب والمصالح.",
       },
       {
         id: "x-b2-t4-q4",
@@ -696,7 +696,7 @@ h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tag
         text: "27. Diese Person arbeitet im Schichtdienst und hält das Modell dort für gefährlich.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 4,
-        explanation_ar: "الإجابة (e) — إيريكا ممرضة في الشيفتات وبتقول الشيفت الطويل بيزوّد الأخطاء.",
+        explanation_ar: "الإجابة (e) — إيريكا ممرضة في الورديات وتقول إن الوردية الطويلة تزيد الأخطاء.",
       },
     ],
   },
