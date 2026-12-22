@@ -1302,7 +1302,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "نستخدم بار (bar) للدفع الكاش، ومقابلها mit Karte (بالكارت).", beispiele: [{ de: "Ich möchte die Rechnung bar zahlen.", ar: "أريد أن أدفع الفاتورة نقدًا." }, { de: "Kann ich mit Karte bezahlen?", ar: "أقدر أدفع بالكارت؟" }] },
-      { punktAr: "الأفعال القوية fahren و schreiben تصريفها الطبيعي في المضارع.", beispiele: [{ de: "Wir fahren schnell zur Bank.", ar: "نحن رايحين البنك بسرعة." }, { de: "Er schreibt die Nummer aufs Papier.", ar: "هو يكتب الرقم على الورقة." }] },
+      { punktAr: "الأفعال القوية fahren و schreiben تصريفها الطبيعي في المضارع.", beispiele: [{ de: "Wir fahren schnell zur Bank.", ar: "نحن ذاهبون إلى البنك بسرعة." }, { de: "Er schreibt die Nummer aufs Papier.", ar: "هو يكتب الرقم على الورقة." }] },
       { punktAr: "حرف الجر gegen يأخذ Akkusativ، وحرف الجر unter للمكان الثابت يأخذ Dativ.", beispiele: [{ de: "Das ist eine gute Idee gegen Stress.", ar: "هذه فكرة كويسة ضد الضغط." }, { de: "Die Tasche liegt unter dem Tisch.", ar: "الحقيبة تحت الطاولة." }] },
       { punktAr: "كلمة viel مع غير المعدود، و viele مع الجمع.", beispiele: [{ de: "Hast du viel Geld auf dem Konto?", ar: "هل معك مال كثير في الحساب؟" }, { de: "Wie viel kostet das Konto im Jahr?", ar: "الحساب يكلف كم في السنة؟" }] },
     ],
