@@ -88,6 +88,16 @@ export default function KursLektion({
 
   const aktuell = vorhanden[schritt];
 
+  // Any step opens from the bar, finished or not: the order is a suggestion,
+  // not a lock. A learner who wants the words again after the exercise gets
+  // them without replaying the lesson.
+  function gehe(zu: number) {
+    if (zu < 0 || zu >= vorhanden.length || zu === schritt) return;
+    setSchritt(zu);
+    merkeSchritt(lektionId, zu);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function weiter() {
     if (!aktuell) return;
     aktuell.teile.forEach((teil) => markiereSektion(lektionId, teil.id));
@@ -98,17 +108,11 @@ export default function KursLektion({
       merkeSchritt(lektionId, schritt);
       return;
     }
-    const naechster = schritt + 1;
-    setSchritt(naechster);
-    merkeSchritt(lektionId, naechster);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    gehe(schritt + 1);
   }
 
   function zurueck() {
-    const vorher = Math.max(0, schritt - 1);
-    setSchritt(vorher);
-    merkeSchritt(lektionId, vorher);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    gehe(schritt - 1);
   }
 
   if (!aktuell) return null;
@@ -123,44 +127,59 @@ export default function KursLektion({
           <span className="kurs-bar-name">{aktuell.titel}</span>
           {fertig && <span className="kurs-bar-done">خلصت ✓</span>}
         </div>
-        <div className="kurs-bar-track">
-          {vorhanden.map((s, i) => (
-            <span
-              key={s.id}
-              className={`kurs-bar-seg${i < schritt ? " is-done" : ""}${i === schritt ? " is-now" : ""}`}
-            />
-          ))}
+        <div className="kurs-bar-track" role="tablist" aria-label="خطوات الدرس">
+          {vorhanden.map((s, i) => {
+            const erledigt = s.teile.every((teil) => gemeldet.includes(teil.id));
+            return (
+              <button
+                key={s.id}
+                type="button"
+                role="tab"
+                aria-selected={i === schritt}
+                aria-current={i === schritt ? "step" : undefined}
+                className={`kurs-bar-step${erledigt ? " is-done" : ""}${i === schritt ? " is-now" : ""}`}
+                onClick={() => gehe(i)}
+              >
+                <span className="kurs-bar-nr" aria-hidden="true">{erledigt ? "✓" : i + 1}</span>
+                <span className="kurs-bar-titel">{s.titel}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
-      {aktuell.teile.map((teil) => (
-        <section key={teil.id} id={teil.id} className="kurs-step">
-          <h2 className="kurs-step-titel">
-            {teil.titel}
-            {teil.zaehler ? <span className="kurs-step-zaehler"> · {teil.zaehler}</span> : null}
-          </h2>
-          <div className="kurs-step-inhalt">
-            <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, teil.id) }}>
-              {teil.inhalt}
-            </SektionContext.Provider>
-          </div>
-          {gemeldet.includes(teil.id) && <p className="kurs-step-ok">خلصت الجزء ده ✓</p>}
-        </section>
+      {/* Every step stays mounted, so going back to the words does not throw
+          away the answers already given in the exercise. */}
+      {vorhanden.map((s, i) => (
+        <div key={s.id} hidden={i !== schritt}>
+          {s.teile.map((teil) => (
+            <section key={teil.id} id={teil.id} className="kurs-step">
+              <h2 className="kurs-step-titel">
+                {teil.titel}
+                {teil.zaehler ? <span className="kurs-step-zaehler"> · {teil.zaehler}</span> : null}
+              </h2>
+              <div className="kurs-step-inhalt">
+                <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, teil.id) }}>
+                  {teil.inhalt}
+                </SektionContext.Provider>
+              </div>
+              {gemeldet.includes(teil.id) && <p className="kurs-step-ok">خلصت الجزء ده ✓</p>}
+            </section>
+          ))}
+
+          {mini && (s.id === "worte" || s.id === "regeln") && (
+            <section className="kurs-mini">
+              <h3 className="kurs-mini-titel">تمرين سريع · ٣ أسئلة</h3>
+              {mini}
+            </section>
+          )}
+        </div>
       ))}
 
-      {mini && (aktuell.id === "worte" || aktuell.id === "regeln") && (
-        <section className="kurs-mini">
-          <h3 className="kurs-mini-titel">تمرين سريع · ٣ أسئلة</h3>
-          {mini}
-        </section>
-      )}
-
       <div className="kurs-nav">
-        {schritt > 0 && (
-          <button type="button" className="kurs-nav-zurueck" onClick={zurueck}>
-            السابق
-          </button>
-        )}
+        <button type="button" className="kurs-nav-zurueck" onClick={zurueck} disabled={schritt === 0}>
+          السابق
+        </button>
         <button type="button" className="kurs-nav-weiter" onClick={weiter}>
           {schritt + 1 >= vorhanden.length ? "خلصت الدرس" : "كمّل"}
         </button>
