@@ -2969,7 +2969,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Vergiss die höfliche Anrede in der E-Mail nicht, bevor du dem Vermieter antwortest!",
-          "ar": "ما تنساش صيغة التحية المهذبة في الإيميل قبل ما ترد على المؤجّر!"
+          "ar": "ما تنساش صيغة التحية المهذبة في البريد إلكتروني قبل ما ترد على المؤجّر!"
         },
         ]
       },

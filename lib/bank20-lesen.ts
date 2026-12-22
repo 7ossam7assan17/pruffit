@@ -1431,7 +1431,7 @@ export const BANK20_LESEN: ReadingPart[] = [
     "id": "gb20-l-a2-002",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تأجيل موعد فحص الأسنان الدوري (صح/خطأ)",
+    "title": "بريد إلكتروني: تأجيل موعد فحص الأسنان الدوري (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Sehr geehrte Frau Keller, leider muss ich meinen Termin zur Vorsorge am kommenden Dienstag um zehn Uhr absagen. An diesem Vormittag hat mein Betrieb eine wichtige Besprechung mit einem neuen Partner geplant. Könnten wir den Termin vielleicht auf Donnerstag oder Freitag derselben Woche verschieben? Am Nachmittag bin ich ab fünfzehn Uhr flexibel. Vielen Dank für Ihr Verständnis und eine kurze Bestätigung per E-Mail oder Telefon. Mit freundlichen Grüßen, Thomas Brenner.",
     "questions": [
@@ -1561,7 +1561,7 @@ export const BANK20_LESEN: ReadingPart[] = [
     "id": "gb20-l-a2-004",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تحديث خدمة الإنترنت في الشقة المشتركة (صح/خطأ)",
+    "title": "بريد إلكتروني: تحديث خدمة الإنترنت في الشقة المشتركة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo zusammen, nächste Woche am Mittwoch zwischen neun und dreizehn Uhr kommt ein Techniker und installiert unseren neuen Glasfaseranschluss im Flur. In dieser Zeit haben wir für etwa zwei Stunden kein Internet und kein Telefon. Bitte plant wichtige Videogespräche am besten für den Nachmittag oder arbeitet aus der Bibliothek. Danach wird die Verbindung doppelt so schnell sein und der Preis bleibt gleich. Ich bin am Mittwoch zu Hause und öffne die Tür. Viele Grüße, Jonas.",
     "questions": [
@@ -1897,7 +1897,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Ja, ab fünfzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التسجيل المسبق بالهاتف أو الإيميل ضروري جدًا.",
+        "explanation_ar": "التسجيل المسبق بالهاتف أو البريد إلكتروني ضروري جدًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]

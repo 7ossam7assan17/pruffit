@@ -3516,7 +3516,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur am Schalter in der Filiale dort"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كود الاستلام يوصلك بالإيميل أو برسالة نصية.",
+        "explanation_ar": "كود الاستلام يوصلك بالبريد إلكتروني أو برسالة نصية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3622,7 +3622,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Vor der Entgrenzung des Feierabends"
         ],
         "correctIndex": 2,
-        "explanation_ar": "علماء نفس العمل يحذروا من إن المرونة تخلي الموظف يرد على الإيميلات بالليل وتضيع راحته.",
+        "explanation_ar": "علماء نفس العمل يحذروا من إن المرونة تخلي الموظف يرد على البريد إلكترونيات بالليل وتضيع راحته.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

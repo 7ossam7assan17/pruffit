@@ -28,7 +28,7 @@ export default function TransferInstructions() {
       <FoundingOffer plan={plan} />
       <ol className="mt-4 list-decimal space-y-2 pr-6">
         <li>
-          ابعت على واتساب إيميل حسابك والباقة التي تريدها، وانتظر تأكيد السعر والموعد قبل أي تحويل.
+          ابعت على واتساب بريد إلكتروني حسابك والباقة التي تريدها، وانتظر تأكيد السعر والموعد قبل أي تحويل.
         </li>
         <li>
           حوّل المبلغ على فودافون كاش على هذا الرقم:
@@ -44,10 +44,10 @@ export default function TransferInstructions() {
           </span>
         </li>
         <li>
-          أرسل صورة إيصال التحويل على نفس رقم الواتساب، ومعها إيميل حسابك. هذا كل المطلوب منك.
+          أرسل صورة إيصال التحويل على نفس رقم الواتساب، ومعها بريد إلكتروني حسابك. هذا كل المطلوب منك.
         </li>
         <li>
-          سيرجعلك كود تفعيل على واتساب. افتح «فعّل اشتراكك» وسجّل الدخول بنفس الإيميل وحط الكود، والامتحانات الكاملة ستفتح على حسابك فورًا.
+          سيرجعلك كود تفعيل على واتساب. افتح «فعّل اشتراكك» وسجّل الدخول بنفس البريد إلكتروني وحط الكود، والامتحانات الكاملة ستفتح على حسابك فورًا.
         </li>
       </ol>
       <a href={MANUAL_PAYMENT.whatsapp} target="_blank" rel="noopener noreferrer" className="min-h-11 mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--green-deep)] px-4 py-2 font-semibold text-white hover:bg-[var(--green-lift)]">

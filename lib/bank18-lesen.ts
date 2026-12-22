@@ -6,7 +6,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-a1-001",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: وصول صديقة من إسبانيا يوم الخميس (صح/خطأ)",
+    "title": "بريد إلكتروني: وصول صديقة من إسبانيا يوم الخميس (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo Petra, meine Freundin Clara aus Madrid kommt am Donnerstag nach Berlin. Ihr Flugzeug landet um dreizehn Uhr am Flughafen. Ich arbeite aber bis vierzehn Uhr und kann sie leider nicht abholen. Sie fährt dann allein mit dem Bus zu meiner Wohnung. Abends kochen wir zusammen eine große Paella und hören spanische Musik. Hast du am Freitag Zeit? Wir möchten dir die Stadt zeigen und im Park Kaffee trinken. Viele Grüße, Sofia.",
     "questions": [
@@ -136,7 +136,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-a1-003",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: بدء العمل في محل الرياضة يوم الاثنين (صح/خطأ)",
+    "title": "بريد إلكتروني: بدء العمل في محل الرياضة يوم الاثنين (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Jana, ich habe gute Nachrichten! Am Montag fängt meine neue Arbeit im Sportgeschäft im Zentrum an. Ich arbeite dort von Montag bis Freitag immer nachmittags von dreizehn bis neunzehn Uhr. Vormittags habe ich also noch genug Zeit für meinen Deutschkurs. Meine Kollegen sind sehr nett und wir verkaufen vor allem Laufschuhe und Fahrräder. Die U-Bahn hält direkt vor der Tür. Wir müssen bald wieder telefonieren! Alles Liebe, Rami.",
     "questions": [
@@ -728,7 +728,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Einen Brief per Post"
         ],
         "correctIndex": 1,
-        "explanation_ar": "العيادة تبعت رابط قصير لتفعيل الإيميل.",
+        "explanation_ar": "العيادة تبعت رابط قصير لتفعيل البريد إلكتروني.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -901,7 +901,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-a2-001",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: خطة تجديد غرفة المعيشة في عطلة نهاية الأسبوع (صح/خطأ)",
+    "title": "بريد إلكتروني: خطة تجديد غرفة المعيشة في عطلة نهاية الأسبوع (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Felix, vielen Dank für deine Hilfe beim Umzug letzten Monat! Jetzt fehlt mir nur noch frische Farbe in meinem Wohnzimmer. Die dunklen Wände gefallen mir gar nicht mehr, deshalb möchte ich am Samstag alles in einem hellen Gelb streichen. Farbe, Pinsel und große Folien für den Boden habe ich schon im Baumarkt gekauft. Hast du Lust und Zeit, ab zehn Uhr vorbeizukommen? Mittags bestelle ich uns gerne frische Nudeln vom Italiener um die Ecke. Gib mir bis Freitag kurz Bescheid. Viele Grüße, Nadia.",
     "questions": [
@@ -1031,7 +1031,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-a2-003",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: شكوى بسيطة حول تأخر شحنة حذاء رياضي (صح/خطأ)",
+    "title": "بريد إلكتروني: شكوى بسيطة حول تأخر شحنة حذاء رياضي (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Sehr geehrte Damen und Herren, vor zehn Tagen habe ich in Ihrem Online-Shop ein Paar weiße Laufschuhe in Größe zweiundvierzig bestellt. In der Bestätigung stand, dass das Paket innerhalb von drei Werktagen bei mir ankommt. Leider habe ich bis heute weder eine Sendungsnummer noch die Schuhe erhalten. Das Geld wurde jedoch schon von meinem Konto abgebucht. Bitte prüfen Sie meine Bestellung mit der Nummer acht vier fünf eins und senden Sie mir bis Freitag eine kurze Antwort. Mit freundlichen Grüßen, Tarek Hassan.",
     "questions": [
@@ -2746,7 +2746,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-b2-002",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: ملاحظات على مسودة التقرير السنوي للاستدامة (صح/خطأ)",
+    "title": "بريد إلكتروني: ملاحظات على مسودة التقرير السنوي للاستدامة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Markus, vielen Dank für die zügige Zusendung des ersten Entwurfs unseres Nachhaltigkeitsberichts. Die Gesamtstruktur überzeugt mich bereits sehr, und besonders das Kapitel über die Reduzierung des Verpackungsmaterials ist sprachlich klar und durch aussagekräftige Zahlen gut belegt. Vor der Weiterleitung an die Geschäftsführung sollten wir jedoch noch zwei Punkte überarbeiten. Erstens fehlen im Abschnitt über die Energiebilanz die genauen Vergleichswerte aus dem Vorjahr, ohne die unsere Fortschritte für Außenstehende schwer einzuordnen sind. Zweitens wirken die Grafiken auf Seite neun etwas zu klein gedruckt und sind auf mobilen Geräten kaum lesbar. Wenn du die Tabellen vereinfachst und eine etwas größere Schrift wählst, lässt sich das Problem leicht beheben. Ich habe meine übrigen Änderungsvorschläge direkt als Kommentare in der Datei hinterlegt. Sobald wir die überarbeitete Fassung vorliegen haben, können wir sie am Donnerstagvormittag gemeinsam in einer kurzen Videokonferenz abschließend durchgehen. Viele Grüße, Sonja. Ich denke, dass wir mit diesen wenigen Anpassungen ein wirklich überzeugendes Ergebnis präsentieren können, das sowohl die Geschäftsführung als auch unsere externen Partner begeistert. Bitte gib mir kurz Bescheid, ob der vorgeschlagene Termin bei dir im Kalender noch frei ist.",
     "questions": [
@@ -2876,7 +2876,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-b2-004",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تعديل شروط التأمين الصحي وتحديث البيانات (صح/خطأ)",
+    "title": "بريد إلكتروني: تعديل شروط التأمين الصحي وتحديث البيانات (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Sehr geehrte Frau Richter, wir informieren Sie heute über eine wichtige Änderung Ihres bestehenden Krankenversicherungstarifs ab dem ersten Januar des kommenden Jahres. Aufgrund allgemein gestiegener Kosten im Gesundheitswesen erhöht sich der monatliche Zusatzbeitrag leicht um drei Euro fünfzig. Gleichzeitig erweitern wir jedoch unsere freiwilligen Leistungen spürbar: So übernehmen wir künftig einmal jährlich einen Zuschuss von bis zu sechzig Euro für eine professionelle Zahnreinigung sowie die vollen Kosten für ausgewählte Reiseschutzimpfungen. Selbstverständlich bleibt Ihr bestehender Versicherungsschutz ansonsten in vollem Umfang unverändert erhalten. Sollten Sie mit dieser Anpassung nicht einverstanden sein, steht Ihnen ein gesetzliches Sonderkündigungsrecht bis Ende Januar zu. Zusätzlich bitten wir Sie, kurz Ihre aktuelle Anschrift im Kundenportal zu überprüfen, damit unsere neue Gesundheitskarte zuverlässig zugestellt werden kann. Mit freundlichen Grüßen, Ihre Krankenkasse. Detaillierte Informationen zu allen weiteren Zusatzleistungen sowie eine Übersicht der zugelassenen Impfstoffe finden Sie jederzeit in Ihrem persönlichen Servicebereich online. Falls Sie eine persönliche Beratung wünschen, stehen Ihnen unsere Mitarbeitenden in sämtlichen Geschäftsstellen sowie an der kostenfreien Hotline gerne zur Verfügung.",
     "questions": [
@@ -3006,7 +3006,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-b2-006",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: الرد على شكوى تأخر استرداد مبلغ تذكرة ملغاة (صح/خطأ)",
+    "title": "بريد إلكتروني: الرد على شكوى تأخر استرداد مبلغ تذكرة ملغاة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Sehr geehrter Herr Weber, vielen Dank für Ihre geduldige Nachfrage bezüglich der Rückerstattung Ihrer stornierten Zugfahrt nach Wien. Wir haben den Vorgang sofort in unserer Buchhaltung überprüft und müssen uns für die Verzögerung aufrichtig entschuldigen. Aufgrund einer technischen Umstellung unseres Zahlungssystems wurden einzelne Erstattungsaufträge der vergangenen zwei Wochen versehentlich nicht automatisch freigegeben. Ihren Antrag haben wir nun manuell nachbearbeitet, sodass der volle Betrag von einhundertachtzehn Euro innerhalb der nächsten drei Bankarbeitstage auf Ihr ursprüngliches Zahlungskonto zurücküberwiesen wird. Als kleine Entschädigung für den entstandenen Aufwand fügen wir dieser Nachricht einen digitalen Gutschein über zwanzig Euro für Ihre nächste Reise bei. Dieser Gutschein ist zwei Jahre lang gültig und kann problemlos mit anderen Sparpreisen kombiniert werden. Bei weiteren Fragen antworten Sie einfach direkt auf diese E-Mail. Mit freundlichen Grüßen, Ihr Kundenservice. Sollte der Betrag wider Erwarten bis Ende der Woche noch nicht auf Ihrem Konto sichtbar sein, melden Sie sich bitte kurz mit der genannten Vorgangsnummer zurück. Wir versichern Ihnen, dass das technische Problem mittlerweile vollständig behoben wurde und künftige Erstattungen wieder reibungslos verlaufen.",
     "questions": [

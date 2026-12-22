@@ -7,7 +7,7 @@ export const BANK16_LESEN: ReadingPart[] = [
     "id": "gb16-l-a1-001",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: تعارف جديد في فصل اللغة الألمانية (صح/خطأ)",
+    "title": "بريد إلكتروني: تعارف جديد في فصل اللغة الألمانية (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo Elena, ich bin Tarek aus Kairo und sitze in unserem Deutschkurs in der zweiten Reihe. Du bist heute auch neu hier, oder? Ich wohne erst seit zwei Wochen in dieser Stadt und suche nette Leute zum Üben. Nach dem Kurs um zwölf Uhr gehe ich oft in die kleine Bäckerei an der Ecke. Hast du morgen Lust, zusammen einen Tee zu trinken und ein bisschen Deutsch zu sprechen? Schreib mir gern! Viele Grüße, Tarek",
     "questions": [
@@ -137,7 +137,7 @@ export const BANK16_LESEN: ReadingPart[] = [
     "id": "gb16-l-a1-003",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: يوم مشمس ونزهة مع الكلب في الغابة (صح/خطأ)",
+    "title": "بريد إلكتروني: يوم مشمس ونزهة مع الكلب في الغابة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo Jan, heute ist das Wetter endlich wieder wunderbar! Die Sonne scheint und es sind zwanzig Grad warm. Ich bin schon seit neun Uhr mit meinem Hund Bello im Wald spazieren. Es ist hier so ruhig und schön grün. Um vierzehn Uhr fahre ich zurück nach Hause, weil ich heute Nachmittag noch für meinen Test lernen muss. Willst du morgen früh um acht Uhr mit uns joggen gehen? Viele Grüße, Laura",
     "questions": [
@@ -267,7 +267,7 @@ export const BANK16_LESEN: ReadingPart[] = [
     "id": "gb16-l-a1-005",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: تهنئة بالعمل الجديد في المخبز (صح/خطأ)",
+    "title": "بريد إلكتروني: تهنئة بالعمل الجديد في المخبز (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Rami, herzlichen Glückwunsch zu deiner neuen Stelle in der Bäckerei Müller! Das ist wirklich eine tolle Nachricht. Wie sind deine Arbeitszeiten? Musst du morgens schon um fünf Uhr aufstehen oder fängst du erst um acht Uhr an? Ich möchte dich nächste Woche gern auf einen Kaffee einladen und deinen neuen Job feiern. Ich habe am Mittwoch und am Freitag ab siebzehn Uhr Zeit. Welcher Tag passt dir besser? Dein Freund Lukas",
     "questions": [
@@ -2711,7 +2711,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Telefonisch beim Empfang unten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأعطال تتبلغ فورًا بالإيميل لفريق الصيانة.",
+        "explanation_ar": "الأعطال تتبلغ فورًا بالبريد إلكتروني لفريق الصيانة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -2967,7 +2967,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Bis spätestens einen Monat vorher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التأكيد الكتابي بالإيميل لازم يكون قبل الرحلة بعشر أيام.",
+        "explanation_ar": "التأكيد الكتابي بالبريد إلكتروني لازم يكون قبل الرحلة بعشر أيام.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3959,7 +3959,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nach zwei erfolglosen Reparaturen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو نفس العطل رجع بعد محاولتين تصليح، ليك حق في جهاز بديل.",
+        "explanation_ar": "لو رجع نفس العطل بعد محاولتي تصليح، فلك حق في جهاز بديل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

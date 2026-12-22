@@ -3643,7 +3643,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Sicherheitsabstand مسافة بين عربيتين",
           "Hausschlüsselbund مجموعة مفاتيح",
-          "Posteingang للإيميلات أو البريد",
+          "Posteingang للبريد إلكترونيات أو البريد",
           ""
         ],
         "typ": "wort"

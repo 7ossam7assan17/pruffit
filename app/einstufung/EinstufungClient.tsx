@@ -246,7 +246,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               <div className="flex-1">
                 <h1 className="text-lg font-bold mb-2">امتحان تحديد المستوى</h1>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                  خمسة عشر سؤال من A1 لـB2 في عشر دقائق، دون تسجيل ودون إيميل. السؤال التالي يتحدد من
+                  خمسة عشر سؤال من A1 لـB2 في عشر دقائق، دون تسجيل ودون بريد إلكتروني. السؤال التالي يتحدد من
                   إجابتك: صحيحة تصعد أصعب، خاطئة تنزل أسهل، حتى نعرف مستواك الحقيقي. ليس امتحانًا رسميًا — هذا تقدير سريع
                   يقول لك من أين تبدأ وما الذي ينقصك.
                 </p>

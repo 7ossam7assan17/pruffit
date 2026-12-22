@@ -1363,7 +1363,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Direkt bei der Polizei anrufen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "البلاغ في الأيام العادية يبقى بالإيميل لإدارة العمارة.",
+        "explanation_ar": "البلاغ في الأيام العادية يبقى بالبريد إلكتروني لإدارة العمارة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -3317,7 +3317,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يانا وضّحت إن الشركات الصغيرة معندهاش ميزانية إعلانات تلفزيون وتعتمد على الإيميلات والمنشورات.",
+        "explanation_ar": "يانا وضّحت إن الشركات الصغيرة معندهاش ميزانية إعلانات تلفزيون وتعتمد على البريد إلكترونيات والمنشورات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

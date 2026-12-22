@@ -16,7 +16,7 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "bankkarte", wort: "Bankkarte", artikel: "die", plural: "Bankkarten", arabisch: "بطاقة بنك", niveau: "A2", thema: "bank", icon: "karte", beispiel: "Ich habe meine Bankkarte zu Hause vergessen.", beispielAr: "نسيت بطاقة البنك في البيت." },
 
   // Telefon und Internet
-  { id: "email", wort: "E-Mail", artikel: "die", plural: "E-Mails", arabisch: "إيميل", niveau: "A2", thema: "telefon", icon: "computer", beispiel: "Ich lese meine E-Mails nur abends.", beispielAr: "أقرأ رسائلي الإلكترونية في الليل فقط." },
+  { id: "email", wort: "E-Mail", artikel: "die", plural: "E-Mails", arabisch: "بريد إلكتروني", niveau: "A2", thema: "telefon", icon: "computer", beispiel: "Ich lese meine E-Mails nur abends.", beispielAr: "أقرأ رسائلي الإلكترونية في الليل فقط." },
   { id: "internet", wort: "Internet", artikel: "das", plural: "-", arabisch: "إنترنت", niveau: "A2", thema: "telefon", icon: "wifi", beispiel: "Das Internet im Zug ist sehr langsam.", beispielAr: "الإنترنت في القطار بطيء جدًا." },
   { id: "app", wort: "App", artikel: "die", plural: "Apps", arabisch: "تطبيق", niveau: "A2", thema: "telefon", icon: "app", beispiel: "Die App zeigt die Abfahrtszeiten der Busse.", beispielAr: "التطبيق يعرض مواعيد قيام الحافلات." },
   { id: "akkuladegeraet", wort: "Ladegerät", artikel: "das", plural: "Ladegeräte", arabisch: "شاحن", niveau: "A2", thema: "telefon", icon: "ladegeraet", beispiel: "Hast du ein Ladegerät für mein Handy?", beispielAr: "هل لديك شاحن لهاتفي؟" },

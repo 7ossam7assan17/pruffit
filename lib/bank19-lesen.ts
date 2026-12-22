@@ -71,7 +71,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-a1-002",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: عيد ميلاد ابني الصغير في الحديقة (صح/خطأ)",
+    "title": "بريد إلكتروني: عيد ميلاد ابني الصغير في الحديقة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Elena, mein Sohn Leo wird am Samstag sechs Jahre alt! Wir feiern seinen Geburtstag von vierzehn bis siebzehn Uhr im Stadtpark direkt neben dem Spielplatz. Es gibt Erdbeerkuchen, Obst und Apfelsaft für die Kinder. Für die Eltern bringe ich zwei große Thermoskannen mit Kaffee mit. Bitte sag mir bis Donnerstag Bescheid, ob du mit deiner Tochter kommen kannst. Ein Geschenk braucht ihr nicht mitzubringen; ein kleines Bild von ihr reicht völlig aus. Liebe Grüße, Markus.",
     "questions": [
@@ -931,7 +931,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع الإيميل والصور، لازم الورقة المكتوبة.",
+        "explanation_ar": "ممنوع البريد إلكتروني والصور، لازم الورقة المكتوبة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1231,7 +1231,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-a2-001",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تعديل خطة زيارة المتحف العلمي بسبب المطر (صح/خطأ)",
+    "title": "بريد إلكتروني: تعديل خطة زيارة المتحف العلمي بسبب المطر (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Tobias, hast du schon den Wetterbericht für morgen gesehen? Es soll ab Mittag stark regnen und sehr windig werden. Deshalb sollten wir unsere geplante Fahrradtour zum Fluss lieber auf nächsten Sonntag verschieben. Hast du stattdessen Lust, morgen um elf Uhr ins Technikmuseum zu gehen? Dort gibt es gerade eine tolle neue Ausstellung über moderne Züge und Schiffe. Die Karten kosten für Studenten nur fünf Euro. Danach können wir im Café nebenan etwas Warmes essen. Schreib mir heute Abend kurz auf dem Handy. Viele Grüße, Jonas.",
     "questions": [
@@ -1361,7 +1361,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-a2-003",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تأكيد تدريب جديد في قسم خدمة العملاء (صح/خطأ)",
+    "title": "بريد إلكتروني: تأكيد تدريب جديد في قسم خدمة العملاء (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Rami, ich freue mich sehr, dass du ab Montag in unserem Kundenservice startest! Bitte komm an deinem ersten Tag um neun Uhr zur Rezeption im zweiten Stock. Dort bekommst du deinen Mitarbeiterausweis und den Schlüssel für deinen Schreibtisch. Anschließend zeige ich dir das Team und wir gehen zusammen in die Kantine essen. Am Nachmittag hast du eine kurze Einführung in unser neues Computerprogramm. Einen eigenen Laptop brauchst du nicht mitzubringen; alles steht schon fertig an deinem Platz. Bis Montag, Sabine.",
     "questions": [
@@ -3411,7 +3411,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-b2-002",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تنسيق خطة المؤتمر السنوي وتوزيع المهام (صح/خطأ)",
+    "title": "بريد إلكتروني: تنسيق خطة المؤتمر السنوي وتوزيع المهام (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Kolleginnen und Kollegen, in vier Wochen findet unsere jährliche Fachtagung im Kongresszentrum Süd statt, und die Anmeldezahlen liegen mit bereits zweihundertzwanzig Gästen deutlich über den Erwartungen. Um am Veranstaltungstag einen reibungslosen Ablauf zu garantieren, möchte ich heute die letzten Zuständigkeiten festlegen. Team A übernimmt ab sieben Uhr dreißig den Empfang sowie die Ausgabe der Namensschilder am Haupteingang. Team B kümmert sich im großen Saal um die gesamte Tontechnik und prüft sämtliche Präsentationen vorab auf Kompatibilität. Die Catering-Firma liefert das Mittagessen pünktlich um zwölf Uhr dreißig; bitte stellt sicher, dass ausreichend vegetarische Alternativen gut sichtbar gekennzeichnet sind. Da wir in diesem Jahr erstmals eine kurze Live-Übertragung im Internet anbieten, benötigen wir noch zwei Freiwillige zur Betreuung der Chatfragen. Alle weiteren Details klären wir in unserer gemeinsamen Generalprobe am Dienstag vor der Tagung um fünfzehn Uhr. Vielen Dank für euren großartigen Einsatz im Voraus! Herzliche Grüße, Katrin. Falls jemand am Wochenende spontan aushelfen oder einen eigenen Kuchen mitbringen möchte, gebt mir bitte bis Donnerstagvormittag eine kurze Rückmeldung im internen Chat.",
     "questions": [
@@ -3541,7 +3541,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-b2-004",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تحديث سياسة العمل الهجين في الشركة (صح/خطأ)",
+    "title": "بريد إلكتروني: تحديث سياسة العمل الهجين في الشركة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Mitarbeiterinnen und Mitarbeiter, aufgrund der sehr positiven Erfahrungen der vergangenen zwölf Monate möchten wir unsere bisherige Übergangsregelung zum hybriden Arbeiten nun dauerhaft festschreiben. Ab dem ersten Juli gilt für sämtliche kaufmännischen Abteilungen, dass bis zu drei Arbeitstage pro Woche ortsunabhängig geleistet werden können. Gleichzeitig legen wir großen Wert darauf, den persönlichen Austausch im Büro nicht zu verlieren. Deshalb wird der Mittwoch als verbindlicher Teamtag eingeführt, an dem alle Mitarbeitenden möglichst vor Ort anwesend sind, um gemeinsame Projekte zu koordinieren und neue Kolleginnen einzuarbeiten. Ausnahmen sind selbstverständlich bei längeren Krankheiten oder akuter Kinderbetreuung nach kurzer Absprache mit der Führungskraft möglich. Die monatliche Buchung eines festen Arbeitsplatzes erfolgt künftig bequem über unsere interne Raum-App. Sollten Sie für Ihr Homeoffice noch ergonomisches Zubehör benötigen, reichen Sie Ihren Antrag bitte bis Ende Juni in der Personalabteilung ein. Mit besten Grüßen, die Geschäftsführung. Über alle weiteren organisatorischen Schritte sowie die konkreten Schulungstermine für die Teamleitungen werden wir sämtliche Mitarbeitenden voraussichtlich noch vor den Sommerferien ausführlich informieren.",
     "questions": [

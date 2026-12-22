@@ -9,7 +9,7 @@ import { supabase } from "@/lib/supabase";
 import { syncCardsQuietly } from "@/lib/cards-sync";
 
 const AR_ERRORS: Record<string, string> = {
-  "Invalid login credentials": "الإيميل أو كلمة السر غلط.",
+  "Invalid login credentials": "البريد إلكتروني أو كلمة السر غلط.",
   "Email not confirmed": "يجب أن تؤكد البريد أولًا من الرسالة التي أرسلناها.",
   "User already registered": "هذا البريد عليه حساب بالفعل. جرّب تسجيل الدخول.",
   "Password should be at least 6 characters": "كلمة السر لازم تكون 6 حروف على الأقل.",
@@ -40,7 +40,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       return;
     }
     if (!email.trim() || password.length < 6) {
-      setError("اكتب إيميل صحيح وكلمة سر 6 حروف على الأقل.");
+      setError("اكتب بريد إلكتروني صحيح وكلمة سر 6 حروف على الأقل.");
       return;
     }
 
@@ -61,7 +61,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
           router.push("/karten");
           return;
         }
-        setNotice("بعتنالك رسالة تأكيد على الإيميل. افتحها واضغط على اللينك، وبعدها سجّل الدخول.");
+        setNotice("بعتنالك رسالة تأكيد على البريد إلكتروني. افتحها واضغط على اللينك، وبعدها سجّل الدخول.");
       } else {
         const { error: signInError } = await sb.auth.signInWithPassword({
           email: email.trim(),
@@ -100,7 +100,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       setError(resetError.message);
       return;
     }
-    setNotice("بعتنالك لينك على الإيميل. افتحه وحدد كلمة سر جديدة.");
+    setNotice("بعتنالك لينك على البريد إلكتروني. افتحه وحدد كلمة سر جديدة.");
   }
 
   return (
@@ -126,7 +126,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
           <form onSubmit={submit} className="space-y-4">
             <div>
-              <label className="block text-sm font-semibold mb-2">الإيميل</label>
+              <label className="block text-sm font-semibold mb-2">البريد إلكتروني</label>
               <input
                 type="email"
                 dir="ltr"

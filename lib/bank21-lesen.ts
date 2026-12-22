@@ -71,7 +71,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-a1-002",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: تأكيد موعد وصول الضيوف إلى الفندق (صح/خطأ)",
+    "title": "بريد إلكتروني: تأكيد موعد وصول الضيوف إلى الفندق (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Guten Tag Herr Fischer, vielen Dank für Ihre Nachricht. Wir haben Ihr Doppelzimmer vom zehnten bis zum zwölften Mai reserviert. Das Zimmer liegt im zweiten Stock und hat einen kleinen Balkon. Das Frühstück gibt es jeden Morgen von sieben Uhr bis zehn Uhr im Erdgeschoss. Sie können am zehnten Mai ab vierzehn Uhr einchecken. Die Rezeption ist bis zweiundzwanzig Uhr offen. Wenn Sie später kommen, rufen Sie uns bitte vorher kurz an. Bis bald, Hotel Linde.",
     "questions": [
@@ -201,7 +201,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-a1-004",
     "level": "A1",
     "part": 1,
-    "title": "إيميل: شكوى بسيطة عن تلف نظارة القراءة (صح/خطأ)",
+    "title": "بريد إلكتروني: شكوى بسيطة عن تلف نظارة القراءة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Guten Tag Frau Klein, ich habe gestern eine neue Lesebrille in Ihrem Geschäft gekauft. Der Preis war vierzig Euro und ich habe mit Karte bezahlt. Heute Morgen habe ich gesehen, dass das linke Glas einen kleinen Kratzer hat. Deshalb kann ich nicht gut damit lesen. Ich möchte die Brille gern umtauschen. Morgen habe ich frei und komme um elf Uhr in Ihren Laden. Den Kassenbon bringe ich natürlich mit. Mit freundlichen Grüßen, Omar Saleh.",
     "questions": [
@@ -1259,7 +1259,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Eine ganze Woche vorher"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يجب إرسال طلب الإيميل قبل الموعد بـ٣ أيام عمل على الأقل.",
+        "explanation_ar": "يجب إرسال طلب البريد إلكتروني قبل الموعد بـ٣ أيام عمل على الأقل.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2531,7 +2531,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b2-002",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: ملاحظات على مقترح تقليل ساعات الاجتماعات الداخلية (صح/خطأ)",
+    "title": "بريد إلكتروني: ملاحظات على مقترح تقليل ساعات الاجتماعات الداخلية (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebes Team, seit zwei Monaten testen wir unsere neue Besprechungsregel: Alle wöchentlichen Abstimmungen dauern maximal dreißig Minuten und dürfen nur mit einer vorher versendeten Tagesordnung stattfinden. In der internen Umfrage gaben vierundsiebzig Prozent von euch an, dass sie dadurch spürbar mehr zusammenhängende Zeit für ihre eigentliche Projektarbeit haben. Einigen Kolleginnen und Kollegen fehlte jedoch Raum für ausführliche Rückfragen zu schwierigen Kundenfällen. Deshalb schlage ich eine klare Anpassung vor: Unsere kurzen Montagstermine bleiben erhalten, zusätzlich richten wir jeden Donnerstagnachmittag eine freiwillige Sprechstunde von einer Stunde für vertiefte Fachthemen ein. Außerdem möchten wir ab sofort alle Termine konsequent pünktlich beenden, selbst wenn noch einzelne Nebenpunkte offen sind; diese klären wir dann schriftlich im gemeinsamen Projektkanal. Bitte sendet mir bis Mittwoch eure Rückmeldung zu diesem Vorschlag, damit wir ihn ab dem Ersten des nächsten Monats übernehmen können. Viele Grüße, Sandra. Falls jemand konkrete Themen für die erste freiwillige Sprechstunde einbringen möchte, tragt diese gern vorab in die gemeinsame digitale Liste im internen Bereich ein.",
     "questions": [
@@ -2661,7 +2661,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b2-004",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تنسيق خطة الاستعداد لموسم السياحة الصيفية (صح/خطأ)",
+    "title": "بريد إلكتروني: تنسيق خطة الاستعداد لموسم السياحة الصيفية (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Kolleginnen und Kollegen der Tourist-Information, ab dem ersten Juni erwarten wir wieder deutlich höhere Besucherzahlen in der Altstadt. Um lange Wartezeiten am Schalter zu vermeiden, ändern wir unsere Abläufe für die Sommersaison leicht ab. Unsere täglichen Öffnungszeiten werden von neun bis neunzehn Uhr verlängert; samstags und sonntags bleibt der zweite Beratungsplatz durchgängig besetzt. Zudem stellen wir direkt im Eingangsbereich ein digitales Infoterminal auf, an dem Gäste Stadtpläne, Busfahrpläne und Veranstaltungstipps in vier Sprachen abrufen können. Besonders häufig nachgefragte Rundgänge sollten ab sofort möglichst online vorab reserviert werden, damit wir die Gruppengröße fair auf maximal fünfzehn Personen begrenzen können. Für alle neuen Aushilfen findet am letzten Freitag im Mai ab zehn Uhr eine praktische Stadtführung statt, damit alle mit den wichtigsten Sehenswürdigkeiten vertraut sind. Ich danke euch für eure tolle Zusammenarbeit! Herzliche Grüße, Claudia. Denkt bitte auch daran, neue Prospekte für den Herbst rechtzeitig im Lager nachzufüllen und den Wochenplan im internen Kalender sowie die Ansprechpersonenliste jederzeit aktuell zu halten.",
     "questions": [
@@ -2791,7 +2791,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b2-006",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تقييم تجربة التدريب الصيفي في قسم اللوجستيات (صح/خطأ)",
+    "title": "بريد إلكتروني: تقييم تجربة التدريب الصيفي في قسم اللوجستيات (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Herr Richter, zum Ende meines dreiwöchigen Praktikums in Ihrer Logistikabteilung möchte ich mich herzlich für die angenehme Betreuung bedanken. Besonders wertvoll war für mich, dass ich nicht nur zuschauen, sondern rasch kleine Teilaufgaben selbstständig übernehmen durfte. Das tägliche Prüfen der Lieferscheine sowie die Abstimmung mit den Fahrern haben mir einen sehr realistischen Einblick in den Arbeitsalltag vermittelt. Auch die kurzen Wochenrückblicke mit Frau Berger halfen mir enorm, offene Fragen sofort zu klären. Einziger Verbesserungsvorschlag aus meiner Sicht betrifft die Einarbeitung in das digitale Lagerprogramm: Eine kurze Übersicht der wichtigsten Abkürzungen auf einer Seite hätte mir in den ersten Tagen viel Zeit erspart. Dennoch kann ich mir sehr gut vorstellen, mich nach meinem Abschluss erneut bei Ihrem Unternehmen zu bewerben. Ich wünsche dem gesamten Team weiterhin viel Erfolg! Mit freundlichen Grüßen, Karim Mansour. Über eine kurze schriftliche Teilnahmebescheinigung für meine Unterlagen würde ich mich ebenfalls sehr freuen und bedanke mich heute nochmals für die äußerst lehrreiche und angenehme gemeinsame Zeit.",
     "questions": [
@@ -2921,7 +2921,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b2-008",
     "level": "B2",
     "part": 1,
-    "title": "إيميل: تحديث ضوابط السلامة لمشروع الصيانة بالمصنع (صح/خطأ)",
+    "title": "بريد إلكتروني: تحديث ضوابط السلامة لمشروع الصيانة بالمصنع (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Guten Tag zusammen, ab kommenden Montag beginnen in der Halle B die jährlichen Wartungsarbeiten an den Lüftungsanlagen. Für die Dauer von etwa zehn Arbeitstagen gelten dort deshalb verschärfte Sicherheitsvorschriften. Alle Mitarbeitenden, die den Bereich kurzzeitig betreten müssen, haben zwingend einen Schutzhelm und eine Warnweste zu tragen; entsprechendes Material liegt am Haupteingang der Halle bereit. Der hintere Durchgang zum Lager bleibt während der gesamten Zeit aus Sicherheitsgründen gesperrt, bitte nutzen Sie stattdessen die ausgeschilderte Umleitung über den Westgang. Außerdem werden die Lieferungen vormittags ausschließlich an Tor vier abgewickelt, damit sich der Bauverkehr und die reguläre Warenannahme nicht gegenseitig behindern. Bei kleineren Lärmbelastungen zwischen neun und zwölf Uhr bitten wir um Ihr Verständnis. Sollten Ihnen unsichere Kabel oder Hindernisse auffallen, informieren Sie bitte sofort die Sicherheitsbeauftragte. Vielen Dank, die Betriebsleitung. Sobald alle Prüfungen erfolgreich abgeschlossen sind, informieren wir sämtliche Abteilungen per Rundmail über die vollständige Freigabe aller regulären Wege, Türen und Zugänge im gesamten Hauptgebäude sowie im direkt angrenzenden Außenhof und Parkplatz.",
     "questions": [

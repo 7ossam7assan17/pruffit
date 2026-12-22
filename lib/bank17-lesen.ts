@@ -1906,7 +1906,7 @@ export const BANK17_LESEN: ReadingPart[] = [
     "id": "gb17-l-a2-001",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تأجيل اجتماع الفريق بسبب عطل القطار (صح/خطأ)",
+    "title": "بريد إلكتروني: تأجيل اجتماع الفريق بسبب عطل القطار (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Lieber Daniel, leider schaffe ich es heute nicht pünktlich zu unserem Treffen um zehn Uhr im Büro. Mein Regionalzug steht seit zwanzig Minuten auf freier Strecke, weil es eine Störung an der Ampel gibt. Der Schaffner sagt, dass es mindestens eine halbe Stunde dauert. Können wir das Gespräch bitte auf elf Uhr dreißig verschieben? Die wichtigen Zahlen für das neue Projekt habe ich dir schon gestern Abend per E-Mail geschickt. Wenn dir später am Nachmittag besser passt, gib mir einfach kurz auf dem Handy Bescheid. Viele Grüße, Hannah.",
     "questions": [
@@ -1951,7 +1951,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بعتت الأرقام بالفعل إمبارح بالليل بالإيميل.",
+        "explanation_ar": "بعتت الأرقام بالفعل إمبارح بالليل بالبريد إلكتروني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -2036,7 +2036,7 @@ export const BANK17_LESEN: ReadingPart[] = [
     "id": "gb17-l-a2-003",
     "level": "A2",
     "part": 1,
-    "title": "إيميل: تفاصيل الاشتراك الجديد في باقة الإنترنت (صح/خطأ)",
+    "title": "بريد إلكتروني: تفاصيل الاشتراك الجديد في باقة الإنترنت (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo Omar, ich habe endlich das Angebot von dem neuen Internetanbieter geprüft. Der Tarif für fünfzig Megabit kostet in den ersten zwölf Monaten nur zwanzig Euro im Monat. Danach steigt der Preis aber auf vierzig Euro. Zum Glück gibt es keine Gebühr für den Router, wenn wir ihn am Ende der zwei Jahre zurückschicken. Ich denke, das ist viel günstiger als unser alter Vertrag. Wollen wir heute Abend zusammen das Formular online ausfüllen? Dann könnte die Leitung schon in zwei Wochen bei uns funktionieren. Bis später, Lukas.",
     "questions": [

@@ -61,7 +61,7 @@ export default function FoundingOfferCounter() {
       )}
       <form onSubmit={record} className="mt-4 space-y-2">
         <label className="block text-sm text-slate-700">
-          إيميل حساب الطالب
+          بريد إلكتروني حساب الطالب
           <input required type="email" dir="ltr" value={email} onChange={(e) => setEmail(e.target.value)} className="mt-2 block w-full rounded-lg border border-slate-300 px-4 py-2" />
         </label>
         <button disabled={busy || count === null} className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white disabled:opacity-60">
