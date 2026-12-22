@@ -138,7 +138,7 @@ export const KURS_A2: KursLektion[] = [
     nummer: 3,
     titelAr: "الصحة والطبيب",
     titelDe: "Gesundheit",
-    kern: ["Apotheke", "Fieber", "Kranken-", "Krankheit", "Rezept", "Rezeption", "Schmerz", "Tablette", "schimpfen", "untersuchen", "verletzen", "krank", "schimpfen", "schimpfen", "untersuchen", "untersuchen", "verletzen", "verletzen", "Anzeige", "Anzug"],
+    kern: ["Apotheke", "Fieber", "Kranken-", "Krankheit", "Rezept", "Rezeption", "Schmerz", "Tablette", "schimpfen", "untersuchen", "verletzen", "krank"],
     extra: ["Apfel", "Apparat", "Artikel", "Aufzug", "Auskunft", "Ausland", "Ausstellung", "Baby", "Babysitter", "Bad"],
     dialoge: [
       {
@@ -185,7 +185,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     fragen: [
       { q: "Wo kauft man Medikamente und Tabletten?", options: ["An der Rezeption", "Im Aufzug", "In der Apotheke", "In der Ausstellung"], optionsAr: ["في الاستقبال", "في الأسانسير", "في الصيدلية", "في المعرض"], correct: 2, whyWrong: ["ده مكتب الاستقبال", "ده الأسانسير", "", "ده المعرض"], typ: "wort" },
-      { q: "Der Zettel vom Arzt für die Apotheke heißt ___.", options: ["Anzeige", "Rezept", "Fieber", "Anzug"], optionsAr: ["إعلان", "روشتة", "سخونية", "بدلة"], correct: 1, whyWrong: ["ده إعلان", "", "دي السخونية نفسها", "دي بدلة"], typ: "wort" },
+      { q: "Der Zettel vom Arzt für die Apotheke heißt ___.", options: ["Tablette", "Rezept", "Fieber", "Untersuchung"], optionsAr: ["دوا / حباية", "روشتة", "سخونية", "كشف / فحص"], correct: 1, whyWrong: ["دي الحباية نفسها", "", "دي السخونية نفسها", "ده الفحص مش الروشتة"], typ: "wort" },
       { q: "Der Doktor will meinen kranken Arm genau ___.", options: ["untersuchen", "verletzen", "schimpfen", "kochen"], optionsAr: ["يفحص / يكشف", "يعوّر", "يزعق", "يطبخ"], correct: 0, whyWrong: ["", "ده يعوّر", "ده فعل يزعق", "ده يطبخ"], typ: "wort" },
       { q: "Wenn man beim Sport hinfällt, kann man sich ___.", options: ["reservieren", "bezahlen", "anmelden", "verletzen"], optionsAr: ["يحجز", "يدفع", "يسجل", "يتعوّر"], correct: 3, whyWrong: ["ده يحجز", "ده يدفع", "ده يسجل", ""], typ: "wort" },
       { q: "Die Ärztin hat das kleine Kind ___.", options: ["untersuchen", "untersucht", "untersuchte", "geuntersucht"], optionsAr: ["مصدر", "كشفت (تصريف تالت)", "ماضي بسيط", "صيغة غلط"], correct: 1, whyWrong: ["المضارع التام محتاج Partizip II", "", "ده ماضي بسيط", "الفعل غير المنفصل مش بياخد ge"], typ: "regel" },
