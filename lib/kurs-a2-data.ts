@@ -1042,7 +1042,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Körper und Alltag",
         titelAr: "الحوار ١ — تعبان ومصدع",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-17a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Du siehst heute ziemlich müde aus. Hast du schlecht geschlafen?", ar: "صباح الخير! شكلك تعبان شوية النهاردة. نمت وحش؟" },
         { speaker: "B", de: "Ja, ich habe nur vier Stunden geschlafen. Mein Rücken und mein Kopf tun weh.", ar: "أيوه، نمت أربع ساعات بس. ضهري وراسي واجعني." },
@@ -1057,7 +1057,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "In der Apotheke",
         titelAr: "الحوار ٢ — في الصيدلية",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-17b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich schlafe schlecht.", ar: "نهارك سعيد! نومي وحش." },
         { speaker: "A", de: "Seit wann?", ar: "من إمتى؟" },
