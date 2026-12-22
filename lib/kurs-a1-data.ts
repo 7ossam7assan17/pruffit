@@ -328,9 +328,9 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "أداة الملكية mein تأخذ e مع المؤنث والجمع: meine Mutter، meine Eltern.", beispiele: [{ de: "Mein Bruder ist sehr nett.", ar: "أخويا لطيف جداً." }, { de: "Meine Schwester wohnt in Kairo.", ar: "أختي ساكنة في القاهرة." }] },
-      { punktAr: "الجمع في اللغة الألمانية يأخذ أداة التعريف die دايماً.", beispiele: [{ de: "Die Großeltern kommen heute zu Besuch.", ar: "الجد والجدة جايين زيارة اليوم." }, { de: "Viele Leute warten am Automaten.", ar: "ناس كثيرون ينتظرون عند الماكينة." }] },
-      { punktAr: "للسؤال عن الأشخاص نستخدم Wer لا Was.", beispiele: [{ de: "Wer ist dieser nette Mann?", ar: "من هذا الرجل اللطيف؟" }, { de: "Wer kommt morgen als Gast?", ar: "مين جاي غدًا كضيف؟" }] },
-      { punktAr: "الفعل المنفصل aussteigen يتقسم والمقطع aus بيقف في آخر الجملة.", beispiele: [{ de: "Ich steige an der nächsten Station aus.", ar: "بنزل في المحطة الجاية." }, { de: "Die Frau steigt schnell aus.", ar: "الست تنزل بسرعة." }] },
+      { punktAr: "الجمع في اللغة الألمانية يأخذ أداة التعريف die دايماً.", beispiele: [{ de: "Die Großeltern kommen heute zu Besuch.", ar: "الجد والجدة قادمان في زيارة اليوم." }, { de: "Viele Leute warten am Automaten.", ar: "ناس كثيرون ينتظرون عند الماكينة." }] },
+      { punktAr: "للسؤال عن الأشخاص نستخدم Wer لا Was.", beispiele: [{ de: "Wer ist dieser nette Mann?", ar: "من هذا الرجل اللطيف؟" }, { de: "Wer kommt morgen als Gast?", ar: "من يأتي غدًا كضيف؟" }] },
+      { punktAr: "الفعل المنفصل aussteigen يتقسم والمقطع aus بيقف في آخر الجملة.", beispiele: [{ de: "Ich steige an der nächsten Station aus.", ar: "أنزل في المحطة القادمة." }, { de: "Die Frau steigt schnell aus.", ar: "الست تنزل بسرعة." }] },
       { punktAr: "كلمة Mensch وكلمة Mann مذكر، لكن Mann معناها راجل أو زوج.", beispiele: [{ de: "Dieser Mensch hilft allen gern.", ar: "هذا الإنسان يحب مساعدة الجميع." }, { de: "Ihr Mann arbeitet im Büro.", ar: "جوزها يشتغل في مكتب." }] },
     ],
     konjugation: [
@@ -347,7 +347,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Das sind ___ Eltern aus Ägypten.", options: ["meinen", "meine", "mein", "meinem"], optionsAr: ["الخاص بي (مذكر منصوب)", "توعي (جمع)", "الخاص بي (مذكر)", "الخاص بي (حالة الجر)"], correct: 1, whyWrong: ["هذه للمذكر في المفعول", "", "الجمع يأخذ meine لا mein", "هذه للمجرور"], typ: "regel" },
       { q: "Ich steige am Bahnhof ___.", options: ["auf", "an", "aus", "ein"], optionsAr: ["مقطع غلط", "مقطع غلط", "من (مصدر)", "مقطع غلط"], correct: 2, whyWrong: ["هذا المقطع للفتح أو الوقوف", "هذا المقطع ليس للنزول من المواصلات", "", "هذا للركوب لا النزول"], typ: "regel" },
       { q: "Wo wohnen die Großeltern von Person B?", options: ["In Berlin", "Im Kindergarten", "Noch im Dorf", "Im Ausland"], optionsAr: ["في برلين", "في الحضانة", "ما زال في القرية", "في الخارج"], correct: 2, whyWrong: ["مذكرتش برلين هنا", "هذه حضانة البنت", "", "مذكرتش السفر خارج"], typ: "dialog" },
-      { q: "Wer ist Hausmann in der Familie?", options: ["Der Ehemann der Schwester", "Der Vater", "Der Opa", "Der Freund Omar"], optionsAr: ["جوز الأخت", "الأب", "الجد", "صاحبي عمر"], correct: 0, whyWrong: ["", "مذكرتش إن الأب متفرغ للبيت", "الجد ساكن في القرية", "عمر صاحب جاي زيارة"], typ: "dialog" },
+      { q: "Wer ist Hausmann in der Familie?", options: ["Der Ehemann der Schwester", "Der Vater", "Der Opa", "Der Freund Omar"], optionsAr: ["جوز الأخت", "الأب", "الجد", "صاحبي عمر"], correct: 0, whyWrong: ["", "مذكرتش إن الأب متفرغ للبيت", "الجد ساكن في القرية", "عمر صديق في زيارة"], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'buchstabieren'?", options: ["buchstabieren", "buchstabiere", "buchstabierst", "buchstabiert"], optionsAr: ["يتهجّى", "أتهجى (أنا)", "تتهجى (أنت)", "يتهجّى (هو)"], correct: 3, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف ich", "هذا تصريف du", ""], typ: "verb" },
     ],
   },
@@ -566,7 +566,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Ich arbeite als Informatiker. Mein Chef und mein Kollege sind sehr nett.", ar: "بشتغل مبرمج. مديري وزميلي لطاف جداً." },
         { speaker: "A", de: "Wie lange dauert deine Arbeit jeden Tag?", ar: "شغلك يأخذ وقت كم كل يوم؟" },
         { speaker: "B", de: "Von neun bis fünf. Heute habe ich noch einen wichtigen Termin.", ar: "من التاسعة إلى الخامسة. اليوم ما زال لديّ موعد مهم." },
-        { speaker: "A", de: "Wohin fährst du denn?", ar: "رايح أين؟" },
+        { speaker: "A", de: "Wohin fährst du denn?", ar: "إلى أين تذهب؟" },
         { speaker: "B", de: "Zur Haltestelle.", ar: "المحطة." },
       ],
       },
@@ -784,7 +784,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "نستخدم حرف الجر mit + Dativ مع كل وسائل المواصلات.", beispiele: [{ de: "Ich fahre mit dem Zug nach Berlin.", ar: "بسافر برلين بالقطر." }, { de: "Sie kommt mit der Straßenbahn an.", ar: "هي توصل بالترام." }] },
       { punktAr: "الفعل المنفصل abfahren معناه يغادر (للقطر/الحافلة/العربية).", beispiele: [{ de: "Unser Bus fährt um acht Uhr ab.", ar: "أتوبيسنا يقوم الساعة ثمانية." }, { de: "Die Bahn fährt pünktlich ab.", ar: "القطار يقوم في ميعاده." }] },
-      { punktAr: "لما يكون الطريق قصير أو رايح مبنى عام نستخدم zum / zur.", beispiele: [{ de: "Der Bus fährt direkt zum Flughafen.", ar: "الحافلة يروح على طول للمطار." }, { de: "Wir gehen zu Fuß zur Straße.", ar: "نحن ماشيين للشارع." }] },
+      { punktAr: "عندما يكون الطريق قصيرًا أو متجهًا إلى مبنى عام نستخدم zum / zur.", beispiele: [{ de: "Der Bus fährt direkt zum Flughafen.", ar: "الحافلة يروح على طول للمطار." }, { de: "Wir gehen zu Fuß zur Straße.", ar: "نحن ماشيين للشارع." }] },
       { punktAr: "مقارنة: Abflug (إقلاع الطائرة) و Ankunft (وصولها أو وصول القطار).", beispiele: [{ de: "Der Abflug ist schon um sieben Uhr.", ar: "الإقلاع الساعة السابعة بالفعل." }, { de: "Die Ankunft in München ist pünktlich.", ar: "الوصول لميونيخ في ميعاده." }] },
     ],
     konjugation: [
@@ -970,7 +970,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Klar, ich habe viele Lieder.", ar: "بالتأكيد، لديّ أغانٍ كثيرة." },
         { speaker: "A", de: "Und möchtest du etwas essen?", ar: "وهل تحب أن تأكل شيئًا؟" },
         { speaker: "B", de: "Ja, ich mache einen Salat.", ar: "نعم، سأعدّ سلطة." },
-        { speaker: "A", de: "Super! Kommen noch andere Freunde?", ar: "تحفة! في أصحاب تانيين جايين؟" },
+        { speaker: "A", de: "Super! Kommen noch andere Freunde?", ar: "رائع! هل هناك أصدقاء آخرون قادمون؟" },
         { speaker: "B", de: "Ja, drei oder vier.", ar: "نعم، ثلاثة أو أربعة." },
         ],
       },
@@ -1108,7 +1108,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "لوصف الطقس دايماً نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم هناك ريح قوية." }] },
       { punktAr: "حرف الجر durch يأخذ Akkusativ، وحرف الجر in للمكان الثابت يأخذ Dativ.", beispiele: [{ de: "Wir gehen durch den großen Park.", ar: "نحن نعبر من الحديقة الكبيرة." }, { de: "Es ist heiß in der Stadt.", ar: "الجو حر في المدينة." }] },
-      { punktAr: "الأداة und تربط كلمتين أو جملتين بنفس الوزن من غير ما تغيّر ترتيب الفعل.", beispiele: [{ de: "Die Sonne scheint und es ist warm.", ar: "الشمس ساطعة والجو دافئ." }, { de: "Er kocht schnell und gut.", ar: "هو يطبخ بسرعة وكويس." }] },
+      { punktAr: "الأداة und تربط كلمتين أو جملتين بنفس الوزن من غير ما تغيّر ترتيب الفعل.", beispiele: [{ de: "Die Sonne scheint und es ist warm.", ar: "الشمس ساطعة والجو دافئ." }, { de: "Er kocht schnell und gut.", ar: "هو يطبخ بسرعة وبإتقان." }] },
       { punktAr: "للسؤال عن المكان الأصلي نقول Woher، وعن الصفة نقول Wie.", beispiele: [{ de: "Wie ist das Wetter morgen?", ar: "كيف الجو غدًا؟" }, { de: "Woher kommt dein neuer Kollege?", ar: "زميلك الجديد منين؟" }] },
     ],
     konjugation: [
@@ -1124,7 +1124,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Das Gegenteil von 'groß' ist nicht lang, sondern ___.", options: ["weit", "schnell", "tot", "kurz / klein"], optionsAr: ["بعيد", "بسرعة", "ميت", "قصير / صغير"], correct: 3, whyWrong: ["هذه بعيد", "هذه سريع", "هذه ميت", ""], typ: "wort" },
       { q: "___ ist das Wetter heute in Berlin?", options: ["Wo", "Wie", "Wer", "Woher"], optionsAr: ["أين", "كيف", "من", "منين"], correct: 1, whyWrong: ["هذه للمكان", "", "هذه للشخص", "هذه للأصل"], typ: "regel" },
       { q: "Heute ___ es in München zwanzig Grad.", options: ["geben", "gibst", "gebe", "gibt"], optionsAr: ["يدّي", "تصرف (أنت)", "أصرف (أنا)", "يوجد (موجود)"], correct: 3, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف du", "هذا تصريف ich", ""], typ: "regel" },
-      { q: "Der Weg führt ___ den kleinen Park.", options: ["durch", "bis", "in", "wie"], optionsAr: ["من خلال / عبر", "حتى", "في", "مثل (تساوي)"], correct: 0, whyWrong: ["", "durch معناها من خلال وتاخد Akkusativ", "هذه حتى", "هذه في"], typ: "regel" },
+      { q: "Der Weg führt ___ den kleinen Park.", options: ["durch", "bis", "in", "wie"], optionsAr: ["من خلال / عبر", "حتى", "في", "مثل (تساوي)"], correct: 0, whyWrong: ["", "durch معناها من خلال وتأخذ Akkusativ", "هذه حتى", "هذه في"], typ: "regel" },
       { q: "Wie viele Grad sind es in Hamburg?", options: ["Fünfundzwanzig Grad", "Null Grad", "Acht Grad", "Zehn Grad"], optionsAr: ["خمسة وعشرين درجة", "صفر درجة", "تمان درجات", "عشر درجات"], correct: 2, whyWrong: ["25 درجة هذه عند الشخص A", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Was möchte Person B vor dem Besuch reparieren?", options: ["Den Tisch", "Sein Auto", "Sein Fahrrad", "Sein Handy"], optionsAr: ["الترابيزة (منصوب)", "عربيته", "عجّلته", "موبايله"], correct: 2, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول عجلته", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'du'-Form von 'geben'?", options: ["geben", "gibst", "gibt", "gebst"], optionsAr: ["يدّي", "تعطي (أنت)", "يصرف (هو)", "صيغة غير موجودة"], correct: 1, whyWrong: ["هذا تصريف wir/sie", "", "هذا تصريف er/es", "تغيير حرف العلة لـ i مع du"], typ: "verb" },

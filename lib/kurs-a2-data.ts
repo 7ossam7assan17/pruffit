@@ -368,7 +368,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "الفعل المنفصل einkaufen يتقسم في المضارع: kauft ein، وفي الماضي التام: hat eingekauft.", beispiele: [{ de: "Er kauft am Samstag im Kaufhaus ein.", ar: "هو يتسوق يوم السبت في المول." }, { de: "Wir haben viel Obst eingekauft.", ar: "نحن اشترينا فاكهة كثيرة." }] },
       { punktAr: "الفعل herunterladen (يحمّل من النت) يأخذ في الماضي التام hat heruntergeladen.", beispiele: [{ de: "Ich lade die neue Datei herunter.", ar: "أنا بحمّل الملف الجديد." }, { de: "Sie hat die App gestern heruntergeladen.", ar: "هي حمّلت التطبيق أمس." }] },
       { punktAr: "الأفعال غير المنفصلة التي تبدأ بـ be- أو ver- (bestellen، verkaufen) لا تأخذ ge.", beispiele: [{ de: "Er hat ein neues Handy bestellt.", ar: "هو طلب هاتف جديد." }, { de: "Der Laden hat das Auto verkauft.", ar: "المحل باع العربية." }] },
-      { punktAr: "كلمة preiswert معناها سعرها جيد ومناسب (مثل günstig).", beispiele: [{ de: "Die Schuhe hier sind sehr preiswert.", ar: "الجزمة هنا سعرها كويس جداً." }, { de: "Das Fach für Bücher ist ganz hinten.", ar: "الرف الخاص بالكتب في الخلف تمامًا." }] },
+      { punktAr: "كلمة preiswert معناها سعرها جيد ومناسب (مثل günstig).", beispiele: [{ de: "Die Schuhe hier sind sehr preiswert.", ar: "الحذاء هنا سعره مناسب جدًا." }, { de: "Das Fach für Bücher ist ganz hinten.", ar: "الرف الخاص بالكتب في الخلف تمامًا." }] },
     ],
     konjugation: [
       { verb: "einkaufen", ich: "kaufe ein", du: "kaufst ein", er: "kauft ein", wir: "kaufen ein", ihr: "kauft ein", sie: "kaufen ein" },
@@ -483,8 +483,8 @@ export const KURS_A2: KursLektion[] = [
         bild: "/szenen/a2-08b.webp",
         zeilen: [
         { speaker: "A", de: "Eine Fahrkarte nach Bonn, bitte.", ar: "تذكرة لبون لو سمحت." },
-        { speaker: "B", de: "Einfach oder hin und zurück?", ar: "روحة فقط ولا رايح جاي؟" },
-        { speaker: "A", de: "Hin und zurück.", ar: "رايح جاي." },
+        { speaker: "B", de: "Einfach oder hin und zurück?", ar: "ذهاب فقط أم ذهاب وعودة؟" },
+        { speaker: "A", de: "Hin und zurück.", ar: "ذهاب وعودة." },
         { speaker: "B", de: "Das macht vierzehn Euro.", ar: "الحساب أربعتاشر يورو." },
         { speaker: "A", de: "Wann fährt der Zug?", ar: "القطار يقوم متى؟" },
         { speaker: "B", de: "In zehn Minuten von Gleis zwei.", ar: "بعد عشر دقايق من رصيف اثنين." },
@@ -494,7 +494,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "كلمات المواصلات والشارع: der Verkehr، der Unfall، der Fahrplan، der Automat.", beispiele: [{ de: "Der Verkehr am Morgen ist sehr stark.", ar: "المرور الصباح زحمة جداً." }, { de: "Wegen des Unfalls kommt der Bus spät.", ar: "بسبب الحادثة الحافلة جاي متأخر." }] },
+      { punktAr: "كلمات المواصلات والشارع: der Verkehr، der Unfall، der Fahrplan، der Automat.", beispiele: [{ de: "Der Verkehr am Morgen ist sehr stark.", ar: "المرور الصباح زحمة جداً." }, { de: "Wegen des Unfalls kommt der Bus spät.", ar: "بسبب الحادث تأتي الحافلة متأخرة." }] },
       { punktAr: "الظرف automatisch معناه أوتوماتيكي/تلقائي، والاسم منه Automat.", beispiele: [{ de: "Die Tür öffnet hier ganz automatisch.", ar: "الباب يفتح هنا تلقائي تماماً." }, { de: "Das Ticket kommt aus dem Automat.", ar: "التذكرة تطلع من الماكينة." }] },
       { punktAr: "لما توصف اتجاه المشي نقول zu Fuß (مشي على الرجلين).", beispiele: [{ de: "Ich gehe jeden Tag zu Fuß zur Arbeit.", ar: "بروح كل يوم الشغل مشي." }, { de: "Das Restaurant ist fünf Minuten zu Fuß.", ar: "المطعم خمس دقايق مشي." }] },
       { punktAr: "مقارنة: das Foto (الصورة)، der Fotoapparat (الكاميرا)، die Frage (السؤال)، die Geldbörse (المحفظة).", beispiele: [{ de: "Meine Geldbörse liegt in der Garage.", ar: "محفظتي في الجراج." }, { de: "Er macht gern Fotos am Fluss.", ar: "هو يحب أن يتصور على النهر." }] },
@@ -1072,7 +1072,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "أجزاء الجسم الأساسية وجمعها: das Auge (Augen)، das Ohr (Ohren)، der Zahn (Zähne)، der Rücken.", beispiele: [{ de: "Ich putze jeden Tag meine Zähne.", ar: "بغسل سناني كل يوم." }, { de: "Seine Haare sind sehr kurz.", ar: "شعره قصير جداً." }] },
-      { punktAr: "فعل schlafen ماضيه التام hat geschlafen، وهو فعل قوي يتغير حرف العلة مع du و er.", beispiele: [{ de: "Er hat heute Nacht gut geschlafen.", ar: "هو نام كويس اليوم بالليل." }, { de: "Du schläfst am Sonntag immer lange.", ar: "أنت تنام كثيرًا دائمًا يوم الأحد." }] },
+      { punktAr: "فعل schlafen ماضيه التام hat geschlafen، وهو فعل قوي يتغير حرف العلة مع du و er.", beispiele: [{ de: "Er hat heute Nacht gut geschlafen.", ar: "هو نام جيدًا الليلة الماضية." }, { de: "Du schläfst am Sonntag immer lange.", ar: "أنت تنام كثيرًا دائمًا يوم الأحد." }] },
       { punktAr: "الفعل duschen يأخذ haben في الماضي التام: hat geduscht.", beispiele: [{ de: "Ich dusche jeden Morgen mit warmem Wasser.", ar: "أستحم كل صباح بماء دافئ." }, { de: "Nach dem Sport habe ich schnell geduscht.", ar: "بعد الرياضة اخدت دش بسرعة." }] },
       { punktAr: "مقارنة: der Arm (الدراع) بحرف كبير، arm (فقير) صفة بحرف صغير.", beispiele: [{ de: "Mein rechter Arm tut mir weh.", ar: "دراعي اليمين واجعني." }, { de: "Diese Familie war früher sehr arm.", ar: "هذه العائلة كانت فقيرة جدًا في الماضي." }] },
     ],
@@ -1179,7 +1179,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Hast du viel Geld für die neue Wohnung ausgegeben?", ar: "هل صرفتِ مالًا كثيرًا على الشقة الجديدة؟" },
         { speaker: "B", de: "Leider ja! Ich habe aber auch Hilfe von Freunden bekommen.", ar: "للأسف نعم! أخذت مساعدة من أصحابي أيضًا." },
         { speaker: "A", de: "Kannst du bitte das Fenster aufmachen und das Licht anmachen?", ar: "ممكن تفتحي الشباك وتولّعي النور لو سمحتي؟" },
-        { speaker: "B", de: "Gut! Ich habe versucht, eine gute Lösung zu finden.", ar: "تمام! حاولت ألاقي حل كويس." },
+        { speaker: "B", de: "Gut! Ich habe versucht, eine gute Lösung zu finden.", ar: "تمام! حاولت أن أجد حلًا جيدًا." },
       ],
       },
       {

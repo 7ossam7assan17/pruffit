@@ -1967,7 +1967,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Warst du schon beim Arzt? Er sollte dich gründlich untersuchen.",
-          "ar": "رحت للدكتور؟ المفروض يفحصك كويس."
+          "ar": "ذهبت إلى الطبيب؟ من المفترض أن يفحصك جيدًا."
         },
         {
           "speaker": "B",
@@ -4883,7 +4883,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gut, dann stehen wir am Samstag früh auf und regen uns nicht über den Weg auf.",
-          "ar": "كويس، يبقى نصحى مبكرًا يوم السبت وما نتعصبش بسبب الطريق."
+          "ar": "جيد، إذن نستيقظ مبكرًا يوم السبت ولا نتوتر بسبب الطريق."
         },
         ]
       },
@@ -7022,7 +7022,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "beachten معناها تاخد بالك من قاعدة أو موعد",
+          "beachten معناها تنتبه إلى قاعدة أو موعد",
           "bauen لبناء بيت أو ترابيزة",
           "",
           "dauern للوقت"
@@ -7724,12 +7724,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Stimmt, ich habe das Training damals fast beendet, aber der Arzt hat mir gut geholfen.",
-          "ar": "صح، أنا ساعتها قربت أوقّف التمرين، لكن الدكتور ساعدني كويس."
+          "ar": "صح، في تلك اللحظة كدت أوقف التمرين، لكن الطبيب ساعدني جيدًا."
         },
         {
           "speaker": "B",
           "de": "Gut! Unser Trainer behauptet immer, dass die Plätze im Kurs begrenzt sind.",
-          "ar": "كويس! مدربنا دايماً بيدّعي إن الأماكن في الكورس محدودة."
+          "ar": "جيد! مدربنا يدّعي دائمًا أن الأماكن في الدورة محدودة."
         },
         {
           "speaker": "A",
@@ -7776,7 +7776,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ist die Mannschaft gut?",
-          "ar": "الفريق كويس؟"
+          "ar": "هل الفريق جيد؟"
         },
         {
           "speaker": "B",
@@ -7791,7 +7791,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Klar, komm am Dienstag.",
-          "ar": "أكيد، تعال التلات."
+          "ar": "بالتأكيد، تعال يوم الثلاثاء."
         },
         ]
       }
@@ -8691,7 +8691,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gut gelöst! Hat jemand das Fenster im Hotelzimmer beschädigt?",
-          "ar": "اتحلت كويس! في حد أتلف الشباك في غرفة الفندق؟"
+          "ar": "حُلّت المشكلة جيدًا! هل أتلف أحد الشباك في غرفة الفندق؟"
         },
         {
           "speaker": "A",
@@ -8706,7 +8706,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Danke! Ich habe die letzte Prüfung zum Glück gut bestanden.",
-          "ar": "شكراً! لحسن الحظ نجحت في آخر امتحان كويس."
+          "ar": "شكرًا! لحسن الحظ نجحت في آخر امتحان بدرجة جيدة."
         },
         ]
       },
@@ -9251,7 +9251,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Er bewies im Test, dass er gut vorbereitet war.",
-            "ar": "هو أثبت في الاختبار إنه كان مستعد كويس."
+            "ar": "أثبت في الاختبار أنه كان مستعدًا جيدًا."
           },
           {
             "de": "Der Betrieb bietet viele billige Kurse an.",

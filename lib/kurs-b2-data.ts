@@ -538,7 +538,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gut! Die Tagesordnung für das nächste Einstellungsgespräch liegt schon im Besprechungsraum auf dem Flipchart.",
-          "ar": "كويس! جدول الأعمال لمقابلة التوظيف الجاية موجود بالفعل في قاعة الاجتماعات على الفليب شارت."
+          "ar": "جيد! جدول أعمال مقابلة التوظيف القادمة موجود بالفعل في قاعة الاجتماعات على لوح الورق."
         },
         {
           "speaker": "B",
@@ -2509,7 +2509,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ihre Bonität sieht gut aus.",
-          "ar": "تقييمك الائتماني كويس."
+          "ar": "تقييمك الائتماني جيد."
         },
         {
           "speaker": "B",
@@ -3900,7 +3900,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hältst du den aktuellen Emissionsgrenzwert für die Industrie für streng genug?",
-          "ar": "هل شايف الحد الأقصى الحالي للانبعاثات في الصناعة صارم كفاية؟"
+          "ar": "هل ترى أن الحد الأقصى الحالي للانبعاثات في الصناعة صارم بما يكفي؟"
         },
         {
           "speaker": "B",
@@ -4822,7 +4822,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie siehst du das Verhältnis zwischen Pressefreiheit und strengem Datenschutz?",
-          "ar": "شايف كيف العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
+          "ar": "كيف ترى العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
         },
         {
           "speaker": "B",
@@ -5303,7 +5303,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Stimmt! Ich höre morgens lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature statt dem Nachrichtenticker.",
-          "ar": "صح! الصباح بفضل أسمع تقرير صوتي معمول ببحث كويس أو برنامج إذاعي بدل شريط الأخبار العاجلة."
+          "ar": "صح! في الصباح أفضّل أن أسمع تقريرًا صوتيًا معدًا ببحث جيد أو برنامجًا إذاعيًا بدل نشرة الأخبار العاجلة."
         },
         {
           "speaker": "A",
@@ -5885,7 +5885,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Man sollte auf eine gute Ausstattung achten.",
-            "ar": "المفروض الواحد يهتم بتجهيز كويس."
+            "ar": "من المفترض أن يهتم الشخص بتجهيز جيد."
           },
           {
             "de": "Wir achten beim Kauf auf die Reparaturfreundlichkeit.",
@@ -7770,7 +7770,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Dann kommt eine Sanierung.",
-          "ar": "يبقى في تجديد جاي."
+          "ar": "إذن هناك تجديد قادم."
         },
         {
           "speaker": "B",
