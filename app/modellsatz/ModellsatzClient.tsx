@@ -780,7 +780,7 @@ export default function ModellsatzClient({
             {schreibenError && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-2">{schreibenError}</p>}
             {schreibenScore !== null && (
               <p className="text-sm text-emerald-700 bg-[var(--icon-bg)] p-4 rounded-lg mt-2">
-                اتصحح: {schreibenScore} / 100 — التصحيحات في آخر الامتحان.
+                صُحح: {schreibenScore} / 100 — التصحيحات في آخر الامتحان.
               </p>
             )}
             <div className="flex flex-col sm:flex-row gap-2 mt-4">
@@ -790,7 +790,7 @@ export default function ModellsatzClient({
                 disabled={schreibenLoading || schreibenScore !== null}
                 className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
               >
-                {schreibenLoading ? "بيتصحح…" : schreibenScore !== null ? "اتصحح ✓" : "صحّح وسلّم"}
+                {schreibenLoading ? "يُصحح…" : schreibenScore !== null ? "صُحح ✓" : "صحّح وسلّم"}
               </button>
               <button
                 type="button"

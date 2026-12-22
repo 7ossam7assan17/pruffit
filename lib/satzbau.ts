@@ -159,7 +159,7 @@ const M5O = [S.subjekt, S.verb, S.zeit, S.objekt, S.pp];
 function wechsel(id: string, v: Vorlage): Variante {
   const falsch =
     v.falschGrundAr ??
-    `«${v.ortFalsch}» مينفعش هنا: الفعل متعدي وفيه حركة ناحية هدف (Wohin?)، فالصح Akkusativ — ${v.ort}. الـDativ يأتي مع المكان الثابت.`;
+    `«${v.ortFalsch}» لا يصلح هنا: الفعل متعدي وفيه حركة ناحية هدف (Wohin?)، فالصحيح Akkusativ — ${v.ort}. الـDativ يأتي مع المكان الثابت.`;
   return baue(
     "wechsel",
     M4,
@@ -175,7 +175,7 @@ function wechsel(id: string, v: Vorlage): Variante {
 function wechselDat(id: string, v: Vorlage): Variante {
   const falsch =
     v.falschGrundAr ??
-    `«${v.ortFalsch}» مينفعش هنا: الفعل غير متعدي ويوصف مكان ثابت (Wo?)، فالصح Dativ — ${v.ort}. الـAkkusativ يأتي مع الحركة.`;
+    `«${v.ortFalsch}» لا يصلح هنا: الفعل غير متعدي ويوصف مكان ثابت (Wo?)، فالصحيح Dativ — ${v.ort}. الـAkkusativ يأتي مع الحركة.`;
   return baue(
     "wechsel-dat",
     M3,

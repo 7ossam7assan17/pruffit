@@ -66,7 +66,7 @@ export default function SatzbauClient() {
   if (!scenario) {
     return (
       <main dir="rtl" className="min-h-screen bg-slate-50 px-4 pt-16 text-center text-sm text-slate-500">
-        بنجهّز جملة جديدة…
+        نجهّز جملة جديدة…
       </main>
     );
   }
@@ -187,7 +187,7 @@ export default function SatzbauClient() {
         <PageIntro
           kicker="SATZBAU"
           title="خريطة الجملة الحية"
-          lead="اسحب أجزاء الجملة وشوف الترتيب بيتظبط إزاي."
+          lead="اسحب أجزاء الجملة وشوف الترتيب يُضبط إزاي."
         />
 
         <div className="mt-4 flex flex-wrap gap-2">
@@ -338,7 +338,7 @@ export default function SatzbauClient() {
                 </p>
               </div>
             ) : (
-              <p className="text-sm text-slate-500">حط جزء المكان (an die Wand أو an der Wand) وشوف الحالة بتتغير.</p>
+              <p className="text-sm text-slate-500">حط جزء المكان (an die Wand أو an der Wand) وشوف الحالة تتغير.</p>
             )
           ) : (
             <div className="space-y-2">
