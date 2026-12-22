@@ -1235,7 +1235,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Funktionswörter",
         titelAr: "الحوار ١ — فين الحاجة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-20a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Wo ist mein Rucksack mit dem Schlüssel?", ar: "صباح الخير! فين شنطة الضهر بتاعتي بالمفتاح؟" },
         { speaker: "B", de: "Er liegt neben dem großen Schirm in aller Ruhe.", ar: "موجودة جنب الشمسية الكبيرة بهدوء." },
@@ -1250,7 +1250,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Aufräumen",
         titelAr: "الحوار ٢ — ترتيب الأوضة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-20b.webp",
         zeilen: [
         { speaker: "A", de: "Wo hast du meine Brille gelegt?", ar: "حطيت نضارتي فين؟" },
         { speaker: "B", de: "Auf dem Tisch neben dem Bett.", ar: "على الترابيزة جنب السرير." },
