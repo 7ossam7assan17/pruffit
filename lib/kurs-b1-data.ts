@@ -6737,7 +6737,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Zeit und Termine",
         "titelAr": "الحوار ١ — المواعيد",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b1-15a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -6799,7 +6799,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Der Termin wird verschoben",
         "titelAr": "الحوار ٢ — تأجيل الميعاد",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-15b.webp",
         "zeilen": [
         {
           "speaker": "A",
