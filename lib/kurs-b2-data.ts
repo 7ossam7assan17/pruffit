@@ -9101,7 +9101,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Einkaufen und Konsum",
         "titelAr": "الحوار ١ — الشراء",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-20a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -9163,7 +9163,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Die Kaufentscheidung",
         "titelAr": "الحوار ٢ — قرار الشراء",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-20b.webp",
         "zeilen": [
         {
           "speaker": "A",
