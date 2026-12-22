@@ -5288,7 +5288,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-          "ar": "هل رأيت العنوان المبالغ فيه لهذا المقال على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
+          "ar": "هل رأيت عنوان هذا المقال الشديد المبالغة على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
         },
         {
           "speaker": "B",
