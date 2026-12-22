@@ -563,22 +563,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die liegen neben der Schreibtischlampe. Achte auch darauf, dass der Arbeitsschutz in jedem Aufgabengebiet eingehalten wird.",
-          "ar": "دول جنب أباجورة المكتب. وخد بالك كمان إن السلامة المهنية بتتطبق في كل مجال عمل."
+          "ar": "هذه بجوار مصباح المكتب. وانتبه أيضًا إلى أن السلامة المهنية تُطبَّق في كل مجال عمل."
         },
         {
           "speaker": "A",
           "de": "Kein Problem! Durch die Gleitarbeitszeit kann ich mein Überstundenkonto bald endlich abbauen.",
-          "ar": "مفيش مشكلة! بفضل الدوام المرن هقدر أخيراً أصفّي رصيد الساعات الإضافية بتاعي قريب."
+          "ar": "لا مشكلة! بفضل الدوام المرن سأتمكن أخيرًا من تصفية رصيد ساعاتي الإضافية قريبًا."
         },
         {
           "speaker": "B",
           "de": "Sobald deine Gehaltsabrechnung erstellt wird, kannst du auch die Lohnsteuer genau prüfen.",
-          "ar": "أول ما كشف الراتب بتاعك يتعمل، هتقدر كمان تراجع ضريبة الدخل بدقة."
+          "ar": "أول ما يُعدّ كشف راتبك، ستتمكن أيضًا من مراجعة ضريبة الدخل بدقة."
         },
         {
           "speaker": "A",
           "de": "Perfekt! Ein Zwischenzeugnis brauche ich erst, falls ich über einen Arbeitsplatzwechsel nachdenke.",
-          "ar": "مثالي! هحتاج شهادة خبرة مرحلية بس لو فكرت في تغيير مكان الشغل."
+          "ar": "مثالي! سأحتاج شهادة خبرة مرحلية فقط لو فكرت في تغيير مكان العمل."
         },
         ]
       },
@@ -590,12 +590,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Sie möchten über das Gehalt sprechen?",
-          "ar": "حضرتك عايز تتكلم عن المرتب؟"
+          "ar": "حضرتك تريد أن تتكلم عن المرتب؟"
         },
         {
           "speaker": "B",
           "de": "Ja. Die Aufgabe ist größer geworden.",
-          "ar": "أيوه. المهام بقت أكبر."
+          "ar": "نعم. أصبحت المهام أكبر."
         },
         {
           "speaker": "A",
@@ -610,7 +610,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das ist viel. Fünf Prozent wären möglich.",
-          "ar": "ده كتير. خمسة في المية ممكن."
+          "ar": "هذا كثير. خمسة في المئة ممكن."
         },
         {
           "speaker": "B",
@@ -620,7 +620,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, das lässt sich besprechen.",
-          "ar": "أيوه، ده ينفع نناقشه."
+          "ar": "نعم، هذا يمكن أن نناقشه."
         },
         {
           "speaker": "B",
@@ -632,7 +632,7 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط nachdem بتطلب فرق زمني: لو الجملة الرئيسية ماضي بسيط أو مضارع تام، جملة nachdem بتكون Plusquamperfekt (hatte/war + Partizip II).",
+        "punktAr": "أداة الربط nachdem تطلب فرقًا زمنيًا: لو الجملة الرئيسية ماضٍ بسيط أو مضارع تام، تكون جملة nachdem Plusquamperfekt (hatte/war + Partizip II).",
         "beispiele": [
           {
             "de": "Nachdem ich das Protokoll geschrieben hatte, ging ich.",
@@ -645,24 +645,24 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "صيغة sobald معناها أول ما/بمجرد أن وبتودي الفعل المتصرف لآخر الجملة الفرعية.",
+        "punktAr": "صيغة sobald معناها أول ما/بمجرد أن وتؤدي بالفعل المتصرف إلى آخر الجملة الفرعية.",
         "beispiele": [
           {
             "de": "Sobald die Tagesordnung steht, beginnt das Meeting.",
-            "ar": "أول ما جدول الأعمال يجهز، الاجتماع بيبدأ."
+            "ar": "أول ما يجهز جدول الأعمال، يبدأ الاجتماع."
           },
           {
             "de": "Sobald die Gehaltsabrechnung da ist, prüfe ich sie.",
-            "ar": "أول ما كشف الراتب يوصل، هراجعه."
+            "ar": "أول ما يصل كشف الراتب، سأراجعه."
           }
         ]
       },
       {
-        "punktAr": "في المبني للمجهول (Passiv) بنعبر عن القواعد أو الخطوات العامة زي: Der Arbeitsschutz wird eingehalten.",
+        "punktAr": "في المبني للمجهول (Passiv) نعبّر عن القواعد أو الخطوات العامة مثل: Der Arbeitsschutz wird eingehalten.",
         "beispiele": [
           {
             "de": "Die Lohnsteuer wird automatisch abgezogen.",
-            "ar": "ضريبة الدخل بتتخصم أوتوماتيك."
+            "ar": "ضريبة الدخل تُخصم أوتوماتيكيًا."
           },
           {
             "de": "Das Abteilungsziel wurde im Protokoll festgehalten.",
@@ -671,15 +671,15 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "كلمة falls بتعبر عن شرط محتمل (في حال/لو) زي wenn لكن أكثر رسمية في B2.",
+        "punktAr": "كلمة falls تعبّر عن شرط محتمل (في حال/لو) مثل wenn لكن أكثر رسمية في B2.",
         "beispiele": [
           {
             "de": "Falls Sie ein Flipchart brauchen, sagen Sie Bescheid.",
-            "ar": "لو حضرتك محتاج فليب شارت، قوللي."
+            "ar": "لو حضرتك تحتاج فليب شارت، قل لي."
           },
           {
             "de": "Er beantragt ein Zwischenzeugnis, falls er wechselt.",
-            "ar": "هو هيطلب شهادة مرحلية لو غيّر الشغل."
+            "ar": "هو سيطلب شهادة مرحلية لو غيّر العمل."
           }
         ]
       }
@@ -739,9 +739,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Aktenschrank ده دولاب لحفظ الأوراق",
+          "Aktenschrank هذا دولاب لحفظ الأوراق",
           "Locher أداة لتخريم الورق",
-          "Aktenvernichter ده جهاز لتقطيع الورق",
+          "Aktenvernichter هذا جهاز لتقطيع الورق",
           ""
         ],
         "typ": "wort"
@@ -762,9 +762,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Flipchart دي سبورة ورقية للاجتماعات",
-          "Schreibtischlampe دي أباجورة إضاءة",
-          "Besprechungsraum دي غرفة الاجتماع",
+          "Flipchart هي سبورة ورقية للاجتماعات",
+          "Schreibtischlampe هي مصباح مكتب",
+          "Besprechungsraum هي غرفة الاجتماع",
           ""
         ],
         "typ": "wort"
@@ -785,9 +785,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Lohnsteuer دي الضريبة على الراتب",
-          "Gehaltsabrechnung دي قسيمة المرتب",
-          "Tagesordnung دي خطة بنود الاجتماع",
+          "Lohnsteuer هي الضريبة على الراتب",
+          "Gehaltsabrechnung هي قسيمة المرتب",
+          "Tagesordnung هي خطة بنود الاجتماع",
           ""
         ],
         "typ": "wort"
@@ -831,8 +831,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "بعد nachdem مع جملة رئيسية ماضية بنستخدم Plusquamperfekt",
-          "بعد nachdem مع جملة رئيسية ماضية بنستخدم Plusquamperfekt",
+          "بعد nachdem مع جملة رئيسية ماضية نستخدم Plusquamperfekt",
+          "بعد nachdem مع جملة رئيسية ماضية نستخدم Plusquamperfekt",
           "prüfen يأخذ haben لا sein",
           ""
         ],
@@ -854,10 +854,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "deshalb وtrotzdem وjedoch مش بيودوا الفعل آخر الجملة الفرعية زي falls",
+          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls",
           "",
-          "deshalb وtrotzdem وjedoch مش بيودوا الفعل آخر الجملة الفرعية زي falls",
-          "deshalb وtrotzdem وjedoch مش بيودوا الفعل آخر الجملة الفرعية زي falls"
+          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls",
+          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls"
         ],
         "typ": "regel"
       },
@@ -878,9 +878,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Passiv مفرد مضارع مع Gehaltsabrechnung بياخد wird",
-          "wurden للجمع مش المفرد",
-          "Passiv مفرد مضارع مع Gehaltsabrechnung بياخد wird"
+          "Passiv مفرد مضارع مع Gehaltsabrechnung يأخذ wird",
+          "wurden للجمع لا المفرد",
+          "Passiv مفرد مضارع مع Gehaltsabrechnung يأخذ wird"
         ],
         "typ": "regel"
       },
@@ -900,8 +900,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "دولاب الملفات فيه المحضر",
-          "دولاب الملفات فيه المحضر",
+          "دولاب الملفات يحتوي على المحضر",
+          "دولاب الملفات يحتوي على المحضر",
           "قاعة الاجتماعات فيها الفليب شارت وجدول الأعمال",
           ""
         ],
@@ -919,14 +919,14 @@ export const KURS_B2: KursLektion[] = [
           "قبل مقابلة التوظيف",
           "لو فكرت تغيّر مكان الشغل",
           "بعد الإجازة",
-          "عشان ضريبة الدخل"
+          "من أجل ضريبة الدخل"
         ],
         "correct": 1,
         "whyWrong": [
-          "الحوار بيقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
+          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
           "",
-          "الحوار بيقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
-          "الحوار بيقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke"
+          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
+          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke"
         ],
         "typ": "dialog"
       },
@@ -1004,12 +1004,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du deinen Bewilligungsbescheid vom Amt schon erhalten?",
-          "ar": "استلمت قرار الموافقة بتاعك من المصلحة بالفعل؟"
+          "ar": "هل استلمت قرار الموافقة الخاص بك من المصلحة بالفعل؟"
         },
         {
           "speaker": "B",
           "de": "Ja, obwohl die Verfahrensdauer wegen der Bürokratie deutlich länger war als angekündigt.",
-          "ar": "أيوه، رغم إن مدة الإجراءات بسبب البيروقراطية كانت أطول بوضوح من اللي أُعلن."
+          "ar": "نعم، رغم أن مدة الإجراءات بسبب البيروقراطية كانت أطول بوضوح مما أُعلن."
         },
         {
           "speaker": "A",
@@ -1024,12 +1024,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Auf welcher Rechtsgrundlage wurde die Entscheidung eigentlich getroffen?",
-          "ar": "على أي أساس قانوني القرار ده اتاخد أصلاً؟"
+          "ar": "على أي أساس قانوني اتُّخذ هذا القرار أصلًا؟"
         },
         {
           "speaker": "B",
           "de": "Das steht genau in der Begründung unter dem Aktenzeichen oben rechts.",
-          "ar": "ده مكتوب بالظبط في التعليل تحت رقم الملف فوق على اليمين."
+          "ar": "هذا مكتوب بالضبط في التعليل تحت رقم الملف أعلى على اليمين."
         },
         {
           "speaker": "A",
@@ -1044,7 +1044,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das klingt nach großem Verwaltungsaufwand! Aber ein Förderprogramm lohnt sich meistens.",
-          "ar": "ده شكله عبء إداري كبير! بس برامج الدعم غالباً بتستاهل."
+          "ar": "هذا يبدو عبئًا إداريًا كبيرًا! لكن برامج الدعم غالبًا تستحق."
         },
         {
           "speaker": "B",
@@ -1081,12 +1081,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Kann ich sie nachreichen?",
-          "ar": "ينفع أجيبها بعدين؟"
+          "ar": "هل يمكنني إحضارها بعد ذلك؟"
         },
         {
           "speaker": "A",
           "de": "Bis Freitag ja, sonst wird der Antrag geschlossen.",
-          "ar": "لحد الجمعة أيوه، غير كده الطلب بيتقفل."
+          "ar": "إلى الجمعة نعم، وإلا يُغلق الطلب."
         },
         {
           "speaker": "B",
@@ -1101,7 +1101,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Dann bringe ich sie morgen vorbei.",
-          "ar": "يبقى هجيبهالك غدًا."
+          "ar": "إذن سأحضرها لك غدًا."
         },
         ]
       }
@@ -1852,10 +1852,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "اختبار التجنيس والإعفاء كانوا لحد معرفة الشخص B",
+          "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B",
           "",
           "المحكمة ما اتذكرتش في الحوار",
-          "اختبار التجنيس والإعفاء كانوا لحد معرفة الشخص B"
+          "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B"
         ],
         "typ": "dialog"
       },
@@ -1899,7 +1899,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "هذا تصريف ich",
-          "مع er بيتغير حرف العلة من e لـ i",
+          "مع er يتغير حرف العلة من e إلى i",
           "",
           "هذا تصريف du"
         ],
@@ -1956,57 +1956,57 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein Anlageberater hat mir empfohlen, wegen der Kostensteigerung mehr für die Altersvorsorge zu sparen.",
-          "ar": "مستشار الاستثمار بتاعي نصحني بسبب ارتفاع التكاليف أوفر أكتر لمعاش التقاعد."
+          "ar": "مستشار الاستثمار الخاص بي نصحني بأن أوفّر أكثر لمعاش التقاعد بسبب ارتفاع التكاليف."
         },
         {
           "speaker": "B",
           "de": "Das halte ich für sinnvoll, zumal der Zinssatz beim Tagesgeldkonto wieder etwas gestiegen ist.",
-          "ar": "شايف ده منطقي، خصوصاً إن سعر الفايدة على حساب التوفير اليومي زاد قليلًا تاني."
+          "ar": "أرى هذا منطقيًا، خصوصًا أن سعر الفائدة على حساب التوفير اليومي زاد قليلًا مرة أخرى."
         },
         {
           "speaker": "A",
           "de": "Allerdings ärgert mich die neue Kontoführungsgebühr. Wird sie bald durch eine Einsparung ausgeglichen?",
-          "ar": "بس رسوم إدارة الحساب الجديدة مضايقاني. هل هتتعوّض قريب بأي توفير؟"
+          "ar": "لكن رسوم إدارة الحساب الجديدة تضايقني. هل ستُعوَّض قريبًا بأي توفير؟"
         },
         {
           "speaker": "B",
           "de": "Sofern du einen festen Sparplan per Dauerauftrag einrichtest, entfallen bei meiner Bank viele Gebühren.",
-          "ar": "بشرط إنك تعمل خطة ادخار ثابتة بأمر دفع مستمر، عند بنكي رسوم كتيرة بتتلغي."
+          "ar": "بشرط أن تضع خطة ادخار ثابتة بأمر دفع مستمر، ففي بنكي تُلغى رسوم كثيرة."
         },
         {
           "speaker": "A",
           "de": "Klingt gut! Wie funktioniert das genau mit dem Lastschriftverfahren?",
-          "ar": "ده كلام كويس! نظام الخصم المباشر بيشتغل إزاي بالظبط؟"
+          "ar": "هذا كلام جيد! كيف يعمل نظام الخصم المباشر بالضبط؟"
         },
         {
           "speaker": "B",
           "de": "Du erteilst eine Erlaubnis, sodass die Miete oder der Rentenbeitrag automatisch abgebucht wird.",
-          "ar": "إنت بتدي إذن، بحيث إن الإيجار أو اشتراك التقاعد يتخصم أوتوماتيك."
+          "ar": "أنت تعطي إذنًا، بحيث يُخصم الإيجار أو اشتراك التقاعد أوتوماتيكيًا."
         },
         {
           "speaker": "A",
           "de": "Praktisch! Wenn die Liquidität mal knapp ist, kann man ja immer noch auf eine Rücklage zurückgreifen.",
-          "ar": "عملي جدًا! لو السيولة ضاقت قليلًا، الواحد يقدر برضه يرجع لاحتياطي مالي."
+          "ar": "عملي جدًا! لو ضاقت السيولة قليلًا، يستطيع الشخص أيضًا أن يرجع إلى احتياطي مالي."
         },
         {
           "speaker": "B",
           "de": "Genau! Für den Notfall habe ich meinen Online-Banking-Zugang aktiviert, damit ich sogar eine Eilüberweisung senden kann.",
-          "ar": "بالظبط! للطوارئ فعّلت دخول الأونلاين بانكينج عشان أقدر حتى أبعت تحويل عاجل."
+          "ar": "بالضبط! للطوارئ فعّلت الدخول إلى الأونلاين بانكينج حتى أستطيع حتى إرسال تحويل عاجل."
         },
         {
           "speaker": "A",
           "de": "Bewahrst du jeden Überweisungsbeleg auf oder prüfst du nur die Buchungszeile?",
-          "ar": "بتحتفظ بكل إيصال تحويل ولا بتراجع سطر القيد بس؟"
+          "ar": "هل تحتفظ بكل إيصال تحويل أم تراجع سطر القيد فقط؟"
         },
         {
           "speaker": "B",
           "de": "Ich archiviere alles digital. Durch das Bankgeheimnis sind meine Daten ja gut geschützt.",
-          "ar": "بأرشف كل حاجة ديجيتال. بفضل السرية المصرفية بياناتي محمية كويس."
+          "ar": "أؤرشف كل شيء رقميًا. بفضل السرية المصرفية بياناتي محمية جيدًا."
         },
         {
           "speaker": "A",
           "de": "Das beruhigt! Und für größere Projekte vergleiche ich vorher jedes Finanzierungsmodell genau.",
-          "ar": "ده مطمئن! وللمشاريع الكبيرة بقارن قبلها كل نموذج تمويل بدقة."
+          "ar": "هذا مطمئن! وللمشاريع الكبيرة أقارن قبلها كل نموذج تمويل بدقة."
         },
         ]
       },
@@ -2028,12 +2028,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was deckt sie ab?",
-          "ar": "بيغطي إيه؟"
+          "ar": "ماذا يغطي؟"
         },
         {
           "speaker": "B",
           "de": "Schäden, die Sie anderen zufügen.",
-          "ar": "الأضرار اللي تسببها للغير."
+          "ar": "الأضرار التي تسببها للغير."
         },
         {
           "speaker": "A",
@@ -2060,15 +2060,15 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط zumal معناها خصوصاً وأنّ وبتستخدم في B2 لتقديم سبب إضافي قوي (والفعل بيروح آخر الجملة).",
+        "punktAr": "أداة الربط zumal معناها خصوصًا وأنّ وتُستخدم في B2 لتقديم سبب إضافي قوي (والفعل يذهب إلى آخر الجملة).",
         "beispiele": [
           {
             "de": "Ich spare jetzt, zumal die Kaufkraft sinkt.",
-            "ar": "أنا بوفر الآن، خصوصاً إن القوة الشرائية بتقل."
+            "ar": "أنا أوفّر الآن، خصوصًا أن القوة الشرائية تقل."
           },
           {
             "de": "Er prüft den Kreditvertrag, zumal der Zinssatz steigt.",
-            "ar": "هو بيراجع عقد القرض، خصوصاً إن الفايدة بتعلى."
+            "ar": "هو يراجع عقد القرض، خصوصًا أن الفائدة ترتفع."
           }
         ]
       },
@@ -2077,11 +2077,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich halte diesen Sparplan für sehr sinnvoll.",
-            "ar": "أنا شايف خطة الادخار دي منطقية جداً."
+            "ar": "أنا أرى خطة الادخار هذه منطقية جدًا."
           },
           {
             "de": "Sie hält eine Rücklage für unverzichtbar.",
-            "ar": "هي بتعتبر الاحتياطي المالي حاجة لا غنى عنها."
+            "ar": "هي تعتبر الاحتياطي المالي شيئًا لا غنى عنه."
           }
         ]
       },
@@ -2090,11 +2090,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Miete läuft über einen festen Dauerauftrag.",
-            "ar": "الإيجار بيمشي بأمر تحويل ثابت."
+            "ar": "الإيجار يجري بأمر تحويل ثابت."
           },
           {
             "de": "Der Strom wird per Lastschrift abgebucht.",
-            "ar": "الكهرباء بتتخصم عن طريق الخصم المباشر."
+            "ar": "الكهرباء تُخصم عن طريق الخصم المباشر."
           }
         ]
       },
@@ -2103,11 +2103,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Guthabenzins hängt von der Zinsentwicklung ab.",
-            "ar": "فايدة الرصيد بتعتمد على تطور أسعار الفايدة."
+            "ar": "فائدة الرصيد تعتمد على تطور أسعار الفائدة."
           },
           {
             "de": "Diese Bank verzichtet auf eine Kontoführungsgebühr.",
-            "ar": "البنك ده بيتنازل عن رسوم إدارة الحساب."
+            "ar": "هذا البنك يتنازل عن رسوم إدارة الحساب."
           }
         ]
       }
@@ -2167,10 +2167,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Finanzierungsmodell دي خطة تمويل",
+          "Finanzierungsmodell هي خطة تمويل",
           "",
-          "Bankgeheimnis ده التزام البنك بحماية البيانات",
-          "Überweisungsbeleg ده الإثبات الورقي"
+          "Bankgeheimnis هذا التزام البنك بحماية البيانات",
+          "Überweisungsbeleg هذا الإثبات الورقي"
         ],
         "typ": "wort"
       },
@@ -2190,10 +2190,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Kontovollmacht يعني تفويض لشخص يستخدم الحساب",
-          "Kostensteigerung يعني ارتفاع الأسعار",
+          "Kontovollmacht تعني تفويضًا لشخص يستخدم الحساب",
+          "Kostensteigerung تعني ارتفاع الأسعار",
           "",
-          "Abhebung يعني سحب مال من الحساب"
+          "Abhebung تعني سحب مال من الحساب"
         ],
         "typ": "wort"
       },
@@ -2214,7 +2214,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Rentenbeitrag مال بتتدفع للمعاش",
+          "Rentenbeitrag مال يُدفع للمعاش",
           "Sparplan خطة للتحويش",
           "Zahlungsziel آخر موعد للدفع"
         ],
@@ -9527,7 +9527,7 @@ export const KURS_B2: KursLektion[] = [
           "هذا تصريف ich",
           "هذا تصريف du",
           "",
-          "مع er بيتغير حرف العلة من e لـ i"
+          "مع er يتغير حرف العلة من e إلى i"
         ],
         "typ": "verb"
       }
