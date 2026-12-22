@@ -2483,7 +2483,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das klingt sehr angenehm! Dann wünsche ich dir viel Erfolg im neuen Semester.",
-          "ar": "ده كلام مريح جداً! بتمنالك كل التوفيق في الترم الجديد."
+          "ar": "هذا كلام مريح جدًا! أتمنى لك كل التوفيق في الفصل الجديد."
         },
         ]
       },
@@ -2505,7 +2505,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Brauchst du dafür ein Praktikum?",
-          "ar": "محتاج تدريب عملي؟"
+          "ar": "هل تحتاج إلى تدريب عملي؟"
         },
         {
           "speaker": "B",
@@ -2515,12 +2515,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du schon eine Stelle gefunden?",
-          "ar": "لقيت مكان خلاص؟"
+          "ar": "هل وجدت مكانًا بالفعل؟"
         },
         {
           "speaker": "B",
           "de": "Noch nicht. Ich schreibe Bewerbungen.",
-          "ar": "لسه. بكتب طلبات."
+          "ar": "ليس بعد. أكتب الطلبات."
         },
         {
           "speaker": "A",
@@ -2530,27 +2530,27 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, das wäre super!",
-          "ar": "أيوه، ده يبقى تحفة!"
+          "ar": "نعم، إذن هذا رائع!"
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "المقارنة بين فكرتين بنعبر عنها بـ einerseits ... andererseits (من ناحية ... ومن ناحية تانية).",
+        "punktAr": "المقارنة بين فكرتين نعبّر عنها بـ einerseits ... andererseits (من ناحية ... ومن ناحية أخرى).",
         "beispiele": [
           {
             "de": "Einerseits ist der Kurs teuer, andererseits lernt man viel.",
-            "ar": "من ناحية الكورس غالي، ومن ناحية تانية الواحد بيتعلم كتير."
+            "ar": "من ناحية الدورة غالية، ومن ناحية أخرى أتعلم كثيرًا."
           },
           {
             "de": "Einerseits arbeitet er, andererseits macht er eine Fortbildung.",
-            "ar": "من ناحية هو بيشتغل، ومن ناحية تانية بياخد تدريب إضافي."
+            "ar": "من ناحية هو يعمل، ومن ناحية أخرى يأخذ تدريبًا إضافيًا."
           }
         ]
       },
       {
-        "punktAr": "الفعل unterrichten مش بياخد ge في الماضي التام لأنه مبدوء بـ unter- غير منفصلة.",
+        "punktAr": "الفعل unterrichten لا يأخذ ge في الماضي التام لأنه مبدوء بـ unter- غير منفصلة.",
         "beispiele": [
           {
             "de": "Die Lehrerin hat zwei Jahre an der Schule unterrichtet.",
@@ -2563,7 +2563,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل anerkennen وanfangen وanbieten أفعال منفصلة، فالمقطع an بيروح آخر الجملة في المضارع.",
+        "punktAr": "الفعل anerkennen وanfangen وanbieten أفعال منفصلة، فالمقطع an يذهب إلى آخر الجملة في المضارع.",
         "beispiele": [
           {
             "de": "Die Universität bietet viele interessante Seminare an.",
@@ -2571,12 +2571,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Das Amt erkennt mein Zeugnis offiziell an.",
-            "ar": "المكتب بيعترف بشهادتي رسمياً."
+            "ar": "المكتب يعترف بشهادتي رسميًا."
           }
         ]
       },
       {
-        "punktAr": "الفعل analysieren آخره -ieren فما بياخدش ge في التصريف التالت.",
+        "punktAr": "الفعل analysieren آخره -ieren فلا يأخذ ge في التصريف الثالث.",
         "beispiele": [
           {
             "de": "Wir haben gestern eine wichtige Abbildung analysiert.",
@@ -2644,10 +2644,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Abbildung دي صورة أو رسم توضيحي",
+          "Abbildung هي صورة أو رسم توضيحي",
           "",
-          "Ampel دي إشارة مرور في الشارع",
-          "Ankunft يعني وقت الوصول"
+          "Ampel هي إشارة مرور في الشارع",
+          "Ankunft تعني وقت الوصول"
         ],
         "typ": "wort"
       },
@@ -2669,8 +2669,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "المدرسة للتعليم الأساسي",
-          "الجامعة للدراسة الأكاديمية مش دورة مهنية",
-          "Note دي الدرجة اللي بتاخدها"
+          "الجامعة للدراسة الأكاديمية لا دورة مهنية",
+          "Note هي الدرجة التي تحصل عليها"
         ],
         "typ": "wort"
       },
@@ -2693,7 +2693,7 @@ export const KURS_B1: KursLektion[] = [
           "angeben معناه يكتب بيانات أو يتفاخر",
           "ankommen معناه يوصل لمكان",
           "",
-          "anhaben معناه لابس هدوم"
+          "anhaben معناه مرتدٍ ملابس"
         ],
         "typ": "wort"
       },
@@ -2713,10 +2713,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Lehrerinnen جمع مدرّسة مش العيلة",
-          "Seminare دي محاضرات أو ورش",
+          "Lehrerinnen جمع مدرّسة لا العائلة",
+          "Seminare هي محاضرات أو ورش",
           "",
-          "Noten دي درجات الامتحان"
+          "Noten هي درجات الامتحان"
         ],
         "typ": "wort"
       },
@@ -2738,8 +2738,8 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "الجملة التانية فيها andererseits فالأولى لازم einerseits",
           "",
-          "obwohl بييجي وراها فعل في الآخر",
-          "anders مش جزء من الزوج ده"
+          "obwohl يأتي بعدها فعل في الآخر",
+          "anders ليست جزءًا من هذا الزوج"
         ],
         "typ": "regel"
       },
@@ -2761,7 +2761,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "هذا Präteritum لا Perfekt",
-          "unter- هنا مقطع غير منفصل فمفيش ge",
+          "unter- هنا مقطع غير منفصل فلا توجد ge",
           "مع hat لازم Partizip II"
         ],
         "typ": "regel"
@@ -2782,9 +2782,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "auserkennen مش فعل شائع للموضوع ده",
+          "auserkennen ليس فعلًا شائعًا لهذا الموضوع",
           "",
-          "الصح anerkennen يعني يعترف بـ",
+          "الصواب أن anerkennen بمعنى يعترف بـ",
           "aberkennen عكس المعنى هنا"
         ],
         "typ": "regel"
@@ -2798,7 +2798,7 @@ export const KURS_B1: KursLektion[] = [
           "Sie hat keinen Lehrer"
         ],
         "optionsAr": [
-          "مش عايزة تستنى عند الإشارة",
+          "لا تريد أن تنتظر عند الإشارة",
           "شايفة كمان إن التدريب الإضافي حلو",
           "نسيت الدرجة",
           "معندهاش مدرّس"
@@ -2831,7 +2831,7 @@ export const KURS_B1: KursLektion[] = [
           "ما اتلغاش أي سيمينار",
           "ما جابوش سيرة مسح روابط",
           "",
-          "مفيش تأجير مدارس"
+          "لا يوجد تأجير مدارس"
         ],
         "typ": "dialog"
       },
@@ -2909,12 +2909,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du schon die neue Annonce für die Wohnung in diesem Viertel gesehen?",
-          "ar": "شفت الإعلان الجديد عن الشقة في الحي ده؟"
+          "ar": "هل رأيت الإعلان الجديد عن الشقة في هذا الحي؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich habe sofort dort angerufen, weil das Haus direkt neben dem Rathaus liegt.",
-          "ar": "أيوه، اتصلت بيهم فوراً عشان البيت جنب مبنى البلدية مباشرة."
+          "ar": "نعم، اتصلت بهم فورًا لأن البيت بجوار مبنى البلدية مباشرة."
         },
         {
           "speaker": "A",
@@ -2934,22 +2934,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ich hoffe, der Vermieter nimmt meinen Vorschlag an und wartet bis sechs Uhr.",
-          "ar": "أتمنى المؤجّر يقبل اقتراحي ويستنى لحد الساعة ستة."
+          "ar": "أتمنى أن يقبل المؤجّر اقتراحي وأن ينتظر إلى الساعة السادسة."
         },
         {
           "speaker": "A",
           "de": "Mein Nachbar hat letzten Monat eine schöne Wohnung im Zentrum gemietet.",
-          "ar": "جاري أجّر الشهر اللي فات شقة حلوة في وسط البلد."
+          "ar": "جارى أجّر الشهر الماضي شقة جميلة في وسط البلد."
         },
         {
           "speaker": "B",
           "de": "Ist der Verkehr dort nicht zu laut? Ich hätte lieber ein ruhiges Zuhause.",
-          "ar": "مش المرور هناك عامل دوشة جدًا؟ أنا أفضل بيت هادي."
+          "ar": "أليس المرور هناك صاخبًا جدًا؟ أنا أفضل بيتًا هادئًا."
         },
         {
           "speaker": "A",
           "de": "Ein bisschen, aber dafür gibt es ein tolles Kaffeehaus und viele nette Nachbarinnen.",
-          "ar": "قليلًا، بس في المقابل فيه كافيه هايل وجارات لطاف كتير."
+          "ar": "قليلًا، لكن في المقابل هناك مقهى رائع وجارات لطيفات كثيرات."
         },
         {
           "speaker": "B",
@@ -2959,12 +2959,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wirklich? Ich dachte, er vermietet sein Haus in der Stadt und lebt auf dem Land.",
-          "ar": "بجد؟ كنت فاكر إنه بيأجّر بيته في المدينة وعايش في الريف."
+          "ar": "حقًا؟ كنت أظن أنه يؤجّر بيته في المدينة ويعيش في الريف."
         },
         {
           "speaker": "B",
           "de": "Nein, er ist noch hier. Wenn ich den Mietvertrag bekomme, muss ich mich gleich beim Amt anmelden.",
-          "ar": "لأ، هو لسه هنا. لما أستلم عقد الإيجار، لازم فوراً أسجّل نفسي في البلدية."
+          "ar": "لا، هو ما زال هنا. حين أستلم عقد الإيجار، يجب أن أسجّل نفسي فورًا في البلدية."
         },
         {
           "speaker": "A",
@@ -2986,7 +2986,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, die Wohnung ist noch frei.",
-          "ar": "أيوه، الشقة لسه فاضية."
+          "ar": "نعم، الشقة ما زالت فارغة."
         },
         {
           "speaker": "A",
@@ -3023,7 +3023,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأفعال المنفصلة زي anrufen وansehen وanmelden وannehmen بتتفصل في المضارع، والمقطع an بيروح آخر الجملة.",
+        "punktAr": "الأفعال المنفصلة مثل anrufen وansehen وanmelden وannehmen تنفصل في المضارع، والمقطع an يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Ich melde mich morgen im Rathaus an.",
@@ -3031,12 +3031,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Der Vermieter nimmt meinen Termin an.",
-            "ar": "المؤجّر بيقبل معادي."
+            "ar": "المؤجّر يقبل موعدي."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين mieten (يستأجر عشان يسكن) وvermieten (يؤجّر للغير).",
+        "punktAr": "نفرق بين mieten (يستأجر للسكن) وvermieten (يؤجّر للغير).",
         "beispiele": [
           {
             "de": "Die Familie hat ein großes Haus gemietet.",
@@ -3044,25 +3044,25 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Der Besitzer vermietet zwei Zimmer.",
-            "ar": "المالك بيأجّر أوضتين."
+            "ar": "المالك يؤجّر غرفتين."
           }
         ]
       },
       {
-        "punktAr": "الفعل antworten بياخد Dativ مع الشخص (dem Nachbarn / dem Vermieter).",
+        "punktAr": "الفعل antworten يأخذ Dativ مع الشخص (dem Nachbarn / dem Vermieter).",
         "beispiele": [
           {
             "de": "Sie antwortet dem Nachbarn sehr freundlich.",
-            "ar": "هي بترد على الجار بلطف شديد."
+            "ar": "هي ترد على الجار بلطف شديد."
           },
           {
             "de": "Antwortest du mir heute Abend?",
-            "ar": "هترد عليّا اليوم بالليل؟"
+            "ar": "هل سترد عليّ الليلة؟"
           }
         ]
       },
       {
-        "punktAr": "لما نتكلم عن المكان جنب حاجة تانية بنستخدم Dativ مع neben وin.",
+        "punktAr": "حين نتكلم عن المكان بجوار شيء آخر نستخدم Dativ مع neben وin.",
         "beispiele": [
           {
             "de": "Das Haus steht neben dem Rathaus.",
@@ -3070,7 +3070,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Die Wohnung liegt in einem ruhigen Viertel.",
-            "ar": "الشقة موجودة في حي هادي."
+            "ar": "الشقة موجودة في حي هادئ."
           }
         ]
       }
@@ -3130,9 +3130,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Anlage دي حديقة أو مرفق أو ملف مرفق",
+          "Anlage هي حديقة أو مرفق أو ملف مرفق",
           "Anschluss للمواصلات أو الإنترنت",
-          "Anrede دي جملة التحية في أول الجواب",
+          "Anrede هي جملة التحية في أول الخطاب",
           ""
         ],
         "typ": "wort"
@@ -3154,9 +3154,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "anschnallen لحزام الأمان",
-          "vermieten يعني أنت صاحب البيت وبتأجّره",
+          "vermieten تعني أنت صاحب البيت وتؤجّره",
           "",
-          "anschaffen يعني تشتري حاجة كبيرة"
+          "anschaffen تعني تشتري شيئًا كبيرًا"
         ],
         "typ": "wort"
       },
@@ -3178,7 +3178,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "ansehen معناها يشاهد",
           "anmelden للتسجيل في مكتب أو كورس",
-          "ansprechen معناها توجّه الكلام لحد",
+          "ansprechen معناها توجّه الكلام إلى أحد",
           ""
         ],
         "typ": "wort"
@@ -3199,10 +3199,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Schauspieler ده فنان/ممثل",
-          "Kaffeehaus ده مقهى",
+          "Schauspieler هذا فنان/ممثل",
+          "Kaffeehaus هذا مقهى",
           "",
-          "Rathaus ده مبنى الحكومة المحلية"
+          "Rathaus هذا مبنى الحكومة المحلية"
         ],
         "typ": "wort"
       },
@@ -3225,7 +3225,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "مع -t في آخر الجذر لازم e زيادة",
           "هذا تصريف du لا er",
-          "المفرد الغائب بياخد antwortet"
+          "المفرد الغائب يأخذ antwortet"
         ],
         "typ": "regel"
       },
