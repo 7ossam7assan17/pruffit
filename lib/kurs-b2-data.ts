@@ -8149,7 +8149,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Natur und Klima (1)",
         "titelAr": "الحوار ١ — المناخ",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-18a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -8211,7 +8211,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der Klimawandel",
         "titelAr": "الحوار ٢ — تغير المناخ",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-18b.webp",
         "zeilen": [
         {
           "speaker": "A",
