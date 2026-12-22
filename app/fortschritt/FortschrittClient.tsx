@@ -191,8 +191,8 @@ export default function FortschrittClient() {
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
             <Mark className="w-12 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              لسه مفيش نتايج متسجلة. اعمل تدريب بالوقت أو صحح موضوع، وأول ما تخلص هتلاقي هنا تقدير جاهزيتك
-              وإيه اللي محتاج شغل.
+              لا توجد نتائج مسجلة بعد. اعمل تدريبًا موقوتًا أو صحح موضوعًا، وأول ما تنتهي ستجد هنا تقدير جاهزيتك
+              وما الذي يحتاج إلى عمل.
             </p>
             <Link
               href="/modellsatz"
@@ -226,8 +226,8 @@ export default function FortschrittClient() {
                 <div className="flex-1">
                   <p className="font-bold mb-2">درجة PrüfFit (تقدير من تدريبك)</p>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    محسوبة من {results.length} محاولة تدريب مسجلة عندك: كل قسم بوزن متساوي (٢٥٪)، والأقسام اللي عندك
-                    فيها نتايج بس هي اللي داخلة في الحساب. مفيش رقم متألّف — وده تقدير من تدريب، مش تنبؤ بنتيجة
+                    محسوبة من {results.length} محاولة تدريب مسجلة عندك: كل قسم بوزن متساوي (٢٥٪)، والأقسام التي عندك
+                    فيها نتائج فقط هي الداخلة في الحساب. لا يوجد رقم متألّف — وهذا تقدير من تدريب، لا تنبؤ بنتيجة
                     الامتحان الحقيقي.
                   </p>
                   <Link
@@ -238,7 +238,7 @@ export default function FortschrittClient() {
                   </Link>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">
-                      الرقم ده تقريبي دلوقتي لأن محاولاتك أقل من {MIN_ATTEMPTS}. كتر المحاولات يخليه أدق.
+                      هذا الرقم تقريبي الآن لأن محاولاتك أقل من {MIN_ATTEMPTS}. زيادة المحاولات تجعله أدق.
                     </p>
                   )}
                 </div>
@@ -246,11 +246,11 @@ export default function FortschrittClient() {
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-4">إيه اللي بيشد الرقم لتحت؟</h2>
+              <h2 className="font-bold mb-4">ما الذي يشد الرقم إلى أسفل؟</h2>
               <ul className="space-y-2 text-sm">
                 {weakest && (
                   <li className="bg-slate-50 rounded-xl p-4">
-                    أضعف قسم عندك دلوقتي:{" "}
+                    أضعف قسم عندك الآن:{" "}
                     <span className="font-bold">{SECTIONS[weakest].de} ({SECTIONS[weakest].ar})</span> بمتوسط{" "}
                     <span dir="ltr" className="font-bold">{averages[weakest]?.pct}%</span> في{" "}
                     {averages[weakest]?.count} محاولة.
@@ -266,7 +266,7 @@ export default function FortschrittClient() {
                 <li className="bg-slate-50 rounded-xl p-4">
                   عندك <span className="font-bold">{cards.length}</span> بطاقة مراجعة
                   {cards.length > 0
-                    ? ` — منها ${due.length} مستحقة للمراجعة النهارده، ودي أكتر حاجة هتفرق في القواعد والمفردات.`
+                    ? ` — منها ${due.length} مستحقة للمراجعة اليوم، وهذه أكثر ما يفرق في القواعد والمفردات.`
                     : " — ابدأ تجمع أخطاءك في البطاقات."}
                 </li>
               </ul>
@@ -304,7 +304,7 @@ export default function FortschrittClient() {
                           {stat.pct}% <span className="text-xs font-normal text-slate-400">({stat.count})</span>
                         </span>
                       ) : (
-                        <span className="text-xs text-slate-400">لسه مفيش نتايج</span>
+                        <span className="text-xs text-slate-400">لا توجد نتائج بعد</span>
                       )}
                     </div>
                   );
@@ -334,7 +334,7 @@ export default function FortschrittClient() {
                           {stat.pct}% <span className="text-xs font-normal text-slate-400">({stat.count})</span>
                         </span>
                       ) : (
-                        <span className="text-xs text-slate-400">لسه مفيش نتايج</span>
+                        <span className="text-xs text-slate-400">لا توجد نتائج بعد</span>
                       )}
                     </div>
                   );

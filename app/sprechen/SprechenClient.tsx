@@ -296,7 +296,7 @@ export default function SprechenClient() {
             {error && <p className="text-sm text-red-600 bg-red-50 p-4 rounded-lg mt-4">{error}</p>}
 
             <p className="text-xs text-slate-500 mt-4 leading-relaxed">
-              التسجيل بيتعمل في المتصفح، ومش بيتبعت لأي مكان غير لما تضغط "أرسل التقييم".
+              التسجيل يتم في المتصفح، ولا يُرسل إلى أي مكان إلا حين تضغط "أرسل التقييم".
             </p>
           </div>
         </section>
@@ -304,7 +304,7 @@ export default function SprechenClient() {
         <section className="lg:col-span-6 space-y-4">
           {!result && (
             <div className="bg-white p-8 rounded-2xl border border-dashed border-slate-300 text-center text-slate-500">
-              سجّل إجابتك وابعت التقييم، وهتلاقي هنا الدرجة والنص اللي اتسمع والأخطاء.
+              سجّل إجابتك وأرسل التقييم، وستجد هنا الدرجة والنص الذي سُمع والأخطاء.
             </div>
           )}
 
@@ -312,7 +312,7 @@ export default function SprechenClient() {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-6">
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
-                  <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
+                  <span className="text-sm text-slate-500 block">درجة تدريب (ليست درجة جوته الرسمية)</span>
                   <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
@@ -340,7 +340,7 @@ export default function SprechenClient() {
               </div>
 
               <div>
-                <h2 className="font-bold text-sm text-slate-700 mb-2">النص اللي اتسمع:</h2>
+                <h2 className="font-bold text-sm text-slate-700 mb-2">النص الذي سُمع:</h2>
                 <p dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-relaxed text-slate-800 whitespace-pre-line">
                   {result.transcript_de || "—"}
                 </p>

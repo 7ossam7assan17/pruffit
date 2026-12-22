@@ -218,7 +218,7 @@ export default function KartenClient() {
                   </button>
                 </div>
                 <p className="text-xs text-slate-500 text-center">
-                  سهلة بترجّع البطاقة بعد {CARD_INTERVALS_DAYS[Math.min(current.intervalIndex, CARD_INTERVALS_DAYS.length - 1)]} يوم، وصعبةة بترجّعها بكرة.
+                  سهلة تُرجع البطاقة بعد {CARD_INTERVALS_DAYS[Math.min(current.intervalIndex, CARD_INTERVALS_DAYS.length - 1)]} يوم، وصعبة تُرجعها غدًا.
                 </p>
               </div>
             )}

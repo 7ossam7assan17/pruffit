@@ -93,15 +93,15 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
           <div className="space-y-4">
             <div className="rounded-2xl border border-slate-200 bg-white p-6">
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                كل سؤال غلطت فيه في أي تدريب أو امتحان بيتسجل هنا لوحده، ومعاه إجابتك والإجابة الصح وسببها.
-                السؤال بيخرج من الدفتر لما تجاوب صح عليه مرتين ورا بعض.
+                كل سؤال أخطأت فيه في أي تدريب أو امتحان يُسجل هنا وحده، ومعه إجابتك والإجابة الصحيحة وسببها.
+                السؤال يخرج من الدفتر حين تجيب عنه إجابة صحيحة مرتين متتاليتين.
               </p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs">
                 <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">
                   في الدفتر: <span dir="ltr">{entries.length}</span>
                 </span>
                 <span className="rounded-full bg-[var(--icon-bg)] px-4 py-2 text-[var(--green)]">
-                  اتراجعوا في الجلسة دي: <span dir="ltr">{reviewedThisRun}</span>
+                  تمت مراجعتها في هذه الجلسة: <span dir="ltr">{reviewedThisRun}</span>
                 </span>
               </div>
               {entries.length > 0 ? (
@@ -114,9 +114,9 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                 </button>
               ) : (
                 <div className="mt-4 rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-5">
-                  <p className="text-sm font-bold text-slate-800">الدفتر فاضي لسه</p>
+                  <p className="text-sm font-bold text-slate-800">الدفتر فارغ بعد</p>
                   <p className="mt-2 max-w-[52ch] text-sm leading-6 text-slate-600">
-                    ابدأ تدريب من اللي تحت، وأول غلطة هتلاقيها هنا مستنياك.
+                    ابدأ تدريبًا من الأسفل، وأول خطأ ستجده هنا بانتظارك.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2">
                     <Link
@@ -158,13 +158,13 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                         إجابتك: <span dir="ltr">{entry.options[entry.chosen] ?? "—"}</span>
                       </p>
                       <p className="mt-2 text-xs font-semibold text-emerald-700">
-                        الصح: <span dir="ltr">{entry.options[entry.correct] ?? "—"}</span>
+                        الصحيح: <span dir="ltr">{entry.options[entry.correct] ?? "—"}</span>
                       </p>
                       {entry.why && <p className="mt-2 text-xs leading-6 text-slate-600">{entry.why}</p>}
                       <p className="mt-2 text-xs text-slate-400">
                         {entry.source}
                         {entry.level ? ` · ${entry.level}` : ""}
-                        {entry.streak > 0 ? ` · إجابات صح ورا بعض: ${entry.streak}` : ""}
+                        {entry.streak > 0 ? ` · إجابات صحيحة متتالية: ${entry.streak}` : ""}
                       </p>
                     </li>
                   ))}
@@ -242,7 +242,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
 
         {mode === "quiz" && !current && (
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
-            <p className="text-sm text-slate-700">مفيش أسئلة في الدفتر دلوقتي.</p>
+            <p className="text-sm text-slate-700">لا توجد أسئلة في الدفتر الآن.</p>
             <button type="button" onClick={() => setMode("list")} className="mt-4 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white">
               رجوع للدفتر
             </button>
