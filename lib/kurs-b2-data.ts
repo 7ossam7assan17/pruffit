@@ -523,7 +523,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Arbeit und Beruf (2)",
         "titelAr": "الحوار ١ — الفريق",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-02a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -585,7 +585,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Die Gehaltsverhandlung",
         "titelAr": "الحوار ٢ — التفاوض على المرتب",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-02b.webp",
         "zeilen": [
         {
           "speaker": "A",
