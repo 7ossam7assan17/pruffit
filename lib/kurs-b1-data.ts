@@ -6316,7 +6316,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Haha, alles klar! Dann sehen wir uns bald nach dem Termin in der Bar um die Ecke.",
-          "ar": "هاها، تمام! إذن نتقابل قريبًا بعد الموعد في البار الذي على الناصية."
+          "ar": "حسنًا، تمام! إذن نتقابل قريبًا بعد الموعد في البار الذي على الناصية."
         },
         ]
       },
@@ -6592,8 +6592,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "prüfen بياخد haben مش sein",
-          "الفاعل ich مش er",
+          "prüfen يأخذ haben لا sein",
+          "الفاعل ich لا er",
           "",
           "بعد außerdem لازم الفعل ييجي في المركز التاني قبل الفاعل"
         ],
@@ -6617,7 +6617,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "هذا تصريف du",
           "",
-          "الفاعل حاجتين (Termin und Frist) فبياخد جمع fehlen",
+          "الفاعل شيئان (Termin und Frist) فيأخذ جمع fehlen",
           "هذا تصريف ich"
         ],
         "typ": "regel"
@@ -6632,14 +6632,14 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "رخصة سواقته",
-          "البار بتاعه",
+          "البار الخاص به",
           "الباليه",
           "إقامته"
         ],
         "correct": 3,
         "whyWrong": [
-          "الرخصة هياخدها معاه كوثيقة بس",
-          "البار ده مكان اللقاء بعدين",
+          "الرخصة سيأخذها معه كوثيقة فقط",
+          "البار هذا مكان اللقاء بعد ذلك",
           "الباليه ما اتذكرش",
           ""
         ],
@@ -6662,8 +6662,8 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "الباسكت كان بديل لو ما مطرتش",
-          "البار ده للمقابلة بعد المعاد",
-          "المصلحة عشان الورق بس",
+          "البار هذا للمقابلة بعد الموعد",
+          "المصلحة من أجل الأوراق فقط",
           ""
         ],
         "typ": "dialog"
@@ -6742,7 +6742,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du schon in deinem Kalender geschaut, wie viel Zeit wir zurzeit für die Vorbereitung haben?",
-          "ar": "بصيت بالفعل في النتيجة/التقويم عندك قد إيه وقت حالياً عشان التحضير؟"
+          "ar": "هل نظرت بالفعل في النتيجة/التقويم: كم من الوقت لديك حاليًا للتحضير؟"
         },
         {
           "speaker": "B",
@@ -6752,12 +6752,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kann ich dir helfen? Ich habe heute Nachmittag noch eine freie Stunde nach meiner Sprechstunde.",
-          "ar": "أقدر أساعدك؟ عندي اليوم العصر ساعة فاضية بعد موعد الاستشارة بتاعي."
+          "ar": "هل أستطيع مساعدتك؟ لديّ اليوم بعد الظهر ساعة فارغة بعد موعد الاستشارة الخاص بي."
         },
         {
           "speaker": "B",
           "de": "Gerne! Wir müssen noch eine große Mahlzeit für die Gäste organisieren und die Tische bauen.",
-          "ar": "يا ريت! لسه لازم ننظّم وجبة كبيرة للضيوف ونركّب الترابيزات."
+          "ar": "يا ليت! ما زال علينا أن ننظّم وجبة كبيرة للضيوف ونركّب الطاولات."
         },
         {
           "speaker": "A",
@@ -6767,32 +6767,32 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Natürlich! Ich habe gestern sogar eine Batterie für die kleine Lampe unter dem Baum gekauft.",
-          "ar": "طبعاً! أمس حتى اشتريت بطارية للمبة الصغيرة اللي تحت الشجرة."
+          "ar": "طبعًا! أمس حتى اشتريت بطارية للمبة الصغيرة التي تحت الشجرة."
         },
         {
           "speaker": "A",
           "de": "Mein kleiner Bruder hat gestern den ganzen Abend gebastelt, um die Karten selbst zu machen.",
-          "ar": "أخويا الصغير فضِل أمس طول الليل يعمل أعمال يدوية عشان يصمم الكروت بنفسه."
+          "ar": "أخي الصغير ظل أمس طوال الليل يعمل أعمالًا يدوية ليصمم البطاقات بنفسه."
         },
         {
           "speaker": "B",
           "de": "Wie süß! Ich habe ihm sofort gedankt und auch seine Fragen zur Feier beantwortet.",
-          "ar": "إيه اللطافة دي! شكرته فوراً وكمان جاوبت على أسئلته بخصوص الحفلة."
+          "ar": "ما هذه اللطافة! شكرته فورًا وكذلك أجبت على أسئلته بخصوص الحفلة."
         },
         {
           "speaker": "A",
           "de": "Übrigens habe ich in einer Zeitschrift gelesen, dass unser Bauer frisches Obst liefert.",
-          "ar": "على فكرة قريت في مجلة إن الفلاح بتاعنا بيوصّل فاكهة طازة."
+          "ar": "بالمناسبة قرأت في مجلة أن الفلاح الخاص بنا يوصل فاكهة طازجة."
         },
         {
           "speaker": "B",
           "de": "Das ist perfekt! Dann müssen wir nur noch beachten, dass jeder Gast einen Platz hat.",
-          "ar": "ده مثالي! ساعتها لازم بس ناخد بالنا إن كل ضيف ليه مكان."
+          "ar": "هذا مثالي! حينها يجب فقط أن ننتبه إلى أن لكل ضيف مكانًا."
         },
         {
           "speaker": "A",
           "de": "Mir tut vor Lachen schon der Bauch weh! Das wird sicher ein unvergessliches Fest.",
-          "ar": "بطني وجعتني من كتر الضحك! ده أكيد هيكون احتفال ما يتنسيش."
+          "ar": "أوجعني بطني من كثرة الضحك! هذا سيكون بالتأكيد احتفالًا لا يُنسى."
         },
         ]
       },
@@ -6809,7 +6809,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wann passt es Ihnen besser?",
-          "ar": "إمتى يناسبك أكتر؟"
+          "ar": "متى يناسبك أكثر؟"
         },
         {
           "speaker": "A",
@@ -6819,22 +6819,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Um zehn ist noch frei.",
-          "ar": "عشرة لسه فاضي."
+          "ar": "العاشرة ما زالت فارغة."
         },
         {
           "speaker": "A",
           "de": "Das nehme ich.",
-          "ar": "هاخده."
+          "ar": "سآخذه."
         },
         {
           "speaker": "B",
           "de": "Ich schicke Ihnen eine Bestätigung.",
-          "ar": "هبعتلك تأكيد."
+          "ar": "سأرسل لك تأكيدًا."
         },
         {
           "speaker": "A",
           "de": "Danke. Und wie lange dauert es?",
-          "ar": "شكراً. وبياخد قد إيه؟"
+          "ar": "شكرًا. وكم يستغرق؟"
         },
         {
           "speaker": "B",
@@ -6846,7 +6846,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأفعال اللي بتبدأ بـ be- زي beachten وbeantworten وbedanken مش بتاخد ge في التصريف التالت.",
+        "punktAr": "الأفعال التي تبدأ بـ be- مثل beachten وbeantworten وbedanken لا تأخذ ge في التصريف الثالث.",
         "beispiele": [
           {
             "de": "Er hat jede Frage höflich beantwortet.",
@@ -6859,7 +6859,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل organisieren آخره -ieren فما بياخدش ge (hat organisiert)، أما vorbereiten فمنفصل (hat vorbereitet).",
+        "punktAr": "الفعل organisieren آخره -ieren فلا يأخذ ge (hat organisiert)، أما vorbereiten فمنفصل (hat vorbereitet).",
         "beispiele": [
           {
             "de": "Wir haben das Fest zusammen organisiert.",
@@ -6872,7 +6872,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "كلمة zurzeit معناها حالياً/في الوقت الحالي، وبتاخد مكان ظرف الزمان في الجملة.",
+        "punktAr": "كلمة zurzeit معناها حاليًا/في الوقت الحالي، وتأخذ مكان ظرف الزمان في الجملة.",
         "beispiele": [
           {
             "de": "Zurzeit habe ich sehr wenig Zeit.",
@@ -6880,12 +6880,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Er plant zurzeit eine große Hochzeit.",
-            "ar": "هو بيخطط حالياً لفرح كبير."
+            "ar": "هو يخطط حاليًا لحفل زفاف كبير."
           }
         ]
       },
       {
-        "punktAr": "الفعل dauern بيعبر عن المدة الزمنية وبياخد في الماضي التام hat gedauert.",
+        "punktAr": "الفعل dauern يعبّر عن المدة الزمنية ويأخذ في الماضي التام hat gedauert.",
         "beispiele": [
           {
             "de": "Die Sprechstunde hat eine Stunde gedauert.",
@@ -6953,8 +6953,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Bauer يعني فلاح",
-          "Zeitschrift دي مجلة للقراءة",
+          "Bauer تعني فلاح",
+          "Zeitschrift هي مجلة للقراءة",
           "Batterie مصدر كهرباء صغير",
           ""
         ],
@@ -6976,7 +6976,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "alternativ يعني بديل",
+          "alternativ تعني بديل",
           "",
           "zurzeit معناها في الوقت الحالي",
           "dauernd معناها طول الوقت أو بلا توقف"
@@ -6999,9 +6999,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Sprechstunde ده موعد مع دكتور أو أستاذ",
+          "Sprechstunde هذا موعد مع طبيب أو أستاذ",
           "Stunde وحدة زمنية",
-          "Hochzeit ده حفل الزواج",
+          "Hochzeit هذا حفل الزواج",
           ""
         ],
         "typ": "wort"
@@ -7070,7 +7070,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "هذا Präteritum لا Perfekt",
-          "في المنفصل ge بتتحط بين المقطع والفعل (vorbereitet هنا بلا ge عشان آخرها -t/be)",
+          "في المنفصل تُوضع ge بين المقطع والفعل (vorbereitet هنا بلا ge لأن آخرها -t/be)",
           "المضارع التام يحتاج Partizip II"
         ],
         "typ": "regel"
@@ -7107,7 +7107,7 @@ export const KURS_B1: KursLektion[] = [
           "Er hat eine Zeitschrift gelesen"
         ],
         "optionsAr": [
-          "عمل أشغال يدوية عشان الكروت",
+          "عمل أشغالًا يدوية من أجل البطاقات",
           "طبخ الوجبة",
           "اشترى بطارية",
           "قرا مجلة"
@@ -7115,9 +7115,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "الوجبة لسه هينظموها",
-          "الشخص B هو اللي اشترى البطارية",
-          "الشخص A هو اللي قرا المجلة"
+          "الوجبة ما زالوا سينظّمونها",
+          "الشخص B هو الذي اشترى البطارية",
+          "الشخص A هو الذي قرأ المجلة"
         ],
         "typ": "dialog"
       },
@@ -7137,9 +7137,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الحفلة لسه في التحضير",
+          "الحفلة ما زالت في التحضير",
           "",
-          "الحوار بيقول nach meiner Sprechstunde",
+          "الحوار يقول nach meiner Sprechstunde",
           "ما جابوش سيرة الفطار"
         ],
         "typ": "dialog"
@@ -7218,7 +7218,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du das neue Rezept schon probiert, das ich dir gestern geschickt habe?",
-          "ar": "جرّبت بالفعل الوصفة الجديدة اللي بعتهالك أمس؟"
+          "ar": "هل جرّبت بالفعل الوصفة الجديدة التي أرسلتها لك أمس؟"
         },
         {
           "speaker": "B",
@@ -7238,22 +7238,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Oh nein! Was bedeutet das für den Geschmack des Gerichts?",
-          "ar": "يا خبر! ده معناه إيه بالنسبة لطعم الأكلة؟"
+          "ar": "يا للعجب! ماذا يعني هذا بالنسبة لطعم الأكلة؟"
         },
         {
           "speaker": "B",
           "de": "Es schmeckt trotzdem gut! Wir haben den ganzen Mittag im Garten gesessen und zusammen gegessen.",
-          "ar": "طعمها لسه حلو برضه! قعدنا طول الضهر في الجنينية وأكلنا معًا."
+          "ar": "طعمها ما زال جيدًا أيضًا! جلسنا طوال الظهر في الحديقة وأكلنا معًا."
         },
         {
           "speaker": "A",
           "de": "Wusstest du, dass der Hund neben dem Tisch auch fast alles gefressen hat?",
-          "ar": "كنت تعرف إن الكلب اللي جنب الترابيزة كمان أكل تقريباً كل حاجة؟"
+          "ar": "هل كنت تعرف أن الكلب الذي بجوار الطاولة أكل أيضًا تقريبًا كل شيء؟"
         },
         {
           "speaker": "B",
           "de": "Haha, zum Glück hat er nur ein kleines Stück bekommen! Was sollen wir dazu trinken?",
-          "ar": "هاها، لحسن الحظ خد بس حتة صغيرة! نشرب إيه معاها؟"
+          "ar": "حسنًا، لحسن الحظ أخذ قطعة صغيرة فقط! ماذا نشرب معها؟"
         },
         {
           "speaker": "A",
@@ -7280,7 +7280,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was kochst du heute?",
-          "ar": "هتطبخ إيه اليوم؟"
+          "ar": "ماذا ستطبخ اليوم؟"
         },
         {
           "speaker": "B",
@@ -7290,7 +7290,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Brauchst du Hilfe?",
-          "ar": "محتاج مساعدة؟"
+          "ar": "هل تحتاج مساعدة؟"
         },
         {
           "speaker": "B",
@@ -7300,17 +7300,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und danach?",
-          "ar": "وبعدين؟"
+          "ar": "وبعد ذلك؟"
         },
         {
           "speaker": "B",
           "de": "Gib alles in den Topf und warte zwanzig Minuten.",
-          "ar": "حط كله في الحلة واستنى عشرين دقيقة."
+          "ar": "ضع كله في القدر وانتظر عشرين دقيقة."
         },
         {
           "speaker": "A",
           "de": "Riecht schon gut!",
-          "ar": "ريحتها حلوة خلاص!"
+          "ar": "رائحتها جميلة بالفعل!"
         },
         {
           "speaker": "B",
@@ -7322,7 +7322,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "نفرق بين essen (للإنسان) وfressen (للحيوان). تصريف الاتنين في المضارع بيغير e لـ i مع du وer.",
+        "punktAr": "نفرق بين essen (للإنسان) وfressen (للحيوان). تصريف الاثنين في المضارع يغير e إلى i مع du وer.",
         "beispiele": [
           {
             "de": "Wir haben heute ein frisches Gericht gegessen.",
@@ -7348,7 +7348,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich beeilen انعكاسي (بمعنى يستعجل) وفي الماضي التام بياخد haben: hat sich beeilt.",
+        "punktAr": "الفعل sich beeilen انعكاسي (بمعنى يستعجل) وفي الماضي التام يأخذ haben: hat sich beeilt.",
         "beispiele": [
           {
             "de": "Ich beeile mich heute vor dem Kochen.",
@@ -7356,12 +7356,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie beeilte sich, weil die Gäste kamen.",
-            "ar": "هي استعجلت عشان الضيوف جايين."
+            "ar": "هي استعجلت لأن الضيوف قادمون."
           }
         ]
       },
       {
-        "punktAr": "الأفعال bedienen وbedeuten وbeenden بتبدأ بـ be- فمش بتاخد ge في التصريف التالت.",
+        "punktAr": "الأفعال bedienen وbedeuten وbeenden تبدأ بـ be- فلا تأخذ ge في التصريف الثالث.",
         "beispiele": [
           {
             "de": "Der Kellner hat die Gäste schnell bedient.",
@@ -7431,7 +7431,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "Bedingung معناها شرط أو ظرف",
           "",
-          "Bedarf يعني احتياج",
+          "Bedarf تعني احتياج",
           "Biologie مادة دراسية مش مكونات طبخ"
         ],
         "typ": "wort"
@@ -7997,7 +7997,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الفاعل ich مش er",
+          "الفاعل ich لا er",
           "لا الفاعل ولا الفعل يمشوا مع hat",
           "",
           "begegnen بياخد sein مش haben في الماضي التام"
