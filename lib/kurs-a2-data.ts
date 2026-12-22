@@ -465,7 +465,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Verkehr",
         titelAr: "الحوار ١ — حادثة وزحمة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-08a.webp",
         zeilen: [
         { speaker: "A", de: "Entschuldigung, wo fährt der Bus ab? Ich suche den Fahrplan.", ar: "لو سمحت، الأتوبيس بيقوم منين؟ بدور على جدول المواعيد." },
         { speaker: "B", de: "Der Fahrplan hängt dort am Automat. Aber heute gibt es viel Verkehr.", ar: "جدول المواعيد متعلق هناك عند الماكينة. بس النهاردة فيه زحمة." },
@@ -480,7 +480,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Die Fahrkarte",
         titelAr: "الحوار ٢ — التذكرة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-08b.webp",
         zeilen: [
         { speaker: "A", de: "Eine Fahrkarte nach Bonn, bitte.", ar: "تذكرة لبون لو سمحت." },
         { speaker: "B", de: "Einfach oder hin und zurück?", ar: "روحة بس ولا رايح جاي؟" },
