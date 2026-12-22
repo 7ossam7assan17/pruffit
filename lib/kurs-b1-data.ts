@@ -9127,7 +9127,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Land und Gesellschaft",
         "titelAr": "الحوار ١ — البلد",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-20a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -9174,7 +9174,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Leben in Deutschland",
         "titelAr": "الحوار ٢ — العيش في ألمانيا",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-20b.webp",
         "zeilen": [
         {
           "speaker": "A",
