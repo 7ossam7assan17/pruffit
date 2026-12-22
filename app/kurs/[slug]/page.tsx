@@ -18,6 +18,7 @@ import KursGate from "./KursGate";
 import KursQuiz from "./KursQuiz";
 import KursWoerter, { type KursWort } from "./KursWoerter";
 import KursDialog from "./KursDialog";
+import A1BasisTafel from "./A1BasisTafel";
 
 const BASE = "https://pruffit.vercel.app";
 interface PageProps {
@@ -225,6 +226,7 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: "",
               inhalt: (
                 <div className="space-y-5">
+                  {lektion.id === "a1-00" ? <A1BasisTafel /> : null}
                   <KursWoerter
                     titel={`كلمات أساسية (${kern.length})`}
                     worte={kern}

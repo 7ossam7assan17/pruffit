@@ -1665,3 +1665,15 @@ main,
 
 .kurs-mini { margin: 14px 0 4px; border: 1px dashed var(--line); border-radius: 14px; padding: 12px; background: var(--paper-2); }
 .kurs-mini-titel { margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--ink); }
+
+.tafel { display: flex; flex-direction: column; gap: 14px; }
+.tafel-block { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: var(--paper-2); }
+.tafel-titel { margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--ink); }
+.tafel-buchstaben { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 8px; }
+.tafel-buchstabe { display: flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 10px; padding: 4px 6px; background: var(--card); }
+.tafel-zeichen { font-weight: 800; font-size: 15px; color: var(--ink); }
+.tafel-pronomen { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.tafel-person { display: flex; align-items: center; gap: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 6px; }
+.tafel-person:last-child { border-bottom: 0; padding-bottom: 0; }
+.tafel-de { font-weight: 800; font-size: 14px; color: var(--ink); min-width: 42px; }
+.tafel-ar { flex: 1; font-size: 13px; color: var(--ink-soft); }
