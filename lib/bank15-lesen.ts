@@ -324,7 +324,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب شغال بالتليفون من الإثنين للجمعة بس.",
+        "explanation_ar": "المكتب شغال بالتليفون من الإثنين للجمعة فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -551,7 +551,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدكتورة نيومان هي البديلة في شارع جوته رقم أربعتاشر.",
+        "explanation_ar": "الدكتورة نيومان هي البديلة في شارع جوته رقم أربعة عشر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -584,7 +584,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مواعيدها من تسعة لاتناشر الصبح بس.",
+        "explanation_ar": "مواعيدها من تسعة لاتناشر الصبح فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -1860,7 +1860,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Alle Filme kosten nur sechs Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإثنين يوم السينما وكل الأفلام بستة يورو بس.",
+        "explanation_ar": "الإثنين يوم السينما وكل الأفلام بستة يورو فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2572,7 +2572,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Auf den markierten Parkplätzen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الركن يكون بس في الأماكن المخصصة المعلّمة.",
+        "explanation_ar": "الركن يكون فقط في الأماكن المخصصة المعلّمة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2910,7 +2910,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur im markierten Teil am Nordufer"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السباحة في الصيف بس في الجزء المعلّم عند الشط الشمالي.",
+        "explanation_ar": "السباحة في الصيف فقط في الجزء المعلّم عند الشط الشمالي.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3096,7 +3096,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Für kleine Toaster oder Kaffeekocher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفيش مسموحة بس للموبايلات والتابلت واللابتوب.",
+        "explanation_ar": "الفيش مسموحة فقط للموبايلات والتابلت واللابتوب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3330,7 +3330,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Auf schmalen Gehwegen für Fußgänger"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرصيف مخصص للمشاة بس، القيادة على مسار العجل أو الشارع.",
+        "explanation_ar": "الرصيف مخصص للمشاة فقط، القيادة على مسار العجل أو الشارع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

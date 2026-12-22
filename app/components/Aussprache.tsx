@@ -196,7 +196,7 @@ export default function Aussprache({
             disabled={status === "processing"}
             className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:opacity-50"
           >
-            {status === "processing" ? "نسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط بس" : "سجّل نطقك"}
+            {status === "processing" ? "نسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط فقط" : "سجّل نطقك"}
           </button>
         )}
         {repeatTarget && (
@@ -241,7 +241,7 @@ export default function Aussprache({
           </label>
           <details className="mt-1">
             <summary className="cursor-pointer text-xs font-semibold text-[var(--green)]">
-              إزاي أسمح بالميك على الآيفون؟
+              كيف أسمح بالميك على الآيفون؟
             </summary>
             <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
               <li>لو اللينك مفتوح من واتساب أو انستجرام: اضغط «…» واختار «افتح في Safari».</li>

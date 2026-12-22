@@ -583,7 +583,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "An der Tür vom Raum"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاسم والوقت يتكتبوا في الدفتر عند مكتب الاستعلامات.",
+        "explanation_ar": "يُكتب الاسم والوقت في الدفتر عند مكتب الاستعلامات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -2437,7 +2437,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاتنين يحبوا الطبخ الطازج في الأساس.",
+        "explanation_ar": "الاثنان يحبوا الطبخ الطازج في الأساس.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]

@@ -70,7 +70,7 @@ export default function PhotoGrader() {
       const response = await fetch("/api/grade-photo", { method: "POST", body: form });
       const data = await response.json();
 
-      if (!response.ok) throw new Error(data.error || "حصلت مشكلة وإحنا نصحح. جرّب تاني.");
+      if (!response.ok) throw new Error(data.error || "حدثت مشكلة أثناء التصحيح. حاول مرة أخرى.");
 
       setResult(data as GradeResultData);
     } catch (err: unknown) {

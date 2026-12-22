@@ -45,7 +45,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist völlig kostenlos hier"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يوروان.",
+        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يكلفان يوروين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -57,7 +57,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man zahlt sechs Euro zusammen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سعر الشاي والبسكوت معًا يوروان.",
+        "explanation_ar": "ثمن الشاي والبسكوت معًا يوروان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -69,7 +69,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein eigenes deutsches Wörterbuch"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لا تحتاج تسجيلًا مسبقًا، لكن أحضر مزاجًا جيدًا وتعالَ.",
+        "explanation_ar": "لا تحتاج تسجيلًا مسبقًا، لكن تعالَ بروح معنوية جيدة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -139,7 +139,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Auf dem Parkplatz am Bahnhof"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عربيات الأطفال تتساب في الممر قدّام الباب على طول.",
+        "explanation_ar": "تُترك عربات الأطفال في الممر أمام الباب دائمًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -1247,7 +1247,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein großer Teller mit frischem Obst"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل في البريك بس، لكن زجاجة المية على الترابيزة مسموحة.",
+        "explanation_ar": "الأكل في البريك فقط، لكن زجاجة المية على الترابيزة مسموحة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1877,7 +1877,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur Tee in sehr kleinen Gläsern"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل ممنوع، بس زجاجات المياه المقفولة مسموحة.",
+        "explanation_ar": "الأكل ممنوع، لكن زجاجات المياه المقفولة مسموحة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2541,7 +2541,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Schöne Filme im Handy zu schneiden"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدورة تعلمك إزاي تاخد صور واضحة بالليل للكباري والمباني.",
+        "explanation_ar": "الدورة تعلمك كيف تاخد صور واضحة بالليل للكباري والمباني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2833,7 +2833,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet fünf Euro pro Gerät"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مساعدة الفنيين مجانية، تدفع بس ثمن قطع الغيار لو احتاجت.",
+        "explanation_ar": "مساعدة الفنيين مجانية، تدفع فقط ثمن قطع الغيار لو احتاجت.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3597,7 +3597,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es wartet genau dreißig Tage lang"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الطلب يتوقف أربعطاشر يوم لاستكمال البيانات الناقصة.",
+        "explanation_ar": "الطلب يتوقف أربعة عشر يومًا لاستكمال البيانات الناقصة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

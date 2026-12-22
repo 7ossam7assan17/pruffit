@@ -35,7 +35,7 @@ export const SCENARIOS: GespraechScenario[] = [
       "Verstehen, was die Praxis vorschlägt",
     ],
     openingDe: "Praxis Dr. Weber, guten Tag. Was kann ich für Sie tun?",
-    tipsAr: ["قول من إمتى عندك الأعراض", "اسأل عن أقرب موعد", "تأكد من الأوراق التي ستحضرها"],
+    tipsAr: ["قول من متى عندك الأعراض", "اسأل عن أقرب موعد", "تأكد من الأوراق التي ستحضرها"],
   },
   {
     id: "wohnungssuche",

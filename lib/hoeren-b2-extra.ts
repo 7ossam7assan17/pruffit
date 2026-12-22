@@ -74,7 +74,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
         question: "Wie viele Führungen gibt es heute?",
         options: ["a) eine", "b) zwei", "c) drei"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — جولتين بس: ١١ و٢.",
+        explanation_ar: "الإجابة (b) — جولتين فقط: ١١ و٢.",
       },
     ],
   },

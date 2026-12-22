@@ -108,7 +108,7 @@ export default function GraderClient() {
       const data = await res.json();
       if (!res.ok) {
         if (data?.limit) setLimitHit(true);
-        throw new Error(data.error || "حصلت مشكلة وإحنا نصحح. جرّب تاني.");
+        throw new Error(data.error || "حدثت مشكلة أثناء التصحيح. حاول مرة أخرى.");
       }
       setResult(data);
       // A graded text is the plan's writing task actually done.

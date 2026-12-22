@@ -399,7 +399,7 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
         text: "3. Wann darf man in den Keller?",
         options: ["a) jederzeit", "b) nur morgens vor 8 Uhr", "c) nur am Wochenende"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — القبو متاح بس الصبح قبل ٨.",
+        explanation_ar: "الإجابة (b) — القبو متاح فقط الصبح قبل ٨.",
       },
       {
         id: "x-b1-t5-q4",

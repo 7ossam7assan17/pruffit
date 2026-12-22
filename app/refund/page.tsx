@@ -41,7 +41,7 @@ export default function RefundPage() {
         </div>
 
         <div>
-          <h2 className="text-base font-bold text-slate-900">إزاي تطلب استرجاع</h2>
+          <h2 className="text-base font-bold text-slate-900">كيف تطلب استرجاع</h2>
           <p className="mt-2">
             ابعت على{" "}
             <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-sky-700 hover:underline">

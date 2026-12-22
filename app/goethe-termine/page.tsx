@@ -69,7 +69,7 @@ function LevelBlock({ level, dates }: { level: string; dates: GoetheDate[] }) {
               <th className="pb-2 pl-2 font-normal">تاريخ الامتحان</th>
               <th className="pb-2 pl-2 font-normal">آخر موعد للتسجيل</th>
               <th className="pb-2 pl-2 font-normal">المكان</th>
-              <th className="pb-2 pl-2 font-normal">باقي كام يوم</th>
+              <th className="pb-2 pl-2 font-normal">باقي كم يوم</th>
             </tr>
           </thead>
           <tbody>
@@ -272,7 +272,7 @@ export default async function GoetheTerminePage() {
 
       <p className="mt-6 text-xs text-slate-500">
         PrüfFit منصة تدريب مستقلة، وغير تابعة لمعهد جوته. المواعيد والرسوم هنا منقولة من المعهد للعرض
-        بس، والحجز يتم عند المعهد نفسه.
+        فقط، والحجز يتم عند المعهد نفسه.
       </p>
     </main>
   );

@@ -752,7 +752,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "balkon":
       return (
-        <Svg className={className} label="بلكونة">
+        <Svg className={className} label="شرفة">
           <path d="M22 46 H98 V52 H22 Z" fill="#cbd5e1" stroke="#334155" strokeWidth="3" />
           <path d="M26 52 V88 M40 52 V88 M54 52 V88 M68 52 V88 M82 52 V88 M96 52 V88" stroke="#334155" strokeWidth="3" />
           <path d="M22 88 H98" stroke="#334155" strokeWidth="4" strokeLinecap="round" />

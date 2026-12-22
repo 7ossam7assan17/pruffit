@@ -4,8 +4,8 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const BANK7_WORTSCHATZ: Wortbild[] = [
-  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الكورس من يوم الاتنين." },
-  { id: "gb7-w-a1-0002", wort: "aber", arabisch: "بس / لكن", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0002", beispiel: "Ich komme, aber ich bin spät.", beispielAr: "سآتي، بس ستأخر." },
+  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الكورس من يوم الاثنان." },
+  { id: "gb7-w-a1-0002", wort: "aber", arabisch: "فقط / لكن", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0002", beispiel: "Ich komme, aber ich bin spät.", beispielAr: "سآتي، لكن ستأخر." },
   { id: "gb7-w-a1-0003", wort: "abfahren", arabisch: "يمشي / يقوم (قطر أو باص)", niveau: "A1", thema: "verkehr", icon: "gb7-w-a1-0003", beispiel: "Der Zug fährt um acht Uhr ab.", beispielAr: "يقلع القطار الساعة الثامنة." },
   { id: "gb7-w-a1-0004", wort: "abgeben", arabisch: "يسلّم (ورقة أو شيء)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0004", beispiel: "Sie müssen das Formular hier abgeben.", beispielAr: "يجب أن تسلّم الاستمارة هنا." },
   { id: "gb7-w-a1-0005", wort: "abholen", arabisch: "يستلم / يذهب لإحضار شيء أو شخص", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0005", beispiel: "Ich hole dich um sechs Uhr ab.", beispielAr: "سأحضرك في الساعة السادسة." },
@@ -60,7 +60,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0054", wort: "bedeuten", arabisch: "أي", niveau: "A1", thema: "schule", icon: "gb7-w-a1-0054", beispiel: "Was bedeutet das Wort?", beispielAr: "ماذا تعني هذه الكلمة؟" },
   { id: "gb7-w-a1-0055", wort: "beginnen", arabisch: "يبدأ", niveau: "A1", thema: "schule", icon: "gb7-w-a1-0055", beispiel: "Der Unterricht beginnt um acht.", beispielAr: "يبدأ الدرس الساعة الثامنة." },
   { id: "gb7-w-a1-0056", wort: "bei", arabisch: "عند / مع (قريب من حد)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0056", beispiel: "Ich wohne bei meiner Familie.", beispielAr: "أنا ساكن مع عيلتي." },
-  { id: "gb7-w-a1-0057", wort: "beide", arabisch: "الاتنين", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0057", beispiel: "Beide Kinder gehen zur Schule.", beispielAr: "الطفلين الاتنين يروحوا المدرسة." },
+  { id: "gb7-w-a1-0057", wort: "beide", arabisch: "الاثنان", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0057", beispiel: "Beide Kinder gehen zur Schule.", beispielAr: "الطفلين الاثنان يروحوا المدرسة." },
   { id: "gb7-w-a1-0058", wort: "bekannt", arabisch: "مشهور / معروف", niveau: "A1", thema: "stadt", icon: "gb7-w-a1-0058", beispiel: "Das Restaurant ist sehr bekannt.", beispielAr: "هذا المطعم مشهور جدًا." },
   { id: "gb7-w-a1-0059", wort: "bekommen", arabisch: "ياخد / يستلم", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0059", beispiel: "Ich bekomme jeden Tag viele E-Mails.", beispielAr: "تصلني رسائل إلكترونية كثيرة كل يوم." },
   { id: "gb7-w-a1-0060", wort: "benutzen", arabisch: "يستخدم", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0060", beispiel: "Ich benutze das Wörterbuch jeden Tag.", beispielAr: "أنا بستخدم القاموس كل يوم." },

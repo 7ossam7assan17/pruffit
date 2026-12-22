@@ -225,7 +225,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سعره الأصلي كان ١٢٠ لكنها اشترته بسبعين بس في العرض.",
+        "explanation_ar": "سعره الأصلي كان ١٢٠ لكنها اشترته بسبعين فقط في العرض.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -388,7 +388,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "فيليكس سيحجز ترابيزة لشخصين بس.",
+        "explanation_ar": "فيليكس سيحجز ترابيزة لشخصين فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -615,7 +615,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "طلب منها تسقيهم مرتين في الأسبوع بس.",
+        "explanation_ar": "طلب منها تسقيهم مرتين في الأسبوع فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -713,7 +713,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشغل أربع ساعات الصبح بس.",
+        "explanation_ar": "الشغل أربع ساعات الصبح فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -832,7 +832,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكشك فاتح من الإثنين للسبت بس.",
+        "explanation_ar": "الكشك فاتح من الإثنين للسبت فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -962,7 +962,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب عملات يورو واحد بس.",
+        "explanation_ar": "المطلوب عملات يورو واحد فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1509,7 +1509,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kostet genau zwanzig Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تذكرة العيلة بتمانتاشر يورو.",
+        "explanation_ar": "تذكرة العائلة بثمانية عشر يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2209,7 +2209,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Grillen ist überall ganz verboten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الشوي مسموح بشواية غاز بس، والنار المكشوفة ممنوعة.",
+        "explanation_ar": "الشوي مسموح بشواية غاز فقط، والنار المكشوفة ممنوعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3049,7 +3049,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kostet genau zwei Euro extra"
         ],
         "correctIndex": 0,
-        "explanation_ar": "استخدام الساونا داخل في الاشتراك العادي، بس الفوطة تجيبها أو تأجرها باتنين يورو.",
+        "explanation_ar": "استخدام الساونا داخل في الاشتراك العادي، لكن الفوطة تجيبها أو تأجرها باتنين يورو.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3597,7 +3597,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Weil die Unterlagen extra bezahlt sind"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الندوات مدعومة من جهة عامة فالرسوم بس خمستاشر يورو للتلات أمسيات.",
+        "explanation_ar": "الندوات مدعومة من جهة عامة فالرسوم فقط خمستاشر يورو للتلات أمسيات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -4123,7 +4123,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sicher unten auf dem freien Boden"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشروبات المفتوحة ممنوعة على الميكسر، بس الزجاجات المقفولة على الأرض مسموحة.",
+        "explanation_ar": "المشروبات المفتوحة ممنوعة على الميكسر، لكن الزجاجات المقفولة على الأرض مسموحة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]

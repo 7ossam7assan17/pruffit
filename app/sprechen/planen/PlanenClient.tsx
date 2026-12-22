@@ -19,11 +19,11 @@ const TASK_DE =
   "Gemeinsam planen: Eine Klassenfahrt für die Klasse. Entscheidet zusammen, wann und wohin ihr fahrt, wie ihr fahrt, was ihr mitbringt und wer was organisiert.";
 
 const KEYWORDS: { de: string; ar: string }[] = [
-  { de: "Wann?", ar: "إمتى؟" },
-  { de: "Wohin?", ar: "فين؟" },
-  { de: "Wie fahren wir?", ar: "نروح إزاي؟" },
-  { de: "Was mitbringen?", ar: "نجيب إيه معانا؟" },
-  { de: "Wer macht was?", ar: "مين يعمل إيه؟" },
+  { de: "Wann?", ar: "متى؟" },
+  { de: "Wohin?", ar: "أين؟" },
+  { de: "Wie fahren wir?", ar: "نروح كيف؟" },
+  { de: "Was mitbringen?", ar: "نجيب ماذا معانا؟" },
+  { de: "Wer macht was?", ar: "مين يعمل ماذا؟" },
   { de: "Kosten?", ar: "التكلفة؟" },
 ];
 

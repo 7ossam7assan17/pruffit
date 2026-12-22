@@ -56,7 +56,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
         text: "5. Am Samstag haben die Mitarbeiter eine längere Pause.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — السبت البريك نص ساعة بس، وهو أصعب يوم.",
+        explanation_ar: "خطأ — السبت البريك نص ساعة فقط، وهو أصعب يوم.",
       },
       {
         id: "x3-b1-t1-q6",
@@ -71,7 +71,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
     id: "x3-b1-teil2-sparen",
     level: "B1",
     part: 2,
-    title: "مقال: إزاي عيلتين يوفروا من مرتب بسيط",
+    title: "مقال: كيف عيلتين يوفروا من مرتب بسيط",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Sparen mit wenig Geld

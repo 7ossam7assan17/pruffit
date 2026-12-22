@@ -152,7 +152,7 @@ export default function TagesplanClient() {
     return (
       <div className="mt-4 space-y-4">
         <section className="app-card app-pad">
-          <h2 className="plan-q">١. هدفك إيه؟</h2>
+          <h2 className="plan-q">١. هدفك ماذا؟</h2>
           <div className="plan-choices">
             <button type="button" className={`plan-choice${goal === "exam" ? " is-on" : ""}`} onClick={() => setGoal("exam")}>
               عندي امتحان جوته

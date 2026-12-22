@@ -33,7 +33,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "a2-08", level: "A2", nummer: 8, titelDe: "Gelernt ist gelernt!", titelAr: "ما تعلمته لا يضيع" },
   { id: "a2-09", level: "A2", nummer: 9, titelDe: "Sportlich, sportlich", titelAr: "رياضة رياضة" },
   { id: "a2-10", level: "A2", nummer: 10, titelDe: "Zusammen leben", titelAr: "نعيش مع بعض" },
-  { id: "a2-11", level: "A2", nummer: 11, titelDe: "Wie die Zeit vergeht!", titelAr: "الوقت يمشي إزاي" },
+  { id: "a2-11", level: "A2", nummer: 11, titelDe: "Wie die Zeit vergeht!", titelAr: "الوقت يمشي كيف" },
   { id: "a2-12", level: "A2", nummer: 12, titelDe: "Gute Unterhaltung!", titelAr: "تسلية حلوة" },
   { id: "b1-01", level: "B1", nummer: 1, titelDe: "Gute Reise!", titelAr: "رحلة سعيدة" },
   { id: "b1-02", level: "B1", nummer: 2, titelDe: "Das ist ja praktisch!", titelAr: "هذا عملي حقًا" },

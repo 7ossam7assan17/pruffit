@@ -518,7 +518,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الصفة التي تأتي قبل الاسم تأخذ نهاية حسب الحالة والجنس والأداة التي قبلها (der/die/das أو ein/eine أو دون أداة).",
     beispiele: [
       { de: "Ich trinke jeden Morgen einen heißen Kaffee.", ar: "بشرب قهوة سخنة كل صباح." },
-      { de: "Die neue Wohnung hat einen großen Balkon.", ar: "الشقة الجديدة عندها بلكونة كبيرة." },
+      { de: "Die neue Wohnung hat einen großen Balkon.", ar: "الشقة الجديدة عندها شرفة كبيرة." },
     ],
     uebungen: [
       u("adjektivdeklination-1", "Ich suche ein ___ Zimmer.", ["großes", "große", "großen"], 0, "مع ein والاسم محايد (Zimmer) في Akkusativ تأخذ الصفة -es: ein großes Zimmer."),
@@ -573,7 +573,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     ],
     uebungen: [
       u("zweiteilige-konnektoren-1", "Die Wohnung ist ___ hell ___ ruhig.", ["sowohl ... als auch", "weder ... noch", "entweder ... oder"], 0, "إضافة صفتين إيجابيتين: sowohl ... als auch."),
-      u("zweiteilige-konnektoren-2", "Ich habe ___ Zeit ___ Geld für einen Urlaub.", ["weder ... noch", "sowohl ... als auch", "je ... desto"], 0, "نفي الاتنين: weder ... noch."),
+      u("zweiteilige-konnektoren-2", "Ich habe ___ Zeit ___ Geld für einen Urlaub.", ["weder ... noch", "sowohl ... als auch", "je ... desto"], 0, "نفي الاثنان: weder ... noch."),
       u("zweiteilige-konnektoren-3", "___ länger wir warten, ___ teurer wird es.", ["Je ... desto", "Entweder ... oder", "Nicht nur ... sondern auch"], 0, "زيادة مقابل زيادة: je ... desto."),
     ],
   },
@@ -971,8 +971,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "نستخدم الضمائر الشخصية حتى لا نكرر الاسم في كل جملة، ويجب اختيار الضمير حسب نوع الاسم في الألمانية لا جنسه في العربية. أي أن الكلمة المحايدة في الألمانية ضميرها محايد حتى لو كانت في العربية مؤنثًا أو مذكرًا. كذلك انتبه للفرق بين ضمير هي المفرد وضمير هم الجمع وضمير حضرتك.",
     beispiele: [
-      { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، بس هو كويس." },
-      { de: "Wo ist meine Tasche? Sie liegt im Auto.", ar: "فين شنطتي؟ هي في العربية." },
+      { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، لكن هو كويس." },
+      { de: "Wo ist meine Tasche? Sie liegt im Auto.", ar: "أين شنطتي؟ هي في العربية." },
       { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الأوضة منورة وهي هادية." },
       { de: "Meine Freunde wohnen nah, sie kommen oft.", ar: "أصدقائي يسكنون قريبًا، وهم يأتون كثيرًا." },
     ],
@@ -1016,7 +1016,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "عندنا نوعان من الأسئلة: سؤال يبدأ بأداة استفهام وينها الفعل في المكان الثاني، وسؤال إجابته نعم أو لا وينها يأتي الفعل في أول الجملة. انتبه للفرق بين السؤال عن مكان ثابت والسؤال عن اتجاه حركة والسؤال عن المكان الذي يأتي منه الشخص. كذلك لا تنسَ أن ترد بكلمة تصحيح حين يأتيك سؤال منفي وإجابتك إيجابية.",
     beispiele: [
-      { de: "Woher kommst du und wo wohnst du?", ar: "أنت منين وساكن فين؟" },
+      { de: "Woher kommst du und wo wohnst du?", ar: "أنت منين وساكن أين؟" },
       { de: "Kommst du morgen auch zur Party?", ar: "هل ستأتي إلى الحفلة غدًا أنت أيضًا؟" },
       { de: "Wann fährt der nächste Bus zum Bahnhof?", ar: "متى الحافلة القادمة الذاهبة إلى المحطة؟" },
       { de: "Wie lange dauert die Fahrt nach Gizeh?", ar: "الرحلة إلى الجيزة تستغرق وقتًا كم؟" },
@@ -1071,7 +1071,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
   {
     id: "a1-wechselpraepositionen",
     labelDe: "Wechselpräpositionen: Wo? Wohin?",
-    labelAr: "حروف الجر المزدوجة: فين؟ لفين؟",
+    labelAr: "حروف الجر المزدوجة: أين؟ لفين؟",
     gruppe: "praepositionen",
     level: "A1",
     kurz_ar: "هذه الحروف التسعة تعمل مع حالتين إعرابيتين حسب معنى الجملة. إن كنت تسأل عن مكان ثابت دون حركة انتقال تستخدم حالة المفعول غير المباشر، وإن كنت تسأل عن اتجاه وحركة إلى مكان تستخدم حالة المفعول به المباشر. أكبر فخ أن تعتمد على حفظ الكلمة فقط ولا تسأل نفسك السؤال الصحيح.",
@@ -1136,7 +1136,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذه الروابط الأربعة تُسمى روابط المكان صفر، أي أنها لا تغيّر ترتيب الجملة الثانية إطلاقًا. الفعل في الجملة التي بعدها يبقى في المكان الثاني مثل الجملة العادية. اختر الرابط حسب المعنى: إضافة أو اختيار أو تضاد أو سبب، ولا تنسَ الفاصلة قبل روابط التضاد والسبب.",
     beispiele: [
-      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا بشرب قهوة، بس مراتي تشرب شاي." },
+      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا بشرب قهوة، لكن مراتي تشرب شاي." },
       { de: "Er kommt heute nicht, denn er ist krank.", ar: "هو غير قادم اليوم، لأنه مريض." },
       { de: "Möchtest du zu Hause bleiben oder ausgehen?", ar: "تحب تقعد في البيت ولا تخرج؟" },
       { de: "Wir lernen Deutsch und wir üben jeden Tag.", ar: "نحن نتعلم ألماني ونتدرب كل يوم." },
@@ -1169,7 +1169,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich möchte bitte ein Glas Wasser bestellen.", ar: "أريد أن أطلب كوب ماء من فضلك." },
       { de: "Möchten Sie lieber mit Karte zahlen?", ar: "تحب حضرتك تدفع بالكارت أحسن؟" },
       { de: "Mein Sohn möchte heute eine Pizza essen.", ar: "ابني يرغب في أكل بيتزا اليوم." },
-      { de: "Was möchten die Gäste noch trinken?", ar: "الضيوف حابين يشربوا إيه تاني؟" },
+      { de: "Was möchten die Gäste noch trinken?", ar: "الضيوف حابين يشربوا ماذا تاني؟" },
     ],
     uebungen: [],
   },
@@ -1299,7 +1299,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "wenn و als",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "الرابطين معناهم عندما في الماضي، بس الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة بس في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. خد بالك متعتمدش على زمن الجملة بس، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
+    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. خد بالك متعتمدش على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
     beispiele: [
       { de: "Als ich zehn Jahre alt war, wohnte ich in Assuan.", ar: "لما كان عندي عشر سنين كنت ساكن في أسوان." },
       { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دائمًا لما كنا نأخذ إجازة كنا نذهب البحر." },
@@ -1619,7 +1619,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Kannst du mir bitte kurz das Salz geben?", ar: "هل يمكن أن تعطيني الملح قليلًا من فضلك؟" },
       { de: "Ich sehe ihn jeden Morgen an der Haltestelle.", ar: "أنا بشوفه كل يوم الصباح في المحطة." },
       { de: "Wir helfen euch gern beim Umzug.", ar: "نحن سنساعدكم بكل سرور في النقل." },
-      { de: "Wie gefällt dir meine neue Brille?", ar: "إيه رأيك في نضارتي الجديدة؟" },
+      { de: "Wie gefällt dir meine neue Brille?", ar: "ماذا رأيك في نضارتي الجديدة؟" },
     ],
     uebungen: [],
   },

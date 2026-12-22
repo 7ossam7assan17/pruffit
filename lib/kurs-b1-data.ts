@@ -135,7 +135,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Welche Erfahrung bringen Sie mit?",
-          "ar": "عندك خبرة إيه؟"
+          "ar": "عندك خبرة ماذا؟"
         },
         {
           "speaker": "B",
@@ -574,7 +574,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-          "ar": "زمان بالعربية النقل، بس الآن عايزين نعرضها ونوصّلها بالقطر بطريقة صديقة للبيئة."
+          "ar": "زمان بالعربية النقل، لكن الآن عايزين نعرضها ونوصّلها بالقطر بطريقة صديقة للبيئة."
         },
         {
           "speaker": "A",
@@ -596,7 +596,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nur einen Teil. Was ist passiert?",
-          "ar": "جزء بس. حصل إيه؟"
+          "ar": "جزء فقط. حصل ماذا؟"
         },
         {
           "speaker": "A",
@@ -925,7 +925,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "ما قالوش إن الكهرباء مقطوعة",
-          "الطقس اتذكر بس في آخر جملة عن غدًا",
+          "الطقس اتذكر فقط في آخر جملة عن غدًا",
           "القطار اتذكر كبديل صديق للبيئة",
           ""
         ],
@@ -1082,7 +1082,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Was kann ich tun?",
-          "ar": "أعمل إيه؟"
+          "ar": "أعمل ماذا؟"
         },
         {
           "speaker": "A",
@@ -1403,7 +1403,7 @@ export const KURS_B1: KursLektion[] = [
           "اتفقوا يتفرجوا معًا بالليل عادي",
           "",
           "ما قالتش إن القطار فاتها",
-          "الجهاز قديم بس ما ضاعش"
+          "الجهاز قديم فقط ما ضاعش"
         ],
         "typ": "dialog"
       },
@@ -1521,7 +1521,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Nur der Hausmeister, aber er hatte keine böse Absicht. Er musste im Haus etwas reparieren.",
-          "ar": "بس البواب/المشرف، بس ما كانش عنده نية وحشة. كان لازم يصلّح حاجة في البيت."
+          "ar": "فقط البواب/المشرف، لكن ما كانش عنده نية وحشة. كان لازم يصلّح حاجة في البيت."
         },
         {
           "speaker": "B",
@@ -1871,14 +1871,14 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "تاريخ الجمعية",
           "سعر الكوبايات",
-          "التاريخ بس",
+          "التاريخ فقط",
           "العنوان والمرسل"
         ],
         "correct": 3,
         "whyWrong": [
           "تاريخ الجمعية ما اتذكرش",
           "ما فيش كلام عن سعر الكوبايات",
-          "ما طلبتش التاريخ بس",
+          "ما طلبتش التاريخ فقط",
           ""
         ],
         "typ": "dialog"
@@ -1982,7 +1982,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, allerdings habe ich im Moment keine Lust, allein in den Park zu gehen.",
-          "ar": "أيوه، بس بصراحة حالياً معنديش مزاج أروح الحديقة لوحدي."
+          "ar": "أيوه، لكن بصراحة حالياً معنديش مزاج أروح الحديقة لوحدي."
         },
         {
           "speaker": "A",
@@ -2347,7 +2347,7 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "اليوم بالليل",
           "الشهر القادم",
-          "يوم الاتنين",
+          "يوم الاثنان",
           "يوم الجمعة"
         ],
         "correct": 3,
@@ -2458,7 +2458,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Er hat uns sogar beigebracht, wie man eine Abbildung genau analysiert.",
-          "ar": "هو حتى علّمنا إزاي نحلّل أي رسم توضيحي بدقة."
+          "ar": "هو حتى علّمنا كيف نحلّل أي رسم توضيحي بدقة."
         },
         {
           "speaker": "A",
@@ -2805,7 +2805,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الإشارة اتذكرت بس كوصف طريق",
+          "الإشارة اتذكرت فقط كوصف طريق",
           "",
           "ما جابتش سيرة نسيان درجات",
           "المدرّس اتذكر إنه شاطر جداً"
@@ -2821,10 +2821,10 @@ export const KURS_B1: KursLektion[] = [
           "Eine Schule zu mieten"
         ],
         "optionsAr": [
-          "إزاي يلغوا سيمينار",
-          "إزاي يمسحوا رابط",
-          "إزاي يحلّلوا رسم توضيحي بدقة",
-          "إزاي يأجروا مدرسة"
+          "كيف يلغوا سيمينار",
+          "كيف يمسحوا رابط",
+          "كيف يحلّلوا رسم توضيحي بدقة",
+          "كيف يأجروا مدرسة"
         ],
         "correct": 2,
         "whyWrong": [
@@ -2846,7 +2846,7 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "تبدأ (أنت)",
           "يبدأ (هو)",
-          "تبدأوا (أنتم)",
+          "تبدؤون (أنتم)",
           "أبدأ (أنا)"
         ],
         "correct": 1,
@@ -2991,7 +2991,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie groß ist sie?",
-          "ar": "مساحتها قد إيه؟"
+          "ar": "مساحتها قد ماذا؟"
         },
         {
           "speaker": "B",
@@ -3294,7 +3294,7 @@ export const KURS_B1: KursLektion[] = [
           "السينما ما اتذكرتش",
           "المحطة ما اتذكرتش",
           "",
-          "الريف اتذكر كفكرة عن الممثل بس"
+          "الريف اتذكر كفكرة عن الممثل فقط"
         ],
         "typ": "dialog"
       },
@@ -3405,7 +3405,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das stimmt, aber mein Gepäck ist schwer und wir müssen am Bahnhof zweimal umsteigen.",
-          "ar": "صح، بس شنطتي تقيلة ولازم نغيّر القطار مرتين في المحطة."
+          "ar": "صح، لكن شنطتي تقيلة ولازم نغيّر القطار مرتين في المحطة."
         },
         {
           "speaker": "B",
@@ -3512,7 +3512,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "نفرق بين Stau (زحمة مرور) وStaub (تراب/غبار) — فرق حرف واحد بس المعنى مختلف تماماً.",
+        "punktAr": "نفرق بين Stau (زحمة مرور) وStaub (تراب/غبار) — فرق حرف واحد فقط المعنى مختلف تماماً.",
         "beispiele": [
           {
             "de": "Auf der Straße gibt es einen langen Stau.",
@@ -3989,7 +3989,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich kaufe heute nur Obst ein.",
-            "ar": "أنا بشتري اليوم فاكهة بس."
+            "ar": "أنا بشتري اليوم فاكهة فقط."
           },
           {
             "de": "Er kaufte gestern einen Anzug ein.",
@@ -4429,7 +4429,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, aber der Bildschirm bleibt schwarz.",
-          "ar": "أيوه، بس الشاشة سودا."
+          "ar": "أيوه، لكن الشاشة سودا."
         },
         {
           "speaker": "A",
@@ -4754,7 +4754,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "المشمش كانت اقتراح من الشخص A",
           "",
-          "المهندسة بس طلبت طباعة المخططات",
+          "المهندسة فقط طلبت طباعة المخططات",
           "الكتيب موجود بالفعل معاها"
         ],
         "typ": "dialog"
@@ -5319,7 +5319,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie schön! Wo hat sie sich eigentlich in ihn verliebt?",
-          "ar": "يا سلام! هي أصلاً حبته فين؟"
+          "ar": "يا سلام! هي أصلاً حبته أين؟"
         },
         {
           "speaker": "B",
@@ -5386,7 +5386,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nur gute Laune.",
-          "ar": "مزاج حلو بس."
+          "ar": "مزاج حلو فقط."
         },
         {
           "speaker": "A",
@@ -5447,7 +5447,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Warum bist du zu Hause geblieben?",
-            "ar": "ليه فضلت في البيت؟"
+            "ar": "لماذا فضلت في البيت؟"
           }
         ]
       },
@@ -5810,7 +5810,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Da hast du recht. Heute habe ich aber sogar eine ausgezeichnete Stelle als Aushilfe im Ausland gefunden.",
-          "ar": "عندك حق. بس اليوم لقيت حتى شغلانة ممتازة كمساعد في الخارج."
+          "ar": "عندك حق. فقط اليوم لقيت حتى شغلانة ممتازة كمساعد في الخارج."
         },
         {
           "speaker": "A",
@@ -5852,7 +5852,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Du siehst glücklich aus. Was ist passiert?",
-          "ar": "شكلك مبسوط. حصل إيه؟"
+          "ar": "شكلك مبسوط. حصل ماذا؟"
         },
         {
           "speaker": "B",
@@ -5862,7 +5862,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie schön! Wann ist es so weit?",
-          "ar": "يا سلام! إمتى؟"
+          "ar": "يا سلام! متى؟"
         },
         {
           "speaker": "B",
@@ -5941,7 +5941,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Wie viel gibst du im Monat aus?",
-            "ar": "بتصرف كام في الشهر؟"
+            "ar": "بتصرف كم في الشهر؟"
           }
         ]
       }
@@ -6519,7 +6519,7 @@ export const KURS_B1: KursLektion[] = [
           "يخبز",
           "يلعب",
           "يستحم/يسبح",
-          "يتقدّم بطلب ليه"
+          "يتقدّم بطلب لماذا"
         ],
         "correct": 3,
         "whyWrong": [
@@ -6747,7 +6747,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich habe alles genau geplant, aber die Organisation der Hochzeit hat doch länger gedauert.",
-          "ar": "أيوه، خططت كل حاجة بالظبط، بس تنظيم الفرح طوّل عن ما كنت متوقع."
+          "ar": "أيوه، خططت كل حاجة بالظبط، لكن تنظيم الفرح طوّل عن ما كنت متوقع."
         },
         {
           "speaker": "A",
@@ -7233,7 +7233,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Fast alle, aber ich habe leider den Zucker für die Soße vergessen.",
-          "ar": "تقريباً كلهم، بس للأسف نسيت السكر للصلصة."
+          "ar": "تقريباً كلهم، لكن للأسف نسيت السكر للصلصة."
         },
         {
           "speaker": "A",
@@ -7263,7 +7263,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Stimmt! In der Schule haben wir in Biologie gelernt, wie wichtig gute Ernährung für den Bedarf des Körpers ist.",
-          "ar": "صح! في المدرسة اتعلمنا في الأحياء قد إيه التغذية الكويسة مهمة لاحتياج الجسم."
+          "ar": "صح! في المدرسة اتعلمنا في الأحياء قد ماذا التغذية الكويسة مهمة لاحتياج الجسم."
         },
         {
           "speaker": "A",
@@ -7606,15 +7606,15 @@ export const KURS_B1: KursLektion[] = [
           "Wie wichtig gute Ernährung für den Körper ist"
         ],
         "optionsAr": [
-          "إزاي يخدموا الجرسون",
-          "فين ساكن الجزار",
-          "إزاي يطبخوا سكر",
-          "قد إيه التغذية الكويسة مهمة للجسم"
+          "كيف يخدموا الجرسون",
+          "أين ساكن الجزار",
+          "كيف يطبخوا سكر",
+          "قد ماذا التغذية الكويسة مهمة للجسم"
         ],
         "correct": 3,
         "whyWrong": [
           "الجرسون هو الذي يخدم الضيوف",
-          "الجزار بس اتذكر كمكان شراء",
+          "الجزار فقط اتذكر كمكان شراء",
           "لا يوجد هذا الكلام عن السكر",
           ""
         ],
@@ -7699,7 +7699,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ich bin wirklich begeistert vom Schwimmen, aber im Herbst wandere ich auch gern in den Bergen.",
-          "ar": "أنا فعلاً متحمس جدًا للسباحة، بس في الخريف بحب كمان أمشي في الجبال."
+          "ar": "أنا فعلاً متحمس جدًا للسباحة، لكن في الخريف بحب كمان أمشي في الجبال."
         },
         {
           "speaker": "A",
@@ -7724,7 +7724,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Stimmt, ich habe das Training damals fast beendet, aber der Arzt hat mir gut geholfen.",
-          "ar": "صح، أنا ساعتها قربت أوقّف التمرين، بس الدكتور ساعدني كويس."
+          "ar": "صح، أنا ساعتها قربت أوقّف التمرين، لكن الدكتور ساعدني كويس."
         },
         {
           "speaker": "B",
@@ -7766,7 +7766,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Seit wann?",
-          "ar": "من إمتى؟"
+          "ar": "من متى؟"
         },
         {
           "speaker": "B",
@@ -8247,7 +8247,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was ist falsch?",
-          "ar": "إيه الغلط؟"
+          "ar": "ماذا الغلط؟"
         },
         {
           "speaker": "B",
@@ -8546,14 +8546,14 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "تبيع العربية",
-          "تسوق في الإجازة بس",
+          "تسوق في الإجازة فقط",
           "تستخدم تطبيق لمراقبة الأسعار",
           "تمشي دايماً"
         ],
         "correct": 2,
         "whyWrong": [
           "لم تقل إنها ستبيع السيارة",
-          "ما ذكرتش السواقة في الإجازة بس",
+          "ما ذكرتش السواقة في الإجازة فقط",
           "",
           "تحتاج سيارتها كل يوم تقريبًا"
         ],
@@ -9031,7 +9031,7 @@ export const KURS_B1: KursLektion[] = [
           "الشباك سألوا لو اتكسر أو لأ",
           "",
           "نجح في الامتحان بالفعل",
-          "الجبل اتذكر بس في المقال"
+          "الجبل اتذكر فقط في المقال"
         ],
         "typ": "dialog"
       },
@@ -9179,7 +9179,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie lange lebst du schon hier?",
-          "ar": "ساكن هنا من قد إيه؟"
+          "ar": "ساكن هنا من قد ماذا؟"
         },
         {
           "speaker": "B",
@@ -9199,7 +9199,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und was fehlt dir?",
-          "ar": "وناقصك إيه؟"
+          "ar": "وناقصك ماذا؟"
         },
         {
           "speaker": "B",

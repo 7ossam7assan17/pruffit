@@ -63,7 +63,7 @@ export default function PayPage() {
       </section>
 
       <section className="mt-6">
-        <h2 className="text-base font-bold text-slate-900">إزاي تتفعّل</h2>
+        <h2 className="text-base font-bold text-slate-900">كيف تتفعّل</h2>
         <ol className="mt-3 space-y-2">
           {STEPS.map((step, index) => (
             <li key={step} className="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-3">

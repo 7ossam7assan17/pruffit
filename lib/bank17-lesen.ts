@@ -31,7 +31,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Bis achtzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم السبت المحل فاتح من عشرة لواحدة الظهر بس، وباقي الأوقات غلط.",
+        "explanation_ar": "يوم السبت المحل فاتح من عشرة لواحدة الظهر فقط، وباقي الأوقات غلط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -439,7 +439,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سيارة القمامة تأتي الاتنين والجمعة الصبح.",
+        "explanation_ar": "سيارة القمامة تأتي الاثنان والجمعة الصبح.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -526,7 +526,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ستحط المفتاح في صندوق البريد الاتنين بالليل.",
+        "explanation_ar": "ستحط المفتاح في صندوق البريد الاثنان بالليل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -569,7 +569,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم الأربع فاتح الصبح من تسعة لاتناشر بس.",
+        "explanation_ar": "يوم الأربع فاتح الصبح من تسعة لاتناشر فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -818,7 +818,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع يتحطوا قدام صناديق البريد أو المصعد.",
+        "explanation_ar": "ممنوع وضعها أمام صناديق البريد أو المصعد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1079,7 +1079,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Montag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المتحف مقفول يوم الاتنين بس.",
+        "explanation_ar": "المتحف مقفول يوم الاثنان فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1219,7 +1219,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Freitag um achtzehn Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "حصة اليوجا يوم الاتنين الساعة ستة في القاعة واحد.",
+        "explanation_ar": "حصة اليوجا يوم الاثنان الساعة ستة في القاعة واحد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1383,7 +1383,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Eine Stunde"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الصور تجهز في عشر دقايق بس.",
+        "explanation_ar": "الصور تجهز في عشر دقايق فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1465,7 +1465,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Mittwoch und Samstag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التلات والخميس بميعاد مسبق بس.",
+        "explanation_ar": "التلات والخميس بميعاد مسبق فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1569,7 +1569,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Sonntag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم الاتنين إجازة رسمية للمركز.",
+        "explanation_ar": "يوم الاثنان إجازة رسمية للمركز.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1663,7 +1663,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Sonntag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المغسلة مقفولة يوم الأحد بس.",
+        "explanation_ar": "المغسلة مقفولة يوم الأحد فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2179,7 +2179,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Platte Reifen wechseln"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الورشة تعلّم إزاي تغير الكاوتش وتزيت الجنزير وتفحص الفرامل.",
+        "explanation_ar": "الورشة تعلّم كيف تغير الكاوتش وتزيت الجنزير وتفحص الفرامل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2203,7 +2203,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Eine eigene Luftpumpe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب تجيب عجلتك بس، والعدة والجوانتيات موجودين.",
+        "explanation_ar": "المطلوب تجيب عجلتك فقط، والعدة والجوانتيات موجودين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2215,7 +2215,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Nur acht Plätze"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأماكن محدودة لتمن أشخاص بس.",
+        "explanation_ar": "الأماكن محدودة لتمن أشخاص فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2261,7 +2261,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Dienstag und Donnerstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الفترة المسائية موجودة يوم التلات والخميس بس.",
+        "explanation_ar": "الفترة المسائية موجودة يوم التلات والخميس فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2739,7 +2739,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Acht Wochen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الكورس مدته ست أسابيع بس.",
+        "explanation_ar": "الكورس مدته ست أسابيع فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3101,7 +3101,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Blitzlicht und Stativ"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التصوير مسموح للاستخدام الخاص بس من غير فلاش أو حامل.",
+        "explanation_ar": "التصوير مسموح للاستخدام الخاص فقط من غير فلاش أو حامل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3277,7 +3277,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Für die Mitarbeiter"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأماكن الصفرا مخصصة لسيارات الإسعاف وأطباء الطوارئ بس.",
+        "explanation_ar": "الأماكن الصفرا مخصصة لسيارات الإسعاف وأطباء الطوارئ فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3405,7 +3405,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Auf den kleinen Fluren"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأكل مسموح في صالة الاستراحة بالدور الأرضي بس.",
+        "explanation_ar": "الأكل مسموح في صالة الاستراحة بالدور الأرضي فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -4053,7 +4053,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تدفع بس المصاريف الجانبية مقابل المساعدة في المشتريات.",
+        "explanation_ar": "تدفع فقط المصاريف الجانبية مقابل المساعدة في المشتريات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -29,7 +29,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "كان عليها عرض وبـ خمسة وأربعين يورو بس.",
+        "explanation_ar": "كان عليها عرض وبـ خمسة وأربعين يورو فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -600,7 +600,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Ab fünfzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المواعيد من الاتنين للجمعة من أربعة لتمانية بالليل.",
+        "explanation_ar": "المواعيد من الاثنان للجمعة من أربعة لتمانية بالليل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -714,7 +714,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع دخول أو خروج عربيات وقت الصيانة.",
+        "explanation_ar": "ممنوع دخول أو خروج عربات وقت الصيانة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1276,7 +1276,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سعر التذكرة للطلبة خمسة يورو بس.",
+        "explanation_ar": "سعر التذكرة للطلبة خمسة يورو فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -1352,7 +1352,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سيرجعوا البيت يوم الاتنين.",
+        "explanation_ar": "سيرجعوا البيت يوم الاثنان.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       }
     ]
@@ -2037,7 +2037,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التلاتة متفقين إنه مهم جدًا ومفيد للأطفال.",
+        "explanation_ar": "الثلاثة متفقين إنه مهم جدًا ومفيد للأطفال.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2091,7 +2091,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "قال كل طرق الدفع كويسة ومناسبة ليه.",
+        "explanation_ar": "قال كل طرق الدفع كويسة ومناسبة لماذا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2435,7 +2435,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Offene Kaffeebecher drin"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسموح إزازات الرياضة المقفولة بس.",
+        "explanation_ar": "المسموح إزازات الرياضة المقفولة فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2621,7 +2621,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Schwierige Lieder singen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يشرحوا إزاي تحمي الخشب من الجفاف في الشتا.",
+        "explanation_ar": "يشرحوا كيف تحمي الخشب من الجفاف في الشتا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -2727,7 +2727,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Mit der normalen Post"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ممكن يبعتوا نسخة مطبوعة بمندوب للمكتب لو طلبت.",
+        "explanation_ar": "يمكنهم إرسال نسخة مطبوعة بمندوب إلى المكتب لو طلبت.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       }
     ]
@@ -2986,7 +2986,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أكد إن فرق الوقت يكون ثواني بسيطة بس.",
+        "explanation_ar": "أكد إن فرق الوقت يكون ثواني بسيطة فقط.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -3062,7 +3062,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التلاتة يشوفوا إنها مفيدة لما تتستخدم صح.",
+        "explanation_ar": "الثلاثة يشوفوا إنها مفيدة لما تتستخدم صح.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       }
     ]

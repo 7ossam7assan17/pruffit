@@ -77,7 +77,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
-          "ar": "بس المفروض ياخد باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
+          "ar": "فقط المفروض ياخد باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
         },
         {
           "speaker": "A",
@@ -134,7 +134,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Welche Gehaltsvorstellung haben Sie?",
-          "ar": "توقعك للمرتب إيه؟"
+          "ar": "توقعك للمرتب ماذا؟"
         },
         {
           "speaker": "B",
@@ -600,7 +600,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was stellen Sie sich konkret vor?",
-          "ar": "متوقع رقم كام بالتحديد؟"
+          "ar": "متوقع رقم كم بالتحديد؟"
         },
         {
           "speaker": "B",
@@ -1262,9 +1262,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "الاثنان الآخران ليسا جهات حكومية لتسجيل السكن",
-          "Kfz-Zulassung لترخيص العربيات بس",
+          "Kfz-Zulassung لترخيص العربيات فقط",
           "",
-          "Kfz-Zulassung لترخيص العربيات بس"
+          "Kfz-Zulassung لترخيص العربيات فقط"
         ],
         "typ": "wort"
       },
@@ -1376,8 +1376,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الختم الرسمي للتأكد من صحة الورقة بس",
-          "الختم الرسمي للتأكد من صحة الورقة بس",
+          "الختم الرسمي للتأكد من صحة الورقة فقط",
+          "الختم الرسمي للتأكد من صحة الورقة فقط",
           "",
           "الإيصال للرسوم لا الأساس القانوني"
         ],
@@ -1392,7 +1392,7 @@ export const KURS_B2: KursLektion[] = [
           "Das Handzeichen"
         ],
         "optionsAr": [
-          "القرار الضريبي بس",
+          "القرار الضريبي فقط",
           "تصريح الإقامة وإيصال الرسوم",
           "رخصة العربية",
           "التوقيع المختصر"
@@ -1505,7 +1505,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Stimmt, die Behörde hat ja eine Auskunftspflicht, aber ohne vollständige Unterlagen droht die Einspruchsfrist.",
-          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، بس من غير ورق كامل ممكن تحتاج تتابع مهلة الاعتراض."
+          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، لكن من غير ورق كامل ممكن تحتاج تتابع مهلة الاعتراض."
         },
         {
           "speaker": "A",
@@ -1877,7 +1877,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "الحوار قال صراحةً beim Finanzamt vorsprechen",
           "",
-          "التلاتة التانيين ما اتذكروش",
+          "الثلاثة التانيين ما اتذكروش",
           "الحوار قال صراحةً beim Finanzamt vorsprechen"
         ],
         "typ": "dialog"
@@ -2467,7 +2467,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
-          "ar": "فكرة حلوة! بس عند فتح الحساب المفروض الأول يتعمل فحص جدارة ائتمانية عادل."
+          "ar": "فكرة حلوة! فقط عند فتح الحساب المفروض الأول يتعمل فحص جدارة ائتمانية عادل."
         },
         {
           "speaker": "A",
@@ -2499,7 +2499,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie hoch soll die Summe sein?",
-          "ar": "المبلغ قد إيه؟"
+          "ar": "المبلغ قد ماذا؟"
         },
         {
           "speaker": "B",
@@ -2948,7 +2948,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wichtig ist nur, dass wir die Vorlaufzeit bei jedem neuen Terminslot nicht unterschätzen.",
-          "ar": "المهم بس إننا ما نستهينش بفترة التحضير المسبقة في كل موعد متاح جديد."
+          "ar": "المهم فقط إننا ما نستهينش بفترة التحضير المسبقة في كل موعد متاح جديد."
         },
         {
           "speaker": "B",
@@ -3042,7 +3042,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Änderung hat eine direkte Auswirkung auf uns.",
-            "ar": "التغيير ليه تأثير مباشر علينا."
+            "ar": "التغيير لماذا تأثير مباشر علينا."
           },
           {
             "de": "Es gibt eine enge Wechselwirkung zwischen Zeit und Qualität.",
@@ -3297,7 +3297,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "للإجازة",
-          "ليوم الاتنين",
+          "ليوم الاثنان",
           "لامبارح",
           "للشهر القادم"
         ],
@@ -3456,12 +3456,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Liegt beides weit auseinander?",
-          "ar": "الاتنين بعيد عن بعض؟"
+          "ar": "الاثنان بعيد عن بعض؟"
         },
         {
           "speaker": "B",
           "de": "Nein, beide in der Innenstadt.",
-          "ar": "لأ، الاتنين في وسط البلد."
+          "ar": "لأ، الاثنان في وسط البلد."
         },
         {
           "speaker": "A",
@@ -3937,7 +3937,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nur wenig, etwa fünf Euro im Monat.",
-          "ar": "قليلًا بس، حوالي خمسة يورو في الشهر."
+          "ar": "قليلًا فقط، حوالي خمسة يورو في الشهر."
         },
         {
           "speaker": "A",
@@ -4822,12 +4822,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie siehst du das Verhältnis zwischen Pressefreiheit und strengem Datenschutz?",
-          "ar": "شايف إزاي العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
+          "ar": "شايف كيف العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
         },
         {
           "speaker": "B",
           "de": "Beides muss gewahrt werden, sodass weder der Informationszugang noch die Datensicherheit darunter leiden.",
-          "ar": "الاتنين لازم يتحافظ عليهم، بحيث لا الوصول للمعلومات ولا أمان البيانات يتضرروا."
+          "ar": "الاثنان لازم يتحافظ عليهم، بحيث لا الوصول للمعلومات ولا أمان البيانات يتضرروا."
         },
         {
           "speaker": "A",
@@ -5360,7 +5360,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was ist dein Gegenargument?",
-          "ar": "حجتك المضادة إيه؟"
+          "ar": "حجتك المضادة ماذا؟"
         },
         {
           "speaker": "B",
@@ -5851,7 +5851,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Vielleicht ist nur die Dichtung alt.",
-          "ar": "يمكن الجوان بس قديم."
+          "ar": "يمكن الجوان فقط قديم."
         },
         {
           "speaker": "A",
@@ -6761,7 +6761,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Auf jeden Fall! Gerade jede Führungskraft weiß, wie wertvoll eine passende Qualifizierungsmaßnahme ist.",
-          "ar": "بالتأكيد! بالذات كل مدير قيادي عارف قد إيه برامج التأهيل المناسبة قيّمة."
+          "ar": "بالتأكيد! بالذات كل مدير قيادي عارف قد ماذا برامج التأهيل المناسبة قيّمة."
         },
         {
           "speaker": "A",
@@ -6928,7 +6928,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Berufszufriedenheit قد إيه الشخص مبسوط بشغله",
+          "Berufszufriedenheit قد ماذا الشخص مبسوط بشغله",
           "Gehaltsgruppe مستوى المرتب",
           "Führungsposition وظيفة إدارية"
         ],
@@ -7088,7 +7088,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "التنين التانيين تبع صديق B وأخته",
+          "الاثنان التانيين تبع صديق B وأخته",
           "أخوها هو الذي يتدرب كفني أسنان",
           "أخوها هو الذي يتدرب كفني أسنان",
           ""
@@ -7222,7 +7222,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie lief die Rufnummernmitnahme ab?",
-          "ar": "ونقل الرقم مشي إزاي؟"
+          "ar": "ونقل الرقم مشي كيف؟"
         },
         {
           "speaker": "B",
@@ -7274,7 +7274,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wann erreiche ich ihn besser?",
-          "ar": "أقدر أوصله إمتى أحسن؟"
+          "ar": "أقدر أوصله متى أحسن؟"
         },
         {
           "speaker": "B",
@@ -7593,7 +7593,7 @@ export const KURS_B2: KursLektion[] = [
           "بعد الساعة ستة",
           "أثناء اختبار الاتصال",
           "قبل الفطار",
-          "في النفق بس"
+          "في النفق فقط"
         ],
         "correct": 0,
         "whyWrong": [
@@ -7745,7 +7745,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die Lage ist gut, aber der Preis hoch.",
-          "ar": "المكان حلو، بس السعر عالي."
+          "ar": "المكان حلو، لكن السعر عالي."
         },
         {
           "speaker": "A",
@@ -7760,7 +7760,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie alt ist das Gebäude?",
-          "ar": "المبنى عمره قد إيه؟"
+          "ar": "المبنى عمره قد ماذا؟"
         },
         {
           "speaker": "B",
@@ -8692,17 +8692,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wo kann ich meinen Ausweis verlängern?",
-          "ar": "أمدد بطاقتي فين؟"
+          "ar": "أمدد بطاقتي أين؟"
         },
         {
           "speaker": "B",
           "de": "Im Bürgeramt, aber nur mit Termin.",
-          "ar": "في مكتب المواطنين، بس بموعد."
+          "ar": "في مكتب المواطنين، لكن بموعد."
         },
         {
           "speaker": "A",
           "de": "Wie bekomme ich einen Termin?",
-          "ar": "أجيب موعد إزاي؟"
+          "ar": "أجيب موعد كيف؟"
         },
         {
           "speaker": "B",
@@ -9495,9 +9495,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "على شفافية الأسعار وطول العمر الافتراضي",
-          "على شباك الاستلام بس",
-          "على عملة العربية بس",
-          "على غدًا الورق بس"
+          "على شباك الاستلام فقط",
+          "على عملة العربية فقط",
+          "على غدًا الورق فقط"
         ],
         "correct": 0,
         "whyWrong": [
