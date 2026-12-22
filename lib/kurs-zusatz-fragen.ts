@@ -48,7 +48,7 @@ function artikelFrage(wort: KursWortQuelle): KursFrage | null {
     whyWrong: options.map((option) =>
       option === wort.artikel
         ? ""
-        : `«${option}» مش صح مع «${wort.wort}»: الصح ${wort.artikel}.`,
+        : `«${option}» غير صحيح مع «${wort.wort}»: الصحيح ${wort.artikel}.`,
     ),
     typ: "wort",
   };
@@ -75,7 +75,7 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
     options,
     optionsAr: options.map((option) => `صيغة ${wer(option)}`),
     correct: options.indexOf(richtig),
-    whyWrong: options.map((option) => (option === richtig ? "" : `الصح مع «${person}»: ${richtig}.`)),
+    whyWrong: options.map((option) => (option === richtig ? "" : `الصحيح مع «${person}»: ${richtig}.`)),
     typ: "verb",
   };
 }
@@ -96,7 +96,7 @@ function satzFrage(satz: string, index: number, arabisch: string): KursFrage | n
     options,
     optionsAr: options.map(() => arabisch),
     correct: options.indexOf(richtig),
-    whyWrong: options.map((option) => (option === richtig ? "" : `الترتيب الصح: ${richtig}`)),
+    whyWrong: options.map((option) => (option === richtig ? "" : `الترتيب الصحيح: ${richtig}`)),
     typ: "regel",
   };
 }

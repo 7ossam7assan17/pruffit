@@ -70,7 +70,7 @@ export function readingGroups(level: PaperLevel, model: PaperModel): ReadingPart
       minutes: LESEN_MINUTES[level][part - 1],
       texts,
       itemCount,
-      missing: texts.length === 0 ? `الجزء ${part} مش موجود في النموذج ده` : undefined,
+      missing: texts.length === 0 ? `الجزء ${part} غير موجود في هذا النموذج` : undefined,
     };
   });
 }
@@ -97,7 +97,7 @@ export function listeningGroups(level: PaperLevel, model: PaperModel): Listening
       texts,
       itemCount,
       voiceOnly,
-      missing: texts.length === 0 ? `الجزء ${part} مش موجود في النموذج ده` : undefined,
+      missing: texts.length === 0 ? `الجزء ${part} غير موجود في هذا النموذج` : undefined,
     };
   });
 }

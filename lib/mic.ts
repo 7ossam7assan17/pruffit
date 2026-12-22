@@ -35,7 +35,7 @@ export function micErrorMessage(error: unknown): string {
   switch (name) {
     case "NotAllowedError":
     case "PermissionDeniedError":
-      return `المتصفح رافض الميك للموقع ده. ${stepsForIphone()}`;
+      return `المتصفح رافض الميك لهذا الموقع. ${stepsForIphone()}`;
     case "NotFoundError":
     case "DevicesNotFoundError":
       return "لا يوجد ميكروفون متاح على هذا الجهاز. وصّل ميكروفونًا أو حاول من هاتف آخر.";
@@ -49,7 +49,7 @@ export function micErrorMessage(error: unknown): string {
     case "RecorderError":
       return "الميكروفون فُتح، لكن المتصفح لا يعطينا الصوت. أغلق أي تطبيق آخر يستخدم الميكروفون وحاول مرة أخرى، ولو استمرت المشكلة حدّث iOS أو حاول من Chrome.";
     default:
-      return `مش عارفين نفتح الميك. ${stepsForIphone()}`;
+      return `لا نستطيع فتح الميك. ${stepsForIphone()}`;
   }
 }
 

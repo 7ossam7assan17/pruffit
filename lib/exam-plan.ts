@@ -70,7 +70,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 3 — علّق على عرض الشريك واسأل سؤال",
       titleDe: "Teil 3 — Die Präsentation der Partnerin kommentieren und eine Frage stellen",
       noteAr:
-        "بعد عرض زميلك، بتعلّق على عرضه في حوالي دقيقتين: إيه اللي عجبك فيه، وإيه اللي كنت ستعمله غير كده، وبعدها تسأله سؤال واحد عن الموضوع.",
+        "بعد عرض زميلك، تعلّق على عرضه في حوالي دقيقتين: ما الذي أعجبك فيه، وما الذي كنت ستعمله غير ذلك، ثم تسأله سؤالًا واحدًا عن الموضوع.",
       examiner_de: [
         "Was hat Ihnen am Vortrag Ihrer Partnerin gefallen?",
         "Was würden Sie anders machen?",

@@ -15,7 +15,7 @@ import re
 import sys
 
 WORDS = re.compile(
-    r"(?<![\u0621-\u064A])(?:[وف])?("
+    r"(?<![\u0621-\u064A\u064B-\u0652])(?:[وف])?("
     r"مش|كده|كدا|دلوقتي|أوي|عشان|مفيش|مافيش|حاجة|حاجات|جوه|بره|النهاردة|النهارده|"
     r"امبارح|بكرة|لسه|لسا|بتاع|بتاعة|بتوع|عايز|عايزة|عاوز|اللي|ده|دي|دول|برضو|برضه|"
     r"يعني|بقى|بقت|بقوا|خلاص|خالص|شوية|كتير|أكتر|اكتر|التخين|عزم|استنى|ميعاد|محتاج|"
@@ -34,7 +34,7 @@ WORDS = re.compile(
     r"هيخلص|هتخلص|هيبدأ|هتبدأ|هيتعمل|هيتحول|هتيجي|هتكون|هيكون|هيدفع|هتدفع|هيبعت|"
     r"هتبعت|هحضر|هنروح|هنسافر|هقعد|هستنى|هسيب|هشرح|هجيب|هعمل|هروح|هسأل|هستلم|"
     r"مكنش|مقدروش|ماكانش|مقدرتش|محصلش|مبقاش|مبيبقاش|اتحسنت|اتأجلت|اتقال"
-    r")(?![\u0621-\u064A])"
+    r")(?![\u0621-\u064A\u064B-\u0652])"
 )
 FEM_NOUNS = "صيغة|نهاية|أداة|درجة|كلمة|حالة|جملة|صفة|مقارنة|قاعدة|حاجة"
 THIS_FEM = re.compile(r"هذا (" + FEM_NOUNS + ")")
@@ -59,7 +59,7 @@ VERB_ALLOW = set("""
 حياتي حيوي حيوية حيادية بيولوجي بيومترية بيولي بياض بياتة بيجاما بيكنج بيطري بيطرية
 بيروقراطية بيضة بيوض بيته بيتنا بيتها بيتهم بيوت هوايات هيمنة هيكلية هيمنة هاتفيًا بيتهوفن بتاء بترخيص هامبورج هامبورغ هدوءها هاتفهم هيلمان هيو هيئة
 """.split())
-ALLOW_ANY = {"بنها", "بنقاط", "حتسب", "بنفي", "فنضيف", "بنون", "هاء", "بنعم", "بنقل", "بينه", "هيا", "وبيئية", "ويعني", "بنجاح", "وهانا", "وهادئ", "وبيروقراطية", "وبيانات", "وبناء", "حتفظ", "بيرج", "وبترا", "بيورو", "بترا", "وهما", "بيلو", "بترك", "بيعي", "بنطالين", "هواة", "وهواة", "حاجة", "دهّان", "فوراً", "فورا", "عادي", "ودي", "بنزل", "بنسل", "بنشاط", "بنفسه", "بيتي", "بيقف", "بيكم", "بيوز", "هاتين", "هسج"}
+ALLOW_ANY = {"بنها", "بنقاط", "حتسب", "بنفي", "فنضيف", "بنون", "هاء", "بنعم", "بنقل", "بينه", "هيا", "وبيئية", "ويعني", "بنجاح", "وهانا", "وهادئ", "وبيروقراطية", "وبيانات", "وبناء", "حتفظ", "بيرج", "وبترا", "بيورو", "بترا", "وهما", "بيلو", "بترك", "بيعي", "بنطالين", "هواة", "وهواة", "حاجة", "دهّان", "فوراً", "فورا", "عادي", "ودي", "بنزل", "بنسل", "بنشاط", "بنفسه", "بيتي", "بيقف", "بيكم", "بيوز", "هاتين", "هسج", "بنتيجتك", "بنطلونين", "وبنطلونين"}
 ARABIC = re.compile(r"[\u0621-\u064A]")
 
 
@@ -73,6 +73,39 @@ def arabic_strings(obj):
     elif isinstance(obj, dict):
         for v in obj.values():
             yield from arabic_strings(v)
+
+
+MSA_AFTER_DOUL = {"أخرى", "كثيرة", "مختلفة", "عربية", "أوروبية", "أجنبية", "العالم", "أعضاء"}
+MSA_BEFORE_NADIF = {"مع", "لا", "ف", "ثم", "أن", "و", "نحن"}
+CAR_AFTER = {"جديدة", "قديمة", "كبيرة", "صغيرة", "تانية", "واحدة", "سريعة", "غالية", "رخيصة", "جميلة"}
+AMBIGUOUS = {"فيه", "دول", "نضيف", "يعني", "عربية"}
+
+
+def msa_use(text, m):
+    """True when the hit is the ordinary MSA word, not Egyptian usage of the same letters."""
+    w = m.group(0)
+    if len(w) > 2 and w[0] in "وف" and w[1:] in AMBIGUOUS:
+        w = w[1:]
+    if w not in AMBIGUOUS:
+        return False
+    before = text[: m.start()].rstrip()
+    after = text[m.end():].lstrip()
+    prev_word = re.search(r"([\u0621-\u064A]+)$", before)
+    prev_word = prev_word.group(1) if prev_word else ""
+    next_word = re.match(r"([\u0621-\u064A]+)", after)
+    next_word = next_word.group(1) if next_word else ""
+    if w == "فيه":
+        # MSA: pronoun «in it» attached to a preceding noun. Egyptian existential has no host.
+        return bool(prev_word) or bool(re.search(r"[A-Za-z0-9]$", before))
+    if w == "دول":
+        return next_word in MSA_AFTER_DOUL or prev_word in {"من", "بين", "تجارب", "مدن"}
+    if w == "نضيف":
+        return prev_word in MSA_BEFORE_NADIF or bool(re.match(r"[A-Za-z-]", after))
+    if w == "يعني":
+        return bool(prev_word) or bool(re.search(r"[A-Za-z]$", before))
+    if w == "عربية":
+        return next_word not in CAR_AFTER
+    return False
 
 
 def main():
@@ -110,6 +143,8 @@ def main():
                     if kind == "verb" and m.group(0) in VERB_ALLOW:
                         continue
                     if m.group(0) in ALLOW_ANY:
+                        continue
+                    if kind == "word" and msa_use(text, m):
                         continue
                     findings.append((path, no, kind, m.group(0), text[:120]))
                     break

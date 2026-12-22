@@ -362,7 +362,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               )}
               <p className="text-xs text-slate-400 mt-2">
                 هذه النقط جاءت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
-                {verdict.weakTopics.length > 5 && ` وفيه ${verdict.weakTopics.length - 5} نقط أخرى بعد هذه الخمسة.`}
+                {verdict.weakTopics.length > 5 && ` ومعه ${verdict.weakTopics.length - 5} نقط أخرى بعد هذه الخمسة.`}
               </p>
             </div>
 

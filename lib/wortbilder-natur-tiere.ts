@@ -51,7 +51,7 @@ export const WORTBILDER_TIERE = makeWortbilder("tiere", [
   ["schnabel", "Schnabel", "der", "Schnäbel", "منقار", "B1", "Der Vogel pickt die Körner mit dem Schnabel auf.", "الطائر يلتقط الحبوب بمنقاره."],
   ["fell", "Fell", "das", "Felle", "فراء", "B1", "Im Winter bekommt der Fuchs ein dichteres Fell.", "في الشتاء يكون فراء الثعلب أكثف."],
   ["guerteltier", "Gürteltier", "das", "Gürteltiere", "مدرّع", "B2", "Bei Gefahr rollen sich manche Gürteltiere zu einer Kugel zusammen.", "عند الخطر تتكور بعض المدرّعات مثل الكرة."],
-  ["schnabeltier", "Schnabeltier", "das", "Schnabeltiere", "خلد الماء", "B2", "Das Schnabeltier ist ein Säugetier, obwohl es Eier legt.", "خلد الماء من الثدييات رغم إنه بيبيض."],
+  ["schnabeltier", "Schnabeltier", "das", "Schnabeltiere", "خلد الماء", "B2", "Das Schnabeltier ist ein Säugetier, obwohl es Eier legt.", "خلد الماء من الثدييات رغم إنه يبيض."],
   ["seepferdchen", "Seepferdchen", "das", "Seepferdchen", "فرس البحر", "B2", "Das Seepferdchen hält sich mit dem Schwanz am Seegras fest.", "فرس البحر يمسك بعشب البحر بذيله."],
   ["libellenlarve", "Libellenlarve", "die", "Libellenlarven", "يرقة اليعسوب", "B2", "Die Libellenlarve lebt unter Wasser, bevor aus ihr eine Libelle wird.", "يرقة اليعسوب تعيش تحت الماء قبل أن تتحول إلى يعسوب."],
 ]);

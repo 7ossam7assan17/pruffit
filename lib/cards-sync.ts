@@ -57,11 +57,11 @@ function toRow(card: CorrectionCard, userId: string) {
 // and for cards on both sides the more reviewed / later scheduled copy wins.
 export async function syncCards(): Promise<SyncResult> {
   const sb = supabase();
-  if (!sb) return { ok: false, pulled: 0, pushed: 0, message: "الحساب مش متظبط على الموقع." };
+  if (!sb) return { ok: false, pulled: 0, pushed: 0, message: "الحساب غير مضبوط على الموقع." };
 
   const { data: sessionData } = await sb.auth.getSession();
   const userId = sessionData.session?.user.id;
-  if (!userId) return { ok: false, pulled: 0, pushed: 0, message: "مش مسجل دخول." };
+  if (!userId) return { ok: false, pulled: 0, pushed: 0, message: "غير مسجل الدخول." };
 
   const { data, error } = await sb.from("cards").select("*");
   if (error) return { ok: false, pulled: 0, pushed: 0, message: error.message };

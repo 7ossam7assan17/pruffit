@@ -119,7 +119,7 @@ export function planForDay(
       kind: "hoeren",
       labelAr: `استماع ${i + 1}`,
       title: text.title,
-      detail: "اسمع النص مرة، وبعدين اعتمد إجاباتك",
+      detail: "اسمع النص مرة، ثم اعتمد إجاباتك",
       href: text.href,
       minutes: 8,
     });
@@ -214,7 +214,7 @@ export function balanceDay(
     fresh: shortFresh,
     carried: capped,
     note: shortened
-      ? `فاتك ${new Set(capped.map((entry) => entry.from)).size} يوم، فخططنا النهارده أقصر: الناقص رجع معاك وشيلنا مهمة الكتابة بدل ما يتكدس.`
+      ? `فاتك ${new Set(capped.map((entry) => entry.from)).size} يوم، فخططنا اليوم أقصر: الناقص رجع معاك وشيلنا مهمة الكتابة بدل ما يتكدس.`
       : null,
   };
 }

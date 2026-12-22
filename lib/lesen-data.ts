@@ -699,7 +699,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         ],
         correctIndex: 1,
         explanation_ar:
-          "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ٣ دول حاليًا يحتاج ٣ مواقع ودفعًا مزدوجًا.",
+          "الإجابة (b) — طالبوا بنظام حجز موحّد، لأن الحجز عبر ثلاث دول مختلفة حاليًا يحتاج ٣ مواقع ودفعًا مزدوجًا.",
       },
       {
         id: "b2t3-q4",

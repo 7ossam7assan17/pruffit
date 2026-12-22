@@ -6,7 +6,7 @@
 export const LEIL_DE = "Frau Leil";
 export const LEIL_AR = "الأستاذة ليل";
 export const LEIL_FIRST_MENTION = `${LEIL_DE} (${LEIL_AR})`;
-export const LEIL_WHAT_AR = "مساعدة ذكية على المنصة، مش مدرّسة بشرية.";
+export const LEIL_WHAT_AR = "مساعدة ذكية على المنصة، لا مدرّسة بشرية.";
 export const LEIL_TONE_AR = "تشرح بالألماني المهذب وبالعربي البسيط.";
 
 export function leilIntroAr(): string {

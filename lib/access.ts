@@ -69,12 +69,12 @@ export async function createCodes(
 
 export const REASON_AR: Record<string, string> = {
   signed_out: "لازم تسجّل دخول الأول.",
-  daily_limit: "وصلت لحد النهاردة في الجزء ده.",
-  plan_required: "ده للمشتركين بس.",
-  not_found: "الكود مش موجود.",
+  daily_limit: "وصلت إلى حد اليوم في هذا الجزء.",
+  plan_required: "هذا للمشتركين فقط.",
+  not_found: "الكود غير موجود.",
   code_expired: "الكود انتهت صلاحيته.",
-  code_used: "الكود اتستخدم قبل كده.",
-  not_author: "الحساب ده مش من حسابات التأليف.",
+  code_used: "الكود استُخدم قبل ذلك.",
+  not_author: "هذا الحساب ليس من حسابات التأليف.",
   error: "حصلت مشكلة، جرّب تاني.",
 };
 

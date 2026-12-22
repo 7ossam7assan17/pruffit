@@ -266,7 +266,7 @@ export const TEXTS_TEIL2: HoerenText[] = [
         question: "Warum schließt das Kaufhaus heute früher?",
         options: ["a) wegen eines Feiertags", "b) wegen einer Inventur", "c) wegen eines Stromausfalls"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الإعلان قال wegen einer Inventur، يعني جرد.",
+        explanation_ar: "الإجابة (b): الإعلان قال wegen einer Inventur، أي جرد.",
       },
       {
         id: "b1t2-1-b",

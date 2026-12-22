@@ -193,7 +193,7 @@ const WECHSEL: Familie = {
   titelAr: "حروف الجر المزدوجة — حركة",
   titelDe: "Wechselpräpositionen + Akkusativ",
   kurzAr:
-    "الفعل هنا متعدٍّ: تضع شيئًا على شيء، وفيه حركة نحو هدف (Wohin?). لذلك الحالة Akkusativ. جرّب أن تسحب الجزء الثاني (الـDativ) وشاهد لماذا يرفضه المحرك.",
+    "الفعل هنا متعدٍّ: تضع شيئًا على شيء، مع حركة نحو هدف (Wohin?). لذلك الحالة Akkusativ. جرّب أن تسحب الجزء الثاني (الـDativ) وشاهد لماذا يرفضه المحرك.",
   varianten: [
     wechsel("wechsel-1", { id: "wechsel-1", subjekt: "Ich", verb: "hänge", objekt: "das Bild", ort: "an die Wand", ortFalsch: "an der Wand" }),
     wechsel("wechsel-2", { id: "wechsel-2", subjekt: "Er", verb: "stellt", objekt: "die Flasche", ort: "auf den Tisch", ortFalsch: "auf dem Tisch" }),

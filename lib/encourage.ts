@@ -2,10 +2,10 @@
 // sound, no confetti: it sits quietly under the thing that went well.
 
 export const CHEERS = [
-  { de: "Weiter so", ar: "كمّل كده" },
+  { de: "Weiter so", ar: "واصل على هذا النحو" },
   { de: "Du schaffst das", ar: "انت ستقدر" },
   { de: "Schritt für Schritt", ar: "خطوة خطوة" },
-  { de: "Übung macht den Meister", ar: "التدريب هو اللي يعمل الفرق" },
+  { de: "Übung macht den Meister", ar: "التدريب هو الذي يصنع الفرق" },
 ] as const;
 
 export function cheerFor(seed: number) {

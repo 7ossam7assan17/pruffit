@@ -244,7 +244,7 @@ export const KURS_A1: KursLektion[] = [
         beispiele: [
           { de: "Meine Nummer ist 0176 44 32 10.", ar: "رقمي ٠١٧٦ ٤٤ ٣٢ ١٠." },
           { de: "Sieben und zwölf ist neunzehn.", ar: "سبعة واثنا عشر يساوي تسعة عشر." },
-          { de: "Meine E-Mail-Adresse ist karim ät beispiel Punkt de.", ar: "بريدي: كريم آت يسشبيل نقطة دي إي." },
+          { de: "Meine E-Mail-Adresse ist karim ät beispiel Punkt de.", ar: "بريدي: karim@beispiel.de" },
         ],
       },
       {

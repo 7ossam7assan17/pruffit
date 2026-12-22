@@ -25,7 +25,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Was kostet die Umbuchung auf den nächsten Zug?",
         options: ["a) nichts", "b) zehn Euro", "c) den halben Preis"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الإعلان قال kostenlos، يعني مجانًا.",
+        explanation_ar: "الإجابة (a): الإعلان قال kostenlos، أي مجانًا.",
       },
     ],
   },

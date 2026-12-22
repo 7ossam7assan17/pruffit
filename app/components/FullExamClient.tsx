@@ -1024,7 +1024,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           <p className="text-xs text-slate-500">
             إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على 4 أجزاء.
             {hoerenVoiceTotal > 0
-              ? ` وفيه ${hoerenVoiceTotal} سؤال لم يُرفع تسجيلها بعد، فنقرأها بصوت الجهاز وتُحسب في الدرجة مثل الباقي.`
+              ? ` ومعه ${hoerenVoiceTotal} سؤال لم يُرفع تسجيلها بعد، فنقرأها بصوت الجهاز وتُحسب في الدرجة مثل الباقي.`
               : " الورقة الرسمية 30 سؤال."}
           </p>
           {timeUp && (

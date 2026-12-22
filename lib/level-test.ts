@@ -257,7 +257,7 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = spreadOptions(RAW_QUESTIONS);
 
 
 export const WRITING_TASK = {
-  promptAr: "اكتب ٤ لـ٦ جمل عن يومك: إيه اللي تعمله الصبح، وإيه اللي ستعمله بكرة. استخدم فعلين في الماضي وفعل في المستقبل.",
+  promptAr: "اكتب ٤ لـ٦ جمل عن يومك: ما الذي تعمله صباحًا، وما الذي ستعمله غدًا. استخدم فعلين في الماضي وفعلًا في المستقبل.",
   promptDe: "Schreib 4–6 Sätze über deinen Tag: Was machst du morgens, und was machst du morgen?",
   minWords: 30,
 };

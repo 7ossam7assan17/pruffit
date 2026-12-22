@@ -49,7 +49,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
         ],
         openingDe:
           "Hallo! Wir sollen ja zusammen ein Abschiedsfest für die Klasse planen. Hast du schon eine Idee, wann wir das machen?",
-        tipsAr: ["اقترح انت كمان مش بس وافق", "لو مش موافق، قول ليه بلطف", "اتفقوا على قرار في الآخر"],
+        tipsAr: ["لا تكتفِ بالموافقة، اقترح أنت أيضًا", "لو لم تكن موافقًا، قل لماذا بلطف", "اتفقوا على قرار في الآخر"],
       },
       {
         id: "b1-teil2",
@@ -83,7 +83,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
           "Eine passende Frage zum Thema stellen",
         ],
         openingDe: "Danke. Ich habe noch zwei Fragen: Wie sehen Sie das selbst — verbringen Sie zu viel Zeit am Handy?",
-        tipsAr: ["برّر إجابتك بـ weil", "لو مش فاهم السؤال، اسأل: Können Sie die Frage bitte wiederholen?", "رد على رأيه قبل رأيك"],
+        tipsAr: ["برّر إجابتك بـ weil", "لو لم تفهم السؤال، اسأل: Können Sie die Frage bitte wiederholen?", "رد على رأيه قبل رأيك"],
       },
     ],
   },
@@ -132,7 +132,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
         ],
         openingDe:
           "Ich fange an: Ich finde, Homeoffice sollte Pflicht sein — das ist gut für Familien und für die Umwelt. Was sagen Sie dazu?",
-        tipsAr: ["اعترف بنقطة الخصم بعدين رد", "استخدم: Das sehe ich anders, weil …", "اطلب توضيح لو الكلام عام"],
+        tipsAr: ["اعترف بوجهة نظر الخصم ثم رد", "استخدم: Das sehe ich anders, weil …", "اطلب توضيح لو الكلام عام"],
         altTopicsDe: [
           "Diskutieren Sie die Frage: „Sollten Studierende für ihr Studium bezahlen?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf die Gegenargumente ein.",
           "Diskutieren Sie die Frage: „Ist es sinnvoll, Autos aus den Innenstädten zu verbannen?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf die Gegenargumente ein.",
