@@ -13,24 +13,24 @@ const d = (
 
 export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
   praesens: [
-    d("praesens-x1", "Er ___ jeden Morgen um sechs Uhr auf.", ["steht", "stehe", "stehen"], 0, "الفاعل er، فالفعل بياخد -t: steht … auf."),
-    d("praesens-x2", "Ihr ___ seit drei Jahren in Berlin.", ["wohnt", "wohnen", "wohne"], 0, "مع ihr الفعل بياخد -t: ihr wohnt."),
+    d("praesens-x1", "Er ___ jeden Morgen um sechs Uhr auf.", ["steht", "stehe", "stehen"], 0, "الفاعل er، فالفعل يأخذ -t: steht … auf."),
+    d("praesens-x2", "Ihr ___ seit drei Jahren in Berlin.", ["wohnt", "wohnen", "wohne"], 0, "مع ihr الفعل يأخذ -t: ihr wohnt."),
   ],
   perfekt: [
-    d("perfekt-x1", "Ich ___ gestern einen langen Film gesehen.", ["habe", "bin", "hat"], 0, "sehen بياخد haben، ومعه Ich: habe."),
-    d("perfekt-x2", "Wir ___ letztes Jahr nach Wien gefahren.", ["sind", "haben", "seid"], 0, "fahren فعل حركة، فبياخد sein: wir sind … gefahren."),
+    d("perfekt-x1", "Ich ___ gestern einen langen Film gesehen.", ["habe", "bin", "hat"], 0, "sehen يأخذ haben، ومعه Ich: habe."),
+    d("perfekt-x2", "Wir ___ letztes Jahr nach Wien gefahren.", ["sind", "haben", "seid"], 0, "fahren فعل حركة، فيأخذ sein: wir sind … gefahren."),
   ],
   praeteritum: [
     d("praeteritum-x1", "Früher ___ ich in einem kleinen Dorf.", ["wohnte", "wohne", "gewohnt"], 0, "الماضي البسيط من wohnen: wohnte."),
-    d("praeteritum-x2", "Er ___ keine Zeit und sagte den Termin ab.", ["hatte", "hat", "hat gehabt"], 0, "haben في الماضي: hatte، وده اللي بيستخدم معها هنا."),
+    d("praeteritum-x2", "Er ___ keine Zeit und sagte den Termin ab.", ["hatte", "hat", "hat gehabt"], 0, "haben في الماضي: hatte، وهذا ما يُستخدم معها هنا."),
   ],
   futur1: [
     d("futur1-x1", "Nächste Woche ___ wir nach Hamburg fahren.", ["werden", "sind", "haben"], 0, "المستقبل: werden + المصدر في الآخر."),
     d("futur1-x2", "Ich ___ dir morgen dabei helfen.", ["werde", "bin", "habe"], 0, "مع ich: werde + helfen."),
   ],
   plusquamperfekt: [
-    d("plusquam-x1", "Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.", ["war", "hatte", "ist"], 0, "abfahren فعل حركة، فالماضي التام بيبقى war … abgefahren."),
-    d("plusquam-x2", "Sie ___ den Brief geschrieben, bevor sie anrief.", ["hatte", "war", "hat"], 0, "schreiben بياخد haben: sie hatte … geschrieben."),
+    d("plusquam-x1", "Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.", ["war", "hatte", "ist"], 0, "abfahren فعل حركة، فالماضي التام يكون war … abgefahren."),
+    d("plusquam-x2", "Sie ___ den Brief geschrieben, bevor sie anrief.", ["hatte", "war", "hat"], 0, "schreiben يأخذ haben: sie hatte … geschrieben."),
   ],
   nominativ: [
     d("nominativ-x1", "___ Mann dort an der Tür ist mein Nachbar.", ["Der", "Den", "Dem"], 0, "فاعل الجملة → Nominativ: der Mann."),
@@ -38,7 +38,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
   ],
   akkusativ: [
     d("akkusativ-x1", "Ich sehe ___ Hund meiner Nachbarin jeden Tag.", ["den", "dem", "der"], 0, "مفعول مباشر مذكر → den Hund."),
-    d("akkusativ-x2", "Hast du ___ Schlüssel mitgebracht?", ["den", "dem", "der"], 0, "der Schlüssel في حالة المفعول بيبقى den."),
+    d("akkusativ-x2", "Hast du ___ Schlüssel mitgebracht?", ["den", "dem", "der"], 0, "der Schlüssel في حالة المفعول يصبح den."),
   ],
   dativ: [
     d("dativ-x1", "Ich helfe ___ Nachbarn oft beim Einkaufen.", ["dem", "den", "der"], 0, "helfen + Dativ، ومفرد مذكر: dem Nachbarn."),
@@ -49,7 +49,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("genitiv-x2", "Wegen ___ starken Regens bleiben wir zu Hause.", ["des", "dem", "den"], 0, "wegen + Genitiv: wegen des Regens."),
   ],
   wechselpraepositionen: [
-    d("wechsel-x1", "Ich hänge das Bild ___ Wand.", ["an die", "an der", "auf der"], 0, "فيه حركة ناحية هدف (Wohin?) → Akkusativ: an die Wand."),
+    d("wechsel-x1", "Ich hänge das Bild ___ Wand.", ["an die", "an der", "auf der"], 0, "هناك حركة نحو هدف (Wohin?) → Akkusativ: an die Wand."),
     d("wechsel-x2", "Das Buch liegt ___ Tisch.", ["auf dem", "auf den", "auf die"], 0, "مكان ثابت (Wo?) → Dativ: auf dem Tisch."),
   ],
   dativpraepositionen: [
@@ -57,15 +57,15 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("dativpraep-x2", "Sie kommt gerade ___ Arbeit.", ["von der", "von die", "aus der"], 0, "من الشغل بمعنى رجوع من مكان: von der Arbeit."),
   ],
   temporalepraepositionen: [
-    d("temporal-x1", "___ Montag habe ich einen Termin beim Arzt.", ["Am", "Im", "Um"], 0, "الأيام بتاخد am: am Montag."),
-    d("temporal-x2", "Der Kurs beginnt ___ 18 Uhr.", ["um", "am", "in"], 0, "الساعة بتاخد um: um 18 Uhr."),
+    d("temporal-x1", "___ Montag habe ich einen Termin beim Arzt.", ["Am", "Im", "Um"], 0, "الأيام تأخذ am: am Montag."),
+    d("temporal-x2", "Der Kurs beginnt ___ 18 Uhr.", ["um", "am", "in"], 0, "الساعة تأخذ um: um 18 Uhr."),
   ],
   hauptsatz: [
     d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، الفعل بييجي تاني: Heute gehe ich."),
     d("hauptsatz-x2", "Morgen ___ wir sehr früh aufstehen.", ["müssen", "müssen wir", "wir müssen"], 0, "بعد Morgen الفعل في المكان التاني: Morgen müssen wir."),
   ],
   nebensatz: [
-    d("nebensatz-x1", "Ich weiß, dass er morgen später ___.", ["kommt", "kommen", "komme"], 0, "في الجملة التابعة الفعل بيروح الآخر ومبيتغيرش ترتيبه: dass er … kommt."),
+    d("nebensatz-x1", "Ich weiß, dass er morgen später ___.", ["kommt", "kommen", "komme"], 0, "في الجملة التابعة يذهب الفعل إلى الآخر ولا يتغير ترتيبه: dass er … kommt."),
     d("nebensatz-x2", "Weil es stark regnet, ___ wir heute zu Hause.", ["bleiben", "bleiben wir", "wir bleiben"], 0, "الجملة التابعة جت الأول، فالفعل بعد الفاصلة بييجي مباشرة: bleiben wir."),
   ],
   tekomolo: [
@@ -113,7 +113,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("relativ-x2", "Das ist die Firma, ___ ich seit zwei Jahren arbeite.", ["bei der", "bei die", "bei dem"], 0, "arbeiten bei + Dativ، ومؤنث: bei der."),
   ],
   "wenn-als": [
-    d("wennals-x1", "___ ich zwanzig war, habe ich in Kairo gewohnt.", ["Als", "Wenn", "Wann"], 0, "حاجة واحدة حصلت مرة في الماضي: als."),
+    d("wennals-x1", "___ ich zwanzig war, habe ich in Kairo gewohnt.", ["Als", "Wenn", "Wann"], 0, "شيء واحد حدث مرة في الماضي: als."),
     d("wennals-x2", "Immer ___ es schneit, fahren wir in die Berge.", ["wenn", "als", "wann"], 0, "التكرار → wenn."),
   ],
 };
