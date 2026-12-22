@@ -3,9 +3,9 @@
 
 export const CHEERS = [
   { de: "Weiter so", ar: "كمّل كده" },
-  { de: "Du schaffst das", ar: "انت هتقدر" },
+  { de: "Du schaffst das", ar: "انت ستقدر" },
   { de: "Schritt für Schritt", ar: "خطوة خطوة" },
-  { de: "Übung macht den Meister", ar: "التدريب هو اللي بيعمل الفرق" },
+  { de: "Übung macht den Meister", ar: "التدريب هو اللي يعمل الفرق" },
 ] as const;
 
 export function cheerFor(seed: number) {

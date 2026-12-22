@@ -31,7 +31,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
   B1: {
     level: "B1",
     totalMinutes: 15,
-    noteAr: "الوحدة الرسمية ١٥ دقيقة لكل اثنين مع بعض. هنا بتتدرب لوحدك، فالوقت موزّع على المراحل.",
+    noteAr: "الوحدة الرسمية ١٥ دقيقة لكل اثنين مع بعض. هنا تتدرب لوحدك، فالوقت موزّع على المراحل.",
     phases: [
       {
         id: "b1-teil1",
@@ -90,7 +90,7 @@ export const PRUEFER: Record<PrueferLevel, PrueferLevelConfig> = {
   B2: {
     level: "B2",
     totalMinutes: 15,
-    noteAr: "الوحدة الرسمية ١٥ دقيقة + ١٥ دقيقة تحضير قبلها. هنا بتتدرب على الجزئين الأساسيين.",
+    noteAr: "الوحدة الرسمية ١٥ دقيقة + ١٥ دقيقة تحضير قبلها. هنا تتدرب على الجزئين الأساسيين.",
     phases: [
       {
         id: "b2-teil1",

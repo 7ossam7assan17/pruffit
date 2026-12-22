@@ -101,7 +101,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `lesen-${fresh.id}-${index}`,
       kind: "lesen",
       title: `اقرأ نص: ${fresh.title}`,
-      detail: "اقرأ النص في الوقت المحدد (20 دقيقة) وبعدين اعتمد الإجابات، وكل غلطة هتتحول لبطاقة مراجعة.",
+      detail: "اقرأ النص في الوقت المحدد (20 دقيقة) وبعدين اعتمد الإجابات، وكل غلطة ستتحول لبطاقة مراجعة.",
       href: `/lesen#${fresh.id}`,
       minutes: 20,
     };
@@ -111,7 +111,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `hoeren-${index}`,
       kind: "hoeren",
       title: "اسمع الـ 5 نصوص وأجب",
-      detail: "كل نص بيتسمع مرتين بس، زي الامتحان. اسمع مرة كاملة وبعدين أجب.",
+      detail: "كل نص يتسمع مرتين بس، زي الامتحان. اسمع مرة كاملة وبعدين أجب.",
       href: "/hoeren",
       minutes: 25,
     };

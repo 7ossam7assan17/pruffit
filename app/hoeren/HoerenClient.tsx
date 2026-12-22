@@ -532,7 +532,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                         </div>
                         {done && (
                           <div className="mt-2 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
-                            <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح بيتحمّل بعد الاعتماد."}
+                            <strong>الشرح:</strong> {key[item.id]?.why ?? "الشرح يُحمّل بعد الاعتماد."}
                           </div>
                         )}
 

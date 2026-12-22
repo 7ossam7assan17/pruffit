@@ -55,7 +55,7 @@ const WALLET_INTERNATIONAL = `2${WALLET_NUMBER.replace(/^0/, "")}`;
 export const MANUAL_PAYMENT = {
   wallet: WALLET_NUMBER,
   whatsapp: `https://wa.me/${WALLET_INTERNATIONAL}`,
-  explanation: "الدفع بتحويل فودافون كاش، والسعر بيتأكد على واتساب قبل التحويل، وبعده بتاخد كود تفعيل.",
+  explanation: "الدفع بتحويل فودافون كاش، والسعر يتأكد على واتساب قبل التحويل، وبعده تأخذ كود تفعيل.",
 } as const;
 
 export const SUBSCRIPTION_FEATURES = [

@@ -61,16 +61,16 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("temporal-x2", "Der Kurs beginnt ___ 18 Uhr.", ["um", "am", "in"], 0, "الساعة تأخذ um: um 18 Uhr."),
   ],
   hauptsatz: [
-    d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، الفعل بييجي تاني: Heute gehe ich."),
+    d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، الفعل يأتي تاني: Heute gehe ich."),
     d("hauptsatz-x2", "Morgen ___ wir sehr früh aufstehen.", ["müssen", "müssen wir", "wir müssen"], 0, "بعد Morgen الفعل في المكان التاني: Morgen müssen wir."),
   ],
   nebensatz: [
     d("nebensatz-x1", "Ich weiß, dass er morgen später ___.", ["kommt", "kommen", "komme"], 0, "في الجملة التابعة يذهب الفعل إلى الآخر ولا يتغير ترتيبه: dass er … kommt."),
-    d("nebensatz-x2", "Weil es stark regnet, ___ wir heute zu Hause.", ["bleiben", "bleiben wir", "wir bleiben"], 0, "الجملة التابعة جت الأول، فالفعل بعد الفاصلة بييجي مباشرة: bleiben wir."),
+    d("nebensatz-x2", "Weil es stark regnet, ___ wir heute zu Hause.", ["bleiben", "bleiben wir", "wir bleiben"], 0, "الجملة التابعة جت الأول، فالفعل بعد الفاصلة يأتي مباشرة: bleiben wir."),
   ],
   tekomolo: [
     d("tekomolo-x1", "Ich fahre morgen ___ nach Berlin.", ["mit dem Zug", "mit dem Zug morgen", "morgen mit dem Zug nach"], 0, "الترتيب المحايد: زمان، طريقة، مكان: morgen mit dem Zug nach Berlin."),
-    d("tekomolo-x2", "Sie geht ___ in die Bibliothek.", ["jeden Abend", "geht jeden Abend", "in jeden Abend"], 0, "الزمن بييجي بعد الفعل: Sie geht jeden Abend …"),
+    d("tekomolo-x2", "Sie geht ___ in die Bibliothek.", ["jeden Abend", "geht jeden Abend", "in jeden Abend"], 0, "الزمن يأتي بعد الفعل: Sie geht jeden Abend …"),
   ],
   modalverben: [
     d("modal-x1", "Du ___ heute länger arbeiten.", ["musst", "musst du", "müsst"], 0, "مع du: musst، والفعل الأصلي في الآخر."),
@@ -89,7 +89,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("konj2-x2", "___ Sie mir bitte kurz helfen?", ["Könnten", "Können", "Konnten"], 0, "طلب مؤدب → Könnten Sie …?"),
   ],
   reflexiveverben: [
-    d("reflexiv-x1", "Ich ___ mich jeden Morgen kalt.", ["wasche", "mich wasche", "waschen"], 0, "الفعل بيتصرف مع ich: wasche، والضمير mich موجود في الجملة."),
+    d("reflexiv-x1", "Ich ___ mich jeden Morgen kalt.", ["wasche", "mich wasche", "waschen"], 0, "الفعل يتصرف مع ich: wasche، والضمير mich موجود في الجملة."),
     d("reflexiv-x2", "Wir treffen ___ um acht Uhr am Eingang.", ["uns", "sich", "mich"], 0, "مع wir الضمير الانعكاسي: uns."),
   ],
   verbenmitpraeposition: [
@@ -97,7 +97,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("verbpraep-x2", "Sie interessiert sich ___ Musik und Filme.", ["für", "an", "auf"], 0, "sich interessieren für + Akkusativ."),
   ],
   "weil-deshalb": [
-    d("weildeshalb-x1", "Ich komme später, ___ ich noch arbeiten muss.", ["weil", "deshalb", "damit"], 0, "السبب بييجي بـ weil، والفعل في الآخر."),
+    d("weildeshalb-x1", "Ich komme später, ___ ich noch arbeiten muss.", ["weil", "deshalb", "damit"], 0, "السبب يأتي بـ weil، والفعل في الآخر."),
     d("weildeshalb-x2", "Es regnet stark, ___ bleiben wir heute zu Hause.", ["deshalb", "weil", "obwohl"], 0, "النتيجة بعد الفاصلة: deshalb، وبعدها الفعل."),
   ],
   "obwohl-trotzdem": [

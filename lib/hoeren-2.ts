@@ -174,7 +174,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Mit der neuen Linie braucht man keinen Umstieg mehr zum Krankenhaus.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — الخط بيوصل المستشفى بالجامعة على طول، من غير تغيير.",
+        explanation_ar: "صح — الخط يوصل المستشفى بالجامعة على طول، من غير تغيير.",
       },
       {
         id: "m2-b1h7-b",
@@ -270,7 +270,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Laut der Vortragenden ist es besser, sich selbst Fragen zu stellen, als den Text oft zu lesen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — هي قالت إن الأسئلة على نفسك أصعب لكنها بتفرق فعلاً، والقراءة المتكررة بتتنسى.",
+        explanation_ar: "صح — هي قالت إن الأسئلة على نفسك أصعب لكنها تفرق فعلاً، والقراءة المتكررة تتنسى.",
       },
       {
         id: "m2-b1h10-b",

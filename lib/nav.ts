@@ -66,7 +66,7 @@ export const NAV_GROUPS: NavGroup[] = [
     key: "account",
     label: "حسابي",
     links: [
-      { href: "/mein-plan", label: "خطتي", sub: "خطة واحدة بتمشي عليها", icon: "chart-column" },
+      { href: "/mein-plan", label: "خطتي", sub: "خطة واحدة تمشي عليها", icon: "chart-column" },
       { href: "/fortschritt", label: "تقدمي", sub: "درجاتك في كل جزء", icon: "user" },
       { href: "/karten", label: "بطاقاتي", sub: "مراجعة أخطائك", icon: "id-card" },
     ],

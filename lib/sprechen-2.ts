@@ -38,7 +38,7 @@ export const SPRECHEN_TASKS_2: SprechenTask2[] = [
     titleAr: "Teil 3 — علّق على عرض الشريك واسأل سؤال",
     taskDe:
       "Ihre Partnerin hat zum Thema „Sport im Alltag“ präsentiert. Kommentieren Sie die Präsentation: Was hat Ihnen gefallen, was würden Sie anders machen, und was fehlt Ihnen? Stellen Sie danach eine Frage zum Thema Ihrer Partnerin.",
-    pointsAr: ["قول إيه اللي عجبك في العرض", "قول إيه اللي كنت هتعمله غير كده", "اسأل سؤال واحد عن الموضوع"],
+    pointsAr: ["قول إيه اللي عجبك في العرض", "قول إيه اللي كنت ستعمله غير كده", "اسأل سؤال واحد عن الموضوع"],
     minutes: 2,
   },
   {

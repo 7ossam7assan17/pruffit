@@ -342,7 +342,7 @@ export const TEXTS_TEIL3: HoerenText[] = [
         question: "Nadja möchte das Treffen in der Sprachschule machen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — قالت Café am Markt، مش المدرسة.",
+        explanation_ar: "خطأ — قالت Café am Markt، لا المدرسة.",
       },
     ],
   },
@@ -404,7 +404,7 @@ export const TEXTS_TEIL4: HoerenText[] = [
         question: "Was empfiehlt der Vortrag für Menschen, die viel sitzen?",
         options: ["a) mindestens einmal pro Stunde aufzustehen", "b) nur noch im Stehen zu arbeiten", "c) jeden Tag eine Stunde Sport zu machen"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — النص بينصح بالوقوف مرة على الأقل كل ساعة.",
+        explanation_ar: "الإجابة (a) — النص ينصح بالوقوف مرة على الأقل كل ساعة.",
       },
       {
         id: "b1t4-1-b",
@@ -457,7 +457,7 @@ export const TEXTS_TEIL4: HoerenText[] = [
         question: "Wie weit wohnt Frau Albrecht vom Büro entfernt?",
         options: ["a) fünf Kilometer", "b) neun Kilometer", "c) fünfzehn Kilometer"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — بتسكن على بعد ٩ كيلومتر من المكتب.",
+        explanation_ar: "الإجابة (b) — تسكن على بعد ٩ كيلومتر من المكتب.",
       },
       {
         id: "b1t4-2-d",

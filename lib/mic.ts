@@ -26,11 +26,11 @@ function stepsForIphone(): string {
 
 export function micErrorMessage(error: unknown): string {
   if (typeof window !== "undefined" && !window.isSecureContext) {
-    return "المتصفح مش هيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
+    return "المتصفح مش سيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
   }
   const name = error instanceof Error ? error.name : "";
   if (isInAppBrowser() && (name === "NotAllowedError" || name === "PermissionDeniedError" || name === "SecurityError")) {
-    return "اللينك مفتوح من جوه تطبيق (واتساب أو انستجرام)، والتطبيقات دي مش بتسمح بالميك. اضغط على «…» فوق واختار «افتح في Safari»، وبعدها جرّب تاني.";
+    return "اللينك مفتوح من جوه تطبيق (واتساب أو انستجرام)، والتطبيقات دي مش تسمح بالميك. اضغط على «…» فوق واختار «افتح في Safari»، وبعدها جرّب تاني.";
   }
   switch (name) {
     case "NotAllowedError":
@@ -43,11 +43,11 @@ export function micErrorMessage(error: unknown): string {
     case "TrackStartError":
       return "الميك مشغول بتطبيق تاني (مكالمة أو تسجيل شغال). اقفل التطبيق التاني وجرّب تاني.";
     case "SecurityError":
-      return "المتصفح مش هيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
+      return "المتصفح مش سيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
     case "AbortError":
       return "التسجيل اتقطع. جرّب تاني.";
     case "RecorderError":
-      return "الميك اتفتح، بس المتصفح مش بيدينا الصوت. اقفل أي تطبيق تاني بيستخدم الميك وجرّب تاني، ولو المشكلة فضلت حدّث iOS أو جرّب من Chrome.";
+      return "الميك اتفتح، بس المتصفح مش يدينا الصوت. اقفل أي تطبيق تاني يستخدم الميك وجرّب تاني، ولو المشكلة فضلت حدّث iOS أو جرّب من Chrome.";
     default:
       return `مش عارفين نفتح الميك. ${stepsForIphone()}`;
   }

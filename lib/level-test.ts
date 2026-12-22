@@ -257,7 +257,7 @@ export const LEVEL_QUESTIONS: LevelQuestion[] = spreadOptions(RAW_QUESTIONS);
 
 
 export const WRITING_TASK = {
-  promptAr: "اكتب ٤ لـ٦ جمل عن يومك: إيه اللي بتعمله الصبح، وإيه اللي هتعمله بكرة. استخدم فعلين في الماضي وفعل في المستقبل.",
+  promptAr: "اكتب ٤ لـ٦ جمل عن يومك: إيه اللي تعمله الصبح، وإيه اللي ستعمله بكرة. استخدم فعلين في الماضي وفعل في المستقبل.",
   promptDe: "Schreib 4–6 Sätze über deinen Tag: Was machst du morgens, und was machst du morgen?",
   minWords: 30,
 };
@@ -376,7 +376,7 @@ export function judgeLevel(answers: Record<string, number>): LevelVerdict {
   }
   // Highest band that clears the threshold wins; if none does, A2 is the floor.
 
-  const reasonAr = `الشريحة بتتحسب لو جاوبت ${BAND_THRESHOLD_PCT}٪ على الأقل. أعلى شريحة عدّت العتبة هي ${level}، فمستوى البداية ${level}.`;
+  const reasonAr = `الشريحة تتحسب لو جاوبت ${BAND_THRESHOLD_PCT}٪ على الأقل. أعلى شريحة عدّت العتبة هي ${level}، فمستوى البداية ${level}.`;
 
   // A group only counts as a weakness when it has enough answers behind it and
   // is not already perfect.

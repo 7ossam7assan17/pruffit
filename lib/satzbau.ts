@@ -159,7 +159,7 @@ const M5O = [S.subjekt, S.verb, S.zeit, S.objekt, S.pp];
 function wechsel(id: string, v: Vorlage): Variante {
   const falsch =
     v.falschGrundAr ??
-    `«${v.ortFalsch}» مينفعش هنا: الفعل متعدي وفيه حركة ناحية هدف (Wohin?)، فالصح Akkusativ — ${v.ort}. الـDativ بييجي مع المكان الثابت.`;
+    `«${v.ortFalsch}» مينفعش هنا: الفعل متعدي وفيه حركة ناحية هدف (Wohin?)، فالصح Akkusativ — ${v.ort}. الـDativ يأتي مع المكان الثابت.`;
   return baue(
     "wechsel",
     M4,
@@ -175,7 +175,7 @@ function wechsel(id: string, v: Vorlage): Variante {
 function wechselDat(id: string, v: Vorlage): Variante {
   const falsch =
     v.falschGrundAr ??
-    `«${v.ortFalsch}» مينفعش هنا: الفعل غير متعدي وبيوصف مكان ثابت (Wo?)، فالصح Dativ — ${v.ort}. الـAkkusativ بييجي مع الحركة.`;
+    `«${v.ortFalsch}» مينفعش هنا: الفعل غير متعدي ويوصف مكان ثابت (Wo?)، فالصح Dativ — ${v.ort}. الـAkkusativ يأتي مع الحركة.`;
   return baue(
     "wechsel-dat",
     M3,
@@ -247,12 +247,12 @@ const AUSFLUG: Familie = {
   kurzAr:
     "إن بدأت الجملة بالزمن، يأتي الفعل ثانيًا مباشرة، وبعده الفاعل، ثم الطريقة ثم المكان. اسحب الأجزاء وشاهد الترتيب.",
   varianten: [
-    baue("ausflug", M5Z, { id: "ausflug-1", subjekt: "wir", verb: "fahren", zeit: "Im Sommer", art: "mit dem Fahrrad", ort: "an den See", ortFall: "Akkusativ", grundAr: "حركة نحو المكان (Wohin?) → Akkusativ: an den See (لا an dem See).", hinweise: { "ausflug-1-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Im Sommer fahren wir …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-2", subjekt: "sie", verb: "fährt", zeit: "Am Wochenende", art: "mit dem Bus", ort: "zu ihrer Mutter", ortFall: "Dativ", grundAr: "zu يأخذ Dativ دائمًا: zu ihrer Mutter.", hinweise: { "ausflug-2-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Wochenende fährt sie …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-3", subjekt: "die Kinder", verb: "fahren", zeit: "Morgen", art: "mit dem Auto", ort: "in die Stadt", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: in die Stadt.", hinweise: { "ausflug-3-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Morgen fahren die Kinder …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-4", subjekt: "er", verb: "fliegt", zeit: "Nächsten Monat", art: "mit seiner Familie", ort: "nach Ägypten", hinweise: { "ausflug-4-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Nächsten Monat fliegt er …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-5", subjekt: "wir", verb: "gehen", zeit: "Heute Abend", art: "mit unseren Freunden", ort: "ins Restaurant", ortFall: "Akkusativ", grundAr: "in + das = ins، والحركة تأخذ Akkusativ: ins Restaurant.", hinweise: { "ausflug-5-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Heute Abend gehen wir …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-6", subjekt: "sie", verb: "kommt", zeit: "Am Freitag", art: "mit dem Taxi", ort: "zum Flughafen", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu يأخذ Dativ دائمًا: zum Flughafen.", hinweise: { "ausflug-6-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Freitag kommt sie …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-1", subjekt: "wir", verb: "fahren", zeit: "Im Sommer", art: "mit dem Fahrrad", ort: "an den See", ortFall: "Akkusativ", grundAr: "حركة نحو المكان (Wohin?) → Akkusativ: an den See (لا an dem See).", hinweise: { "ausflug-1-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Im Sommer fahren wir …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-2", subjekt: "sie", verb: "fährt", zeit: "Am Wochenende", art: "mit dem Bus", ort: "zu ihrer Mutter", ortFall: "Dativ", grundAr: "zu يأخذ Dativ دائمًا: zu ihrer Mutter.", hinweise: { "ausflug-2-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Am Wochenende fährt sie …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-3", subjekt: "die Kinder", verb: "fahren", zeit: "Morgen", art: "mit dem Auto", ort: "in die Stadt", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: in die Stadt.", hinweise: { "ausflug-3-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Morgen fahren die Kinder …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-4", subjekt: "er", verb: "fliegt", zeit: "Nächsten Monat", art: "mit seiner Familie", ort: "nach Ägypten", hinweise: { "ausflug-4-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Nächsten Monat fliegt er …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-5", subjekt: "wir", verb: "gehen", zeit: "Heute Abend", art: "mit unseren Freunden", ort: "ins Restaurant", ortFall: "Akkusativ", grundAr: "in + das = ins، والحركة تأخذ Akkusativ: ins Restaurant.", hinweise: { "ausflug-5-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Heute Abend gehen wir …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-6", subjekt: "sie", verb: "kommt", zeit: "Am Freitag", art: "mit dem Taxi", ort: "zum Flughafen", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu يأخذ Dativ دائمًا: zum Flughafen.", hinweise: { "ausflug-6-zeit": "لو بدأت بالزمن، الفعل يأتي بعده مباشرة: Am Freitag kommt sie …" } }),
   ],
 };
 

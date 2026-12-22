@@ -175,7 +175,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Worauf kann man Pflegezeiten anrechnen lassen?",
         options: ["a) auf die Rente", "b) auf die Steuer", "c) auf die Miete"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — وقت الرعاية بيتحسب في المعاش.",
+        explanation_ar: "الإجابة (a) — وقت الرعاية يتحسب في المعاش.",
       },
       {
         id: "m2-b2h6-f",
@@ -268,7 +268,7 @@ export const HOEREN_B2_2: HoerenText[] = [
           "c) weil die Dozenten es verlangen",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — المهمة الكبيرة بتخليك متبدأش، والخطوة الصغيرة بتخليك تبدأ فورًا.",
+        explanation_ar: "الإجابة (a) — المهمة الكبيرة تخليك متبدأش، والخطوة الصغيرة تخليك تبدأ فورًا.",
       },
       {
         id: "m2-b2h8-c",
@@ -289,7 +289,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Warum soll man den Tag nur zu siebzig Prozent planen?",
         options: ["a) weil ein voller Plan an der ersten Störung scheitert", "b) weil man sonst zu müde ist", "c) weil man Pausen braucht"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — الخطة الكاملة بتفشل أول ما يحصل تعطيل.",
+        explanation_ar: "الإجابة (a) — الخطة الكاملة تفشل أول ما يحصل تعطيل.",
       },
       {
         id: "m2-b2h8-f",
@@ -303,7 +303,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Welches Beispiel nennt sie für eine zu große Aufgabe?",
         options: ["a) „drei Quellen suchen“", "b) „Hausarbeit schreiben“", "c) „eine Stunde lesen“"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — «اكتب البحث» بيخليك متبدأش، لكن «دوّر على ٣ مصادر» بتخليك تبدأ.",
+        explanation_ar: "الإجابة (b) — «اكتب البحث» يخليك متبدأش، لكن «دوّر على ٣ مصادر» تخليك تبدأ.",
       },
       {
         id: "m2-b2h8-h",

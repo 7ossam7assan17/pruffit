@@ -102,7 +102,7 @@ export function buildFirstWeek(input: {
         id: `grammatik-${knoten.id}-${day.date}`,
         kind: "grammatik",
         title: `جرامر ١٠ دقايق: ${knoten.labelAr}`,
-        detail: `قاعدة ${SECTION_LABEL[section]} اللي بتوقعك: ${knoten.labelDe}. شرح قصير بالأمثلة، وبعدها ٣ تدريبات.`,
+        detail: `قاعدة ${SECTION_LABEL[section]} اللي توقعك: ${knoten.labelDe}. شرح قصير بالأمثلة، وبعدها ٣ تدريبات.`,
         href: `/grammatik?knoten=${knoten.id}`,
         minutes: 10,
         knotenId: knoten.id,
@@ -123,13 +123,13 @@ import { sectionPriority } from "./plan";
 const PRACTICE: Record<string, { title: string; detail: string; href: string; minutes: number }> = {
   lesen: {
     title: "اقرأ نص بالوقت (20 دقيقة)",
-    detail: "نص كامل بالوقت وبعدين اعتمد الإجابات، وكل غلطة بتتحول لبطاقة مراجعة.",
+    detail: "نص كامل بالوقت وبعدين اعتمد الإجابات، وكل غلطة تتحول لبطاقة مراجعة.",
     href: "/lesen",
     minutes: 20,
   },
   hoeren: {
     title: "اسمع نصين وأجب",
-    detail: "كل نص بيتسمع مرتين بس زي الامتحان.",
+    detail: "كل نص يتسمع مرتين بس زي الامتحان.",
     href: "/hoeren",
     minutes: 20,
   },
@@ -141,7 +141,7 @@ const PRACTICE: Record<string, { title: string; detail: string; href: string; mi
   },
   sprechen: {
     title: "اتكلم دقيقتين عن نفسك",
-    detail: "سجّل صوتك أو اكتب اللي هتقوله، وسمّعه لنفسك تاني.",
+    detail: "سجّل صوتك أو اكتب اللي ستقوله، وسمّعه لنفسك تاني.",
     href: "/sprechen",
     minutes: 15,
   },

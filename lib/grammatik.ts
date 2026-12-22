@@ -73,10 +73,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "المضارع",
     gruppe: "zeiten",
     level: "B1",
-    kurz_ar: "الحاضر للأحداث اليومية والحقائق. الفعل بيتصرف حسب الفاعل، وفي الجملة الرئيسية بييجي في المكان التاني.",
+    kurz_ar: "الحاضر للأحداث اليومية والحقائق. الفعل يتصرف حسب الفاعل، وفي الجملة الرئيسية يأتي في المكان التاني.",
     beispiele: [
       { de: "Er fährt jeden Tag mit dem Rad zur Arbeit.", ar: "هو يذهب إلى العمل بالدراجة كل يوم." },
-      { de: "Sie arbeitet seit zwei Jahren in Berlin.", ar: "هي بتشتغل في برلين من سنتين." },
+      { de: "Sie arbeitet seit zwei Jahren in Berlin.", ar: "هي تشتغل في برلين من سنتين." },
     ],
     uebungen: [
       u("praesens-1", "Er ___ jeden Tag mit dem Rad zur Arbeit.", ["fährt", "fahrt", "fährst"], 0, "مع er يأخذ الفعل -t: er fährt."),
@@ -96,7 +96,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Sie ist nach München gefahren.", ar: "هي سافرت لميونخ." },
     ],
     uebungen: [
-      u("perfekt-1", "Ich ___ gestern im Kino gewesen.", ["habe", "bin", "werde"], 1, "مع gewesen (فعل sein) بنستخدم sein: ich bin gewesen."),
+      u("perfekt-1", "Ich ___ gestern im Kino gewesen.", ["habe", "bin", "werde"], 1, "مع gewesen (فعل sein) نستخدم sein: ich bin gewesen."),
       u("perfekt-2", "Er ___ die Rechnung schon bezahlt.", ["hat", "ist", "wird"], 0, "bezahlen ليس فعل حركة، فيأخذ haben."),
       u("perfekt-3", "Wir ___ letztes Jahr nach Wien gefahren.", ["haben", "sind", "werden"], 1, "fahren حركة من مكان إلى مكان، فتأخذ sein."),
     ],
@@ -130,7 +130,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Es wird wahrscheinlich morgen regnen.", ar: "غالبًا ستمطر غدًا." },
     ],
     uebungen: [
-      u("futur1-1", "Nächste Woche ___ wir umziehen.", ["werden", "sind", "haben"], 0, "المستقبل بيتكون من werden + المصدر."),
+      u("futur1-1", "Nächste Woche ___ wir umziehen.", ["werden", "sind", "haben"], 0, "المستقبل يتكون من werden + المصدر."),
       u("futur1-2", "Er ___ das sicher schaffen.", ["wird", "werdet", "werden"], 0, "مع er: wird."),
       u("futur1-3", "___ ihr am Freitag kommen?", ["Werdet", "Wirst", "Werden"], 0, "مع ihr: werdet."),
     ],
@@ -158,7 +158,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الفاعل",
     gruppe: "faelle",
     level: "B1",
-    kurz_ar: "حالة الفاعل: der/die/das/die. بتيجي كمان بعد sein وwerden (خبر).",
+    kurz_ar: "حالة الفاعل: der/die/das/die. تأتي كمان بعد sein وwerden (خبر).",
     beispiele: [
       { de: "Der Mann dort ist mein Lehrer.", ar: "هذا الرجل مدرّس." },
       { de: "Das ist ein interessantes Buch.", ar: "هذا كتاب مشوق." },
@@ -183,7 +183,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     uebungen: [
       u("akkusativ-1", "Ich sehe ___ Hund jeden Tag.", ["der", "den", "dem"], 1, "مفعول مباشر مذكر: den."),
       u("akkusativ-2", "Wir kaufen ___ Tisch.", ["einen", "einem", "einer"], 0, "مفعول مذكر: einen."),
-      u("akkusativ-3", "Das ist für ___ Schwester.", ["meine", "meiner", "mein"], 0, "بعد für بنستخدم Akkusativ: meine Schwester."),
+      u("akkusativ-3", "Das ist für ___ Schwester.", ["meine", "meiner", "mein"], 0, "بعد für نستخدم Akkusativ: meine Schwester."),
     ],
   },
   {
@@ -209,7 +209,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الملكية",
     gruppe: "faelle",
     level: "B2",
-    kurz_ar: "الملكية: des/der/des/der، وبييجي بعد حروف جر زي wegen, trotz, während, statt.",
+    kurz_ar: "الملكية: des/der/des/der، وييجي بعد حروف جر زي wegen, trotz, während, statt.",
     beispiele: [
       { de: "Das Auto des Nachbarn ist neu.", ar: "سيارة الجار جديدة." },
       { de: "Wegen des Regens blieben wir zu Hause.", ar: "بسبب المطر قعدنا في البيت." },
@@ -245,7 +245,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "mit, nach, bei, seit, von, zu, aus, gegenüber: دايماً بعدها Dativ، مهما كان المعنى.",
     beispiele: [
-      { de: "Seit einem Jahr lerne ich Deutsch.", ar: "من سنة وأنا بتعلم ألماني." },
+      { de: "Seit einem Jahr lerne ich Deutsch.", ar: "من سنة وأنا تعلم ألماني." },
       { de: "Nach dem Unterricht gehe ich nach Hause.", ar: "بعد الحصة بروح البيت." },
     ],
     uebungen: [
@@ -263,7 +263,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "am + يوم، im + شهر/سنة، um + ساعة، seit + مدة، vor/nach + وقت، bis + نهاية.",
     beispiele: [
       { de: "Am Montag habe ich einen Termin.", ar: "يوم الاثنين عندي موعد." },
-      { de: "Im Sommer fahren wir ans Meer.", ar: "في الصيف بنروح البحر." },
+      { de: "Im Sommer fahren wir ans Meer.", ar: "في الصيف نذهب البحر." },
     ],
     uebungen: [
       u("temporal-1", "___ Montag habe ich einen Termin.", ["Am", "Im", "Um"], 0, "مع أيام الأسبوع: am Montag."),
@@ -277,7 +277,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الجملة الرئيسية",
     gruppe: "wortstellung",
     level: "B1",
-    kurz_ar: "الفعل دايماً في المكان التاني. لو بدأت بظرف زمن، الفاعل بييجي بعد الفعل.",
+    kurz_ar: "الفعل دايماً في المكان التاني. لو بدأت بظرف زمن، الفاعل يأتي بعد الفعل.",
     beispiele: [
       { de: "Morgen fahre ich nach Berlin.", ar: "غدًا سأذهب إلى برلين." },
       { de: "Ich fahre morgen nach Berlin.", ar: "سأذهب إلى برلين غدًا." },
@@ -328,7 +328,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المساعدة",
     gruppe: "verben",
     level: "B1",
-    kurz_ar: "können, müssen, dürfen, sollen, wollen, mögen: الفعل المساعد بيتصرف في المكان التاني والفعل الأصلي مصدر في الآخر.",
+    kurz_ar: "können, müssen, dürfen, sollen, wollen, mögen: الفعل المساعد يتصرف في المكان التاني والفعل الأصلي مصدر في الآخر.",
     beispiele: [
       { de: "Du musst heute länger arbeiten.", ar: "يجب أن تعمل وقتًا أطول اليوم." },
       { de: "Ich kann heute nicht kommen.", ar: "لن أستطيع الحضور اليوم." },
@@ -345,13 +345,13 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المنفصلة",
     gruppe: "verben",
     level: "B1",
-    kurz_ar: "أفعال زي aufstehen, anrufen, einkaufen: المقطع بينفصل ويروح آخر الجملة في الحاضر والماضي البسيط.",
+    kurz_ar: "أفعال زي aufstehen, anrufen, einkaufen: المقطع ينفصل ويروح آخر الجملة في الحاضر والماضي البسيط.",
     beispiele: [
       { de: "Er steht heute früh auf.", ar: "هو يستيقظ مبكرًا اليوم." },
       { de: "Ich rufe dich später an.", ar: "سأتصل بك لاحقًا." },
     ],
     uebungen: [
-      u("trennbar-1", "Er ___ heute früh auf.", ["steht", "aufsteht", "aufstehen"], 0, "aufstehen بينفصل: steht في المكان التاني وauf في الآخر."),
+      u("trennbar-1", "Er ___ heute früh auf.", ["steht", "aufsteht", "aufstehen"], 0, "aufstehen ينفصل: steht في المكان التاني وauf في الآخر."),
       u("trennbar-2", "Ich ___ dich später an.", ["rufe", "anrufe", "anrief"], 0, "anrufen: rufe في المكان التاني وan في الآخر."),
       u("trennbar-3", "Wir ___ am Samstag ein.", ["kaufen", "einkaufen", "kauften"], 0, "einkaufen: kaufen في المكان التاني وein في الآخر."),
     ],
@@ -413,10 +413,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "أفعال بحروف جر",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "أفعال بتيجي بحرف جر ثابت وحالة محددة: warten auf + Akk، sich freuen über + Akk، teilnehmen an + Dat.",
+    kurz_ar: "أفعال تأتي بحرف جر ثابت وحالة محددة: warten auf + Akk، sich freuen über + Akk، teilnehmen an + Dat.",
     beispiele: [
       { de: "Ich warte auf den Bus.", ar: "أنا مستني الباص." },
-      { de: "Sie nimmt an dem Kurs teil.", ar: "هي بتشارك في الكورس." },
+      { de: "Sie nimmt an dem Kurs teil.", ar: "هي تشارك في الكورس." },
     ],
     uebungen: [
       u("verbprep-1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "von"], 0, "sich freuen auf + Akk (ترقّب شيء قادم)."),
@@ -449,8 +449,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1/B2",
     kurz_ar: "obwohl + فعل في الآخر (رغم إن)، trotzdem + فعل في المكان التاني (ومع ذلك).",
     beispiele: [
-      { de: "Obwohl es regnet, gehe ich spazieren.", ar: "رغم إنها بتمطر، هتمشى." },
-      { de: "Es regnet. Trotzdem gehe ich spazieren.", ar: "بتمطر. ومع ذلك هتمشى." },
+      { de: "Obwohl es regnet, gehe ich spazieren.", ar: "رغم إنها تمطر، ستمشى." },
+      { de: "Es regnet. Trotzdem gehe ich spazieren.", ar: "تمطر. ومع ذلك ستمشى." },
     ],
     uebungen: [
       u("obwohl-1", "___ es regnet, gehe ich spazieren.", ["Obwohl", "Trotzdem", "Deshalb"], 0, "obwohl + فعل في الآخر."),
@@ -481,7 +481,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الجملة الوصفية",
     gruppe: "konnektoren",
     level: "B1/B2",
-    kurz_ar: "الجملة الوصفية بتوصف اسم: der/die/das في الحالة المناسبة، والفعل في الآخر.",
+    kurz_ar: "الجملة الوصفية توصف اسم: der/die/das في الحالة المناسبة، والفعل في الآخر.",
     beispiele: [
       { de: "Der Mann, der dort steht, ist mein Onkel.", ar: "الرجل الواقف هناك عمي." },
       { de: "Das Buch, das ich lese, ist spannend.", ar: "الكتاب الذي أقرأه مشوق." },
@@ -501,7 +501,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "als لحاجة حصلت مرة واحدة في الماضي، wenn للتكرار أو المستقبل أو الشرط.",
     beispiele: [
       { de: "Als ich klein war, wohnten wir in Kairo.", ar: "لما كنت صغير كنا ساكنين في القاهرة." },
-      { de: "Wenn es regnet, bleibe ich zu Hause.", ar: "لو بتمطر بقعد في البيت." },
+      { de: "Wenn es regnet, bleibe ich zu Hause.", ar: "لو تمطر بقعد في البيت." },
     ],
     uebungen: [
       u("wennals-1", "___ ich gestern ankam, war niemand da.", ["Als", "Wenn", "Wann"], 0, "شيء واحد حدث مرة في الماضي: als."),
@@ -532,7 +532,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأسماء مع الأفعال الثابتة",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، زي eine Entscheidung treffen. الفعل بيتحدد بالاسم، وأي فعل تاني يبقى غلط.",
+    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، زي eine Entscheidung treffen. الفعل يتحدد بالاسم، وأي فعل تاني يبقى غلط.",
     beispiele: [
       { de: "Wir müssen heute eine wichtige Entscheidung treffen.", ar: "يجب أن نتخذ قرارًا مهمًا اليوم." },
       { de: "Bitte nehmen Sie Rücksicht auf die Nachbarn.", ar: "لو سمحت راعي الجيران." },
@@ -549,13 +549,13 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "تركيبات المصدر",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "zu + المصدر، وum ... zu للهدف، وohne ... zu، وstatt ... zu. بتبقى أقصر من جملة dass أو damit.",
+    kurz_ar: "zu + المصدر، وum ... zu للهدف، وohne ... zu، وstatt ... zu. تبقى أقصر من جملة dass أو damit.",
     beispiele: [
       { de: "Ich habe keine Lust, heute auszugehen.", ar: "ليس لي مزاج للخروج اليوم." },
       { de: "Sie geht früh ins Bett, um morgen fit zu sein.", ar: "هي تنام مبكرًا لتكون بخير غدًا." },
     ],
     uebungen: [
-      u("infinitivkonstruktionen-1", "Ich habe vergessen, die Rechnung ___ bezahlen.", ["zu", "um", "dass"], 0, "بعد vergessen بنستخدم zu + المصدر: zu bezahlen."),
+      u("infinitivkonstruktionen-1", "Ich habe vergessen, die Rechnung ___ bezahlen.", ["zu", "um", "dass"], 0, "بعد vergessen نستخدم zu + المصدر: zu bezahlen."),
       u("infinitivkonstruktionen-2", "Er lernt jeden Tag, ___ die Prüfung zu bestehen.", ["um", "ohne", "statt"], 0, "الهدف: um ... zu + المصدر."),
       u("infinitivkonstruktionen-3", "Sie ging weg, ___ sich zu verabschieden.", ["ohne", "um", "damit"], 0, "من غير ما تسلم: ohne ... zu + المصدر."),
     ],
@@ -566,7 +566,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الروابط الثنائية",
     gruppe: "konnektoren",
     level: "B2",
-    kurz_ar: "روابط بتيجي على جزئين: entweder ... oder، weder ... noch، sowohl ... als auch، je ... desto.",
+    kurz_ar: "روابط تأتي على جزئين: entweder ... oder، weder ... noch، sowohl ... als auch، je ... desto.",
     beispiele: [
       { de: "Entweder wir fahren mit dem Zug oder wir bleiben zu Hause.", ar: "يا إما نسافر بالقطر يا إما نقعد في البيت." },
       { de: "Je mehr ich übe, desto sicherer werde ich.", ar: "كلما تدربت أكثر أصبحت واثقًا أكثر." },
@@ -589,7 +589,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Kommen Sie bitte pünktlich!", ar: "لو سمحت تعالى في الميعاد بالظبط!" },
     ],
     uebungen: [
-      u("imperativ-1", "___ bitte langsamer!", ["Sprich", "Sprichst", "Sprechen"], 0, "أمر لـ du من sprechen: Sprich! الحرف e بيتحول i."),
+      u("imperativ-1", "___ bitte langsamer!", ["Sprich", "Sprichst", "Sprechen"], 0, "أمر لـ du من sprechen: Sprich! الحرف e يتحول i."),
       u("imperativ-2", "___ Sie bitte Platz!", ["Nehmen", "Nimm", "Nimmt"], 0, "أمر رسمي بـ Sie: Nehmen Sie Platz!"),
       u("imperativ-3", "___ mir bitte, wo der Bahnhof ist!", ["Sag", "Sagst", "Sagen"], 0, "أمر لـ du: Sag mir bitte ..."),
     ],
@@ -600,7 +600,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الكلام غير المباشر",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "بنستخدمه في نقل كلام حد تاني من غير ما نأكد إنه صح، خصوصًا في الأخبار: er sagt, er sei krank.",
+    kurz_ar: "نستخدمه في نقل كلام حد تاني من غير ما نأكد إنه صح، خصوصًا في الأخبار: er sagt, er sei krank.",
     beispiele: [
       { de: "Der Minister erklärte, die Lage sei schwierig.", ar: "الوزير قال إن الوضع صعب." },
       { de: "Sie sagt, sie habe keine Zeit.", ar: "تقول إنه ليس لديها وقت." },
@@ -687,7 +687,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "lassen + مصدر = تجعل أحدًا يفعل شيئًا أو تسمح به. وlässt sich = يمكن أن يُفعل.",
     beispiele: [
-      { de: "Ich lasse mein Auto reparieren.", ar: "هودي عربيتي تتصلح." },
+      { de: "Ich lasse mein Auto reparieren.", ar: "سودي عربيتي تتصلح." },
       { de: "Das Problem lässt sich leicht lösen.", ar: "هذه المشكلة يسهل حلها." },
     ],
     uebungen: [
@@ -753,10 +753,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "روابط الزمن",
     gruppe: "konnektoren",
     level: "B1/B2",
-    kurz_ar: "bevor وnachdem وseitdem وsobald وsolange وbis وwährend وehe. كل واحدة بتحدد ترتيب الحدثين.",
+    kurz_ar: "bevor وnachdem وseitdem وsobald وsolange وbis وwährend وehe. كل واحدة تحدد ترتيب الحدثين.",
     beispiele: [
       { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد ما أكلت، خرجت أتمشى." },
-      { de: "Während sie kocht, deckt er den Tisch.", ar: "وهي بتطبخ، هو بيجهز السفرة." },
+      { de: "Während sie kocht, deckt er den Tisch.", ar: "وهي تطبخ، هو يجهز السفرة." },
     ],
     uebungen: [
       u("temporale-konjunktionen-1", "___ ich gegessen habe, gehe ich spazieren.", ["Nachdem", "Bevor", "Bis"], 0, "حدث قبل التاني: nachdem."),
@@ -770,7 +770,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "ظروف الربط",
     gruppe: "konnektoren",
     level: "B1",
-    kurz_ar: "ظروف زي deshalb وtrotzdem وdanach وsonst وaußerdem. بتيجي في أول الجملة وبعدها الفعل على طول.",
+    kurz_ar: "ظروف زي deshalb وtrotzdem وdanach وsonst وaußerdem. تأتي في أول الجملة وبعدها الفعل على طول.",
     beispiele: [
       { de: "Es regnet, deshalb bleiben wir zu Hause.", ar: "إنها تمطر، ولذلك سنبقى في البيت." },
       { de: "Danach gehen wir noch etwas trinken.", ar: "بعد ذلك سنخرج لنشرب شيئًا." },
@@ -807,7 +807,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الأفعال المنتظمة في المضارع نحذف منها النهاية الأصلية ونضع نهاية حسب الفاعل. مع المتكلم نضع نهاية واحدة، ومع المخاطب نهاية أخرى، ومع الغائب المفرد ونحن وأنتم لهم نهايات ثابتة. انتبه للأفعال التي ينتهي جذرها بحرف التاء أو الدال، فنضيف قبل النهاية حرف علة صغير ليسهل النطق.",
     beispiele: [
       { de: "Ich wohne seit zwei Monaten in Kairo.", ar: "أنا ساكن في القاهرة بقالي شهرين." },
-      { de: "Du lernst jeden Abend neue Wörter.", ar: "أنت بتذاكر كلمات جديدة كل يوم بالليل." },
+      { de: "Du lernst jeden Abend neue Wörter.", ar: "أنت تذاكر كلمات جديدة كل يوم بالليل." },
       { de: "Er arbeitet in einer kleinen Firma in Gizeh.", ar: "هو يعمل في شركة صغيرة في الجيزة." },
       { de: "Wir kochen am Freitag zusammen mit der Familie.", ar: "إحنا بنطبخ يوم الجمعة مع العيلة." },
     ],
@@ -831,7 +831,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
   {
     id: "a1-vokalwechsel",
     labelDe: "Verben mit Vokalwechsel",
-    labelAr: "أفعال بيتغير فيها حرف العلة",
+    labelAr: "أفعال يتغير فيها حرف العلة",
     gruppe: "zeiten",
     level: "A1",
     kurz_ar: "هناك أفعال مشهورة مثل القراءة والأكل والنوم والكلام يتغير فيها حرف العلة داخل الفعل. هذا التغيير يحدث فقط مع ضمير المخاطب المفرد والغائب المفرد، أي مع المتكلم ونحن وأنتم وهم يعود الفعل إلى شكله المعتاد. أكبر فخ أن يغيّر الناس الحرف مع ضمير أنتم أو ينسوا تغييره مع الغائب المفرد.",
@@ -849,10 +849,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المنفصلة",
     gruppe: "verben",
     level: "A1",
-    kurz_ar: "الفعل المنفصل بيتكون من جزء أول وجزء أساسي، وفي الجملة العادية الجزء الأساسي بيتصرف في المكان التاني والجزء الأول بيطير لآخر الجملة. بنستخدمها طول اليوم في الكلام عن الصحيان والتسوق والمكالمات والبدء. أوعى تسيب الفعل لازق في بعضه في الجملة الرئيسية، وأوعى تحط الجزء المنفصل بعد الفعل على طول.",
+    kurz_ar: "الفعل المنفصل يتكون من جزء أول وجزء أساسي، وفي الجملة العادية الجزء الأساسي يتصرف في المكان التاني والجزء الأول يطير لآخر الجملة. نستخدمها طول اليوم في الكلام عن الصحيان والتسوق والمكالمات والبدء. أوعى تسيب الفعل لازق في بعضه في الجملة الرئيسية، وأوعى تحط الجزء المنفصل بعد الفعل على طول.",
     beispiele: [
       { de: "Ich stehe jeden Tag um sechs Uhr auf.", ar: "أنا بصحى كل يوم الساعة ستة." },
-      { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا بيتسوق يوم السبت في السوبر ماركت." },
+      { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا يتسوق يوم السبت في السوبر ماركت." },
       { de: "Der Deutschkurs fängt am Montag um neun an.", ar: "دورة الألمانية تبدأ يوم الاثنين الساعة التاسعة." },
       { de: "Rufst du mich heute Abend kurz an?", ar: "هل ستكلمني قليلًا الليلة؟" },
     ],
@@ -894,7 +894,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "صيغة الأمر",
     gruppe: "verben",
     level: "A1",
-    kurz_ar: "نستخدم صيغة الأمر حين نطلب من أحد أن يفعل شيئًا أو نعطي توجيهًا، وحينها يأتي الفعل في أول الجملة. مع المخاطب المفرد نحذف الضمير والنهاية، ومع أنتم نضع تصريف أنتم دون ضمير، ومع صيغة الاحترام نترك الضمير بعد الفعل. انتبه: مع الأفعال المنفصلة يذهب الجزء الأول أيضًا إلى آخر الجملة.",
+    kurz_ar: "نستخدم صيغة الأمر حين نطلب من أحد أن يفعل شيئًا أو نعطي توجيهًا، وينها يأتي الفعل في أول الجملة. مع المخاطب المفرد نحذف الضمير والنهاية، ومع أنتم نضع تصريف أنتم دون ضمير، ومع صيغة الاحترام نترك الضمير بعد الفعل. انتبه: مع الأفعال المنفصلة يذهب الجزء الأول أيضًا إلى آخر الجملة.",
     beispiele: [
       { de: "Komm bitte sofort ins Büro!", ar: "تعالَ إلى المكتب فورًا من فضلك!" },
       { de: "Lesen Sie den Text noch einmal langsam!", ar: "اقرأ النص مرة تانية ببطء لو سمحت!" },
@@ -924,10 +924,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة المفعول: الأدوات والضمائر",
     gruppe: "faelle",
     level: "A1",
-    kurz_ar: "المفعول به المباشر هو الشيء الذي وقع عليه الفعل، وحينها الشيء الوحيد الذي يتغير هو أداة المذكر. المؤنث والمحايد والجمع يبقون كما هم بالضبط دون أي تغيير. كذلك تتغير ضمائر الشخص في هذه الحالة، فأهم شيء أن تتأكد أنك لا تغيّر أداة المحايد أو المؤنث بالخطأ.",
+    kurz_ar: "المفعول به المباشر هو الشيء الذي وقع عليه الفعل، وينها الشيء الوحيد الذي يتغير هو أداة المذكر. المؤنث والمحايد والجمع يبقون كما هم بالضبط دون أي تغيير. كذلك تتغير ضمائر الشخص في هذه الحالة، فأهم شيء أن تتأكد أنك لا تغيّر أداة المحايد أو المؤنث بالخطأ.",
     beispiele: [
       { de: "Ich kaufe einen neuen Mantel für den Winter.", ar: "أنا بشتري بالطو جديد للشتا." },
-      { de: "Sie sucht den Schlüssel für ihre Wohnung.", ar: "هي بتدور على مفتاح شقتها." },
+      { de: "Sie sucht den Schlüssel für ihre Wohnung.", ar: "هي تدور على مفتاح شقتها." },
       { de: "Kennst du ihn aus dem Deutschkurs?", ar: "تعرفه من كورس الألماني؟" },
       { de: "Wir trinken jeden Morgen eine Tasse Kaffee.", ar: "إحنا بنشرب فنجان قهوة كل يوم الصبح." },
     ],
@@ -943,7 +943,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich helfe dem Mann mit den Taschen.", ar: "أنا بساعد الراجل في الشنط." },
       { de: "Die Suppe schmeckt den Kindern sehr gut.", ar: "الشوربة عاجبة الأولاد جدا." },
-      { de: "Er schenkt seiner Frau eine rote Blume.", ar: "هو بيهدي مراته وردة حمرا." },
+      { de: "Er schenkt seiner Frau eine rote Blume.", ar: "هو يهدي مراته وردة حمرا." },
       { de: "Wir danken der Ärztin für ihre Hilfe.", ar: "إحنا بنشكر الدكتورة على مساعدتها." },
     ],
     uebungen: [],
@@ -1014,7 +1014,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "السؤال بنعم/لا وأدوات الاستفهام",
     gruppe: "wortstellung",
     level: "A1",
-    kurz_ar: "عندنا نوعان من الأسئلة: سؤال يبدأ بأداة استفهام وحينها الفعل في المكان الثاني، وسؤال إجابته نعم أو لا وحينها يأتي الفعل في أول الجملة. انتبه للفرق بين السؤال عن مكان ثابت والسؤال عن اتجاه حركة والسؤال عن المكان الذي يأتي منه الشخص. كذلك لا تنسَ أن ترد بكلمة تصحيح حين يأتيك سؤال منفي وإجابتك إيجابية.",
+    kurz_ar: "عندنا نوعان من الأسئلة: سؤال يبدأ بأداة استفهام وينها الفعل في المكان الثاني، وسؤال إجابته نعم أو لا وينها يأتي الفعل في أول الجملة. انتبه للفرق بين السؤال عن مكان ثابت والسؤال عن اتجاه حركة والسؤال عن المكان الذي يأتي منه الشخص. كذلك لا تنسَ أن ترد بكلمة تصحيح حين يأتيك سؤال منفي وإجابتك إيجابية.",
     beispiele: [
       { de: "Woher kommst du und wo wohnst du?", ar: "أنت منين وساكن فين؟" },
       { de: "Kommst du morgen auch zur Party?", ar: "هل ستأتي إلى الحفلة غدًا أنت أيضًا؟" },
@@ -1092,9 +1092,9 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "حروف الجر الزمنية الأساسية سهلة جدًا في البداية إن قسمتها في ذهنك بشكل صحيح. الساعات لها حرف جر واحد، والأيام وأوقات اليوم والتواريخ لها حرف جر آخر، والشهور والفصول لها حرف جر ثالث. انتبه لكلمة الليل لأنها استثناء وتأخذ حرف جر مختلفًا عن بقية أوقات اليوم.",
     beispiele: [
       { de: "Der Film beginnt um acht Uhr.", ar: "الفيلم يبدأ الساعة الثامنة." },
-      { de: "Am Freitag besuchen wir meine Tante.", ar: "يوم الجمعة هنزور خالتي." },
+      { de: "Am Freitag besuchen wir meine Tante.", ar: "يوم الجمعة سنزور خالتي." },
       { de: "Im Winter regnet es in Alexandria oft.", ar: "في الشتاء تمطر في الإسكندرية كثيرًا." },
-      { de: "In der Nacht ist die Straße ruhig.", ar: "بالليل الشارع بيكون هادي." },
+      { de: "In der Nacht ist die Straße ruhig.", ar: "بالليل الشارع يكون هادئ." },
     ],
     uebungen: [],
   },
@@ -1136,7 +1136,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذه الروابط الأربعة تُسمى روابط المكان صفر، أي أنها لا تغيّر ترتيب الجملة الثانية إطلاقًا. الفعل في الجملة التي بعدها يبقى في المكان الثاني مثل الجملة العادية. اختر الرابط حسب المعنى: إضافة أو اختيار أو تضاد أو سبب، ولا تنسَ الفاصلة قبل روابط التضاد والسبب.",
     beispiele: [
-      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا بشرب قهوة، بس مراتي بتشرب شاي." },
+      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا بشرب قهوة، بس مراتي تشرب شاي." },
       { de: "Er kommt heute nicht, denn er ist krank.", ar: "هو غير قادم اليوم، لأنه مريض." },
       { de: "Möchtest du zu Hause bleiben oder ausgehen?", ar: "تحب تقعد في البيت ولا تخرج؟" },
       { de: "Wir lernen Deutsch und wir üben jeden Tag.", ar: "إحنا بنتعلم ألماني وبنتدرب كل يوم." },
@@ -1154,7 +1154,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich bleibe heute zu Hause, weil ich müde bin.", ar: "سأبقى في البيت اليوم لأنني متعب." },
       { de: "Mein Chef sagt, dass wir morgen frei haben.", ar: "مديري يقول إننا في إجازة غدًا." },
       { de: "Sie lernt Deutsch, weil sie in Berlin studieren will.", ar: "هي تتعلم الألمانية لأنها تريد أن تدرس في برلين." },
-      { de: "Ich glaube, dass der Zug pünktlich kommt.", ar: "أعتقد إن القطر هييجي في معاده." },
+      { de: "Ich glaube, dass der Zug pünktlich kommt.", ar: "أعتقد إن القطر سيأتي في معاده." },
     ],
     uebungen: [],
   },
@@ -1254,7 +1254,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الماضي الأسبق",
     gruppe: "zeiten",
     level: "A2",
-    kurz_ar: "بنستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي وعايزين نوضح إن واحد حصل قبل التاني. بيتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
+    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي وعايزين نوضح إن واحد حصل قبل التاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
     beispiele: [
       { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد ما أكلت، خرجت أتمشى." },
       { de: "Der Zug war schon abgefahren, als ich ankam.", ar: "كان القطار قد تحرك بالفعل حين وصلت." },
@@ -1273,8 +1273,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Morgen wird es in Kairo sehr sonnig sein.", ar: "غدًا سيكون الجو مشمسًا جدًا في القاهرة." },
       { de: "Ich werde dir sofort eine E-Mail schreiben.", ar: "سأرسل لك بريدًا إلكترونيًا فورًا." },
-      { de: "Wirst du im Herbst in Deutschland arbeiten?", ar: "هتشتغل في ألمانيا في الخريف؟" },
-      { de: "Wir werden das Problem bald zusammen lösen.", ar: "إحنا هنحل المشكلة مع بعض قريب." },
+      { de: "Wirst du im Herbst in Deutschland arbeiten?", ar: "ستشتغل في ألمانيا في الخريف؟" },
+      { de: "Wir werden das Problem bald zusammen lösen.", ar: "إحنا سنحل المشكلة مع بعض قريب." },
     ],
     uebungen: [],
   },
@@ -1286,7 +1286,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "في الجملة الثانوية يبقى الفعل المتصرف دائمًا في آخر الجملة تمامًا، ولا نترك بينه وبين الفاعل فاصلًا خاطئًا. إن بدأت الكلام بالجملة الثانوية، يجب أن تبدأ الجملة الرئيسية التي بعدها بالفعل مباشرة للحفاظ على قاعدة المكان الثاني. الفخ المشهور أن تضع الفاعل بعد الفاصلة قبل الفعل.",
     beispiele: [
-      { de: "Wenn du Zeit hast, besuchen wir meinen Onkel.", ar: "لو عندك وقت، هنزور عمي." },
+      { de: "Wenn du Zeit hast, besuchen wir meinen Onkel.", ar: "لو عندك وقت، سنزور عمي." },
       { de: "Er ist sicher, dass der Bus gleich kommt.", ar: "هو متأكد إن الأتوبيس جاي حالا." },
       { de: "Weil es stark regnet, nehmen wir ein Taxi.", ar: "لأنها تمطر بغزارة، سنأخذ سيارة أجرة." },
       { de: "Ich komme gern mit, wenn es nicht spät wird.", ar: "سآتي معكم بكل سرور إن لم يتأخر الوقت." },
@@ -1299,12 +1299,12 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "wenn و als",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "الرابطين معناهم عندما في الماضي، بس الفرق بينهم دقيق ومهم جدا في الامتحان. بنستخدم واحد لحدث حصل مرة واحدة بس في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان بيتكرر في الماضي. خد بالك متعتمدش على زمن الجملة بس، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
+    kurz_ar: "الرابطين معناهم عندما في الماضي، بس الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة بس في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. خد بالك متعتمدش على زمن الجملة بس، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
     beispiele: [
       { de: "Als ich zehn Jahre alt war, wohnte ich in Assuan.", ar: "لما كان عندي عشر سنين كنت ساكن في أسوان." },
-      { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دايما لما كنا بناخد إجازة كنا بنروح البحر." },
+      { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دايما لما كنا بناخد إجازة كنا نذهب البحر." },
       { de: "Wenn du in Berlin bist, ruf mich bitte an.", ar: "لما تكون في برلين، كلمني من فضلك." },
-      { de: "Als der Lehrer kam, waren alle Studenten ruhig.", ar: "لما المدرس دخل، كل الطلاب كانوا هاديين." },
+      { de: "Als der Lehrer kam, waren alle Studenten ruhig.", ar: "لما المدرس دخل، كل الطلاب كانوا هادئين." },
     ],
     uebungen: [],
   },
@@ -1318,7 +1318,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Obwohl er müde war, lernte er weiter.", ar: "بالرغم إنه كان تعبان، كمل مذاكرة." },
       { de: "Es war sehr kalt, trotzdem ging sie spazieren.", ar: "الجو كان برد جدا، ومع ذلك خرجت تتمشى." },
-      { de: "Ich kaufe den Mantel, obwohl er teuer ist.", ar: "أنا هشتري البالطو بالرغم إنه غالي." },
+      { de: "Ich kaufe den Mantel, obwohl er teuer ist.", ar: "أنا سأشتري البالطو بالرغم إنه غالي." },
       { de: "Sie hatte Fieber, trotzdem kam sie ins Büro.", ar: "كان عندها سخونية، ومع ذلك جت المكتب." },
     ],
     uebungen: [],
@@ -1392,9 +1392,9 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الأفعال الانعكاسية يكون معها ضمير راجع على الفاعل نفسه، وتأتي كثيرًا في الروتين اليومي والمشاعر. الضمير يتغير مع المتكلم والمخاطب والجمع، ويبقى شكلًا واحدًا مع الغائب المفرد والجمع وصيغة الاحترام. انتبه إلى أن بعض هذه الأفعال تحتاج حالة المفعول غير المباشر إن جاء معها مفعول آخر مثل جزء من الجسم.",
     beispiele: [
       { de: "Ich freue mich sehr auf deinen Besuch.", ar: "أنا فرحان جدا بزيارتك." },
-      { de: "Beeilst du dich bitte, wir kommen zu spät!", ar: "استعجل من فضلك، إحنا هنتأخر!" },
-      { de: "Er wäscht sich jeden Morgen die Hände.", ar: "هو بيغسل إيديه كل يوم الصبح." },
-      { de: "Wir treffen uns um sechs vor dem Kino.", ar: "إحنا هنتقابل الساعة ستة قدام السينما." },
+      { de: "Beeilst du dich bitte, wir kommen zu spät!", ar: "استعجل من فضلك، إحنا سنتأخر!" },
+      { de: "Er wäscht sich jeden Morgen die Hände.", ar: "هو يغسل إيديه كل يوم الصبح." },
+      { de: "Wir treffen uns um sechs vor dem Kino.", ar: "إحنا سنتقابل الساعة ستة قدام السينما." },
     ],
     uebungen: [],
   },
@@ -1409,7 +1409,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا مستني الأتوبيس بقالي عشرين دقيقة." },
       { de: "Denkst du oft an deine Schulzeit?", ar: "هل تفكر كثيرًا في أيام المدرسة؟" },
       { de: "Wir interessieren uns für moderne Architektur.", ar: "إحنا مهتمين بالعمارة الحديثة." },
-      { de: "Er bedankt sich herzlich für das Geschenk.", ar: "هو بيشكر بحرارة على الهدية." },
+      { de: "Er bedankt sich herzlich für das Geschenk.", ar: "هو يشكر بحرارة على الهدية." },
     ],
     uebungen: [],
   },
@@ -1439,7 +1439,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich fahre jeden Tag mit dem Zug zur Arbeit.", ar: "أنا بروح الشغل كل يوم بالقطر." },
       { de: "Nach dem Unterricht gehen wir zusammen essen.", ar: "بعد الحصة سنذهب لنأكل معًا." },
       { de: "Mein Bruder wohnt noch bei meinen Eltern.", ar: "أخي ما زال يسكن مع والدي ووالدتي." },
-      { de: "Seit einem Monat lerne ich jeden Tag Deutsch.", ar: "بقالي شهر بتعلم ألماني كل يوم." },
+      { de: "Seit einem Monat lerne ich jeden Tag Deutsch.", ar: "بقالي شهر تعلم ألماني كل يوم." },
     ],
     uebungen: [],
   },
@@ -1482,9 +1482,9 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "حين تأتي الصفة بين أداة التعريف والاسم، تأخذ نهاية بسيطة من نهايتين فقط. في حالة الفاعل المفرد ومع المؤنث والمحايد في المفعول المباشر تكون النهاية حرف علة خفيفًا، أما في بقية الحالات بما فيها الجمع والمفعول غير المباشر فالنهاية هي الحرفان المعروفان. الميزة هنا أن أداة التعريف رفعت العمل الصعب عن الصفة.",
     beispiele: [
       { de: "Der neue Kollege arbeitet in unserer Abteilung.", ar: "الزميل الجديد يعمل في قسمنا." },
-      { de: "Ich kaufe den blauen Pullover für meinen Vater.", ar: "أنا هشتري البلوفر الأزرق لبابا." },
+      { de: "Ich kaufe den blauen Pullover für meinen Vater.", ar: "أنا سأشتري البلوفر الأزرق لبابا." },
       { de: "Wir wohnen in der ruhigen Straße hinter dem Park.", ar: "نحن نسكن في الشارع الهادئ الذي خلف الحديقة." },
-      { de: "Die kleinen Kinder spielen im warmen Sand.", ar: "الأطفال الصغيرين بيلعبوا في الرمل الدافي." },
+      { de: "Die kleinen Kinder spielen im warmen Sand.", ar: "الأطفال الصغيرين يلعبوا في الرمل الدافي." },
     ],
     uebungen: [],
   },
@@ -1526,10 +1526,10 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "نستخدم المبني للمجهول حين يكون الحدث نفسه أهم من الشخص الذي فعله أو حين يكون الفاعل غير معروف. التركيب ثابت: فعل مساعد في المكان الثاني والتصريف الثالث للفعل الأساسي في آخر الجملة. انتبه إلى أن المفعول به المباشر في الجملة العادية يتحول إلى فاعل في المبني للمجهول، وإن أردت ذكر الفاعل فتضع حرف الجر المناسب.",
     beispiele: [
-      { de: "Die Zimmer werden jeden Morgen gründlich geputzt.", ar: "الأوض بتتنضف كويس كل يوم الصبح." },
+      { de: "Die Zimmer werden jeden Morgen gründlich geputzt.", ar: "الأوض تتنضف كويس كل يوم الصبح." },
       { de: "In diesem Geschäft wird nur bar bezahlt.", ar: "في هذا المحل الدفع نقدًا فقط." },
       { de: "Das Paket wird morgen direkt geliefert.", ar: "سيُسلَّم الطرد غدًا مباشرة." },
-      { de: "Die Straße wird zurzeit repariert.", ar: "الشارع بيتصلح حاليا." },
+      { de: "Die Straße wird zurzeit repariert.", ar: "الشارع يتصلح حاليا." },
     ],
     uebungen: [],
   },
@@ -1599,7 +1599,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "ظروف الربط",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "ظروف الربط تربط جملتين رئيسيتين لكنها تحتل المكان الأول في الجملة الثانية بنفسها، فيجب أن يأتي الفعل بعدها مباشرة. هذه غلطة مشهورة جدًا لأن المتعلم يخلط بينها وبين روابط الجملة الثانوية أو روابط المكان صفر. تذكر: ظرف الربط يحتل مقعدًا، فيبقى الفعل في المقعد الثاني ويذهب الفاعل إلى المقعد الثالث.",
+    kurz_ar: "ظروف الربط تربط جملتين رئيسيتين لكنها تحتل المكان الأول في الجملة الثانية بنفسها، فيجب أن يأتي الفعل بعدها مباشرة. هذه غلطة مشهورة جدًا لأن المتعلم يخلط ينها وبين روابط الجملة الثانوية أو روابط المكان صفر. تذكر: ظرف الربط يحتل مقعدًا، فيبقى الفعل في المقعد الثاني ويذهب الفاعل إلى المقعد الثالث.",
     beispiele: [
       { de: "Es regnet stark, deshalb bleibe ich zu Hause.", ar: "إنها تمطر بغزارة، ولذلك سأبقى في البيت." },
       { de: "Zuerst frühstücken wir, danach gehen wir einkaufen.", ar: "أولًا نفطر، وبعد ذلك ننزل للتسوق." },
@@ -1618,7 +1618,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Kannst du mir bitte kurz das Salz geben?", ar: "هل يمكن أن تعطيني الملح قليلًا من فضلك؟" },
       { de: "Ich sehe ihn jeden Morgen an der Haltestelle.", ar: "أنا بشوفه كل يوم الصبح في المحطة." },
-      { de: "Wir helfen euch gern beim Umzug.", ar: "إحنا هنساعدكم بكل سرور في النقل." },
+      { de: "Wir helfen euch gern beim Umzug.", ar: "إحنا سنساعدكم بكل سرور في النقل." },
       { de: "Wie gefällt dir meine neue Brille?", ar: "إيه رأيك في نضارتي الجديدة؟" },
     ],
     uebungen: [],
@@ -1629,11 +1629,11 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "ترتيب التفاصيل في الجملة",
     gruppe: "wortstellung",
     level: "A2",
-    kurz_ar: "حين يكون في الجملة أكثر من تفصيلة إضافية، تسير الألمانية بترتيب ثابت وسهل: الزمان أولًا، ثم السبب، ثم الطريقة، وأخيرًا المكان. لا يجب أن تحتوي الجملة على الأربعة كلهم، لكن إن وجد اثنان أو ثلاثة نحافظ على الترتيب نفسه. الغلطة الشائعة أن تضع المكان قبل الزمان أو الطريقة في وسط الجملة.",
+    kurz_ar: "حين يكون في الجملة أكثر من تفصيلة إضافية، تسير الألمانية ترتيب ثابت وسهل: الزمان أولًا، ثم السبب، ثم الطريقة، وأخيرًا المكان. لا يجب أن تحتوي الجملة على الأربعة كلهم، لكن إن وجد اثنان أو ثلاثة نحافظ على الترتيب نفسه. الغلطة الشائعة أن تضع المكان قبل الزمان أو الطريقة في وسط الجملة.",
     beispiele: [
       { de: "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.", ar: "أنا مسافر غدًا من أجل العمل بالقطار إلى برلين." },
       { de: "Wir gehen heute aus Spaß zusammen ins Kino.", ar: "نحن ذاهبون اليوم للترفيه معًا إلى السينما." },
-      { de: "Sie lernt abends sehr fleißig in der Bibliothek.", ar: "هي بتذاكر بالليل باجتهاد جدا في المكتبة." },
+      { de: "Sie lernt abends sehr fleißig in der Bibliothek.", ar: "هي تذاكر بالليل باجتهاد جدا في المكتبة." },
       { de: "Er kommt heute wegen des Staus zu spät ins Büro.", ar: "هو قادم اليوم بسبب الزحام متأخرًا إلى المكتب." },
     ],
     uebungen: [],
