@@ -47,7 +47,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Arbeit und Beruf (1)",
         "titelAr": "الحوار ١ — الشغل",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-01a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -109,7 +109,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Das Bewerbungsgespräch",
         "titelAr": "الحوار ٢ — مقابلة التقديم",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-01b.webp",
         "zeilen": [
         {
           "speaker": "A",
