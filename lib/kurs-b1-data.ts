@@ -4352,7 +4352,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Computer und Technik",
         "titelAr": "الحوار ١ — مشكلة تقنية",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b1-10a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -4414,7 +4414,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Der Laptop ist kaputt",
         "titelAr": "الحوار ٢ — اللابتوب باظ",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-10b.webp",
         "zeilen": [
         {
           "speaker": "B",
