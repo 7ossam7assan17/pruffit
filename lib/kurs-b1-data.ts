@@ -7709,7 +7709,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, wir haben am Samstag ein wichtiges Spiel! Es begann letzte Woche mit einem harten Training.",
-          "ar": "نعم، لدينا يوم السبت مباراة مهمة! بدأ الأسبوع الماضي بتمرين شاق."
+          "ar": "نعم، لدينا يوم السبت مباراة مهمة! بدأ الأسبوع الماضي بحصة تدريب شاقة."
         },
         {
           "speaker": "A",
@@ -7739,7 +7739,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, weil eine kleine Gruppe viel besser zusammen trainiert und die Note dann sehr befriedigend ist.",
-          "ar": "نعم، لأن المجموعة الصغيرة تتمرن معًا أفضل بكثير والنتيجة حينها تكون مُرضية جدًا."
+          "ar": "نعم، لأن المجموعة الصغيرة تتمرن معًا أفضل بكثير والنتيجة عند ذلك تكون مُرضية جدًا."
         },
         {
           "speaker": "A",
@@ -8061,7 +8061,7 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "لأنه لا توجد كلاب",
           "لأنهم يسبحون فقط",
-          "لأن النتائج حينها تكون مُرضية",
+          "لأن النتائج عند ذلك تكون مُرضية",
           "لأن الأماكن مجانية"
         ],
         "correct": 2,
@@ -8257,7 +8257,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Einen Moment, ich prüfe es.",
-          "ar": "لحظة، هراجع."
+          "ar": "لحظة، سأراجع."
         },
         {
           "speaker": "B",
@@ -8267,12 +8267,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Sie haben recht. Wir korrigieren es.",
-          "ar": "معاك حق. هنصلحها."
+          "ar": "أنت محق. سنصلحها."
         },
         {
           "speaker": "B",
           "de": "Wann bekomme ich das Geld zurück?",
-          "ar": "هستلم الفلوس إمتى؟"
+          "ar": "متى أستلم النقود؟"
         },
         {
           "speaker": "A",
@@ -8284,7 +8284,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل bekommen معناه يحصل على/يستلم (مش يصبح!). ماضيه البسيط bekam وتصريفه التالت bekommen.",
+        "punktAr": "الفعل bekommen معناه يحصل على/يستلم (لا يصبح!). ماضيه البسيط bekam وتصريفه الثالث bekommen.",
         "beispiele": [
           {
             "de": "Ich bekam gestern einen wichtigen Beleg.",
@@ -8297,11 +8297,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "معظم أفعال الدرس بتبدأ بـ be- (bemerken, benutzen, benötigen, beobachten, beraten, berechnen) وما بتاخدش ge في الماضي.",
+        "punktAr": "معظم أفعال الدرس تبدأ بـ be- (bemerken, benutzen, benötigen, beobachten, beraten, berechnen) ولا تأخذ ge في الماضي.",
         "beispiele": [
           {
             "de": "Er hat die Summe sofort berechnet.",
-            "ar": "هو حسب المبلغ فوراً."
+            "ar": "هو حسب المبلغ فورًا."
           },
           {
             "de": "Wir haben den neuen Artikel bereits bemerkt.",
@@ -8314,7 +8314,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Dieses Sofa ist wirklich sehr bequem.",
-            "ar": "الكنبة دي فعلاً مريحة جداً."
+            "ar": "هذه الأريكة مريحة جدًا فعلًا."
           },
           {
             "de": "Der Lehrer ist bei allen beliebt.",
@@ -8323,15 +8323,15 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich bemühen معناه يبذل مجهود/يحاول، وبياخد um أو جملة بـ zu + Infinitiv.",
+        "punktAr": "الفعل sich bemühen معناه يبذل مجهودًا/يحاول، ويأخذ um أو جملة بـ zu + Infinitiv.",
         "beispiele": [
           {
             "de": "Sie bemüht sich, das Geld zu sparen.",
-            "ar": "هي بتحاول وتجتهد توفّر الفلوس."
+            "ar": "هي تحاول وتجتهد لتوفير النقود."
           },
           {
             "de": "Er bemühte sich um eine gute Lösung.",
-            "ar": "هو اجتهد عشان يلاقي حل كويس."
+            "ar": "هو اجتهد ليجد حلًا جيدًا."
           }
         ]
       }
@@ -8391,9 +8391,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Bereich يعني منطقة أو تخصص",
-          "Beitrag يعني مقال أو اشتراك أو تقرير",
-          "Beispiel يعني مثال",
+          "Bereich تعني منطقة أو تخصص",
+          "Beitrag تعني مقال أو اشتراك أو تقرير",
+          "Beispiel تعني مثال",
           ""
         ],
         "typ": "wort"
@@ -8417,7 +8417,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "berechnen للحسابات والأرقام",
           "beißen معناها يعضّ",
-          "beleidigen يعني تقول كلام وحش لحد"
+          "beleidigen تعني تقول كلامًا سيئًا لأحد"
         ],
         "typ": "wort"
       },
@@ -8437,10 +8437,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "bekannt يعني مشهور/معروف",
+          "bekannt تعني مشهور/معروف",
           "",
-          "bequem يعني مريح",
-          "bereits يعني schon (بالفعل)"
+          "bequem تعني مريح",
+          "bereits تعني schon (بالفعل)"
         ],
         "typ": "wort"
       },
@@ -8460,9 +8460,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "bemerken يعني تلاحظ حاجة",
-          "beraten يعني تقدم نصيحة",
-          "bemühen يعني تبذل مجهود",
+          "bemerken تعني تلاحظ شيئًا",
+          "beraten تعني تقدم نصيحة",
+          "bemühen تعني تبذل مجهودًا",
           ""
         ],
         "typ": "wort"
@@ -8486,7 +8486,7 @@ export const KURS_B1: KursLektion[] = [
           "Er مفرد لا جمع",
           "المفرد الغائب يأخذ hat",
           "",
-          "bekommen بياخد haben مش sein في الماضي"
+          "bekommen يأخذ haben لا sein في الماضي"
         ],
         "typ": "regel"
       },
@@ -8530,7 +8530,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "beraten فعل قوي مش منتظم",
+          "beraten فعل قوي لا منتظم",
           "هذا تصريف ich لا er",
           "الأحداث في الماضي البسيط مع فعل قوي: beriet"
         ],
@@ -8552,10 +8552,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ما قالتش إنها هتبيع العربية",
+          "لم تقل إنها ستبيع السيارة",
           "ما ذكرتش السواقة في الإجازة بس",
           "",
-          "بتحتاج عربيتها كل يوم تقريباً"
+          "تحتاج سيارتها كل يوم تقريبًا"
         ],
         "typ": "dialog"
       },
@@ -8568,17 +8568,17 @@ export const KURS_B1: KursLektion[] = [
           "Weil er ein Fahrrad gebaut hat"
         ],
         "optionsAr": [
-          "عشان دوّر على إيصال",
-          "عشان وزّع بنزين رخيص",
-          "عشان ما أهِنش حد وعرّف الكل كويس",
-          "عشان صنع عجلة"
+          "لأنه بحث عن إيصال",
+          "لأنه وزّع بنزينًا رخيصًا",
+          "لأنه لم يهِن أحدًا وعرّف الجميع جيدًا",
+          "لأنه صنع عجلة"
         ],
         "correct": 2,
         "whyWrong": [
           "الإيصال كان من محطة البنزين",
           "ما فيش توزيع بنزين",
           "",
-          "العجلة بتاعت الشخص A"
+          "عجلة الشخص A"
         ],
         "typ": "dialog"
       },
@@ -8671,12 +8671,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee! Habt ihr schon besprochen, wer die Tickets besorgen muss?",
-          "ar": "فكرة حلوة! اتكلمتوا خلاص مين اللي لازم يشتري/يجيب التذاكر؟"
+          "ar": "فكرة جميلة! هل اتفقتم بالفعل على من يجب أن يشتري/يحضر التذاكر؟"
         },
         {
           "speaker": "A",
           "de": "Ja, ich beschäftige mich damit und gebe euch morgen sofort Bescheid.",
-          "ar": "أيوه، أنا بتولى الموضوع ده وبكرة هديكم خبر فوراً."
+          "ar": "نعم، أنا أتولى هذا الموضوع وغدًا سأخبركم فورًا."
         },
         {
           "speaker": "B",
@@ -8686,7 +8686,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich habe ihn aber beruhigt und gesagt, dass wir unsere Musik abends beschränken.",
-          "ar": "بس أنا هدّيته وقلتله إننا هنقلل ونحدّ من موسيقتنا بالليل."
+          "ar": "لكنني هدّأته وقلت له إننا سنقلل ونحدّ من موسيقانا في الليل."
         },
         {
           "speaker": "B",
@@ -8696,12 +8696,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Nein, das Zimmer ist in gutem Zustand! Alle Plätze im Bus sind aber schon besetzt.",
-          "ar": "لأ، الأوضة في حالة كويسة! بس كل الأماكن في الحافلة محجوزة/مشغولة خلاص."
+          "ar": "لا، الغرفة في حالة جيدة! لكن كل الأماكن في الحافلة محجوزة/مشغولة بالفعل."
         },
         {
           "speaker": "B",
           "de": "Ach, kein Problem! Ich wünsche dir gute Besserung, falls dein Hals noch weh tut.",
-          "ar": "آه، مفيش مشكلة! أتمنالك الشفاء العاجل لو زورك لسه بيوجعك."
+          "ar": "آه، لا مشكلة! أتمنى لك الشفاء العاجل لو كان زورك ما زال يوجعك."
         },
         {
           "speaker": "A",
@@ -8718,7 +8718,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wohin wollen wir am Wochenende fahren?",
-          "ar": "هنروح فين الويك إند؟"
+          "ar": "إلى أين سنذهب في عطلة نهاية الأسبوع؟"
         },
         {
           "speaker": "B",
@@ -8738,7 +8738,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Nehmen wir Essen mit?",
-          "ar": "هناخد أكل معانا؟"
+          "ar": "هل سنأخذ طعامًا معنا؟"
         },
         {
           "speaker": "B",
@@ -8773,11 +8773,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich beschweren انعكاسي وبياخد über + Akkusativ للشيء اللي بتشتكي منه.",
+        "punktAr": "الفعل sich beschweren انعكاسي ويأخذ über + Akkusativ للشيء الذي تشتكي منه.",
         "beispiele": [
           {
             "de": "Der Gast beschwert sich über den Lärm.",
-            "ar": "الضيف بيشتكي من الدوشة."
+            "ar": "الضيف يشتكي من الضجيج."
           },
           {
             "de": "Sie beschwerte sich über den kaputten Tisch.",
@@ -8786,15 +8786,15 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich beschäftigen بياخد mit + Dativ لما تقول مشغول بـ/مهتم بـ.",
+        "punktAr": "الفعل sich beschäftigen يأخذ mit + Dativ حين تقول مشغول بـ/مهتم بـ.",
         "beispiele": [
           {
             "de": "Ich beschäftige mich zurzeit mit diesem Projekt.",
-            "ar": "أنا مشغول حالياً بالمشروع ده."
+            "ar": "أنا مشغول حاليًا بهذا المشروع."
           },
           {
             "de": "Mein Bruder beschäftigt sich gern mit Technik.",
-            "ar": "أخويا بيحب ينشغل بالتكنولوجيا."
+            "ar": "أخي يحب أن ينشغل بالتكنولوجيا."
           }
         ]
       },
@@ -8803,7 +8803,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich gebe dir morgen früh Bescheid.",
-            "ar": "هديك خبر غدًا الصباح."
+            "ar": "سأخبرك غدًا صباحًا."
           },
           {
             "de": "Wissen Sie schon Bescheid über den Termin?",
@@ -8868,9 +8868,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Berg يعني جبل",
-          "Bescheid مش بتتقال للتمني بالشفاء",
-          "Beschädigung يعني تلف أو ضرر"
+          "Berg تعني جبل",
+          "Bescheid لا تُقال للتمني بالشفاء",
+          "Beschädigung تعني تلف أو ضرر"
         ],
         "typ": "wort"
       },
@@ -8913,10 +8913,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "beschrieben يعني موصوف",
+          "beschrieben تعني موصوف",
           "",
-          "berühmt يعني معروف ومشهور",
-          "besorgt مش معناها إن الكرسي مشغول"
+          "berühmt تعني معروف ومشهور",
+          "besorgt لا تعني أن الكرسي مشغول"
         ],
         "typ": "wort"
       },
@@ -8936,10 +8936,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "berichten يعني تنقل خبر",
-          "beschäftigen يعني تعمل أو تهتم بحاجة",
+          "berichten تعني تنقل خبرًا",
+          "beschäftigen تعني تعمل أو تهتم بشيء",
           "",
-          "besitzen يعني تملك"
+          "besitzen تعني تملك"
         ],
         "typ": "wort"
       },
@@ -8959,7 +8959,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "besprachen ماضي بسيط مش Perfekt",
+          "besprachen ماضي بسيط لا Perfekt",
           "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "",
           "مع haben لازم Partizip II"
