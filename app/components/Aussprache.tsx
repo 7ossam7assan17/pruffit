@@ -215,7 +215,7 @@ export default function Aussprache({
 
       {inApp && !error && (
         <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs leading-5 text-amber-900">
-          أنت فاتح الرابط من داخل تطبيق (واتساب أو انستجرام). الميك مش بيشتغل جوه التطبيقات دي — اضغط على «…» فوق
+          أنت فاتح الرابط من داخل تطبيق (واتساب أو انستجرام). الميكروفون لا يعمل داخل هذه التطبيقات — اضغط على «…» فوق
           واختار «افتح في Safari»، وبعدها سجّل من هناك.
         </p>
       )}

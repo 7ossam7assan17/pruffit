@@ -517,7 +517,7 @@ export default function PanelClient() {
 
           {generated.length > 0 && (
             <div className="mt-4 rounded-xl bg-slate-50 p-4">
-              <p className="text-xs text-slate-500">انسخهم الآن — لن يُعرضوا مرة أخرى في الصفحة دي.</p>
+              <p className="text-xs text-slate-500">انسخهم الآن — لن يُعرضوا مرة أخرى في هذه الصفحة.</p>
               <ul dir="ltr" className="mt-2 space-y-2 font-mono text-sm text-slate-800">
                 {generated.map((code) => (
                   <li key={code} className="flex items-center justify-between gap-2">

@@ -199,7 +199,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
             onClick={next}
             className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] sm:w-auto"
           >
-            {index + 1 >= items.length ? "شوف مستواك" : index === 0 ? "واصل 3 أسئلة وشاهد مستواك" : "السؤال التالي"}
+            {index + 1 >= items.length ? "شاهد مستواك" : index === 0 ? "واصل 3 أسئلة وشاهد مستواك" : "السؤال التالي"}
           </button>
         </div>
       )}

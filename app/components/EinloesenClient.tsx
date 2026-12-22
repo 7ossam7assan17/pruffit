@@ -92,7 +92,7 @@ export default function EinloesenClient() {
       </form>
 
       <p className="mt-4 text-xs text-slate-500">
-        الكود يعمل مرة واحدة (أو حسب عدد الاستخدامات المحدد له)، ومش بيتحول لحساب تاني.
+        الكود يعمل مرة واحدة (أو حسب عدد الاستخدامات المحدد له)، ولا يتحول إلى حساب آخر.
       </p>
       <TransferInstructions />
     </main>

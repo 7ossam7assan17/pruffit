@@ -11,9 +11,9 @@ import { myAccess, type Access } from "@/lib/access";
 // The prices come from lib/plans.ts. Card payment is not connected yet, so the
 // page says that plainly and points at the activation code instead.
 
-// الباقة التي تظهر في السطر الأخضر تُقرأ من نفس المصدر اللي بيحدد تاريخ
+// الباقة التي تظهر في السطر الأخضر تُقرأ من نفس المصدر الذي يحدد تاريخ
 // الانتهاء: عدد الأيام الباقية بيتقارن بمدد الباقات المعرّفة في lib/plans.ts،
-// فلو كان الحساب 3 شهور يكتب «3 شهور» مهما كانت القيمة الخام اللي راجعة من الداتابيز.
+// فلو كان الحساب 3 شهور يكتب «3 شهور» مهما كانت القيمة الخام الراجعة من قاعدة البيانات.
 function planFromExpiry(expiresAt?: string): string | null {
   if (!expiresAt) return null;
   const ms = new Date(expiresAt).getTime() - Date.now();

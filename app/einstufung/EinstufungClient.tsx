@@ -246,14 +246,14 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               <div className="flex-1">
                 <h1 className="text-lg font-bold mb-2">امتحان تحديد المستوى</h1>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                  خمسة عشر سؤال من A1 لـB2 في عشر دقايق، من غير تسجيل ومن غير إيميل. السؤال اللي بعده بيتحدد من
-                  إجابتك: صح تطلع أصعب، غلط تنزل أسهل، لحد ما نعرف مستواك الحقيقي. مش امتحان رسمي — ده تقدير سريع
-                  يقولك تبدأ منين وإيه اللي ناقصك.
+                  خمسة عشر سؤال من A1 لـB2 في عشر دقائق، دون تسجيل ودون إيميل. السؤال التالي يتحدد من
+                  إجابتك: صحيحة تصعد أصعب، خاطئة تنزل أسهل، حتى نعرف مستواك الحقيقي. ليس امتحانًا رسميًا — هذا تقدير سريع
+                  يقول لك من أين تبدأ وما الذي ينقصك.
                 </p>
                 <ul className="text-xs text-slate-500 space-y-2 mb-4">
                   <li>• خمسة عشر سؤال بالظبط، أو عشر دقايق، أيهما أقرب.</li>
-                  <li>• مفيش شرح أثناء الأسئلة، وفي الآخر بتشوف كل سؤال وإجابته الصح.</li>
-                  <li>• الحكم على أساس إجاباتك نفسها، مش على تخمين.</li>
+                  <li>• لا يوجد شرح أثناء الأسئلة، وفي الآخر ترى كل سؤال وإجابته الصحيحة.</li>
+                  <li>• الحكم على أساس إجاباتك نفسها، لا على تخمين.</li>
                 </ul>
                 {stored && (
                   <p className="text-xs bg-slate-50 border border-slate-200 rounded-lg p-2 mb-4">
@@ -306,7 +306,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               </div>
             </div>
             <p className="text-xs text-slate-400">
-              مفيش رجوع لسؤال فات — ده اللي بيخلي الاختبار تكيفي وسريع.
+              لا رجوع لسؤال سابق — هذا ما يجعل الاختبار تكيفيًا وسريعًا.
             </p>
           </div>
         )}
@@ -323,7 +323,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 جاوبت صح <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
                 <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة جاوبت فيها
                 <span dir="ltr" className="font-bold"> 3 </span> أسئلة على الأقل بنسبة
-                <span dir="ltr" className="font-bold"> 70٪ </span> أو أكتر، وكل درجة تحتها نصها صح على الأقل.
+                <span dir="ltr" className="font-bold"> 70٪ </span> أو أكثر، وكل درجة تحتها نصفها صحيح على الأقل.
                 {!verdict.enoughData && "عدد الأسئلة قليل، فخذ هذا الرقم كبداية لا حكمًا نهائيًا."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
@@ -347,7 +347,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-4">إيه اللي ناقصك بالظبط</h2>
+              <h2 className="font-bold mb-4">ما الذي ينقصك بالضبط</h2>
               {verdict.weakTopics.length ? (
                 <ul className="space-y-2">
                   {verdict.weakTopics.slice(0, 5).map((item) => (
@@ -358,11 +358,11 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                   ))}
                 </ul>
               ) : (
-                <p className="text-sm text-slate-600">مفيش غلطات في الأسئلة اللي جاتلك — جرّب الاختبار تاني عشان نشوف أعمق.</p>
+                <p className="text-sm text-slate-600">لا أخطاء في الأسئلة التي جاءتك — جرّب الاختبار مرة أخرى لنرى أعمق.</p>
               )}
               <p className="text-xs text-slate-400 mt-2">
-                النقط دي جاية من الأسئلة اللي غلطت فيها بس، كل نقطة جنبها مستوى السؤال.
-                {verdict.weakTopics.length > 5 && ` فيه ${verdict.weakTopics.length - 5} نقط تانية ورا الخمسة دول.`}
+                هذه النقط جاءت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
+                {verdict.weakTopics.length > 5 && ` وفيه ${verdict.weakTopics.length - 5} نقط أخرى بعد هذه الخمسة.`}
               </p>
             </div>
 
@@ -398,7 +398,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-4">الأسئلة اللي جاتلك</h2>
+              <h2 className="font-bold mb-4">الأسئلة التي جاءتك</h2>
               <ul className="space-y-2">
                 {answers.map((answer, index) => {
                   const question = bank.find((item) => item.id === answer.id);

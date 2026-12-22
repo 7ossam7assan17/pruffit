@@ -158,7 +158,7 @@ export default function FehlerClient() {
         <div>
           <h1 className="text-lg font-bold">خريطة الأخطاء</h1>
           <p className="text-xs text-slate-500 mt-2">
-            كل خطأ اتسجل عليك، متصنّف بعدد. التصنيف بقواعد لغوية على تصحيح المصحح نفسه — مش تخمين ولا أرقام مزوّقة.
+            كل خطأ اتسجل عليك، متصنّف بعدد. التصنيف بقواعد لغوية على تصحيح المصحح نفسه — لا تخمين ولا أرقام مزوّقة.
           </p>
         </div>
 
@@ -166,8 +166,8 @@ export default function FehlerClient() {
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
             <Mark className="w-12 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              لسه مفيش أخطاء متسجلة. أول موضوع تكتبه في مصحح Schreiben أو تسجّله في Sprechen، كل تصحيح هيتحول هنا
-              لخريطة بتوريك إيه أكتر نوع غلط بتكرره.
+              لا توجد أخطاء مسجلة بعد. أول موضوع تكتبه في مصحح Schreiben أو تسجّله في Sprechen، كل تصحيح سيتحول هنا
+              لخريطة تُريك أكثر نوع خطأ تكرره.
             </p>
             <Link
               href="/grader"
@@ -187,7 +187,7 @@ export default function FehlerClient() {
                 <div className="flex-1 text-sm">
                   {top ? (
                     <p className="leading-relaxed">
-                      أكتر نوع بتكرره:{" "}
+                      أكثر نوع تكرره:{" "}
                       <span className="font-bold">{CATEGORIES[top.category].ar}</span> —{" "}
                       <span className="font-bold">{top.count}</span> من {total} (
                       {Math.round((top.count / total) * 100)}%).{" "}
@@ -277,7 +277,7 @@ export default function FehlerClient() {
 
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
                 <h2 className="font-bold mb-2">أخطاء الفهم (Lesen و Hören)</h2>
-                <p className="text-xs text-slate-500 mb-4">دي مش أخطاء قواعد، فبتتحسب لوحدها: إجابات غلط في القراءة والاستماع.</p>
+                <p className="text-xs text-slate-500 mb-4">هذه ليست أخطاء قواعد، فتُحسب وحدها: إجابات غلط في القراءة والاستماع.</p>
                 <div className="space-y-2">
                   {(["lesen", "hoeren"] as const).map((section) => (
                     <div key={section} className="flex items-center gap-4 bg-slate-50 rounded-xl px-4 py-2">

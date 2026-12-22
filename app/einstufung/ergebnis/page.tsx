@@ -67,8 +67,8 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
       </div>
 
       <p className="mt-6 text-xs leading-6 text-slate-500">
-        الاختبار تقدير سريع من <span dir="ltr">15</span> سؤال من A1 لـB2، مش امتحان رسمي ومش بديل عن امتحان جوته.
-        النتيجة بتتحسب من عدد الإجابات الصح في كل مستوى، مش من إحساس.
+        الاختبار تقدير سريع من <span dir="ltr">15</span> سؤال من A1 لـB2، ليس امتحانًا رسميًا وليس بديلًا عن امتحان جوته.
+        النتيجة تُحسب من عدد الإجابات الصحيحة في كل مستوى، لا من إحساس.
       </p>
     </main>
   );

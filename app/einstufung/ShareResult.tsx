@@ -124,7 +124,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
       <h2 className="font-bold mb-2">شارك نتيجتك</h2>
       <p className="text-xs text-slate-500 mb-4">
-        صورة فيها مستواك واسم الموقع، أو لينك بيفتح نفس النتيجة.
+        صورة فيها مستواك واسم الموقع، أو رابط يفتح النتيجة نفسها.
       </p>
       <div className="flex flex-wrap gap-2">
         <button
