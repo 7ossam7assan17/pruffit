@@ -84,7 +84,7 @@ export const WORTBILDER: Wortbild[] = [
   // Wohnen
 
   // Arbeit
-  { id: "arbeitszeit", wort: "Arbeitszeit", artikel: "die", plural: "Arbeitszeiten", arabisch: "وقت العمل", niveau: "B1", thema: "arbeit", icon: "uhr", beispiel: "Die Arbeitszeit beginnt um acht Uhr.", beispielAr: "وقت العمل بيبدأ الساعة ثمانية." },
+  { id: "arbeitszeit", wort: "Arbeitszeit", artikel: "die", plural: "Arbeitszeiten", arabisch: "وقت العمل", niveau: "B1", thema: "arbeit", icon: "uhr", beispiel: "Die Arbeitszeit beginnt um acht Uhr.", beispielAr: "وقت العمل يبدأ الساعة الثامنة." },
 
   // Gesundheit
   { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
@@ -93,18 +93,18 @@ export const WORTBILDER: Wortbild[] = [
   { id: "fahrkarte", wort: "Fahrkarte", artikel: "die", plural: "Fahrkarten", arabisch: "تذكرة سفر", niveau: "A2", thema: "reisen", icon: "ticket", beispiel: "Eine Fahrkarte nach München kostet 25 Euro.", beispielAr: "التذكرة لميونخ بـ٢٥ يورو." },
 
   // Ämter
-  { id: "aufenthaltserlaubnis", wort: "Aufenthaltserlaubnis", artikel: "die", plural: "Aufenthaltserlaubnisse", arabisch: "تصريح إقامة", niveau: "B1", thema: "amt", icon: "karte", beispiel: "Meine Aufenthaltserlaubnis läuft im Mai ab.", beispielAr: "تصريح إقامتي بينتهي في مايو." },
+  { id: "aufenthaltserlaubnis", wort: "Aufenthaltserlaubnis", artikel: "die", plural: "Aufenthaltserlaubnisse", arabisch: "تصريح إقامة", niveau: "B1", thema: "amt", icon: "karte", beispiel: "Meine Aufenthaltserlaubnis läuft im Mai ab.", beispielAr: "تصريح إقامتي ينتهي في مايو." },
 
   // Einkaufen
-  { id: "kassenbon", wort: "Kassenbon", artikel: "der", plural: "Kassenbons", arabisch: "إيصال", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Den Kassenbon brauchen Sie beim Umtausch.", beispielAr: "الإيصال هتحتاجه وقت الاستبدال." },
-  { id: "angebot", wort: "Angebot", artikel: "das", plural: "Angebote", arabisch: "عرض", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Diese Woche ist Milch im Angebot.", beispielAr: "الأسبوع ده اللبن عليه عرض." },
+  { id: "kassenbon", wort: "Kassenbon", artikel: "der", plural: "Kassenbons", arabisch: "إيصال", niveau: "A2", thema: "einkaufen", icon: "rechnung", beispiel: "Den Kassenbon brauchen Sie beim Umtausch.", beispielAr: "الإيصال ستحتاجه وقت الاستبدال." },
+  { id: "angebot", wort: "Angebot", artikel: "das", plural: "Angebote", arabisch: "عرض", niveau: "B1", thema: "einkaufen", icon: "prozent", beispiel: "Diese Woche ist Milch im Angebot.", beispielAr: "هذا الأسبوع اللبن عليه عرض." },
 
   // Schule & Kurs
 
   // Alltag
-  { id: "besorgung", wort: "Besorgung", artikel: "die", plural: "Besorgungen", arabisch: "مشاوير", niveau: "B1", thema: "alltag", icon: "tasche", beispiel: "Ich mache noch schnell die Besorgungen.", beispielAr: "هخلص المشاوير بسرعة." },
-  { id: "verkehr", wort: "Verkehr", artikel: "der", plural: "-", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "اليوم المرور كتير في البلد." },
-  { id: "laerm", wort: "Lärm", artikel: "der", plural: "-", arabisch: "إزعاج", niveau: "B1", thema: "alltag", icon: "lautsprecher", beispiel: "Der Lärm von der Straße stört mich.", beispielAr: "إزعاج الشارع بيضايقني." },
+  { id: "besorgung", wort: "Besorgung", artikel: "die", plural: "Besorgungen", arabisch: "مشاوير", niveau: "B1", thema: "alltag", icon: "tasche", beispiel: "Ich mache noch schnell die Besorgungen.", beispielAr: "سأنجز المشاوير بسرعة." },
+  { id: "verkehr", wort: "Verkehr", artikel: "der", plural: "-", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "اليوم المرور كثير في البلد." },
+  { id: "laerm", wort: "Lärm", artikel: "der", plural: "-", arabisch: "إزعاج", niveau: "B1", thema: "alltag", icon: "lautsprecher", beispiel: "Der Lärm von der Straße stört mich.", beispielAr: "إزعاج الشارع يضايقني." },
 ];
 
 // The first eight themes plus the eight exam themes. Both files share one type,
