@@ -15,7 +15,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Im Beruf",
         titelAr: "الحوار ١ — الشغل",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-01a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen, Nora! Hast du endlich eine neue Arbeit gefunden?", ar: "صباح الخير يا نورا! لقيتي شغل جديد أخيراً؟" },
         { speaker: "B", de: "Ja! Ich habe eine Bewerbung geschickt und die Stelle bekommen.", ar: "أيوه! بعت طلب تقديم وأخدت الوظيفة." },
@@ -30,7 +30,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Nach dem Gespräch",
         titelAr: "الحوار ٢ — بعد المقابلة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-01b.webp",
         zeilen: [
         { speaker: "A", de: "Wie war dein erstes Gespräch?", ar: "أول مقابلة كانت إزاي؟" },
         { speaker: "B", de: "Gut, aber ich war sehr nervös.", ar: "حلوة، بس كنت متوتر جداً." },
@@ -80,7 +80,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Im Haus",
         titelAr: "الحوار ١ — الجيران",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-02a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Samy! Wie läuft dein Umzug in die neue Wohnung?", ar: "أهلاً يا سامي! أخبار عزالك للشقة الجديدة إيه؟" },
         { speaker: "B", de: "Sehr gut! Die Möbel stehen schon im Wohnzimmer und im Schlafzimmer.", ar: "كويس جداً! العفش اتحط خلاص في أوضة المعيشة والنوم." },
@@ -95,7 +95,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Der Nachbar von unten",
         titelAr: "الحوار ٢ — جار الدور اللي تحت",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-02b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wohnen Sie im dritten Stock?", ar: "لو سمحت، حضرتك ساكن في الدور التالت؟" },
         { speaker: "A", de: "Ja, seit zwei Wochen.", ar: "أيوه، من أسبوعين." },
