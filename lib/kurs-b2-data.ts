@@ -3805,7 +3805,7 @@ export const KURS_B2: KursLektion[] = [
           "هذا تصريف du",
           "",
           "هذا تصريف ich",
-          "ده تصريف wir/sie"
+          "هذا تصريف wir/sie"
         ],
         "typ": "verb"
       }
@@ -4754,7 +4754,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "",
           "هذا تصريف ich",
           "هذا تصريف du"
@@ -5230,7 +5230,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "هذا تصريف du",
           "",
           "هذا تصريف ich"
@@ -5298,7 +5298,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Trotzdem schützt die Meinungsfreiheit auch kritische Beiträge, sofern sie einen klaren Quellennachweis haben.",
-          "ar": "مع ذلك حرية الرأي بتحمي كمان المقالات النقدية، بشرط يكون ليها إثبات مصدر واضح."
+          "ar": "مع ذلك تحمي حرية الرأي أيضًا المقالات النقدية، بشرط أن يكون لها إثبات مصدر واضح."
         },
         {
           "speaker": "B",
@@ -5313,7 +5313,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Sehr praktisch! Auf dem Unternehmensblog wird heute übrigens über die neue Elternzeit diskutiert.",
-          "ar": "عملي جداً! على مدونة الشركة اليوم على فكرة بيتناقشوا عن إجازة الأبوة/الأمومة الجديدة."
+          "ar": "عملي جدًا! على مدونة الشركة اليوم، بالمناسبة، يتناقشون في إجازة الأبوة/الأمومة الجديدة."
         },
         {
           "speaker": "A",
@@ -5323,12 +5323,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Das war gestern im Magazinbeitrag! Ohne moderne Infrastruktur leidet sogar unsere Reisegewohnheit.",
-          "ar": "ده كان أمس في تقرير المجلة! من غير بنية تحتية حديثة حتى عادة سفرنا بتتضرر."
+          "ar": "هذا كان أمس في تقرير المجلة! من غير بنية تحتية حديثة حتى عادة سفرنا تتضرر."
         },
         {
           "speaker": "A",
           "de": "Jeder Mausklick auf dem Portal speichert Daten — hast du den Datenschutzhinweis genau gelesen?",
-          "ar": "كل نقرة ماوس على البوابة بتحفظ بيانات — قريت تنويه حماية البيانات بدقة؟"
+          "ar": "كل نقرة ماوس على البوابة تحفظ بيانات: هل قرأت تنويه حماية البيانات بدقة؟"
         },
         {
           "speaker": "B",
@@ -5338,7 +5338,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Vernünftig! Ein guter Archivbeitrag liefert oft mehr Ruhe als eine schnelle Pressemitteilung.",
-          "ar": "عاقل! مقال الأرشيف الكويس غالباً بيدي هدوء أكتر من بيان صحفي سريع."
+          "ar": "عاقل! مقال الأرشيف الجيد غالبًا يعطي هدوءًا أكثر من بيان صحفي سريع."
         },
         ]
       },
@@ -5355,7 +5355,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, aber ich sehe das anders.",
-          "ar": "أيوه، بس أنا شايف غير كده."
+          "ar": "نعم، لكنني أرى غير ذلك."
         },
         {
           "speaker": "A",
@@ -5375,7 +5375,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, von einer Studie aus diesem Jahr.",
-          "ar": "أيوه، من دراسة السنة دي."
+          "ar": "نعم، من دراسة هذه السنة."
         },
         {
           "speaker": "A",
@@ -5385,14 +5385,14 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gern, sachlich bleibt es interessanter.",
-          "ar": "بكل سرور، الهدوء بيخلي النقاش أحلى."
+          "ar": "بكل سرور، الهدوء يجعل النقاش أجمل."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "بنستخدم Konjunktiv II في الكلام غير المباشر أو الافتراض: Ich dachte, es ginge um ... (كنت فاكر الموضوع عن...).",
+        "punktAr": "نستخدم Konjunktiv II في الكلام غير المباشر أو الافتراض: Ich dachte, es ginge um ... (كنت أظن أن الموضوع عن...).",
         "beispiele": [
           {
             "de": "Ich dachte, es ginge um die Infrastruktur.",
@@ -5400,29 +5400,29 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Eine seriöse Redaktion würde das nie veröffentlichen.",
-            "ar": "هيئة تحرير جادة عمرها ما تنشر ده."
+            "ar": "هيئة تحرير جادة لا تنشر هذا أبدًا."
           }
         ]
       },
       {
-        "punktAr": "حرف الجر statt (بدلاً من) بياخد Genitiv في اللغة المكتوبة الرسمية (statt des Nachrichtentickers).",
+        "punktAr": "حرف الجر statt (بدلًا من) يأخذ Genitiv في اللغة المكتوبة الرسمية (statt des Nachrichtentickers).",
         "beispiele": [
           {
             "de": "Statt der Pressemitteilung liest er das Radiofeature.",
-            "ar": "بدل البيان الصحفي هو بيسمع/بيقرا التقرير الإذاعي."
+            "ar": "بدل البيان الصحفي هو يسمع/يقرأ التقرير الإذاعي."
           },
           {
             "de": "Statt eines Mausklicks prüft sie zuerst die Quelle.",
-            "ar": "بدل نقرة ماوس هي بتفحص المصدر الأول."
+            "ar": "بدل نقرة ماوس هي تفحص المصدر الأول."
           }
         ]
       },
       {
-        "punktAr": "الفعل ersetzen بياخد حرف الجر durch + Akkusativ (يستبدل حاجة بحاجة).",
+        "punktAr": "الفعل ersetzen يأخذ حرف الجر durch + Akkusativ (يستبدل شيئًا بشيء).",
         "beispiele": [
           {
             "de": "Er ersetzt die Zeitung durch ein Nachrichtenportal.",
-            "ar": "هو بيستبدل الجرنال ببوابة أخبار."
+            "ar": "هو يستبدل الجريدة ببوابة أخبار."
           },
           {
             "de": "Sie hat das Abo durch eine App ersetzt.",
@@ -5435,11 +5435,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Nachrichtenagentur meldet den neuen Termin.",
-            "ar": "وكالة الأنباء بتعلن عن المعاد الجديد."
+            "ar": "وكالة الأنباء تعلن عن الموعد الجديد."
           },
           {
             "de": "Die Pressemitteilung enthält alle wichtigen Fakten.",
-            "ar": "البيان الصحفي بيحتوي على كل الحقائق المهمة."
+            "ar": "البيان الصحفي يحتوي على كل الحقائق المهمة."
           }
         ]
       }
@@ -5499,7 +5499,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Quellenangabe ده توثيق المصدر",
+          "Quellenangabe هذا توثيق المصدر",
           "",
           "Rundfunksendung بث إذاعي أو تلفزيوني",
           "Meinungsfreiheit حق التعبير"
@@ -5545,10 +5545,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "التلاتة التانيين مصطلحات إعلامية ورقمية مش سياحة",
+          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة",
           "",
-          "التلاتة التانيين مصطلحات إعلامية ورقمية مش سياحة",
-          "التلاتة التانيين مصطلحات إعلامية ورقمية مش سياحة"
+          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة",
+          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة"
         ],
         "typ": "wort"
       },
@@ -5591,9 +5591,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الفعل ersetzen بياخد دايماً durch + Akkusativ",
-          "الفعل ersetzen بياخد دايماً durch + Akkusativ",
-          "الفعل ersetzen بياخد دايماً durch + Akkusativ",
+          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
+          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
+          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
           ""
         ],
         "typ": "regel"
@@ -5615,9 +5615,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع بنستخدم Konjunktiv II: ginge",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع بنستخدم Konjunktiv II: ginge",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع بنستخدم Konjunktiv II: ginge"
+          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge",
+          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge",
+          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge"
         ],
         "typ": "regel"
       },
@@ -5637,10 +5637,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "للتعبير الافتراضي مع niemals بنستخدم würde + Infinitiv",
-          "للتعبير الافتراضي مع niemals بنستخدم würde + Infinitiv",
+          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv",
+          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv",
           "",
-          "للتعبير الافتراضي مع niemals بنستخدم würde + Infinitiv"
+          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv"
         ],
         "typ": "regel"
       },
@@ -5707,7 +5707,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "هذا تصريف du",
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "",
           "هذا تصريف ich"
         ],
@@ -5764,37 +5764,37 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du bemerkt, dass der Durchlauferhitzer im Bad nicht mehr richtig heizt?",
-          "ar": "لاحظت إن السخان الفوري في الحمام ما بقاش بيسخّن كويس؟"
+          "ar": "هل لاحظت أن السخان الفوري في الحمام لم يعد يسخّن جيدًا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, wahrscheinlich muss nur eine alte Dichtung ersetzt werden, obwohl die letzte Wartung noch nicht lange her ist.",
-          "ar": "أيوه، غالباً بس جلدة/عازل قديم محتاج يتبدل، رغم إن آخر صيانة مش من زمان."
+          "ar": "نعم، غالبًا مجرد جلدة/عازل قديم يحتاج إلى تبديل، رغم أن آخر صيانة ليست من زمن بعيد."
         },
         {
           "speaker": "A",
           "de": "Gut, dass wir einen gut sortierten Werkzeugkoffer mit Schraubenzieher, Zange und Schraubenschlüssel haben!",
-          "ar": "كويس إن عندنا صندوق عدة مرتب فيه مفك وبنسة ومفتاح ربط!"
+          "ar": "جيد أن لدينا صندوق عدة مرتب فيه مفك وزرجينة ومفتاح ربط!"
         },
         {
           "speaker": "B",
           "de": "Für die neue Lampe brauchen wir außerdem die Bohrmaschine, eine Wasserwaage und das Maßband.",
-          "ar": "للمبة الجديدة هنحتاج كمان الشنيور وميزان المية وشريط القياس."
+          "ar": "للمبة الجديدة سنحتاج أيضًا المثقاب وميزان الماء وشريط القياس."
         },
         {
           "speaker": "A",
           "de": "Pass beim Bohren auf, damit das Dübelloch nicht zu groß wird und kein Kabel getroffen wird!",
-          "ar": "خلي بالك وإنت بتخرّم عشان ثقب الخابور ما يكبرش جدًا وما تضربش أي سلك!"
+          "ar": "احرص وأنت تثقب ألا يكبر ثقب المثقاب كثيرًا وألا تضرب أي سلك!"
         },
         {
           "speaker": "B",
           "de": "Natürlich! Ich nutze danach das Klebeband und prüfe auch gleich den Wasserzähler und den Rauchmelder.",
-          "ar": "طبعاً! هستخدم بعدها اللزق وأراجع بالمرة عداد المية وكاشف الدخان."
+          "ar": "طبعًا! سأستخدم بعدها اللاصق وأراجع في المناسبة عداد الماء وكاشف الدخان."
         },
         {
           "speaker": "A",
           "de": "Auf die regelmäßige Instandhaltung und Energieeffizienz sollte man wirklich achten, um das Haushaltsbudget zu schonen.",
-          "ar": "لازم بجد الواحد يهتم بالصيانة الدورية وكفاءة الطاقة عشان يحافظ على ميزانية البيت."
+          "ar": "يجب حقًا أن يهتم الشخص بالصيانة الدورية وكفاءة الطاقة ليحافظ على ميزانية البيت."
         },
         {
           "speaker": "B",
@@ -5804,29 +5804,29 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du für den Schrank noch einen passenden Inbusschlüssel oder eine kleine Säge?",
-          "ar": "معاك للدولاب لسه مفتاح ألن مناسب ولا منشار صغير؟"
+          "ar": "هل معك للخزانة ما زال مفتاح ألن مناسب أم منشار صغير؟"
         },
         {
           "speaker": "B",
           "de": "Ja, beides liegt unten. Und nach dem Arbeiten machen wir mit Schwamm, Mikrofasertuch und Wischmopp sauber.",
-          "ar": "أيوه، الاتنين تحت. وبعد الشغل هننضف بسفنجة وفوطة ميكروفايبر وممسحة."
+          "ar": "نعم، الاثنان في الأسفل. وبعد العمل سننظف بإسفنجة وفوطة ميكروفايبر وممسحة."
         },
         {
           "speaker": "A",
           "de": "Perfekt! Ein bisschen Spülmittel und ein mildes Reinigungsmittel reichen dann völlig aus.",
-          "ar": "مثالي! قليلًا صابون أطباق ومنظف خفيف هيكفوا ساعتها تماماً."
+          "ar": "مثالي! قليل من صابون الأطباق ومنظف خفيف سيكفيان حينها تمامًا."
         },
         ]
       },
       {
         "titelDe": "Der tropfende Wasserhahn",
-        "titelAr": "الحوار ٢ — الحنفية بتنقط",
+        "titelAr": "الحوار ٢، الحنفية تقطر",
         "bild": "/szenen/b2-13b.webp",
         "zeilen": [
         {
           "speaker": "A",
           "de": "Der Wasserhahn tropft schon wieder.",
-          "ar": "الحنفية بتنقط تاني."
+          "ar": "الحنفية تقطر مرة أخرى."
         },
         {
           "speaker": "B",
@@ -5836,12 +5836,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, er kommt am Donnerstag.",
-          "ar": "أيوه، هيجي الخميس."
+          "ar": "نعم، سيأتي الخميس."
         },
         {
           "speaker": "B",
           "de": "Kostet das viel?",
-          "ar": "ده هيكلف كتير؟"
+          "ar": "هل سيكلف هذا كثيرًا؟"
         },
         {
           "speaker": "A",
@@ -6183,7 +6183,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "هذا تصريف ich",
           "بعد z مش بنضيف s زيادة"
         ],
@@ -8573,7 +8573,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "بعد ß مش بنضيف s زيادة",
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "هذا تصريف ich",
           ""
         ],
@@ -9048,7 +9048,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "ده تصريف wir/sie",
+          "هذا تصريف wir/sie",
           "",
           "هذا تصريف ich",
           "هذا تصريف du"
