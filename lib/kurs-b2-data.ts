@@ -134,7 +134,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Welche Gehaltsvorstellung haben Sie?",
-          "ar": "توقعك للمرتب ماذا؟"
+          "ar": "ما توقعك للمرتب؟"
         },
         {
           "speaker": "B",
@@ -2499,7 +2499,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie hoch soll die Summe sein?",
-          "ar": "المبلغ قد ماذا؟"
+          "ar": "ما المبلغ قد؟"
         },
         {
           "speaker": "B",
@@ -5360,7 +5360,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was ist dein Gegenargument?",
-          "ar": "حجتك المضادة ماذا؟"
+          "ar": "ما حجتك المضادة؟"
         },
         {
           "speaker": "B",
@@ -7760,7 +7760,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie alt ist das Gebäude?",
-          "ar": "المبنى عمره قد ماذا؟"
+          "ar": "ما المبنى عمره قد؟"
         },
         {
           "speaker": "B",

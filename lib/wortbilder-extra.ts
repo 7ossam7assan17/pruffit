@@ -7,7 +7,7 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   // Essen
   { id: "gemuese", wort: "Gemüse", artikel: "das", plural: "-", arabisch: "خضار", niveau: "A2", thema: "essen", icon: "gemuese", beispiel: "Frisches Gemüse ist auf dem Markt billiger.", beispielAr: "الخضار الطازة أرخص في السوق." },
   { id: "obst", wort: "Obst", artikel: "das", plural: "-", arabisch: "فاكهة", niveau: "A2", thema: "essen", icon: "obst", beispiel: "Zum Frühstück esse ich immer Obst.", beispielAr: "في الفطور نأكل فاكهة دائمًا." },
-  { id: "getraenk", wort: "Getränk", artikel: "das", plural: "Getränke", arabisch: "مشروب", niveau: "A2", thema: "essen", icon: "getraenk", beispiel: "Welches Getränk möchten Sie?", beispielAr: "تحب تشرب ماذا؟" },
+  { id: "getraenk", wort: "Getränk", artikel: "das", plural: "Getränke", arabisch: "مشروب", niveau: "A2", thema: "essen", icon: "getraenk", beispiel: "Welches Getränk möchten Sie?", beispielAr: "ما تحب تشرب؟" },
 
   // Verkehr
 

@@ -2091,7 +2091,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "قال كل طرق الدفع كويسة ومناسبة لماذا.",
+        "explanation_ar": "قال إن كل طرق الدفع جيدة ومناسبة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

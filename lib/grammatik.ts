@@ -1619,7 +1619,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Kannst du mir bitte kurz das Salz geben?", ar: "هل يمكن أن تعطيني الملح قليلًا من فضلك؟" },
       { de: "Ich sehe ihn jeden Morgen an der Haltestelle.", ar: "أنا بشوفه كل يوم الصباح في المحطة." },
       { de: "Wir helfen euch gern beim Umzug.", ar: "نحن سنساعدكم بكل سرور في النقل." },
-      { de: "Wie gefällt dir meine neue Brille?", ar: "ماذا رأيك في نضارتي الجديدة؟" },
+      { de: "Wie gefällt dir meine neue Brille?", ar: "ما رأيك في نضارتي الجديدة؟" },
     ],
     uebungen: [],
   },

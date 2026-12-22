@@ -46,9 +46,9 @@ const AUFGABEN: Aufgabe[] = [
       "Sie möchten mit Ihrer Partnerin ein Fest für die Nachbarn planen. Sprechen Sie über Ort, Zeit, Essen und wer was mitbringt.",
     sekunden: 120,
     redemittel: [
-      { de: "was hältst du von", ar: "ماذا رأيك في" },
+      { de: "was hältst du von", ar: "ما رأيك في" },
       { de: "ich schlage vor", ar: "أنا أقترح" },
-      { de: "wie wäre es mit", ar: "ماذا رأيك لو" },
+      { de: "wie wäre es mit", ar: "ما رأيك لو" },
       { de: "das finde ich gut", ar: "هذا يعجبني" },
       { de: "einverstanden", ar: "موافق" },
       { de: "sollen wir", ar: "تحب نعمل" },

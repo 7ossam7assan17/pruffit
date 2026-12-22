@@ -116,7 +116,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Wir wollen heute draußen essen.", ar: "إحنا عايزين ناكل خارج اليوم." }],
     1: [{ de: "Die Antwort ist richtig.", ar: "الإجابة صح." }],
     2: [{ de: "Ich muss den Vertrag heute unterschreiben.", ar: "لازم أمضي العقد اليوم." }],
-    3: [{ de: "Was für ein Getränk möchten Sie?", ar: "حضرتك تريد أن تشرب ماذا؟" }],
+    3: [{ de: "Was für ein Getränk möchten Sie?", ar: "ما حضرتك تريد أن تشرب؟" }],
   },
   "a1-19": {
     0: [{ de: "Wir gratulieren dir zur Hochzeit.", ar: "نهنئك على الزواج." }],

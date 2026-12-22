@@ -21,7 +21,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Ja! Ich habe eine Bewerbung geschickt und die Stelle bekommen.", ar: "أيوه! بعت طلب تقديم وأخدت الوظيفة." },
         { speaker: "A", de: "Herzlichen Glückwunsch! In welcher Firma und welchem Büro arbeitest du?", ar: "ألف مبروك! ستشتغلي في أنهي شركة وأنهي مكتب؟" },
         { speaker: "B", de: "In einem großen Reisebüro. Mein Chef und meine Chefin sind sehr nett.", ar: "في شركة سياحة كبيرة. مديري ومديرتي لطاف جداً." },
-        { speaker: "A", de: "Wie ist dein Gehalt?", ar: "مرتبك عامل ماذا؟" },
+        { speaker: "A", de: "Wie ist dein Gehalt?", ar: "ما مرتبك عامل؟" },
         { speaker: "B", de: "Das Gehalt ist fair.", ar: "المرتب عادل." },
         { speaker: "A", de: "Und hast du schon einen Vertrag?", ar: "وهل مضيتِ العقد بالفعل؟" },
         { speaker: "B", de: "Ja, ich habe ihn gestern unterschrieben.", ar: "أيوه، مضيته أمس." },
@@ -82,7 +82,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — الجيران",
         bild: "/szenen/a2-02a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Samy! Wie läuft dein Umzug in die neue Wohnung?", ar: "أهلاً يا سامي! أخبار عزالك للشقة الجديدة ماذا؟" },
+        { speaker: "A", de: "Hallo Samy! Wie läuft dein Umzug in die neue Wohnung?", ar: "ما أهلاً يا سامي! أخبار عزالك للشقة الجديدة؟" },
         { speaker: "B", de: "Sehr gut! Die Möbel stehen schon im Wohnzimmer und im Schlafzimmer.", ar: "جيد جدًا! الأثاث وُضع بالفعل في غرفة المعيشة والنوم." },
         { speaker: "A", de: "Super! Wie hoch ist die Miete jeden Monat?", ar: "ممتاز! الإيجار كم كل شهر؟" },
         { speaker: "B", de: "Siebenhundert Euro mit Heizung. Das Zimmer hat auch einen hellen Balkon.", ar: "سبعمية يورو بالتدفئة. الأوضة فيها شرفة منورة كمان." },
@@ -293,7 +293,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Dann brauchen Sie einen neuen Termin.", ar: "إذن يحتاج موعدًا جديدًا." },
         { speaker: "B", de: "Geht das auch online?", ar: "هل ينفع عبر الإنترنت؟" },
         { speaker: "A", de: "Ja, über die Webseite.", ar: "أيوه، من الموقع." },
-        { speaker: "B", de: "Und was muss ich mitbringen?", ar: "ولازم أجيب ماذا؟" },
+        { speaker: "B", de: "Und was muss ich mitbringen?", ar: "ما ولازم أجيب؟" },
         { speaker: "A", de: "Ein Foto und das alte Dokument.", ar: "صورة والورقة القديمة." },
         { speaker: "B", de: "Danke für die Hilfe.", ar: "شكراً على المساعدة." },
         { speaker: "A", de: "Gern, einen schönen Tag!", ar: "العفو، يوم سعيد!" },
@@ -420,7 +420,7 @@ export const KURS_A2: KursLektion[] = [
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist der Check-in?", ar: "لو سمحت، التشيك إن أين؟" },
         { speaker: "A", de: "Halle zwei, Schalter vier.", ar: "صالة اثنين، شباك أربعة." },
-        { speaker: "B", de: "Danke. Wie viel Gepäck darf ich mitnehmen?", ar: "شكراً. أقدر آخد شنط قد ماذا؟" },
+        { speaker: "B", de: "Danke. Wie viel Gepäck darf ich mitnehmen?", ar: "ما شكراً. أقدر آخد شنط قد؟" },
         { speaker: "A", de: "Dreiundzwanzig Kilo.", ar: "ثلاثة وعشرين كيلو." },
         { speaker: "B", de: "Und wann beginnt das Boarding?", ar: "والطيران يبدأ متى؟" },
         { speaker: "A", de: "Um vierzehn Uhr dreißig.", ar: "الساعة الثانية واثنتين وثلاثين بعد الظهر." },
@@ -687,7 +687,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأفعال القوية essen (hat gegessen) و vergessen (hat vergessen) لا تأخذ ge مع vergessen.", beispiele: [{ de: "Ich habe heute Mittag Fisch gegessen.", ar: "أكلت سمك اليوم الضهر." }, { de: "Er hat seinen Kaffee leider vergessen.", ar: "هو للأسف نسي قهوته." }] },
-      { punktAr: "فعل schmecken يأتي مع Dativ (mir / dir / ihm) لتقول إن الأكل يعجبني.", beispiele: [{ de: "Das Hähnchen schmeckt mir sehr gut.", ar: "الفراخ طعمها عاجبني جداً." }, { de: "Wie schmeckt dir der frische Kuchen?", ar: "ماذا رأيك في طعم الكيك الطازة؟" }] },
+      { punktAr: "فعل schmecken يأتي مع Dativ (mir / dir / ihm) لتقول إن الأكل يعجبني.", beispiele: [{ de: "Das Hähnchen schmeckt mir sehr gut.", ar: "الفراخ طعمها عاجبني جداً." }, { de: "Wie schmeckt dir der frische Kuchen?", ar: "ما رأيك في طعم الكيك الطازة؟" }] },
       { punktAr: "مقارنة: das Gemüse (الخضار) و das Obst (الفاكهة) أسماء مفردة ولا تُجمع عادة.", beispiele: [{ de: "Wir kaufen jeden Tag frisches Gemüse.", ar: "نشتري كل يوم خضار طازة." }, { de: "Obst ist gesund für den Körper.", ar: "الفاكهة صحية للجسم." }] },
       { punktAr: "الفعل trinken ماضيه التام hat getrunken، و essen ماضيه التام hat gegessen.", beispiele: [{ de: "Sie hat ein Glas Wasser getrunken.", ar: "هي شربت كوب ماء." }, { de: "Habt ihr schon etwas gegessen?", ar: "هل أكلتم شيئًا بالفعل؟" }] },
     ],
@@ -790,7 +790,7 @@ export const KURS_A2: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Paul! Welches Datum haben wir für den wichtigen Termin?", ar: "أهلاً يا بول! ماذا التاريخ الخاص بـ الميعاد المهم؟" },
         { speaker: "B", de: "Nächsten Freitag um zehn Uhr. Hoffentlich habe ich keine Verspätung!", ar: "الجمعة الجاية الساعة عشرة. يا رب ميكونش عندي تأخير!" },
-        { speaker: "A", de: "Sei bitte pünktlich! Wie lange wird das Gespräch dauern?", ar: "خليك في ميعادك لو سمحت! المقابلة ستأخذ وقت قد ماذا؟" },
+        { speaker: "A", de: "Sei bitte pünktlich! Wie lange wird das Gespräch dauern?", ar: "ما خليك في ميعادك لو سمحت! المقابلة ستأخذ وقت قد؟" },
         { speaker: "B", de: "Ungefähr eine Stunde. Danach habe ich endlich etwas Freizeit.", ar: "حوالي ساعة. بعدها أخيراً عندي قليلًا وقت فراغ." },
         { speaker: "A", de: "Hast du auch eine Einladung zur Hochzeit am Samstag?", ar: "عندك دعوة للفرح يوم السبت كمان؟" },
         { speaker: "B", de: "Ja, ich freue mich! Ich habe dir gerade eine Mail mit dem Link geschickt.", ar: "أيوه، مبسوط! بعتلك الآن إيميل باللينك." },
@@ -815,7 +815,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعل dauern يأخذ معاه وقت (eine Stunde، zwei Tage) ومعناه يستغرق.", beispiele: [{ de: "Die Fahrt dauert genau eine Stunde.", ar: "الرحلة تأخذ ساعة بالظبط." }, { de: "Wie lange dauert die Hochzeit?", ar: "الفرح يأخذ وقت قد ماذا؟" }] },
+      { punktAr: "الفعل dauern يأخذ معاه وقت (eine Stunde، zwei Tage) ومعناه يستغرق.", beispiele: [{ de: "Die Fahrt dauert genau eine Stunde.", ar: "الرحلة تأخذ ساعة بالظبط." }, { de: "Wie lange dauert die Hochzeit?", ar: "ما الفرح يأخذ وقت قد؟" }] },
       { punktAr: "الفرق بين die Verspätung (التأخير) و pünktlich (في الميعاد بالظبط).", beispiele: [{ de: "Der Zug hat zehn Minuten Verspätung.", ar: "القطار متأخر عشر دقايق." }, { de: "Wir kommen immer pünktlich zum Termin.", ar: "نصل دايماً للميعاد في وقتنا." }] },
       { punktAr: "للسؤال عن التاريخ نقول Welches Datum...؟ أو Der Wievielte...؟", beispiele: [{ de: "Welches Datum ist heute eigentlich?", ar: "تاريخ اليوم ماذا أصلاً؟" }, { de: "Wir haben den zwölften März.", ar: "اليوم اثنا عشر مارس." }] },
       { punktAr: "كلمة Lust تأتي مع haben + auf + Akkusativ (عندك مزاج لـ...).", beispiele: [{ de: "Hast du Lust auf einen Kaffee?", ar: "عندك مزاج لقهوة؟" }, { de: "Ich habe große Lust auf Urlaub.", ar: "عندي مزاج كبير لإجازة." }] },
@@ -867,7 +867,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ٢ — نشرة الجو",
         bild: "/szenen/a2-14b.webp",
         zeilen: [
-        { speaker: "A", de: "Wie wird das Wochenende?", ar: "الويك إند سيبقى ماذا؟" },
+        { speaker: "A", de: "Wie wird das Wochenende?", ar: "ما الويك إند سيبقى؟" },
         { speaker: "B", de: "Am Samstag sonnig, am Sonntag Regen.", ar: "السبت شمس، والأحد مطر." },
         { speaker: "A", de: "Wie warm wird es?", ar: "الحرارة ستوصل كم؟" },
         { speaker: "B", de: "Bis zweiundzwanzig Grad.", ar: "حتى اثنتين وعشرين درجة." },

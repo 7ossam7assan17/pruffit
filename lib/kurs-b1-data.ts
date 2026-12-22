@@ -135,7 +135,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Welche Erfahrung bringen Sie mit?",
-          "ar": "عندك خبرة ماذا؟"
+          "ar": "ما عندك خبرة؟"
         },
         {
           "speaker": "B",
@@ -596,7 +596,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nur einen Teil. Was ist passiert?",
-          "ar": "جزء فقط. حصل ماذا؟"
+          "ar": "ما جزء فقط. حصل؟"
         },
         {
           "speaker": "A",
@@ -1082,7 +1082,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Was kann ich tun?",
-          "ar": "أعمل ماذا؟"
+          "ar": "ما أعمل؟"
         },
         {
           "speaker": "A",
@@ -2991,7 +2991,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie groß ist sie?",
-          "ar": "مساحتها قد ماذا؟"
+          "ar": "ما مساحتها قد؟"
         },
         {
           "speaker": "B",
@@ -5852,7 +5852,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Du siehst glücklich aus. Was ist passiert?",
-          "ar": "شكلك مبسوط. حصل ماذا؟"
+          "ar": "ما شكلك مبسوط. حصل؟"
         },
         {
           "speaker": "B",
@@ -8247,7 +8247,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was ist falsch?",
-          "ar": "ماذا الغلط؟"
+          "ar": "ما الغلط؟"
         },
         {
           "speaker": "B",
@@ -9179,7 +9179,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie lange lebst du schon hier?",
-          "ar": "ساكن هنا من قد ماذا؟"
+          "ar": "ما ساكن هنا من قد؟"
         },
         {
           "speaker": "B",
@@ -9199,7 +9199,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und was fehlt dir?",
-          "ar": "وناقصك ماذا؟"
+          "ar": "ما وناقصك؟"
         },
         {
           "speaker": "B",
