@@ -978,7 +978,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Stadt",
         titelAr: "الحوار ١ — خريطة المدينة",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-16a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Kennen Sie diese Hauptstadt gut? Ich suche das Rathaus.", ar: "نهارك سعيد! حضرتك تعرف العاصمة دي كويس؟ بدور على مبنى البلدية." },
         { speaker: "B", de: "Ja! Schauen Sie hier auf den Stadtplan. Es liegt am großen Platz.", ar: "أيوه! بص هنا على خريطة المدينة. موجود في الميدان الكبير." },
@@ -993,7 +993,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Der Weg zum Museum",
         titelAr: "الحوار ٢ — الطريق للمتحف",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-16b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist das Museum?", ar: "لو سمحت، المتحف فين؟" },
         { speaker: "A", de: "Gehen Sie über die Brücke.", ar: "عدّي الكوبري." },
