@@ -529,7 +529,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Geld und Bank",
         titelAr: "الحوار ١ — موعد في البنك",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-09a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich möchte einen Termin bei der Bank vereinbaren.", ar: "نهارك سعيد! عايز أتفق على ميعاد في البنك." },
         { speaker: "B", de: "Sehr gerne! Geht es um ein neues Konto oder einen Kredit?", ar: "بكل سرور! الموضوع عن حساب جديد ولا قرض؟" },
@@ -544,7 +544,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Am Geldautomaten",
         titelAr: "الحوار ٢ — عند الماكينة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-09b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحت، ماكينة الفلوس فين؟" },
         { speaker: "A", de: "Direkt neben dem Eingang.", ar: "على طول جنب المدخل." },
