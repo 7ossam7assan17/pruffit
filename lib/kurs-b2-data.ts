@@ -2427,7 +2427,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Bank und Versicherung (2)",
         "titelAr": "الحوار ١ — القرض",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-06a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -2489,7 +2489,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der Kredit",
         "titelAr": "الحوار ٢ — القرض والفوائد",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-06b.webp",
         "zeilen": [
         {
           "speaker": "B",
