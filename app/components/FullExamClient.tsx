@@ -382,7 +382,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         detail: `${correct} من ${items.length} صح`,
         note:
           items.length !== 30
-            ? `الورقة الرسمية 30 سؤال؛ دي ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} مش موجودة)` : ""}`
+            ? `الورقة الرسمية 30 سؤال؛ هذه ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} غير موجودة)` : ""}`
             : undefined,
       },
     ]);
@@ -417,7 +417,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         detail: items.length ? `${correct} من ${items.length} صح` : "لا يوجد نص متاح",
         note:
           emptyParts.length || items.length !== 30
-            ? `الورقة الرسمية 30 سؤال على 4 أجزاء؛ الامتحان ده ${items.length} سؤال${
+            ? `الورقة الرسمية 30 سؤال على 4 أجزاء؛ هذا الامتحان ${items.length} سؤال${
                 emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} ناقصة)` : ""
               }`
             : undefined,
@@ -759,7 +759,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           PrüfFit
         </Link>
         {stage !== "intro" ? (
-          <span className="text-xs text-slate-500">الامتحان بالوقت — سيب الصفحة مفتوحة لحد ما تخلص.</span>
+          <span className="text-xs text-slate-500">الامتحان بالوقت — اترك الصفحة مفتوحة حتى تنتهي.</span>
         ) : (
           <Link href="/" className="inline-flex min-h-11 items-center px-2 text-xs font-medium text-slate-600 hover:text-[var(--green)]">
             رجوع للصفحة الرئيسية
@@ -771,11 +771,11 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           <p className="text-sm font-bold text-rose-900">خرجت من وضع الشاشة الكاملة</p>
           <p className="mt-1 text-xs leading-6 text-rose-800">
             الامتحان في جوته بيتعمل في قاعة واحدة قدام مراقب. الخروج من الشاشة الكاملة بيتسجل في تقرير
-            المحاولة دي.
+            هذه المحاولة.
             {EXIT_LIMIT > 0 && (
               <>
-                {" "}ده الخروج رقم <bdi dir="ltr">{proctor.exits}</bdi> من <bdi dir="ltr">{EXIT_LIMIT}</bdi> —
-                الخروج اللي بعده المحاولة بتتقفل وبتتسلّم تلقائي.
+                {" "}هذا الخروج رقم <bdi dir="ltr">{proctor.exits}</bdi> من <bdi dir="ltr">{EXIT_LIMIT}</bdi> —
+                الخروج التالي تُغلق المحاولة وتُسلَّم تلقائيًا.
               </>
             )}{" "}
             ارجع للشاشة الكاملة وكمّل.
@@ -792,7 +792,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
       {proctorActive && !proctor.fullscreenLost && (
         <p className="mb-4 rounded-xl bg-slate-50 px-4 py-2 text-xs text-slate-600">
-          وضع الامتحان شغال: الشاشة الكاملة إجبارية، والنسخ واللصق والكليك اليمين مقفولين جوه الورقة.
+          وضع الامتحان شغال: الشاشة الكاملة إجبارية، والنسخ واللصق والكليك اليمين مغلقة داخل الورقة.
           {EXIT_LIMIT > 0 ? ` بعد ${EXIT_LIMIT} خروجات المحاولة بتتقفل.` : ""}
         </p>
       )}
@@ -865,11 +865,11 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             ))}
           </ol>
           <p className="mt-4 text-sm text-slate-600">
-            أوقات الأجزاء دي أوقات جوته الرسمية: القراءة 5 أجزاء، كل جزء بوقته، والاستماع{" "}
+            أوقات هذه الأجزاء هي أوقات جوته الرسمية: القراءة 5 أجزاء، كل جزء بوقته، والاستماع{" "}
             {MODULE_MINUTES.hoeren} دقيقة على بعض، والكتابة {MODULE_MINUTES.schreiben[level]} دقيقة، والمحادثة{" "}
-            {MODULE_MINUTES.sprechen} دقيقة. تقسيم الدقايق جوه الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
-            الرسمي، ومش منشور في مصدر جوته. القراءة والاستماع بيتصححوا لوحدهم، والكتابة والمحادثة بيصححهم Frau Leil على
-            معايير جوته. النجاح في كل جزء لوحده من 60 من 100 — ودي علامة جوته الرسمية.
+            {MODULE_MINUTES.sprechen} دقيقة. تقسيم الدقائق داخل الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
+            الرسمي، وغير منشور في مصدر جوته. القراءة والاستماع يُصححان وحدهما، والكتابة والمحادثة يصححهما Frau Leil على
+            معايير جوته. النجاح في كل جزء وحده من 60 من 100 — وهذه علامة جوته الرسمية.
           </p>
           <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           {access && access.plan === "free" && (
@@ -889,7 +889,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           {hasPending && (
             <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4">
               <p className="text-sm text-amber-900">
-                عندك محاكاة مؤجلة: الأقسام اللي خلصتها محفوظة، وناقص جزء المحادثة بس.
+                عندك محاكاة مؤجلة: الأقسام التي أنجزتها محفوظة، وينقص جزء المحادثة فقط.
               </p>
               <button
                 onClick={resumePendingSpeaking}
@@ -920,7 +920,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       {resumed && stage !== "intro" && stage !== "report" && (
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-4 py-2">
           <p className="text-xs font-semibold text-[var(--green)]">
-            كمّلت من النقطة اللي وقفت عندها، والعداد ماشي على الوقت المتبقي.
+            واصلت من النقطة التي توقفت عندها، والعداد يمضي على الوقت المتبقي.
           </p>
           <button
             type="button"
@@ -949,7 +949,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            إجمالي القراءة في الامتحان ده {lesenItemTotal} سؤال على 5 أجزاء. الورقة الرسمية 30 سؤال.
+            إجمالي القراءة في هذا الامتحان {lesenItemTotal} سؤال على 5 أجزاء. الورقة الرسمية 30 سؤال.
           </p>
           {lesenGroup.missing && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{lesenGroup.missing}</p>
@@ -1022,14 +1022,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             كل نص بيتشغّل مرتين بالكتير، زي الامتحان. وقت الاستماع كله {MODULE_MINUTES.hoeren} دقيقة.
           </p>
           <p className="text-xs text-slate-500">
-            إجمالي الاستماع في الامتحان ده {hoerenItemTotal} سؤال على 4 أجزاء.
+            إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على 4 أجزاء.
             {hoerenVoiceTotal > 0
-              ? ` وفيه ${hoerenVoiceTotal} سؤال فيهم التسجيل لسه مش مرفوع، فبنقراهم بصوت الجهاز وبيتحسبوا في الدرجة زي الباقي.`
+              ? ` وفيه ${hoerenVoiceTotal} سؤال لم يُرفع تسجيلها بعد، فنقرأها بصوت الجهاز وتُحسب في الدرجة مثل الباقي.`
               : " الورقة الرسمية 30 سؤال."}
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              خلص وقت الجزء ده. كمّل للجزء اللي بعده.
+              انتهى وقت هذا الجزء. واصل إلى الجزء التالي.
             </p>
           )}
           {hoerenGroup.missing && (
@@ -1037,7 +1037,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           )}
           {hoerenGroup.texts.some((text) => hoerenGroup.voiceOnly.includes(text.id)) && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني بسرعة ثابتة (مرتين بالكتير زي الامتحان). الصوت ده مش تسجيل جوته.
+              تسجيل هذا النص لم يُرفع على الموقع بعد، فنقرأه لك بصوت الجهاز الألماني بسرعة ثابتة (مرتين على الأكثر مثل الامتحان). هذا الصوت ليس تسجيل جوته.
             </p>
           )}
           {hoerenGroup.texts.map((text) => {
@@ -1144,11 +1144,11 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            الكتابة في الامتحان ده {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "3 مهام" : "مهمتين"}.
+            الكتابة في هذا الامتحان {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "3 مهام" : "مهمتين"}.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              خلص وقت المهمة دي. كمّل للمهمة اللي بعدها.
+              انتهى وقت هذه المهمة. واصل إلى المهمة التالية.
             </p>
           )}
           {schreibenTask ? (
@@ -1218,7 +1218,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              خلص وقت الجزء ده. كمّل للجزء اللي بعده.
+              انتهى وقت هذا الجزء. واصل إلى الجزء التالي.
             </p>
           )}
           {sprechenPart && (
