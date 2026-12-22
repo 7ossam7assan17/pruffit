@@ -1476,7 +1476,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Vereine und Engagement",
         "titelAr": "الحوار ١ — الجمعية",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-04a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -1538,7 +1538,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die erste Sitzung",
         "titelAr": "الحوار ٢ — أول اجتماع",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-04b.webp",
         "zeilen": [
         {
           "speaker": "A",
