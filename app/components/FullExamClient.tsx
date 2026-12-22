@@ -1181,7 +1181,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </div>
           ) : (
             <p className="rounded-2xl border border-dashed border-slate-300 p-4 text-slate-600">
-              مفيش مهمة كتابة للمستوى ده.
+              لا توجد مهمة كتابة لهذا المستوى.
             </p>
           )}
           <button
@@ -1214,7 +1214,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            المحادثة في الامتحان ده {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "3 أجزاء" : "جزئين"}.
+            المحادثة في هذا الامتحان {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "3 أجزاء" : "جزئين"}.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
@@ -1229,8 +1229,8 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               </p>
               <p className="mt-2 text-sm text-slate-700">{sprechenPart.noteAr}</p>
               <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs leading-6 text-amber-900">
-                علشان الجزء ده يتصحح، لازم تسمح للمتصفح بالمايك لما يطلبه. لو رفضت الإذن أو مفيش مايك، تقدر تعدّي
-                الجزء، بس مش هيتحسب في التقرير.
+                لكي يُصحح هذا الجزء، يجب أن تسمح للمتصفح بالمايك حين يطلبه. إن رفضت الإذن أو لم يوجد مايك، يمكنك تجاوز
+                الجزء، لكنه لن يُحتسب في التقرير.
               </p>
               <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1259,7 +1259,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   ))}
                 </ul>
                 <p className="mt-2 text-xs text-slate-500">
-                  الممتحن بيسأل والأسئلة مكتوبة قدامك، وردّك بيتسجل بعدها. لو المتصفح مش بينطق ألماني، اقرا
+                  الممتحن يسأل والأسئلة مكتوبة أمامك، وردّك يُسجل بعدها. إن كان المتصفح لا ينطق الألمانية، اقرأ
                   الأسئلة ورد عليها بصوت عالي.
                 </p>
               </div>
@@ -1286,7 +1286,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                   }
                   className="rounded-xl border border-slate-300 px-4 py-2 text-slate-700"
                 >
-                  عدّي الجزء ده
+                  تجاوز هذا الجزء
                 </button>
                 <button
                   onClick={postponeSpeaking}
@@ -1302,7 +1302,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               )}
               {sprechenScores[sprechenPart.key] === null && (
                 <p className="mt-4 rounded-xl bg-slate-100 p-4 text-sm text-slate-700">
-                  الجزء ده من غير تسجيل.
+                  هذا الجزء دون تسجيل.
                 </p>
               )}
               {busy && <p className="mt-4 text-sm text-slate-600">{busy}</p>}
@@ -1360,7 +1360,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                       <td className="p-4 font-mono">{points === null ? "—" : `${points}/100`}</td>
                       <td className="p-4">
                         {points === null ? (
-                          <span className="text-slate-500">مش متصحح</span>
+                          <span className="text-slate-500">غير مصحح</span>
                         ) : points >= PASS_MARK ? (
                           <span className="font-semibold text-emerald-700">فوق حد النجاح في التدريب</span>
                         ) : (
@@ -1378,7 +1378,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
             <p>
-              درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — دي
+              درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — هذه
               متوسط أجزائك، وحد النجاح الرسمي 60 من 100 في كل جزء على حدة.
             </p>
             <p className="mt-2 text-xs text-slate-500">
@@ -1387,19 +1387,19 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
-                الورقة الرسمية فيها 30 سؤال في القراءة و30 في الاستماع. الأرقام فوق هي اللي متاح على المنصة
-                النهاردة، والباقي متسجل على الجزء اللي ناقصه محتوى. النتيجة تقدير تدريب، مش درجة رسمية.
+                الورقة الرسمية فيها 30 سؤال في القراءة و30 في الاستماع. الأرقام أعلاه هي المتاح على المنصة
+                اليوم، والباقي مسجل على الجزء الذي ينقصه محتوى. النتيجة تقدير تدريب، ليست درجة رسمية.
               </p>
             )}
             <p className="mt-2 text-xs text-slate-500">
-              دي نسبة الإجابات الصح في الورقة دي، مش نقاط جوته الرسمية. النتيجة تقدير تدريب، مش درجة رسمية.
+              هذه نسبة الإجابات الصحيحة في هذه الورقة، لا نقاط جوته الرسمية. النتيجة تقدير تدريب، ليست درجة رسمية.
             </p>
             {results.some((item) => item.key === "sprechen" && item.detail === "المحادثة مؤجلة") && (
               <button
                 onClick={resumePendingSpeaking}
                 className="mt-4 w-full rounded-xl bg-amber-600 py-4 font-semibold text-white"
               >
-                كمّل المحادثة دلوقتي
+                واصل المحادثة الآن
               </button>
             )}
             <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
@@ -1412,7 +1412,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               </p>
               <p className="mt-1 text-xs leading-6 text-rose-800">
                 خرجت <bdi dir="ltr">{proctorSummary.exits}</bdi> مرة، والحد المسموح{" "}
-                <bdi dir="ltr">{EXIT_LIMIT}</bdi>. المحاولة اتسلّمت تلقائي بالأجزاء اللي خلصتها، ومحتاجة
+                <bdi dir="ltr">{EXIT_LIMIT}</bdi>. المحاولة سُلّمت تلقائيًا بالأجزاء التي أنجزتها، وتحتاج
                 مراجعة بشرية قبل ما تتحسب.
               </p>
             </div>
@@ -1420,7 +1420,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="text-sm font-bold text-slate-900">المراقبة في المحاولة دي</h3>
+              <h3 className="text-sm font-bold text-slate-900">المراقبة في هذه المحاولة</h3>
               <span
                 className={`rounded-full px-3 py-1 text-xs font-bold ${
                   proctorSummary.needsReview ? "bg-amber-100 text-amber-800" : "bg-[var(--icon-bg)] text-[var(--green)]"
@@ -1456,14 +1456,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
             {proctorSummary.tooFast && (
               <p className="mt-2 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">
-                فيه عدد كبير من الإجابات في أقل من ثانيتين ونص للسؤال. ده مش مستحيل لو الطالب خمّن، بس
-                الشكل ده بيتعلّم للمراجعة.
+                هناك عدد كبير من الإجابات في أقل من ثانيتين ونصف للسؤال. هذا ليس مستحيلًا إن خمّن الطالب، لكن
+                هذا الشكل يُعلَّم للمراجعة.
               </p>
             )}
 
             <p className="mt-3 border-t border-slate-200 pt-2 text-xs leading-6 text-slate-500">
-              ده بيسجل اللي بيحصل على الجهاز ده: الخروج من الشاشة، تبديل التابات، ومحاولات النسخ. مش بيمنع
-              موبايل جنب اللاب أو جهاز تاني أو حد قاعد جنبه — الحاجات دي محتاجة مراقب بشري.
+              هذا يسجل ما يحدث على هذا الجهاز: الخروج من الشاشة، تبديل التابات، ومحاولات النسخ. لا يمنع
+              هاتف بجانب الحاسوب أو جهاز آخر أو شخص جالس بجانبه — هذه الأمور تحتاج مراقبًا بشريًا.
             </p>
           </div>
 
