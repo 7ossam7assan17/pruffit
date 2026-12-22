@@ -2904,7 +2904,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Wohnen und Anzeigen",
         "titelAr": "الحوار ١ — إعلان الشقة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-07a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -2976,7 +2976,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Besichtigung",
         "titelAr": "الحوار ٢ — معاينة الشقة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-07b.webp",
         "zeilen": [
         {
           "speaker": "A",
