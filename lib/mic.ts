@@ -21,16 +21,16 @@ export function isInAppBrowser(): boolean {
 }
 
 function stepsForIphone(): string {
-  return "على الآيفون: دوس على «aA» جنب عنوان الموقع → «إعدادات الموقع» → الميكروفون → «اسمح»، وبعدها اعمل refresh للصفحة. ولو مش موجود، افتح إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».";
+  return "على الآيفون: اضغط على «aA» بجوار عنوان الموقع ← «إعدادات الموقع» ← الميكروفون ← «اسمح»، ثم أعد تحميل الصفحة. وإن لم يوجد، افتح إعدادات الهاتف ← Safari ← الميكروفون ← «اسأل» أو «اسمح».";
 }
 
 export function micErrorMessage(error: unknown): string {
   if (typeof window !== "undefined" && !window.isSecureContext) {
-    return "المتصفح مش سيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
+    return "المتصفح لن يسمح بالميكروفون على رابط غير آمن. افتح الموقع على https وحاول مرة أخرى.";
   }
   const name = error instanceof Error ? error.name : "";
   if (isInAppBrowser() && (name === "NotAllowedError" || name === "PermissionDeniedError" || name === "SecurityError")) {
-    return "اللينك مفتوح من جوه تطبيق (واتساب أو انستجرام)، والتطبيقات دي مش تسمح بالميك. اضغط على «…» فوق واختار «افتح في Safari»، وبعدها جرّب تاني.";
+    return "الرابط مفتوح من داخل تطبيق (واتساب أو انستجرام)، وهذه التطبيقات لا تسمح بالميكروفون. اضغط على «…» أعلى واختر «افتح في Safari»، ثم حاول مرة أخرى.";
   }
   switch (name) {
     case "NotAllowedError":
@@ -38,16 +38,16 @@ export function micErrorMessage(error: unknown): string {
       return `المتصفح رافض الميك للموقع ده. ${stepsForIphone()}`;
     case "NotFoundError":
     case "DevicesNotFoundError":
-      return "مفيش ميكروفون متاح على الجهاز ده. وصّل ميك أو جرّب من تليفون تاني.";
+      return "لا يوجد ميكروفون متاح على هذا الجهاز. وصّل ميكروفونًا أو حاول من هاتف آخر.";
     case "NotReadableError":
     case "TrackStartError":
       return "الميك مشغول بتطبيق تاني (مكالمة أو تسجيل شغال). اقفل التطبيق التاني وجرّب تاني.";
     case "SecurityError":
-      return "المتصفح مش سيسمح بالميك على لينك مش آمن. افتح الموقع على https وجرّب تاني.";
+      return "المتصفح لن يسمح بالميكروفون على رابط غير آمن. افتح الموقع على https وحاول مرة أخرى.";
     case "AbortError":
       return "التسجيل اتقطع. جرّب تاني.";
     case "RecorderError":
-      return "الميك اتفتح، بس المتصفح مش يدينا الصوت. اقفل أي تطبيق تاني يستخدم الميك وجرّب تاني، ولو المشكلة فضلت حدّث iOS أو جرّب من Chrome.";
+      return "الميكروفون فُتح، لكن المتصفح لا يعطينا الصوت. أغلق أي تطبيق آخر يستخدم الميكروفون وحاول مرة أخرى، ولو استمرت المشكلة حدّث iOS أو حاول من Chrome.";
     default:
       return `مش عارفين نفتح الميك. ${stepsForIphone()}`;
   }

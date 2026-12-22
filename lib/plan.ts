@@ -101,7 +101,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `lesen-${fresh.id}-${index}`,
       kind: "lesen",
       title: `اقرأ نص: ${fresh.title}`,
-      detail: "اقرأ النص في الوقت المحدد (20 دقيقة) وبعدين اعتمد الإجابات، وكل غلطة ستتحول لبطاقة مراجعة.",
+      detail: "اقرأ النص في الوقت المحدد (20 دقيقة) ثم اعتمد الإجابات، وكل خطأ سيتحول إلى بطاقة مراجعة.",
       href: `/lesen#${fresh.id}`,
       minutes: 20,
     };
@@ -111,7 +111,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `hoeren-${index}`,
       kind: "hoeren",
       title: "اسمع الـ 5 نصوص وأجب",
-      detail: "كل نص يتسمع مرتين بس، زي الامتحان. اسمع مرة كاملة وبعدين أجب.",
+      detail: "كل نص يُسمع مرتين فقط، مثل الامتحان. اسمع مرة كاملة ثم أجب.",
       href: "/hoeren",
       minutes: 25,
     };
@@ -121,7 +121,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `schreiben-${level}-${index}`,
       kind: "schreiben",
       title: `اكتب موضوع ${level} وصححه`,
-      detail: "اكتب 80–120 كلمة، بعدين ابعت الموضوع للمصحح وخد الدرجة والتصحيح بالعربي.",
+      detail: "اكتب 80–120 كلمة، ثم أرسل الموضوع للمصحح وخد الدرجة والتصحيح بالعربية.",
       href: `/grader#${level.toLowerCase()}`,
       minutes: 30,
     };
@@ -133,7 +133,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
     title: teil2 ? "اتكلم مع الشريك (Teil 2)" : "قدّم نفسك بصوتك (Teil 1)",
     detail: teil2
       ? "خطّط مهمة مع الشريك، وردّ عليه في نفس الحوار، وفي الآخر خد تقييم بالمعايير."
-      : "سجّل دقيقتين عن نفسك، واسمع نفسك، وبعدين ابعت التسجيل للمصحح.",
+      : "سجّل دقيقتين عن نفسك، واسمع نفسك، ثم أرسل التسجيل للمصحح.",
     href: teil2 ? "/sprechen/planen" : "/sprechen",
     minutes: 20,
   };
@@ -165,7 +165,7 @@ export function buildWeek({ results, dueCount, start = new Date() }: WeekInput):
         kind: "exam",
         title: `تدريب بالوقت على ترتيب الامتحان ${level}`,
         detail:
-          "تمرين بالوقت على ترتيب الأقسام (Lesen ثم Hören ثم Schreiben ثم Sprechen) ودرجة لكل قسم — ده مقياس الأسبوع، وأوقاته مضغوطة مش أوقات الامتحان الرسمي.",
+          "تمرين بالوقت على ترتيب الأقسام (Lesen ثم Hören ثم Schreiben ثم Sprechen) ودرجة لكل قسم: وهذا مقياس الأسبوع، وأوقاته مضغوطة لا أوقات الامتحان الرسمي.",
         href: "/modellsatz",
         minutes: 90,
       });
@@ -177,7 +177,7 @@ export function buildWeek({ results, dueCount, start = new Date() }: WeekInput):
           id: `review-${day.date}`,
           kind: "review",
           title: `راجع ${dueCount} بطاقة مستحقة`,
-          detail: "المراجعة المتباعدة على أخطاءك أنت، مش قائمة كلمات عامة.",
+          detail: "المراجعة المتباعدة على أخطاءك أنت، لا قائمة كلمات عامة.",
           href: "/karten",
           minutes: 10,
         });
