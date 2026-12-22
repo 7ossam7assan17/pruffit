@@ -1170,7 +1170,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Alltag",
         titelAr: "الحوار ١ — الوصول",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-19a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Mona! Wann bist du gestern Abend in Berlin angekommen?", ar: "أهلاً يا منى! وصلتي برلين إمتى امبارح بالليل؟" },
         { speaker: "B", de: "Ich bin um acht Uhr gekommen. Mein Bruder hat mich vom Bahnhof abgeholt.", ar: "وصلت الساعة تمانية. أخويا جابني من المحطة." },
@@ -1185,7 +1185,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Die Ankunft",
         titelAr: "الحوار ٢ — وصول القطر",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a2-19b.webp",
         zeilen: [
         { speaker: "A", de: "Wann kommt der Zug an?", ar: "القطر بيوصل إمتى؟" },
         { speaker: "B", de: "In zwanzig Minuten.", ar: "بعد عشرين دقيقة." },
