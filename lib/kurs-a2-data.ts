@@ -786,7 +786,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Termine",
         titelAr: "الحوار ١ — الميعاد المهم",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-13a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Paul! Welches Datum haben wir für den wichtigen Termin?", ar: "أهلاً يا بول! إيه التاريخ بتاع الميعاد المهم؟" },
         { speaker: "B", de: "Nächsten Freitag um zehn Uhr. Hoffentlich habe ich keine Verspätung!", ar: "الجمعة الجاية الساعة عشرة. يا رب ميكونش عندي تأخير!" },
@@ -801,7 +801,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Der Termin ist verschoben",
         titelAr: "الحوار ٢ — الميعاد اتأجل",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a2-13b.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag, Praxis Doktor Klein.", ar: "نهارك سعيد، عيادة دكتور كلاين." },
         { speaker: "B", de: "Guten Tag. Mein Termin ist am Freitag.", ar: "نهارك سعيد. ميعادي يوم الجمعة." },
