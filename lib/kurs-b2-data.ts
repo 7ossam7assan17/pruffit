@@ -6235,7 +6235,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Essen und Ernährung (1)",
         "titelAr": "الحوار ١ — الأكل",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-14a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -6297,7 +6297,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Gesunde Ernährung",
         "titelAr": "الحوار ٢ — أكل صحي",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-14b.webp",
         "zeilen": [
         {
           "speaker": "A",
