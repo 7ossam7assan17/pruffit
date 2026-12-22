@@ -122,8 +122,8 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <p className="mt-2 text-sm text-slate-600">
           <span dir="ltr" className="font-semibold">{words.length}</span> كلمة من مفردات الامتحان، مقسمة على{" "}
           <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربي وجملة ألمانية صحيحة وترجمتها.
-          الصور اللي بتشوفها اتعملت للمنصة، ومش صور من الإنترنت — والكلمة اللي ملهاش صورة بتعبّر عنها
-          بجد بتظهر من غير صورة خالص، بدل صورة تضلّلك.
+          الصور التي تراها أُنشئت للمنصة، وليست صورًا من الإنترنت — والكلمة التي ليس لها صورة يعبر عنها
+          بشكل حقيقي تظهر دون صورة إطلاقًا، بدل صورة تضللك.
         </p>
 
         <div className="mt-4 flex items-center justify-between gap-4">
@@ -217,13 +217,13 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
 
         {visible < shown.length && (
           <button type="button" onClick={() => setVisible(visible + PAGE_SIZE)} className="mt-4 min-h-11 rounded-xl border border-[var(--green)] px-4 text-sm font-semibold text-[var(--green)]">
-            شوف كلمات أكتر ({Math.min(visible, shown.length)} / {shown.length})
+            اعرض كلمات أكثر ({Math.min(visible, shown.length)} / {shown.length})
           </button>
         )}
         </section>
 
         <p className="mt-4 text-xs text-slate-500">
-          البطاقات دي للمراجعة السريعة. المراجعة المتباعدة على أخطائك أنت موجودة في «بطاقاتي».
+          هذه البطاقات للمراجعة السريعة. المراجعة المتباعدة على أخطائك أنت موجودة في «بطاقاتي».
         </p>
       </div>
     </main>

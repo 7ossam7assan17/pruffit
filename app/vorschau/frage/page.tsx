@@ -100,7 +100,7 @@ export default function VorschauFrage() {
           </article>
 
           <p className="pf2-next">
-            الدرس اللي بعده: <Link href="/hoeren">الاستماع — الجزء الثاني</Link>
+            الدرس التالي: <Link href="/hoeren">الاستماع — الجزء الثاني</Link>
           </p>
         </section>
       </div>

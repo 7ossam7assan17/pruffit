@@ -158,7 +158,7 @@ export default function ZertifikatClient() {
                           </p>
                         ) : (
                           <p className="mt-1 text-xs font-normal text-slate-600">
-                            محتاج <bdi dir="ltr">{PASS_PERCENT}</bdi> من <bdi dir="ltr">100</bdi> في الموديول ده لوحده.
+                            يحتاج <bdi dir="ltr">{PASS_PERCENT}</bdi> من <bdi dir="ltr">100</bdi> في هذا الموديول وحده.
                           </p>
                         )}
 
@@ -223,7 +223,7 @@ export default function ZertifikatClient() {
             )}
 
             <p className="mt-4 text-center text-xs text-slate-500 print:hidden">
-              عايز تشوف كل محاولاتك؟ صفحة{" "}
+              تريد أن ترى كل محاولاتك؟ صفحة{" "}
               <Link href="/fortschritt" className="font-bold text-[var(--green)] underline">تقدمي</Link> فيها درجة PrüfFit وكل جزء.
             </p>
           </>

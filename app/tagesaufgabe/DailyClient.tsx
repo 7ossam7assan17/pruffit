@@ -40,7 +40,7 @@ export default function DailyClient() {
   if (!task) {
     return (
       <main dir="rtl" className="min-h-screen bg-slate-50 pb-16">
-        <div className="max-w-3xl mx-auto px-4 mt-10 text-sm text-slate-500">بنحضّر تحدي النهاردة…</div>
+        <div className="max-w-3xl mx-auto px-4 mt-10 text-sm text-slate-500">نجهز تحدي اليوم…</div>
       </main>
     );
   }
@@ -78,13 +78,13 @@ export default function DailyClient() {
             </div>
             <div className="text-center shrink-0">
               <div className="text-3xl font-extrabold text-amber-500">{streak.count}</div>
-              <div className="text-xs text-slate-500">يوم ورا يوم</div>
+              <div className="text-xs text-slate-500">يومًا بعد يوم</div>
               <div className="text-xs text-slate-400 mt-2">أفضل: {streak.best}</div>
             </div>
           </div>
           {doneToday && (
             <p className="text-xs text-emerald-700 bg-[var(--icon-bg)] border border-[var(--line)] rounded-lg p-2 mt-4">
-              خلصت تحدي النهارده ✓ — تعال بكرة تكمّل الستريك.
+              أنجزت تحدي اليوم ✓ — تعال غدًا لتكمل الستريك.
             </p>
           )}
         </div>
@@ -140,7 +140,7 @@ export default function DailyClient() {
           ) : (
             <div className="mt-4 space-y-4">
               <div className="bg-slate-50 rounded-xl p-4 text-center">
-                <p className="text-xs text-slate-500 mb-2">نتيجة النهارده</p>
+                <p className="text-xs text-slate-500 mb-2">نتيجة اليوم</p>
                 <p dir="ltr" className="text-2xl font-extrabold">{correct} / {total}</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-2">
@@ -158,7 +158,7 @@ export default function DailyClient() {
         <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft flex items-center gap-4">
           <Mark className="w-14 shrink-0" />
           <p className="text-xs text-slate-600 leading-relaxed">
-            التحدي بياخد من نصوص القراءة الموجودة، مش أسئلة مخترعة. الستريك بيتحفظ على جهازك، وبيتصفّر لو فوّت يوم.
+            التحدي يأخذ من نصوص القراءة الموجودة، لا أسئلة مخترعة. الستريك يُحفظ على جهازك، ويُصفَّر إن فوّت يومًا.
           </p>
         </div>
       </div>

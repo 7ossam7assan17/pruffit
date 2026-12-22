@@ -33,7 +33,7 @@ export default function WordAudio({ text, planKey }: { text: string; planKey?: s
         {state === "loading" ? "جارٍ التشغيل…" : "اسمع النطق"}
       </button>
       {state === "failed" ? (
-        <p className="mt-2 text-xs text-amber-800">الصوت مش متاح على الجهاز ده دلوقتي.</p>
+        <p className="mt-2 text-xs text-amber-800">الصوت غير متاح على هذا الجهاز الآن.</p>
       ) : null}
     </div>
   );

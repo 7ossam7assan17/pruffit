@@ -55,7 +55,7 @@ export default function VorschauHome() {
           <Link href="/lesen" className="pf2-btn">
             ابدأ مجانًا
           </Link>
-          <p className="pf2-hero-note">من غير كارت ومن غير تسجيل.</p>
+          <p className="pf2-hero-note">دون بطاقة ودون تسجيل.</p>
         </div>
 
         <article className="pf2-card">

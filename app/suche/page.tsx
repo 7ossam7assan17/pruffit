@@ -40,7 +40,7 @@ export default async function SuchePage({ searchParams }: { searchParams: Promis
         {query.length < 2 ? (
           <p className="app-hint">اكتب حرفين على الأقل، بالعربي أو بالألماني.</p>
         ) : hits.length === 0 ? (
-          <p className="app-hint">مفيش نتيجة لـ«{query}». جرّب كلمة أقصر.</p>
+          <p className="app-hint">لا نتيجة لـ«{query}». جرّب كلمة أقصر.</p>
         ) : (
           <section className="app-section">
             <h2 className="app-section-title">{hits.length} نتيجة</h2>

@@ -371,7 +371,7 @@ export default function SprechenTrainingPage() {
 
       {(text || zwischen) && (
         <section style={{ border: "1px solid var(--line)", borderRadius: 18, padding: 16, marginBottom: 16 }}>
-          <div style={{ fontSize: 12, fontWeight: 700, color: "#6b7280", marginBottom: 8 }}>اللي اتسمع</div>
+          <div style={{ fontSize: 12, fontWeight: 700, color: "#6b7280", marginBottom: 8 }}>الذي سُمع</div>
           <p dir="ltr" style={{ fontSize: 15, lineHeight: 1.8, margin: 0, textAlign: "left" }}>
             {text} <span style={{ color: "#9ca3af" }}>{zwischen}</span>
           </p>
@@ -386,7 +386,7 @@ export default function SprechenTrainingPage() {
         <section style={{ border: "1px solid var(--line)", borderRadius: 18, padding: 16, marginBottom: 16 }}>
           <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 12 }}>
             <span style={{ fontSize: 34, fontWeight: 900, color: "var(--green-deep)" }}>{ar(punkte)}</span>
-            <span style={{ fontSize: 14, color: "#6b7280" }}>/ ١٠٠ · درجة تدريب مش درجة جوته</span>
+            <span style={{ fontSize: 14, color: "#6b7280" }}>/ ١٠٠ · درجة تدريب لا درجة جوته</span>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 12, fontSize: 13 }}>
             <span>كلمات: <b>{ar(woerter.length)}</b></span>
@@ -445,9 +445,9 @@ export default function SprechenTrainingPage() {
             ))}
           </div>
           <p style={{ fontSize: 12, color: "#6b7280", margin: "8px 0 0", lineHeight: 1.7 }}>
-            كل عمود = محاولة واحدة، وطوله = درجتها من ١٠٠. العمود الأخضر ٦٠ أو أكتر، والأحمر أقل من ٦٠.
+            كل عمود = محاولة واحدة، وطوله = درجتها من ١٠٠. العمود الأخضر ٦٠ أو أكثر، والأحمر أقل من ٦٠.
             <br />
-            {ar(verlauf.length)} محاولة محفوظة على الجهاز ده، مش على السيرفر.
+            {ar(verlauf.length)} محاولة محفوظة على هذا الجهاز، لا على السيرفر.
           </p>
         </section>
       )}

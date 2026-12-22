@@ -318,7 +318,7 @@ export default function StartClient() {
               ))}
             </div>
             <p className="mt-4 text-xs text-slate-500">
-              مفيش رجوع لسؤال فات: جاوب بأسرع حاجة صح في دماغك، ده امتحان مستوى مش درس.
+              لا رجوع لسؤال سابق: أجب بأسرع ما يخطر في ذهنك، فهذا امتحان مستوى لا درس.
             </p>
           </section>
         )}
@@ -336,7 +336,7 @@ export default function StartClient() {
                     جاوبت صح <span dir="ltr" className="font-bold text-slate-800">{verdict?.correct ?? stored.correct ?? 0}</span> من{" "}
                     <span dir="ltr">{verdict?.total ?? stored.total ?? LEVEL_QUESTIONS.length}</span>
                   </p>
-                  <p className="mt-2">الامتحان اتحسب من إجاباتك المسجلة، مفيش رقم متألّف.</p>
+                  <p className="mt-2">الامتحان حُسب من إجاباتك المسجلة، ولا يوجد رقم متألّف.</p>
                 </div>
               </div>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -357,7 +357,7 @@ export default function StartClient() {
                         {band} {stat ? `${stat.correct}/${stat.total}` : "—"}
                       </span>
                       <span className="mr-2 text-xs font-normal text-slate-500">
-                        {stat ? (passes ? "عدّت العتبة" : `محتاج ${required} من ${stat.total}`) : ""}
+                        {stat ? (passes ? "عدّت العتبة" : `يحتاج ${required} من ${stat.total}`) : ""}
                       </span>
                     </span>
                   );
@@ -370,14 +370,14 @@ export default function StartClient() {
                 {verdict?.reasonAr ?? stored.reasonAr ?? "النتيجة محفوظة من امتحان المستوى الذي أجريته."}
               </p>
               <p className="mt-2 text-xs text-slate-500">
-                العتبة {BAND_THRESHOLD_PCT}٪ على كل شريحة، ونفس العتبة بتتطبق على المحاكاة الكاملة بعد الأسبوع عشان التقدم يبقى قابل للمقارنة.
+                العتبة {BAND_THRESHOLD_PCT}٪ على كل شريحة، ونفس العتبة تُطبق على المحاكاة الكاملة بعد الأسبوع ليكون التقدم قابلًا للمقارنة.
               </p>
             </section>
 
             <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
               <h2 className="font-bold">نتيجتك في كل مجموعة</h2>
               <p className="mt-2 text-xs text-slate-500">
-                كل مجموعة فيها ٤ أسئلة. النسبة بتتحسب لما يبقى فيه ٣ إجابات على الأقل، وأقل من كده بتتكتب «لسه محتاجة قياس».
+                كل مجموعة فيها ٤ أسئلة. تُحسب النسبة حين توجد ٣ إجابات على الأقل، وأقل من ذلك يُكتب «ما زالت تحتاج قياسًا».
               </p>
               <div className="mt-4 space-y-2">
                 {groups.map((group) => {
@@ -399,7 +399,7 @@ export default function StartClient() {
                             <span dir="ltr" className="font-bold">{group.pct}%</span>
                           </>
                         ) : (
-                          <span className="text-amber-700">لسه محتاجة قياس</span>
+                          <span className="text-amber-700">ما زالت تحتاج قياسًا</span>
                         )}
                       </span>
                     </div>
@@ -428,7 +428,7 @@ export default function StartClient() {
                 </div>
               ) : (
                 <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
-                  مفيش مجموعة تحت ١٠٠٪ — كل المجموعات اللي فيها إجابات كافية جاوبتها صح، فالخطة هتشتغل على الأقسام الأربعة بالتساوي.
+                  لا مجموعة تحت ١٠٠٪ — كل المجموعات التي فيها إجابات كافية أجبتها صحيحة، فالخطة ستعمل على الأقسام الأربعة بالتساوي.
                 </p>
               )}
             </section>
@@ -480,7 +480,7 @@ export default function StartClient() {
                   <div key={day.date} className={`rounded-xl border p-4 ${day.isToday ? "border-[var(--line)] bg-[var(--icon-bg)]/40" : "border-slate-200"}`}>
                     <p className="text-xs font-bold text-slate-500">
                       {day.weekday} · <span dir="ltr">{day.date}</span>
-                      {day.isToday && <span className="mr-2 rounded-full bg-[var(--green-deep)] px-2 py-2 text-xs text-white">النهاردة</span>}
+                      {day.isToday && <span className="mr-2 rounded-full bg-[var(--green-deep)] px-2 py-2 text-xs text-white">اليوم</span>}
                     </p>
                     <div className="mt-2 space-y-2">
                       {day.tasks.map((task) => {
@@ -541,7 +541,7 @@ export default function StartClient() {
                     )}
                   </p>
                   <p className="text-xs text-slate-500">
-                    علامة النجاح في كل جزء (٦٠ من ١٠٠) هي علامة جوته الرسمية؛ العتبة {BAND_THRESHOLD_PCT}٪ بتاعة تصنيف المستوى بس.
+                    علامة النجاح في كل جزء (٦٠ من ١٠٠) هي علامة جوته الرسمية؛ العتبة {BAND_THRESHOLD_PCT}٪ خاصة بتصنيف المستوى فقط.
                   </p>
                   <p className="rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
                     الخطة فوق مبنية على أضعف أقسامك في المحاكاة.

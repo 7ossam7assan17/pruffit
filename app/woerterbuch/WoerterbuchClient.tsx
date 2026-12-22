@@ -142,7 +142,7 @@ export default function WoerterbuchClient() {
     setVoiceNote(
       outcome === "browser" || outcome === "unavailable"
         ? `الملف ماشتغلش (${why})، فنطقناها بصوت الجهاز.`
-        : `مفيش صوت: ${why}، والجهاز مفيهوش صوت ألماني ننطق بيه.`,
+        : `لا يوجد صوت: ${why}، والجهاز ليس فيه صوت ألماني ننطق به.`,
     );
   }
 
@@ -317,7 +317,7 @@ export default function WoerterbuchClient() {
                 {!hasDictionaryMeaning && hasMachine && machine && (
                   <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-4.5">
                     <p className="inline-flex items-center gap-2 text-xs font-bold text-slate-500 bg-white border border-slate-200 rounded-full px-2 py-2 mb-2">
-                      ترجمة آلية · مش من القاموس
+                      ترجمة آلية · ليست من القاموس
                     </p>
                     <p className="text-lg font-bold text-slate-800 leading-snug">{machine.meanings.join(" ، ")}</p>
                     {machine.example_de && (
