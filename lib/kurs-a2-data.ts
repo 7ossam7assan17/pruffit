@@ -401,7 +401,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Reisen",
         titelAr: "الحوار ١ — خطة السفر",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-07a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Tarek! Wohin machst du in den Ferien deinen nächsten Urlaub?", ar: "أهلاً يا طارق! هتعمل إجازتك الجاية فين؟" },
         { speaker: "B", de: "Ich möchte mit meiner Familie nach Wien verreisen.", ar: "عايز أسافر إجازة مع عيلتي لفيينا." },
@@ -416,7 +416,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Am Flughafen",
         titelAr: "الحوار ٢ — في المطار",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-07b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist der Check-in?", ar: "لو سمحت، التشيك إن فين؟" },
         { speaker: "A", de: "Halle zwei, Schalter vier.", ar: "صالة اتنين، شباك أربعة." },
