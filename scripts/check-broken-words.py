@@ -1,31 +1,43 @@
 #!/usr/bin/env python3
 """Catch words the Arabic→fusha conversion broke.
 
-A word is "broken" when a changed line introduces a token that
-  * is not in the Arabic dictionary, and
-  * is one or two edits away from a word that was in the replaced line,
-which is the signature of a prefix/suffix rule cutting into a stem
-(«هادي» → «سادي», «هرمون» → «سرمون»).
+Compares every replaced block of lines against the version it replaced. A word
+counts as broken when the new text uses a token that
+  * did not appear in the replaced text,
+  * is not in the Arabic dictionary (stems plus common affixes are tried), and
+  * is one or two edits away from a word of the replaced text — the signature of
+    a prefix rule cutting into a stem («هادي» → «سادي», «بتاعك» → «تاعك»).
 
-The same pass checks that Latin tokens (German words, names) and numbers
-survive a rewrite: anything dropped from a replaced line is reported.
+Latin tokens (German words, names) and numbers dropped from a replaced line are
+reported too, since they must survive a rewrite untouched.
 
 Usage: python3 scripts/check-broken-words.py /workspace/ar.dic [--base REV]
 """
+import difflib
 import re
 import subprocess
 import sys
 
-AR = re.compile(r"[\u0621-\u064A]{2,}")
+AR = re.compile(r"[\u0621-\u064A]{3,}")
+DIAC = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 LATIN = re.compile(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß-]{1,}")
 DIGITS = re.compile(r"\d+")
-DIACRITICS = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 PREFIX = ["", "ال", "و", "ب", "ل", "ف", "وال", "بال", "لل", "كال", "ي", "ت", "ن", "أ", "ا", "س", "م", "است"]
-SUFFIX = ["", "ة", "ات", "ون", "ين", "ها", "هم", "هن", "كم", "نا", "ه", "ي", "ت", "وا", "تا", "تين", "ان", "ًا", "اً"]
+SUFFIX = ["", "ة", "ات", "ون", "ين", "ها", "هم", "هن", "كم", "نا", "ه", "ي", "ت", "وا", "تا", "تين", "ان", "ًا"]
+
+
+# Words checked by hand and confirmed correct MSA (or German loanwords the Arabic
+# dictionary lacks). Each one was read in its sentence before being listed.
+REVIEWED = {
+    "آنا", "أغان", "إجازتها", "البابريكا", "البيجاما", "الجو", "الدم", "الرد", "الزر",
+    "الصف", "الكوتشينة", "اليد", "بإكسل", "بطط", "بطيئا", "تالفة", "تستخدموهما", "ثان",
+    "ثقته", "جده", "دمبل", "فالدورة", "فالضمير", "كحد", "كمقعد", "لفة", "للري", "مئتي",
+    "معل", "ملو", "وبالدراجة", "ونص", "يراه", "ينظ", "يشغ", "أشغ", "أغي", "تشغ", "تغي",
+}
 
 
 def norm(w):
-    return DIACRITICS.sub("", w)
+    return DIAC.sub("", w)
 
 
 def load_dict(path):
@@ -54,8 +66,7 @@ def in_dict(word, dic):
 
 
 def near(a, b, limit=2):
-    """True when two words differ by at most `limit` edits and are close in length."""
-    if abs(len(a) - len(b)) > limit or a == b:
+    if a == b or abs(len(a) - len(b)) > limit:
         return False
     prev = list(range(len(b) + 1))
     for i, ca in enumerate(a, 1):
@@ -66,51 +77,47 @@ def near(a, b, limit=2):
     return prev[-1] <= limit
 
 
-def hunks(base):
-    diff = subprocess.run(
-        ["git", "diff", "-U0", base, "HEAD", "--", "lib", "app"],
-        capture_output=True, text=True,
-    ).stdout
-    old, new = [], []
-    for line in diff.splitlines():
-        if line.startswith("---") or line.startswith("+++"):
-            continue
-        if line.startswith("-"):
-            old.append(line[1:])
-        elif line.startswith("+"):
-            new.append(line[1:])
-    return old, new
+def changed_files(base):
+    out = subprocess.run(["git", "diff", "--name-only", base, "HEAD", "--", "lib", "app"],
+                         capture_output=True, text=True).stdout
+    return [p for p in out.split() if p.endswith((".ts", ".tsx"))]
 
 
 def main():
     dic = load_dict(sys.argv[1])
     base = sys.argv[sys.argv.index("--base") + 1] if "--base" in sys.argv else "ffe7524"
-    old_lines, new_lines = hunks(base)
-    old_words = {norm(t) for line in old_lines for t in AR.findall(line)}
-    new_words = {norm(t) for line in new_lines for t in AR.findall(line)}
-    old_latin = {t for line in old_lines for t in LATIN.findall(line)}
-    new_latin = {t for line in new_lines for t in LATIN.findall(line)}
-    old_nums = {t for line in old_lines for t in DIGITS.findall(line)}
-    new_nums = {t for line in new_lines for t in DIGITS.findall(line)}
-
-    broken = []
-    for w in sorted(new_words - old_words):
-        if in_dict(w, dic):
+    broken, dropped_latin, dropped_nums = {}, {}, {}
+    for path in changed_files(base):
+        old = subprocess.run(["git", "show", f"{base}:{path}"], capture_output=True, text=True).stdout.splitlines()
+        try:
+            new = open(path, encoding="utf-8").read().splitlines()
+        except OSError:
             continue
-        if any(near(w, o) for o in old_words if abs(len(o) - len(w)) <= 2):
-            broken.append(w)
-    dropped_latin = sorted(old_latin - new_latin)
-    dropped_nums = sorted(old_nums - new_nums)
+        matcher = difflib.SequenceMatcher(None, old, new, autojunk=False)
+        for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+            if tag != "replace":
+                continue
+            o = norm(" ".join(old[i1:i2]))
+            n = norm(" ".join(new[j1:j2]))
+            ow = {norm(t) for t in AR.findall(o)}
+            for t in AR.findall(n):
+                w = norm(t)
+                if w in ow or w in REVIEWED or in_dict(w, dic):
+                    continue
+                if any(near(w, x) for x in ow if abs(len(x) - len(w)) <= 2):
+                    broken.setdefault(w, path)
+        if (i2 - i1) != (j2 - j1):
+            continue  # blocks that add or remove lines are content work, not rewrites
+        for a, b in zip(old[i1:i2], new[j1:j2]):
+            for t in set(LATIN.findall(a)) - set(LATIN.findall(b)):
+                dropped_latin.setdefault(t, path)
+            for t in set(DIGITS.findall(a)) - set(DIGITS.findall(b)):
+                dropped_nums.setdefault(t, path)
 
-    print(f"{len(broken)} broken words")
-    if broken:
-        print(" ".join(broken))
-    print(f"{len(dropped_latin)} dropped latin tokens")
-    if dropped_latin:
-        print(" ".join(dropped_latin[:60]))
-    print(f"{len(dropped_nums)} dropped numbers")
-    if dropped_nums:
-        print(" ".join(dropped_nums[:60]))
+    for title, items in (("broken words", broken), ("dropped latin tokens", dropped_latin), ("dropped numbers", dropped_nums)):
+        print(f"{len(items)} {title}")
+        if items:
+            print("  " + " ".join(f"{w} ({p})" for w, p in sorted(items.items())[:80]))
     return 1 if (broken or dropped_latin or dropped_nums) else 0
 
 

@@ -203,7 +203,7 @@ h) Haftung und Schäden
         text: "1. § 22",
         options: ["a", "b", "c", "d", "e", "f", "g", "h"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البند عن الاشتراك والتكلفة (١٢ يورو شهريًا ونص السعر للطلبة) = Mitgliedschaft und Kosten.",
+        explanation_ar: "الإجابة (b) — البند عن الاشتراك والتكلفة (١٢ يورو شهريًا ونصف السعر للطلبة) = Mitgliedschaft und Kosten.",
       },
       {
         id: "x-b2-t5-q2",

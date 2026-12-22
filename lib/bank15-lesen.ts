@@ -1230,7 +1230,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie dauert neunzig Minuten lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "من السادسة إلى السابعة والنصف، أي ساعة ونصف (تسعين دقيقة).",
+        "explanation_ar": "من السادسة إلى السابعة والنصف، أي ساعة ونصفف (تسعين دقيقة).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1288,7 +1288,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Um acht Uhr zwanzig am Morgen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قطار هامبورغ يتحرك سبعة ونص الصبح.",
+        "explanation_ar": "قطار هامبورغ يتحرك سبعة ونصف الصبح.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1556,7 +1556,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von vierzehn bis sechzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تحليل الدم من سبعة ونص لتسعة ونص الصبح.",
+        "explanation_ar": "تحليل الدم من سبعة ونصف لتسعة ونص الصبح.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2606,7 +2606,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Bis zu zwei volle Stunden gratis"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الركن مجاني لمدة تسعين دقيقة (ساعة ونص) أثناء التسوق.",
+        "explanation_ar": "الركن مجاني لمدة تسعين دقيقة (ساعة ونصف) أثناء التسوق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

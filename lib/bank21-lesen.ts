@@ -181,7 +181,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "من ١٥ إلى ١٦:٣٠، أي ساعة ونصف لا ساعتين.",
+        "explanation_ar": "من ١٥ إلى ١٦:٣٠، أي ساعة ونصفف لا ساعتين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {

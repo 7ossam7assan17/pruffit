@@ -2775,7 +2775,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie dauert neunzig Minuten lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تستغرق الرحلة الدائرية تسعين دقيقة (ساعة ونصفًا).",
+        "explanation_ar": "تستغرق الرحلة الدائرية تسعين دقيقة (ساعة ونصففًا).",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
