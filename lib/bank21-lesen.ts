@@ -1189,7 +1189,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Im Garten hinterm Heim"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الحفلة في الحديقة خلف السكن الطلابي لو الجو كويس.",
+        "explanation_ar": "الحفلة في الحديقة خلف سكن الطلاب إذا كان الجو جيدًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {

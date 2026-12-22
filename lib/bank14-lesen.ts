@@ -1585,7 +1585,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Der Router macht laute Musik"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لما التلات لمبات الزرقاء تنور ثابت، النت يرجع يشتغل.",
+        "explanation_ar": "عندما تضيء المصابيح الثلاثة الزرقاء بثبات، يعود الإنترنت للعمل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2541,7 +2541,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Schöne Filme im Handy zu schneiden"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدورة تعلمك كيف تاخد صور واضحة بالليل للكباري والمباني.",
+        "explanation_ar": "تعلمك الدورة كيف تلتقط صورًا واضحة ليلًا للجسور والمباني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3122,7 +3122,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طارق شايف إن الضريبة العامة ستضغط بالأساس على الأسر محدودة الدخل.",
+        "explanation_ar": "طارق يرى أن الضريبة العامة ستضغط أساسًا على الأسر محدودة الدخل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3230,7 +3230,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "فرانك شايف إن الفيديوهات القصيرة نادرًا ما تعوّض التحقيقات وتدقيق الحقائق.",
+        "explanation_ar": "فرانك يرى أن الفيديوهات القصيرة نادرًا ما تعوّض التحقيقات وتدقيق الحقائق.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3263,7 +3263,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ديتر متمسك بالنسخة الورقية الصبح وشايف إن كبار السن محتاجينها.",
+        "explanation_ar": "ديتر متمسك بالنسخة الورقية صباحًا ويرى أن كبار السن يحتاجونها.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

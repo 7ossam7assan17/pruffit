@@ -403,7 +403,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — خطة السفر",
         bild: "/szenen/a2-07a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Tarek! Wohin machst du in den Ferien deinen nächsten Urlaub?", ar: "أهلاً يا طارق! ستعمل إجازتك الجاية أين؟" },
+        { speaker: "A", de: "Hallo Tarek! Wohin machst du in den Ferien deinen nächsten Urlaub?", ar: "أهلًا يا طارق! أين ستقضي إجازتك القادمة؟" },
         { speaker: "B", de: "Ich möchte mit meiner Familie nach Wien verreisen.", ar: "أريد أن أسافر في إجازة مع عائلتي إلى فيينا." },
         { speaker: "A", de: "Toll! Fliegst du mit dem Flugzeug oder fährst du mit der Bahn?", ar: "تحفة! ستسافر بالطيارة ولا ستركب القطار؟" },
         { speaker: "B", de: "Wir haben schon Tickets für den Flug gekauft. Der Flughafen ist ganz nah.", ar: "اشترينا تذاكر الطيران بالفعل. المطار قريب جدًا." },

@@ -665,7 +665,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
   {
     id: "partizipialattribut",
     labelDe: "Partizipialattribute",
-    labelAr: "الصفة الجاية من الفعل",
+    labelAr: "الصفة المشتقة من الفعل",
     gruppe: "faelle",
     level: "B2",
     kurz_ar: "بنحوّل الجملة النسبية لصفة قبل الاسم: die Frau, die dort arbeitet → die dort arbeitende Frau.",
@@ -739,7 +739,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "بدل werden + Partizip II ممكن نستخدم sein + zu، أو sich lassen، أو صفة بـ-bar: das ist machbar.",
     beispiele: [
       { de: "Die Aufgabe ist bis morgen zu erledigen.", ar: "المهمة يجب أن تنتهي غدًا." },
-      { de: "Der Text ist gut lesbar.", ar: "النص مقروء كويس." },
+      { de: "Der Text ist gut lesbar.", ar: "النص مقروء جيدًا." },
     ],
     uebungen: [
       u("passiv-ersatz-1", "Das Formular ist bis Freitag ___.", ["auszufüllen", "ausfüllen", "ausgefüllt"], 0, "sein + zu + مصدر = لازم يتعمل."),
@@ -882,7 +882,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "هذا زمن الماضي الأساسي في الكلام اليومي، يتكون من فعل مساعد في المكان الثاني وتصريف ثالث في آخر الجملة. أفعال الحركة التي تغيّر مكانك أو تغيّر الحالة تأخذ فعل الكينونة، وبقية الأفعال تأخذ فعل الملكية. الفخ المتكرر أن ينسى المتعلم الفعل المساعد المناسب أو يصرّف الفعل الأساسي بدل أن يضعه في التصريف الثالث.",
     beispiele: [
       { de: "Ich habe gestern meine Mutter angerufen.", ar: "أنا كلمت ماما إمبارح." },
-      { de: "Wir sind am Wochenende nach Alexandria gefahren.", ar: "نحن سافرنا إسكندرية في الويك إند." },
+      { de: "Wir sind am Wochenende nach Alexandria gefahren.", ar: "نحن سافرنا إسكندرية في عطلة نهاية الأسبوع." },
       { de: "Hast du die neue Wohnung schon gesehen?", ar: "هل رأيت الشقة الجديدة بالفعل؟" },
       { de: "Mein Kollege ist sehr lange geblieben.", ar: "زميلي قعد فترة طويلة جدا." },
     ],
@@ -971,7 +971,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "نستخدم الضمائر الشخصية حتى لا نكرر الاسم في كل جملة، ويجب اختيار الضمير حسب نوع الاسم في الألمانية لا جنسه في العربية. أي أن الكلمة المحايدة في الألمانية ضميرها محايد حتى لو كانت في العربية مؤنثًا أو مذكرًا. كذلك انتبه للفرق بين ضمير هي المفرد وضمير هم الجمع وضمير حضرتك.",
     beispiele: [
-      { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، لكن هو كويس." },
+      { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، لكنه جيد." },
       { de: "Wo ist meine Tasche? Sie liegt im Auto.", ar: "أين شنطتي؟ هي في العربية." },
       { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الأوضة منورة وهي هادية." },
       { de: "Meine Freunde wohnen nah, sie kommen oft.", ar: "أصدقائي يسكنون قريبًا، وهم يأتون كثيرًا." },
@@ -1031,7 +1031,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "أهم قاعدة في ترتيب الجملة الألمانية أن الفعل المتصرف يجب أن يبقى في المكان الثاني دائمًا. إن بدأت الجملة بالزمان أو المكان لتؤكد عليه، يذهب الفاعل بعد الفعل مباشرة، لا قبله. أكبر غلطة أن يكتب المتعلم العربي الزمان ثم الفاعل ثم الفعل كما نفعل في الإنجليزية أو العربية.",
     beispiele: [
-      { de: "Am Montag gehe ich zum Zahnarzt.", ar: "يوم الاثنين أنا رايح لدكتور الأسنان." },
+      { de: "Am Montag gehe ich zum Zahnarzt.", ar: "يوم الاثنين أنا ذاهب إلى طبيب الأسنان." },
       { de: "Morgen fährt unsere Familie nach Alexandria.", ar: "غدًا عائلتنا مسافرة إلى الإسكندرية." },
       { de: "Im Sommer ist es hier sehr warm.", ar: "في الصيف يكون الجو دافئًا جدًا هنا." },
       { de: "Danach trinken wir zusammen einen Tee.", ar: "بعد ذلك سنشرب شايًا معًا." },
@@ -1063,7 +1063,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich fliege nächsten Monat nach München.", ar: "أنا مسافر إلى ميونخ الشهر القادم بالطائرة." },
       { de: "Mein Bruder ist gerade beim Friseur.", ar: "أخويا موجود حاليا عند الحلاق." },
-      { de: "Kommst du direkt aus der Arbeit?", ar: "أنت جاي من الشغل على طول؟" },
+      { de: "Kommst du direkt aus der Arbeit?", ar: "هل أنت قادم من العمل مباشرة؟" },
       { de: "Wir bleiben heute Abend zu Hause.", ar: "نحن في البيت الليلة." },
     ],
     uebungen: [],
@@ -1287,7 +1287,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "في الجملة الثانوية يبقى الفعل المتصرف دائمًا في آخر الجملة تمامًا، ولا نترك بينه وبين الفاعل فاصلًا خاطئًا. إن بدأت الكلام بالجملة الثانوية، يجب أن تبدأ الجملة الرئيسية التي بعدها بالفعل مباشرة للحفاظ على قاعدة المكان الثاني. الفخ المشهور أن تضع الفاعل بعد الفاصلة قبل الفعل.",
     beispiele: [
       { de: "Wenn du Zeit hast, besuchen wir meinen Onkel.", ar: "لو عندك وقت، سنزور عمي." },
-      { de: "Er ist sicher, dass der Bus gleich kommt.", ar: "هو متأكد إن الأتوبيس جاي حالا." },
+      { de: "Er ist sicher, dass der Bus gleich kommt.", ar: "هو متأكد أن الحافلة قادمة حالًا." },
       { de: "Weil es stark regnet, nehmen wir ein Taxi.", ar: "لأنها تمطر بغزارة، سنأخذ سيارة أجرة." },
       { de: "Ich komme gern mit, wenn es nicht spät wird.", ar: "سآتي معكم بكل سرور إن لم يتأخر الوقت." },
     ],
@@ -1526,7 +1526,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "نستخدم المبني للمجهول حين يكون الحدث نفسه أهم من الشخص الذي فعله أو حين يكون الفاعل غير معروف. التركيب ثابت: فعل مساعد في المكان الثاني والتصريف الثالث للفعل الأساسي في آخر الجملة. انتبه إلى أن المفعول به المباشر في الجملة العادية يتحول إلى فاعل في المبني للمجهول، وإن أردت ذكر الفاعل فتضع حرف الجر المناسب.",
     beispiele: [
-      { de: "Die Zimmer werden jeden Morgen gründlich geputzt.", ar: "الأوض تتنضف كويس كل يوم الصباح." },
+      { de: "Die Zimmer werden jeden Morgen gründlich geputzt.", ar: "الغرف تُنظف جيدًا كل صباح." },
       { de: "In diesem Geschäft wird nur bar bezahlt.", ar: "في هذا المحل الدفع نقدًا فقط." },
       { de: "Das Paket wird morgen direkt geliefert.", ar: "سيُسلَّم الطرد غدًا مباشرة." },
       { de: "Die Straße wird zurzeit repariert.", ar: "الشارع يتصلح حاليا." },

@@ -11,7 +11,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a1-01": {
     0: [{ de: "Meine Schwester arbeitet in einer Bank.", ar: "أختي تعمل في بنك." }],
     1: [{ de: "Wo wohnen Sie jetzt, Frau Weber?", ar: "حضرتك ساكنة أين الآن يا مدام فيبر؟" }],
-    2: [{ de: "Woher kommt Ihr Kollege?", ar: "زميل حضرتك جاي منين؟" }],
+    2: [{ de: "Woher kommt Ihr Kollege?", ar: "من أين يأتي زميلك؟" }],
     3: [{ de: "Ich lese gern ein Buch über Land und Leute.", ar: "بحب أقرأ كتاب عن البلد والناس." }],
     4: [{ de: "Ich komme später mit.", ar: "سآتي معكم بعد ذلك." }],
   },
@@ -61,7 +61,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a1-09": {
     0: [{ de: "Wir fahren mit dem Bus zur Arbeit.", ar: "نحن نذهب إلى العمل بالحافلة." }],
     1: [{ de: "Der Zug fährt in fünf Minuten ab.", ar: "القطار يقوم بعد خمس دقائق." }],
-    2: [{ de: "Ich gehe jetzt zur Post.", ar: "أنا رايح البوسطة الآن." }],
+    2: [{ de: "Ich gehe jetzt zur Post.", ar: "أنا ذاهب إلى مكتب البريد الآن." }],
     3: [{ de: "Der Abflug nach Kairo ist um zehn Uhr.", ar: "الإقلاع لمصر الساعة عشرة." }],
   },
   "a1-10": {

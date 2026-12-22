@@ -1466,7 +1466,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Die nächsten vier Wochen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المواعيد المتاحة تظهر للأربع أسابيع الجاية.",
+        "explanation_ar": "تظهر المواعيد المتاحة للأسابيع الأربعة القادمة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1980,7 +1980,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Dass der Beamer läuft"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تسيب القاعة مكنوسة وتقفل كل الشبابيك كويس.",
+        "explanation_ar": "يجب أن تترك القاعة مكنوسة وتغلق كل النوافذ جيدًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2267,7 +2267,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الثلاثة متفقين إن الإعلانات المبهرة طول الليل ملهاش داعي.",
+        "explanation_ar": "الثلاثة متفقون على أن الإعلانات المبهرة طوال الليل لا داعي لها.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       }
     ]
@@ -2288,7 +2288,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "علي شايف الزي الموحد يقلل التفاخر بالماركات الغالية.",
+        "explanation_ar": "علي يرى أن الزي الموحد يقلل التفاخر بالماركات الغالية.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -3649,7 +3649,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "هو ضد الإلغاء الكامل وشايف التكرار الهادئ مهم لتثبيت المعلومة.",
+        "explanation_ar": "هو ضد الإلغاء الكامل ويرى أن التكرار الهادئ مهم لتثبيت المعلومة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

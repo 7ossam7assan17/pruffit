@@ -569,7 +569,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم الأربع فاتح الصبح من تسعة لاتناشر فقط.",
+        "explanation_ar": "يوم الأربعاء مفتوح صباحًا من التاسعة إلى الثانية عشرة فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -591,7 +591,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب مقفول يوم التلات والجمعة.",
+        "explanation_ar": "المكتب مغلق يوم الثلاثاء والجمعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -981,7 +981,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لازم تاخد زبالتك معاك تاني.",
+        "explanation_ar": "يجب أن تأخذ نفاياتك معك مرة أخرى.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1185,7 +1185,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Kleine Kinder"
         ],
         "correctIndex": 1,
-        "explanation_ar": "كبار السن فوق ٦٥ سنة ليهم خصم يوم التلات.",
+        "explanation_ar": "كبار السن فوق 65 سنة لهم خصم يوم الثلاثاء.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1465,7 +1465,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Mittwoch und Samstag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التلات والخميس بميعاد مسبق فقط.",
+        "explanation_ar": "الثلاثاء والخميس بموعد مسبق فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2261,7 +2261,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Dienstag und Donnerstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الفترة المسائية موجودة يوم التلات والخميس فقط.",
+        "explanation_ar": "الفترة المسائية متاحة يوم الثلاثاء والخميس فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2459,7 +2459,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Freitag und Samstag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشغل يومين في الأسبوع: التلات والخميس من أربعة لتمانية.",
+        "explanation_ar": "العمل يومان في الأسبوع: الثلاثاء والخميس من الرابعة إلى الثامنة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3521,7 +3521,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Gründlich duschen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم تاخد دش كويس قبل ما تدخل الساونا.",
+        "explanation_ar": "يجب أن تأخذ دشًا جيدًا قبل دخول الساونا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3880,7 +3880,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مارسيل شايف الأفضل الأهل يجربوا الألعاب بنفسهم ويناقشوا ولادهم.",
+        "explanation_ar": "مارسيل يرى أن الأفضل أن يجرب الأهل الألعاب بأنفسهم ويناقشوا أطفالهم.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3923,7 +3923,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لوكاس شايف لو حسبت إجراءات المطار فالقطار السريع غالبًا بنفس السرعة.",
+        "explanation_ar": "لوكاس يرى أنه لو حُسبت إجراءات المطار فالقطار السريع غالبًا بنفس السرعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3956,7 +3956,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تيمو شايف لازم السعر يعكس التكلفة البيئية بصدق.",
+        "explanation_ar": "تيمو يرى أن السعر يجب أن يعكس التكلفة البيئية بصدق.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

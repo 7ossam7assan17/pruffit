@@ -111,7 +111,7 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
           "c) das Schwimmbad",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — العضوية المختصرة فيها الجيم يوم التلات والخميس فقط، من غير ساونا ولا حمام سباحة.",
+        explanation_ar: "الإجابة (a) — العضوية المختصرة فيها الجيم يوم الثلاثاء والخميس فقط، من غير ساونا ولا حمام سباحة.",
       },
       {
         id: "m2-b1t2-q5",
@@ -179,7 +179,7 @@ j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. 
         text: "15. Sie suchen eine günstige Möglichkeit, morgens vor der Arbeit zu schwimmen.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — السباحة الصباحية يوم التلات والخميس من ٦:٣٠.",
+        explanation_ar: "الإجابة (d) — السباحة الصباحية يوم الثلاثاء والخميس من 6:30.",
       },
       {
         id: "m2-b1t3-q4",

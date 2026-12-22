@@ -8,7 +8,7 @@ export const WORTBILDER_NATUR = makeWortbilder("natur", [
   ["see", "See", "der", "Seen", "بحيرة", "A1", "Im Sommer baden wir im See.", "في الصيف نعوم في البحيرة."],
   ["wald", "Wald", "der", "Wälder", "غابة", "A1", "Hinter dem Dorf beginnt der Wald.", "الغابة تبدأ خلف القرية."],
   ["strand", "Strand", "der", "Strände", "شاطئ", "A1", "Die Kinder spielen am Strand.", "الأطفال يلعبون على الشاطئ."],
-  ["insel", "Insel", "die", "Inseln", "جزيرة", "A1", "Wir fahren mit dem Boot auf die Insel.", "رايحين الجزيرة بالمركب."],
+  ["insel", "Insel", "die", "Inseln", "جزيرة", "A1", "Wir fahren mit dem Boot auf die Insel.", "ذاهبون إلى الجزيرة بالمركب."],
   ["tal", "Tal", "das", "Täler", "وادي", "A2", "Das Dorf liegt unten im Tal.", "القرية موجودة تحت في الوادي."],
   ["wiese", "Wiese", "die", "Wiesen", "مرج / أرض عشبية", "A2", "Auf der Wiese wachsen viele Blumen.", "في المرج ورد كثير نابت."],
   ["stein", "Stein", "der", "Steine", "حجر", "A2", "Am Ufer sammelt sie kleine Steine.", "هي تلمّ حجارة صغيرة على الضفة."],

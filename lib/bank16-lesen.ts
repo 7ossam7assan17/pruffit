@@ -496,7 +496,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "النور والجرس شغالين كويس من غير مشاكل.",
+        "explanation_ar": "النور والجرس يعملان جيدًا دون مشاكل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -637,7 +637,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طلب كمان تاخد الجوابات من صندوق البريد.",
+        "explanation_ar": "طلب أيضًا أن تأخذ الرسائل من صندوق البريد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -2443,7 +2443,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie ist am ganzen Wochenende erlaubt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في الويك إند كله مسموح تركب بعجلتك بتذكرة العجلة.",
+        "explanation_ar": "في عطلة نهاية الأسبوع كله مسموح تركب بعجلتك بتذكرة العجلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3423,7 +3423,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur in den kalten Wintermonaten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مواعيد العمل منظمة من غير ورديات منتظمة في الويك إند.",
+        "explanation_ar": "مواعيد العمل منظمة من غير ورديات منتظمة في عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       }
     ]
@@ -3445,7 +3445,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es werden genau zehn Stipendien frei"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المعهد يمنح ست زمالات بحثية للسنة الدراسية الجاية.",
+        "explanation_ar": "يمنح المعهد ست زمالات بحثية للسنة الدراسية القادمة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3877,7 +3877,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Ein Erwachsener und bis zu zwei Kinder"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في الويك إند والإجازات مسموح بشخص كبير وطفلين تحت ١٤ سنة مجانًا.",
+        "explanation_ar": "في عطلة نهاية الأسبوع والإجازات مسموح بشخص كبير وطفلين تحت ١٤ سنة مجانًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

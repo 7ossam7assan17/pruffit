@@ -284,7 +284,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Neun bis zwölf Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "البوفيه كل يوم أحد من تسعة لاتناشر الظهر.",
+        "explanation_ar": "البوفيه كل يوم أحد من التاسعة إلى الثانية عشرة ظهرًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -472,7 +472,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Nur am Vormittag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "فاتحين كل يوم بما فيهم يوم الأحد.",
+        "explanation_ar": "مفتوح كل يوم بما في ذلك الأحد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -1533,7 +1533,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am Montag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "فاتحين من التلات للسبت، فالاتنين والأحد إجازة.",
+        "explanation_ar": "مفتوح من الثلاثاء إلى السبت، فالاثنين والأحد إجازة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1557,7 +1557,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Bis achtzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "السبت فاتحين من عشرة لواحدة الظهر.",
+        "explanation_ar": "السبت مفتوح من العاشرة إلى الواحدة ظهرًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]
@@ -1685,7 +1685,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Vierzehn Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأطفال من ستة لاتناشر سنة بسبعة يورو.",
+        "explanation_ar": "الأطفال من السادسة إلى الثانية عشرة بسبعة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1767,7 +1767,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Den Schlüssel wegwerfen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اقفل الأجهزة كلها واقفل الباب التقيل كويس.",
+        "explanation_ar": "أغلق الأجهزة كلها وأغلق الباب الثقيل جيدًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -2037,7 +2037,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الثلاثة متفقين إنه مهم جدًا ومفيد للأطفال.",
+        "explanation_ar": "الثلاثة متفقون على أنه مهم جدًا ومفيد للأطفال.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2271,7 +2271,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "An das schwarze Brett"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تسجل بياناتك في الدفتر الأزرق قبل ما تاخد العدة.",
+        "explanation_ar": "تسجل بياناتك في الدفتر الأزرق قبل أن تأخذ العدة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2609,7 +2609,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Siebzehn Uhr dreißig bis neunzehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الكورس يوم التلات من ستة ونص لتمانية ونص بالليل.",
+        "explanation_ar": "الدورة يوم الثلاثاء من السادسة والنصف إلى الثامنة والنصف مساءً.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -3243,7 +3243,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Einfach in die Ecke"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تتنضف بالسبراي المتوفر وتتفلف كويس.",
+        "explanation_ar": "تُنظف بالبخاخ المتوفر وتُلف جيدًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -4049,7 +4049,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مارتن شايف التربية في البيت والتعليم هما المسؤولية الأساسية.",
+        "explanation_ar": "مارتن يرى أن التربية في البيت والتعليم هما المسؤولية الأساسية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

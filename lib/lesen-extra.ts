@@ -124,7 +124,7 @@ Klar ist: Der Wald, den wir in fünfzig Jahren sehen, wird anders aussehen als d
           "c) Sie brauchen keinen Platz.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — تكبر بسرعة وخشبها كويس.",
+        explanation_ar: "الإجابة (b) — تكبر بسرعة وخشبها جيد.",
       },
       {
         id: "x-b2-t3-q3",

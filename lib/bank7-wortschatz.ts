@@ -101,7 +101,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0095", wort: "diese", arabisch: "هذه / هذا (قريب)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0095", beispiel: "Diese Wohnung ist frei.", beispielAr: "هذه الشقة فارغة." },
   { id: "gb7-w-a1-0096", wort: "dir", arabisch: "ليك (مفعول به)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0096", beispiel: "Ich helfe dir gern.", beispielAr: "أساعدك بكل سرور." },
   { id: "gb7-w-a1-0097", wort: "Disco", artikel: "die", plural: "Discos", arabisch: "ديسكو", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0097", beispiel: "Wir gehen heute in die Disco.", beispielAr: "نحن ذاهبون إلى الديسكو اليوم." },
-  { id: "gb7-w-a1-0098", wort: "Doktor", artikel: "der", plural: "Doktoren", arabisch: "دكتور", niveau: "A1", thema: "gesundheit", icon: "gb7-w-a1-0098", beispiel: "Ich gehe zum Doktor.", beispielAr: "أنا رايح للدكتور." },
+  { id: "gb7-w-a1-0098", wort: "Doktor", artikel: "der", plural: "Doktoren", arabisch: "دكتور", niveau: "A1", thema: "gesundheit", icon: "gb7-w-a1-0098", beispiel: "Ich gehe zum Doktor.", beispielAr: "أنا ذاهب إلى الطبيب." },
   { id: "gb7-w-a1-0099", wort: "Dorf", artikel: "das", plural: "Dörfer", arabisch: "قرية", niveau: "A1", thema: "stadt", icon: "gb7-w-a1-0099", beispiel: "Meine Oma wohnt in einem Dorf.", beispielAr: "تيتة ساكنة في قرية." },
   { id: "gb7-w-a1-0100", wort: "dort", arabisch: "هناك", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0100", beispiel: "Dort ist die Haltestelle.", beispielAr: "هناك المحطة." },
 ];

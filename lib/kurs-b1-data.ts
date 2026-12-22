@@ -8666,7 +8666,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Unsere Gruppe hat beschlossen, die Stadt am Wochenende zu besichtigen.",
-          "ar": "مجموعتنا قررت تزور وتشوف المدينة في الويك إند."
+          "ar": "مجموعتنا قررت تزور وتشوف المدينة في عطلة نهاية الأسبوع."
         },
         {
           "speaker": "B",

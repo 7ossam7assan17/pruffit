@@ -469,7 +469,7 @@ export default function PrueferClient() {
                 <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">{result.total_score}</span>
                 <span className="text-sm text-slate-400 mb-2">/ 100</span>
                 <span className={`text-sm font-bold mb-2 ${result.passed ? "text-emerald-600" : "text-amber-600"}`}>
-                  {result.passed ? "مستوى كويس" : "يحتاج تمرينًا أكثر"}
+                  {result.passed ? "مستوى جيد" : "يحتاج تمرينًا أكثر"}
                 </span>
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">هذا تقييم تدريبي من ممتحن محاكي، ليس درجة جوته.</p>

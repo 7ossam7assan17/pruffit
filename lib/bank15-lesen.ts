@@ -389,7 +389,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طلبت منه يديها العشرين يورو كاش في الويك إند.",
+        "explanation_ar": "طلبت منه يديها العشرين يورو كاش في عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -454,7 +454,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اللافتة تطلب تقفل العجلة كويس.",
+        "explanation_ar": "تطلب اللافتة إغلاق العجلة جيدًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -584,7 +584,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مواعيدها من تسعة لاتناشر الصبح فقط.",
+        "explanation_ar": "مواعيدها من التاسعة إلى الثانية عشرة صباحًا فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -822,7 +822,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في هو قوي جاي في الويك إند.",
+        "explanation_ar": "هناك هواء قوي قادم في عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1382,7 +1382,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur am Samstag von neun bis zwölf"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مكتب المفقودات فاتح من الإثنين للجمعة الصبح من تسعة لاتناشر.",
+        "explanation_ar": "مكتب المفقودات مفتوح من الاثنين إلى الجمعة صباحًا من التاسعة إلى الثانية عشرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -4112,7 +4112,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Mit strengeren Strafen für Abwesenheit"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يقدموا تدريبات مرنة في الويك إند ورعاية أطفال وتقدير من أصحاب العمل.",
+        "explanation_ar": "يقدموا تدريبات مرنة في عطلة نهاية الأسبوع ورعاية أطفال وتقدير من أصحاب العمل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {
