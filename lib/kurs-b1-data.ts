@@ -1952,7 +1952,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Gesundheit und Stress",
         "titelAr": "الحوار ١ — الضغط",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-05a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -2014,7 +2014,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Beim Arzt",
         "titelAr": "الحوار ٢ — عند الدكتور",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-05b.webp",
         "zeilen": [
         {
           "speaker": "B",
