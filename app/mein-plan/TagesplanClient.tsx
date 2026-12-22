@@ -42,6 +42,14 @@ const LEVELS: { value: PlanLevel; label: string }[] = [
 const LENGTHS = [30, 45, 60, 90];
 const LOADS = [0.5, 1, 2];
 
+// Arabic counts three ways: one, two, and three-to-ten. "١ دروس" reads wrong,
+// so every count in the day line goes through this.
+function zahlWort(n: number, eins: string, zwei: string, viele: string) {
+  if (n === 1) return eins;
+  if (n === 2) return zwei;
+  return `${n} ${viele}`;
+}
+
 export default function TagesplanClient() {
   const [settings, setSettings] = useState<PlanSettings | null>(null);
   const [today, setToday] = useState<Today | null>(null);
@@ -249,7 +257,8 @@ export default function TagesplanClient() {
           <div>
             <h2 className="text-base font-bold text-[var(--ink)]">خطتك النهاردة</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">
-              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {today?.lessons ?? 0} دروس · {today?.exercises ?? 0} تمارين · {today?.minutes ?? 0} دقيقة
+              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {zahlWort(today?.lessons ?? 0, "درس واحد", "درسان", "دروس")} ·{" "}
+              {zahlWort(today?.exercises ?? 0, "تمرين واحد", "تمرينان", "تمارين")} · {today?.minutes ?? 0} دقيقة
             </p>
           </div>
           <span className="plan-score">{percent}%</span>

@@ -22,8 +22,23 @@ const slugify = (text: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+// The chapter title promises the first dialogue, so the lessons inside a chapter
+// are read in the order the title implies: clothes before shopping, shopping
+// before money.
+const REIHENFOLGE: Record<string, string[]> = {
+  "a1-11": ["a1-13", "a1-05", "a1-17"],
+};
+
 function merge(chapterId: string, level: string, nummer: number, titelDe: string, titelAr: string): KursLektion {
-  const sources = ALL_LEKTIONEN.filter((lektion) => LESSON_TO_CHAPTER[lektion.id] === chapterId);
+  const gefunden = ALL_LEKTIONEN.filter((lektion) => LESSON_TO_CHAPTER[lektion.id] === chapterId);
+  const reihe = REIHENFOLGE[chapterId];
+  const sources = reihe
+    ? [...gefunden].sort((a, b) => {
+        const ia = reihe.indexOf(a.id);
+        const ib = reihe.indexOf(b.id);
+        return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+      })
+    : gefunden;
 
   const kern: string[] = [];
   const extra: string[] = [];
