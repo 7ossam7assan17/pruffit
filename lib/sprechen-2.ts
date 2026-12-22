@@ -18,7 +18,7 @@ export const SPRECHEN_TASKS_2: SprechenTask2[] = [
     titleAr: "Teil 1 — تخطيط مشترك",
     taskDe:
       "Sie und Ihr Partner möchten für den Deutschkurs ein Fest organisieren. Planen Sie gemeinsam: Wann und wo findet das Fest statt, was bringt jeder mit, und wie viel darf es kosten? Machen Sie Vorschläge, reagieren Sie auf die Vorschläge des Partners und einigen Sie sich am Ende.",
-    pointsAr: ["اقترح مكان وميعاد", "رد على اقتراح الطرف التاني", "اتفقوا على قرار في الآخر"],
+    pointsAr: ["اقترح مكانًا وموعدًا", "رد على اقتراح الطرف التاني", "اتفقوا على قرار في الآخر"],
     minutes: 3,
   },
   {
@@ -38,7 +38,7 @@ export const SPRECHEN_TASKS_2: SprechenTask2[] = [
     titleAr: "Teil 3 — علّق على عرض الشريك واسأل سؤال",
     taskDe:
       "Ihre Partnerin hat zum Thema „Sport im Alltag“ präsentiert. Kommentieren Sie die Präsentation: Was hat Ihnen gefallen, was würden Sie anders machen, und was fehlt Ihnen? Stellen Sie danach eine Frage zum Thema Ihrer Partnerin.",
-    pointsAr: ["قول إيه اللي عجبك في العرض", "قول إيه اللي كنت ستعمله غير كده", "اسأل سؤال واحد عن الموضوع"],
+    pointsAr: ["قل ما الذي أعجبك في العرض", "قل ما الذي كنت ستعمله غير ذلك", "اسأل سؤال واحد عن الموضوع"],
     minutes: 2,
   },
   {
