@@ -7213,7 +7213,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Essen und Kochen",
         "titelAr": "الحوار ١ — الطبخ",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-16a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -7275,7 +7275,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Gemüsesuppe",
         "titelAr": "الحوار ٢ — شوربة الخضار",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-16b.webp",
         "zeilen": [
         {
           "speaker": "A",
