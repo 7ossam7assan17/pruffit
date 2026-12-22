@@ -3885,17 +3885,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
-          "ar": "أيوه، وفي الوقت اللي المدن بتقلّل فيه استهلاك المية، لازم كمان حماية الأنواع تتقوى."
+          "ar": "نعم، وفي الوقت الذي تقلّل فيه المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
         },
         {
           "speaker": "A",
           "de": "Bei uns im Viertel wurde gerade eine neue Umweltinitiative mit einem strengen Mülltrennungssystem gestartet.",
-          "ar": "عندنا في الحي لسه بدأت مبادرة بيئية جديدة بنظام صارم لفصل القمامة."
+          "ar": "في حيّنا بدأت للتو مبادرة بيئية جديدة بنظام صارم لفصل القمامة."
         },
         {
           "speaker": "B",
           "de": "Großartig! Wenn wir zusätzlich LED-Strahler nutzen, fördern wir Energiegewinnung und Klimaneutralität.",
-          "ar": "رائع! لو استخدمنا كمان كشافات LED، بندعم إنتاج الطاقة والحياد المناخي."
+          "ar": "رائع! لو استخدمنا أيضًا كشافات LED، فندعم إنتاج الطاقة والحياد المناخي."
         },
         {
           "speaker": "A",
@@ -3905,12 +3905,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nein, er sollte weiter verschärft werden, sofern die Umweltverträglichkeit langfristig gesichert bleiben soll.",
-          "ar": "لأ، المفروض يتشدّد أكتر، لو عايزين التوافق البيئي يفضل مضمون على المدى الطويل."
+          "ar": "لا، يفترض أن يُشدَّد أكثر، لو أردنا أن يبقى التوافق البيئي مضمونًا على المدى الطويل."
         },
         {
           "speaker": "A",
           "de": "Da bin ich ganz deiner Meinung — echte Nachhaltigkeit verlangt heute konsequentes Handeln.",
-          "ar": "موافقك تماماً في الرأي — الاستدامة الحقيقية بتحتاج اليوم تصرف حازم."
+          "ar": "أوافقك تمامًا في الرأي: الاستدامة الحقيقية تحتاج اليوم إلى تصرف حازم."
         },
         ]
       },
@@ -3932,7 +3932,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ist das teurer?",
-          "ar": "ده أغلى؟"
+          "ar": "هل هذا أغلى؟"
         },
         {
           "speaker": "B",
@@ -3947,17 +3947,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wir sparen jetzt mit LED und Zeitschaltuhr.",
-          "ar": "بنوفر الآن بـLED ومؤقت."
+          "ar": "نوفّر الآن بـLED ومؤقت."
         },
         {
           "speaker": "A",
           "de": "Klingt sinnvoll.",
-          "ar": "ده منطقي."
+          "ar": "هذا منطقي."
         },
         {
           "speaker": "B",
           "de": "Kleinigkeiten summieren sich.",
-          "ar": "الحاجات الصغيرة بتتجمع."
+          "ar": "الأشياء الصغيرة تتجمع."
         },
         ]
       }
@@ -3968,24 +3968,24 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Angesichts der Dürre sparen wir mehr Wasser.",
-            "ar": "في ظل الجفاف بنوفر مية أكتر."
+            "ar": "في ظل الجفاف نوفّر ماءً أكثر."
           },
           {
             "de": "Angesichts des Klimawandels wächst der Klimaschutz.",
-            "ar": "في ظل التغير المناخي حماية المناخ بتكبر."
+            "ar": "في ظل التغير المناخي تكبر حماية المناخ."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط während بتعبر عن التزامن أو التباين بين فكرتين، والفعل المتصرف بيروح آخر جملة während.",
+        "punktAr": "أداة الربط während تعبّر عن التزامن أو التباين بين فكرتين، والفعل المتصرف يذهب إلى آخر جملة während.",
         "beispiele": [
           {
             "de": "Während der Wasserverbrauch sinkt, steigt die Luftverschmutzung.",
-            "ar": "في الوقت اللي استهلاك المية بيقل، تلوث الهوا بيزيد."
+            "ar": "في الوقت الذي يقل فيه استهلاك الماء، يزيد تلوث الهواء."
           },
           {
             "de": "Während wir über Klimaneutralität reden, wächst der Müll.",
-            "ar": "وإحنا بنتكلم عن الحياد المناخي، الزبالة بتزيد."
+            "ar": "وبينما نتكلم عن الحياد المناخي، تزيد القمامة."
           }
         ]
       },
@@ -3994,11 +3994,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Nachhaltigkeit spielt beim Landschaftsschutz eine zentrale Rolle.",
-            "ar": "الاستدامة بتلعب دور محوري في حماية الطبيعة."
+            "ar": "الاستدامة تلعب دورًا محوريًا في حماية الطبيعة."
           },
           {
             "de": "Bodenerosion spielt in der Landwirtschaft eine große Rolle.",
-            "ar": "تآكل التربة بيلعب دور كبير في الزراعة."
+            "ar": "تآكل التربة يلعب دورًا كبيرًا في الزراعة."
           }
         ]
       },
@@ -4007,7 +4007,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die lange Dürre schadet dem Boden.",
-            "ar": "الجفاف الطويل بيضر التربة."
+            "ar": "الجفاف الطويل يضر التربة."
           },
           {
             "de": "Nach dem Regen kam eine starke Überschwemmung.",
@@ -4094,7 +4094,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Emission يعني غازات خارجة",
+          "Emission تعني غازات خارجة",
           "",
           "Umweltfreundlichkeit معناها صديق للبيئة",
           "Überschwemmung عكس الجفاف (مية زيادة)"
@@ -4163,10 +4163,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "des Klimawandels ده Genitiv وده اللي بيجي مع angesichts",
-          "des Klimawandels ده Genitiv وده اللي بيجي مع angesichts",
+          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts",
+          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts",
           "",
-          "des Klimawandels ده Genitiv وده اللي بيجي مع angesichts"
+          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts"
         ],
         "typ": "regel"
       },
@@ -4186,10 +4186,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "بعد Modalverb (sollte) في المبني للمجهول بنحط مصدر werden",
+          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden",
           "",
-          "بعد Modalverb (sollte) في المبني للمجهول بنحط مصدر werden",
-          "بعد Modalverb (sollte) في المبني للمجهول بنحط مصدر werden"
+          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden",
+          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden"
         ],
         "typ": "regel"
       },
@@ -4248,9 +4248,9 @@ export const KURS_B2: KursLektion[] = [
           "Höhere Grenzwerte"
         ],
         "optionsAr": [
-          "استهلاك مية أكتر",
+          "استهلاك ماء أكثر",
           "تصرف حازم ومستمر",
-          "إزالة غابات أكتر",
+          "إزالة غابات أكثر",
           "حدود انبعاثات أعلى"
         ],
         "correct": 1,
@@ -4281,7 +4281,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "هذا تصريف du",
           "هذا تصريف ich",
-          "ده تصريف er أو ihr"
+          "هذا تصريف er أو ihr"
         ],
         "typ": "verb"
       }
@@ -4336,57 +4336,57 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im neuen Klimaabkommen wird betont, dass die Energiewende ohne bessere Dämmstoffe kaum zu schaffen ist.",
-          "ar": "في اتفاقية المناخ الجديدة بيتم التأكيد إن تحول الطاقة صعب جداً يتحقق من غير مواد عزل أحسن."
+          "ar": "في اتفاقية المناخ الجديدة يُؤكَّد أن تحول الطاقة يصعب جدًا تحقيقه من غير مواد عزل أفضل."
         },
         {
           "speaker": "B",
           "de": "Richtig! Deshalb beantragen viele Hauseigentümer einen Förderkredit für Solarthermie oder Fernwärme.",
-          "ar": "صح! عشان كده ملاك بيوت كتير بيقدموا على قرض دعم للطاقة الشمسية الحرارية أو التدفئة المركزية."
+          "ar": "صحيح! لهذا السبب يتقدم كثير من ملاك البيوت للحصول على قرض دعم للطاقة الشمسية الحرارية أو التدفئة المركزية."
         },
         {
           "speaker": "A",
           "de": "Wird durch Naturstrom und eine strengere Abgasnorm die CO2-Bilanz tatsächlich verbessert?",
-          "ar": "هل فعلاً الكهرباء النظيفة ومعيار العوادم الأشد بيحسّنوا البصمة الكربونية؟"
+          "ar": "هل فعلًا تحسّن الكهرباء النظيفة ومعيار العوادم الأشد البصمة الكربونية؟"
         },
         {
           "speaker": "B",
           "de": "Ja, allerdings muss auch der Plastikverbrauch sinken, indem wir konsequent auf ein Mehrwegsystem setzen.",
-          "ar": "أيوه، بس برضه استهلاك البلاستيك لازم يقل، من خلال إننا نعتمد بجدية على نظام العبوات القابلة لإعادة الاستخدام."
+          "ar": "نعم، لكن استهلاك البلاستيك يجب أن يقل أيضًا، من خلال أن نعتمد بجدية على نظام العبوات القابلة لإعادة الاستخدام."
         },
         {
           "speaker": "A",
           "de": "Unser Pfandsystem funktioniert ja schon gut, und in die Wertstofftonne kommt nur richtig sortierter Müll.",
-          "ar": "نظام الوديعة على الزجاجات شغال عندنا كويس أصلاً، وفي سلة التدوير بيتحط بس الزبالة المفروزة صح."
+          "ar": "نظام الوديعة على الزجاجات يعمل عندنا جيدًا أصلًا، وفي سلة التدوير تُوضع فقط القمامة المفروزة صحيحًا."
         },
         {
           "speaker": "B",
           "de": "Für die Gärten empfehle ich außerdem einen Regenwasserspeicher, weil er den Gewässerschutz aktiv unterstützt.",
-          "ar": "للجناين بنصح كمان بخزان مياه مطر، عشان بيدعم حماية المياه بفاعلية."
+          "ar": "للحدائق ننصح أيضًا بخزان مياه مطر، لأنه يدعم حماية المياه بفاعلية."
         },
         {
           "speaker": "A",
           "de": "Wie hängt das alles mit der Biodiversität zusammen?",
-          "ar": "ده كله مرتبط إزاي بالتنوع البيولوجي؟"
+          "ar": "كيف يرتبط هذا كله بالتنوع البيولوجي؟"
         },
         {
           "speaker": "B",
           "de": "Sobald wir unsere Klimabilanz verbessern, schützen wir Lebensräume seltener Arten wie Gürteltier, Schnabeltier oder Seepferdchen.",
-          "ar": "أول ما نحسّن رصيدنا المناخي، بنحمي مواطن أنواع نادرة زي المدرّع وخلد الماء وفرس البحر."
+          "ar": "أول ما نحسّن رصيدنا المناخي، نحمي مواطن أنواع نادرة مثل المدرّع وخلد الماء وفرس البحر."
         },
         {
           "speaker": "A",
           "de": "Auch die Libellenlarve im Teich reagiert empfindlich auf schlechte Wasserqualität!",
-          "ar": "حتى يرقة اليعسوب في البركة بتتأثر بحساسية من جودة المية الوحشة!"
+          "ar": "حتى يرقة اليعسوب في البركة تتأثر بحساسية من جودة الماء السيئة!"
         },
         {
           "speaker": "B",
           "de": "Genau! Deshalb spielt frühe Umweltbildung eine wichtige Rolle bei der langfristigen Klimaanpassung.",
-          "ar": "بالظبط! عشان كده التعليم البيئي المبكر بيلعب دور مهم في التكيف المناخي على المدى الطويل."
+          "ar": "بالضبط! لهذا السبب يلعب التعليم البيئي المبكر دورًا مهمًا في التكيف المناخي على المدى الطويل."
         },
         {
           "speaker": "A",
           "de": "Wer im Labor an Dämmstoffen arbeitet, sollte übrigens immer passende Schutzkleidung tragen.",
-          "ar": "واللي بيشتغل في المعمل على مواد العزل، المفروض على فكرة يلبس دايماً ملابس وقاية مناسبة."
+          "ar": "ومن يعمل في المعمل على مواد العزل، يفترض أن يلبس دائمًا ملابس وقاية مناسبة، بالمناسبة."
         },
         ]
       },
@@ -4398,7 +4398,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie trennt ihr den Müll?",
-          "ar": "بتفصلوا الزبالة إزاي؟"
+          "ar": "كيف تفصلون القمامة؟"
         },
         {
           "speaker": "B",
@@ -4408,12 +4408,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ist das nicht aufwendig?",
-          "ar": "ده مش متعب؟"
+          "ar": "أليس هذا متعبًا؟"
         },
         {
           "speaker": "B",
           "de": "Am Anfang ja, jetzt ist es Routine.",
-          "ar": "في الأول أيوه، الآن بقى عادة."
+          "ar": "في الأول نعم، الآن أصبح عادة."
         },
         {
           "speaker": "A",
@@ -4423,7 +4423,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Kommt in den Garten.",
-          "ar": "بتروح للجنينة."
+          "ar": "تذهب إلى الحديقة."
         },
         {
           "speaker": "A",
@@ -4440,15 +4440,15 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط indem (من خلال أن/عن طريق) بتوضّح الوسيلة أو الطريقة، والفعل بيروح آخر الجملة.",
+        "punktAr": "أداة الربط indem (من خلال أن/عن طريق) توضّح الوسيلة أو الطريقة، والفعل يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Wir sparen Plastik, indem wir ein Mehrwegsystem nutzen.",
-            "ar": "بنوفر بلاستيك من خلال استخدام نظام إعادة الاستخدام."
+            "ar": "نوفّر بلاستيك من خلال استخدام نظام إعادة الاستخدام."
           },
           {
             "de": "Er schützt das Klima, indem er Naturstrom bezieht.",
-            "ar": "هو بيحمي المناخ باستخدام كهرباء نظيفة."
+            "ar": "هو يحمي المناخ باستخدام كهرباء نظيفة."
           }
         ]
       },
@@ -4457,11 +4457,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Stadt setzt verstärkt auf Fernwärme.",
-            "ar": "المدينة بتعتمد بشكل متزايد على التدفئة المركزية."
+            "ar": "المدينة تعتمد بشكل متزايد على التدفئة المركزية."
           },
           {
             "de": "Viele Betriebe setzen auf ein faires Pfandsystem.",
-            "ar": "شركات كتير بتعتمد على نظام وديعة عادل."
+            "ar": "شركات كثيرة تعتمد على نظام وديعة عادل."
           }
         ]
       },
@@ -4470,11 +4470,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Das Ökosystem reagiert empfindlich auf Schadstoffe.",
-            "ar": "النظام البيئي بيتفاعل بحساسية مع الملوثات."
+            "ar": "النظام البيئي يتفاعل بحساسية مع الملوثات."
           },
           {
             "de": "Das Trommelfell reagiert auf laute Geräusche.",
-            "ar": "طبلة الأذن بتستجيب للأصوات العالية."
+            "ar": "طبلة الأذن تستجيب للأصوات العالية."
           }
         ]
       },
@@ -4616,10 +4616,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "التلاتة التانيين مش مسميات للكهرباء المتجددة",
-          "التلاتة التانيين مش مسميات للكهرباء المتجددة",
+          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة",
+          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة",
           "",
-          "التلاتة التانيين مش مسميات للكهرباء المتجددة"
+          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة"
         ],
         "typ": "wort"
       },
