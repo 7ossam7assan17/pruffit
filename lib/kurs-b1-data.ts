@@ -4828,7 +4828,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Kultur und Veranstaltungen",
         "titelAr": "الحوار ١ — الحفلة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-11a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -4890,7 +4890,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Karten für das Konzert",
         "titelAr": "الحوار ٢ — تذاكر الحفلة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-11b.webp",
         "zeilen": [
         {
           "speaker": "A",
