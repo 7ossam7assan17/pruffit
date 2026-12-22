@@ -36,7 +36,7 @@ const AUFGABEN: Aufgabe[] = [
       { de: "ich lerne Deutsch", ar: "بتعلم ألماني" },
     ],
     modell:
-      "Ich heiße Hossam und ich komme aus Ägypten. Ich wohne seit zwei Jahren in Kairo. Ich arbeite als Techniker und ich spreche Arabisch, Englisch und ein bisschen Deutsch. Ich bin verheiratet und habe einen Sohn. Mein Hobby ist Fußball. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "Ich heiße Lena und ich komme aus Polen. Ich wohne seit drei Jahren in Hamburg. Ich arbeite als Verkäuferin und ich spreche Polnisch, Englisch und ein bisschen Deutsch. Ich bin verheiratet und habe eine Tochter. Mein Hobby ist Schwimmen. Ich lerne Deutsch, weil ich hier eine Ausbildung machen möchte.",
   },
   {
     id: "planen",
@@ -92,6 +92,11 @@ type Erkennung = {
 const SPEICHER = "pruffit.sprechen.training.v1";
 
 type Versuch = { id: string; datum: string; punkte: number; sekunden: number; woerter: number; abdeckung: number };
+
+// Numbers read better in the same script as the sentence around them.
+function ar(n: number) {
+  return String(n).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
+}
 
 function normal(s: string) {
   return s
@@ -155,15 +160,18 @@ export default function SprechenTrainingPage() {
     return g ? g.length : 0;
   }, [text]);
 
-  // Four parts, added up to a hundred: did the phrases come, was the pace human,
-  // was there enough speaking, and how much filler crept in.
+  // The phrases the examiners listen for carry the score, because that is what a
+  // learner can act on. Length and pace only adjust around them, and using every
+  // required phrase can never come out looking like a fail.
   const punkte = useMemo(() => {
     if (!text.trim() && sekunden < 3) return 0;
-    const phrasen = abdeckung * 40;
-    const tempoTeil = tempo === 0 ? 0 : Math.max(0, 30 - Math.abs(tempo - 95) * 0.35);
+    const phrasen = abdeckung * 55;
     const dauer = Math.min(1, sekunden / (aufgabe.sekunden * 0.6)) * 20;
+    const tempoTeil = tempo === 0 ? 0 : Math.max(0, 15 - Math.max(0, Math.abs(tempo - 110) - 30) * 0.2);
     const fluessig = Math.max(0, 10 - fuellwoerter * 1.2);
-    return Math.round(Math.min(100, phrasen + tempoTeil + dauer + fluessig));
+    const roh = phrasen + dauer + tempoTeil + fluessig;
+    const mitBoden = abdeckung >= 0.999 ? Math.max(roh, 75) : roh;
+    return Math.round(Math.min(100, mitBoden));
   }, [abdeckung, tempo, sekunden, fuellwoerter, text, aufgabe]);
 
   const jahresSchnitt = verlauf.length
@@ -377,14 +385,14 @@ export default function SprechenTrainingPage() {
       {(text || fertig) && (
         <section style={{ border: "1px solid var(--line)", borderRadius: 18, padding: 16, marginBottom: 16 }}>
           <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 12 }}>
-            <span style={{ fontSize: 34, fontWeight: 900, color: "var(--green-deep)" }}>{punkte}</span>
+            <span style={{ fontSize: 34, fontWeight: 900, color: "var(--green-deep)" }}>{ar(punkte)}</span>
             <span style={{ fontSize: 14, color: "#6b7280" }}>/ ١٠٠ · درجة تدريب مش درجة جوته</span>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 12, fontSize: 13 }}>
-            <span>كلمات: <b>{woerter.length}</b></span>
-            <span>سرعة: <b>{tempo}</b> كلمة/دقيقة</span>
-            <span>عبارات: <b>{Math.round(abdeckung * 100)}%</b></span>
-            <span>حشو: <b>{fuellwoerter}</b></span>
+            <span>كلمات: <b>{ar(woerter.length)}</b></span>
+            <span>سرعة: <b>{ar(tempo)}</b> كلمة/دقيقة</span>
+            <span>عبارات: <b>{ar(Math.round(abdeckung * 100))}٪</b></span>
+            <span>حشو: <b>{ar(fuellwoerter)}</b></span>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>
             {treffer.map((t) => (
@@ -424,7 +432,8 @@ export default function SprechenTrainingPage() {
       {verlauf.length > 0 && (
         <section style={{ border: "1px solid var(--line)", borderRadius: 18, padding: 16 }}>
           <div style={{ fontSize: 13, fontWeight: 800, marginBottom: 8 }}>
-            جاهزيتك الشفوية: {jahresSchnitt} / ١٠٠ (متوسط آخر ٥ محاولات)
+            جاهزيتك الشفوية: {ar(jahresSchnitt)} / ١٠٠ — متوسط آخر {ar(Math.min(5, verlauf.length))}{" "}
+            {Math.min(5, verlauf.length) === 1 ? "محاولة" : "محاولات"}
           </div>
           <div style={{ display: "flex", alignItems: "flex-end", gap: 4, height: 60 }}>
             {verlauf.slice(-14).map((v) => (
@@ -435,8 +444,10 @@ export default function SprechenTrainingPage() {
               />
             ))}
           </div>
-          <p style={{ fontSize: 12, color: "#6b7280", margin: "8px 0 0" }}>
-            {verlauf.length} محاولة محفوظة على الجهاز ده. المحاولات بتتحفظ هنا بس، مش على السيرفر.
+          <p style={{ fontSize: 12, color: "#6b7280", margin: "8px 0 0", lineHeight: 1.7 }}>
+            كل عمود = محاولة واحدة، وطوله = درجتها من ١٠٠. العمود الأخضر ٦٠ أو أكتر، والأحمر أقل من ٦٠.
+            <br />
+            {ar(verlauf.length)} محاولة محفوظة على الجهاز ده، مش على السيرفر.
           </p>
         </section>
       )}
