@@ -3379,7 +3379,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Alltag und Organisation (2)",
         "titelAr": "الحوار ١ — المشاوير",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-08a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -3441,7 +3441,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Termine verbinden",
         "titelAr": "الحوار ٢ — ربط المواعيد",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b2-08b.webp",
         "zeilen": [
         {
           "speaker": "A",
