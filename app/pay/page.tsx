@@ -37,7 +37,7 @@ export default function PayPage() {
         </p>
         {founding ? (
           <p className="mt-2 text-sm leading-7 text-slate-600">
-            ده سعر أول {founding.accountLimit} حساب. بعد كده السعر {price} ج.م لنفس الباقة.
+            هذا سعر أول {founding.accountLimit} حساب. بعد ذلك السعر {price} ج.م لنفس الباقة.
           </p>
         ) : null}
         <p className="mt-1 text-xs leading-6 text-slate-500">السعر النهائي بيتأكد على واتساب قبل التحويل.</p>

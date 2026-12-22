@@ -36,7 +36,7 @@ export default function KursPage() {
       <div className="mb-6 rounded-2xl border border-slate-200 bg-white p-4">
         <p className="text-sm leading-7 text-slate-700">
           الدرس فيه: هدف بسطر، حوار بصوتين، شرح بالعربي، جدول تصريف، كلمات الدرس بصوتها، وتمرين عشرة
-          أسئلة بمزيج جديد كل محاولة. التمرين هو اللي بيعتبر الدرس خلص.
+          أسئلة بمزيج جديد كل محاولة. التمرين هو الذي يعتبر الدرس منتهيًا.
         </p>
         <Link href="/grammatik" className="mt-2 inline-block text-sm font-semibold text-[var(--green)] underline">
           خريطة الجرامر — القواعد كاملة
@@ -46,7 +46,7 @@ export default function KursPage() {
       <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: zeilen("b1"), B2: zeilen("b2") }} />
 
       <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
-        A1 فيه {KURS_CHAPTERS.length} درس منشور. عدّي امتحان المستوى (٦٠٪) والمستوى اللي بعده بيفتح، وتقدر ترجع لأي مستوى عدّيته في أي وقت.
+        A1 فيه {KURS_CHAPTERS.length} درس منشور. اجتز امتحان المستوى (٦٠٪) ليُفتح المستوى التالي، ويمكنك العودة إلى أي مستوى اجتزته في أي وقت.
       </p>
     </main>
   );

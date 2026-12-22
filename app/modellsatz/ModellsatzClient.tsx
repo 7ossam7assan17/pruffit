@@ -481,7 +481,7 @@ export default function ModellsatzClient({
           </div>
         ) : (
           <span className="text-xs font-medium bg-[var(--icon-bg)] text-[var(--green)] min-h-11 min-h-11 px-4 py-2 rounded-full">
-            تدريب بالوقت — مش امتحان كامل
+            تدريب بالوقت — ليس امتحانًا كاملًا
           </span>
         )}
       </div>
@@ -496,10 +496,10 @@ export default function ModellsatzClient({
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <h1 className="text-lg font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              ده <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
-              Sprechen، وكل قسم بيتقفل لما وقته يخلص. الأوقات هنا مضغوطة عشان تقدر تخلص في نص ساعة تقريباً،
-              <span className="font-bold"> ومش أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
-              الدرجة اللي في الآخر تدريب، مش درجة جوته ولا تنبؤ بنتيجتك.
+              هذا <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
+              Sprechen، وكل قسم بيتقفل لما وقته يخلص. الأوقات هنا مضغوطة لتتمكن من الإنهاء في نصف ساعة تقريبًا،
+              <span className="font-bold"> وليست أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
+              الدرجة في الآخر تدريب، ليست درجة جوته ولا تنبؤًا بنتيجتك.
             </p>
             <div className="grid sm:grid-cols-2 gap-4 mb-4">
               {(["B1", "B2"] as Level[]).map((option) => (
@@ -567,9 +567,9 @@ export default function ModellsatzClient({
           </div>
 
           <div className="animate-rise bg-white p-6 rounded-2xl border border-amber-200 bg-amber-50/60">
-            <p className="text-sm font-bold text-amber-900 mb-2">دي درجة تدريب، مش درجة جوته</p>
+            <p className="text-sm font-bold text-amber-900 mb-2">هذه درجة تدريب، ليست درجة جوته</p>
             <p className="text-xs text-amber-900/80 leading-relaxed">
-              الأوقات هنا مضغوطة، والمحتوى أقصر من الامتحان الرسمي، فالمجموع ده بيقيس تدريبك مش مستواك النهائي ومش
+              الأوقات هنا مضغوطة، والمحتوى أقصر من الامتحان الرسمي، فهذا المجموع يقيس تدريبك لا مستواك النهائي وليس
               تنبؤ بنتيجتك في الامتحان.
               
             </p>
@@ -597,7 +597,7 @@ export default function ModellsatzClient({
                   <div key={index} className="bg-slate-50 rounded-xl p-4 text-sm">
                     <p className="font-semibold mb-2">{item.question}</p>
                     <p className="text-red-600 text-xs">إجابتك: {item.chosen}</p>
-                    <p className="text-emerald-700 text-xs">الصح: {item.correct}</p>
+                    <p className="text-emerald-700 text-xs">الصحيح: {item.correct}</p>
                     <p className="text-slate-600 text-xs mt-2 leading-relaxed">{item.why}</p>
                   </div>
                 ))}
@@ -693,7 +693,7 @@ export default function ModellsatzClient({
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <h1 className="font-bold text-lg mb-4">القسم 2: Hören</h1>
             <p className="text-sm text-slate-600 mb-4">
-              كل نص بيتسمع مرتين بس، زي الامتحان. اسمع الأول وبعدين جاوب.
+              كل نص بيتسمع مرتين بس، زي الامتحان. اسمع أولًا ثم أجب.
             </p>
             <div className="space-y-6">
               {hoerenTexts.map((text) => (
@@ -807,7 +807,7 @@ export default function ModellsatzClient({
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <h1 className="font-bold text-lg mb-2">القسم 4: Sprechen</h1>
             <p className="text-sm text-slate-600 mb-4">
-              سجّل إجابتك في دقيقتين. لو الوقت خلص قبل ما تسلّم، التسجيل بيتوقف وبيتبعت لوحده.
+              سجّل إجابتك في دقيقتين. إن انتهى الوقت قبل أن تسلّم، يتوقف التسجيل ويُرسل وحده.
             </p>
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 mb-4">
               {SPRECHEN_TASK[level]}
@@ -848,7 +848,7 @@ export default function ModellsatzClient({
               </button>
             </div>
             <p className="text-xs text-slate-500 mt-4">
-              إجمالي أسئلة القراءة والاستماع: {totalItems}. التسجيل بيتم في المتصفح ومش بيتبعت غير لما تسلّم.
+              إجمالي أسئلة القراءة والاستماع: {totalItems}. التسجيل يتم في المتصفح ولا يُرسل إلا حين تسلّم.
             </p>
           </div>
         )}

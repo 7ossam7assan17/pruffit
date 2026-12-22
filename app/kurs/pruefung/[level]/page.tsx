@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!LEVELS.includes(upper)) return { title: "امتحان غير موجود" };
   return {
     title: `امتحان مستوى ${upper} — مسار المبتدئين`,
-    description: `امتحان ${upper} من دروس المستوى نفسه، 25 سؤال بمزيج جديد كل محاولة، والنجاح 60% يفتح المستوى اللي بعده.`,
+    description: `امتحان ${upper} من دروس المستوى نفسه، 25 سؤال بمزيج جديد كل محاولة، والنجاح 60% يفتح المستوى التالي.`,
     robots: { index: false, follow: false },
   };
 }

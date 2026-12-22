@@ -110,7 +110,7 @@ export default function KursExam({
           </div>
         ) : (
           <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4">
-            <p className="text-sm font-bold text-amber-900">لسه محتاج {BESTEHEN}% عشان تفتح اللي بعده</p>
+            <p className="text-sm font-bold text-amber-900">ما زلت تحتاج {BESTEHEN}% لتفتح الذي بعده</p>
             <p className="mt-1 text-sm leading-7 text-amber-900">
               أضعف جزء عندك: {TYP_LABEL[schwach.typ] ?? schwach.typ} ({Math.round(schwach.quote * 100)}%).
               راجع دروس المستوى تاني، وبعدها عيد الامتحان.
@@ -200,7 +200,7 @@ export default function KursExam({
         >
           {index + 1 >= fragen.length ? "صحّح الامتحان" : "السؤال التالي"}
         </button>
-        {bestanden ? <span className="text-xs text-emerald-700">عدّيت المستوى ده قبل كده</span> : null}
+        {bestanden ? <span className="text-xs text-emerald-700">اجتزت هذا المستوى من قبل</span> : null}
       </div>
     </section>
   );

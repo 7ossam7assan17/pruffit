@@ -275,8 +275,8 @@ export default function PrueferClient() {
                 <div>
                   <h1 className="text-lg font-bold mb-2">ممتحن Sprechen</h1>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    ممتحن بيتصرف زي اللجنة الحقيقية: بيقطعك لو طولت، بيسأل أسئلة متابعة، بيعترض على الكلام العام
-                    اللي من غير دليل، ويلعب دور الشريك في التخطيط والمناقشة. المراحل على ترتيب جوته الرسمي.
+                    ممتحن يتصرف مثل اللجنة الحقيقية: يقطعك إن أطلت، ويسأل أسئلة متابعة، ويعترض على الكلام العام
+                    الذي من غير دليل، ويلعب دور الشريك في التخطيط والمناقشة. المراحل على ترتيب جوته الرسمي.
                   </p>
                 </div>
               </div>
@@ -354,7 +354,7 @@ export default function PrueferClient() {
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft space-y-4">
               {audioDown && (
                 <p className="rounded-xl bg-amber-50 px-4 py-2 text-xs text-amber-800 text-center">
-                  الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.
+                  الصوت غير متاح الآن، النص مكتوب أسفل — واصل عاديًا.
                 </p>
               )}
               {history.map((item, index) => (
@@ -436,7 +436,7 @@ export default function PrueferClient() {
                     disabled={busy || turns === 0}
                     className="min-h-11 text-xs font-semibold bg-white border border-slate-300 disabled:opacity-40 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
                   >
-                    المرحلة اللي بعدها
+                    المرحلة التالية
                   </button>
                 )}
                 {isLastPhase && !finalArmed && (
@@ -455,7 +455,7 @@ export default function PrueferClient() {
 
               {error && <p className="text-xs text-red-600 mt-4">{error}</p>}
               <p className="text-xs text-slate-400 mt-4 leading-relaxed">
-                الممتحن مش بيصحح في النص عشان تفضل في جو الامتحان. لو قطعك، ده مقصود — دي طريقة اللجنة الحقيقية.
+                الممتحن لا يصحح في النص لتبقى في جو الامتحان. إن قطعك، فهذا مقصود — هذه طريقة اللجنة الحقيقية.
               </p>
             </div>
           </div>
@@ -472,7 +472,7 @@ export default function PrueferClient() {
                   {result.passed ? "مستوى كويس" : "يحتاج تمرينًا أكثر"}
                 </span>
               </div>
-              <p className="text-xs text-slate-500 leading-relaxed">ده تقييم تدريبي من ممتحن محاكي، مش درجة جوته.</p>
+              <p className="text-xs text-slate-500 leading-relaxed">هذا تقييم تدريبي من ممتحن محاكي، ليس درجة جوته.</p>
               {result.scene_ar && (
                 <p className="text-sm text-slate-700 leading-relaxed mt-4 bg-slate-50 rounded-xl p-4">{result.scene_ar}</p>
               )}

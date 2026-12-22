@@ -176,7 +176,7 @@ export default function TagesplanClient() {
             ))}
           </div>
           <p className="plan-hint">
-            مش عارف مستواك؟ <Link href="/einstufung">امتحان تحديد المستوى</Link> في 15 سؤال.
+            لا تعرف مستواك؟ <Link href="/einstufung">امتحان تحديد المستوى</Link> في 15 سؤال.
           </p>
 
           {goal === "exam" ? (
@@ -189,7 +189,7 @@ export default function TagesplanClient() {
                 className="plan-date"
                 aria-label="تاريخ الامتحان"
               />
-              <p className="plan-hint">الخطة هتتوزع على الأيام اللي فاضلة قبل التاريخ ده.</p>
+              <p className="plan-hint">الخطة ستُوزع على الأيام المتبقية قبل هذا التاريخ.</p>
             </>
           ) : (
             <>
@@ -223,8 +223,8 @@ export default function TagesplanClient() {
                 <span className="text-xs text-[var(--muted)]">يوم</span>
               </div>
               <p className="plan-hint">
-                أقل مدة واقعية لمستوى {level} هي {minDays} يوم. لو كتبت أقل من كده، الخطة هتتولّد على {minDays} يوم
-                عشان اليوم يفضل حمل معقول.
+                أقل مدة واقعية لمستوى {level} هي {minDays} يوم. إن كتبت أقل من ذلك، ستُولّد الخطة على {minDays} يوم
+                ليبقى حمل اليوم معقولًا.
               </p>
               <p className="plan-hint">أو حدد وقتك في اليوم، وإحنا نظبط عدد الدروس والتمارين:</p>
               <div className="plan-choices">
@@ -255,7 +255,7 @@ export default function TagesplanClient() {
       <section className="app-card app-pad">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <h2 className="text-base font-bold text-[var(--ink)]">خطتك النهاردة</h2>
+            <h2 className="text-base font-bold text-[var(--ink)]">خطتك اليوم</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">
               يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {zahlWort(today?.lessons ?? 0, "درس واحد", "درسان", "دروس")} ·{" "}
               {zahlWort(today?.exercises ?? 0, "تمرين واحد", "تمرينان", "تمارين")} · {today?.minutes ?? 0} دقيقة
@@ -271,7 +271,7 @@ export default function TagesplanClient() {
             </div>
           ))}
         </div>
-        {streak > 1 ? <p className="mt-2 text-xs text-[var(--muted)]">{streak} أيام ورا بعض</p> : null}
+        {streak > 1 ? <p className="mt-2 text-xs text-[var(--muted)]">{streak} أيام متتالية</p> : null}
       </section>
 
       <section className="app-card">
@@ -297,7 +297,7 @@ export default function TagesplanClient() {
             </div>
           );
         })}
-        {today && today.items.length === 0 ? <p className="app-pad text-sm text-[var(--muted)]">النهاردة يوم راحة في خطتك.</p> : null}
+        {today && today.items.length === 0 ? <p className="app-pad text-sm text-[var(--muted)]">اليوم يوم راحة في خطتك.</p> : null}
       </section>
 
       <div className="flex gap-2">

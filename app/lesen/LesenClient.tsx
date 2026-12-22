@@ -314,7 +314,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
               الموديول كله <bdi dir="ltr">{MODULE_MINUTES}</bdi> دقيقة. الوقت المقترح للجزء{" "}
               <bdi dir="ltr">{currentTest.part}</bdi>: <bdi dir="ltr">{minutesFor(currentTest)}</bdi> دقيقة —
               والتقسيم: <bdi dir="ltr">{PART_MINUTES[currentTest.level].map((m, i) => `Teil ${i + 1}: ${m}`).join(" · ")}</bdi>.
-              المؤقت اللي فوق بيعد بالوقت المقترح للجزء اللي فاتحه.
+              المؤقت أعلاه يعد بالوقت المقترح للجزء المفتوح.
             </p>
           </div>
         </details>
@@ -438,7 +438,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       onClick={() => setIndex((i) => Math.min(totalQ - 1, i + 1))}
                       className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
-                      النص اللي بعده
+                      النص التالي
                     </button>
                   )}
                   {!submitted && key[current.id] && index === totalQ - 1 && (
