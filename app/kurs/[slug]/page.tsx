@@ -19,6 +19,7 @@ import KursQuiz from "./KursQuiz";
 import KursWoerter, { type KursWort } from "./KursWoerter";
 import KursDialog from "./KursDialog";
 import A1BasisTafel from "./A1BasisTafel";
+import { uebungFuer } from "@/lib/lektion-uebung";
 
 const BASE = "https://pruffit.vercel.app";
 interface PageProps {
@@ -165,6 +166,28 @@ export default async function LektionPage({ params }: PageProps) {
             {zielVon(lektion)}
           </p>
         </header>
+
+        {(() => {
+          const uebung = uebungFuer({ slug: lektion.slug, level: lektion.id.slice(0, 2).toUpperCase(), kern: lektion.kern });
+          return (
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <Link
+                href={`/hoeren?level=${lektion.id.slice(0, 2).toUpperCase()}`}
+                className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-3 py-2.5 text-sm leading-6 text-[var(--green)]"
+              >
+                <span className="block text-xs font-bold opacity-70">استماع إضافي · {lektion.id.slice(0, 2).toUpperCase()}</span>
+                {uebung.hoeren ? <span dir="ltr" className="block font-semibold">{uebung.hoeren.title}</span> : <span>استماع {lektion.id.slice(0, 2).toUpperCase()}</span>}
+              </Link>
+              <Link
+                href={`/schreiben?level=${lektion.id.slice(0, 2).toUpperCase()}`}
+                className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] px-3 py-2.5 text-sm leading-6 text-[var(--green)]"
+              >
+                <span className="block text-xs font-bold opacity-70">كتابة إضافية · {lektion.id.slice(0, 2).toUpperCase()}</span>
+                {uebung.schreiben ? <span dir="ltr" className="block font-semibold">{uebung.schreiben.title}</span> : <span>كتابة {lektion.id.slice(0, 2).toUpperCase()}</span>}
+              </Link>
+            </div>
+          );
+        })()}
 
         <KursLektion
           lektionId={lektion.id}

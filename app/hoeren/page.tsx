@@ -31,11 +31,17 @@ function publicTexts(): PublicHoerenText[] {
   }));
 }
 
-export default function HoerenPage() {
+const STUFEN = ["A1", "A2", "B1", "B2"] as const;
+type Stufe = (typeof STUFEN)[number];
+
+export default async function HoerenPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
+  // A lesson links here with its own level, so the student does not have to pick.
+  const { level } = await searchParams;
+  const startLevel = STUFEN.includes((level ?? "").toUpperCase() as Stufe) ? ((level ?? "").toUpperCase() as Stufe) : undefined;
   // .pf-look carries the approved cream/ink/green accent on this page only.
   return (
     <div className="pf-look">
-      <HoerenClient texts={publicTexts()} />
+      <HoerenClient texts={publicTexts()} startLevel={startLevel} />
     </div>
   );
 }

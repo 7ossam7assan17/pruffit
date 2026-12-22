@@ -12,7 +12,7 @@ import type { PlanGoal, PlanLevel, PlanSettings } from "./plan-settings";
 
 export type { PlanGoal, PlanLevel, PlanSettings };
 
-export type PlanItemKind = "lektion" | "hoeren" | "lesen";
+export type PlanItemKind = "lektion" | "hoeren" | "lesen" | "schreiben";
 
 export interface PlanItem {
   key: string;
@@ -35,6 +35,7 @@ export interface PlanDay {
 export const LESSON_MINUTES = 25;
 export const HOEREN_MINUTES = 12;
 export const LESEN_MINUTES = 18;
+export const SCHREIBEN_MINUTES = 20;
 
 // The shortest a level can honestly be done in: one chapter a day. A chapter is
 // now a whole book chapter (several of the old lessons merged), so it carries
@@ -145,6 +146,15 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
     href: "/lesen",
     minutes: LESEN_MINUTES,
   });
+  // Writing is the skill nobody practises alone, so every day carries one task.
+  items.push({
+    key: `schreiben:${settings.level}:${index}`,
+    kind: "schreiben",
+    title: `مهمة كتابة ${settings.level}`,
+    sub: "اكتب وقارن بالنموذج",
+    href: `/schreiben?level=${settings.level}`,
+    minutes: SCHREIBEN_MINUTES,
+  });
 
   const lessons = items.filter((item) => item.kind === "lektion").length;
   const exercises = items.length - lessons;
@@ -157,7 +167,8 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
     minutes:
       lessons * LESSON_MINUTES +
       (items.some((item) => item.kind === "hoeren") ? HOEREN_MINUTES : 0) +
-      (items.some((item) => item.kind === "lesen") ? LESEN_MINUTES : 0),
+      (items.some((item) => item.kind === "lesen") ? LESEN_MINUTES : 0) +
+      (items.some((item) => item.kind === "schreiben") ? SCHREIBEN_MINUTES : 0),
     items,
   };
 }

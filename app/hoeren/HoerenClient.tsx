@@ -43,8 +43,8 @@ import { AUDIO_RATE } from "@/lib/speed";
 
 const MAX_PLAYS = 2;
 
-export default function HoerenClient({ texts: allTexts }: { texts: PublicHoerenText[] }) {
-  const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">("B1");
+export default function HoerenClient({ texts: allTexts, startLevel }: { texts: PublicHoerenText[]; startLevel?: "A1" | "A2" | "B1" | "B2" }) {
+  const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">(startLevel ?? "B1");
   const [answers, setAnswers] = useState<Record<string, number>>({});
   // One question per screen, per text: the part no longer turns into a wall of
   // questions the learner has to scroll through.

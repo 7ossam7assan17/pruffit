@@ -18,8 +18,8 @@ export interface PublicSchreibenTask {
 
 const LEVELS = ["A1", "A2", "B1", "B2"] as const;
 
-export default function SchreibenClient({ tasks }: { tasks: PublicSchreibenTask[] }) {
-  const [level, setLevel] = useState<(typeof LEVELS)[number]>("B1");
+export default function SchreibenClient({ tasks, startLevel }: { tasks: PublicSchreibenTask[]; startLevel?: (typeof LEVELS)[number] }) {
+  const [level, setLevel] = useState<(typeof LEVELS)[number]>(startLevel ?? "B1");
   const list = tasks.filter((task) => task.level === level);
 
   return (

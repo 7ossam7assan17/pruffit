@@ -30,13 +30,18 @@ function publicTasks(): PublicSchreibenTask[] {
   }));
 }
 
-export default function SchreibenPage() {
+const STUFEN = ["A1", "A2", "B1", "B2"] as const;
+type Stufe = (typeof STUFEN)[number];
+
+export default async function SchreibenPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
+  const { level } = await searchParams;
+  const startLevel = STUFEN.includes((level ?? "").toUpperCase() as Stufe) ? ((level ?? "").toUpperCase() as Stufe) : undefined;
   return (
     <>
       <div className="mx-auto w-full max-w-5xl px-4 pt-4">
         <SubTabs tabs={[{ href: "/schreiben", label: "تدريب الكتابة" }, { href: "/grader", label: "مصحح الكتابة" }]} />
       </div>
-      <SchreibenClient tasks={publicTasks()} />
+      <SchreibenClient tasks={publicTasks()} startLevel={startLevel} />
     </>
   );
 }
