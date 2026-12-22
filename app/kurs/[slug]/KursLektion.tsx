@@ -27,6 +27,15 @@ const SCHRITT_KEY = "pruffit.kurs.step.v1";
 
 // The five sections of a lesson are bundled into four steps, so a step is one
 // idea: the words, the rules behind them, the dialogue, and the exercise.
+// A button says where it takes you. "Weiter" tells a learner nothing about what
+// comes next, and the four steps are different enough to be named.
+const WEITER_TEXT: Record<string, string> = {
+  worte: "روح للشرح",
+  regeln: "روح للتمرين",
+  uebung: "روح للحوار",
+  dialog: "خلصت الدرس",
+};
+
 const SCHRITTE: { id: string; titel: string; sektionen: string[] }[] = [
   { id: "worte", titel: "المفردات", sektionen: ["worte"] },
   { id: "regeln", titel: "الشرح والقواعد", sektionen: ["erklaerung", "konjugation"] },
@@ -181,7 +190,7 @@ export default function KursLektion({
           السابق
         </button>
         <button type="button" className="kurs-nav-weiter" onClick={weiter}>
-          {schritt + 1 >= vorhanden.length ? "خلصت الدرس" : "كمّل"}
+          {WEITER_TEXT[vorhanden[schritt].id] ?? "الخطوة اللي بعدها"}
         </button>
       </div>
     </div>

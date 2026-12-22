@@ -438,7 +438,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       onClick={() => setIndex((i) => Math.min(totalQ - 1, i + 1))}
                       className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
-                      التالي
+                      النص اللي بعده
                     </button>
                   )}
                   {!submitted && key[current.id] && index === totalQ - 1 && (

@@ -519,7 +519,7 @@ export default function GrammatikClient() {
                           onClick={() => setExIndex((value) => Math.min(total - 1, value + 1))}
                           className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                         >
-                          التالي
+                          التمرين اللي بعده
                         </button>
                       )}
                       {answered && shown === total - 1 && (
