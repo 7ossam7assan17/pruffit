@@ -141,6 +141,24 @@ async function writeCache(hash: string, textLength: number, audioB64: string): P
   }
 }
 
+// Every fixed line the platform ships is already a file under /audio/tts, named
+// by the same short hash the browser uses. Serving it from here means a cold
+// cache or a slow manifest still plays the stored recording instead of paying
+// the provider for a line that was recorded weeks ago.
+async function storedClip(origin: string, text: string): Promise<Buffer | null> {
+  const key = createHash("sha1").update(text).digest("hex").slice(0, 16);
+  try {
+    const response = await fetch(`${origin}/audio/tts/${key}.mp3`, { signal: AbortSignal.timeout(2500) });
+    if (!response.ok) return null;
+    const type = response.headers.get("content-type") ?? "";
+    if (!type.includes("audio") && !type.includes("mpeg")) return null;
+    const bytes = Buffer.from(await response.arrayBuffer());
+    return bytes.length > 1000 ? bytes : null;
+  } catch {
+    return null;
+  }
+}
+
 // Gemini TTS returns raw 16-bit little-endian PCM at 24 kHz, mono.
 function pcmToWav(pcm: Buffer, sampleRate = 24000): Buffer {
   const header = Buffer.alloc(44);
@@ -214,6 +232,19 @@ export async function POST(request: Request) {
   const cacheKey = createHash("sha256")
     .update(CACHE_VERSION + "|" + text + "|" + speakers.map((speaker) => `${speaker.name}:${speaker.voice}`).join(","))
     .digest("hex");
+
+  // A line that ships as a file is the fastest answer of all: no provider, no
+  // database. Only single-voice requests can be a stored clip.
+  if (!voice && speakers.length === 0) {
+    const stored = await storedClip(new URL(request.url).origin, text);
+    if (stored) {
+      await recordEvent("cached");
+      return new NextResponse(new Uint8Array(stored), {
+        status: 200,
+        headers: { "Content-Type": "audio/mpeg", "Cache-Control": "public, max-age=86400", "X-Speech-Provider": "stored" },
+      });
+    }
+  }
 
   // A repeated sentence is the common case: serve it from the database and never
   // touch the provider. Only short lines are cached, so the table stays small.
