@@ -330,16 +330,16 @@ export function judgeOrder(variante: Variante, placed: (string | null)[]): Order
   const lo = positions["pp"];
 
   if (te !== undefined && mo !== undefined && te > mo) {
-    notes.push("الزمن جه بعد الطريقة: الترتيب المحايد بيحط الزمن قبل الطريقة.");
+    notes.push("الزمن جه بعد الطريقة: الترتيب المحايد يضع الزمن قبل الطريقة.");
   }
   if (mo !== undefined && lo !== undefined && mo > lo) {
-    notes.push("الطريقة جه بعد المكان: الترتيب المحايد بيحط الطريقة قبل المكان.");
+    notes.push("الطريقة جه بعد المكان: الترتيب المحايد يضع الطريقة قبل المكان.");
   }
   if (te !== undefined && lo !== undefined && te > lo) {
     notes.push("الزمن جاء بعد المكان: الترتيب المحايد يبدأ بالزمن.");
   }
   if (ka !== undefined && lo !== undefined && ka > lo) {
-    notes.push("المفعول جه بعد المكان: الترتيب المحايد بيحط المفعول قبل المكان.");
+    notes.push("المفعول جه بعد المكان: الترتيب المحايد يضع المفعول قبل المكان.");
   }
 
   return { ok: notes.length === 0, notes };
