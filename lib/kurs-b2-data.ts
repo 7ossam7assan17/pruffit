@@ -1475,7 +1475,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Behörden und Dokumente (2)",
         "titelAr": "الحوار ١ — الاعتراض",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-04a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -1537,7 +1537,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der Widerspruch",
         "titelAr": "الحوار ٢ — الاعتراض على قرار",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-04b.webp",
         "zeilen": [
         {
           "speaker": "A",
