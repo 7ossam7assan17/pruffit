@@ -1108,7 +1108,7 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل المبني للمجهول في الماضي (Passiv Präteritum) بيتكون من wurde / wurden + Partizip II.",
+        "punktAr": "الفعل المبني للمجهول في الماضي (Passiv Präteritum) يتكون من wurde / wurden + Partizip II.",
         "beispiele": [
           {
             "de": "Die Genehmigung wurde gestern erteilt.",
@@ -1121,11 +1121,11 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "في الأسلوب الرسمي B2 بنربط بين الاسم والفعل بتراكيب ثابتة (Nomen-Verb-Verbindungen) زي Einspruch einlegen.",
+        "punktAr": "في الأسلوب الرسمي B2 نربط بين الاسم والفعل بتراكيب ثابتة (Nomen-Verb-Verbindungen) مثل Einspruch einlegen.",
         "beispiele": [
           {
             "de": "Er legt innerhalb der Frist Einspruch ein.",
-            "ar": "هو بيقدم اعتراض خلال المهلة."
+            "ar": "هو يقدم اعتراضًا خلال المهلة."
           },
           {
             "de": "Sie muss die Meldebescheinigung beim Amt vorlegen.",
@@ -1138,11 +1138,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Auf welcher Rechtsgrundlage gilt diese Ausnahme?",
-            "ar": "على أي أساس قانوني بيسري الاستثناء ده؟"
+            "ar": "على أي أساس قانوني يسري هذا الاستثناء؟"
           },
           {
             "de": "Die Behörde achtet auf die Verhältnismäßigkeit.",
-            "ar": "المصلحة بتراعي مبدأ التناسب."
+            "ar": "المصلحة تراعي مبدأ التناسب."
           }
         ]
       },
@@ -1155,7 +1155,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die lange Verfahrensdauer sorgt für Kritik.",
-            "ar": "مدة الإجراءات الطويلة بتسبب انتقاد."
+            "ar": "مدة الإجراءات الطويلة تسبب انتقادًا."
           }
         ]
       }
@@ -1218,7 +1218,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "Wohnsitz معناها محل الإقامة",
           "Förderprogramm برنامج دعم مالي",
-          "Handzeichen يعني تأشيرة/توقيع مختصر"
+          "Handzeichen تعني تأشيرة/توقيع مختصر"
         ],
         "typ": "wort"
       },
@@ -1238,9 +1238,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Dienstsiegel ده ختم المصلحة",
+          "Dienstsiegel هذا ختم المصلحة",
           "",
-          "Aktenzeichen ده رقم مرجعي للملف",
+          "Aktenzeichen هذا رقم مرجعي للملف",
           "Bürokratie معناها روتين إداري"
         ],
         "typ": "wort"
@@ -1261,7 +1261,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الاتنين التانيين مش جهات حكومية لتسجيل السكن",
+          "الاثنان الآخران ليسا جهات حكومية لتسجيل السكن",
           "Kfz-Zulassung لترخيص العربيات بس",
           "",
           "Kfz-Zulassung لترخيص العربيات بس"
@@ -1284,7 +1284,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Bearbeitungsgebühr دي الفلوس المدفوعة",
+          "Bearbeitungsgebühr هي النقود المدفوعة",
           "",
           "Meldebescheinigung لإثبات السكن",
           "Steuerbescheid خاص بالضرائب"
@@ -1307,10 +1307,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مع letzte Woche بنحتاج Passiv Präteritum: wurde + Partizip II",
-          "hat مش بتعمل Passiv",
+          "مع letzte Woche نحتاج Passiv Präteritum: wurde + Partizip II",
+          "hat لا تصنع Passiv",
           "",
-          "مع letzte Woche بنحتاج Passiv Präteritum: wurde + Partizip II"
+          "مع letzte Woche نحتاج Passiv Präteritum: wurde + Partizip II"
         ],
         "typ": "regel"
       },
@@ -1330,10 +1330,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "innerhalb بياخد Genitiv وFrist مؤنثة فبتاخد der",
-          "den وdem مش بتاعة Genitiv مفرد مؤنث",
+          "innerhalb يأخذ Genitiv وFrist مؤنثة فتأخذ der",
+          "den وdem ليستا Genitiv مفرد مؤنث",
           "",
-          "innerhalb بياخد Genitiv وFrist مؤنثة فبتاخد der"
+          "innerhalb يأخذ Genitiv وFrist مؤنثة فتأخذ der"
         ],
         "typ": "regel"
       },
@@ -1346,7 +1346,7 @@ export const KURS_B2: KursLektion[] = [
           "waren"
         ],
         "optionsAr": [
-          "صيغة مش معتادة مع obwohl في النص ده",
+          "صيغة غير معتادة مع obwohl في هذا النص",
           "أنتم",
           "كانت (ماضي مفرد)",
           "جمع"
@@ -1354,7 +1354,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "Verfahrensdauer مفرد مؤنث والزمن ماضي، فالصيغة الأدق war",
-          "waren للجمع مش المفرد",
+          "waren للجمع لا المفرد",
           "",
           "Verfahrensdauer مفرد مؤنث والزمن ماضي، فالصيغة الأدق war"
         ],
@@ -1379,7 +1379,7 @@ export const KURS_B2: KursLektion[] = [
           "الختم الرسمي للتأكد من صحة الورقة بس",
           "الختم الرسمي للتأكد من صحة الورقة بس",
           "",
-          "الإيصال للرسوم مش الأساس القانوني"
+          "الإيصال للرسوم لا الأساس القانوني"
         ],
         "typ": "dialog"
       },
@@ -1401,7 +1401,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "الحوار ذكر Aufenthaltsgenehmigung وBearbeitungsgebühr بوضوح",
           "",
-          "التلاتة التانيين مش صح حسب الحوار",
+          "الثلاثة الآخرون غير صحيحين حسب الحوار",
           "الحوار ذكر Aufenthaltsgenehmigung وBearbeitungsgebühr بوضوح"
         ],
         "typ": "dialog"
@@ -1490,7 +1490,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, die Antragsannahme hat mir sofort eine Bearbeitungsnummer und den Antragseingang bestätigt.",
-          "ar": "أيوه، قسم استلام الطلبات أكّدلي فوراً رقم المعالجة وتاريخ استلام الطلب."
+          "ar": "نعم، قسم استلام الطلبات أكّد لي فورًا رقم المعالجة وتاريخ استلام الطلب."
         },
         {
           "speaker": "B",
@@ -1500,7 +1500,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Selbstverständlich! Ohne die Steueridentifikationsnummer und die Personalausweisnummer wäre nichts bearbeitet worden.",
-          "ar": "بالتأكيد! من غير الرقم الضريبي ورقم البطاقة الشخصية ما كانش في حاجة هتتعالج."
+          "ar": "بالتأكيد! من غير الرقم الضريبي ورقم البطاقة الشخصية لم يكن هناك شيء سيُعالج."
         },
         {
           "speaker": "B",
@@ -1510,17 +1510,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Sobald meine neue Aufenthaltskarte fertig ist, muss ich noch beim Finanzamt vorsprechen.",
-          "ar": "أول ما كارت الإقامة الجديد يجهز، لازم كمان أعدّي على مصلحة الضرائب."
+          "ar": "أول ما تجهز بطاقة الإقامة الجديدة، يجب أيضًا أن أمرّ على مصلحة الضرائب."
         },
         {
           "speaker": "B",
           "de": "Mein Bekannter hat gerade erst den Einbürgerungstest bestanden und sich über die Gebührenfreiheit gefreut.",
-          "ar": "واحد معرفة لسه ناجح في اختبار الجنسية وفرح بالإعفاء من الرسوم."
+          "ar": "أحد معارفي نجح للتو في اختبار الجنسية وفرح بالإعفاء من الرسوم."
         },
         {
           "speaker": "A",
           "de": "Hat er denn schon einen Eigentumsnachweis oder braucht er noch eine Abmeldebescheinigung?",
-          "ar": "طب معاه إثبات ملكية ولا لسه محتاج شهادة إلغاء قيد سكن؟"
+          "ar": "حسنًا، هل معه إثبات ملكية أم ما زال يحتاج إلى شهادة إلغاء قيد السكن؟"
         },
         {
           "speaker": "B",
@@ -1530,7 +1530,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Perfekt! Dann machen wir uns eine kurze Aktennotiz mit dem Bescheiddatum, damit nichts verloren geht.",
-          "ar": "ممتاز! يبقى نعمل ملاحظة ملف قصيرة بتاريخ القرار عشان ما فيش حاجة تضيع."
+          "ar": "ممتاز! إذن نكتب ملاحظة ملف قصيرة بتاريخ القرار حتى لا يضيع شيء."
         },
         ]
       },
@@ -1542,12 +1542,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Sie möchten Widerspruch einlegen?",
-          "ar": "حضرتك عايز تعترض؟"
+          "ar": "حضرتك تريد أن تعترض؟"
         },
         {
           "speaker": "B",
           "de": "Ja, die Entscheidung ist für mich nicht nachvollziehbar.",
-          "ar": "أيوه، القرار مش مفهوم بالنسبالي."
+          "ar": "نعم، القرار غير مفهوم بالنسبة لي."
         },
         {
           "speaker": "A",
@@ -1567,7 +1567,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Und was passiert in der Zeit?",
-          "ar": "وبيحصل إيه في الفترة دي؟"
+          "ar": "وماذا يحدث في هذه الفترة؟"
         },
         {
           "speaker": "A",
@@ -1577,31 +1577,31 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke, das hilft mir weiter.",
-          "ar": "شكراً، ده بيساعدني."
+          "ar": "شكرًا، هذا يساعدني."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "في المبني للمجهول مع Konjunktiv II في الماضي (wäre ... worden) بنعبر عن نتيجة افتراضية ما حصلتش.",
+        "punktAr": "في المبني للمجهول مع Konjunktiv II في الماضي (wäre ... worden) نعبّر عن نتيجة افتراضية لم تحدث.",
         "beispiele": [
           {
             "de": "Ohne Einkommensnachweis wäre der Antrag abgelehnt worden.",
-            "ar": "من غير إثبات دخل كان الطلب هيترفض."
+            "ar": "من غير إثبات دخل كان الطلب سيُرفض."
           },
           {
             "de": "Ohne Stempel wäre das Dokument nicht akzeptiert worden.",
-            "ar": "من غير الختم ما كانش المستند هيتقبل."
+            "ar": "من غير الختم لم يكن المستند سيُقبل."
           }
         ]
       },
       {
-        "punktAr": "الأسماء المركبة في لغة المكاتب دايماً بتاخد أداة الكلمة الأخيرة: die Wohnungsgeberbestätigung، der Einkommensnachweis.",
+        "punktAr": "الأسماء المركبة في لغة المكاتب دائمًا تأخذ أداة الكلمة الأخيرة: die Wohnungsgeberbestätigung، der Einkommensnachweis.",
         "beispiele": [
           {
             "de": "Die Ausländerbehörde prüft die Aufenthaltskarte.",
-            "ar": "مصلحة الأجانب بتفحص كارت الإقامة."
+            "ar": "مصلحة الأجانب تفحص بطاقة الإقامة."
           },
           {
             "de": "Der Eigentumsnachweis liegt beim Amtsgericht.",
@@ -1610,7 +1610,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "حرف الجر ohne بياخد Akkusativ وما بنحطش معاه أداة نكرة غالباً.",
+        "punktAr": "حرف الجر ohne يأخذ Akkusativ ولا نضع معه أداة نكرة غالبًا.",
         "beispiele": [
           {
             "de": "Ohne Bearbeitungsnummer ist eine Nachfrage schwierig.",
@@ -1618,7 +1618,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Ohne Abteilungsstempel gilt die Kopie nicht.",
-            "ar": "من غير ختم القسم النسخة مش سارية."
+            "ar": "من غير ختم القسم النسخة غير سارية."
           }
         ]
       },
@@ -1631,7 +1631,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Der Amtsleiter unterschreibt die Amtshandlung.",
-            "ar": "رئيس المصلحة بيوقّع الإجراء الرسمي."
+            "ar": "رئيس المصلحة يوقّع الإجراء الرسمي."
           }
         ]
       }
@@ -1692,8 +1692,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Abmeldebescheinigung لما تعزل وتلغي سكنك",
-          "Gebührenfreiheit يعني بدون رسوم",
-          "Niederlassungserlaubnis دي إقامة دائمة",
+          "Gebührenfreiheit تعني بدون رسوم",
+          "Niederlassungserlaubnis هي إقامة دائمة",
           ""
         ],
         "typ": "wort"
@@ -1715,7 +1715,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Einsichtnahme لقراءة ملف رسمي",
-          "Bürgerdialog ده لقاء عام مع المسؤولين",
+          "Bürgerdialog هذا لقاء عام مع المسؤولين",
           "Einkommensnachweis لإثبات المرتب",
           ""
         ],
@@ -1739,8 +1739,8 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Ausländerbehörde للإقامات والأجانب",
           "",
-          "Amtsgericht دي محكمة مش ضرائب",
-          "Amtsblatt دي نشرة/جريدة رسمية"
+          "Amtsgericht هي محكمة لا ضرائب",
+          "Amtsblatt هي نشرة/جريدة رسمية"
         ],
         "typ": "wort"
       },
@@ -1760,10 +1760,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Abteilungsstempel ده الختم الرسمي",
+          "Abteilungsstempel هذا الختم الرسمي",
           "",
-          "Ausländerbehörde ده المكان نفسه",
-          "Antragsnummer رقم تعريفي مش ملاحظة"
+          "Ausländerbehörde هذا المكان نفسه",
+          "Antragsnummer رقم تعريفي لا ملاحظة"
         ],
         "typ": "wort"
       },
@@ -1783,9 +1783,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "مع worden في جملة شرطية غير حقيقية بنستخدم wäre",
+          "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
           "",
-          "مع worden في جملة شرطية غير حقيقية بنستخدم wäre",
+          "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
           "würde + worden غلط"
         ],
         "typ": "regel"
@@ -1806,9 +1806,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "damit للغرض وبتودي الفعل لآخر الجملة",
-          "damit للغرض وبتودي الفعل لآخر الجملة",
-          "deshalb وtrotzdem بييجوا في جملة رئيسية",
+          "damit للغرض وتؤدي بالفعل إلى آخر الجملة",
+          "damit للغرض وتؤدي بالفعل إلى آخر الجملة",
+          "deshalb وtrotzdem يأتيان في جملة رئيسية",
           ""
         ],
         "typ": "regel"
@@ -1829,10 +1829,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "mit للوسيلة مش الفاعل العاقل",
-          "في المبني للمجهول الفاعل العاقل بياخد von + Dativ",
+          "mit للوسيلة لا الفاعل العاقل",
+          "في المبني للمجهول الفاعل العاقل يأخذ von + Dativ",
           "",
-          "في المبني للمجهول الفاعل العاقل بياخد von + Dativ"
+          "في المبني للمجهول الفاعل العاقل يأخذ von + Dativ"
         ],
         "typ": "regel"
       },
