@@ -7689,7 +7689,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Hobbys und Sport",
         "titelAr": "الحوار ١ — الرياضة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-17a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -7751,7 +7751,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Im Verein",
         "titelAr": "الحوار ٢ — في النادي",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-17b.webp",
         "zeilen": [
         {
           "speaker": "A",
