@@ -834,7 +834,7 @@ export const KURS_A1: KursLektion[] = [
     nummer: 10,
     titelAr: "الصحة والجسم",
     titelDe: "Gesundheit und Körper",
-    kern: ["Arm", "Arzt", "Auge", "Bauch", "Fieber", "Haar", "Hand", "Handy", "Kopf", "Mund", "drücken", "krank", "müde", "Gruß", "Meer", "Rad fahren", "Stock", "Zigarette", "arbeiten", "besetzt"],
+    kern: ["Arm", "Arzt", "Auge", "Bauch", "Fieber", "Haar", "Hand", "Kopf", "Mund", "drücken", "krank", "müde", "rauchen", "schlecht", "seit", "legen"],
     extra: ["dies-", "er", "fremd", "glauben", "herzlich", "klein", "legen", "meist-", "nein", "rauchen", "schlecht", "seit"],
     dialoge: [
       {

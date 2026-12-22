@@ -222,7 +222,7 @@ export default async function LektionPage({ params }: PageProps) {
             {
               id: "worte",
               titel: "كلمات الدرس",
-              zaehler: `${kern.length + extra.length} كلمة`,
+              zaehler: "",
               inhalt: (
                 <div className="space-y-5">
                   <KursWoerter
@@ -257,6 +257,7 @@ export default async function LektionPage({ params }: PageProps) {
               ),
             },
           ]}
+          mini={<KursQuiz lektionId={lektion.id} bank={bank} anzahl={3} />}
         />
       </KursGate>
     </main>

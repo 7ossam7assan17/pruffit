@@ -58,9 +58,12 @@ function merkeSchritt(lektionId: string, schritt: number) {
 export default function KursLektion({
   lektionId,
   sektionen,
+  mini,
 }: {
   lektionId: string;
   sektionen: KursSektion[];
+  /** A three-question check that closes the two rule steps. */
+  mini?: React.ReactNode;
 }) {
   const [schritt, setSchritt] = useState(0);
   const [fertig, setFertig] = useState(false);
@@ -134,7 +137,7 @@ export default function KursLektion({
         <section key={teil.id} id={teil.id} className="kurs-step">
           <h2 className="kurs-step-titel">
             {teil.titel}
-            <span className="kurs-step-zaehler"> · {teil.zaehler}</span>
+            {teil.zaehler ? <span className="kurs-step-zaehler"> · {teil.zaehler}</span> : null}
           </h2>
           <div className="kurs-step-inhalt">
             <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, teil.id) }}>
@@ -144,6 +147,13 @@ export default function KursLektion({
           {gemeldet.includes(teil.id) && <p className="kurs-step-ok">خلصت الجزء ده ✓</p>}
         </section>
       ))}
+
+      {mini && (aktuell.id === "worte" || aktuell.id === "regeln") && (
+        <section className="kurs-mini">
+          <h3 className="kurs-mini-titel">تمرين سريع · ٣ أسئلة</h3>
+          {mini}
+        </section>
+      )}
 
       <div className="kurs-nav">
         {schritt > 0 && (

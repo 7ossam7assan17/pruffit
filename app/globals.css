@@ -1650,10 +1650,10 @@ main,
 .kurs-bar-text { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
 .kurs-bar-name { color: var(--ink); }
 .kurs-bar-done { margin-inline-start: auto; color: var(--green); font-weight: 800; }
-.kurs-bar-track { display: flex; gap: 5px; margin-top: 7px; }
-.kurs-bar-seg { height: 6px; flex: 1; border-radius: 999px; background: var(--line); }
-.kurs-bar-seg.is-done { background: var(--green); }
-.kurs-bar-seg.is-now { background: var(--gold-ink); }
+.kurs-bar-track { display: flex; gap: 5px; margin-top: 7px; width: 100%; }
+.kurs-bar-seg { height: 6px; flex: 1 1 0; min-width: 0; border-radius: 999px; background: var(--line); }
+.kurs-bar-seg.is-done { background: #1f6b4d; }
+.kurs-bar-seg.is-now { background: #86642b; }
 .kurs-step { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 14px 14px 6px; }
 .kurs-step-titel { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--ink); }
 .kurs-step-zaehler { font-weight: 600; color: var(--ink-soft); font-size: 12px; }
@@ -1662,3 +1662,6 @@ main,
 .kurs-nav-weiter { flex: 1; min-height: 46px; border: 0; border-radius: 14px; background: var(--green); color: #fff; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
 .kurs-nav-zurueck { min-height: 46px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
 [data-theme="dark"] .kurs-nav-weiter { background: #93d3b3; color: #10241b; }
+
+.kurs-mini { margin: 14px 0 4px; border: 1px dashed var(--line); border-radius: 14px; padding: 12px; background: var(--paper-2); }
+.kurs-mini-titel { margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--ink); }
