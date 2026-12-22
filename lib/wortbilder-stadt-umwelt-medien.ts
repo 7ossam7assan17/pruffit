@@ -15,7 +15,7 @@ export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["bibliothek", "Bibliothek", "die", "Bibliotheken", "مكتبة عامة", "B1", "In der Bibliothek kann man Bücher kostenlos ausleihen.", "في المكتبة تقدر تستعير كتب ببلاش."],
   ["supermarkt", "Supermarkt", "der", "Supermärkte", "سوبر ماركت", "A1", "Der Supermarkt ist bis 22 Uhr offen.", "السوبر ماركت فاتح لحد ١٠ بالليل."],
   ["wochenmarkt", "Wochenmarkt", "der", "Wochenmärkte", "سوق أسبوعي", "B1", "Auf dem Wochenmarkt kaufe ich frisches Gemüse.", "بشتري خضار طازة من السوق الأسبوعي."],
-  ["stadtplan", "Stadtplan", "der", "Stadtpläne", "خريطة المدينة", "A2", "Ich habe den Stadtplan auf dem Handy.", "الخريطة عندي على الموبايل."],
+  ["stadtplan", "Stadtplan", "der", "Stadtpläne", "خريطة البلد", "A2", "Ich habe den Stadtplan auf dem Handy.", "الخريطة عندي على الموبايل."],
   ["sehenswuerdigkeit", "Sehenswürdigkeit", "die", "Sehenswürdigkeiten", "مكان سياحي", "B1", "Der Dom ist die bekannteste Sehenswürdigkeit der Stadt.", "الكاتدرائية أشهر مكان سياحي في المدينة."],
   ["denkmal", "Denkmal", "das", "Denkmäler", "نصب تذكاري", "B1", "Vor dem Denkmal legen Leute Blumen ab.", "الناس بتحط ورد قدّام النصب التذكاري."],
   ["fussgaenger", "Fußgänger", "der", "Fußgänger", "شخص ماشي على رجليه", "A2", "Der Fußgänger wartet an der Kreuzung.", "الراجل اللي ماشي واقف مستني عند التقاطع."],

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
-import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { ALT_SLUGS, KURS_CHAPTERS } from "@/lib/kurs-chapters";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
@@ -108,6 +108,10 @@ function worteVon(namen: string[]): KursWort[] {
 
 export default async function LektionPage({ params }: PageProps) {
   const { slug } = await params;
+  // A chapter that was renamed keeps its old address: the reader lands on the
+  // chapter that took its place instead of a 404.
+  const umgeleitet = ALT_SLUGS[slug];
+  if (umgeleitet) redirect(`/kurs/${umgeleitet}`);
   const lektion = lektionBySlug(slug);
   if (!lektion) notFound();
 
