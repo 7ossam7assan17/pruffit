@@ -850,7 +850,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Wetter",
         titelAr: "الحوار ١ — الجو على البحر",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-14a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Wie wird das Wetter heute am Meer?", ar: "صباح الخير! الجو هيبقى عامل إيه النهاردة على البحر؟" },
         { speaker: "B", de: "Es ist heute sehr windig und am Himmel sind viele Wolken.", ar: "النهاردة فيه هوا جامد وفيه سحاب كتير في السما." },
@@ -865,7 +865,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Der Wetterbericht",
         titelAr: "الحوار ٢ — نشرة الجو",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a2-14b.webp",
         zeilen: [
         { speaker: "A", de: "Wie wird das Wochenende?", ar: "الويك إند هيبقى إيه؟" },
         { speaker: "B", de: "Am Samstag sonnig, am Sonntag Regen.", ar: "السبت شمس، والأحد مطر." },
