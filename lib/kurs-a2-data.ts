@@ -657,7 +657,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Essen",
         titelAr: "الحوار ١ — إيه هنطبخ",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-11a.webp",
         zeilen: [
         { speaker: "A", de: "Ich habe großen Hunger! Was essen wir heute zum Mittagessen?", ar: "أنا جعان جداً! هناكول إيه النهاردة على الغدا؟" },
         { speaker: "B", de: "Ich habe ein leckeres Gericht mit Hähnchen und frischem Gemüse gekocht.", ar: "طبخت أكلة لذيذة بالفراخ والخضار الطازة." },
@@ -672,7 +672,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Im Restaurant",
         titelAr: "الحوار ٢ — في المطعم",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-11b.webp",
         zeilen: [
         { speaker: "B", de: "Guten Abend! Haben Sie einen Tisch für zwei?", ar: "مساء الخير! في ترابيزة لاتنين؟" },
         { speaker: "A", de: "Ja, am Fenster.", ar: "أيوه، عند الشباك." },
