@@ -4331,7 +4331,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Umwelt und Nachhaltigkeit (2)",
         "titelAr": "الحوار ١ — فرز الزبالة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-10a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -4393,7 +4393,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Mülltrennung",
         "titelAr": "الحوار ٢ — إعادة التدوير",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-10b.webp",
         "zeilen": [
         {
           "speaker": "A",
