@@ -6711,7 +6711,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Berufe und Fachsprache (1)",
         "titelAr": "الحوار ١ — المصطلحات",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-15a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -6773,7 +6773,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Fachbegriffe",
         "titelAr": "الحوار ٢ — كلام الشغل",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-15b.webp",
         "zeilen": [
         {
           "speaker": "A",
