@@ -58,7 +58,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, die Chefin hat gestern eine neue Ausbildung und zwei Stellen angekündigt.",
-          "ar": "أيوه، المديرة أعلنت أمس عن تدريب مهني جديد ووظيفتين."
+          "ar": "نعم، أعلنت المديرة أمس عن تدريب مهني جديد ووظيفتين."
         },
         {
           "speaker": "A",
@@ -534,7 +534,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich finde es wichtig, dass wir offen über Umwelt und Energie diskutieren.",
-          "ar": "أيوه، شايف إنه مهم نناقش موضوع البيئة والطاقة بصراحة."
+          "ar": "نعم، أرى أنه من المهم أن نناقش موضوع البيئة والطاقة بصراحة."
         },
         {
           "speaker": "A",
@@ -1486,7 +1486,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, wir wollen mit den Bürgern und Bürgerinnen über lokale Politik und Migration reden.",
-          "ar": "أيوه، عايزين نتكلم مع المواطنين والمواطنات عن السياسة المحلية والهجرة."
+          "ar": "نعم، نريد أن نتحدث مع المواطنين والمواطنات عن السياسة المحلية والهجرة."
         },
         {
           "speaker": "A",
@@ -1548,7 +1548,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich bin neu hier.",
-          "ar": "أيوه، أنا جديد هنا."
+          "ar": "نعم، أنا جديد هنا."
         },
         {
           "speaker": "A",
@@ -1573,7 +1573,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, wir brauchen jemanden für die Musik.",
-          "ar": "أيوه، محتاجين حد للموسيقى."
+          "ar": "نعم، نحتاج شخصًا للموسيقى."
         },
         {
           "speaker": "B",
@@ -1972,7 +1972,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich besuchte ihn gestern. Er hat mir eine gute Medizin und eine Therapie empfohlen.",
-          "ar": "أيوه، زرته أمس. نصحني بدواء كويس وعلاج."
+          "ar": "نعم، زرته أمس. نصحني بدواء جيد وعلاج."
         },
         {
           "speaker": "A",
@@ -1982,7 +1982,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, allerdings habe ich im Moment keine Lust, allein in den Park zu gehen.",
-          "ar": "أيوه، لكن بصراحة حالياً معنديش مزاج أروح الحديقة لوحدي."
+          "ar": "نعم، لكن بصراحة ليس لديّ الآن رغبة في الذهاب إلى الحديقة وحدي."
         },
         {
           "speaker": "A",
@@ -2002,7 +2002,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, am Freitag. Er versuchte außerdem, mir einen alternativen Plan für mein Alter zu erklären.",
-          "ar": "أيوه، يوم الجمعة. وكمان حاول يشرحلي خطة بديلة تناسب سني."
+          "ar": "نعم، يوم الجمعة. وحاول أيضًا أن يشرح لي خطة بديلة تناسب سني."
         },
         {
           "speaker": "A",
@@ -2510,7 +2510,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, im dritten Semester.",
-          "ar": "أيوه، في الترم التالت."
+          "ar": "نعم، في الفصل الدراسي الثالث."
         },
         {
           "speaker": "A",
@@ -2924,7 +2924,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, endlich!",
-          "ar": "أيوه، أخيراً!"
+          "ar": "نعم، أخيرًا!"
         },
         {
           "speaker": "A",
@@ -3016,7 +3016,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, um elf.",
-          "ar": "أيوه، الساعة إحداشر."
+          "ar": "نعم، الساعة الحادية عشرة."
         },
         ]
       }
@@ -3445,7 +3445,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, sogar mein Führerschein liegt schon bereit, falls wir spontan verreisen wollen.",
-          "ar": "أيوه، حتى رخصة السواقة جاهزة لو حبينا نسافر فجأة."
+          "ar": "نعم، حتى رخصة القيادة جاهزة لو أردنا أن نسافر فجأة."
         },
         ]
       },
@@ -3462,7 +3462,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, für drei Nächte.",
-          "ar": "أيوه، ثلاث ليالي."
+          "ar": "نعم، ثلاث ليالٍ."
         },
         {
           "speaker": "A",
@@ -3881,7 +3881,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, immer.",
-          "ar": "أيوه، دايماً."
+          "ar": "نعم، دائمًا."
         },
         {
           "speaker": "B",
@@ -3948,7 +3948,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, zwanzig Prozent billiger.",
-          "ar": "أيوه، أرخص بعشرين في المية."
+          "ar": "نعم، أرخص بعشرين في المئة."
         },
         {
           "speaker": "A",
@@ -4429,7 +4429,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, aber der Bildschirm bleibt schwarz.",
-          "ar": "أيوه، لكن الشاشة سودا."
+          "ar": "نعم، لكن الشاشة سوداء."
         },
         {
           "speaker": "A",
@@ -4439,7 +4439,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nein, das Kabel ist angeschlossen.",
-          "ar": "لأ، الكابل متوصل."
+          "ar": "لا، الكابل موصول."
         },
         {
           "speaker": "A",
@@ -4838,7 +4838,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich habe zwei Plätze gebucht, obwohl ich zuerst meinen Namen buchstabieren musste.",
-          "ar": "أيوه، حجزت مكانين، رغم إني اضطريت الأول أتهجّى اسمي."
+          "ar": "نعم، حجزت مكانين، رغم أني اضطررت أولًا إلى تهجئة اسمي."
         },
         {
           "speaker": "A",
@@ -5376,7 +5376,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, für Samstag um sechs.",
-          "ar": "أيوه، السبت الساعة ستة."
+          "ar": "نعم، السبت الساعة السادسة."
         },
         {
           "speaker": "A",
@@ -5790,7 +5790,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich habe mich sehr wohl gefühlt und bin ehrlich stolz auf das Ergebnis.",
-          "ar": "أيوه، حسيت بارتياح كبير وفخور بصراحة بالنتيجة."
+          "ar": "نعم، شعرت بارتياح كبير وأنا فخور بصراحة بالنتيجة."
         },
         {
           "speaker": "A",
@@ -5820,7 +5820,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und eine eigene Wohnung suchen.",
-          "ar": "أيوه، وأدور على شقة لوحدي."
+          "ar": "نعم، وأبحث عن شقة وحدي."
         },
         {
           "speaker": "B",
@@ -7223,7 +7223,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich habe mich heute beeilt und beim Fleischhauer frisches Fleisch und Gemüse gekauft.",
-          "ar": "أيوه، استعجلت اليوم واشتريت من الجزار لحمة وخضار طازة."
+          "ar": "نعم، استعجلت اليوم واشتريت من الجزار لحمًا وخضارًا طازجًا."
         },
         {
           "speaker": "A",
@@ -7295,7 +7295,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, schneide bitte die Zwiebeln.",
-          "ar": "أيوه، قطّع البصل لو سمحت."
+          "ar": "نعم، قطّع البصل من فضلك."
         },
         {
           "speaker": "A",
@@ -7761,7 +7761,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, jeden Dienstag.",
-          "ar": "أيوه، كل ثلاث."
+          "ar": "نعم، كل ثلاث."
         },
         {
           "speaker": "A",
@@ -8220,7 +8220,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja!",
-          "ar": "أيوه!"
+          "ar": "نعم!"
         },
         {
           "speaker": "B",
@@ -8661,7 +8661,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ein Reporter hat davon berichtet und den schwierigen Weg genau beschrieben.",
-          "ar": "أيوه، مراسل عمل تقرير عنه ووصف الطريق الصعب بدقة."
+          "ar": "نعم، أعدّ مراسل تقريرًا عنه ووصف الطريق الصعب بدقة."
         },
         {
           "speaker": "A",
@@ -8743,7 +8743,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und warme Jacken.",
-          "ar": "أيوه، وجواكت تقيلة."
+          "ar": "نعم، وجاكيتك ثقيل."
         },
         {
           "speaker": "A",
@@ -9028,7 +9028,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "الشباك سألوا لو اتكسر أو لأ",
+          "سألوا عند الشباك إن كان قد انكسر أم لا",
           "",
           "نجح في الامتحان بالفعل",
           "الجبل اتذكر فقط في المقال"

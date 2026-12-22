@@ -92,7 +92,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, und eine gute Referenz aus dem letzten Verantwortungsbereich hat er auch beigelegt.",
-          "ar": "أيوه، وكمان أرفق توصية كويسة من آخر مجال مسؤولية كان ماسكه."
+          "ar": "نعم، وأرفق أيضًا توصية جيدة من آخر مجال مسؤولية كان يتولاه."
         },
         {
           "speaker": "B",
@@ -533,7 +533,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, nachdem ich die überflüssigen Entwürfe durch den Aktenvernichter gejagt hatte.",
-          "ar": "أيوه، بعد ما فرمت المسودات الزيادة في مفرمة الورق."
+          "ar": "نعم، بعد أن فرمت المسودات الزائدة في مفرمة الورق."
         },
         {
           "speaker": "A",
@@ -548,7 +548,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wirklich? Ich dachte, er hätte eine Initiativbewerbung für die Teilzeitstelle geschickt.",
-          "ar": "بجد؟ كنت فاكر إنه بعت تقديم تلقائي (من غير إعلان) للوظيفة بدوام جزئي."
+          "ar": "حقًا؟ كنت أظن أنه أرسل تقديمًا تلقائيًا (دون إعلان) للوظيفة بدوام جزئي."
         },
         {
           "speaker": "B",
@@ -1039,7 +1039,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, zusammen mit meiner Aufenthaltsgenehmigung und dem Beleg über die Bearbeitungsgebühr.",
-          "ar": "أيوه، مع تصريح الإقامة وإيصال رسوم المعالجة."
+          "ar": "نعم، مع تصريح الإقامة وإيصال رسوم المعالجة."
         },
         {
           "speaker": "A",
@@ -1096,7 +1096,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Nein, im Original.",
-          "ar": "لأ، الأصل."
+          "ar": "لا، الأصل."
         },
         {
           "speaker": "B",
@@ -1557,7 +1557,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, mit allen Nachweisen.",
-          "ar": "أيوه، مع كل المستندات."
+          "ar": "نعم، مع كل المستندات."
         },
         {
           "speaker": "A",
@@ -2053,7 +2053,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, dreihundert Euro.",
-          "ar": "أيوه، تلتماية يورو."
+          "ar": "نعم، ثلاثمئة يورو."
         },
         ]
       }
@@ -3434,7 +3434,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Absolut! Und bevor ich den Schrank aufbaue, lese ich diesmal wirklich zuerst die Gebrauchsanweisung.",
-          "ar": "تمامًا! وقبل أن أركّب الدولاب، سأقرأ هذه المرة بجد دليل الاستخدام أولًا."
+          "ar": "تمامًا! وقبل أن أركّب الخزانة، سأقرأ هذه المرة دليل الاستخدام بجدية أولًا."
         },
         ]
       },
@@ -3451,7 +3451,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, Arzt am Montag, Amt am Mittwoch.",
-          "ar": "أيوه، دكتور الاثنين، مصلحة الأربع."
+          "ar": "نعم، الطبيب يوم الاثنين، والمصلحة يوم الأربعاء."
         },
         {
           "speaker": "A",
@@ -3461,7 +3461,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nein, beide in der Innenstadt.",
-          "ar": "لأ، الاثنان في وسط البلد."
+          "ar": "لا، كلاهما في وسط المدينة."
         },
         {
           "speaker": "A",
@@ -3927,7 +3927,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, zu einem Anbieter mit Ökostrom.",
-          "ar": "أيوه، لشركة كهربا نظيفة."
+          "ar": "نعم، لشركة كهرباء نظيفة."
         },
         {
           "speaker": "A",
@@ -4879,7 +4879,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nein, ich prüfe die Quelle zuerst.",
-          "ar": "لأ، براجع المصدر الأول."
+          "ar": "لا، أراجع المصدر الأول."
         },
         {
           "speaker": "A",
@@ -5318,7 +5318,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wirklich? Ich dachte, es ginge um die Verkehrsanbindung und das steigende Verkehrsaufkommen in der Stadt.",
-          "ar": "بجد؟ كنت فاكر الموضوع عن ربط المواصلات وحركة المرور المتزايدة في المدينة."
+          "ar": "حقًا؟ كنت أظن أن الموضوع عن ربط المواصلات وحركة المرور المتزايدة في المدينة."
         },
         {
           "speaker": "B",
@@ -5333,7 +5333,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, und vor einer Buchung beim Reiseveranstalter prüfe ich immer genau die Aufenthaltsdauer und alle Kosten.",
-          "ar": "أيوه، وقبل أي حجز مع شركة السياحة دايماً براجع بدقة مدة الإقامة وكل التكاليف."
+          "ar": "نعم، وقبل أي حجز مع شركة السياحة أراجع دائمًا بدقة مدة الإقامة وكل التكاليف."
         },
         {
           "speaker": "A",
@@ -7683,7 +7683,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Teilweise ja, obwohl einige Eigentümer nach einer Modernisierung oder neuen Wärmedämmung die Miete erhöhen.",
-          "ar": "جزئياً أيوه، رغم إن بعض الملاك بعد التجديد أو العزل الحراري الجديد بيعّلوا الإيجار."
+          "ar": "جزئيًا نعم، رغم أن بعض الملاك يرفعون الإيجار بعد التجديد أو العزل الحراري الجديد."
         },
         {
           "speaker": "A",
@@ -7755,7 +7755,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, Hausgeld und Heizung.",
-          "ar": "أيوه، مصاريف العمارة والتدفئة."
+          "ar": "نعم، مصاريف العمارة والتدفئة."
         },
         {
           "speaker": "A",
@@ -8184,7 +8184,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja! Ich habe im Gewächshaus neues Saatgut in frische Pflanzenerde gesät und mit der Gießkanne gegossen.",
-          "ar": "أيوه! زرعت في الصوبة الزراعية بذور جديدة في تربة زراعة طازجة وسقيت بالكنكة."
+          "ar": "نعم! زرعت في الدفيئة بذورًا جديدة في تربة زراعية طازجة وسقيت بالكَنكة."
         },
         {
           "speaker": "B",
@@ -9136,7 +9136,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, und zum Glück haben sie den Mindestbestellwert gesenkt und mir einen Geschenkgutschein geschickt.",
-          "ar": "أيوه، ولحسن الحظ قلّلوا الحد الأدنى للطلب وبعتولي قسيمة هدية."
+          "ar": "نعم، ولحسن الحظ خفّضوا الحد الأدنى للطلب وأرسلوا لي قسيمة هدية."
         },
         {
           "speaker": "B",
