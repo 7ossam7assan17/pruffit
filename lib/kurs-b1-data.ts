@@ -1000,7 +1000,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Medien und Umwelt",
         "titelAr": "الحوار ١ — البيئة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-03a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -1062,7 +1062,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Plastik im Alltag",
         "titelAr": "الحوار ٢ — البلاستيك",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-03b.webp",
         "zeilen": [
         {
           "speaker": "A",
