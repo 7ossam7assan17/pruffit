@@ -3761,7 +3761,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "لأن التذكرة مجانية",
-          "لأن الطريق السريع تكون فيه زحمة",
+          "لأن على الطريق السريع أحيانًا زحمة",
           "لأنك لا تحتاج إلى تبديل القطار",
           "لأن الرصيف داخل الفندق"
         ],
@@ -3816,7 +3816,7 @@ export const KURS_B1: KursLektion[] = [
           "هذا تصريف ich لا du",
           "",
           "هذا تصريف wir/sie لا du",
-          "بعد s لا نضيف s ثانية مع du"
+          "بعد s لا تأتي s ثانية مع du"
         ],
         "typ": "verb"
       }
@@ -3876,7 +3876,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Hast du deine Bankomat-Karte dabei?",
-          "ar": "معاك كارت البنك؟"
+          "ar": "هل معك بطاقة البنك؟"
         },
         {
           "speaker": "A",
@@ -3886,52 +3886,52 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zahlst du lieber bar?",
-          "ar": "بتفضل تدفع كاش؟"
+          "ar": "هل تفضل الدفع نقدًا؟"
         },
         {
           "speaker": "A",
           "de": "Ich nehme meine Geldbörse mit, aber ich habe auch noch Geld auf dem Konto.",
-          "ar": "هاخد محفظتي معايا، بس عندي برضه لسه مال في الحساب."
+          "ar": "سآخذ محفظتي معي، لكن ما زال لديّ مال في الحساب أيضًا."
         },
         {
           "speaker": "B",
           "de": "Achte auf die Preise! In diesem Supermarkt gibt es heute einen guten Rabatt auf Äpfel und Brot.",
-          "ar": "خلي بالك من الأسعار! في السوبر ماركت ده اليوم في خصم كويس على التفاح والعيش."
+          "ar": "انتبه للأسعار! في هذا السوبر ماركت اليوم خصم جيد على التفاح والخبز."
         },
         {
           "speaker": "A",
           "de": "Super, ich möchte in letzter Zeit weniger konsumieren und mehr Geld sparen.",
-          "ar": "ممتاز، عايز الفترة الأخيرة أستهلك أقل وأوفّر مال أكتر."
+          "ar": "ممتاز، أريد في الفترة الأخيرة أن أستهلك أقل وأوفّر مالًا أكثر."
         },
         {
           "speaker": "B",
           "de": "Das ist vernünftig! Mein Bruder hat ein Jahr lang sein Taschengeld gespart und einen Anzug gekauft.",
-          "ar": "ده قرار عاقل! أخويا وفّر مصروفه سنة كاملة واشترى بدلة."
+          "ar": "هذا قرار عاقل! أخي وفّر مصروفه سنة كاملة واشترى بدلة."
         },
         {
           "speaker": "A",
           "de": "Musstest du eigentlich schon einmal einen Kredit bei der Bank nehmen?",
-          "ar": "هو أنت اضطريت قبل كده تاخد قرض من البنك؟"
+          "ar": "هل اضطررت قبل ذلك إلى أخذ قرض من البنك؟"
         },
         {
           "speaker": "B",
           "de": "Ja, für mein neues Apartment. Aber ich habe die Schuld fast vollständig zurückgezahlt.",
-          "ar": "أيوه، عشان شقتي الجديدة. بس تقريباً سددت الدَّين بالكامل."
+          "ar": "نعم، من أجل شقتي الجديدة. لكنني سددت الدَّين بالكامل تقريبًا."
         },
         {
           "speaker": "A",
           "de": "Übrigens muss ich mich entschuldigen, weil ich gestern die Bankleitzahl falsch notiert habe.",
-          "ar": "على فكرة لازم أعتذر عشان أمس سجّلت كود البنك غلط."
+          "ar": "بالمناسبة يجب أن أعتذر لأنني أمس سجّلت رمز البنك خطأً."
         },
         {
           "speaker": "B",
           "de": "Kein Problem, ich habe den Fehler schon bemerkt! Wieviel wird der neue Einkauf wohl kosten?",
-          "ar": "مفيش مشكلة، لاحظت الغلطة بالفعل! تفتكر المشتريات الجديدة هتكلّف كام؟"
+          "ar": "لا مشكلة، لاحظت الخطأ بالفعل! كم ستكلّف المشتريات الجديدة في تقديرك؟"
         },
         {
           "speaker": "A",
           "de": "Nicht viel, ich kaufe wirklich nur das Nötigste ein.",
-          "ar": "مش كتير، هشتري بجد الضروري بس."
+          "ar": "ليس كثيرًا، سأشتري الضروري فقط."
         },
         ]
       },
@@ -3943,7 +3943,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Entschuldigung, ist das im Angebot?",
-          "ar": "لو سمحت، ده عليه عرض؟"
+          "ar": "لو سمحت، هل عليه عرض؟"
         },
         {
           "speaker": "B",
@@ -3953,27 +3953,27 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und wie lange gilt das?",
-          "ar": "ولحد إمتى؟"
+          "ar": "وإلى متى؟"
         },
         {
           "speaker": "B",
           "de": "Nur bis Sonntag.",
-          "ar": "لحد الأحد بس."
+          "ar": "إلى الأحد فقط."
         },
         {
           "speaker": "A",
           "de": "Gibt es eine Kundenkarte?",
-          "ar": "في كارت عميل؟"
+          "ar": "هل هناك بطاقة عميل؟"
         },
         {
           "speaker": "B",
           "de": "Ja, damit sparen Sie noch mehr.",
-          "ar": "أيوه، بتوفر أكتر."
+          "ar": "نعم، توفّر أكثر."
         },
         {
           "speaker": "A",
           "de": "Dann nehme ich zwei.",
-          "ar": "يبقى هاخد اثنين."
+          "ar": "إذن سآخذ اثنين."
         },
         {
           "speaker": "B",
@@ -3985,7 +3985,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل المنفصل einkaufen بيتفصل في المضارع (kaufe ... ein)، وفي الماضي التام بيبقى eingekauft.",
+        "punktAr": "الفعل المنفصل einkaufen ينفصل في المضارع (kaufe ... ein)، وفي الماضي التام يصبح eingekauft.",
         "beispiele": [
           {
             "de": "Ich kaufe heute nur Obst ein.",
@@ -3998,7 +3998,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل sich entschuldigen فعل انعكاسي، وبياخد für للسبب أو bei للشخص.",
+        "punktAr": "الفعل sich entschuldigen فعل انعكاسي، ويأخذ für للسبب أو bei للشخص.",
         "beispiele": [
           {
             "de": "Ich entschuldige mich für den Fehler.",
@@ -4015,7 +4015,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Wie viel kostet dieser Anzug?",
-            "ar": "البدلة دي سعرها كام؟"
+            "ar": "كم سعر هذه البدلة؟"
           },
           {
             "de": "Sie hat jeden Monat hundert Euro gespart.",
@@ -4024,11 +4024,11 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل anziehen معناه يلبس (أو يجذب)، وبنقول einen Anzug anziehen.",
+        "punktAr": "الفعل anziehen معناه يلبس (أو يجذب)، ونقول einen Anzug anziehen.",
         "beispiele": [
           {
             "de": "Mein Vater zieht seinen neuen Anzug an.",
-            "ar": "والدي بيلبس بدلته الجديدة."
+            "ar": "والدي يلبس بدلته الجديدة."
           },
           {
             "de": "Morgens ziehe ich schnell eine Jacke an.",
@@ -4092,10 +4092,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Apfel فاكهة مش خصم",
-          "Kredit يعني قرض من البنك مش خصم",
+          "Apfel فاكهة لا خصم",
+          "Kredit تعني قرض من البنك لا خصم",
           "",
-          "Anzug يعني بدلة"
+          "Anzug تعني بدلة"
         ],
         "typ": "wort"
       },
@@ -4115,9 +4115,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الشقة مكان سكن مش لحفظ الكروت",
-          "الشخص بيكون عليه دين مش داخل محفظة",
-          "ده رقم تعريفي للبنك",
+          "الشقة مكان سكن لا لحفظ البطاقات",
+          "الشخص يكون عليه دين لا داخل محفظة",
+          "هذا رقم تعريفي للبنك",
           ""
         ],
         "typ": "wort"
@@ -4139,9 +4139,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Preis هو تمن السلعة",
+          "Preis هو ثمن السلعة",
           "Kredit قرض بنكي",
-          "Rabatt يعني تخفيض"
+          "Rabatt تعني تخفيض"
         ],
         "typ": "wort"
       },
@@ -4184,10 +4184,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "mit مش صحيحة مع entschuldigen",
-          "مع السبب بعد entschuldigen بنستخدم für",
+          "mit ليست صحيحة مع entschuldigen",
+          "مع السبب بعد entschuldigen نستخدم für",
           "",
-          "von مش بتيجي للسبب هنا"
+          "von لا تأتي للسبب هنا"
         ],
         "typ": "regel"
       },
@@ -4230,9 +4230,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "abkaufen يعني تشتري من حد حاجته",
-          "aufkaufen يعني تشتري الكمية كلها",
-          "ankaufen مش شائع لمشتريات السوبرماركت اليومية",
+          "abkaufen تعني أن تشتري من شخص ما حاجته",
+          "aufkaufen تعني شراء الكمية كلها",
+          "ankaufen ليس شائعًا لمشتريات السوبرماركت اليومية",
           ""
         ],
         "typ": "regel"
@@ -4246,15 +4246,15 @@ export const KURS_B1: KursLektion[] = [
           "Für ein neues Apartment"
         ],
         "optionsAr": [
-          "عشان تفاح وعيش",
-          "عشان المصروف",
-          "عشان بدلة",
-          "عشان شقة جديدة"
+          "لأنها تفاح وخبز",
+          "لأنه المصروف",
+          "لأنها بدلة",
+          "لأنها شقة جديدة"
         ],
         "correct": 3,
         "whyWrong": [
-          "دول حاجات يومية من السوبرماركت",
-          "المصروف ما بيتاخدش ليه قرض",
+          "هذه أشياء يومية من السوبرماركت",
+          "المصروف لا يُؤخذ له قرض",
           "البدلة اشتراها أخوه من تحويش مصروفه",
           ""
         ],
@@ -4270,16 +4270,16 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "كتبت كود البنك غلط",
-          "استهلكت كتير جدًا",
+          "استهلكت كثيرًا جدًا",
           "فاتها الخصم",
           "نسيت المحفظة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "هي بالعكس عايزة تستهلك أقل",
+          "هي بالعكس تريد أن تستهلك أقل",
           "ما قالتش إنها فاتتها الخصومات",
-          "المحفظة هتاخدها معاها"
+          "المحفظة ستأخذها معها"
         ],
         "typ": "dialog"
       },
@@ -4357,17 +4357,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kannst du mir helfen? Mein neues Programm will auf dem Computer nicht richtig funktionieren.",
-          "ar": "ممكن تساعدني؟ برنامجي الجديد مش عايز يشتغل كويس على الكمبيوتر."
+          "ar": "هل يمكنك مساعدتي؟ برنامجي الجديد لا يعمل جيدًا على الكمبيوتر."
         },
         {
           "speaker": "B",
           "de": "Hast du die Datei schon einmal neu installiert?",
-          "ar": "طب جرّبت تثبّت الملف تاني من الأول؟"
+          "ar": "حسنًا، هل جرّبت تثبيت الملف مرة أخرى من البداية؟"
         },
         {
           "speaker": "A",
           "de": "Ja, ich habe alles genau nach der Anleitung gemacht, aber auf dem Bildschirm erscheint ein Fehler.",
-          "ar": "أيوه، عملت كل حاجة بالظبط حسب الدليل، بس على الشاشة بيظهر خطأ."
+          "ar": "نعم، فعلت كل شيء تمامًا حسب الدليل، لكن تظهر على الشاشة رسالة خطأ."
         },
         {
           "speaker": "B",
@@ -4377,17 +4377,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die Bedienungsanleitung noch? Die Technik wird wirklich immer digitaler.",
-          "ar": "لسه معاك كتيب الاستخدام؟ التكنولوجيا فعلاً بتبقى رقمية أكتر وأكتر."
+          "ar": "هل ما زال معك كتيب الاستخدام؟ التكنولوجيا فعلًا تصبح رقمية أكثر وأكثر."
         },
         {
           "speaker": "B",
           "de": "Hier ist sie! Zum Glück hat das Speichern bei meinem letzten Projekt sofort geklappt.",
-          "ar": "أهو! لحسن الحظ الحفظ في مشروعي الأخير نجح فوراً."
+          "ar": "ها هو! لحسن الحظ نجح الحفظ في مشروعي الأخير فورًا."
         },
         {
           "speaker": "A",
           "de": "Wofür brauchst du eigentlich so eine teure Maschine im Büro?",
-          "ar": "أنت أصلاً محتاج مكنة غالية زي دي في المكتب ليه؟"
+          "ar": "لماذا تحتاج أصلًا إلى ماكينة غالية مثل هذه في المكتب؟"
         },
         {
           "speaker": "B",
@@ -4397,12 +4397,12 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das ist eine gute Art zu arbeiten! Sag mal, warum gehst du danach zur Apotheke?",
-          "ar": "دي طريقة شغل كويسة! قولي، ليه هتروح الصيدلية بعدها؟"
+          "ar": "هذه طريقة عمل جيدة! قل لي، لماذا ستذهب إلى الصيدلية بعد ذلك؟"
         },
         {
           "speaker": "B",
           "de": "Ich brauche etwas für meinen Hals, weil ich gestern beim Laufen kaum atmen konnte.",
-          "ar": "محتاج حاجة لزوري عشان أمس وأنا بجري ما كنتش قادر أتنفس تقريباً."
+          "ar": "أحتاج شيئًا لحلقي لأنني أمس وأنا أجري لم أكن قادرًا على التنفس تقريبًا."
         },
         {
           "speaker": "A",
