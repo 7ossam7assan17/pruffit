@@ -593,7 +593,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Telefon und Internet",
         titelAr: "الحوار ١ — المكالمة الفايتة",
-        bild: "/szenen/telefon.webp",
+        bild: "/szenen/a2-10a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Omar! Hast du gestern meinen Anruf auf dem Handy gesehen?", ar: "أهلاً يا عمر! شفت مكالمتي على الموبايل امبارح؟" },
         { speaker: "B", de: "Tut mir leid, mein Computer und das Internet waren aus!", ar: "معلش، كمبيوتري والنت كانوا مقفولين!" },
@@ -608,7 +608,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Kein Netz",
         titelAr: "الحوار ٢ — مفيش شبكة",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-10b.webp",
         zeilen: [
         { speaker: "A", de: "Hast du mein Foto bekommen?", ar: "وصلتك الصورة؟" },
         { speaker: "B", de: "Nein, ich habe kein Netz.", ar: "لأ، معنديش شبكة." },
