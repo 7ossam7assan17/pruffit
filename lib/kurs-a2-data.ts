@@ -144,7 +144,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Beim Arzt",
         titelAr: "الحوار ١ — في الاستقبال",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-03a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Tag! Ich möchte mich an der Rezeption für den Arzt anmelden.", ar: "نهارك سعيد! عايز أسجّل نفسي عند الاستقبال للدكتور." },
         { speaker: "B", de: "Gerne! Sind Sie krank?", ar: "بكل سرور! حضرتك عيان؟" },
@@ -208,7 +208,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Schule und Kurse",
         titelAr: "الحوار ١ — الكورس والامتحان",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-04a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Mona! Nimmst du nächste Woche am neuen Kurs teil?", ar: "أهلاً يا منى! هتشاركي الأسبوع الجاي في الكورس الجديد؟" },
         { speaker: "B", de: "Ja! Ich bereite mich schon auf die Prüfung in der Schule vor.", ar: "أيوه! بجهز نفسي خلاص للامتحان في المدرسة." },
