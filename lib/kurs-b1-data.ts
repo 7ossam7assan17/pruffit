@@ -1718,7 +1718,7 @@ export const KURS_B1: KursLektion[] = [
           "aktuell يعني حالي أو حديث",
           "aktiv يعني نشيط",
           "",
-          "absolut يعني بشكل كامل"
+          "absolut تعني بشكل كامل"
         ],
         "typ": "wort"
       },
@@ -1787,7 +1787,7 @@ export const KURS_B1: KursLektion[] = [
           "مع haben لازم Partizip II",
           "هذا Präteritum لا Perfekt",
           "",
-          "الأفعال المبدوءة بـ ver- مش بتاخد ge"
+          "الأفعال المبدوءة بـ ver- لا تأخذ ge"
         ],
         "typ": "regel"
       },
@@ -1808,9 +1808,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "achten بياخد دايماً auf + Akkusativ",
-          "bei مش صحيحة مع achten",
-          "für مش حرف الجر بتاع achten"
+          "achten يأخذ دائمًا auf + Akkusativ",
+          "bei ليست صحيحة مع achten",
+          "für ليس حرف الجر الخاص بـ achten"
         ],
         "typ": "regel"
       },
@@ -1830,10 +1830,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "هنا حال للفعل فبيبقى من غير نهاية",
-          "مفيش تفضيل (am)",
+          "هنا حال للفعل فيبقى دون نهاية",
+          "لا يوجد تفضيل (am)",
           "",
-          "مفيش مقارنة هنا (مفيش als)"
+          "لا توجد مقارنة هنا (لا توجد als)"
         ],
         "typ": "regel"
       },
@@ -1987,17 +1987,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Dann gehen wir zusammen! Ein gesundes Leben ist besser als eine Sucht nach Kaffee oder Alkohol.",
-          "ar": "خلاص نروح معًا! حياة صحية أحسن من الإدمان على القهوة أو الكحول."
+          "ar": "لنذهب معًا الآن! حياة صحية أفضل من الإدمان على القهوة أو الكحول."
         },
         {
           "speaker": "B",
           "de": "Da hast du recht. Gestern hat der Arzt sogar ein bisschen geschimpft, weil ich zu wenig schlafe.",
-          "ar": "عندك حق. أمس الدكتور حتى زعق قليلًا عشان بنام قليل جدًا."
+          "ar": "أنت محق. أمس حتى صرخ الطبيب قليلًا لأنني أنام قليلًا جدًا."
         },
         {
           "speaker": "A",
           "de": "Hat er denn schon einen Termin für die nächste Kontrolle ausgesucht?",
-          "ar": "طب هو اختار بالفعل موعد للكشف الجاي؟"
+          "ar": "حسنًا، هل اختار بالفعل موعدًا للفحص القادم؟"
         },
         {
           "speaker": "B",
@@ -2007,7 +2007,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Super! Also schlafen wir heute früh und essen morgen allgemein gesünder.",
-          "ar": "ممتاز! يبقى اليوم ننام مبكرًا وبكرة ناكل بشكل عام صحي أكتر."
+          "ar": "ممتاز! إذن ننام اليوم مبكرًا وغدًا نأكل بشكل عام صحي أكثر."
         },
         ]
       },
@@ -2024,7 +2024,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie viele Stunden schlafen Sie?",
-          "ar": "بتنام كام ساعة؟"
+          "ar": "كم ساعة تنام؟"
         },
         {
           "speaker": "B",
@@ -2034,17 +2034,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und wie oft machen Sie Pause?",
-          "ar": "وبتاخد بريك كام مرة؟"
+          "ar": "وتأخذ استراحة كم مرة؟"
         },
         {
           "speaker": "B",
           "de": "Fast nie. Die Arbeit ist zu viel.",
-          "ar": "تقريباً ولا مرة. الشغل كتير."
+          "ar": "تقريبًا ولا مرة. العمل كثير."
         },
         {
           "speaker": "A",
           "de": "Dann brauchen Sie feste Pausen.",
-          "ar": "يبقى محتاج بريكات ثابتة."
+          "ar": "إذن تحتاج إلى استراحات ثابتة."
         },
         {
           "speaker": "B",
@@ -2061,7 +2061,7 @@ export const KURS_B1: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "الأفعال اللي بتبدأ بـ un- أو be- أو ver- زي untersuchen وbesuchen وversuchen مش بتاخد ge في الماضي التام.",
+        "punktAr": "الأفعال التي تبدأ بـ un- أو be- أو ver- مثل untersuchen وbesuchen وversuchen لا تأخذ ge في الماضي التام.",
         "beispiele": [
           {
             "de": "Der Arzt hat meinen Rücken untersucht.",
@@ -2074,20 +2074,20 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل schlafen فعل شاذ؛ بياخد إمالة في المضارع مع du وer ويبقى geschlafen في الماضي التام.",
+        "punktAr": "الفعل schlafen فعل شاذ؛ يأخذ إمالة في المضارع مع du وer ويصبح geschlafen في الماضي التام.",
         "beispiele": [
           {
             "de": "Ich habe heute acht Stunden geschlafen.",
-            "ar": "نمت اليوم تمن ساعات."
+            "ar": "نمت اليوم ثماني ساعات."
           },
           {
             "de": "Mein Vater schläft am Wochenende lange.",
-            "ar": "والدي بينام كتير في الويك إند."
+            "ar": "والدي ينام كثيرًا في عطلة نهاية الأسبوع."
           }
         ]
       },
       {
-        "punktAr": "التعبير so ..., dass بيعبر عن النتيجة: الفعل في الجملة التانية بيروح آخر الجملة.",
+        "punktAr": "التعبير so ..., dass يعبّر عن النتيجة: الفعل في الجملة الثانية يذهب إلى آخر الجملة.",
         "beispiele": [
           {
             "de": "Er hatte so viel Stress, dass er krank wurde.",
@@ -2095,12 +2095,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie ist so müde, dass sie sofort schläft.",
-            "ar": "هي تعبانة جدًا لدرجة إنها هتنام فوراً."
+            "ar": "هي متعبة جدًا لدرجة أنها ستنام فورًا."
           }
         ]
       },
       {
-        "punktAr": "للمقارنة بين حاجتين بنستخدم صيغة المقارنة + als (مش wie).",
+        "punktAr": "للمقارنة بين شيئين نستخدم صيغة المقارنة + als (لا wie).",
         "beispiele": [
           {
             "de": "Sport ist gesünder als Stress.",
@@ -2108,7 +2108,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Schlafen hilft oft besser als Medizin.",
-            "ar": "النوم بيساعد غالباً أحسن من الدواء."
+            "ar": "النوم يساعد غالبًا أكثر من الدواء."
           }
         ]
       }
@@ -2168,8 +2168,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده السن أو العمر",
-          "دي الحروف الأبجدية مش التوتر",
+          "هذا السن أو العمر",
+          "هذه الحروف الأبجدية لا التوتر",
           "Alltag معناها الروتين اليومي نفسه",
           ""
         ],
@@ -2194,7 +2194,7 @@ export const KURS_B1: KursLektion[] = [
           "معناها يرتاح",
           "",
           "معناها يزعق أو يتضايق من حد",
-          "معناها ينام مش يكشف"
+          "معناها ينام لا يكشف"
         ],
         "typ": "wort"
       },
@@ -2214,8 +2214,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الدواء بيتاخد للعلاج مش الإدمان",
-          "العلاج هو اللي بيحل المشكلة",
+          "الدواء يُؤخذ للعلاج لا الإدمان",
+          "العلاج هو الذي يحل المشكلة",
           "",
           "الرياضة نشاط صحي"
         ],
@@ -2237,10 +2237,10 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "allein يعني بمفرده",
-          "allgemein يعني بشكل عام",
+          "allein تعني بمفرده",
+          "allgemein تعني بشكل عام",
           "",
-          "alt يعني قديم أو عجوز"
+          "alt تعني قديم أو عجوز"
         ],
         "typ": "wort"
       },
@@ -2261,7 +2261,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع hat لازم Partizip II",
-          "الفعل غير المنفصل المبدوء بـ unter مش بياخد ge",
+          "الفعل غير المنفصل المبدوء بـ unter لا يأخذ ge",
           "",
           "هذا Präteritum لا Perfekt"
         ],
@@ -2285,7 +2285,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "aber للاستدراك",
           "التركيب هنا so ..., dass للنتيجة",
-          "als بتيجي مع المقارنة أو الزمن الماضي",
+          "als تأتي مع المقارنة أو الزمن الماضي",
           ""
         ],
         "typ": "regel"
@@ -2299,7 +2299,7 @@ export const KURS_B1: KursLektion[] = [
           "also"
         ],
         "optionsAr": [
-          "بعدين",
+          "بعد ذلك",
           "مثل (تساوي)",
           "من (مقارنة)",
           "إذن"
@@ -2307,7 +2307,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "dann للترتيب الزمني",
-          "wie للتساوي مش بعد besser",
+          "wie للتساوي لا بعد besser",
           "",
           "also للاستنتاج"
         ],
@@ -2322,15 +2322,15 @@ export const KURS_B1: KursLektion[] = [
           "Weil Person B zu wenig schläft"
         ],
         "optionsAr": [
-          "عشان بيلعب رياضة كتير",
-          "عشان عايش لوحده",
-          "عشان ضيّع الدواء",
-          "عشان الشخص B بينام قليل"
+          "لأنه يلعب رياضة كثيرًا",
+          "لأنه يعيش وحده",
+          "لأنه أضاع الدواء",
+          "لأن الشخص B ينام قليلًا"
         ],
         "correct": 3,
         "whyWrong": [
-          "بالعكس هو ما بيلعبش رياضة الآن",
-          "قال بس مش عايز يروح الحديقة لوحده",
+          "بالعكس، هو لا يلعب رياضة الآن",
+          "قال إنه لا يريد أن يذهب إلى الحديقة وحده",
           "ما ضيّعش الدواء",
           ""
         ],
@@ -2346,15 +2346,15 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "اليوم بالليل",
-          "الشهر الجاي",
+          "الشهر القادم",
           "يوم الاتنين",
           "يوم الجمعة"
         ],
         "correct": 3,
         "whyWrong": [
-          "الحوار بيقول am Freitag",
-          "ما ذكروش الاتنين أو الشهر الجاي",
-          "اليوم بس هينام مبكرًا",
+          "الحوار يقول am Freitag",
+          "لم يذكروا الاثنين أو الشهر القادم",
+          "اليوم لكنه سينام مبكرًا",
           ""
         ],
         "typ": "dialog"
@@ -2377,7 +2377,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "هذا تصريف ich لا er",
           "",
-          "ده تصريف ihr من غير إمالة",
+          "هذا تصريف ihr دون إمالة",
           "هذا تصريف du لا er"
         ],
         "typ": "verb"
@@ -2433,22 +2433,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du dich schon entschieden, ob du nach dem Abitur an der Universität studierst?",
-          "ar": "قررت بالفعل لو هتدرس في الجامعة بعد الثانوية العامة؟"
+          "ar": "هل قررت بالفعل إن كنت ستدرس في الجامعة بعد الثانوية العامة؟"
         },
         {
           "speaker": "B",
           "de": "Ich bin noch nicht sicher, weil die Schule mir zwar gefallen hat, aber ich auch eine Fortbildung interessant finde.",
-          "ar": "لسه مش متأكد، عشان رغم إن المدرسة عجبتني، شايف برضه إن التدريب الإضافي مثير للاهتمام."
+          "ar": "لست متأكدًا بعد، لأنه رغم أن المدرسة أعجبتني، أرى أيضًا أن التدريب الإضافي مثير للاهتمام."
         },
         {
           "speaker": "A",
           "de": "Hast du gesehen, dass das Zentrum einen neuen Kurs für Grafik anbietet?",
-          "ar": "شفت إن المركز بيقدّم كورس جديد للجرافيك؟"
+          "ar": "هل رأيت أن المركز يقدّم دورة جديدة للجرافيك؟"
         },
         {
           "speaker": "B",
           "de": "Ja, ich habe gestern auf den Link angeklickt, um mir die Details anzusehen.",
-          "ar": "أيوه، دوست أمس على الرابط عشان أشوف التفاصيل."
+          "ar": "نعم، ضغطت أمس على الرابط لأرى التفاصيل."
         },
         {
           "speaker": "A",
@@ -2463,22 +2463,22 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Einerseits möchte ich schnell anfangen zu arbeiten, andererseits ist ein gutes Zeugnis wichtig.",
-          "ar": "من ناحية عايز أبدأ شغل بسرعة، ومن ناحية تانية شهادة كويسة حاجة مهمة."
+          "ar": "من ناحية أريد أن أبدأ العمل بسرعة، ومن ناحية أخرى شهادة جيدة شيء مهم."
         },
         {
           "speaker": "B",
           "de": "Stimmt! Viele Firmen erkennen einen Abschluss nur dann an, wenn auch die Note passt.",
-          "ar": "صح! شركات كتير بتعترف بالمؤهل بس لما الدرجة كمان تكون مناسبة."
+          "ar": "صحيح! شركات كثيرة تعترف بالمؤهل لكن حين تكون الدرجة أيضًا مناسبة."
         },
         {
           "speaker": "A",
           "de": "Wann ist deine Ankunft am Campus, wenn das Seminar nächste Woche startet?",
-          "ar": "امتى وصولك للجامعة لما السيمينار يبدأ الأسبوع الجاي؟"
+          "ar": "متى وصولك إلى الجامعة حين يبدأ السيمينار الأسبوع القادم؟"
         },
         {
           "speaker": "B",
           "de": "Um neun Uhr an der Ampel links. Ich muss aber noch angeben, welche Kurse meine Angehörigen besuchen.",
-          "ar": "الساعة تسعة عند الإشارة على الشمال. بس لسه لازم أذكر إيه الكورسات اللي قرايبي بيحضروها."
+          "ar": "الساعة التاسعة عند الإشارة على الشمال. لكن ما زال عليّ أن أذكر ما هي الدورات التي يحضرها أقاربي."
         },
         {
           "speaker": "A",
