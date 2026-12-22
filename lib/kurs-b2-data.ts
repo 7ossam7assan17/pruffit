@@ -5759,7 +5759,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Haushalt und Reparatur (1)",
         "titelAr": "الحوار ١ — تصليح",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-13a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -5821,7 +5821,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der tropfende Wasserhahn",
         "titelAr": "الحوار ٢ — الحنفية بتنقط",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-13b.webp",
         "zeilen": [
         {
           "speaker": "A",
