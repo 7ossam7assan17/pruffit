@@ -23,7 +23,7 @@ export default function RouteError({
     <main dir="rtl" className="mx-auto max-w-2xl px-4 py-16">
       <h1 className="text-2xl font-bold text-slate-900">{title}</h1>
       <p className="mt-4 text-base text-slate-600">
-        حصلت مشكلة وإحنا نعرض الصفحة. جرّب تاني، ولو فضلت، ارجع للرئيسية وابدأ من هناك.
+        حدثت مشكلة أثناء عرض الصفحة. جرّب مرة أخرى، وإن استمرت، ارجع إلى الصفحة الرئيسية وابدأ من هناك.
       </p>
       <div className="mt-6 flex flex-wrap gap-4">
         <button

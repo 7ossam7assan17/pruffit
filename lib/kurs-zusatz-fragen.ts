@@ -65,7 +65,7 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
   const options = mischen([richtig, ...falsch], `${verb.verb}-${person}`);
   // Each option is one person's form, so the Arabic under it says whose form it
   // is. An empty line here reads as a broken translation button.
-  const personenAr: Record<string, string> = { ich: "أنا", du: "انت", er: "هو", wir: "احنا", ihr: "انتم", sie: "هم" };
+  const personenAr: Record<string, string> = { ich: "أنا", du: "أنت", er: "هو", wir: "نحن", ihr: "أنتم", sie: "هم" };
   const wer = (form: string) =>
     PERSONEN.filter((p) => verb[p] === form)
       .map((p) => personenAr[p] ?? p)

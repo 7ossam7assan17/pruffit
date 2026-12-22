@@ -21,7 +21,7 @@ const PRONOMEN: { de: string; ar: string }[] = [
   { de: "er", ar: "هو" },
   { de: "sie", ar: "هي" },
   { de: "es", ar: "هو/هي (للمحايد)" },
-  { de: "wir", ar: "إحنا" },
+  { de: "wir", ar: "نحن" },
   { de: "ihr", ar: "أنتم" },
   { de: "sie", ar: "هم" },
   { de: "Sie", ar: "حضرتك (رسمي)" },

@@ -226,7 +226,7 @@ export default function TagesplanClient() {
                 أقل مدة واقعية لمستوى {level} هي {minDays} يوم. إن كتبت أقل من ذلك، ستُولّد الخطة على {minDays} يوم
                 ليبقى حمل اليوم معقولًا.
               </p>
-              <p className="plan-hint">أو حدد وقتك في اليوم، وإحنا نظبط عدد الدروس والتمارين:</p>
+              <p className="plan-hint">أو حدد وقتك في اليوم، ونحن نضبط عدد الدروس والتمارين:</p>
               <div className="plan-choices">
                 {LOADS.map((value) => (
                   <button

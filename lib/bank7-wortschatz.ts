@@ -85,7 +85,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0079", wort: "bringen", arabisch: "يجلب شيئًا لأحد", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0079", beispiel: "Bringst du mir bitte Wasser?", beispielAr: "هل تجلب لي ماءً من فضلك؟" },
   { id: "gb7-w-a1-0080", wort: "Buchstabe", artikel: "der", plural: "Buchstaben", arabisch: "حرف", niveau: "A1", thema: "schule", icon: "gb7-w-a1-0080", beispiel: "Der erste Buchstabe ist groß.", beispielAr: "الحرف الأول يكون كبيرًا." },
   { id: "gb7-w-a1-0081", wort: "buchstabieren", arabisch: "يتهجّى الحروف", niveau: "A1", thema: "schule", icon: "gb7-w-a1-0081", beispiel: "Buchstabieren Sie bitte Ihren Namen.", beispielAr: "اتهجّى اسمك لو سمحت." },
-  { id: "gb7-w-a1-0082", wort: "böse", arabisch: "زعلان / غضبان", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0082", beispiel: "Bist du böse auf mich?", beispielAr: "انت زعلان مني؟" },
+  { id: "gb7-w-a1-0082", wort: "böse", arabisch: "زعلان / غضبان", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0082", beispiel: "Bist du böse auf mich?", beispielAr: "هل أنت غاضب مني؟" },
   { id: "gb7-w-a1-0083", wort: "CD", artikel: "die", plural: "CDs", arabisch: "قرص مدمج", niveau: "A1", thema: "medien", icon: "gb7-w-a1-0083", beispiel: "Die CD liegt im Regal.", beispielAr: "القرص المدمج على الرف." },
   { id: "gb7-w-a1-0084", wort: "Computer", artikel: "der", plural: "Computer", arabisch: "حاسوب", niveau: "A1", thema: "medien", icon: "gb7-w-a1-0084", beispiel: "Mein Computer ist sehr langsam.", beispielAr: "حاسوبي بطيء جدًا." },
   { id: "gb7-w-a1-0085", wort: "da", arabisch: "هنا / موجود", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0085", beispiel: "Der Schlüssel ist da.", beispielAr: "المفتاح هنا." },

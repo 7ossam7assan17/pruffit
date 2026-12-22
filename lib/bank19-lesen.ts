@@ -2831,7 +2831,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Weil die Bilder fehlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أحيانًا كلمة صغيرة زي لأ أو دايمًا تغير المعنى.",
+        "explanation_ar": "أحيانًا كلمة صغيرة مثل «لا» أو «دائمًا» تغيّر المعنى.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {

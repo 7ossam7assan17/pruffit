@@ -3,7 +3,7 @@
 
 export const CHEERS = [
   { de: "Weiter so", ar: "واصل على هذا النحو" },
-  { de: "Du schaffst das", ar: "انت ستقدر" },
+  { de: "Du schaffst das", ar: "أنت تستطيع" },
   { de: "Schritt für Schritt", ar: "خطوة خطوة" },
   { de: "Übung macht den Meister", ar: "التدريب هو الذي يصنع الفرق" },
 ] as const;

@@ -250,7 +250,7 @@ h) Nora, 22, Wien: Ich habe beide Systeme erlebt: In Österreich war ich mit ach
         text: "22. Mit mehr Zeit kann man ein schwieriges Fach wirklich lernen.",
         options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — كاترين تقول إن الفرق ليس في المعرفة بل في السرعة، والسنة الزائدة تجعلك تتعلم بجد.",
+        explanation_ar: "الإجابة (a) — كاترين تقول إن الفرق ليس في المعرفة بل في السرعة، والسنة الزائدة تجعلك تتعلم بجدية.",
       },
       {
         id: "m2-b2t4-q2",

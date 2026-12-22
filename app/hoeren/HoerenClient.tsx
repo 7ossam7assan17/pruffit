@@ -591,7 +591,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                             onClick={() => void submitPart(text)}
                             className="min-h-11 rounded-lg bg-amber-600 px-4 text-xs font-semibold text-white"
                           >
-                            أيوه، صحّح
+                            نعم، صحّح
                           </button>
                           <button
                             type="button"

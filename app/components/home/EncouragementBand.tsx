@@ -10,7 +10,7 @@ import { CertificateMark } from "./SuccessMark";
 
 const LINES = [
   { de: "Weiter so", ar: "واصل هكذا" },
-  { de: "Du schaffst das", ar: "انت ستقدر" },
+  { de: "Du schaffst das", ar: "أنت تستطيع" },
   { de: "Schritt für Schritt", ar: "خطوة خطوة" },
   { de: "Übung macht den Meister", ar: "التدريب هو الذي يصنع الفرق" },
 ];
