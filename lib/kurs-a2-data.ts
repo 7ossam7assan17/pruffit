@@ -722,7 +722,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Familie",
         titelAr: "الحوار ١ — الشريك الجديد",
-        bild: "/szenen/kurs.webp",
+        bild: "/szenen/a2-12a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Salma! Hast du deinen neuen Partner schon kennengelernt?", ar: "أهلاً يا سلمى! اتعرفتي على شريكك الجديد خلاص؟" },
         { speaker: "B", de: "Ja, ich habe ihn letztes Jahr in einem Klub kennengelernt.", ar: "أيوه، اتعرفت عليه السنة اللي فاتت في نادي." },
@@ -737,7 +737,7 @@ export const KURS_A2: KursLektion[] = [
       {
         titelDe: "Die Hochzeit",
         titelAr: "الحوار ٢ — الفرح",
-        bild: "/szenen/vorstellen.webp",
+        bild: "/szenen/a2-12b.webp",
         zeilen: [
         { speaker: "A", de: "Wann ist die Hochzeit?", ar: "الفرح إمتى؟" },
         { speaker: "B", de: "Im Juni, in einem kleinen Garten.", ar: "في يونيو، في جنينة صغيرة." },
