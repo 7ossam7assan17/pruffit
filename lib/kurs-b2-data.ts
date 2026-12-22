@@ -7673,7 +7673,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Wohnen und Immobilien (1)",
         "titelAr": "الحوار ١ — الشقة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-17a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -7735,7 +7735,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der Kauf",
         "titelAr": "الحوار ٢ — شراء شقة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-17b.webp",
         "zeilen": [
         {
           "speaker": "A",
