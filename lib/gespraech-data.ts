@@ -23,7 +23,7 @@ export const SCENARIOS: GespraechScenario[] = [
     level: "B1",
     titleDe: "Beim Arzt — einen Termin und die Beschwerden",
     titleAr: "عند الدكتور",
-    placeAr: "عيادة / موبايل",
+    placeAr: "عيادة / هاتف محمول",
     roleDe:
       "Du bist die Arzthelferin am Empfang einer Hausarztpraxis in Deutschland. Du bist freundlich, aber die Praxis ist voll, also musst du genau wissen, worum es geht.",
     situationDe:
@@ -35,7 +35,7 @@ export const SCENARIOS: GespraechScenario[] = [
       "Verstehen, was die Praxis vorschlägt",
     ],
     openingDe: "Praxis Dr. Weber, guten Tag. Was kann ich für Sie tun?",
-    tipsAr: ["قول من إمتى عندك الأعراض", "اسأل عن أقرب ميعاد", "اتأكد من الورق اللي هتجِيبه"],
+    tipsAr: ["قول من إمتى عندك الأعراض", "اسأل عن أقرب موعد", "تأكد من الأوراق التي ستحضرها"],
   },
   {
     id: "wohnungssuche",
@@ -55,7 +55,7 @@ export const SCENARIOS: GespraechScenario[] = [
     ],
     openingDe:
       "Hallo, kommen Sie rein. Das ist die Wohnung — 48 Quadratmeter, zwei Zimmer. Haben Sie die Anzeige gelesen?",
-    tipsAr: ["اسأل عن التأمين (Kaution) والمصاريف الإضافية (Nebenkosten)", "قول شغلك ومدة السكن", "اسأل عن ميعاد الدخول"],
+    tipsAr: ["اسأل عن التأمين (Kaution) والمصاريف الإضافية (Nebenkosten)", "قول شغلك ومدة السكن", "اسأل عن موعد الدخول"],
   },
   {
     id: "bewerbungsgespraech",
@@ -75,7 +75,7 @@ export const SCENARIOS: GespraechScenario[] = [
     ],
     openingDe:
       "Guten Tag, nehmen Sie Platz. Ich habe Ihren Lebenslauf gelesen. Erzählen Sie mir kurz: Warum bewerben Sie sich bei uns?",
-    tipsAr: ["ادّي مثال حقيقي مش كلام عام", "اسأل سؤال انت عايز تعرفه", "لو انتقدوك، رد بهدوء"],
+    tipsAr: ["أعطِ مثالًا حقيقيًا لا كلامًا عامًا", "اسأل سؤالًا تريد معرفته", "لو انتقدوك، رد بهدوء"],
   },
   {
     id: "restaurant",
@@ -132,7 +132,7 @@ export const SCENARIOS: GespraechScenario[] = [
       "Auf eine persönliche Frage passend reagieren",
     ],
     openingDe: "Hallo! Sie sind doch neu im Haus, oder? Ich bin Frau Krüger aus dem dritten Stock.",
-    tipsAr: ["اسأل سؤال مفتوح مش بس نعم/لا", "احكي حاجة بسيطة عن نفسك", "علّق على كلامها قبل سؤالك"],
+    tipsAr: ["اسأل سؤالًا مفتوحًا لا مجرد نعم/لا", "احكِ شيئًا بسيطًا عن نفسك", "علّق على كلامها قبل سؤالك"],
   },
 ];
 

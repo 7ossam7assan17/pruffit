@@ -193,7 +193,7 @@ const WECHSEL: Familie = {
   titelAr: "حروف الجر المزدوجة — حركة",
   titelDe: "Wechselpräpositionen + Akkusativ",
   kurzAr:
-    "الفعل هنا متعدي: بتحط حاجة على حاجة، وفيه حركة ناحية هدف (Wohin?). عشان كده الحالة Akkusativ. جرّب تسحب الجزء التاني (الـDativ) وشوف المحرك بيرفضه وليه.",
+    "الفعل هنا متعدٍّ: تضع شيئًا على شيء، وفيه حركة نحو هدف (Wohin?). لذلك الحالة Akkusativ. جرّب أن تسحب الجزء الثاني (الـDativ) وشاهد لماذا يرفضه المحرك.",
   varianten: [
     wechsel("wechsel-1", { id: "wechsel-1", subjekt: "Ich", verb: "hänge", objekt: "das Bild", ort: "an die Wand", ortFalsch: "an der Wand" }),
     wechsel("wechsel-2", { id: "wechsel-2", subjekt: "Er", verb: "stellt", objekt: "die Flasche", ort: "auf den Tisch", ortFalsch: "auf dem Tisch" }),
@@ -211,7 +211,7 @@ const WECHSEL_DAT: Familie = {
   titelAr: "حروف الجر المزدوجة — مكان",
   titelDe: "Wechselpräpositionen + Dativ",
   kurzAr:
-    "هنا الفعل غير متعدي: الحاجة نفسها موجودة في مكان ثابت، مفيش حركة ناحية هدف (Wo?). عشان كده الحالة Dativ. جرّب تسحب الجزء التاني (الـAkkusativ) وشوف الرفض.",
+    "هنا الفعل غير متعدٍّ: الشيء نفسه موجود في مكان ثابت، ولا توجد حركة نحو هدف (Wo?). لذلك الحالة Dativ. جرّب أن تسحب الجزء الثاني (الـAkkusativ) وشاهد الرفض.",
   varianten: [
     wechselDat("wechsel-dat-1", { id: "wechsel-dat-1", subjekt: "Das Bild", verb: "hängt", ort: "an der Wand", ortFalsch: "an die Wand" }),
     wechselDat("wechsel-dat-2", { id: "wechsel-dat-2", subjekt: "Die Flasche", verb: "steht", ort: "auf dem Tisch", ortFalsch: "auf den Tisch" }),
@@ -229,13 +229,13 @@ const TEKAMOLO: Familie = {
   titelAr: "ترتيب الجملة",
   titelDe: "Satzstellung (TeKaMoLo)",
   kurzAr:
-    "كل خانة معناها واضح: فاعل، فعل، زمان، طريقة، مكان. اسحب كل جزء لخانته الصح، والجملة بتتبني بالترتيب المحايد: الفعل تاني، وبعده الزمن ثم الطريقة ثم المكان.",
+    "كل خانة معناها واضح: فاعل، فعل، زمان، طريقة، مكان. اسحب كل جزء إلى خانته الصحيحة، وتُبنى الجملة بالترتيب المحايد: الفعل ثانيًا، وبعده الزمن ثم الطريقة ثم المكان.",
   varianten: [
     baue("tekomolo", M5, { id: "tekomolo-1", subjekt: "Ich", verb: "fahre", zeit: "morgen", art: "mit dem Bus", ort: "nach Berlin" }),
     baue("tekomolo", M5, { id: "tekomolo-2", subjekt: "Wir", verb: "fahren", zeit: "nächste Woche", art: "mit dem Auto", ort: "nach München" }),
     baue("tekomolo", M5, { id: "tekomolo-3", subjekt: "Du", verb: "fährst", zeit: "am Wochenende", art: "mit dem Rad", ort: "an den See", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: an den See." }),
     baue("tekomolo", M5, { id: "tekomolo-4", subjekt: "Sie", verb: "fliegt", zeit: "nächsten Monat", art: "mit ihrer Schwester", ort: "nach Rom" }),
-    baue("tekomolo", M5, { id: "tekomolo-5", subjekt: "Er", verb: "kommt", zeit: "heute Abend", art: "mit dem Taxi", ort: "zum Bahnhof", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu بياخد Dativ دايمًا: zum Bahnhof." }),
+    baue("tekomolo", M5, { id: "tekomolo-5", subjekt: "Er", verb: "kommt", zeit: "heute Abend", art: "mit dem Taxi", ort: "zum Bahnhof", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu يأخذ Dativ دائمًا: zum Bahnhof." }),
     baue("tekomolo", M5, { id: "tekomolo-6", subjekt: "Ich", verb: "gehe", zeit: "morgen früh", art: "mit dem Hund", ort: "in den Park", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: in den Park." }),
   ],
 };
@@ -245,14 +245,14 @@ const AUSFLUG: Familie = {
   titelAr: "ترتيب الجملة — الزمن الأول",
   titelDe: "Satzstellung (Zeit zuerst)",
   kurzAr:
-    "لو الجملة بدأت بالزمن، الفعل بييجي تاني على طول، وبعده الفاعل، وبعد كده الطريقة ثم المكان. اسحب الأجزاء وشوف الترتيب.",
+    "إن بدأت الجملة بالزمن، يأتي الفعل ثانيًا مباشرة، وبعده الفاعل، ثم الطريقة ثم المكان. اسحب الأجزاء وشاهد الترتيب.",
   varianten: [
-    baue("ausflug", M5Z, { id: "ausflug-1", subjekt: "wir", verb: "fahren", zeit: "Im Sommer", art: "mit dem Fahrrad", ort: "an den See", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: an den See (مش an dem See).", hinweise: { "ausflug-1-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Im Sommer fahren wir …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-2", subjekt: "sie", verb: "fährt", zeit: "Am Wochenende", art: "mit dem Bus", ort: "zu ihrer Mutter", ortFall: "Dativ", grundAr: "zu بياخد Dativ دايمًا: zu ihrer Mutter.", hinweise: { "ausflug-2-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Wochenende fährt sie …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-1", subjekt: "wir", verb: "fahren", zeit: "Im Sommer", art: "mit dem Fahrrad", ort: "an den See", ortFall: "Akkusativ", grundAr: "حركة نحو المكان (Wohin?) → Akkusativ: an den See (لا an dem See).", hinweise: { "ausflug-1-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Im Sommer fahren wir …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-2", subjekt: "sie", verb: "fährt", zeit: "Am Wochenende", art: "mit dem Bus", ort: "zu ihrer Mutter", ortFall: "Dativ", grundAr: "zu يأخذ Dativ دائمًا: zu ihrer Mutter.", hinweise: { "ausflug-2-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Wochenende fährt sie …" } }),
     baue("ausflug", M5Z, { id: "ausflug-3", subjekt: "die Kinder", verb: "fahren", zeit: "Morgen", art: "mit dem Auto", ort: "in die Stadt", ortFall: "Akkusativ", grundAr: "حركة ناحية المكان (Wohin?) → Akkusativ: in die Stadt.", hinweise: { "ausflug-3-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Morgen fahren die Kinder …" } }),
     baue("ausflug", M5Z, { id: "ausflug-4", subjekt: "er", verb: "fliegt", zeit: "Nächsten Monat", art: "mit seiner Familie", ort: "nach Ägypten", hinweise: { "ausflug-4-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Nächsten Monat fliegt er …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-5", subjekt: "wir", verb: "gehen", zeit: "Heute Abend", art: "mit unseren Freunden", ort: "ins Restaurant", ortFall: "Akkusativ", grundAr: "in + das = ins، والحركة بتاخد Akkusativ: ins Restaurant.", hinweise: { "ausflug-5-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Heute Abend gehen wir …" } }),
-    baue("ausflug", M5Z, { id: "ausflug-6", subjekt: "sie", verb: "kommt", zeit: "Am Freitag", art: "mit dem Taxi", ort: "zum Flughafen", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu بياخد Dativ دايمًا: zum Flughafen.", hinweise: { "ausflug-6-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Freitag kommt sie …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-5", subjekt: "wir", verb: "gehen", zeit: "Heute Abend", art: "mit unseren Freunden", ort: "ins Restaurant", ortFall: "Akkusativ", grundAr: "in + das = ins، والحركة تأخذ Akkusativ: ins Restaurant.", hinweise: { "ausflug-5-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Heute Abend gehen wir …" } }),
+    baue("ausflug", M5Z, { id: "ausflug-6", subjekt: "sie", verb: "kommt", zeit: "Am Freitag", art: "mit dem Taxi", ort: "zum Flughafen", ortFall: "Dativ", grundAr: "zu + dem = zum، وzu يأخذ Dativ دائمًا: zum Flughafen.", hinweise: { "ausflug-6-zeit": "لو بدأت بالزمن، الفعل بييجي بعده مباشرة: Am Freitag kommt sie …" } }),
   ],
 };
 
@@ -261,13 +261,13 @@ const REPARATUR: Familie = {
   titelAr: "ترتيب الجملة — مفعول ومكان",
   titelDe: "Satzstellung (Objekt und Ort)",
   kurzAr:
-    "جملة فيها مفعول ومكان: الفاعل، الفعل، الزمن، المفعول، وبعدهم المكان. جرّب تحط المكان قبل المفعول وشوف الملاحظة اللي بتظهر.",
+    "جملة فيها مفعول ومكان: الفاعل، الفعل، الزمن، المفعول، وبعدها المكان. جرّب أن تضع المكان قبل المفعول وشاهد الملاحظة التي تظهر.",
   varianten: [
     baue("reparatur", M5O, { id: "reparatur-1", subjekt: "Der Techniker", verb: "repariert", zeit: "morgen", objekt: "die Heizung", ort: "im Keller", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Keller = im Keller.", hinweise: { "reparatur-1-objekt": "reparieren + Akkusativ، والاسم المؤنث مبيتغيرش: die Heizung." } }),
-    baue("reparatur", M5O, { id: "reparatur-2", subjekt: "Ich", verb: "kaufe", zeit: "heute", objekt: "einen Tisch", ort: "im Möbelhaus", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Möbelhaus = im Möbelhaus.", hinweise: { "reparatur-2-objekt": "kaufen + Akkusativ، والمذكر بياخد einen: einen Tisch." } }),
+    baue("reparatur", M5O, { id: "reparatur-2", subjekt: "Ich", verb: "kaufe", zeit: "heute", objekt: "einen Tisch", ort: "im Möbelhaus", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Möbelhaus = im Möbelhaus.", hinweise: { "reparatur-2-objekt": "kaufen + Akkusativ، والمذكر يأخذ einen: einen Tisch." } }),
     baue("reparatur", M5O, { id: "reparatur-3", subjekt: "Sie", verb: "sucht", zeit: "heute", objekt: "die Schlüssel", ort: "in der Küche", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in der Küche.", hinweise: { "reparatur-3-objekt": "suchen + Akkusativ، والجمع مبيتغيرش: die Schlüssel." } }),
     baue("reparatur", M5O, { id: "reparatur-4", subjekt: "Der Hausmeister", verb: "prüft", zeit: "heute", objekt: "die Leitungen", ort: "im Gebäude", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Gebäude = im Gebäude.", hinweise: { "reparatur-4-objekt": "prüfen + Akkusativ، والجمع مبيتغيرش: die Leitungen." } }),
-    baue("reparatur", M5O, { id: "reparatur-5", subjekt: "Ich", verb: "finde", zeit: "heute", objekt: "den Schlüssel", ort: "im Auto", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Auto = im Auto.", hinweise: { "reparatur-5-objekt": "finden + Akkusativ، والمذكر بيبقى den: den Schlüssel." } }),
+    baue("reparatur", M5O, { id: "reparatur-5", subjekt: "Ich", verb: "finde", zeit: "heute", objekt: "den Schlüssel", ort: "im Auto", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Auto = im Auto.", hinweise: { "reparatur-5-objekt": "finden + Akkusativ، والمذكر يصبح den: den Schlüssel." } }),
     baue("reparatur", M5O, { id: "reparatur-6", subjekt: "Sie", verb: "kauft", zeit: "morgen", objekt: "das Brot", ort: "im Supermarkt", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Supermarkt = im Supermarkt.", hinweise: { "reparatur-6-objekt": "kaufen + Akkusativ، والمحايد مبيتغيرش: das Brot." } }),
   ],
 };
@@ -311,13 +311,13 @@ export function judgeOrder(variante: Variante, placed: (string | null)[]): Order
       notes.push("في الجملة الرئيسية الفعل لازم يبقى في المكان التاني.");
     }
     if (!pp) {
-      notes.push("ناقص جزء المكان: من غيره الجملة مش كاملة.");
+      notes.push("جزء المكان ناقص: من دونه الجملة غير كاملة.");
     }
     return { ok: notes.length === 0, notes };
   }
 
   const verbIndex = placed.findIndex((id) => chipById(variante, id)?.rolle === "verb");
-  if (verbIndex !== 1) notes.push("الفعل مش في المكان التاني، وده مش مسموح في الجملة الرئيسية.");
+  if (verbIndex !== 1) notes.push("الفعل ليس في المكان الثاني، وهذا غير مسموح في الجملة الرئيسية.");
 
   const order = chips.map((chip) => chip.rolle);
   const positions: Record<string, number> = {};
@@ -336,7 +336,7 @@ export function judgeOrder(variante: Variante, placed: (string | null)[]): Order
     notes.push("الطريقة جه بعد المكان: الترتيب المحايد بيحط الطريقة قبل المكان.");
   }
   if (te !== undefined && lo !== undefined && te > lo) {
-    notes.push("الزمن جه بعد المكان: الترتيب المحايد بيبدأ بالزمن.");
+    notes.push("الزمن جاء بعد المكان: الترتيب المحايد يبدأ بالزمن.");
   }
   if (ka !== undefined && lo !== undefined && ka > lo) {
     notes.push("المفعول جه بعد المكان: الترتيب المحايد بيحط المفعول قبل المكان.");
