@@ -11,7 +11,7 @@ export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["stadtteil", "Stadtteil", "der", "Stadtteile", "حي من المدينة", "B1", "Wir wohnen in einem ruhigen Stadtteil.", "إحنا ساكنين في حي هادي."],
   ["parkhaus", "Parkhaus", "das", "Parkhäuser", "جراج متعدد الأدوار", "B1", "Im Parkhaus sind alle Plätze belegt.", "الجراج كله مليان."],
   ["museum", "Museum", "das", "Museen", "متحف", "A2", "Das Museum ist montags geschlossen.", "المتحف مقفول يوم الاثنين."],
-  ["theater", "Theater", "das", "Theater", "مسرح", "A2", "Im Theater läuft heute ein Stück für Kinder.", "النهاردة في مسرحية للأطفال في المسرح."],
+  ["theater", "Theater", "das", "Theater", "مسرح", "A2", "Im Theater läuft heute ein Stück für Kinder.", "اليوم في مسرحية للأطفال في المسرح."],
   ["bibliothek", "Bibliothek", "die", "Bibliotheken", "مكتبة عامة", "B1", "In der Bibliothek kann man Bücher kostenlos ausleihen.", "في المكتبة تقدر تستعير كتب ببلاش."],
   ["supermarkt", "Supermarkt", "der", "Supermärkte", "سوبر ماركت", "A1", "Der Supermarkt ist bis 22 Uhr offen.", "السوبر ماركت فاتح لحد ١٠ بالليل."],
   ["wochenmarkt", "Wochenmarkt", "der", "Wochenmärkte", "سوق أسبوعي", "B1", "Auf dem Wochenmarkt kaufe ich frisches Gemüse.", "بشتري خضار طازة من السوق الأسبوعي."],
@@ -25,7 +25,7 @@ export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["radweg", "Radweg", "der", "Radwege", "مسار للدراجات", "B1", "Auf dem Radweg darf man nicht parken.", "ممنوع تقف على مسار الدراجات."],
   ["altstadt", "Altstadt", "die", "Altstädte", "البلدة القديمة", "B1", "In der Altstadt gibt es viele kleine Gassen.", "في البلدة القديمة حارات صغيرة كتير."],
   ["polizei", "Polizei", "die", "-", "الشرطة", "A2", "Ruf bitte die Polizei, hier ist ein Unfall passiert.", "اتصل بالشرطة لو سمحت، حصل حادث هنا."],
-  ["feuerwehr", "Feuerwehr", "die", "-", "المطافي", "A2", "Die Feuerwehr war in drei Minuten da.", "المطافي وصلت في تلات دقايق."],
+  ["feuerwehr", "Feuerwehr", "die", "-", "المطافي", "A2", "Die Feuerwehr war in drei Minuten da.", "المطافي وصلت في ثلاث دقايق."],
 ]);
 
 export const WORTBILDER_UMWELT = makeWortbilder("umwelt", [
@@ -69,11 +69,11 @@ export const WORTBILDER_MEDIEN = makeWortbilder("medien", [
   ["abonnement", "Abonnement", "das", "Abonnements", "اشتراك", "B2", "Das Abonnement verlängert sich automatisch.", "الاشتراك بيتجدد أوتوماتيك."],
   ["profil", "Profil", "das", "Profile", "بروفايل", "B1", "Sie hat ihr Profil auf privat gestellt.", "هي خلّت البروفايل خاص."],
   ["kommentar", "Kommentar", "der", "Kommentare", "تعليق", "B1", "Unter dem Video stehen viele Kommentare.", "تحت الفيديو تعليقات كتير."],
-  ["meinung", "Meinung", "die", "Meinungen", "رأي", "A2", "Meiner Meinung nach ist das zu teuer.", "في رأيي ده غالي أوي."],
+  ["meinung", "Meinung", "die", "Meinungen", "رأي", "A2", "Meiner Meinung nach ist das zu teuer.", "في رأيي ده غالي جدًا."],
   ["datenschutz", "Datenschutz", "der", "-", "حماية البيانات", "B2", "Datenschutz ist bei dieser App wichtig.", "حماية البيانات مهمة في التطبيق ده."],
   ["urheberrecht", "Urheberrecht", "das", "-", "حقوق النشر", "B2", "Das Urheberrecht schützt Fotos und Texte.", "حقوق النشر بتحمي الصور والنصوص."],
-  ["serie", "Serie", "die", "Serien", "مسلسل", "A2", "Die Serie hat drei Staffeln.", "المسلسل فيه تلات مواسم."],
-  ["film", "Film", "der", "Filme", "فيلم", "A1", "Der Film beginnt um acht Uhr.", "الفيلم بيبدأ الساعة تمانية."],
+  ["serie", "Serie", "die", "Serien", "مسلسل", "A2", "Die Serie hat drei Staffeln.", "المسلسل فيه ثلاث مواسم."],
+  ["film", "Film", "der", "Filme", "فيلم", "A1", "Der Film beginnt um acht Uhr.", "الفيلم بيبدأ الساعة ثمانية."],
   ["schlagzeile", "Schlagzeile", "die", "Schlagzeilen", "عنوان رئيسي", "B1", "Die Schlagzeile stand auf der ersten Seite.", "العنوان الرئيسي كان في الصفحة الأولى."],
   ["reporter", "Reporter", "der", "Reporter", "مراسل", "B1", "Der Reporter stand vor dem Rathaus.", "المراسل كان واقف قدّام مبنى البلدية."],
   ["interview", "Interview", "das", "Interviews", "مقابلة صحفية", "B1", "Im Interview spricht sie über ihre Arbeit.", "في المقابلة بتتكلم عن شغلها."],

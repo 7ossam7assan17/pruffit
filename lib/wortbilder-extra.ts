@@ -17,14 +17,14 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
 
   // Telefon und Internet
   { id: "email", wort: "E-Mail", artikel: "die", plural: "E-Mails", arabisch: "إيميل", niveau: "A2", thema: "telefon", icon: "computer", beispiel: "Ich lese meine E-Mails nur abends.", beispielAr: "بقرا الإيميلات بتاعتي بالليل بس." },
-  { id: "internet", wort: "Internet", artikel: "das", plural: "-", arabisch: "إنترنت", niveau: "A2", thema: "telefon", icon: "wifi", beispiel: "Das Internet im Zug ist sehr langsam.", beispielAr: "الإنترنت في القطر بطيء جدًا." },
+  { id: "internet", wort: "Internet", artikel: "das", plural: "-", arabisch: "إنترنت", niveau: "A2", thema: "telefon", icon: "wifi", beispiel: "Das Internet im Zug ist sehr langsam.", beispielAr: "الإنترنت في القطار بطيء جدًا." },
   { id: "app", wort: "App", artikel: "die", plural: "Apps", arabisch: "تطبيق", niveau: "A2", thema: "telefon", icon: "app", beispiel: "Die App zeigt die Abfahrtszeiten der Busse.", beispielAr: "التطبيق بيوري مواعيد قيام الأتوبيسات." },
   { id: "akkuladegeraet", wort: "Ladegerät", artikel: "das", plural: "Ladegeräte", arabisch: "شاحن", niveau: "A2", thema: "telefon", icon: "ladegeraet", beispiel: "Hast du ein Ladegerät für mein Handy?", beispielAr: "عندك شاحن للموبايل بتاعي؟" },
   { id: "tarif", wort: "Tarif", artikel: "der", plural: "Tarife", arabisch: "باقة سعرية", niveau: "B1", thema: "telefon", icon: "dokument", beispiel: "Mein Tarif hat zehn Gigabyte pro Monat.", beispielAr: "الباقة بتاعتي فيها ١٠ جيجا في الشهر." },
   { id: "hotline", wort: "Hotline", artikel: "die", plural: "Hotlines", arabisch: "خط الدعم", niveau: "B1", thema: "telefon", icon: "gespraech", beispiel: "Die Hotline ist nur bis achtzehn Uhr besetzt.", beispielAr: "خط الدعم شغال لحد ٦ بالليل بس." },
 
   // Wetter
-  { id: "grad", wort: "Grad", artikel: "das", plural: "Grad", arabisch: "درجة", niveau: "A2", thema: "wetter", icon: "thermometer", beispiel: "Morgen werden es dreißig Grad.", beispielAr: "بكرة الحرارة هتوصل ٣٠ درجة." },
+  { id: "grad", wort: "Grad", artikel: "das", plural: "Grad", arabisch: "درجة", niveau: "A2", thema: "wetter", icon: "thermometer", beispiel: "Morgen werden es dreißig Grad.", beispielAr: "غدًا الحرارة هتوصل ٣٠ درجة." },
 
   // Sport und Freizeit
   { id: "schwimmen", wort: "Schwimmen", artikel: "das", plural: "-", arabisch: "سباحة", niveau: "A2", thema: "sport", icon: "schwimmen", beispiel: "Schwimmen ist gut für den Rücken.", beispielAr: "السباحة كويسة للضهر." },
@@ -41,14 +41,14 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "ueberstunden", wort: "Überstunden", artikel: "die", plural: "-", arabisch: "ساعات إضافية", niveau: "B1", thema: "beruf", icon: "uhr", beispiel: "Die Überstunden werden nicht bezahlt.", beispielAr: "الساعات الإضافية مش بتتدفع." },
 
   // Fünf weitere Wörter je Thema der ersten acht Themen
-  { id: "strom", wort: "Strom", artikel: "der", plural: "-", arabisch: "كهربا", niveau: "A2", thema: "wohnen", icon: "strom", beispiel: "Der Strom ist heute ausgefallen.", beispielAr: "الكهربا قطعت النهاردة." },
+  { id: "strom", wort: "Strom", artikel: "der", plural: "-", arabisch: "كهربا", niveau: "A2", thema: "wohnen", icon: "strom", beispiel: "Der Strom ist heute ausgefallen.", beispielAr: "الكهربا قطعت اليوم." },
 
 
   { id: "krankschreibung", wort: "Krankschreibung", artikel: "die", plural: "Krankschreibungen", arabisch: "إجازة مرضية", niveau: "B1", thema: "gesundheit", icon: "dokument", beispiel: "Der Arzt hat mir eine Krankschreibung für eine Woche gegeben.", beispielAr: "الدكتور أداني إجازة مرضية أسبوع." },
 
   { id: "reisebuero", wort: "Reisebüro", artikel: "das", plural: "Reisebüros", arabisch: "مكتب سفر", niveau: "A2", thema: "reisen", icon: "gebaeude", beispiel: "Wir haben die Reise im Reisebüro gebucht.", beispielAr: "حجزنا الرحلة من مكتب السفر." },
 
-  { id: "bescheid", wort: "Bescheid", artikel: "der", plural: "Bescheide", arabisch: "قرار رسمي", niveau: "B2", thema: "amt", icon: "brief", beispiel: "Der Bescheid kam nach drei Wochen per Post.", beispielAr: "القرار وصل بعد تلات أسابيع بالبريد." },
+  { id: "bescheid", wort: "Bescheid", artikel: "der", plural: "Bescheide", arabisch: "قرار رسمي", niveau: "B2", thema: "amt", icon: "brief", beispiel: "Der Bescheid kam nach drei Wochen per Post.", beispielAr: "القرار وصل بعد ثلاث أسابيع بالبريد." },
 
 
   { id: "stunde", wort: "Stunde", artikel: "die", plural: "Stunden", arabisch: "ساعة (مدة)", niveau: "A2", thema: "schule", icon: "uhr", beispiel: "Der Kurs dauert zwei Stunden.", beispielAr: "الكورس بياخد ساعتين." },

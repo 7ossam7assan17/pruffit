@@ -84,7 +84,7 @@ export const WORTBILDER: Wortbild[] = [
   // Wohnen
 
   // Arbeit
-  { id: "arbeitszeit", wort: "Arbeitszeit", artikel: "die", plural: "Arbeitszeiten", arabisch: "وقت العمل", niveau: "B1", thema: "arbeit", icon: "uhr", beispiel: "Die Arbeitszeit beginnt um acht Uhr.", beispielAr: "وقت العمل بيبدأ الساعة تمانية." },
+  { id: "arbeitszeit", wort: "Arbeitszeit", artikel: "die", plural: "Arbeitszeiten", arabisch: "وقت العمل", niveau: "B1", thema: "arbeit", icon: "uhr", beispiel: "Die Arbeitszeit beginnt um acht Uhr.", beispielAr: "وقت العمل بيبدأ الساعة ثمانية." },
 
   // Gesundheit
   { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "عندي ألم قوي في ضهري." },
@@ -103,7 +103,7 @@ export const WORTBILDER: Wortbild[] = [
 
   // Alltag
   { id: "besorgung", wort: "Besorgung", artikel: "die", plural: "Besorgungen", arabisch: "مشاوير", niveau: "B1", thema: "alltag", icon: "tasche", beispiel: "Ich mache noch schnell die Besorgungen.", beispielAr: "هخلص المشاوير بسرعة." },
-  { id: "verkehr", wort: "Verkehr", artikel: "der", plural: "-", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "النهاردة المرور كتير في البلد." },
+  { id: "verkehr", wort: "Verkehr", artikel: "der", plural: "-", arabisch: "مرور", niveau: "B1", thema: "alltag", icon: "auto", beispiel: "Heute ist viel Verkehr in der Stadt.", beispielAr: "اليوم المرور كتير في البلد." },
   { id: "laerm", wort: "Lärm", artikel: "der", plural: "-", arabisch: "إزعاج", niveau: "B1", thema: "alltag", icon: "lautsprecher", beispiel: "Der Lärm von der Straße stört mich.", beispielAr: "إزعاج الشارع بيضايقني." },
 ];
 
