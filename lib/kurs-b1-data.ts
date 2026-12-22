@@ -8651,7 +8651,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Natur und Wünsche",
         "titelAr": "الحوار ١ — الطبيعة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-19a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -8713,7 +8713,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Ausflug in die Berge",
         "titelAr": "الحوار ٢ — رحلة للجبال",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-19b.webp",
         "zeilen": [
         {
           "speaker": "A",
