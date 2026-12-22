@@ -8630,32 +8630,32 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im Rahmen der neuen Stadtentwicklung legt unser Bezirksamt endlich mehr Wert auf echte Bürgerbeteiligung.",
-          "ar": "في إطار التطوير العمراني الجديد، مكتب الحي بتاعنا أخيراً بيركّز أكتر على مشاركة المواطنين الحقيقية."
+          "ar": "في إطار التطوير العمراني الجديد، مكتب حيّنا أخيرًا يركّز أكثر على مشاركة المواطنين الحقيقية."
         },
         {
           "speaker": "B",
           "de": "Das wurde auch Zeit! Nur durch einen offenen Beteiligungsprozess steigt die Aufenthaltsqualität im Ballungsraum.",
-          "ar": "كان آن الأوان! بس من خلال عملية مشاركة منفتحة بتزيد جودة الحياة والتواجد في المناطق الحضرية."
+          "ar": "كان آن الأوان! لكن من خلال عملية مشاركة منفتحة تزيد جودة الحياة والتواجد في المناطق الحضرية."
         },
         {
           "speaker": "A",
           "de": "Auf der Durchgangsstraße wird nächste Woche eine neue Lärmschutzwand gebaut, sodass die Verkehrsberuhigung spürbar wird.",
-          "ar": "في الشارع الرئيسي العابر الأسبوع الجاي هيتبني جدار عازل للصوت بحيث إن تهدئة المرور تتحس."
+          "ar": "في الشارع الرئيسي العابر الأسبوع القادم سيُبنى جدار عازل للصوت بحيث تتحسن تهدئة المرور."
         },
         {
           "speaker": "B",
           "de": "Super! Und an der Ecke beim alten Kopfsteinpflaster plant die Stadtplanung ein modernes Beleuchtungskonzept.",
-          "ar": "ممتاز! وعند الناصية جنب الرصيف المرصوف بالحصى القديم التخطيط العمراني بيخطط لمفهوم إضاءة حديث."
+          "ar": "ممتاز! وعند الناصية بجوار الرصيف المرصوف بالحصى القديم يخطط التخطيط العمراني لمفهوم إضاءة حديث."
         },
         {
           "speaker": "A",
           "de": "Wusstest du, dass das alte Versorgungsnetz und der Marktplatzbrunnen ebenfalls erneuert werden?",
-          "ar": "كنت تعرف إن شبكة المرافق القديمة ونافورة الميدان كمان هيتجددوا؟"
+          "ar": "هل كنت تعرف أن شبكة المرافق القديمة ونافورة الميدان ستُجدَّدان أيضًا؟"
         },
         {
           "speaker": "B",
           "de": "Ja, und im Erholungsgebiet entsteht neben dem Nachbarschaftsgarten ein toller neuer Begegnungsort.",
-          "ar": "أيوه، وفي منطقة الاستجمام جنب جنينة الجيران بيتعمل مكان التقاء جديد رائع."
+          "ar": "نعم، وفي منطقة الاستجمام بجوار حديقة الجيران يُنشأ مكان التقاء جديد رائع."
         },
         {
           "speaker": "A",
@@ -8665,22 +8665,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Sehr gut! Mit dem neuen Parkleitsystem findet man wenigstens schneller einen Platz im Haltestellenbereich.",
-          "ar": "كويس جدًا! مع نظام توجيه الركن الجديد الواحد على الأقل هيلاقي أسرع مكان في منطقة المواقف."
+          "ar": "جيد جدًا! مع نظام توجيه الركن الجديد سيجد المرء على الأقل أسرع مكان في منطقة المواقف."
         },
         {
           "speaker": "A",
           "de": "Welche Rolle spielt der Flächenverbrauch in der aktuellen Bauplanung?",
-          "ar": "إيه الدور اللي بيلعبه استهلاك المساحات في تخطيط البناء الحالي؟"
+          "ar": "ما الدور الذي يلعبه استهلاك المساحات في تخطيط البناء الحالي؟"
         },
         {
           "speaker": "B",
           "de": "Einen großen! Deshalb sucht die Stadtteilbibliothek gemeinsam mit dem Stadtarchiv nach einem zentralen Veranstaltungsort.",
-          "ar": "دور كبير! عشان كده مكتبة الحي مع أرشيف المدينة بيدوروا معًا على مكان فعاليات مركزي."
+          "ar": "دور كبير! لهذا السبب تبحث مكتبة الحي مع أرشيف المدينة معًا عن مكان فعاليات مركزي."
         },
         {
           "speaker": "A",
           "de": "Wenn all diese Maßnahmen greifen, verbessert sich unsere Lebensqualität wirklich spürbar.",
-          "ar": "لو كل الإجراءات دي نجحت، جودة حياتنا فعلاً هتتحسّن بشكل ملحوظ."
+          "ar": "لو نجحت كل هذه الإجراءات، فستتحسن جودة حياتنا فعلًا بشكل ملحوظ."
         },
         ]
       },
@@ -8707,12 +8707,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Online oder telefonisch.",
-          "ar": "أونلاين أو بالتليفون."
+          "ar": "عبر الإنترنت أو بالهاتف."
         },
         {
           "speaker": "A",
           "de": "Wie lange dauert die Bearbeitung?",
-          "ar": "الإجراء بياخد قد إيه؟"
+          "ar": "كم يستغرق الإجراء؟"
         },
         {
           "speaker": "B",
@@ -8742,7 +8742,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die Stadt legt Wert auf nachhaltige Stadtplanung.",
-            "ar": "المدينة بتهتم بتخطيط عمراني مستدام."
+            "ar": "المدينة تهتم بتخطيط عمراني مستدام."
           }
         ]
       },
@@ -8751,7 +8751,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Marktplatzbrunnen wird bald erneuert.",
-            "ar": "نافورة الميدان هتتجدد قريب."
+            "ar": "نافورة الميدان ستُجدَّد قريبًا."
           },
           {
             "de": "Die Lärmschutzwand soll im Mai gebaut werden.",
@@ -8764,11 +8764,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Im Zuge der Erweiterung entsteht ein Begegnungsort.",
-            "ar": "ضمن التوسعة بينشأ مكان التقاء."
+            "ar": "ضمن التوسعة يُنشأ مكان التقاء."
           },
           {
             "de": "Im Zuge der Erneuerung wird das Netz modernisiert.",
-            "ar": "ضمن التجديد الشبكة بتتطور."
+            "ar": "ضمن التجديد تتطور الشبكة."
           }
         ]
       },
@@ -8777,11 +8777,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Parks erhöhen die Aufenthaltsqualität im Viertel.",
-            "ar": "الحدائق بترفع جودة التواجد في الحي."
+            "ar": "الحدائق ترفع جودة التواجد في الحي."
           },
           {
             "de": "Verkehrsberuhigung macht Straßen sicherer.",
-            "ar": "تهدئة المرور بتخلي الشوارع أأمن."
+            "ar": "تهدئة المرور تجعل الشوارع أكثر أمانًا."
           }
         ]
       }
@@ -8866,7 +8866,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Spielplatzschaukel لعبة أطفال",
           "Stadtentwicklung التخطيط والتطوير كله",
-          "Durchgangsstraße ده الشارع نفسه",
+          "Durchgangsstraße هذا الشارع نفسه",
           ""
         ],
         "typ": "wort"
@@ -8956,10 +8956,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "بعد Modalverb (soll) في المبني للمجهول بنحط مصدر werden",
+          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden",
           "",
-          "بعد Modalverb (soll) في المبني للمجهول بنحط مصدر werden",
-          "بعد Modalverb (soll) في المبني للمجهول بنحط مصدر werden"
+          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden",
+          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden"
         ],
         "typ": "regel"
       },
@@ -9121,7 +9121,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja! Das Widerrufsrecht gilt beim Online-Kauf, während die Reklamationsfrist greift, sobald die Produktqualität nicht stimmt.",
-          "ar": "أيوه! حق الإلغاء بيسري في الشراء أونلاين، بينما مهلة الشكوى بتشتغل أول ما جودة المنتج ما تكونش مظبوطة."
+          "ar": "نعم! حق الإلغاء يسري في الشراء عبر الإنترنت، بينما تعمل مهلة الشكوى أول ما لا تكون جودة المنتج مضبوطة."
         },
         {
           "speaker": "A",
@@ -9131,7 +9131,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Hast du dich sofort an die Reklamationsabteilung gewandt, bevor die Frist abgelaufen ist?",
-          "ar": "تواصلت فوراً مع قسم الشكاوى قبل ما المهلة تخلص؟"
+          "ar": "هل تواصلت فورًا مع قسم الشكاوى قبل أن تنتهي المهلة؟"
         },
         {
           "speaker": "A",
@@ -9141,22 +9141,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Echte Kundenorientierung stärkt eben die Kundenbindung und senkt dauerhaft die Reklamationsquote.",
-          "ar": "الاهتمام الحقيقي بالعميل فعلاً بيقوي ولاء العملاء وبيقلل نسبة الشكاوى على طول."
+          "ar": "الاهتمام الحقيقي بالعميل فعلًا يقوّي ولاء العملاء ويقلل نسبة الشكاوى على الدوام."
         },
         {
           "speaker": "A",
           "de": "Im Supermarkt nutze ich meistens die Expresskasse und einen Einkaufswagenchip — das spart enorm Zeit.",
-          "ar": "في السوبر ماركت بستخدم غالباً الكاشير السريع وعملة سيارة التسوق — ده بيوفر وقت هايل."
+          "ar": "في السوبر ماركت أستخدم غالبًا الكاشير السريع وعملة عربة التسوق، وهذا يوفّر وقتًا رائعًا."
         },
         {
           "speaker": "B",
           "de": "Achte nur darauf, dass an der Warenausgabe die richtige Produktbeschreibung und die Belastbarkeit angegeben sind.",
-          "ar": "بس خد بالك إن عند تسليم البضائع يكون مكتوب الوصف الصح للمنتج والقدرة على التحمل."
+          "ar": "لكن انتبه إلى أن الوصف الصحيح للمنتج والقدرة على التحمل يكونان مكتوبين عند تسليم البضائع."
         },
         {
           "speaker": "A",
           "de": "Auf jeden Fall! Und dank Preisgarantie und modernem Kassensystem stimmt der Kaufvertrag eigentlich immer.",
-          "ar": "بالتأكيد! وبفضل ضمان السعر ونظام الكاشير الحديث عقد البيع بيكون دايماً مظبوط."
+          "ar": "بالتأكيد! وبفضل ضمان السعر ونظام الكاشير الحديث يكون عقد البيع دائمًا مضبوطًا."
         },
         ]
       },
@@ -9168,7 +9168,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Willst du das wirklich kaufen?",
-          "ar": "عايز تشتري ده فعلاً؟"
+          "ar": "هل تريد شراء هذا فعلًا؟"
         },
         {
           "speaker": "B",
@@ -9183,12 +9183,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nicht unbedingt.",
-          "ar": "مش بالضرورة."
+          "ar": "ليس بالضرورة."
         },
         {
           "speaker": "A",
           "de": "Dann warte eine Woche.",
-          "ar": "يبقى استنى أسبوع."
+          "ar": "إذن انتظر أسبوعًا."
         },
         {
           "speaker": "B",
@@ -9203,18 +9203,18 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Vernünftig. Ich warte.",
-          "ar": "كلام عاقل. هستنى."
+          "ar": "كلام عاقل. سأنتظر."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط bevor بتيجي مع جملة فرعية والفعل في الآخر، ولو الكلام في الماضي بنستخدم Plusquamperfekt.",
+        "punktAr": "أداة الربط bevor تأتي مع جملة فرعية والفعل في الآخر، ولو كان الكلام في الماضي نستخدم Plusquamperfekt.",
         "beispiele": [
           {
             "de": "Ich melde mich, bevor die Reklamationsfrist abläuft.",
-            "ar": "بتواصل قبل ما مهلة الشكوى تنتهي."
+            "ar": "تتواصل قبل أن تنتهي مهلة الشكوى."
           },
           {
             "de": "Er rief an, bevor die Frist abgelaufen war.",
@@ -9236,28 +9236,28 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "التركيب dank + Genitiv أو Dativ معناه بفضل كذا، وبيستخدم للسبب الإيجابي.",
+        "punktAr": "التركيب dank + Genitiv أو Dativ معناه بفضل كذا، ويُستخدم للسبب الإيجابي.",
         "beispiele": [
           {
             "de": "Dank der Preisgarantie kauft sie ohne Sorge.",
-            "ar": "بفضل ضمان السعر هي بتشتري من غير قلق."
+            "ar": "بفضل ضمان السعر هي تشتري من غير قلق."
           },
           {
             "de": "Dank hoher Belastbarkeit hält das Gerät lange.",
-            "ar": "بفضل التحمل العالي الجهاز بيعيش كتير."
+            "ar": "بفضل التحمل العالي يعيش الجهاز كثيرًا."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Widerrufsrecht (حق الرجوع عن الشراء أونلاين خلال 14 يوم غالباً)، وHändlergarantie (ضمان التاجر ضد العيوب)، وLieferfrist (مدة التوصيل).",
+        "punktAr": "نفرق بين Widerrufsrecht (حق الرجوع عن الشراء عبر الإنترنت خلال 14 يومًا غالبًا)، وHändlergarantie (ضمان التاجر ضد العيوب)، وLieferfrist (مدة التوصيل).",
         "beispiele": [
           {
             "de": "Das Widerrufsrecht schützt Käufer im Internet.",
-            "ar": "حق الإلغاء بيحمي المشترين على الإنترنت."
+            "ar": "حق الإلغاء يحمي المشترين على الإنترنت."
           },
           {
             "de": "Die Händlergarantie gilt meistens zwei Jahre.",
-            "ar": "ضمان التاجر بيسري غالباً سنتين."
+            "ar": "ضمان التاجر يسري غالبًا سنتين."
           }
         ]
       }
@@ -9318,8 +9318,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Einkaufswagenchip القطعة الصغيرة لفتح العربية",
-          "Geschenkgutschein كارت رصيد هدية",
-          "Mindestbestellwert أقل قيمة عشان تطلب أونلاين",
+          "Geschenkgutschein بطاقة رصيد هدية",
+          "Mindestbestellwert أقل قيمة للطلب عبر الإنترنت",
           ""
         ],
         "typ": "wort"
@@ -9341,7 +9341,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Absatzmarkt المكان اللي بتبيع فيه",
+          "Absatzmarkt المكان الذي تبيع فيه",
           "Warenfluss حركة البضاعة",
           "Kaufvertrag العقد نفسه"
         ],
@@ -9409,10 +9409,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الفعل sich wenden بمعنى يتوجه لجهة بياخد دايماً an + Akkusativ",
-          "الفعل sich wenden بمعنى يتوجه لجهة بياخد دايماً an + Akkusativ",
+          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ",
+          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ",
           "",
-          "الفعل sich wenden بمعنى يتوجه لجهة بياخد دايماً an + Akkusativ"
+          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ"
         ],
         "typ": "regel"
       },
@@ -9426,7 +9426,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "صيغة غلط",
-          "يسري/يُطبّق (مفرد)",
+          "يسري/يُنفَّذ (مفرد)",
           "جمع",
           "تصريف du"
         ],
