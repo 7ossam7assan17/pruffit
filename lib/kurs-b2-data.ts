@@ -8625,7 +8625,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Stadt und Dienstleistungen (1)",
         "titelAr": "الحوار ١ — خدمات",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-19a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -8687,7 +8687,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der Termin beim Bürgeramt",
         "titelAr": "الحوار ٢ — ميعاد في المكتب",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-19b.webp",
         "zeilen": [
         {
           "speaker": "A",
