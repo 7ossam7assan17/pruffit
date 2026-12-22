@@ -1,8 +1,20 @@
 "use client";
 
-import { createContext, useContext, useEffect, useRef, useState } from "react";
+// A lesson the way a phone course gives it: four short steps instead of one
+// long page. Each step is a few minutes, the bar shows where the learner is,
+// and closing the app in the middle keeps the place for next time.
 
-import { fertigeLektionen, geleseneSektionen, markiereSektion } from "@/lib/kurs-progress";
+import { createContext, useContext, useEffect, useState } from "react";
+
+import { fertigeLektionen, markiereFertig, markiereSektion, geleseneSektionen } from "@/lib/kurs-progress";
+
+// Sections report their own end (the dialogue when the audio finishes, the words
+// when every card was opened), so the step can be ticked honestly.
+const SektionContext = createContext<{ fertig: () => void } | null>(null);
+
+export function useSektionFertig() {
+  return useContext(SektionContext);
+}
 
 export interface KursSektion {
   id: string;
@@ -11,17 +23,37 @@ export interface KursSektion {
   inhalt: React.ReactNode;
 }
 
-// A section's content marks itself done when the learner actually finishes it:
-// the dialogue when the audio ends, the words when every card was opened, the
-// exercise when the ten questions are answered. Just opening a section is not
-// an achievement, so nothing is ticked on open.
-const SektionContext = createContext<{ fertig: () => void } | null>(null);
+const SCHRITT_KEY = "pruffit.kurs.step.v1";
 
-export function useSektionFertig() {
-  return useContext(SektionContext);
+// The five sections of a lesson are bundled into four steps, so a step is one
+// idea: the words, the rules behind them, the dialogue, and the exercise.
+const SCHRITTE: { id: string; titel: string; sektionen: string[] }[] = [
+  { id: "worte", titel: "المفردات", sektionen: ["worte"] },
+  { id: "regeln", titel: "الشرح والقواعد", sektionen: ["erklaerung", "konjugation"] },
+  { id: "uebung", titel: "التمرين", sektionen: ["uebung"] },
+  { id: "dialog", titel: "الحوار كامل", sektionen: ["dialog"] },
+];
+
+function geleseneSchritte(): Record<string, number> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(SCHRITT_KEY);
+    const parsed = raw ? (JSON.parse(raw) as unknown) : {};
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, number>) : {};
+  } catch {
+    return {};
+  }
 }
 
-const SELBST_MELDEND = new Set(["erklaerung", "konjugation"]);
+function merkeSchritt(lektionId: string, schritt: number) {
+  if (typeof window === "undefined") return;
+  try {
+    const alle = geleseneSchritte();
+    alle[lektionId] = schritt;
+    window.localStorage.setItem(SCHRITT_KEY, JSON.stringify(alle));
+  } catch {
+  }
+}
 
 export default function KursLektion({
   lektionId,
@@ -30,100 +62,99 @@ export default function KursLektion({
   lektionId: string;
   sektionen: KursSektion[];
 }) {
-  const [offen, setOffen] = useState<string | null>(null);
-  const [gelesen, setGelesen] = useState<string[]>([]);
+  const [schritt, setSchritt] = useState(0);
   const [fertig, setFertig] = useState(false);
-  const endRef = useRef<HTMLDivElement | null>(null);
-  const sektionIds = sektionen.map((sektion) => sektion.id).join(",");
+  const [gemeldet, setGemeldet] = useState<string[]>([]);
+
+  const vorhanden = SCHRITTE.map((s) => ({
+    ...s,
+    teile: s.sektionen
+      .map((id) => sektionen.find((sektion) => sektion.id === id))
+      .filter((teil): teil is KursSektion => Boolean(teil)),
+  })).filter((s) => s.teile.length > 0);
 
   useEffect(() => {
-    const check = () => {
-      setGelesen(geleseneSektionen(lektionId));
-      setFertig(fertigeLektionen().includes(lektionId));
-    };
-    check();
-    const hash = window.location.hash.replace("#", "");
-    if (hash && sektionIds.split(",").includes(hash)) setOffen(hash);
-    window.addEventListener("pruffit:kurs", check);
-    return () => window.removeEventListener("pruffit:kurs", check);
-  }, [lektionId, sektionIds]);
+    const gespeichert = geleseneSchritte()[lektionId];
+    if (typeof gespeichert === "number" && gespeichert >= 0 && gespeichert < vorhanden.length) {
+      setSchritt(gespeichert);
+    }
+    setFertig(fertigeLektionen().includes(lektionId));
+    setGemeldet(geleseneSektionen(lektionId));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lektionId]);
 
-  // reading sections count as done when their end has actually been on screen
-  useEffect(() => {
-    if (!offen || !SELBST_MELDEND.has(offen)) return;
-    const el = endRef.current;
-    if (!el) return;
-    const beobachter = new IntersectionObserver(
-      (eintraege) => {
-        if (eintraege.some((eintrag) => eintrag.isIntersecting)) markiereSektion(lektionId, offen);
-      },
-      { threshold: 0.6 },
-    );
-    beobachter.observe(el);
-    return () => beobachter.disconnect();
-  }, [offen, lektionId]);
+  const aktuell = vorhanden[schritt];
 
-  function umschalten(id: string) {
-    setOffen((aktuell) => (aktuell === id ? null : id));
+  function weiter() {
+    if (!aktuell) return;
+    aktuell.teile.forEach((teil) => markiereSektion(lektionId, teil.id));
+    setGemeldet((alt) => [...alt, ...aktuell.teile.map((teil) => teil.id)]);
+    if (schritt + 1 >= vorhanden.length) {
+      markiereFertig(lektionId);
+      setFertig(true);
+      merkeSchritt(lektionId, schritt);
+      return;
+    }
+    const naechster = schritt + 1;
+    setSchritt(naechster);
+    merkeSchritt(lektionId, naechster);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function zurueck() {
+    const vorher = Math.max(0, schritt - 1);
+    setSchritt(vorher);
+    merkeSchritt(lektionId, vorher);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  if (!aktuell) return null;
+
   return (
-    <div className="mt-6 space-y-2.5">
-      {sektionen.map((sektion, index) => {
-        const istOffen = offen === sektion.id;
-        const erledigt = gelesen.includes(sektion.id) || (sektion.id === "uebung" && fertig);
-        return (
-          <section
-            key={sektion.id}
-            id={sektion.id}
-            className={`overflow-hidden rounded-2xl border bg-white transition ${
-              istOffen ? "border-slate-300 shadow-sm" : "border-slate-200"
-            }`}
-          >
-            <h2>
-              <button
-                type="button"
-                onClick={() => umschalten(sektion.id)}
-                aria-expanded={istOffen}
-                aria-controls={`inhalt-${sektion.id}`}
-                className={`flex min-h-[56px] w-full items-center gap-3 px-4 py-3 text-right transition ${
-                  istOffen ? "bg-slate-50" : "bg-white"
-                }`}
-              >
-                <span
-                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${
-                    erledigt ? "bg-[var(--icon-bg)] text-emerald-700" : "bg-slate-100 text-slate-600"
-                  }`}
-                >
-                  {erledigt ? "✓" : index + 1}
-                </span>
-                <span className="min-w-0 flex-1 text-[15px] font-bold leading-6 text-slate-900">
-                  {sektion.titel}
-                  <span className="font-medium text-slate-500"> · {sektion.zaehler}</span>
-                </span>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  className={`h-5 w-5 shrink-0 text-slate-400 transition-transform ${istOffen ? "rotate-180" : ""}`}
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M5 8l5 5 5-5" />
-                </svg>
-              </button>
-            </h2>
-            <div id={`inhalt-${sektion.id}`} hidden={!istOffen} className="border-t border-slate-100 px-4 pb-4 pt-4">
-              <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, sektion.id) }}>
-                {sektion.inhalt}
-              </SektionContext.Provider>
-              <div ref={endRef} aria-hidden="true" className="h-1" />
-            </div>
-          </section>
-        );
-      })}
+    <div className="kurs-schritte">
+      <div className="kurs-bar">
+        <div className="kurs-bar-text">
+          <span>
+            الخطوة {schritt + 1} من {vorhanden.length}
+          </span>
+          <span className="kurs-bar-name">{aktuell.titel}</span>
+          {fertig && <span className="kurs-bar-done">خلصت ✓</span>}
+        </div>
+        <div className="kurs-bar-track">
+          {vorhanden.map((s, i) => (
+            <span
+              key={s.id}
+              className={`kurs-bar-seg${i < schritt ? " is-done" : ""}${i === schritt ? " is-now" : ""}`}
+            />
+          ))}
+        </div>
+      </div>
+
+      {aktuell.teile.map((teil) => (
+        <section key={teil.id} id={teil.id} className="kurs-step">
+          <h2 className="kurs-step-titel">
+            {teil.titel}
+            <span className="kurs-step-zaehler"> · {teil.zaehler}</span>
+          </h2>
+          <div className="kurs-step-inhalt">
+            <SektionContext.Provider value={{ fertig: () => markiereSektion(lektionId, teil.id) }}>
+              {teil.inhalt}
+            </SektionContext.Provider>
+          </div>
+          {gemeldet.includes(teil.id) && <p className="kurs-step-ok">خلصت الجزء ده ✓</p>}
+        </section>
+      ))}
+
+      <div className="kurs-nav">
+        {schritt > 0 && (
+          <button type="button" className="kurs-nav-zurueck" onClick={zurueck}>
+            السابق
+          </button>
+        )}
+        <button type="button" className="kurs-nav-weiter" onClick={weiter}>
+          {schritt + 1 >= vorhanden.length ? "خلصت الدرس" : "كمّل"}
+        </button>
+      </div>
     </div>
   );
 }
