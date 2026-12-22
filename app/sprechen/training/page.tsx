@@ -297,7 +297,7 @@ export default function SprechenTrainingPage() {
 
       <h1 style={{ fontSize: 22, fontWeight: 800, margin: "0 0 6px" }}>اتكلم واتصحّح في نفس اللحظة</h1>
       <p style={{ fontSize: 14, lineHeight: 1.8, color: "#4b5563", margin: "0 0 16px" }}>
-        اختار مهمة، اضغط سجّل، واتكلم بالألماني. المتصفح بيحوّل كلامك لنص، وبنقيس عليه: العبارات اللي قالها الممتحن بيدور عليها، سرعة الكلام، والوقت، وكام كلمة حشو.
+        اختار مهمة، اضغط سجّل، واتكلم بالألماني. المتصفح يحول كلامك إلى نص، ونقيس عليه: العبارات التي قالها الممتحن يبحث عنها، سرعة الكلام، والوقت، وكام كلمة حشو.
       </p>
 
       <div style={{ display: "flex", gap: 8, overflowX: "auto", paddingBottom: 6, marginBottom: 16 }}>
@@ -365,7 +365,7 @@ export default function SprechenTrainingPage() {
 
       {erkannt === false && (
         <p style={{ background: "#fffbeb", color: "#92400e", padding: 12, borderRadius: 12, fontSize: 13, lineHeight: 1.7 }}>
-          المتصفح ده مش بيدعم تحويل الكلام لنص. التسجيل شغال والوقت بيتقاس، بس العبارات والكلمات مش هتتحسب. جرّب من كروم أو إيدج.
+          هذا المتصفح لا يدعم تحويل الكلام إلى نص. التسجيل يعمل والوقت يُقاس، لكن العبارات والكلمات لن تُحتسب. جرّب من كروم أو إيدج.
         </p>
       )}
 

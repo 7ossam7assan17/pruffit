@@ -277,7 +277,7 @@ export default function Teil2Client() {
             </span>
             <h1 className="text-lg font-bold mb-4">خطّطوا مع بعض (Etwas gemeinsam planen)</h1>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-              الشريك في الامتحان بيسألك ويقترح، وإنت بتردّ وتقترح. هنا الشريك ذكاء اصطناعي: بيكلّمك بالألماني بصوت، وبيردّ على اللي إنت قلته بالظبط. أربع جولات وبعدها التقييم.
+              الشريك في الامتحان يسألك ويقترح، وأنت ترد وتقترح. هنا الشريك ذكاء اصطناعي: يكلمك بالألمانية بصوت، ويرد على ما أنت قلته بالظبط. أربع جولات وبعدها التقييم.
             </p>
 
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800">
@@ -285,7 +285,7 @@ export default function Teil2Client() {
             </div>
 
             <div className="mt-4">
-              <p className="text-sm font-semibold mb-2">النقاط اللي المفروض تتفقوا عليها:</p>
+              <p className="text-sm font-semibold mb-2">النقاط التي يُفترض أن تتفقوا عليها:</p>
               <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {KEYWORDS.map((item) => (
                   <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2">
@@ -411,7 +411,7 @@ export default function Teil2Client() {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-6">
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
-                  <span className="text-sm text-slate-500 block">درجة تدريب (مش درجة جوته الرسمية)</span>
+                  <span className="text-sm text-slate-500 block">درجة تدريب (ليست درجة جوته الرسمية)</span>
                   <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">
                     {result.total_score} <span className="text-base font-normal text-slate-400">/ 100</span>
                   </span>
