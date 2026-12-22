@@ -442,7 +442,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "يلقي كلمة قدام الفريق",
-          "يطلب منتج جديد فوراً",
+          "يطلب منتجًا جديدًا في الحال.",
           "يوقف التدريب العملي",
           "يتأكد من المؤهل المطلوب"
         ],
@@ -897,7 +897,7 @@ export const KURS_B1: KursLektion[] = [
           "باعوا أتوبيسات قديمة",
           "قفلوا الغابة",
           "زرعوا ثلاثين شجرة صغيرة",
-          "بنوا محطة كهرباء"
+          "أقاموا محطة كهرباء"
         ],
         "correct": 2,
         "whyWrong": [
@@ -1148,7 +1148,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "لما نتكلم عن الوقت القليل بنقول die Zeit ist knapp، والخبر الواحد هو die Nachricht.",
+        "punktAr": "حين نتكلم عن الوقت القليل نقول die Zeit ist knapp، والخبر المفرد هو die Nachricht.",
         "beispiele": [
           {
             "de": "Die Zeit vor der Abfahrt ist sehr knapp.",
@@ -1216,9 +1216,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "ده موعد قيام القطار أو الباص",
-          "دي رغبة في الأكل مش حاجة بتترمي",
-          "ده جزء من نص مش قمامة",
+          "هذا موعد قيام القطار أو الحافلة",
+          "هذه رغبة في الأكل لا شيء يُرمى",
+          "هذا جزء من نص لا قمامة",
           ""
         ],
         "typ": "wort"
@@ -1240,7 +1240,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "معناها يسلّم حاجة مش يسحب مال",
+          "معناها يسلّم شيئًا لا يسحب مالًا",
           "معناها يلغي موعد",
           "معناها يرفض عرض أو طلب"
         ],
@@ -1257,15 +1257,15 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "ألغيه",
           "أجيبه/آخده",
-          "أشترك فيه",
+          "أشترك به",
           "أغادر"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "abholen يعني تاخد حد أو طرد",
-          "abonnieren يعني تشترك في جرنال أو قناة",
-          "abfahren للسفر والقطر مش للميعاد"
+          "abholen تعني تأخذ أحدًا أو طردًا",
+          "abonnieren تعني تشترك في جريدة أو قناة",
+          "abfahren للسفر والقطار لا للموعد"
         ],
         "typ": "wort"
       },
@@ -1286,9 +1286,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "aktiv معناها نشيط مش وقت قليل",
-          "digital يعني رقمي",
-          "gesund يعني صحي"
+          "aktiv معناها نشيط لا وقت قليل",
+          "digital تعني رقمي",
+          "gesund تعني صحي"
         ],
         "typ": "wort"
       },
@@ -1308,9 +1308,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "بعد versprochen بنحتاج zu + Infinitiv",
-          "ده Partizip II مش مصدر بـ zu",
-          "في الأفعال المنفصلة zu بتتحط في النص",
+          "بعد versprochen نحتاج zu + Infinitiv",
+          "هذا Partizip II لا مصدر بـ zu",
+          "في الأفعال المنفصلة تُوضع zu في الوسط",
           ""
         ],
         "typ": "regel"
@@ -1332,8 +1332,8 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "المفرد الغائب يأخذ hat لا haben",
-          "sie هنا مفرد مؤنث مش جمع",
-          "abonnieren بياخد haben مش sein",
+          "sie هنا مفرد مؤنث لا جمع",
+          "abonnieren يأخذ haben لا sein",
           ""
         ],
         "typ": "regel"
@@ -1354,9 +1354,9 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "über مش بتيجي مع abhängen",
+          "über لا تأتي مع abhängen",
           "التعبير الصحيح هو abhängen von",
-          "für مش حرف الجر الصحيح هنا",
+          "für ليس حرف الجر الصحيح هنا",
           ""
         ],
         "typ": "regel"
@@ -1370,16 +1370,16 @@ export const KURS_B1: KursLektion[] = [
           "Weil sie sie auf dem Handy abonniert hat"
         ],
         "optionsAr": [
-          "عشان مفيش جرايد",
-          "عشان مفيش بيانات",
-          "عشان الراديو بايظ",
-          "عشان مشتركة فيها على الموبايل"
+          "لأنه لا توجد جرائد",
+          "لأنه لا توجد بيانات",
+          "لأن الراديو معطل",
+          "لأنها مشتركة فيها على الهاتف"
         ],
         "correct": 3,
         "whyWrong": [
-          "ما قالتش إن مفيش جرايد مطبوعة",
+          "لم تقل إنه لا توجد جرائد مطبوعة",
           "الإنترنت شغال عادي عندها",
-          "مفيش كلام عن راديو بايظ",
+          "لا يوجد كلام عن راديو معطل",
           ""
         ],
         "typ": "dialog"
@@ -1393,7 +1393,7 @@ export const KURS_B1: KursLektion[] = [
           "Sie hat ihr Handy verloren"
         ],
         "optionsAr": [
-          "ما كانتش عايزة تتفرج على التلفزيون",
+          "لم تكن تريد أن تشاهد التلفزيون",
           "كان لازم تكتب أول فقرة",
           "فاتها القطار",
           "ضيّعت موبايلها"
@@ -1481,7 +1481,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Weißt du, welche aktuelle Aktion unser Verein diese Woche plant?",
-          "ar": "تعرف إيه الحملة الحالية اللي جمعيتنا بتخطط لها الأسبوع ده؟"
+          "ar": "هل تعرف ما الحملة الحالية التي تخطط لها جمعيتنا هذا الأسبوع؟"
         },
         {
           "speaker": "B",
@@ -1491,27 +1491,27 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich finde es toll, dass unsere Gesellschaft so sozial und aktiv denkt.",
-          "ar": "شايف إنه حاجة حلوة جدًا إن مجتمعنا بيفكر بشكل اجتماعي ونشيط كده."
+          "ar": "أرى أنه شيء جميل جدًا أن مجتمعنا يفكر بشكل اجتماعي ونشيط هكذا."
         },
         {
           "speaker": "B",
           "de": "Wir haben schon einen Termin vereinbart, aber wir müssen noch über das genaue Programm abstimmen.",
-          "ar": "إحنا فعلاً اتفقنا على موعد، بس لسه لازم نصوّت على البرنامج بالظبط."
+          "ar": "نحن فعلًا اتفقنا على موعد، لكن ما زال علينا أن نصوّت على البرنامج بدقة."
         },
         {
           "speaker": "A",
           "de": "Darf ich die Einladungen für meine Abteilung schreiben?",
-          "ar": "ممكن أكتب الدعوات للقسم بتاعي؟"
+          "ar": "هل يمكنني كتابة الدعوات للقسم الخاص بي؟"
         },
         {
           "speaker": "B",
           "de": "Sehr gerne! Bitte achte darauf, dass die richtige Adresse und der Absender darauf stehen.",
-          "ar": "بكل سرور! بس خد بالك إن العنوان الصح واسم المرسل يكونوا مكتوبين عليها."
+          "ar": "بكل سرور! لكن انتبه إلى أن العنوان الصحيح واسم المرسل يجب أن يكونا مكتوبين عليها."
         },
         {
           "speaker": "A",
           "de": "Keine Sorge, das mache ich absolut sorgfältig. Ich schreibe auch die Vorwahl für das Telefon dazu.",
-          "ar": "ما تقلقش، هعمل ده بدقة تماماً. وكمان هكتب كود المنطقة للتليفون."
+          "ar": "لا تقلق، سأفعل هذا بدقة تامة. وكذلك سأكتب رمز المنطقة للهاتف."
         },
         {
           "speaker": "B",
@@ -1526,7 +1526,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gut zu wissen. Ich habe sonst wirklich keine Ahnung, wer noch kommt.",
-          "ar": "كويس إني عرفت. غير كده بجد معنديش فكرة مين تاني جاي."
+          "ar": "جيد أنني عرفت. وإلا فحقًا ليس لديّ فكرة من سيأتي أيضًا."
         },
         {
           "speaker": "A",
@@ -1543,7 +1543,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kommst du heute Abend zum Verein?",
-          "ar": "هتيجي اليوم بالليل الجمعية؟"
+          "ar": "هل ستأتي الليلة إلى الجمعية؟"
         },
         {
           "speaker": "B",
@@ -1553,17 +1553,17 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wir treffen uns um sieben im Saal.",
-          "ar": "هنتقابل الساعة سبعة في القاعة."
+          "ar": "سنتقابل الساعة السابعة في القاعة."
         },
         {
           "speaker": "B",
           "de": "Was machen wir heute?",
-          "ar": "هنعمل إيه اليوم؟"
+          "ar": "ماذا سنفعل اليوم؟"
         },
         {
           "speaker": "A",
           "de": "Wir planen das Fest für Kinder.",
-          "ar": "هنخطط حفلة للأطفال."
+          "ar": "سنخطط حفلة للأطفال."
         },
         {
           "speaker": "B",
@@ -1578,14 +1578,14 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Das mache ich gern.",
-          "ar": "ده هعمله بكل سرور."
+          "ar": "سأفعل هذا بكل سرور."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل achten بياخد حرف الجر auf + Akkusativ لما ننصح حد ياخد باله من حاجة.",
+        "punktAr": "الفعل achten يأخذ حرف الجر auf + Akkusativ حين ننصح أحدًا بأن ينتبه لشيء.",
         "beispiele": [
           {
             "de": "Achten Sie bitte auf den Absender.",
@@ -1593,12 +1593,12 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Wir achten auf die Meinungen der Bürger.",
-            "ar": "إحنا بنحترم آراء المواطنين."
+            "ar": "نحن نحترم آراء المواطنين."
           }
         ]
       },
       {
-        "punktAr": "الصفة abwesend معناها غايب (عكس anwesend)، ومعظم الأفعال المبدوءة بـ ver- زي vereinbaren مش بتاخد ge.",
+        "punktAr": "الصفة abwesend معناها غائب (عكس anwesend)، ومعظم الأفعال المبدوءة بـ ver- مثل vereinbaren لا تأخذ ge.",
         "beispiele": [
           {
             "de": "Wir haben einen wichtigen Termin vereinbart.",
@@ -1615,7 +1615,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich habe keine Ahnung, wer abstimmt.",
-            "ar": "معنديش فكرة مين اللي هيصوّت."
+            "ar": "ليس لديّ فكرة من سيصوّت."
           },
           {
             "de": "Er hat keine Ahnung von Politik.",
@@ -1624,15 +1624,15 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل abstimmen معناه يصوّت، وبنستخدم معاه über + Akkusativ لتحديد الموضوع.",
+        "punktAr": "الفعل abstimmen معناه يصوّت، ونستخدم معه über + Akkusativ لتحديد الموضوع.",
         "beispiele": [
           {
             "de": "Die Mitglieder stimmen über die Aktion ab.",
-            "ar": "الأعضاء بيصوّتوا على الحملة."
+            "ar": "الأعضاء يصوّتون على الحملة."
           },
           {
             "de": "Heute stimmen alle Bürger im Verein ab.",
-            "ar": "اليوم كل المواطنين بيصوّتوا في الجمعية."
+            "ar": "اليوم كل المواطنين يصوّتون في الجمعية."
           }
         ]
       }
@@ -1693,9 +1693,9 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "دي مكالمة مش شخص بيبعت جواب",
-          "ده مكان السكن مش الشخص",
-          "ده صوت تحذير أو خطر"
+          "هذه مكالمة لا شخص يرسل خطابًا",
+          "هذا مكان السكن لا الشخص",
+          "هذا صوت تحذير أو خطر"
         ],
         "typ": "wort"
       },
@@ -1715,8 +1715,8 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "aktuell يعني حالي أو حديث",
-          "aktiv يعني نشيط",
+          "aktuell تعني حالي أو حديث",
+          "aktiv تعني نشيط",
           "",
           "absolut تعني بشكل كامل"
         ],
@@ -3440,7 +3440,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Klingt super! Habt ihr die U-Bahn-App installiert? Dann könnt ihr das System gut anwenden.",
-          "ar": "هذا كلام ممتاز! هل نزّلتم تطبيق المترو؟ حينها ستستطيعون استخدام النظام جيدًا."
+          "ar": "هذا كلام ممتاز! هل نزّلتم تطبيق المترو؟ في هذه الحالة ستستطيعون استخدام النظام جيدًا."
         },
         {
           "speaker": "A",
@@ -5426,7 +5426,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل vertrauen يأخذ Dativ دائمًا مع الشخص أو الشيء الذي تثق فيه.",
+        "punktAr": "الفعل vertrauen يأخذ Dativ دائمًا مع الشخص أو الشيء الذي تثق به.",
         "beispiele": [
           {
             "de": "Das Kind vertraut seinen Eltern sehr.",
@@ -5995,7 +5995,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "فخور",
-          "موثوق فيه/يُعتمد عليه",
+          "موثوق به/يُعتمد عليه",
           "صادق/أمين",
           "مهذب"
         ],
@@ -9076,7 +9076,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "هذا تصريف ich لا er",
-          "بعد z لا نضيف s زيادة",
+          "بعد z لا تُضاف s زيادة",
           "هذا تصريف wir/sie لا er"
         ],
         "typ": "verb"
@@ -9538,7 +9538,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "هذا تصريف wir/sie لا du",
           "هذا تصريف ich لا du",
-          "بعد s لا نضيف s زيادة مع du"
+          "بعد s لا تُضاف s زيادة مع du"
         ],
         "typ": "verb"
       }
