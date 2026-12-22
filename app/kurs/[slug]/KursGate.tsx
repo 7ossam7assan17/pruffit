@@ -35,7 +35,7 @@ export default function KursGate({
       <div className="rounded-2xl border border-slate-200 bg-white p-6 text-center">
         <p className="text-sm font-bold text-slate-900">مستوى {level} مقفول</p>
         <p className="mt-2 text-sm leading-7 text-slate-600">
-          المستوى بيفتح لما تعدّي امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}. كل دروس المستوى اللي عدّيته
+          المستوى يُفتح حين تجتاز امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}. كل دروس المستوى الذي اجتزته
           مفتوحة، فتقدر ترجع لأي درس فيهم.
         </p>
         <Link

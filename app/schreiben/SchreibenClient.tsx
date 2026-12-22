@@ -53,8 +53,8 @@ export default function SchreibenClient({ tasks, startLevel }: { tasks: PublicSc
           </div>
           <p className="text-base font-bold">{list.length} مهمة كتابة — مستوى {level}</p>
           <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-            كل مهمة فيها الموقف بالألماني، والنقاط اللي لازم تغطيها، وأقل عدد كلمات. اكتب إجابتك الأول
-            (على ورقة أو في المصحح)، وبعدين افتح الإجابة النموذجية وقارن.
+            كل مهمة فيها الموقف بالألماني، والنقاط التي يجب أن تغطيها، وأقل عدد كلمات. اكتب إجابتك الأول
+            (على ورقة أو في المصحح)، ثم افتح الإجابة النموذجية وقارن.
           </p>
         </div>
 

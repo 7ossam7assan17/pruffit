@@ -125,7 +125,7 @@ export default function KursDialog({
         <figcaption className="dlg-ort-label">{ort}</figcaption>
       </figure>
 
-      <p className="dlg-hinweis">دوس على أي سطر تسمعه. الترجمة مستخبية لحد ما تطلبها.</p>
+      <p className="dlg-hinweis">اضغط على أي سطر لتسمعه. الترجمة مخفية حتى تطلبها.</p>
 
       <ol className="dlg-list">
         {zeilen.map((zeile, index) => {

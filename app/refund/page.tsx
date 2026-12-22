@@ -20,15 +20,15 @@ export default function RefundPage() {
           <h2 className="text-base font-bold text-slate-900">استرجاع كامل</h2>
           <ul className="mt-2 list-disc space-y-2 pr-5">
             <li>إن لم يُفعّل الكود على أي حساب: استرجاع كامل للمبلغ المدفوع.</li>
-            <li>لو فيه مشكلة تقنية عندنا منعتك من استخدام المنصة بعد الدفع: استرجاع كامل.</li>
-            <li>لو الكود مش وصلك بعد تأكيد الدفع: بنبعت كود جديد، ولو ما وصلش، استرجاع كامل.</li>
+            <li>إن وُجدت مشكلة تقنية عندنا منعتك من استخدام المنصة بعد الدفع: استرجاع كامل.</li>
+            <li>إن لم يصل الكود بعد تأكيد الدفع: نرسل كودًا جديدًا، وإن لم يصل، فاسترجاع كامل.</li>
           </ul>
         </div>
 
         <div>
-          <h2 className="text-base font-bold text-slate-900">مفيش استرجاع بعد التفعيل</h2>
+          <h2 className="text-base font-bold text-slate-900">لا استرجاع بعد التفعيل</h2>
           <p className="mt-2">
-            بعد ما الكود يتفعل على حساب، الاشتراك بيعتبر مستخدم، ومفيش استرجاع للمبلغ في الحالة دي — لأن المحتوى
+            بعد تفعيل الكود على حساب، يُعتبر الاشتراك مستخدمًا، ولا استرجاع للمبلغ في هذه الحالة — لأن المحتوى
             والتصحيح بيتفتحوا بالكامل من لحظة التفعيل.
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function RefundPage() {
         <div>
           <h2 className="text-base font-bold text-slate-900">الاستبدال</h2>
           <p className="mt-2">
-            كود مش شغال أو متكرر؟ بنستبدله بكود جديد صالح بنفس المدة من غير أي رسوم إضافية.
+            كود لا يعمل أو مكرر؟ نستبدله بكود جديد صالح بنفس المدة دون أي رسوم إضافية.
           </p>
         </div>
 
@@ -51,12 +51,12 @@ export default function RefundPage() {
             <a dir="ltr" href="tel:+201027806877" className="text-sky-700 hover:underline">
               01027806877
             </a>{" "}
-            واكتب فيه رقم الكود أو رقم التحويل. بنرد خلال 3 أيام عمل، والاسترجاع بيتم على نفس وسيلة الدفع.
+            واكتب فيه رقم الكود أو رقم التحويل. نرد خلال 3 أيام عمل، والاسترجاع يتم على نفس وسيلة الدفع.
           </p>
         </div>
 
         <p className="text-xs leading-6 text-slate-500">
-          الصفحة دي جزء من شروط الاستخدام: <Link href="/terms" className="text-sky-700 hover:underline">شروط الاستخدام</Link>{" "}
+          هذه الصفحة جزء من شروط الاستخدام: <Link href="/terms" className="text-sky-700 hover:underline">شروط الاستخدام</Link>{" "}
           و<Link href="/privacy" className="text-sky-700 hover:underline">سياسة الخصوصية</Link>.
         </p>
       </section>

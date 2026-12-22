@@ -111,10 +111,10 @@ export default function KursQuiz({
             href={`/kurs/${naechsterSlug}`}
             className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
           >
-            الدرس اللي بعده: {naechsterTitel}
+            الدرس التالي: {naechsterTitel}
           </Link>
         ) : (
-          <p className="mt-2 text-xs text-[var(--green)]">ده آخر درس منشور في المسار لحد دلوقتي.</p>
+          <p className="mt-2 text-xs text-[var(--green)]">هذا آخر درس منشور في المسار حتى الآن.</p>
         )}
         <Link href="/kurs" className="mt-3 block text-center text-xs font-semibold text-[var(--green)] underline">
           رجوع لقايمة الدروس
@@ -216,7 +216,7 @@ export default function KursQuiz({
             onClick={weiter}
             className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
           >
-            {index + 1 >= fragen.length ? "شوف النتيجة" : "السؤال التالي"}
+            {index + 1 >= fragen.length ? "شاهد النتيجة" : "السؤال التالي"}
           </button>
         </div>
       ) : null}

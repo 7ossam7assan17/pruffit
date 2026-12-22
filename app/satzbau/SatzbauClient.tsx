@@ -124,14 +124,14 @@ export default function SatzbauClient() {
     // A part only lands in a slot that matches what it is: "nach Berlin" is a
     // place, so it cannot sit in the time slot and produce a wrong warning.
     if (chip && chip.korrekt === false) {
-      setReject(chip.ablehnungAr ?? `«${chip.text}» مش صح في الجملة دي.`);
+      setReject(chip.ablehnungAr ?? `«${chip.text}» ليست صحيحة في هذه الجملة.`);
       setDrag(null);
       setHoverSlot(null);
       window.setTimeout(() => setReject(""), 6000);
       return;
     }
     if (chip && targetSlot?.rolle && targetSlot.rolle !== chip.rolle) {
-      setReject(`«${chip.text}» جزء ${chip.etikettAr ?? rolleAr(chip.rolle)} — الخانة دي ${targetSlot.labelAr}.`);
+      setReject(`«${chip.text}» جزء ${chip.etikettAr ?? rolleAr(chip.rolle)} — هذه الخانة ${targetSlot.labelAr}.`);
       setDrag(null);
       setHoverSlot(null);
       window.setTimeout(() => setReject(""), 3000);
@@ -218,7 +218,7 @@ export default function SatzbauClient() {
           </div>
           <p className="mt-2 text-sm leading-7 text-slate-700">{familie.kurzAr}</p>
           <div className="mt-3 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
-            <p className="text-xs text-slate-500">كل مرة بتفتح الصفحة بتجيلك جملة من بنك القاعدة دي، مختلفة عن اللي قبلها لحد ما البنك يخلص.</p>
+            <p className="text-xs text-slate-500">كل مرة تفتح الصفحة تأتيك جملة من بنك القاعدة هذا، مختلفة عن التي قبلها حتى النك يخلص.</p>
             <button
               type="button"
               onClick={() => neueJmla(familieId)}
@@ -231,9 +231,9 @@ export default function SatzbauClient() {
 
         {/* the sentence, rebuilt on every drop */}
         <section className="mt-4 rounded-2xl border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-4">
-          <p className="mb-2 text-xs font-semibold text-slate-500">الجملة دلوقتي</p>
+          <p className="mb-2 text-xs font-semibold text-slate-500">الجملة الآن</p>
           <p dir="ltr" className="min-h-[42px] text-right text-lg font-semibold leading-relaxed text-slate-900">
-            {sentence || <span className="text-sm font-normal text-slate-400">… لسه فاضية</span>}
+            {sentence || <span className="text-sm font-normal text-slate-400">… ما زالت فارغة</span>}
           </p>
           {complete && (
             <p
@@ -319,7 +319,7 @@ export default function SatzbauClient() {
 
         {/* why the case is what it is */}
         <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
-          <p className="mb-2 text-xs font-semibold text-slate-500">ليه الجملة اتكتبت كده؟</p>
+          <p className="mb-2 text-xs font-semibold text-slate-500">لماذا كُتبت الجملة هكذا؟</p>
           {familie.id === "wechsel" || familie.id === "wechsel-dat" ? (
             ppChip ? (
               <div className="space-y-2">
@@ -348,7 +348,7 @@ export default function SatzbauClient() {
                 </p>
               ) : (
                 <p className="text-sm leading-7 text-slate-700">
-                  كمّل كل الخانات، وبعدها بيظهر الترتيب المحايد للجملة دي.
+                  واصل كل الخانات، وبعدها يظهر الترتيب المحايد لهذه الجملة.
                 </p>
               )}
               {verdict.notes.length > 0 ? (
@@ -359,7 +359,7 @@ export default function SatzbauClient() {
                 </ul>
               ) : (
                 <p className="text-sm text-[var(--green)]">
-                  الفعل في المكان التاني، وبعده الزمن ثم الطريقة ثم المكان — ده الترتيب المحايد.
+                  الفعل في المكان التاني، وبعده الزمن ثم الطريقة ثم المكان — هذا الترتيب المحايد.
                 </p>
               )}
             </div>

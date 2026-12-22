@@ -196,18 +196,18 @@ export default function SprechenClient() {
         <section className="lg:col-span-6 space-y-4">
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <span className="inline-block text-xs font-bold bg-amber-50 text-amber-700 px-2 py-2 rounded-md mb-4">
-              تمرين تسخين — مش محتسب في الدرجة
+              تمرين تسخين — غير محتسب في الدرجة
             </span>
             <h2 className="text-base font-bold mb-4">تمرين التسخين: قدّم نفسك (Sich vorstellen)</h2>
             <p className="text-xs text-slate-500 leading-relaxed mb-4 bg-slate-50 border border-slate-200 rounded-lg p-2">
-              التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen، بس مش بيتحسب في الدرجة. الجزء
-              الرسمي الأول اللي بيتحسب هو التخطيط المشترك (gemeinsam planen) — موجود في{" "}
+              التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen، لكنه غير محتسب في الدرجة. الجزء
+              الرسمي الأول الذي يُحتسب هو التخطيط المشترك (gemeinsam planen) — موجود في{" "}
               <Link href="/sprechen/planen" className="text-[var(--green)] font-semibold">صفحة التخطيط</Link> وفي{" "}
-              <Link href="/pruefer" className="text-[var(--green)] font-semibold">ممتحن Sprechen</Link> اللي بيمشي على
+              <Link href="/pruefer" className="text-[var(--green)] font-semibold">ممتحن Sprechen</Link> الذي يسير على
               ترتيب الامتحان كامل.
             </p>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-              في الامتحان بيتكلم الطالب دقيقتين تقريباً عن نفسه. سجّل إجابتك بصوتك هنا، اسمعها، وبعدين ابعت التقييم.
+              في الامتحان يتكلم الطالب دقيقتين تقريبًا عن نفسه. سجّل إجابتك بصوتك هنا، واسمعها، ثم أرسل التقييم.
             </p>
 
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800">
@@ -225,7 +225,7 @@ export default function SprechenClient() {
             </div>
 
             <div className="mt-4">
-              <p className="text-sm font-semibold mb-2">النقاط اللي المفروض تتكلم عنها:</p>
+              <p className="text-sm font-semibold mb-2">النقاط التي يُفترض أن تتكلم عنها:</p>
               <ul className="grid grid-cols-2 gap-2">
                 {KEYWORDS.map((item) => (
                   <li key={item.de} className="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-2">

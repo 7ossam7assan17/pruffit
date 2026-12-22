@@ -38,17 +38,17 @@ function Stufe({
 
       {lektionen.length ? (
         <p className="mt-1 text-xs text-slate-500">
-          {lektionen.length} درس · كل الدروس مفتوحة، والامتحان هو اللي بيفتح المستوى اللي بعده
+          {lektionen.length} درس · كل الدروس مفتوحة، والامتحان هو الذي يفتح المستوى التالي
         </p>
       ) : null}
 
       {zustand === "gesperrt" && !bestanden ? (
         <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
-          المستوى ده بيفتح لما تعدّي امتحان {vorherigesLevel(level)}. تقدر ترجع لأي مستوى عدّيته في أي وقت.
+          هذا المستوى يُفتح حين تجتاز امتحان {vorherigesLevel(level)}. يمكنك العودة إلى أي مستوى اجتزته في أي وقت.
         </p>
       ) : lektionen.length === 0 ? (
         <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
-          دروس المستوى ده لسه بتتنزل. امتحانه بيفتح أول ما الدروس تكتمل.
+          دروس هذا المستوى لا تزال تُنشر. يُفتح امتحانه أول ما تكتمل الدروس.
         </p>
       ) : (
         <>

@@ -56,13 +56,13 @@ export default function KontoPage() {
                   {email}
                 </p>
                 <p className="app-row-sub">
-                  {plan.paid ? `الباقة الكاملة${expires ? ` لحد ${expires}` : ""}` : "الحساب المجاني"}
+                  {plan.paid ? `الباقة الكاملة${expires ? ` حتى ${expires}` : ""}` : "الحساب المجاني"}
                 </p>
               </>
             ) : (
               <>
-                <p className="app-row-label">انت مش مسجل دخول</p>
-                <p className="app-row-sub">سجّل عشان خطتك وستريكك يفضلوا معاك على أي جهاز.</p>
+                <p className="app-row-label">أنت غير مسجل دخول</p>
+                <p className="app-row-sub">سجّل لتبقى خطتك وسلسلة أيامك معك على أي جهاز.</p>
                 <div className="app-inline">
                   <Link href="/login" className="app-mini-btn">
                     تسجيل الدخول
@@ -80,7 +80,7 @@ export default function KontoPage() {
           <h2 className="app-section-title">شكل المنصة</h2>
           <div className="app-card app-pad">
             <ThemeToggle />
-            <p className="app-row-sub mt-2">الوضع الغامق بيشتغل على كل الصفحات، والاختيار بيتحفظ في حسابك.</p>
+            <p className="app-row-sub mt-2">الوضع الغامق يعمل على كل الصفحات، والاختيار يُحفظ في حسابك.</p>
           </div>
         </section>
 
@@ -90,7 +90,7 @@ export default function KontoPage() {
             <Link href="/einloesen" className="app-row">
               <span className="app-row-text">
                 <span className="app-row-label">فعّل كود</span>
-                <span className="app-row-sub">كود التفعيل بيفتح الباقة الكاملة</span>
+                <span className="app-row-sub">كود التفعيل يفتح الباقة الكاملة</span>
               </span>
               <span className="app-row-chevron">
                 <ChevronLeft />
@@ -109,7 +109,7 @@ export default function KontoPage() {
               <button type="button" onClick={() => void signOut()} className="app-row app-row-button">
                 <span className="app-row-text">
                   <span className="app-row-label">تسجيل الخروج</span>
-                  <span className="app-row-sub">الخطة والستريك بيفضلوا محفوظين في حسابك</span>
+                  <span className="app-row-sub">الخطة والستريك يبقيان محفوظين في حسابك</span>
                 </span>
               </button>
             ) : null}

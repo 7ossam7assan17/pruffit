@@ -227,9 +227,9 @@ export default function KartenClient() {
 
         {finished && (
           <div className="bg-white p-8 rounded-2xl border border-slate-200 text-center space-y-4">
-            <p className="text-lg font-bold text-emerald-700">خلصت بطاقات النهاردة 🎉</p>
+            <p className="text-lg font-bold text-emerald-700">أنجزت بطاقات اليوم 🎉</p>
             <p className="text-sm text-slate-600">
-              إجمالي البطاقات عندك: {allCards().length}. ارجع بكرة تلاقي اللي مستحق.
+              إجمالي البطاقات عندك: {allCards().length}. ارجع غدًا لتجد ما هو مستحق.
             </p>
             <div className="flex flex-col sm:flex-row gap-2 justify-center pt-2">
               <button

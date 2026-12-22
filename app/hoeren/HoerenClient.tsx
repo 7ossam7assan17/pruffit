@@ -303,7 +303,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
               </p>
               {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
-                  هذه النصوص من تأليفنا على نمط امتحان {level}، مش تسجيلات جوته الرسمية. النصوص التي لم يُرفع تسجيلها بعد نقرأها بصوت الجهازاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
+                  هذه النصوص من تأليفنا على نمط امتحان {level}، ليست تسجيلات جوته الرسمية. النصوص التي لم يُرفع تسجيلها بعد نقرأها بصوت الجهازاز الألماني، والنص بيفضل مخفي لحد ما تعتمد إجاباتك.
                 </p>
               )}
             </div>

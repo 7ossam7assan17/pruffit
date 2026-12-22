@@ -172,7 +172,7 @@ export default function KursLektion({
                   {teil.inhalt}
                 </SektionContext.Provider>
               </div>
-              {gemeldet.includes(teil.id) && <p className="kurs-step-ok">خلصت الجزء ده ✓</p>}
+              {gemeldet.includes(teil.id) && <p className="kurs-step-ok">أنجزت هذا الجزء ✓</p>}
             </section>
           ))}
 
