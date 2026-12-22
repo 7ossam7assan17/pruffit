@@ -7187,7 +7187,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Telefon und Kommunikation (1)",
         "titelAr": "الحوار ١ — مكالمة",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b2-16a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -7259,7 +7259,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Herr Weber ist nicht da",
         "titelAr": "الحوار ٢ — فيبر مش موجود",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-16b.webp",
         "zeilen": [
         {
           "speaker": "A",
