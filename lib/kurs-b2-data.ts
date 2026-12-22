@@ -4640,9 +4640,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة",
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة",
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة"
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة"
         ],
         "typ": "regel"
       },
@@ -6383,11 +6383,11 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "معظم أسماء الخضار اللي مش آخرها -e مذكرة (der): der Blumenkohl, der Brokkoli, der Fenchel, der Spargel, der Kohlrabi, der Kürbis, der Lauch, der Rettich, der Sellerie.",
+        "punktAr": "معظم أسماء الخضار التي لا تنتهي بـ -e مذكرة (der): der Blumenkohl, der Brokkoli, der Fenchel, der Spargel, der Kohlrabi, der Kürbis, der Lauch, der Rettich, der Sellerie.",
         "beispiele": [
           {
             "de": "Der frische Brokkoli enthält viele Vitamine.",
-            "ar": "البروكلي الطازج فيه فيتامينات كتير."
+            "ar": "البروكلي الطازج فيه فيتامينات كثيرة."
           },
           {
             "de": "Der weiße Spargel ist im Frühling sehr beliebt.",
@@ -6452,8 +6452,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Versorgungssicherheit معناها توفر الغذاء للناس",
-          "Nährstoffdichte يعني كمية العناصر المفيدة في الأكل",
-          "Ernährungsbewusstsein يعني معرفة وفهم الأكل الصحي",
+          "Nährstoffdichte تعني كمية العناصر المفيدة في الطعام",
+          "Ernährungsbewusstsein تعني معرفة وفهم الطعام الصحي",
           ""
         ],
         "typ": "wort"
@@ -6474,7 +6474,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "Erzeugung يعني الزراعة والإنتاج",
+          "Erzeugung تعني الزراعة والإنتاج",
           "Regionalität معناها من نفس المنطقة",
           "",
           "Ernährungsgewohnheit روتين الأكل"
@@ -6497,9 +6497,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الشمر والفجل والكرفس كلهم خضار مش فاكهة",
-          "الشمر والفجل والكرفس كلهم خضار مش فاكهة",
-          "الشمر والفجل والكرفس كلهم خضار مش فاكهة",
+          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
+          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
+          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
           ""
         ],
         "typ": "wort"
@@ -6543,10 +6543,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Passiv المضارع مع مفرد (Brühe) بياخد wird + Partizip II",
+          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II",
           "",
-          "Passiv المضارع مع مفرد (Brühe) بياخد wird + Partizip II",
-          "Passiv المضارع مع مفرد (Brühe) بياخد wird + Partizip II"
+          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II",
+          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II"
         ],
         "typ": "regel"
       },
@@ -6566,9 +6566,9 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة",
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة",
-          "indem بتعبر عن الوسيلة وبتودي الفعل آخر الجملة",
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
+          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
           ""
         ],
         "typ": "regel"
@@ -6605,10 +6605,10 @@ export const KURS_B2: KursLektion[] = [
           "Es gab kein Fleisch auf dem Markt"
         ],
         "optionsAr": [
-          "عايزين يتجهوا لأكل نباتي أكتر",
+          "نريد أن يتجهوا إلى طعام نباتي أكثر",
           "نسوها",
           "اللحمة مالهاش صلاحية",
-          "ما كانش فيه لحمة في السوق"
+          "لم يكن هناك لحم في السوق"
         ],
         "correct": 0,
         "whyWrong": [
@@ -6716,12 +6716,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Angesichts des großen Fachkräftebedarfs auf dem Arbeitsmarkt suchen viele Firmen dringend neue Talente.",
-          "ar": "في ظل الاحتياج الكبير للكفاءات المتخصصة في سوق العمل، شركات كتير بتدور بشدة على مواهب جديدة."
+          "ar": "في ظل الاحتياج الكبير للكفاءات المتخصصة في سوق العمل، تبحث شركات كثيرة بشدة عن مواهب جديدة."
         },
         {
           "speaker": "B",
           "de": "Genau! Selbst während der Probezeit wird heute schon eine bezahlte Fortbildung angeboten.",
-          "ar": "بالظبط! حتى خلال فترة التجربة اليوم بيتقدّم تدريب إضافي مدفوع."
+          "ar": "بالضبط! حتى خلال فترة التجربة اليوم يُقدَّم تدريب إضافي مدفوع."
         },
         {
           "speaker": "A",
@@ -6731,22 +6731,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Das freut mich! In welchem Fachbereich arbeitet sie denn jetzt?",
-          "ar": "فرحتلها! هي بتشتغل الآن في أنهي مجال تخصص؟"
+          "ar": "فرحت لها! هي تعمل الآن في أي مجال تخصص؟"
         },
         {
           "speaker": "A",
           "de": "Sie arbeitet als Rechtsanwaltsfachangestellte, während ihr Bruder gerade eine Ausbildung zum Zahntechniker macht.",
-          "ar": "هي بتشتغل كمساعدة قانونية في مكتب محاماة، وأخوها لسه بيعمل تدريب كفني أسنان."
+          "ar": "هي تعمل مساعدة قانونية في مكتب محاماة، وأخوها ما زال يعمل تدريبًا كفني أسنان."
         },
         {
           "speaker": "B",
           "de": "Beeindruckend! Mein bester Freund ist Logopäde, und seine Schwester arbeitet als Steuerberaterin oder Notarin.",
-          "ar": "رائع! أعز أصحابي أخصائي تخاطب، وأخته بتشتغل مستشارة ضرائب أو موثقة عقود."
+          "ar": "رائع! أعز أصحابي أخصائي تخاطب، وأخته تعمل مستشارة ضرائب أو موثقة عقود."
         },
         {
           "speaker": "A",
           "de": "Die brauchen sicher eine starke Stellenausschreibung mit einem klaren Anforderungsprofil.",
-          "ar": "دول أكيد محتاجين إعلان وظيفة قوي بملف متطلبات واضح."
+          "ar": "هؤلاء بالتأكيد يحتاجون إعلان وظيفة قويًا بملف متطلبات واضح."
         },
         {
           "speaker": "B",
@@ -6756,7 +6756,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Steigt dadurch auch die Berufszufriedenheit, wenn man gute Aufstiegsmöglichkeiten und ein Fortbildungsbudget hat?",
-          "ar": "هل ده بيرفع كمان الرضا الوظيفي لما يكون فيه فرص ترقية وميزانية تدريب؟"
+          "ar": "هل يرفع هذا أيضًا الرضا الوظيفي حين تكون هناك فرص ترقية وميزانية تدريب؟"
         },
         {
           "speaker": "B",
@@ -6766,7 +6766,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und nach dem Abschlussprojekt winkt vielleicht direkt eine höhere Gehaltsgruppe!",
-          "ar": "وبعد مشروع التخرج يمكن تفتحلك فوراً فئة راتب أعلى!"
+          "ar": "وبعد مشروع التخرج يمكن أن تُفتح لك فورًا فئة راتب أعلى!"
         },
         ]
       },
@@ -6783,7 +6783,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, das ist der Arbeitsaufwand.",
-          "ar": "أيوه، ده المجهود المطلوب."
+          "ar": "نعم، هذا هو المجهود المطلوب."
         },
         {
           "speaker": "A",
@@ -6798,22 +6798,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im Protokoll stand etwas Unklares.",
-          "ar": "في المحضر كان في حاجة مش واضحة."
+          "ar": "في المحضر كان هناك شيء غير واضح."
         },
         {
           "speaker": "B",
           "de": "Dann frag beim nächsten Termin nach.",
-          "ar": "يبقى اسأل في الاجتماع الجاي."
+          "ar": "إذن اسأل في الاجتماع القادم."
         },
         {
           "speaker": "A",
           "de": "Gute Idee, ich schreibe es mir auf.",
-          "ar": "فكرة حلوة، هكتبها."
+          "ar": "فكرة جميلة، سأكتبها."
         },
         {
           "speaker": "B",
           "de": "Fachsprache lernt man im Gespräch.",
-          "ar": "المصطلحات بتتعلم في الكلام."
+          "ar": "المصطلحات تُتعلَّم في الكلام."
         },
         ]
       }
@@ -6828,20 +6828,20 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Er lässt das Bewerbungsschreiben noch einmal prüfen.",
-            "ar": "هو بيخلّي خطاب التقديم يتراجع مرة تانية."
+            "ar": "هو يجعل خطاب التقديم يُراجَع مرة أخرى."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول مع الزمن الحالي: wird ... angeboten (بيتم تقديمه)، مع كلمة während للربط بين وضعين.",
+        "punktAr": "المبني للمجهول مع الزمن الحالي: wird ... angeboten (يُقدَّم)، مع كلمة während للربط بين وضعين.",
         "beispiele": [
           {
             "de": "In jedem Fachbereich wird ein Weiterbildungskurs angeboten.",
-            "ar": "في كل قسم بيتقدّم كورس تطوير."
+            "ar": "في كل قسم يُقدَّم كورس تطوير."
           },
           {
             "de": "Während sie als Notarin arbeitet, studiert er weiter.",
-            "ar": "وفي الوقت اللي هي بتشتغل موثّقة، هو بيكمّل دراسة."
+            "ar": "وفي الوقت الذي تعمل فيه موثّقة، هو يكمل الدراسة."
           }
         ]
       },
@@ -6850,11 +6850,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Logopäde hilft Kindern beim Sprechen.",
-            "ar": "أخصائي التخاطب بيساعد الأطفال في الكلام."
+            "ar": "أخصائي التخاطب يساعد الأطفال في الكلام."
           },
           {
             "de": "Die Steuerberaterin erklärt die neue Gehaltsgruppe.",
-            "ar": "مستشارة الضرائب بتشرح فئة الراتب الجديدة."
+            "ar": "مستشارة الضرائب تشرح فئة الراتب الجديدة."
           }
         ]
       },
@@ -6863,11 +6863,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Probezeit dauert meistens sechs Monate.",
-            "ar": "فترة التجربة غالباً بتدوم ست شهور."
+            "ar": "فترة التجربة غالبًا تدوم ستة أشهر."
           },
           {
             "de": "Er bewirbt sich um einen Ausbildungsplatz.",
-            "ar": "هو بيقدم على مقعد تدريب مهني."
+            "ar": "هو يتقدم على مقعد تدريب مهني."
           }
         ]
       }
@@ -6974,7 +6974,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "Qualifizierungsmaßnahme كورس/برنامج تدريب",
-          "Stellenausschreibung ده الإعلان عن الوظيفة",
+          "Stellenausschreibung هذا الإعلان عن الوظيفة",
           "Abschlussarbeitsthema عنوان البحث",
           ""
         ],
@@ -6997,7 +6997,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "Praktikumsstelle مكان تدريب",
-          "Anerkennung يعني معادلة أو قبول شهادة",
+          "Anerkennung تعني معادلة أو قبول شهادة",
           "",
           "Fachterminus مصطلح علمي"
         ],
@@ -7019,10 +7019,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مع فعل تاني في الماضي التام (Ersatzinfinitiv) بنستخدم المصدر lassen مش gelassen",
-          "مع فعل تاني في الماضي التام (Ersatzinfinitiv) بنستخدم المصدر lassen مش gelassen",
+          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen",
+          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen",
           "",
-          "مع فعل تاني في الماضي التام (Ersatzinfinitiv) بنستخدم المصدر lassen مش gelassen"
+          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen"
         ],
         "typ": "regel"
       },
@@ -7065,10 +7065,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "Führungskraft مفرد مؤنث فبياخد bietet",
+          "Führungskraft مفرد مؤنث فيأخذ bietet",
           "",
-          "Führungskraft مفرد مؤنث فبياخد bietet",
-          "Führungskraft مفرد مؤنث فبياخد bietet"
+          "Führungskraft مفرد مؤنث فيأخذ bietet",
+          "Führungskraft مفرد مؤنث فيأخذ bietet"
         ],
         "typ": "regel"
       },
@@ -7089,8 +7089,8 @@ export const KURS_B2: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "التنين التانيين تبع صديق B وأخته",
-          "أخوها هو اللي بيتدرب كفني أسنان",
-          "أخوها هو اللي بيتدرب كفني أسنان",
+          "أخوها هو الذي يتدرب كفني أسنان",
+          "أخوها هو الذي يتدرب كفني أسنان",
           ""
         ],
         "typ": "dialog"
@@ -7192,22 +7192,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich hing gestern zwanzig Minuten in der Warteschleife der Kundenbetreuung, obwohl ich nur eine Rufumleitung einrichten wollte.",
-          "ar": "فضلت أمس عشرين دقيقة على الانتظار في خدمة العملاء، رغم إني بس كنت عايز أعمل تحويل مكالمات."
+          "ar": "انتظرت أمس عشرين دقيقة في خدمة العملاء، رغم أنني كنت أريد فقط إجراء تحويل مكالمات."
         },
         {
           "speaker": "B",
           "de": "Das kenne ich! Sobald man ein Funkloch erreicht, sinken Empfangsqualität und Sprachqualität sofort.",
-          "ar": "عارف الشعور ده! أول ما تدخل منطقة مفيهاش شبكة، جودة الاستقبال وجودة الصوت بيقلوا فوراً."
+          "ar": "أعرف هذا الشعور! أول ما تدخل منطقة بلا شبكة، تقل جودة الاستقبال وجودة الصوت فورًا."
         },
         {
           "speaker": "A",
           "de": "Deshalb habe ich mir zusätzlich einen stabilen Festnetzanschluss legen lassen.",
-          "ar": "عشان كده خليتهم يركبولي كمان خط أرضي ثابت."
+          "ar": "لهذا السبب طلبت منهم تركيب خط أرضي ثابت أيضًا."
         },
         {
           "speaker": "B",
           "de": "Sehr vernünftig! Gerade im Auto nutze ich außerdem immer die Freisprechanlage, sodass beide Hände frei bleiben.",
-          "ar": "عاقل جداً! بالذات في العربية بستخدم كمان دايماً السبيكر/الهاندفري عشان إيدي الاتنين يفضلوا فاضيين."
+          "ar": "عاقل جدًا! خصوصًا في السيارة أستخدم أيضًا دائمًا مكبر الصوت/الهاندفري حتى تبقى يداي فارغتين."
         },
         {
           "speaker": "A",
@@ -7217,7 +7217,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, letzten Monat.",
-          "ar": "أيوه، الشهر اللي فات."
+          "ar": "نعم، الشهر الماضي."
         },
         {
           "speaker": "A",
@@ -7227,22 +7227,22 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Erstaunlich reibungslos! Jetzt habe ich viel mehr Datenvolumen und eine deutlich längere Akkulaufzeit bei meinem neuen Handymodell.",
-          "ar": "بسلاسة مدهشة! الآن عندي باقة داتا أكبر بكتير وعمر بطارية أطول بوضوح في موديل موبايلي الجديد."
+          "ar": "بسلاسة مدهشة! الآن لديّ باقة بيانات أكبر بكثير وعمر بطارية أطول بوضوح في موديل هاتفي الجديد."
         },
         {
           "speaker": "A",
           "de": "Achte aber darauf, den Erreichbarkeitsdruck zu reduzieren! Ein klares Erreichbarkeitsfenster wirkt Wunder.",
-          "ar": "بس خلي بالك تقلل ضغط إنك تكون متاح طول الوقت! فترة تواصل محددة بتعمل معجزات."
+          "ar": "لكن انتبه لتقليل ضغط أن تكون متاحًا طوال الوقت! فترة تواصل محددة تصنع معجزات."
         },
         {
           "speaker": "B",
           "de": "Stimmt! Nach sechs Uhr deaktiviere ich jede App-Benachrichtigung, damit ich auch eine Sprachbarriere im Gespräch entspannter nehme.",
-          "ar": "صح! بعد الساعة ستة بقفل كل إشعارات التطبيقات، عشان أتعامل كمان بهدوء مع أي حاجز لغوي في الكلام."
+          "ar": "صحيح! بعد الساعة السادسة أغلق كل إشعارات التطبيقات، لأتعامل أيضًا بهدوء مع أي حاجز لغوي في الكلام."
         },
         {
           "speaker": "A",
           "de": "Prüfst du ab und zu die Gesprächslautstärke und machst einen kurzen Verbindungstest?",
-          "ar": "بتراجع من وقت للتاني صوت المكالمة وتعمل اختبار اتصال سريع؟"
+          "ar": "هل تراجع صوت المكالمة من وقت لآخر وتجري اختبار اتصال سريعًا؟"
         },
         {
           "speaker": "B",
@@ -7258,7 +7258,7 @@ export const KURS_B2: KursLektion[] = [
       },
       {
         "titelDe": "Herr Weber ist nicht da",
-        "titelAr": "الحوار ٢ — فيبر مش موجود",
+        "titelAr": "الحوار ٢، فيبر غير موجود",
         "bild": "/szenen/b2-16b.webp",
         "zeilen": [
         {
@@ -7289,7 +7289,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ja, ich notiere sie.",
-          "ar": "أيوه، هكتبها."
+          "ar": "نعم، سأكتبها."
         },
         {
           "speaker": "A",
@@ -7299,14 +7299,14 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Ich richte es aus.",
-          "ar": "هوصلها له."
+          "ar": "سأوصلها إليه."
         },
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل hängen في الماضي البسيط بمعنى كان عالقاً/موجوداً بياخد hing (قوي)، وفي حالة الانتظار بنقول in der Warteschleife hängen.",
+        "punktAr": "الفعل hängen في الماضي البسيط بمعنى كان معلقًا/موجودًا يأخذ hing (قوي)، وفي حالة الانتظار نقول in der Warteschleife hängen.",
         "beispiele": [
           {
             "de": "Er hing zehn Minuten in der Warteschleife.",
@@ -7314,7 +7314,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Ohne Empfangsbalken hängt die Verbindung oft.",
-            "ar": "من غير شرط شبكة الاتصال غالباً بيعلّق."
+            "ar": "من غير شرط شبكة الاتصال غالبًا يعلّق."
           }
         ]
       },
@@ -7323,11 +7323,11 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Wir lassen einen Festnetzanschluss legen.",
-            "ar": "إحنا بنخلّيهم يركبوا خط أرضي."
+            "ar": "نحن نجعلهم يركّبون خطًا أرضيًا."
           },
           {
             "de": "Sie lässt eine Anrufweiterleitung einrichten.",
-            "ar": "هي بتخليهم يعملوا تحويل مكالمات."
+            "ar": "هي تجعلهم يقومون بتحويل مكالمات."
           }
         ]
       },
@@ -7336,16 +7336,16 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Rufnummernmitnahme dauert nur wenige Tage.",
-            "ar": "نقل الرقم بياخد أيام قليلة بس."
+            "ar": "نقل الرقم يأخذ أيامًا قليلة فقط."
           },
           {
             "de": "Im Tunnel gibt es oft ein Funkloch.",
-            "ar": "في النفق غالباً بتبقى مفيش شبكة."
+            "ar": "في النفق غالبًا لا توجد شبكة."
           }
         ]
       },
       {
-        "punktAr": "كلمة sodass بتبيّن النتيجة الفعلية (بحيث)، وكلمة damit بتبيّن الغرض أو النية.",
+        "punktAr": "كلمة sodass تبيّن النتيجة الفعلية (بحيث)، وكلمة damit تبيّن الغرض أو النية.",
         "beispiele": [
           {
             "de": "Die Sprachqualität ist gut, sodass man alles versteht.",
@@ -7353,7 +7353,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Ich schalte den Ton ab, damit ich Ruhe habe.",
-            "ar": "بقفل الصوت عشان أرتاح."
+            "ar": "أغلق الصوت لأرتاح."
           }
         ]
       }
@@ -7414,7 +7414,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "Verbindungstest فحص جودة الشبكة",
-          "Festnetzanschluss ده التليفون الأرضي",
+          "Festnetzanschluss هذا الهاتف الأرضي",
           "",
           "Ladekabelanschluss مكان تركيب السلك"
         ],
@@ -7551,10 +7551,10 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مع فعل تاني في الماضي التام بنحط المصدر lassen مش gelassen",
-          "مع فعل تاني في الماضي التام بنحط المصدر lassen مش gelassen",
+          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen",
+          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen",
           "",
-          "مع فعل تاني في الماضي التام بنحط المصدر lassen مش gelassen"
+          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen"
         ],
         "typ": "regel"
       },
@@ -7678,7 +7678,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Angesichts des Wohnraummangels fragen sich viele, ob die Mietpreisbremse die Mietbelastung wirklich senkt.",
-          "ar": "في ظل نقص المساكن ناس كتير بتسأل لو قانون كبح الإيجارات فعلاً بيقلل عبء الإيجار."
+          "ar": "في ظل نقص المساكن يسأل كثير من الناس إن كان قانون كبح الإيجارات فعلًا يقلل عبء الإيجار."
         },
         {
           "speaker": "B",
@@ -7688,12 +7688,12 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Deshalb sollte man vor der Unterschrift unbedingt den Energieausweis und die Bausubstanz prüfen lassen.",
-          "ar": "عشان كده قبل الإمضاء لازم الواحد يخلّي شهادة الطاقة وحالة المبنى يتراجعوا ضروري."
+          "ar": "لهذا السبب قبل التوقيع يجب أن يجعل الشخص شهادة الطاقة وحالة المبنى تُراجَع بالضرورة."
         },
         {
           "speaker": "B",
           "de": "Stimmt! Bei meiner letzten Wohnung gab es erheblichen Sanierungsbedarf und sogar ein defektes Abflussrohr.",
-          "ar": "صح! في شقتي اللي فاتت كان فيه احتياج كبير للترميم وحتى ماسورة صرف بايظة."
+          "ar": "صحيح! في شقتي الماضية كان هناك احتياج كبير للترميم وحتى ماسورة صرف معطلة."
         },
         {
           "speaker": "A",
@@ -7703,17 +7703,17 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Beides! Außerdem wurde meine Nebenkostenabrechnung genau geprüft, weil die Heizkostenabrechnung viel zu hoch war.",
-          "ar": "الاتنين! وكمان كشف المصاريف الجانبية اتراجع بدقة عشان فاتورة التدفئة كانت عالية زيادة عن اللزوم."
+          "ar": "الاثنان! وكذلك روجع كشف المصاريف الجانبية بدقة لأن فاتورة التدفئة كانت عالية أكثر من اللازم."
         },
         {
           "speaker": "A",
           "de": "Wenn man auszieht, ist ein guter Nachmieter Gold wert, besonders bei fester Mietvertragslaufzeit.",
-          "ar": "لما الواحد يعزّل، المستأجر البديل الكويس بيبقى كنز، بالذات لما يكون فيه مدة عقد محددة."
+          "ar": "حين ينتقل الشخص، يكون المستأجر البديل الجيد كنزًا، خصوصًا حين تكون هناك مدة عقد محددة."
         },
         {
           "speaker": "B",
           "de": "Genau! Und ein sauberer Untermietvertrag hilft, sofern der Eigentümer schriftlich zustimmt.",
-          "ar": "بالظبط! وعقد الإيجار من الباطن المنظم بيساعد بشرط إن المالك يوافق كتابياً."
+          "ar": "بالظبط! وعقد الإيجار من الباطن المنظم يساعد بشرط أن يوافق المالك كتابيًا."
         },
         {
           "speaker": "A",
@@ -7728,7 +7728,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ja, und ich habe gleich eine aktuelle Mietbescheinigung für die neue Mietpartei mitgenommen.",
-          "ar": "أيوه، وخدت معايا فوراً شهادة إيجار حديثة للطرف الجديد."
+          "ar": "نعم، وأخذت معي فورًا شهادة إيجار حديثة للطرف الجديد."
         },
         ]
       },
@@ -7782,11 +7782,11 @@ export const KURS_B2: KursLektion[] = [
     ],
     "abschnitte": [
       {
-        "punktAr": "بنستخدم التركيب lassen + Infinitiv (prüfen lassen / beraten lassen) لما جهة متخصصة تعمل الفحص أو الاستشارة.",
+        "punktAr": "نستخدم التركيب lassen + Infinitiv (prüfen lassen / beraten lassen) حين تقوم جهة متخصصة بالفحص أو الاستشارة.",
         "beispiele": [
           {
             "de": "Er lässt die Bausubstanz von einem Experten prüfen.",
-            "ar": "هو بيخلّي خبير يفحص حالة المبنى."
+            "ar": "هو يجعل خبيرًا يفحص حالة المبنى."
           },
           {
             "de": "Wir lassen die Heizkostenabrechnung kontrollieren.",
