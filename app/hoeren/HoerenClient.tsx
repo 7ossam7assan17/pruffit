@@ -115,7 +115,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
       });
       const data = await response.json().catch(() => null);
       if (!response.ok || !data?.key) {
-        setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
+        setError(data?.error || "لا نستطيع التصحيح الآن. حاول مرة أخرى.");
         setSendingPart(null);
         return;
       }
@@ -167,7 +167,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
         });
       }
     } catch {
-      setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError("لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setSendingPart(null);
     }
   }
@@ -471,8 +471,8 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                 {isMissing && (
                   <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-4 mb-4 leading-relaxed">
                     {germanVoice === "none"
-                      ? "جهازك مفيهوش صوت ألماني — اقرا النص دلوقتي، والصوت هيتظبط على جهاز تاني."
-                      : "تسجيل النص ده لسه مش مرفوع على الموقع، فبنقراهولك بصوت الجهاز الألماني بسرعة ثابتة، بحد أقصى مرتين زي الامتحان. الصوت ده مش تسجيل جوته، والنص مش بيظهر غير بعد ما تعتمد إجاباتك."}
+                      ? "جهازك ليس فيه صوت ألماني — اقرأ النص الآن، وسيُضبط الصوت على جهاز آخر."
+                      : "تسجيل هذا النص لم يُرفع على الموقع بعد، فنقرأه لك بصوت الجهاز الألماني بسرعة ثابتة، بحد أقصى مرتين مثل الامتحان. هذا الصوت ليس تسجيل جوته، والنص لا يظهر إلا بعد أن تعتمد إجاباتك."}
                   </p>
                 )}
 
@@ -578,7 +578,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                         className="w-full min-h-12 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-semibold text-white transition hover:bg-[var(--green-lift)] disabled:opacity-60"
                       >
                         {sendingPart === text.id
-                          ? "بنصحح النص ده…"
+                          ? "نصحح هذا النص…"
                           : `صحّح إجاباتك (${answeredInPart(text)}/${text.items.length})`}
                       </button>
                     )}

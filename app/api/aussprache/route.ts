@@ -29,7 +29,7 @@ function checkRateLimit(ip: string): string | null {
   const now = Date.now();
   const hits = (buckets.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
   if (hits.length >= MAX_PER_WINDOW) {
-    return "عدد كبير من محاولات النطق. استنى شوية وجرّب تاني.";
+    return "عدد كبير من محاولات النطق. انتظر قليلًا وحاول مرة أخرى.";
   }
   hits.push(now);
   buckets.set(ip, hits);
@@ -119,10 +119,10 @@ function compareWords(target: string, transcript: string): WordCheck[] {
 }
 
 function verdictFor(score: number, wrongCount: number): string {
-  if (wrongCount === 0) return "كل الكلمات طلعت صح. جرّب جملة أطول بعد كده.";
-  if (score >= 80) return "قريب جداً: كلمة أو اتنين محتاجين مراجعة، عيدهم تاني.";
-  if (score >= 50) return "نص الكلمات صح. ركّز على الكلمات اللي تحت وعيدها.";
-  return "لسه محتاج تمرين على النص ده. اسمع الصح الأول وبعدين اقراه تاني.";
+  if (wrongCount === 0) return "كل الكلمات جاءت صحيحة. جرّب جملة أطول بعد ذلك.";
+  if (score >= 80) return "قريب جدًا: كلمة أو اثنتان تحتاجان مراجعة، أعدها مرة أخرى.";
+  if (score >= 50) return "نصف الكلمات صحيح. ركز على الكلمات أدناه وأعدها.";
+  return "ما زلت تحتاج تمرينًا على هذا النص. اسمع الصحيح أولًا ثم اقرأه مرة أخرى.";
 }
 
 export async function POST(req: Request) {
@@ -133,7 +133,7 @@ export async function POST(req: Request) {
     const usage = await consumeServerUsage(req, "aussprache", 40);
     if (!usage.allowed) {
       return NextResponse.json(
-        { error: "خلص حدك المجاني النهاردة لتصحيح النطق. بيتجدد بعد نص الليل بتوقيت القاهرة." },
+        { error: "انتهى حدك المجاني اليوم لتصحيح النطق. يتجدد بعد منتصف الليل بتوقيت القاهرة." },
         { status: 429 },
       );
     }
@@ -147,9 +147,9 @@ export async function POST(req: Request) {
 
     const target = asString(form.get("target")).trim().slice(0, MAX_TARGET_CHARS);
     const audio = form.get("audio");
-    if (!target) return NextResponse.json({ error: "مفيش نص مطلوب نطقه." }, { status: 400 });
+    if (!target) return NextResponse.json({ error: "لا يوجد نص مطلوب نطقه." }, { status: 400 });
     if (!(audio instanceof File) || audio.size === 0) {
-      return NextResponse.json({ error: "مفيش تسجيل مرفق: دوس على المايك واقرا النص." }, { status: 400 });
+      return NextResponse.json({ error: "لا يوجد تسجيل مرفق: اضغط على المايك واقرأ النص." }, { status: 400 });
     }
     if (audio.size > MAX_AUDIO_BYTES) {
       return NextResponse.json({ error: "التسجيل طويل. سجّل ٢٠ ثانية أو أقل." }, { status: 400 });

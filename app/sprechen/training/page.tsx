@@ -49,7 +49,7 @@ const AUFGABEN: Aufgabe[] = [
       { de: "was hältst du von", ar: "إيه رأيك في" },
       { de: "ich schlage vor", ar: "أنا أقترح" },
       { de: "wie wäre es mit", ar: "إيه رأيك لو" },
-      { de: "das finde ich gut", ar: "ده عاجبني" },
+      { de: "das finde ich gut", ar: "هذا يعجبني" },
       { de: "einverstanden", ar: "موافق" },
       { de: "sollen wir", ar: "تحب نعمل" },
       { de: "ich kann", ar: "أنا أقدر" },
@@ -65,13 +65,13 @@ const AUFGABEN: Aufgabe[] = [
       "Präsentieren Sie das Thema „Handy im Alltag“: Situation, Vor- und Nachteile, Ihre Meinung.",
     sekunden: 150,
     redemittel: [
-      { de: "ich möchte über", ar: "عايز أتكلم عن" },
+      { de: "ich möchte über", ar: "أريد أن أتكلم عن" },
       { de: "ein Vorteil ist", ar: "ميزة هي" },
       { de: "ein Nachteil ist", ar: "عيب هو" },
       { de: "meiner Meinung nach", ar: "في رأيي" },
       { de: "zum Beispiel", ar: "مثلاً" },
       { de: "zusammenfassend", ar: "في الخلاصة" },
-      { de: "deshalb", ar: "علشان كده" },
+      { de: "deshalb", ar: "لذلك" },
     ],
     modell:
       "Ich möchte über das Handy im Alltag sprechen. Ein Vorteil ist, dass man immer erreichbar ist und schnell Informationen findet. Ein Nachteil ist, dass viele Leute zu viel Zeit am Bildschirm verbringen. Meiner Meinung nach braucht man klare Regeln, zum Beispiel kein Handy beim Essen. Zusammenfassend finde ich das Handy nützlich, aber man muss aufpassen.",
@@ -200,7 +200,7 @@ export default function SprechenTrainingPage() {
       rec.start();
       rekorder.current = rec;
     } catch {
-      setFehler("المتصفح مش سامح بالميكروفون. من إعدادات الموقع اسمح بالميكروفون وجرب تاني.");
+      setFehler("المتصفح لا يسمح بالميكروفون. من إعدادات الموقع اسمح بالميكروفون وحاول مرة أخرى.");
       return;
     }
 

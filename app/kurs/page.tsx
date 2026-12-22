@@ -30,7 +30,7 @@ export default function KursPage() {
       <PageIntro
         kicker="KURS"
         title="مسار المبتدئين"
-        lead="من الصفر، درس ورا درس، وامتحان آخر كل مستوى بيفتح اللي بعده."
+        lead="من الصفر، درس بعد درس، وامتحان آخر كل مستوى يفتح الذي بعده."
       />
 
       <div className="mb-6 rounded-2xl border border-slate-200 bg-white p-4">

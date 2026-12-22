@@ -164,7 +164,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
       });
       const data = await response.json().catch(() => null);
       if (!response.ok || !data?.key) {
-        setError(data?.error || "مش عارفين نصحح دلوقتي. جرّب تاني.");
+        setError(data?.error || "لا نستطيع التصحيح الآن. حاول مرة أخرى.");
         setSending(false);
         return;
       }
@@ -210,7 +210,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
         },
       });
     } catch {
-      setError("مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError("لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setSending(false);
     }
   }

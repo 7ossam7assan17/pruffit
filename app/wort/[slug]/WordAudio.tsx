@@ -30,7 +30,7 @@ export default function WordAudio({ text, planKey }: { text: string; planKey?: s
           <path d="M16 9a4 4 0 0 1 0 6" />
           <path d="M18.5 6.5a8 8 0 0 1 0 11" />
         </svg>
-        {state === "loading" ? "بيشتغل…" : "اسمع النطق"}
+        {state === "loading" ? "جارٍ التشغيل…" : "اسمع النطق"}
       </button>
       {state === "failed" ? (
         <p className="mt-2 text-xs text-amber-800">الصوت مش متاح على الجهاز ده دلوقتي.</p>

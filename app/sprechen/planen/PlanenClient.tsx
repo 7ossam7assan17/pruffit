@@ -110,10 +110,10 @@ export default function Teil2Client() {
     const outcome = await speakGerman(text);
     setVoiceState(outcome === "failed" || outcome === "unavailable" ? "idle" : "playing");
     if (outcome === "unavailable") {
-      setVoiceError("الصوت مش متاح دلوقتي، النص مكتوب تحت — كمّل عادي.");
+      setVoiceError("الصوت غير متاح الآن، النص مكتوب أسفل — واصل عاديًا.");
     } else if (outcome === "failed") {
       setVoiceError(
-        "الصوت مش شغال على الجهاز ده دلوقتي. لو انت على آيفون اتأكد إن زرار الصامت (الجنب) مش مقفول، وجرّب زرار \"اسمع تاني\". النص الألماني مكتوب تحت تقدر تقراه.",
+        "الصوت لا يعمل على هذا الجهاز الآن. إن كنت على آيفون تأكد أن زر الصامت (الجانب) غير مغلق، وجرّب زر \"اسمع تاني\". النص الألماني مكتوب أسفل ويمكنك قراءته.",
       );
     }
     if (outcome === "audio") {
@@ -156,7 +156,7 @@ export default function Teil2Client() {
       try {
         await sendTurn(recorder.wav());
       } catch {
-        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setError("لا نستطيع تجهيز التسجيل. جرّب أن تسجل مرة أخرى.");
         setStatus("idle");
       }
     };
@@ -222,7 +222,7 @@ export default function Teil2Client() {
 
       setStatus("idle");
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setStatus("idle");
     }
   }

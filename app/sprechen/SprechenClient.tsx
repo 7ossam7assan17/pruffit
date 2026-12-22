@@ -24,7 +24,7 @@ const KEYWORDS: { de: string; ar: string }[] = [
   { de: "Sprachen", ar: "اللغات" },
   { de: "Familie", ar: "العيلة" },
   { de: "Hobbys", ar: "الهوايات" },
-  { de: "Warum Deutsch?", ar: "ليه بتتعلم ألماني" },
+  { de: "Warum Deutsch?", ar: "لماذا تتعلم الألمانية" },
 ];
 
 const CRITERIA_LABELS: Record<string, string> = {
@@ -129,7 +129,7 @@ export default function SprechenClient() {
         setAudioUrl(url);
         setStatus("ready");
       } catch {
-        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setError("لا نستطيع تجهيز التسجيل. جرّب أن تسجل مرة أخرى.");
         setStatus("idle");
       }
     };
@@ -178,7 +178,7 @@ export default function SprechenClient() {
       });
       setStatus("ready");
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setStatus("ready");
     }
   }

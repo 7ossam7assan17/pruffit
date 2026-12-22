@@ -10,7 +10,7 @@ const BASE = "https://pruffit.vercel.app";
 
 const TITLE = "مهام Sprechen — Teil 1 و Teil 2 لامتحان جوته B1 و B2";
 const DESCRIPTION =
-  "مهام التحدث بنفس صيغة امتحان جوته: موضوع، النقاط اللي الممتحن بيراقبها، والوقت. Teil 1 وTeil 2 لمستوى B1 وB2.";
+  "مهام التحدث بنفس صيغة امتحان جوته: موضوع، والنقاط التي يراقبها الممتحن، والوقت. Teil 1 وTeil 2 لمستوى B1 وB2.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -49,7 +49,7 @@ export default function SprechenAufgabenPage() {
       <PageIntro
         kicker="SPRECHEN · AUFGABEN"
         title="مهام Sprechen بنفس صيغة الامتحان"
-        lead="كل مهمة بموضوعها والنقاط اللي الممتحن بيراقبها."
+        lead="كل مهمة بموضوعها والنقاط التي يراقبها الممتحن."
       />
 
       {LEVELS.map(({ level }) => {

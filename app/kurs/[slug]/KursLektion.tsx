@@ -190,7 +190,7 @@ export default function KursLektion({
           السابق
         </button>
         <button type="button" className="kurs-nav-weiter" onClick={weiter}>
-          {WEITER_TEXT[vorhanden[schritt].id] ?? "الخطوة اللي بعدها"}
+          {WEITER_TEXT[vorhanden[schritt].id] ?? "الخطوة التالية"}
         </button>
       </div>
     </div>

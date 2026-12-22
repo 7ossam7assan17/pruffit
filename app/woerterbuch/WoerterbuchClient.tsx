@@ -42,10 +42,10 @@ const LAST_KEY = "pruffit.dict.last";
 
 // One short Arabic line, only when a tap did not play the file.
 const REASONS: Record<string, string> = {
-  quota: "خدمة الصوت مشغولة دلوقتي",
-  network: "مفيش اتصال بالسيرفر",
+  quota: "خدمة الصوت مشغولة الآن",
+  network: "لا يوجد اتصال بالسيرفر",
   refused: "المتصفح رفض تشغيل الملف",
-  "empty-text": "مفيش نص",
+  "empty-text": "لا يوجد نص",
 };
 
 export default function WoerterbuchClient() {
@@ -104,7 +104,7 @@ export default function WoerterbuchClient() {
       setEntry(data.entry as Entry);
       setMachine((data.machine as Machine | null) ?? null);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setLoading(false);
     }
@@ -138,7 +138,7 @@ export default function WoerterbuchClient() {
     const outcome = await speakGerman(text);
     setVoiceState(outcome === "failed" ? "failed" : "idle");
     if (outcome === "audio") return;
-    const why = REASONS[lastSpeechDetail()] ?? "سبب مش معروف";
+    const why = REASONS[lastSpeechDetail()] ?? "سبب غير معروف";
     setVoiceNote(
       outcome === "browser" || outcome === "unavailable"
         ? `الملف ماشتغلش (${why})، فنطقناها بصوت الجهاز.`
@@ -293,7 +293,7 @@ export default function WoerterbuchClient() {
                   <>
                     <p className="text-xs font-semibold text-slate-500 mb-2">
                       {entry.source === "gemini"
-                        ? "ترجمة آلية · Gemini (الكلمة مش في ويكشنري)"
+                        ? "ترجمة آلية · Gemini (الكلمة غير موجودة في ويكشنري)"
                         : "المعنى بالعربي · من القاموس"}
                     </p>
                     <p className="text-lg font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>

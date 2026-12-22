@@ -51,12 +51,12 @@ function overWindow(ip: string): boolean {
 export async function POST(req: Request) {
   try {
     if (overWindow(clientIp(req))) {
-      return NextResponse.json({ error: "عدد كبير من المحاولات. استنى دقيقة وجرّب تاني." }, { status: 429 });
+      return NextResponse.json({ error: "عدد كبير من المحاولات. انتظر دقيقة وحاول مرة أخرى." }, { status: 429 });
     }
     const usage = await consumeServerUsage(req, "pruefen", 200);
     if (!usage.allowed) {
       return NextResponse.json(
-        { error: "خلص حدك المجاني النهاردة للتصحيح. بيتجدد بعد نص الليل بتوقيت القاهرة." },
+        { error: "انتهى حدك المجاني اليوم للتصحيح. يتجدد بعد منتصف الليل بتوقيت القاهرة." },
         { status: 429 },
       );
     }

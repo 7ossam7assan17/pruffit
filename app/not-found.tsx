@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Mark from "@/app/components/Mark";
 
-export const metadata = { title: "الصفحة مش موجودة" };
+export const metadata = { title: "الصفحة غير موجودة" };
 
 export default function NotFound() {
   return (

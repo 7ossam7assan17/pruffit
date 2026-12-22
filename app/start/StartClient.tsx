@@ -145,7 +145,7 @@ export default function StartClient() {
 
   async function gradeWriting() {
     if (writing.trim().split(/\s+/).length < 10) {
-      setWritingResult({ error: "اكتب ١٠ كلمات على الأقل عشان التصحيح يبقى له معنى." });
+      setWritingResult({ error: "اكتب ١٠ كلمات على الأقل ليكون للتصحيح معنى." });
       return;
     }
     setWritingBusy(true);
@@ -162,7 +162,7 @@ export default function StartClient() {
         }),
       });
       const data = (await res.json()) as WritingResult;
-      if (!res.ok) throw new Error(data.error || "التصحيح مش راضي يرجع دلوقتي.");
+      if (!res.ok) throw new Error(data.error || "التصحيح لا يرجع الآن.");
       setWritingResult(data);
       logStudy({
         kind: "session",
@@ -367,7 +367,7 @@ export default function StartClient() {
                 </span>
               </div>
               <p className="mt-2 rounded-xl bg-slate-50 p-4 text-sm leading-7 text-slate-700">
-                {verdict?.reasonAr ?? stored.reasonAr ?? "النتيجة محفوظة من امتحان المستوى اللي عملته."}
+                {verdict?.reasonAr ?? stored.reasonAr ?? "النتيجة محفوظة من امتحان المستوى الذي أجريته."}
               </p>
               <p className="mt-2 text-xs text-slate-500">
                 العتبة {BAND_THRESHOLD_PCT}٪ على كل شريحة، ونفس العتبة بتتطبق على المحاكاة الكاملة بعد الأسبوع عشان التقدم يبقى قابل للمقارنة.
@@ -421,7 +421,7 @@ export default function StartClient() {
                         className="min-h-11 flex items-center justify-between gap-2 rounded-lg bg-white/10 px-2 py-2 text-xs hover:bg-white/20"
                       >
                         <span>{spot.tag}</span>
-                        <span>{spot.total >= 3 ? <span dir="ltr">{spot.correct}/{spot.total}</span> : "سؤال واحد — لسه محتاج قياس"}</span>
+                        <span>{spot.total >= 3 ? <span dir="ltr">{spot.correct}/{spot.total}</span> : "سؤال واحد — ما زال يحتاج قياسًا"}</span>
                       </Link>
                     ))}
                   </div>

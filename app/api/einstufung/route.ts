@@ -34,12 +34,12 @@ function overWindow(ip: string): boolean {
 export async function POST(req: Request) {
   try {
     if (overWindow(clientIp(req))) {
-      return NextResponse.json({ error: "عدد كبير من المحاولات. استنى دقيقة وجرّب تاني." }, { status: 429 });
+      return NextResponse.json({ error: "عدد كبير من المحاولات. انتظر دقيقة وحاول مرة أخرى." }, { status: 429 });
     }
     const usage = await consumeServerUsage(req, "einstufung", 300);
     if (!usage.allowed) {
       return NextResponse.json(
-        { error: "خلص حدك المجاني النهاردة للاختبار. بيتجدد بعد نص الليل بتوقيت القاهرة." },
+        { error: "انتهى حدك المجاني اليوم للاختبار. يتجدد بعد منتصف الليل بتوقيت القاهرة." },
         { status: 429 },
       );
     }
@@ -52,7 +52,7 @@ export async function POST(req: Request) {
         ? [{ id: body.id, choice: body.choice }]
         : [];
     if (rawAnswers.length === 0 || rawAnswers.length > 30) {
-      return NextResponse.json({ error: "مفيش إجابات في الطلب" }, { status: 400 });
+      return NextResponse.json({ error: "لا توجد إجابات في الطلب" }, { status: 400 });
     }
 
     const key: Record<string, { correctIndex: number; why: string; correct: boolean }> = {};

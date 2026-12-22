@@ -63,7 +63,7 @@ function checkRateLimit(ip: string): string | null {
     globalDayCount = 0;
   }
   if (globalDayCount >= MAX_PER_DAY_TOTAL) {
-    return "وصلنا للحد الأقصى للتصحيح اليومي. جرّب تاني بكرة.";
+    return "وصلنا إلى الحد الأقصى للتصحيح اليومي. حاول مرة أخرى غدًا.";
   }
 
   let bucket = buckets.get(ip);
@@ -78,10 +78,10 @@ function checkRateLimit(ip: string): string | null {
   bucket.hits = bucket.hits.filter((t) => now - t < WINDOW_MS);
 
   if (bucket.dayCount >= MAX_PER_DAY_PER_IP) {
-    return "وصلت للحد الأقصى للتصحيح اليومي. جرّب تاني بكرة.";
+    return "وصلت إلى الحد الأقصى للتصحيح اليومي. حاول مرة أخرى غدًا.";
   }
   if (bucket.hits.length >= MAX_PER_WINDOW) {
-    return "عدد كبير من المحاولات. استنى شوية وجرّب تاني.";
+    return "عدد كبير من المحاولات. انتظر قليلًا وحاول مرة أخرى.";
   }
 
   bucket.hits.push(now);
@@ -115,23 +115,23 @@ function defaultMinWords(level: string): number {
 
 function parseBody(raw: unknown): { body: GradeBody } | { error: string } {
   if (typeof raw !== "object" || raw === null) {
-    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
+    return { error: "هناك شيء ناقص. اكتب موضوعك أولًا." };
   }
 
   const { level, taskPrompt, studentText, minWords } = raw as Record<string, unknown>;
 
   if (typeof taskPrompt !== "string" || typeof studentText !== "string") {
-    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
+    return { error: "هناك شيء ناقص. اكتب موضوعك أولًا." };
   }
 
   const cleanPrompt = taskPrompt.trim();
   const cleanText = studentText.trim();
 
   if (!cleanPrompt || !cleanText) {
-    return { error: "في حاجة ناقصة. اكتب موضوعك الأول." };
+    return { error: "هناك شيء ناقص. اكتب موضوعك أولًا." };
   }
   if (cleanPrompt.length > MAX_PROMPT_CHARS) {
-    return { error: "السؤال طويل. قصّره شوية." };
+    return { error: "السؤال طويل. اختصره قليلًا." };
   }
   if (cleanText.length > MAX_TEXT_CHARS) {
     return { error: `الإجابة أطول من ${MAX_TEXT_CHARS} حرف.` };
@@ -370,7 +370,7 @@ async function usageAllowed(req: Request): Promise<{ allowed: boolean; message?:
       return {
         allowed: false,
         message:
-          "خلص حدك المجاني النهاردة: ٣ تصحيحات في اليوم. بيتجدد بعد نص الليل بتوقيت القاهرة، والاشتراك بيفتحه من غير حد.",
+          "انتهى حدك المجاني اليوم: ٣ تصحيحات في اليوم. يتجدد بعد منتصف الليل بتوقيت القاهرة، والاشتراك يفتحه دون حد.",
       };
     }
     return { allowed: true };
@@ -496,7 +496,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
         lastError =
           error instanceof Error && error.name === "TimeoutError"
             ? "التصحيح اتأخر. جرّب تاني."
-            : "مفيش اتصال بالتصحيح. جرّب تاني.";
+            : "لا يوجد اتصال بالتصحيح. حاول مرة أخرى.";
         continue;
       }
 

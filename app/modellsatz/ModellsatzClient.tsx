@@ -370,7 +370,7 @@ export default function ModellsatzClient({
       setSchreibenScore(Number(data.total_score) || 0);
       setSchreibenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
     } catch (err: unknown) {
-      setSchreibenError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setSchreibenError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setSchreibenLoading(false);
     }
@@ -394,7 +394,7 @@ export default function ModellsatzClient({
       try {
         await submitSprechen(recorder.wav());
       } catch {
-        setSprechenError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setSprechenError("لا نستطيع تجهيز التسجيل. جرّب أن تسجل مرة أخرى.");
         setSprechenStatus("idle");
       }
     };
@@ -421,7 +421,7 @@ export default function ModellsatzClient({
       setSprechenScore(Number(data.total_score) || 0);
       setSprechenCorrections(Array.isArray(data.corrections) ? data.corrections : []);
     } catch (err: unknown) {
-      setSprechenError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setSprechenError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
     } finally {
       setSprechenStatus("idle");
     }
@@ -561,7 +561,7 @@ export default function ModellsatzClient({
               {total} <span className="text-lg font-normal text-slate-400">/ {totalMax}</span>
             </p>
             <p className={`mt-2 font-bold ${passed ? "text-emerald-700" : "text-amber-700"}`}>
-              {passed ? "فوق حد النجاح في التدريب 🎉" : "محتاج تحسين — جرّب تاني بعد المراجعة"}
+              {passed ? "فوق حد النجاح في التدريب 🎉" : "يحتاج تحسينًا — حاول مرة أخرى بعد المراجعة"}
             </p>
             <p className="text-xs text-slate-500 mt-2">{pct}% — حد النجاح في التدريب 60%.</p>
           </div>

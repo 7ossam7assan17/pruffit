@@ -71,7 +71,7 @@ function parseWikitext(word: string, wikitext: string): Entry {
     found: arabic.length > 0,
     note_ar:
       arabic.length === 0
-        ? "الكلمة موجودة في ويكشنري الألماني بس من غير ترجمة عربية، فمش هنخترع معنى."
+        ? "الكلمة موجودة في ويكشنري الألماني لكن دون ترجمة عربية، فلن نخترع معنى."
         : undefined,
   };
 }
@@ -299,7 +299,7 @@ async function paidCaller(request: Request): Promise<boolean> {
 export async function GET(request: Request) {
   if (!(await paidCaller(request)) && dictLimited(request)) {
     return NextResponse.json(
-      { error: "طلبات كتير على القاموس. استنى دقيقة وجرب تاني." },
+      { error: "طلبات كثيرة على القاموس. انتظر دقيقة وحاول مرة أخرى." },
       { status: 429 },
     );
   }
@@ -307,7 +307,7 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const query = normalize(url.searchParams.get("q") ?? "");
   if (!query) return NextResponse.json({ error: "اكتب كلمة الأول." }, { status: 400 });
-  if (query.length > 60) return NextResponse.json({ error: "الكلمة طويلة أوي." }, { status: 400 });
+  if (query.length > 60) return NextResponse.json({ error: "الكلمة طويلة جدًا." }, { status: 400 });
 
   const isArabic = ARABIC.test(query);
   const cacheKey = query.toLowerCase();
@@ -330,7 +330,7 @@ export async function GET(request: Request) {
         source: "pruffit",
         sourceUrl: `/wort/${local.wort.toLowerCase()}`,
         found: true,
-        note_ar: "النتيجة دي من قاموس المنصة نفسه.",
+        note_ar: "هذه النتيجة من قاموس المنصة نفسه.",
       };
       return NextResponse.json({ entry, cached: false });
     }
@@ -351,7 +351,7 @@ export async function GET(request: Request) {
         source: "de.wiktionary.org",
         sourceUrl: "https://de.wiktionary.org/",
         found: false,
-        note_ar: "مالقيناش الكلمة دي في ويكشنري بترجمة ألمانية. جرّب تكتبها بالألماني.",
+        note_ar: "لم نجد هذه الكلمة في ويكشنري بترجمة ألمانية. جرّب أن تكتبها بالألمانية.",
       } satisfies Entry,
       cached: false,
     });
@@ -375,7 +375,7 @@ export async function GET(request: Request) {
         source: "gemini",
         sourceUrl: `https://www.google.com/search?q=${encodeURIComponent(`"${word}" Bedeutung`)}`,
         found: true,
-        note_ar: "الكلمة دي مش في ويكشنري الألماني، فالمعنى هنا مترجم آليًا (Gemini) ومحتاج مراجعة منك.",
+        note_ar: "هذه الكلمة غير موجودة في ويكشنري الألماني، فالمعنى هنا مترجم آليًا (Gemini) ويحتاج مراجعة منك.",
       };
       await writeCache(cacheKey, generated);
       return NextResponse.json({ entry: generated, machine, cached: false });
@@ -391,7 +391,7 @@ export async function GET(request: Request) {
         source: "de.wiktionary.org",
         sourceUrl: `https://de.wiktionary.org/wiki/${encodeURIComponent(query)}`,
         found: false,
-        note_ar: "الكلمة مش موجودة في ويكشنري الألماني. اتأكد من الحروف أو جرّب صيغة تانية للكلمة.",
+        note_ar: "الكلمة غير موجودة في ويكشنري الألماني. تأكد من الحروف أو جرّب صيغة أخرى للكلمة.",
       } satisfies Entry,
       cached: false,
     });

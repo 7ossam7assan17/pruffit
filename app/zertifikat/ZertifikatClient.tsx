@@ -139,7 +139,7 @@ export default function ZertifikatClient() {
                               ok ? "border-[#8a6a1f] text-[#8a6a1f]" : "border-[#d9c690] text-[#8a7440]"
                             }`}
                           >
-                            {ok ? "شهادة مفتوحة" : "لسه مقفولة"}
+                            {ok ? "شهادة مفتوحة" : "ما زالت مقفولة"}
                           </span>
                         </div>
 
@@ -148,7 +148,7 @@ export default function ZertifikatClient() {
                           {typeof value === "number" ? (
                             <span className="font-semibold text-slate-900" dir="ltr">{value} / 100</span>
                           ) : (
-                            "مفيش محاولة متسجلة"
+                            "لا توجد محاولة مسجلة"
                           )}
                         </p>
 
@@ -163,7 +163,7 @@ export default function ZertifikatClient() {
                         )}
 
                         <Link href={PRACTICE[part.key]} className="mt-2 inline-block text-xs font-bold text-[#8a6a1f] underline print:hidden">
-                          {ok ? "اتدرّب تاني" : "ابدأ تدريب الموديول ده"}
+                          {ok ? "اتدرّب تاني" : "ابدأ تدريب هذا الموديول"}
                         </Link>
                       </div>
                     );

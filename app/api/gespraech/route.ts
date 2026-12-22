@@ -68,7 +68,7 @@ function checkRateLimit(ip: string): string | null {
     globalDayCount = 0;
   }
   if (globalDayCount >= MAX_PER_DAY_TOTAL) {
-    return "وصلنا للحد الأقصى للمحادثات اليوم. جرّب تاني بكرة.";
+    return "وصلنا إلى الحد الأقصى للمحادثات اليوم. حاول مرة أخرى غدًا.";
   }
 
   let bucket = buckets.get(ip);
@@ -83,10 +83,10 @@ function checkRateLimit(ip: string): string | null {
   bucket.hits = bucket.hits.filter((t) => now - t < WINDOW_MS);
 
   if (bucket.dayCount >= MAX_PER_DAY_PER_IP) {
-    return "وصلت للحد الأقصى للمحادثات اليوم. جرّب تاني بكرة.";
+    return "وصلت إلى الحد الأقصى للمحادثات اليوم. حاول مرة أخرى غدًا.";
   }
   if (bucket.hits.length >= MAX_PER_WINDOW) {
-    return "عدد كبير من الرسائل. استنى شوية وجرّب تاني.";
+    return "عدد كبير من الرسائل. انتظر قليلًا وحاول مرة أخرى.";
   }
 
   bucket.hits.push(now);
@@ -253,7 +253,7 @@ export async function POST(req: Request) {
     // on the server so a script cannot spend the AI quota with no counter.
     const usage = await consumeServerUsage(req, "gespraech", 80);
     if (!usage.allowed) {
-      return NextResponse.json({ error: "خلص حدك المجاني النهاردة. بيتجدد بعد نص الليل بتوقيت القاهرة." }, { status: 429 });
+      return NextResponse.json({ error: "انتهى حدك المجاني اليوم. يتجدد بعد منتصف الليل بتوقيت القاهرة." }, { status: 429 });
     }
 
     let form: FormData;
@@ -278,7 +278,7 @@ export async function POST(req: Request) {
     }
     const hasAudio = audio instanceof File && audio.size > 0;
     if (!hasAudio && !typedTurn) {
-      return NextResponse.json({ error: "مفيش رد مرفق: سجّل بصوتك أو اكتب ردك." }, { status: 400 });
+      return NextResponse.json({ error: "لا يوجد رد مرفق: سجّل بصوتك أو اكتب ردك." }, { status: 400 });
     }
     if (hasAudio) {
       const clip = audio as File;

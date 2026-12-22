@@ -3,7 +3,7 @@ import AuthForm from "@/app/components/AuthForm";
 
 export const metadata: Metadata = {
   title: "حساب جديد",
-  description: "اعمل حساب في PrüfFit عشان بطاقات المراجعة تتزامن مع كل أجهزتك.",
+  description: "أنشئ حسابًا في PrüfFit لتتزامن بطاقات المراجعة مع كل أجهزتك.",
 };
 
 export default function SignupPage() {

@@ -199,7 +199,7 @@ export default function KursQuiz({
       {gewaehlt !== null ? (
         <div className="mt-3 rounded-xl bg-slate-50 p-3">
           <p className="text-sm font-bold text-slate-900">
-            {gewaehlt === frage.correct ? "صح" : "غلط — الصح: " + frage.options[frage.correct]}
+            {gewaehlt === frage.correct ? "صح" : "خطأ — الصحيح: " + frage.options[frage.correct]}
           </p>
           {frage.whyWrong.map((warum, i) =>
             i !== frage.correct && warum ? (
@@ -216,7 +216,7 @@ export default function KursQuiz({
             onClick={weiter}
             className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
           >
-            {index + 1 >= fragen.length ? "شوف النتيجة" : "السؤال اللي بعده"}
+            {index + 1 >= fragen.length ? "شوف النتيجة" : "السؤال التالي"}
           </button>
         </div>
       ) : null}

@@ -97,7 +97,7 @@ export default function KursExam({
           <div className="mt-4 rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] p-4">
             <p className="text-sm font-bold text-[var(--green)]">عدّيت {level}</p>
             <p className="mt-1 text-sm leading-7 text-[var(--green)]">
-              {naechstes ? `المستوى ${naechstes} اتفتح لك.` : "ده آخر مستوى في المسار."}
+              {naechstes ? `المستوى ${naechstes} اتفتح لك.` : "هذا آخر مستوى في المسار."}
             </p>
             {naechstes ? (
               <Link
@@ -198,7 +198,7 @@ export default function KursExam({
           disabled={gewaehlt === undefined}
           className="min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white disabled:bg-slate-300"
         >
-          {index + 1 >= fragen.length ? "صحّح الامتحان" : "السؤال اللي بعده"}
+          {index + 1 >= fragen.length ? "صحّح الامتحان" : "السؤال التالي"}
         </button>
         {bestanden ? <span className="text-xs text-emerald-700">عدّيت المستوى ده قبل كده</span> : null}
       </div>

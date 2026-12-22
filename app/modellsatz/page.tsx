@@ -8,7 +8,7 @@ import ModellsatzClient, { type PublicTest, type PublicText } from "./Modellsatz
 export const metadata: Metadata = {
   title: "تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)",
   description:
-    "تدريب بالوقت على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم Sprechen، بأوقات تدريب مضغوطة ومكتوب جنبها الوقت الرسمي لكل قسم. الدرجة تدريب مش درجة جوته.",
+    "تدريب موقوت على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم Sprechen، بأوقات تدريب مضغوطة ومكتوب بجانبها الوقت الرسمي لكل قسم. الدرجة تدريب لا درجة جوته.",
 };
 
 // The answer key stays on the server: the browser gets the texts, the questions

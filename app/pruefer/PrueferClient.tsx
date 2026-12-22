@@ -175,7 +175,7 @@ export default function PrueferClient() {
       try {
         await sendTurn(recorder.wav());
       } catch {
-        setError("مش عارفين نجهز التسجيل. جرّب تسجّل تاني.");
+        setError("لا نستطيع تجهيز التسجيل. جرّب أن تسجل مرة أخرى.");
         setStatus("idle");
       }
     };
@@ -242,7 +242,7 @@ export default function PrueferClient() {
 
       setStatus("idle");
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "مفيش اتصال. اتأكد من النت وجرّب تاني.");
+      setError(err instanceof Error ? err.message : "لا يوجد اتصال. تأكد من الشبكة وحاول مرة أخرى.");
       setStatus("idle");
     }
   }
@@ -296,7 +296,7 @@ export default function PrueferClient() {
                       <span dir="ltr" className="text-xs font-bold bg-slate-100 text-slate-600 px-2 py-2 rounded-full">{option}</span>
                       <span className="text-xs text-slate-400">{info.phases.length} مراحل</span>
                     </div>
-                    <p className="font-bold text-sm mb-2">{option === "B1" ? "جوته B1 — تلات أجزاء" : "جوته B2 — جزئين"}</p>
+                    <p className="font-bold text-sm mb-2">{option === "B1" ? "جوته B1 — ثلاثة أجزاء" : "جوته B2 — جزئين"}</p>
                     <ul className="space-y-2 mt-2">
                       {info.phases.map((item) => (
                         <li key={item.id} className="text-xs text-slate-500">• {item.titleAr} ({item.minutes} د)</li>
@@ -469,7 +469,7 @@ export default function PrueferClient() {
                 <span dir="ltr" className="text-[2.5rem] font-extrabold text-slate-900">{result.total_score}</span>
                 <span className="text-sm text-slate-400 mb-2">/ 100</span>
                 <span className={`text-sm font-bold mb-2 ${result.passed ? "text-emerald-600" : "text-amber-600"}`}>
-                  {result.passed ? "مستوى كويس" : "محتاج تمرين أكتر"}
+                  {result.passed ? "مستوى كويس" : "يحتاج تمرينًا أكثر"}
                 </span>
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">ده تقييم تدريبي من ممتحن محاكي، مش درجة جوته.</p>

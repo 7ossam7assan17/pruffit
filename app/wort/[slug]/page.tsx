@@ -45,7 +45,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const found = bySlug(slug);
-  if (!found) return { title: "الكلمة مش موجودة" };
+  if (!found) return { title: "الكلمة غير موجودة" };
   const { wort } = found;
   const title = `معنى ${wort.wort} بالعربي — ${fullWord(wort)}`;
   const description = `${wort.arabisch}. ${fullWord(wort)}${
