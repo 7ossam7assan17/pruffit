@@ -3390,7 +3390,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Reisen und Ausflüge",
         "titelAr": "الحوار ١ — خطة الرحلة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-08a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -3452,7 +3452,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Buchung",
         "titelAr": "الحوار ٢ — الحجز",
-        "bild": "/szenen/telefon.webp",
+        "bild": "/szenen/b1-08b.webp",
         "zeilen": [
         {
           "speaker": "A",
