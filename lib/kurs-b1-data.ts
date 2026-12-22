@@ -5780,7 +5780,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Beziehungen und Gefühle",
         "titelAr": "الحوار ١ — خبر حلو",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b1-13a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -5847,7 +5847,7 @@ export const KURS_B1: KursLektion[] = [
       {
         "titelDe": "Die Familie wächst",
         "titelAr": "الحوار ٢ — العيلة بتكبر",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b1-13b.webp",
         "zeilen": [
         {
           "speaker": "A",
