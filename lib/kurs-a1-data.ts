@@ -257,7 +257,7 @@ export const KURS_A1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "لو مفهمتش حاجة، دي الجمل الذي تقولها: Wie bitte? / Entschuldigung, noch einmal bitte. / Das verstehe ich nicht. / Bitte ein bisschen langsamer.",
+        punktAr: "لو لم تفهم شيئًا، هذه الجمل التي تقولها: Wie bitte? / Entschuldigung, noch einmal bitte. / Das verstehe ich nicht. / Bitte ein bisschen langsamer.",
         beispiele: [
           { de: "Wie bitte? Können Sie das wiederholen?", ar: "لا بأس؟ ممكن تعيد تاني؟" },
           { de: "Entschuldigung, noch einmal bitte.", ar: "لا بأس، تاني لو سمحت." },
@@ -286,7 +286,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Wie fragt man höflich nach dem Namen?", options: ["Woher kommen Sie?", "Wie heißen Sie?", "Wo wohnen Sie?", "Was sprechen Sie?"], optionsAr: ["حضرتك منين؟", "اسم حضرتك إيه؟", "حضرتك ساكن فين؟", "تتكلم أنهي لغة؟"], correct: 1, whyWrong: ["هذا سؤال عن البلدة", "", "هذا سؤال عن السكن", "هذا سؤال عن اللغة"], typ: "regel" },
       { q: "Ich ___ aus Ägypten, aber ich wohne in Berlin.", options: ["komme", "kommt", "kommen", "kommst"], optionsAr: ["باجي (أنا)", "يأتي (هو)", "يأتون (هم)", "تأتي (أنت)"], correct: 0, whyWrong: ["", "هذا تصريف er/sie/es", "هذا تصريف wir/sie", "هذا تصريف du"], typ: "verb" },
       { q: "Welcher Satz ist richtig?", options: ["Ich komme aus Deutschland.", "Komme ich aus Deutschland.", "Aus Deutschland ich komme.", "Ich aus Deutschland komme."], optionsAr: ["الترتيب صح", "هذا ترتيب سؤال", "الفعل لازم يبقى تاني", "الفعل اتأخر"], correct: 0, whyWrong: ["", "هذا ترتيب سؤال لا جملة", "الفعل لازم يقف في المركز التاني", "يجب أن يقف الفعل ثانيًا لا أخيرًا"], typ: "regel" },
-      { q: "Wie sagt man „@“ auf Deutsch?", options: ["ät", "Punkt", "Strich", "Raute"], optionsAr: ["آت", "نقطة", "شرطة", "هاش"], correct: 0, whyWrong: ["", "هذا معناه نقطة", "هذه شرطة", "هذا الهاش"], typ: "wort" },
+      { q: "Wie sagt man „@“ auf Deutsch?", options: ["ät", "Punkt", "Strich", "Raute"], optionsAr: ["آت", "نقطة", "شرطة", "وسم"], correct: 0, whyWrong: ["", "هذا معناه نقطة", "هذه شرطة", "هذا الهاش"], typ: "wort" },
       { q: "Am ersten Tag im Kurs: Was sagst du dem Lehrer?", options: ["Guten Tag, ich heiße Karim.", "Gute Nacht, ich heiße Karim.", "Tschüss, ich heiße Karim.", "Auf Wiedersehen, ich heiße Karim."], optionsAr: ["نهارك سعيد، اسمي كريم", "تصبح على خير، اسمي كريم", "سلام، اسمي كريم", "مع السلامة، اسمي كريم"], correct: 0, whyWrong: ["", "هذه وقت النوم", "هذه وقت المشي", "هذه وقت الوداع"], typ: "dialog" },
     ],
   },
@@ -393,7 +393,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "لوصف ما هو موجود في مكان نستخدم es gibt + Akkusativ (المذكر يأخذ einen).", beispiele: [{ de: "Hier gibt es einen Aufzug.", ar: "يوجد مصعد هنا." }, { de: "Die Wohnung hat keinen Balkon.", ar: "الشقة مفيهاش بلكونة." }] },
-      { punktAr: "الفرق بين mieten و vermieten: mieten يعني يستأجر، وvermieten يعني يؤجر لشخص آخر.", beispiele: [{ de: "Ich möchte ein Einzelzimmer mieten.", ar: "أريد استئجار غرفة فردية." }, { de: "Herr Klein vermietet ein großes Haus.", ar: "أستاذ كلاين يأجر بيت كبير." }] },
+      { punktAr: "الفرق بين mieten و vermieten: mieten تعني يستأجر، وvermieten تعني يؤجر لشخص آخر.", beispiele: [{ de: "Ich möchte ein Einzelzimmer mieten.", ar: "أريد استئجار غرفة فردية." }, { de: "Herr Klein vermietet ein großes Haus.", ar: "أستاذ كلاين يأجر بيت كبير." }] },
       { punktAr: "الفعلين stehen و liegen نستخدمها للمكان الثابت (رأسي أو أفقي).", beispiele: [{ de: "Der Tisch steht in der Küche.", ar: "الترابيزة في المطبخ." }, { de: "Der Schlüssel liegt auf dem Sofa.", ar: "المفتاح على الكنبة." }] },
       { punktAr: "لنفي الأسماء التي معها أداة نكرة نستخدم kein / keine / keinen.", beispiele: [{ de: "Ich habe keinen Schrank im Zimmer.", ar: "معنديش دولاب في الأوضة." }, { de: "In der Küche gibt es keine Treppe.", ar: "لا توجد سلالم في المطبخ." }] },
     ],
@@ -477,8 +477,8 @@ export const KURS_A1: KursLektion[] = [
       { q: "Ich kaufe ___ Apfel und ___ Banane.", options: ["eine / ein", "einen / eine", "ein / einen", "den / das"], optionsAr: ["مؤنث / مذكر (نكرة)", "مذكر منصوب / مؤنث", "نكرة / منصوب", "مذكر / محايد"], correct: 1, whyWrong: ["الأداة غير مضبوطة", "", "عكست الأجناس", "هذه أدوات تعريف لا نكرة"], typ: "regel" },
       { q: "Wir brauchen ___ frisches Brot.", options: ["einen", "(keinen Artikel)", "eine", "einem"], optionsAr: ["أداة نكرة (مذكر منصوب)", "من غير أداة", "أداة نكرة (مؤنث)", "أداة نكرة (حالة الجر)"], correct: 1, whyWrong: ["مذكر لا لـ Brot", "", "مؤنث", "مجرور"], typ: "regel" },
       { q: "Was wollen sie lieber kochen?", options: ["Nur Kuchen", "Fleisch mit Brot", "Fisch mit Gemüse", "Kartoffeln mit Bier"], optionsAr: ["كيك بس", "لحمة مع عيش", "سمك مع خضار", "بطاطس مع بيرة"], correct: 2, whyWrong: ["الكيك من الفرن للتحلية", "هما اختاروا السمك بدل اللحمة", "", "مذكرتش البيرة مع البطاطس"], typ: "dialog" },
-      { q: "Wie viele Eier nehmen sie mit?", options: ["Sechs Eier", "Zwei Eier", "Zehn Eier", "Ein Ei"], optionsAr: ["ست بيضات", "يضتين", "عشر بيضات", "بيضة واحدة"], correct: 0, whyWrong: ["", "مذكرتش اثنين", "مذكرتش عشرة", "لا يوجد بيض في البيت فاشتروا ستة"], typ: "dialog" },
-      { q: "Wie lautet die 'du'-Form von 'nehmen'?", options: ["nimmt", "nehmst", "nehmen", "nimmst"], optionsAr: ["يأخذ (هو)", "صيغة غير موجودة", "ياخدوا (هم)", "تأخذ (انت)"], correct: 3, whyWrong: ["هذا تصريف er/sie", "الفعل فيه تغيير حرف علة مع du", "هذا تصريف wir/sie", ""], typ: "verb" },
+      { q: "Wie viele Eier nehmen sie mit?", options: ["Sechs Eier", "Zwei Eier", "Zehn Eier", "Ein Ei"], optionsAr: ["ستة بيض", "يضتين", "عشرة بيض", "بيضة واحدة"], correct: 0, whyWrong: ["", "مذكرتش اثنين", "مذكرتش عشرة", "لا يوجد بيض في البيت فاشتروا ستة"], typ: "dialog" },
+      { q: "Wie lautet die 'du'-Form von 'nehmen'?", options: ["nimmt", "nehmst", "nehmen", "nimmst"], optionsAr: ["يأخذ (هو)", "صيغة غير موجودة", "ياخدوا (هم)", "تأخذ (انت)"], correct: 3, whyWrong: ["هذا تصريف er/sie", "الفعل يشهد تغيير حرف علة مع du", "هذا تصريف wir/sie", ""], typ: "verb" },
     ],
   },
   {
@@ -632,7 +632,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Verstehst du jedes neue Wort im Unterricht?", ar: "تفهم كل كلمة جديدة في الدرس؟" },
         { speaker: "B", de: "Nicht immer. Ich frage den Lehrer, und er antwortet sehr geduldig.", ar: "ليس دائمًا. أسأل المدرس، وهو يرد بصبر شديد." },
         { speaker: "A", de: "Lernst du nach dem Unterricht noch in der Schule?", ar: "هل تذاكر بعد الدرس في المدرسة بعد؟" },
-        { speaker: "B", de: "Manchmal. Wir lesen zusammen Texte und hören eine CD.", ar: "أحيانًا. نقرأ نصوصًا معًا ونسمع سي دي." },
+        { speaker: "B", de: "Manchmal. Wir lesen zusammen Texte und hören eine CD.", ar: "أحيانًا. نقرأ نصوصًا معًا ونسمع تسجيلات صوتية." },
       ],
       },
       {
@@ -1080,13 +1080,13 @@ export const KURS_A1: KursLektion[] = [
         bild: "/szenen/a1-14a.webp",
         zeilen: [
         { speaker: "A", de: "Wie ist das Wetter heute bei euch in Hamburg?", ar: "الجو عامل إيه اليوم عندكم في هامبورج؟" },
-        { speaker: "B", de: "Es ist leider nicht gut. Es gibt viel Wind und nur acht Grad.", ar: "للأسف ليس جيدًا. فيه هواء قوي وثماني درجات فقط." },
+        { speaker: "B", de: "Es ist leider nicht gut. Es gibt viel Wind und nur acht Grad.", ar: "للأسف ليس جيدًا. هناك هواء قوي وثماني درجات فقط." },
         { speaker: "A", de: "Oh, das ist ziemlich kalt! Hier scheint die Sonne den ganzen Tag.", ar: "أوه، هذا برد قليلًا! هنا الشمس ساطعة طوال اليوم." },
         { speaker: "B", de: "Wie viel Grad habt ihr denn heute?", ar: "عندكم كام درجة اليوم؟" },
         { speaker: "A", de: "Es sind fünfundzwanzig Grad. Ich gehe mit meinem Hund spazieren.", ar: "خمسة وعشرين درجة. سأصعد أتمشى مع كلبي." },
         { speaker: "B", de: "Das klingt wunderbar! Bist du mit dem neuen Haus zufrieden?", ar: "هذا كلام تحفة! إنت راضي بالبيت الجديد؟" },
         { speaker: "A", de: "Ja, der Garten ist groß und die Küche ist neu. Wann kommst du vorbei?", ar: "أيوه، الجنينة كبيرة والمطبخ جديد. ستفوت عليا إمتى؟" },
-        { speaker: "B", de: "Ich warte auf das nächste Wochenende. Dann komme ich mit dem Zug.", ar: "أنتظر عطلة نهاية الأسبوع القادمة. حينها سآتي بالقطار." },
+        { speaker: "B", de: "Ich warte auf das nächste Wochenende. Dann komme ich mit dem Zug.", ar: "أنتظر عطلة نهاية الأسبوع القادمة. عند ذلك سآتي بالقطار." },
       ],
       },
       {
@@ -1106,7 +1106,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "لوصف الطقس دايماً نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم فيه هواء قوي." }] },
+      { punktAr: "لوصف الطقس دايماً نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم هناك هواء قوي." }] },
       { punktAr: "حرف الجر durch يأخذ Akkusativ، وحرف الجر in للمكان الثابت يأخذ Dativ.", beispiele: [{ de: "Wir gehen durch den großen Park.", ar: "نحن نعبر من الحديقة الكبيرة." }, { de: "Es ist heiß in der Stadt.", ar: "الجو حر في المدينة." }] },
       { punktAr: "الأداة und تربط كلمتين أو جملتين بنفس الوزن من غير ما تغيّر ترتيب الفعل.", beispiele: [{ de: "Die Sonne scheint und es ist warm.", ar: "الشمس ساطعة والجو دافئ." }, { de: "Er kocht schnell und gut.", ar: "هو يطبخ بسرعة وكويس." }] },
       { punktAr: "للسؤال عن المكان الأصلي نقول Woher، وعن الصفة نقول Wie.", beispiele: [{ de: "Wie ist das Wetter morgen?", ar: "الجو عامل إيه غدًا؟" }, { de: "Woher kommt dein neuer Kollege?", ar: "زميلك الجديد منين؟" }] },
@@ -1274,7 +1274,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ١ — فتح حساب",
         bild: "/szenen/a1-17a.webp",
         zeilen: [
-        { speaker: "A", de: "Guten Tag! Ich möchte hier bei Ihrer Bank ein Konto eröffnen.", ar: "نهارك سعيد! أريد أن أفتح حسابًا هنا في بنككم." },
+        { speaker: "A", de: "Guten Tag! Ich möchte hier bei Ihrer Bank ein Konto eröffnen.", ar: "يومك سعيد! أريد أن أفتح حسابًا هنا في بنككم." },
         { speaker: "B", de: "Sehr gerne! Haben Sie Ihren Ausweis dabei? Es kostet nichts.", ar: "بكل سرور! مع حضرتك بطاقتك؟ الموضوع مجاني." },
         { speaker: "A", de: "Ja, hier bitte. Bekomme ich auch eine Karte für das Konto?", ar: "نعم، تفضل. هل آخذ بطاقة أيضًا للحساب؟" },
         { speaker: "B", de: "Natürlich! Damit können Sie überall günstig einkaufen oder bar zahlen.", ar: "طبعاً! بيه تقدر تتسوق بسعر كويس في أي مكان أو تدفع كاش." },
@@ -1322,7 +1322,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Ich ___ einen Kaffee und mein Freund trinkt Tee.", options: ["möchte", "möchtet", "möchtest", "möchten"], optionsAr: ["أريد (أنا)", "عايزين (انتم)", "تريد (أنت)", "عايزين (هم)"], correct: 0, whyWrong: ["", "هذا غير مناسب للسياق النحوي هنا", "الفاعل ich فبنقول möchte", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
       { q: "Was bekommt Person A für das Konto?", options: ["Eine Karte", "Ein Auto", "Einen Pass", "Einen Salat"], optionsAr: ["بطاقة", "سيارة", "جواز سفر (منصوب)", "سلطة (منصوب)"], correct: 0, whyWrong: ["", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول بطاقة للحساب"], typ: "dialog" },
       { q: "Für wen ist die Karte kostenlos?", options: ["Für Kinder unter fünf", "Für Jugendliche", "Für alle Rentner", "Für Touristen"], optionsAr: ["للأطفال تحت خمس سنين", "للشباب", "لكل أصحاب المعاش", "للسياح"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "الحوار يقول للشباب", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
-      { q: "Wie lautet die 'er'-Form von 'sitzen'?", options: ["sitzt", "sitzest", "sitze", "sitzen"], optionsAr: ["قاعد (هو)", "صيغة غير موجودة", "قاعد (أنا)", "مصدر"], correct: 0, whyWrong: ["", "هذه النهاية تُستخدم مع ضمير آخر", "مع er نضيف t (بعد z دون s زائدة)", "هذا التصريف خطأ لهذا الفعل"], typ: "verb" },
+      { q: "Wie lautet die 'er'-Form von 'sitzen'?", options: ["sitzt", "sitzest", "sitze", "sitzen"], optionsAr: ["قاعد (هو)", "صيغة غير موجودة", "قاعد (أنا)", "مصدر"], correct: 0, whyWrong: ["", "هذه النهاية تُستخدم مع ضمير آخر", "مع er تُضاف t (بعد z دون s زائدة)", "هذا التصريف خطأ لهذا الفعل"], typ: "verb" },
     ],
   },
   {
@@ -1469,10 +1469,10 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ١ — في مكتب البريد",
         bild: "/szenen/a1-20a.webp",
         zeilen: [
-        { speaker: "A", de: "Guten Tag! Ich möchte diesen Brief abgeben. Stimmt der Absender?", ar: "نهارك سعيد! عايز أسلّم الجواب ده. الراسل مظبوط؟" },
-        { speaker: "B", de: "Ja, aber der Empfänger fehlt noch auf dem Bogen. Sie brauchen auch eine Briefmarke.", ar: "أيوه، بس المستلم لسه ناقص على الورقة. محتاج طابع بريد كمان." },
+        { speaker: "A", de: "Guten Tag! Ich möchte diesen Brief abgeben. Stimmt der Absender?", ar: "يومك سعيد! أريد أن أسلّم هذا الخطاب. هل المُرسِل مضبوط؟" },
+        { speaker: "B", de: "Ja, aber der Empfänger fehlt noch auf dem Bogen. Sie brauchen auch eine Briefmarke.", ar: "نعم، لكن المستلم ما زال ناقصًا على الورقة. أحتاج طابع بريد أيضًا." },
         { speaker: "A", de: "Oh, danke für die Auskunft! Ich habe noch ein Fax hier.", ar: "أوه، شكراً على المعلومة! عندي فاكس كمان هنا." },
-        { speaker: "B", de: "Achtung, dort gibt es eine Durchsage! Hören wir kurz zu.", ar: "انتباه، فيه إذاعة هناك! نسمع ثواني." },
+        { speaker: "B", de: "Achtung, dort gibt es eine Durchsage! Hören wir kurz zu.", ar: "انتباه، هناك إذاعة! لنسمع ثواني." },
         { speaker: "A", de: "Kein Problem. Schauen Sie, ist das Bild von meinem Apartment schön?", ar: "لا يوجد مشكلة. بص، صورة شقتي حلوة؟" },
         { speaker: "B", de: "Ja, der Blick auf den Baum und die Blume ist toll!", ar: "أيوه، المنظر على الشجرة والوردة تحفة!" },
         { speaker: "A", de: "Zum Frühstück esse ich gern eine Birne und ein frisches Brötchen.", ar: "على الفطار بحب آكل كمثراية وعيش كيزر طازة." },
@@ -1484,7 +1484,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ٢ — جواب لمصر",
         bild: "/szenen/a1-20b.webp",
         zeilen: [
-        { speaker: "B", de: "Guten Tag! Ich möchte diesen Brief schicken.", ar: "نهارك سعيد! عايز أبعت الجواب ده." },
+        { speaker: "B", de: "Guten Tag! Ich möchte diesen Brief schicken.", ar: "يومك سعيد! أريد أن أرسل هذا الخطاب." },
         { speaker: "A", de: "Nach Ägypten?", ar: "لمصر؟" },
         { speaker: "B", de: "Ja. Wie viel kostet das?", ar: "أيوه. بكام؟" },
         { speaker: "A", de: "Drei Euro fünfzig.", ar: "ثلاث يورو وخمسين." },
@@ -1496,10 +1496,10 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "في الجوابات الرسمية دايماً فيه: Absender (الراسل)، Empfänger (المستلم)، Anrede (التحية)، Briefmarke (طابع البريد).", beispiele: [{ de: "Der Absender steht oben links.", ar: "الراسل مكتوب فوق على الشمال." }, { de: "Ich kaufe eine Briefmarke am Schalter.", ar: "بشتري طابع بريد من الشباك." }] },
-      { punktAr: "جمع الكلمات الشائعة في الدرس: Briefe، Bilder، Blumen، Bäume، Fehler.", beispiele: [{ de: "Im Garten stehen viele schöne Bäume.", ar: "في الجنينة فيه أشجار حلوة كتير." }, { de: "Der Text hat leider drei Fehler.", ar: "النص فيه ثلاث أخطاء للأسف." }] },
-      { punktAr: "كلمات تبدأ بحرف كبير حتى لو مش أشخاص: Achtung (انتباه)، Auskunft (استعلامات)، Ergebnis (نتيجة).", beispiele: [{ de: "Achtung, der Zug fährt ab!", ar: "انتباه، القطار يقوم!" }, { de: "Wo finde ich die Auskunft?", ar: "ألاقي الاستعلامات فين؟" }] },
-      { punktAr: "الفعلين finden و bekommen أفعال أساسية في الحياة اليومية.", beispiele: [{ de: "Ich bekomme morgen ein neues Apartment.", ar: "سستلم غدًا شقة جديدة." }, { de: "Er findet die richtige Antwort schnell.", ar: "هو يلاقي الإجابة الصح بسرعة." }] },
+      { punktAr: "في الخطابات الرسمية دائمًا يوجد: Absender (الراسل)، Empfänger (المستلم)، Anrede (التحية)، Briefmarke (طابع البريد).", beispiele: [{ de: "Der Absender steht oben links.", ar: "الراسل مكتوب فوق على الشمال." }, { de: "Ich kaufe eine Briefmarke am Schalter.", ar: "بشتري طابع بريد من الشباك." }] },
+      { punktAr: "جمع الكلمات الشائعة في الدرس: Briefe، Bilder، Blumen، Bäume، Fehler.", beispiele: [{ de: "Im Garten stehen viele schöne Bäume.", ar: "في الحديقة أشجار جميلة كثيرة." }, { de: "Der Text hat leider drei Fehler.", ar: "النص يحتوي على ثلاثة أخطاء للأسف." }] },
+      { punktAr: "كلمات تبدأ بحرف كبير حتى لو لم تكن أسماء أشخاص: Achtung (انتباه)، Auskunft (استعلامات)، Ergebnis (نتيجة).", beispiele: [{ de: "Achtung, der Zug fährt ab!", ar: "انتباه، القطار يقوم!" }, { de: "Wo finde ich die Auskunft?", ar: "ألاقي الاستعلامات فين؟" }] },
+      { punktAr: "الفعلين finden و bekommen أفعال أساسية في الحياة اليومية.", beispiele: [{ de: "Ich bekomme morgen ein neues Apartment.", ar: "سستلم غدًا شقة جديدة." }, { de: "Er findet die richtige Antwort schnell.", ar: "هو يجد الإجابة الصحيحة بسرعة." }] },
     ],
     konjugation: [
       { verb: "sagen", ich: "sage", du: "sagst", er: "sagt", wir: "sagen", ihr: "sagt", sie: "sagen" },
@@ -1511,7 +1511,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Wer den Brief bekommt, ist der ___.", options: ["Doktor", "Absender", "Empfänger", "Fehler"], optionsAr: ["الدكتور", "المُرسِل", "المُستقبِل", "الغلط"], correct: 2, whyWrong: ["هذا الدكتور", "هذا الراسل", "", "هذا الغلط"], typ: "wort" },
       { q: "Auf einen Brief klebt man eine ___.", options: ["Blume", "Birne", "Briefmarke", "Dusche"], optionsAr: ["وردة", "كمثرى", "طابع بريد", "الدش"], correct: 2, whyWrong: ["هذه الوردة", "هذه الكمثرى", "", "هذا الدش"], typ: "wort" },
       { q: "Morgens isst man in Deutschland oft ein frisches ___.", options: ["Feuer", "Bild", "Brötchen", "Fax"], optionsAr: ["نار", "الصورة", "عيش صغير", "الفاكس"], correct: 2, whyWrong: ["هذه النار", "هذه الصورة", "", "هذا الفاكس"], typ: "wort" },
-      { q: "Eine kurze Information über Lautsprecher am Bahnhof ist eine ___.", options: ["CD", "Durchsage", "Anrede", "Disco"], optionsAr: ["سي دي", "الإعلان الصوتي", "صيغة المخاطبة", "الديسكو"], correct: 1, whyWrong: ["هذه السي دي", "", "هذه التحية في الجواب", "هذا الديسكو"], typ: "wort" },
+      { q: "Eine kurze Information über Lautsprecher am Bahnhof ist eine ___.", options: ["CD", "Durchsage", "Anrede", "Disco"], optionsAr: ["تسجيلات صوتية", "الإعلان الصوتي", "صيغة المخاطبة", "الديسكو"], correct: 1, whyWrong: ["هذه الأسطوانة المدمجة", "", "هذه التحية في الجواب", "هذا الديسكو"], typ: "wort" },
       { q: "Welcher Artikel passt zu 'Apartment' und 'Ergebnis'?", options: ["die", "den", "das", "der"], optionsAr: ["فاعل/مفعول", "مفعول مذكر/جمع", "محايد", "الـ (Genitiv مؤنث)"], correct: 2, whyWrong: ["هذه الصيغة خطأ مع الفاعل أو الجملة", "هذا غير مناسب للسياق النحوي هنا", "", "الاتنين محايد (das Apartment / das Ergebnis)"], typ: "regel" },
       { q: "Wie lautet der Plural von 'Baum'?", options: ["Bäume", "Baumen", "Baums", "Bäumer"], optionsAr: ["أشجار", "صيغة غلط للجمع", "صيغة غلط", "صيغة غلط"], correct: 0, whyWrong: ["", "هذه الصيغة خطأ مع الفاعل أو الجملة", "الجمع الصحيح هو die Bäume", "هذا غير مناسب للسياق النحوي هنا"], typ: "regel" },
       { q: "Ich ___ heute das Ergebnis meiner Prüfung.", options: ["bekommt", "bekommst", "bekomme", "bekommen"], optionsAr: ["يأخذ (هو)", "تأخذ (انت)", "باخد (أنا)", "ياخدوا (هم)"], correct: 2, whyWrong: ["هذه الصيغة خطأ مع الفاعل أو الجملة", "الفاعل ich فالتصريف bekomme", "", "هذا غير مناسب للسياق النحوي هنا"], typ: "regel" },
