@@ -35,7 +35,7 @@ export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["fuss", "Fuß", "der", "Füße", "قدم", "A1", "Mein linker Fuß ist kalt.", "قدمي الشمال بردانة."],
   ["mund", "Mund", "der", "Münder", "بُقّ", "A1", "Mach bitte den Mund auf.", "افتح بقّك لو سمحت."],
   ["nase", "Nase", "die", "Nasen", "مناخير", "A1", "Meine Nase ist kalt.", "مناخيري بردانة."],
-  ["zahn", "Zahn", "der", "Zähne", "سنّة", "A1", "Ich putze mir morgens die Zähne.", "بغسل سناني الصبح."],
+  ["zahn", "Zahn", "der", "Zähne", "سنّة / ضرس (في الفم)", "A1", "Ich putze mir morgens die Zähne.", "بغسل سناني الصبح."],
   ["haar", "Haar", "das", "Haare", "شَعرة", "A1", "Auf dem Hemd liegt ein Haar.", "في شعرة على القميص."],
   ["hals", "Hals", "der", "Hälse", "رقبة / زور", "A2", "Bei diesem Wind brauche ich etwas um den Hals.", "مع الهوا ده محتاج حاجة حوالين رقبتي."],
   ["ellenbogen", "Ellenbogen", "der", "Ellenbogen", "كوع", "A2", "Ich habe mir am Tisch den Ellenbogen gestoßen.", "خبطت كوعي في الترابيزة."],
