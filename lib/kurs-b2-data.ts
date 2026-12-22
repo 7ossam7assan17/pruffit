@@ -5288,7 +5288,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-          "ar": "هل رأيت عنوان المقال المبالغ فيه على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
+          "ar": "هل رأيت العنوان المبالغ فيه لهذا المقال على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
         },
         {
           "speaker": "B",
@@ -8216,7 +8216,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Merkst du den Klimawandel hier?",
-          "ar": "هل تشعر بتغير المناخ هنا؟"
+          "ar": "هل تلاحظ تغير المناخ هنا؟"
         },
         {
           "speaker": "B",
@@ -8236,7 +8236,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was bedeutet das für die Landwirtschaft?",
-          "ar": "ماذا يعني هذا للزراعة؟"
+          "ar": "ما معنى هذا للزراعة؟"
         },
         {
           "speaker": "B",
@@ -8680,7 +8680,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wenn all diese Maßnahmen greifen, verbessert sich unsere Lebensqualität wirklich spürbar.",
-          "ar": "لو نجحت كل هذه الإجراءات، فستتحسن جودة حياتنا فعلًا بشكل ملحوظ."
+          "ar": "لو نجحت كل هذه الإجراءات، فستتحسن جودة الحياة فعلًا بشكل ملحوظ."
         },
         ]
       },
@@ -9341,7 +9341,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Absatzmarkt المكان الذي تبيع فيه",
+          "Absatzmarkt المكان الذي تبيع منه",
           "Warenfluss حركة البضاعة",
           "Kaufvertrag العقد نفسه"
         ],
