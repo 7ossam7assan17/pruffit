@@ -999,7 +999,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Behörden und Dokumente (1)",
         "titelAr": "الحوار ١ — المصلحة",
-        "bild": "/szenen/kurs.webp",
+        "bild": "/szenen/b2-03a.webp",
         "zeilen": [
         {
           "speaker": "A",
@@ -1061,7 +1061,7 @@ export const KURS_B2: KursLektion[] = [
       {
         "titelDe": "Der fehlende Nachweis",
         "titelAr": "الحوار ٢ — الورقة الناقصة",
-        "bild": "/szenen/vorstellen.webp",
+        "bild": "/szenen/b2-03b.webp",
         "zeilen": [
         {
           "speaker": "A",
