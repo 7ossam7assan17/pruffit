@@ -3042,7 +3042,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Änderung hat eine direkte Auswirkung auf uns.",
-            "ar": "التغيير لماذا تأثير مباشر علينا."
+            "ar": "للتغيير تأثير مباشر علينا."
           },
           {
             "de": "Es gibt eine enge Wechselwirkung zwischen Zeit und Qualität.",
@@ -6761,7 +6761,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Auf jeden Fall! Gerade jede Führungskraft weiß, wie wertvoll eine passende Qualifizierungsmaßnahme ist.",
-          "ar": "بالتأكيد! بالذات كل مدير قيادي عارف قد ماذا برامج التأهيل المناسبة قيّمة."
+          "ar": "بالتأكيد! خصوصًا أن كل مدير قيادي يعرف كم برامج التأهيل المناسبة قيّمة."
         },
         {
           "speaker": "A",
@@ -6928,7 +6928,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "Berufszufriedenheit قد ماذا الشخص مبسوط بشغله",
+          "Berufszufriedenheit: كم يكون الشخص راضيًا عن عمله",
           "Gehaltsgruppe مستوى المرتب",
           "Führungsposition وظيفة إدارية"
         ],

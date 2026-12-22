@@ -149,7 +149,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Guten Tag! Ich möchte mich an der Rezeption für den Arzt anmelden.", ar: "نهارك سعيد! أريد أن أسجل نفسي عند الاستقبال للطبيب." },
         { speaker: "B", de: "Gerne! Sind Sie krank?", ar: "بكل سرور! حضرتك عيان؟" },
         { speaker: "A", de: "Ja, ich habe hohes Fieber.", ar: "أيوه، عندي سخونية عالية." },
-        { speaker: "B", de: "Was für einen Schmerz haben Sie?", ar: "عندك ماذا نوع الوجع؟" },
+        { speaker: "B", de: "Was für einen Schmerz haben Sie?", ar: "ما نوع الوجع عندك؟" },
         { speaker: "A", de: "Ich habe mich gestern beim Sport verletzt.", ar: "اتعوّرت أمس في الرياضة." },
         { speaker: "B", de: "Oh je! Der Arzt wird Sie gleich genau untersuchen.", ar: "يا ساتر! الدكتور سيكشف على حضرتك بدقة حالاً." },
         { speaker: "A", de: "Bekomme ich dann ein Rezept für eine Tablette?", ar: "هل آخذ عند ذلك روشتة للدواء؟" },
@@ -659,7 +659,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — ماذا سنطبخ",
         bild: "/szenen/a2-11a.webp",
         zeilen: [
-        { speaker: "A", de: "Ich habe großen Hunger! Was essen wir heute zum Mittagessen?", ar: "أنا جعان جداً! سناكول ماذا اليوم على الغدا؟" },
+        { speaker: "A", de: "Ich habe großen Hunger! Was essen wir heute zum Mittagessen?", ar: "أنا جائع جدًا! ماذا سنأكل اليوم على الغداء؟" },
         { speaker: "B", de: "Ich habe ein leckeres Gericht mit Hähnchen und frischem Gemüse gekocht.", ar: "طبخت أكلة لذيذة بالفراخ والخضار الطازة." },
         { speaker: "A", de: "Super! Hast du auch Kartoffeln oder Fleisch gemacht?", ar: "ممتاز! عملتي بطاطس أو لحمة كمان؟" },
         { speaker: "B", de: "Nein, nur Hähnchen. Und für später gibt es Obst und Kuchen.", ar: "لا، دجاج فقط. وبعد ذلك فاكهة وكيك." },
@@ -788,7 +788,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — الميعاد المهم",
         bild: "/szenen/a2-13a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Paul! Welches Datum haben wir für den wichtigen Termin?", ar: "أهلاً يا بول! ماذا التاريخ الخاص بـ الميعاد المهم؟" },
+        { speaker: "A", de: "Hallo Paul! Welches Datum haben wir für den wichtigen Termin?", ar: "أهلًا يا بول! ما تاريخ الموعد المهم؟" },
         { speaker: "B", de: "Nächsten Freitag um zehn Uhr. Hoffentlich habe ich keine Verspätung!", ar: "الجمعة الجاية الساعة عشرة. يا رب ميكونش عندي تأخير!" },
         { speaker: "A", de: "Sei bitte pünktlich! Wie lange wird das Gespräch dauern?", ar: "ما خليك في ميعادك لو سمحت! المقابلة ستأخذ وقت قد؟" },
         { speaker: "B", de: "Ungefähr eine Stunde. Danach habe ich endlich etwas Freizeit.", ar: "حوالي ساعة. بعدها أخيراً عندي قليلًا وقت فراغ." },
@@ -817,7 +817,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعل dauern يأخذ معاه وقت (eine Stunde، zwei Tage) ومعناه يستغرق.", beispiele: [{ de: "Die Fahrt dauert genau eine Stunde.", ar: "الرحلة تأخذ ساعة بالظبط." }, { de: "Wie lange dauert die Hochzeit?", ar: "ما الفرح يأخذ وقت قد؟" }] },
       { punktAr: "الفرق بين die Verspätung (التأخير) و pünktlich (في الميعاد بالظبط).", beispiele: [{ de: "Der Zug hat zehn Minuten Verspätung.", ar: "القطار متأخر عشر دقايق." }, { de: "Wir kommen immer pünktlich zum Termin.", ar: "نصل دايماً للميعاد في وقتنا." }] },
-      { punktAr: "للسؤال عن التاريخ نقول Welches Datum...؟ أو Der Wievielte...؟", beispiele: [{ de: "Welches Datum ist heute eigentlich?", ar: "تاريخ اليوم ماذا أصلاً؟" }, { de: "Wir haben den zwölften März.", ar: "اليوم اثنا عشر مارس." }] },
+      { punktAr: "للسؤال عن التاريخ نقول Welches Datum...؟ أو Der Wievielte...؟", beispiele: [{ de: "Welches Datum ist heute eigentlich?", ar: "ما تاريخ اليوم أصلًا؟" }, { de: "Wir haben den zwölften März.", ar: "اليوم اثنا عشر مارس." }] },
       { punktAr: "كلمة Lust تأتي مع haben + auf + Akkusativ (عندك مزاج لـ...).", beispiele: [{ de: "Hast du Lust auf einen Kaffee?", ar: "عندك مزاج لقهوة؟" }, { de: "Ich habe große Lust auf Urlaub.", ar: "عندي مزاج كبير لإجازة." }] },
     ],
     konjugation: [
@@ -852,13 +852,13 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — الجو على البحر",
         bild: "/szenen/a2-14a.webp",
         zeilen: [
-        { speaker: "A", de: "Guten Morgen! Wie wird das Wetter heute am Meer?", ar: "صباح الخير! الجو سيبقى عامل ماذا اليوم على البحر؟" },
+        { speaker: "A", de: "Guten Morgen! Wie wird das Wetter heute am Meer?", ar: "صباح الخير! كيف سيكون الجو اليوم على البحر؟" },
         { speaker: "B", de: "Es ist heute sehr windig und am Himmel sind viele Wolken.", ar: "اليوم هناك هواء قوي وسحاب كثير في السماء." },
         { speaker: "A", de: "Oh, kommt bald starker Regen oder sogar Schnee?", ar: "أوه، سيأتي قريب مطر جامد ولا حتى تلج؟" },
         { speaker: "B", de: "Kein Schnee, es ist noch warm. Aber nimm deinen Mantel mit!", ar: "لا يوجد ثلج، الجو ما زال دافئًا. لكن انتبه!" },
         { speaker: "A", de: "Gut! Gestern war es wirklich heiß, fast dreißig Grad.", ar: "تمام! أمس كان حر فعلاً، تقريباً ثلاثين درجة." },
         { speaker: "B", de: "Stimmt! Auf dem Markt gibt es heute frische Milch und Mineralwasser.", ar: "صحيح! في السوق اليوم لبن طازج وماء معدني." },
-        { speaker: "A", de: "Ich kaufe das schnell ein. Was ist deine Meinung zu dem Ausflug?", ar: "سشتريه بسرعة. ماذا رأيك في الرحلة؟" },
+        { speaker: "A", de: "Ich kaufe das schnell ein. Was ist deine Meinung zu dem Ausflug?", ar: "سأشتريه بسرعة. ما رأيك في الرحلة؟" },
         { speaker: "B", de: "Eine tolle Idee! Es wird sicher sehr aufregend für die Mannschaft.", ar: "فكرة تحفة! أكيد ستبقى مثيرة جداً للفريق." },
       ],
       },
@@ -931,7 +931,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ٢ — الجيم والسينما",
         bild: "/szenen/a2-15b.webp",
         zeilen: [
-        { speaker: "A", de: "Was machst du heute Nachmittag?", ar: "ستعمل ماذا اليوم بعد الضهر؟" },
+        { speaker: "A", de: "Was machst du heute Nachmittag?", ar: "ماذا ستعمل اليوم بعد الظهر؟" },
         { speaker: "B", de: "Ich gehe ins Fitnessstudio.", ar: "سأذهب الجيم." },
         { speaker: "A", de: "Wie oft trainierst du?", ar: "تتمرن كم مرة؟" },
         { speaker: "B", de: "Dreimal pro Woche.", ar: "ثلاث مرات في الأسبوع." },

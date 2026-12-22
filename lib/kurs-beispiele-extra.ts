@@ -211,7 +211,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-14": {
     0: [{ de: "Es ist heute sehr kalt draußen.", ar: "الجو برد جداً خارج اليوم." }],
     1: [{ de: "Der Himmel ist heute stark bewölkt.", ar: "السماء مليانة سحاب اليوم." }],
-    2: [{ de: "Wie hat die Straße früher geheißen?", ar: "الشارع كان اسمه ماذا زمان؟" }],
+    2: [{ de: "Wie hat die Straße früher geheißen?", ar: "ما كان اسم الشارع قديمًا؟" }],
     3: [{ de: "Ich brauche ein scharfes Messer.", ar: "أحتاج سكينًا حادًا." }],
   },
   "a2-15": {

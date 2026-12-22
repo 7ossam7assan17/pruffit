@@ -1169,7 +1169,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich möchte bitte ein Glas Wasser bestellen.", ar: "أريد أن أطلب كوب ماء من فضلك." },
       { de: "Möchten Sie lieber mit Karte zahlen?", ar: "تحب حضرتك تدفع بالكارت أحسن؟" },
       { de: "Mein Sohn möchte heute eine Pizza essen.", ar: "ابني يرغب في أكل بيتزا اليوم." },
-      { de: "Was möchten die Gäste noch trinken?", ar: "الضيوف حابين يشربوا ماذا تاني؟" },
+      { de: "Was möchten die Gäste noch trinken?", ar: "ماذا يريد الضيوف أن يشربوا أيضًا؟" },
     ],
     uebungen: [],
   },

@@ -134,7 +134,7 @@ export default function KursLektion({
             الخطوة {schritt + 1} من {vorhanden.length}
           </span>
           <span className="kurs-bar-name">{aktuell.titel}</span>
-          {fertig && <span className="kurs-bar-done">أنجزت ✓</span>}
+          {fertig && <span className="kurs-bar-done">خلصت ✓</span>}
         </div>
         <div className="kurs-bar-track" role="tablist" aria-label="خطوات الدرس">
           {vorhanden.map((s, i) => {

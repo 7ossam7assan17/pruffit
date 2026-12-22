@@ -5447,7 +5447,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Warum bist du zu Hause geblieben?",
-            "ar": "لماذا فضلت في البيت؟"
+            "ar": "لماذا بقيت في البيت؟"
           }
         ]
       },
@@ -6519,7 +6519,7 @@ export const KURS_B1: KursLektion[] = [
           "يخبز",
           "يلعب",
           "يستحم/يسبح",
-          "يتقدّم بطلب لماذا"
+          "يتقدّم بطلب، لماذا؟"
         ],
         "correct": 3,
         "whyWrong": [
@@ -7263,7 +7263,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Stimmt! In der Schule haben wir in Biologie gelernt, wie wichtig gute Ernährung für den Bedarf des Körpers ist.",
-          "ar": "صح! في المدرسة اتعلمنا في الأحياء قد ماذا التغذية الكويسة مهمة لاحتياج الجسم."
+          "ar": "صحيح! في المدرسة تعلمنا في الأحياء كم التغذية الجيدة مهمة لاحتياج الجسم."
         },
         {
           "speaker": "A",
@@ -7609,7 +7609,7 @@ export const KURS_B1: KursLektion[] = [
           "كيف يخدموا الجرسون",
           "أين ساكن الجزار",
           "كيف يطبخوا سكر",
-          "قد ماذا التغذية الكويسة مهمة للجسم"
+          "كم التغذية الجيدة مهمة للجسم"
         ],
         "correct": 3,
         "whyWrong": [

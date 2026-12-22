@@ -504,7 +504,7 @@ d) Tobias, Softwareentwickler: Ich entwickle solche Systeme selbst, und ich sage
         text: "9. Diese Person möchte wissen, warum ein Programm so entschieden hat.",
         options: ["a) Frau Weber", "b) Herr Dorn", "c) Layla", "d) Tobias"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — ليلى سألت لماذا اترفضت ومحدش رد عليها.",
+        explanation_ar: "الإجابة (c) — سألت ليلى لماذا رُفض الطلب ولم يرد أحد.",
       },
     ],
   },

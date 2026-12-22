@@ -45,7 +45,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       {
-        punktAr: "الحروف المتحركة: كل حرف فيهم لماذا صوت واحد ثابت، والمعنى مكتوب جنب كلمة المثال.",
+        punktAr: "الحروف المتحركة: لكل حرف منها صوت واحد ثابت، والمعنى مكتوب بجوار كلمة المثال.",
         beispiele: [
           { de: "A / a → Apfel (تفاحة)", ar: "صوت «أَ» مفتوح زي أول «أحمد»" },
           { de: "E / e → Esel (حمار)", ar: "صوت «ماذا» قصير" },
@@ -200,7 +200,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "في الألمانية يقف الفعل دائمًا في الموضع الثاني في الجملة العادية.", beispiele: [{ de: "Ich wohne jetzt in Kairo.", ar: "أنا ساكن الآن في القاهرة." }, { de: "Heute kommt mein Freund an.", ar: "اليوم صاحبي يوصل." }] },
-      { punktAr: "مع صيغة الاحترام (Sie) نضع الفعل في المصدر ونستخدم Ihre للمؤنث والجمع.", beispiele: [{ de: "Wie heißen Sie, Frau Weber?", ar: "اسم حضرتك ماذا يا مدام فيبر؟" }, { de: "Wie ist Ihre Adresse bitte?", ar: "عنوان حضرتك ماذا لو سمحت؟" }] },
+      { punktAr: "مع صيغة الاحترام (Sie) نضع الفعل في المصدر ونستخدم Ihre للمؤنث والجمع.", beispiele: [{ de: "Wie heißen Sie, Frau Weber?", ar: "ما اسم حضرتك يا مدام فيبر؟" }, { de: "Wie ist Ihre Adresse bitte?", ar: "ما عنوان حضرتك لو سمحت؟" }] },
       { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودايماً يأتي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "حضرتك منين أصلاً؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو جاي من برّه البلد." }] },
       { punktAr: "الأسماء في الألماني كلها تبدأ بحرف كبير زي Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي حلوة جداً." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "معاك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen ينفصل: mit تروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "ستأتي معانا اليوم بالليل؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو يحب أن يأتي معنا في الاستراحة." }] },
@@ -562,9 +562,9 @@ export const KURS_A1: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Tarek! Hast du schon einen neuen Job gefunden?", ar: "أهلًا يا طارق! هل وجدت عملًا جديدًا بالفعل؟" },
         { speaker: "B", de: "Ja! Ich mache seit Montag ein Praktikum bei einer großen Firma.", ar: "أيوه! بعمل تدريب عملي في شركة كبيرة من يوم الإتنين." },
-        { speaker: "A", de: "Super! Was ist dein Beruf und wie ist dein neuer Chef?", ar: "ممتاز! ماذا مهنتك وإيه أخبار مديرك الجديد؟" },
+        { speaker: "A", de: "Super! Was ist dein Beruf und wie ist dein neuer Chef?", ar: "ممتاز! ما مهنتك وما أخبار مديرك الجديد؟" },
         { speaker: "B", de: "Ich arbeite als Informatiker. Mein Chef und mein Kollege sind sehr nett.", ar: "بشتغل مبرمج. مديري وزميلي لطاف جداً." },
-        { speaker: "A", de: "Wie lange dauert deine Arbeit jeden Tag?", ar: "شغلك يأخذ وقت قد ماذا كل يوم؟" },
+        { speaker: "A", de: "Wie lange dauert deine Arbeit jeden Tag?", ar: "شغلك يأخذ وقت كم كل يوم؟" },
         { speaker: "B", de: "Von neun bis fünf. Heute habe ich noch einen wichtigen Termin.", ar: "من التاسعة إلى الخامسة. اليوم ما زال عندي موعد مهم." },
         { speaker: "A", de: "Wohin fährst du denn?", ar: "رايح أين؟" },
         { speaker: "B", de: "Zur Haltestelle.", ar: "المحطة." },
@@ -720,7 +720,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "في المصالح الرسمية نستخدم صيغة الاحترام Sie دايماً بحرف كبير.", beispiele: [{ de: "Haben Sie Ihren Pass dabei?", ar: "مع حضرتك باسبورك؟" }, { de: "Nehmen Sie bitte kurz Platz.", ar: "اتفضل اقعد قليلًا لو سمحت." }] },
       { punktAr: "أداة الربط denn (لأن) تشرح السبب ولا تغيّر موضع الفعل في الجملة الثانية.", beispiele: [{ de: "Ich bleibe hier, denn ich warte.", ar: "أنا جالس هنا لأنني أنتظر." }, { de: "Er kommt pünktlich, denn der Bus ist da.", ar: "هو يصل في موعده لأن الحافلة وصلت." }] },
       { punktAr: "كلمة verboten معناها ممنوع، وعكسها erlaubt (مسموح).", beispiele: [{ de: "Rauchen ist im Büro verboten.", ar: "التدخين ممنوع في المكتب." }, { de: "Hier ist das Parken leider verboten.", ar: "الركن ممنوع هنا للأسف." }] },
-      { punktAr: "فعل wissen (يعرف معلومة) لماذا تصريف شاذ مع ich و er (weiß).", beispiele: [{ de: "Ich weiß nicht, wo der Beamte ist.", ar: "معرفش الموظف أين." }, { de: "Weißt du die Lösung schon?", ar: "هل تعرف الحل بالفعل؟" }] },
+      { punktAr: "فعل wissen (يعرف معلومة) له تصريف شاذ مع ich و er (weiß).", beispiele: [{ de: "Ich weiß nicht, wo der Beamte ist.", ar: "معرفش الموظف أين." }, { de: "Weißt du die Lösung schon?", ar: "هل تعرف الحل بالفعل؟" }] },
     ],
     konjugation: [
       { verb: "sein", ich: "bin", du: "bist", er: "ist", wir: "sind", ihr: "seid", sie: "sind" },
@@ -886,7 +886,7 @@ export const KURS_A1: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Mona! Wann hast du heute Zeit für mich?", ar: "أهلاً يا منى! عندك وقت ليا متى اليوم؟" },
         { speaker: "B", de: "Jetzt gerade koche ich noch. Aber später um vier Uhr passt es mir gut.", ar: "الآن أطبخ حالًا. لكن بعد ذلك الساعة الرابعة مناسبة لي جيدًا." },
-        { speaker: "A", de: "Super! Welches Datum haben wir eigentlich heute?", ar: "ممتاز! تاريخ اليوم ماذا أصلاً؟" },
+        { speaker: "A", de: "Super! Welches Datum haben wir eigentlich heute?", ar: "ممتاز! ما تاريخ اليوم أصلًا؟" },
         { speaker: "B", de: "Heute ist der zehnte Mai. Gestern habe ich dir eine E-Mail geschickt.", ar: "اليوم عشرة مايو. أمس بعتلك إيميل." },
         { speaker: "A", de: "Oh, danke! Ich freue mich schon auf unser Treffen morgen.", ar: "أوه شكراً! متحمس جداً لمقابلتنا غدًا." },
         { speaker: "B", de: "Wollen wir dann eine Stunde lang die Altstadt besichtigen?", ar: "تحب نزور المدينة القديمة لمدة ساعة وقتها؟" },
@@ -1079,7 +1079,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ١ — الطقس",
         bild: "/szenen/a1-14a.webp",
         zeilen: [
-        { speaker: "A", de: "Wie ist das Wetter heute bei euch in Hamburg?", ar: "الجو عامل ماذا اليوم عندكم في هامبورج؟" },
+        { speaker: "A", de: "Wie ist das Wetter heute bei euch in Hamburg?", ar: "كيف الجو اليوم عندكم في هامبورغ؟" },
         { speaker: "B", de: "Es ist leider nicht gut. Es gibt viel Wind und nur acht Grad.", ar: "للأسف ليس جيدًا. هناك هواء قوي وثماني درجات فقط." },
         { speaker: "A", de: "Oh, das ist ziemlich kalt! Hier scheint die Sonne den ganzen Tag.", ar: "أوه، هذا برد قليلًا! هنا الشمس ساطعة طوال اليوم." },
         { speaker: "B", de: "Wie viel Grad habt ihr denn heute?", ar: "عندكم كم درجة اليوم؟" },
@@ -1109,7 +1109,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "لوصف الطقس دايماً نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم هناك هواء قوي." }] },
       { punktAr: "حرف الجر durch يأخذ Akkusativ، وحرف الجر in للمكان الثابت يأخذ Dativ.", beispiele: [{ de: "Wir gehen durch den großen Park.", ar: "نحن نعبر من الحديقة الكبيرة." }, { de: "Es ist heiß in der Stadt.", ar: "الجو حر في المدينة." }] },
       { punktAr: "الأداة und تربط كلمتين أو جملتين بنفس الوزن من غير ما تغيّر ترتيب الفعل.", beispiele: [{ de: "Die Sonne scheint und es ist warm.", ar: "الشمس ساطعة والجو دافئ." }, { de: "Er kocht schnell und gut.", ar: "هو يطبخ بسرعة وكويس." }] },
-      { punktAr: "للسؤال عن المكان الأصلي نقول Woher، وعن الصفة نقول Wie.", beispiele: [{ de: "Wie ist das Wetter morgen?", ar: "الجو عامل ماذا غدًا؟" }, { de: "Woher kommt dein neuer Kollege?", ar: "زميلك الجديد منين؟" }] },
+      { punktAr: "للسؤال عن المكان الأصلي نقول Woher، وعن الصفة نقول Wie.", beispiele: [{ de: "Wie ist das Wetter morgen?", ar: "كيف الجو غدًا؟" }, { de: "Woher kommt dein neuer Kollege?", ar: "زميلك الجديد منين؟" }] },
     ],
     konjugation: [
       { verb: "geben", ich: "gebe", du: "gibst", er: "gibt", wir: "geben", ihr: "gebt", sie: "geben" },
@@ -1192,7 +1192,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Ich ___ jeden Morgen um sieben Uhr auf.", options: ["steht", "stehe", "stehen", "stehst"], optionsAr: ["واقف (هو)", "باقوم (أنا)", "واقفين (هم)", "واقف (انت)"], correct: 1, whyWrong: ["هذه er/ihr", "", "هذه wir/sie", "هذه du"], typ: "regel" },
       { q: "Wo liegt die Post genau?", options: ["Direkt in der Mitte vom Platz", "Im Dorf", "Vor der Ecke", "Zwischen der Bank und dem Hotel"], optionsAr: ["في نص المكان بالظبط", "في القرية", "قبل الناصية", "بين البنك والفندق"], correct: 3, whyWrong: ["الشخص B قال لا، ليس في وسط الميدان", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", ""], typ: "dialog" },
       { q: "Was gibt es unten?", options: ["Einen neuen Ausgang", "Frisches Obst", "Ein großes Hotel", "Eine kleine Bank"], optionsAr: ["خروج جديد (منصوب)", "فاكهة طازة", "فندق كبير", "بنك صغير"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "المخرج خلف والفاكهة أسفل", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
-      { q: "Wie lautet die 'ich'-Form von 'können'?", options: ["könne", "kann", "können", "kannst"], optionsAr: ["صيغة غير موجودة هنا", "يقدر (أنا أو هو)", "يقدروا (هم)", "تقدر (انت)"], correct: 1, whyWrong: ["هذه du", "", "هذه المصدر", "الفعل المساعد لماذا صيغة خاصة مع ich"], typ: "verb" },
+      { q: "Wie lautet die 'ich'-Form von 'können'?", options: ["könne", "kann", "können", "kannst"], optionsAr: ["صيغة غير موجودة هنا", "يقدر (أنا أو هو)", "يقدروا (هم)", "تقدر (انت)"], correct: 1, whyWrong: ["هذه du", "", "هذه المصدر", "الفعل المساعد له صيغة خاصة مع ich"], typ: "verb" },
     ],
   },
   {
@@ -1214,7 +1214,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Ich habe dich dreimal angerufen.", ar: "أنا كلمتك ثلاث مرات." },
         { speaker: "B", de: "Ich habe den Anruf nicht gehört.", ar: "مسمعتش المكالمة." },
         { speaker: "A", de: "Kein Problem! Hast du schon die Information im Internet gelesen?", ar: "لا مشكلة! هل قرأت المعلومات على الإنترنت بالفعل؟" },
-        { speaker: "B", de: "Nein, mein Computer war aus. Was ist das Thema?", ar: "لأ، كمبيوتري كان مقفول. ماذا الموضوع؟" },
+        { speaker: "B", de: "Nein, mein Computer war aus. Was ist das Thema?", ar: "لأ، كمبيوتري كان مقفول. ما الموضوع؟" },
         { speaker: "A", de: "Du musst ein Formular ausfüllen und dann hier anklicken.", ar: "يجب أن تملأي استمارة ثم تضغطي هنا." },
         { speaker: "B", de: "Ich verstehe jetzt alles. Bis morgen!", ar: "فهمت كله الآن. أشوفك غدًا!" },
       ],
@@ -1257,7 +1257,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Hast du das Formular ___ ausgefüllt?", options: ["warum", "noch", "schon", "aus"], optionsAr: ["لماذا", "ولا (مع weder)", "بالفعل", "من (مصدر)"], correct: 2, whyWrong: ["هذا غير مناسب للسياق النحوي هنا", "schon تسأل عن حاجة خلصت ولا لأ", "", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
       { q: "Was muss Person B machen, um die Information zu bekommen?", options: ["Ein Formular ausfüllen und klicken", "Beim Amt anrufen", "Eine E-Mail schreiben", "Ins Büro kommen"], optionsAr: ["تملا استمارة وتدوس", "تتصل بالمصلحة", "تبعت إيميل", "تروح المكتب"], correct: 0, whyWrong: ["", "لا يوجد مكالمة في الحوار", "لا يوجد إيميل في الحوار", "هي قاعدة في البيت"], typ: "dialog" },
       { q: "Bis wann ist der Termin gültig?", options: ["Bis Freitag", "Bis morgen", "Bis Sonntag", "Bis Montag"], optionsAr: ["حتى يوم الجمعة", "حتى غدًا", "حتى يوم الأحد", "حتى يوم الاثنين"], correct: 0, whyWrong: ["", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", "الشخص A قال bis Freitag"], typ: "dialog" },
-      { q: "Wie lautet die 'er'-Form von 'dürfen'?", options: ["darf", "dürft", "dürfen", "darfst"], optionsAr: ["يقدر (هو)", "تقدروا (انتم)", "يقدروا (هم)", "تقدر (انت)"], correct: 0, whyWrong: ["", "هذه النهاية تُستخدم مع ضمير آخر", "هذا التصريف خطأ لهذا الفعل", "الفعل المساعد لماذا نفس التصريف لـ ich و er"], typ: "verb" },
+      { q: "Wie lautet die 'er'-Form von 'dürfen'?", options: ["darf", "dürft", "dürfen", "darfst"], optionsAr: ["يقدر (هو)", "تقدروا (انتم)", "يقدروا (هم)", "تقدر (انت)"], correct: 0, whyWrong: ["", "هذه النهاية تُستخدم مع ضمير آخر", "هذا التصريف خطأ لهذا الفعل", "الفعل المساعد له التصريف نفسه مع ich و er"], typ: "verb" },
     ],
   },
   {
@@ -1369,7 +1369,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "الأفعال المساعدة wollen (يريد) و mögen (يحب) يتصرفوا بشكل شاذ مع ich و er.", beispiele: [{ de: "Ich will heute im Café bleiben.", ar: "أريد أن أجلس في المقهى اليوم." }, { de: "Er mag leider kein kaltes Getränk.", ar: "هو للأسف لا يحب المشروب المثلج." }] },
       { punktAr: "الفرق بين falsch (خطأ) و richtig (صحيح)، وبين wenig (قليل) و viel (كثير).", beispiele: [{ de: "Diese Rechnung ist leider falsch.", ar: "هذه الفاتورة للأسف خطأ." }, { de: "Ich esse nur wenig Salz.", ar: "باكل ملح قليل فقط." }] },
       { punktAr: "فعل unterschreiben (يمضي) لا ينفصل لأن unter هنا ملتصقة بالفعل.", beispiele: [{ de: "Bitte unterschreiben Sie hier unten.", ar: "لو سمحت امضي هنا تحت." }, { de: "Er unterschreibt den Vertrag schnell.", ar: "هو يمضي العقد بسرعة." }] },
-      { punktAr: "لكي تسأل عن نوع حاجة نستخدم was für ein.", beispiele: [{ de: "Was für ein Getränk magst du?", ar: "ماذا نوع المشروب الذي تحبه؟" }, { de: "Was für ein Film läuft heute?", ar: "ماذا نوع الفيلم الذي شغال اليوم؟" }] },
+      { punktAr: "لكي تسأل عن نوع حاجة نستخدم was für ein.", beispiele: [{ de: "Was für ein Getränk magst du?", ar: "أي نوع من المشروبات تحب؟" }, { de: "Was für ein Film läuft heute?", ar: "أي فيلم يُعرض اليوم؟" }] },
     ],
     konjugation: [
       { verb: "wollen", ich: "will", du: "willst", er: "will", wir: "wollen", ihr: "wollt", sie: "wollen" },
@@ -1405,7 +1405,7 @@ export const KURS_A1: KursLektion[] = [
         bild: "/szenen/a1-19a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Omar! Herzlichen Glückwunsch zum Geburtstag!", ar: "أهلاً يا عمر! ألف مبروك على عيد ميلادك!" },
-        { speaker: "B", de: "Vielen Dank! Wie schön, dass du mich heute besuchen kommst!", ar: "ألف شكر! قد ماذا حلو إنك جاي تزورني اليوم!" },
+        { speaker: "B", de: "Vielen Dank! Wie schön, dass du mich heute besuchen kommst!", ar: "ألف شكر! كم حلو إنك جاي تزورني اليوم!" },
         { speaker: "A", de: "Ich bringe dir eine schöne Torte mit. Ich gehe noch kurz zum Kiosk.", ar: "جايبلك تورتة حلوة. سأذهب بسرعة الكشك كمان." },
         { speaker: "B", de: "Vorsicht auf der Straße! Es hat geregnet.", ar: "خلي بالك في الشارع! الدنيا مطّرت." },
         { speaker: "A", de: "Danke! Ich mache das sofort. Kommt deine Partnerin auch?", ar: "شكرًا! سأفعل هذا فورًا. هل شريكتك قادمة أيضًا؟" },
@@ -1420,7 +1420,7 @@ export const KURS_A1: KursLektion[] = [
         bild: "/szenen/a1-19b.webp",
         zeilen: [
         { speaker: "A", de: "Kommst du am Samstag zur Feier?", ar: "ستأتي السبت الحفلة؟" },
-        { speaker: "B", de: "Ja, gern. Was soll ich mitbringen?", ar: "أيوه بكل سرور. أجيب ماذا معايا؟" },
+        { speaker: "B", de: "Ja, gern. Was soll ich mitbringen?", ar: "أيوه بكل سرور. ماذا أحضر معي؟" },
         { speaker: "A", de: "Vielleicht einen Kuchen.", ar: "ممكن تورتة." },
         { speaker: "B", de: "Gut. Um wie viel Uhr fängt es an?", ar: "تمام. تبدأ الساعة كم؟" },
         { speaker: "A", de: "Um sechs. Wir essen um sieben.", ar: "الساعة ستة. وسناكل الساعة سبعة." },
