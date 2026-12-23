@@ -409,7 +409,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "موظف شركة المياه سيأتي يوم الثلاثاء ياخد قراءة العدادات.",
+        "explanation_ar": "موظف شركة المياه سيأتي يوم الثلاثاء يأخذ قراءة العدادات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

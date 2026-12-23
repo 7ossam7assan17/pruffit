@@ -1731,7 +1731,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Drei Stunden"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الحجز دايمًا يكون لمدة ساعتين.",
+        "explanation_ar": "الحجز دائمًا يكون لمدة ساعتين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {

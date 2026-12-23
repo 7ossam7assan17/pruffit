@@ -1897,7 +1897,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Den alten Arztbrief"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب دايمًا بطاقة التأمين الصحي.",
+        "explanation_ar": "المطلوب دائمًا بطاقة التأمين الصحي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]

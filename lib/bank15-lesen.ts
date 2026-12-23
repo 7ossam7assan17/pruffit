@@ -3342,7 +3342,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Das langsame Schieben auf der Straße"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإضاءة إجبارية ليلًا دايمًا.",
+        "explanation_ar": "الإضاءة إجبارية ليلًا دائمًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

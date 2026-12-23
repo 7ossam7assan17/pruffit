@@ -296,7 +296,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Einen Apfelkuchen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في يوم الافتتاح كل زبون ياخد فنجان قهوة مجاني.",
+        "explanation_ar": "في يوم الافتتاح كل زبون يأخذ فنجان قهوة مجاني.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {

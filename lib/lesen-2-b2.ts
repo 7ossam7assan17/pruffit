@@ -41,7 +41,7 @@ Aussagen:
         text: "2. Diese Person braucht es beruflich, weil sich Pläne kurzfristig ändern.",
         options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — توبياس ممرض وجدول العمل يتغير دايمًا، فلازم يكون متاح.",
+        explanation_ar: "الإجابة (b) — توبياس ممرض وجدول العمل يتغير دائمًا، فلازم يكون متاح.",
       },
       {
         id: "m2-b2t1-q3",

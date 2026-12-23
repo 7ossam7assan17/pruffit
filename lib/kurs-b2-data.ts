@@ -77,7 +77,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
-          "ar": "فقط المفروض ياخد باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
+          "ar": "فقط المفروض يأخذ باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
         },
         {
           "speaker": "A",
@@ -371,7 +371,7 @@ export const KURS_B2: KursLektion[] = [
           "ist"
         ],
         "optionsAr": [
-          "كانت (تصريف تالت)",
+          "كانت (التصريف الثالث)",
           "ماضي بسيط جمع",
           "مصدر",
           "مضارع"
@@ -2753,7 +2753,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "فعل haben",
           "مضارع",
-          "تصريف تالت",
+          "التصريف الثالث",
           "يُنفَّذ (Passiv + مصدر)"
         ],
         "correct": 3,
@@ -3204,7 +3204,7 @@ export const KURS_B2: KursLektion[] = [
           "zu übersehen"
         ],
         "optionsAr": [
-          "تصريف تالت",
+          "التصريف الثالث",
           "ترتيب غلط",
           "مضارع",
           "يمكن تجاهله (sein + zu + Inf.)"
@@ -3704,7 +3704,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "صيغة غلط",
-          "راعت (تصريف تالت)",
+          "راعت (التصريف الثالث)",
           "ماضي بسيط",
           "مصدر"
         ],
@@ -4179,7 +4179,7 @@ export const KURS_B2: KursLektion[] = [
           "haben"
         ],
         "optionsAr": [
-          "تصريف تالت",
+          "التصريف الثالث",
           "يُشدَّد (Passiv + مصدر)",
           "مضارع",
           "فعل haben"
@@ -4680,7 +4680,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "مضارع",
           "ترتيب غلط",
-          "تصريف تالت",
+          "التصريف الثالث",
           "يمكن تحقيقها (sein + zu + Inf.)"
         ],
         "correct": 3,
@@ -5608,7 +5608,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "يتعلق بـ (Konj. II)",
-          "تصريف تالت",
+          "التصريف الثالث",
           "مضارع",
           "مضارع ich"
         ],
@@ -5881,7 +5881,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "التركيب achten auf + Akkusativ معناه يهتم بـ/ياخد باله من، ومهم جداً في نصايح الصيانة.",
+        "punktAr": "التركيب achten auf + Akkusativ معناه يهتم بـ/يأخذ باله من، ومهم جداً في نصايح الصيانة.",
         "beispiele": [
           {
             "de": "Man sollte auf eine gute Ausstattung achten.",
@@ -7013,7 +7013,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "ماضي بسيط",
-          "تصريف تالت عادي",
+          "التصريف الثالث عادي",
           "خلّت/تركت (مع فعل آخر)",
           "مضارع أنتم"
         ],
@@ -7499,7 +7499,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "صيغة ضعيفة لمعنى مرة أخرى",
-          "تصريف تالت",
+          "التصريف الثالث",
           "كان عالقاً (ماضي قوي)",
           "جمع"
         ],
@@ -7545,7 +7545,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "ماضي بسيط",
-          "تصريف تالت عادي",
+          "التصريف الثالث عادي",
           "خلّت (Ersatzinfinitiv)",
           "مضارع أنتم"
         ],
@@ -8022,7 +8022,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "ماضي بسيط",
           "تستشير (تخلّي حد ينصحها)",
-          "تصريف تالت",
+          "التصريف الثالث",
           "مضارع أنتم"
         ],
         "correct": 1,
@@ -8952,7 +8952,7 @@ export const KURS_B2: KursLektion[] = [
           "فعل haben",
           "تُحدَّث (Passiv + مصدر)",
           "مضارع",
-          "تصريف تالت"
+          "التصريف الثالث"
         ],
         "correct": 1,
         "whyWrong": [
