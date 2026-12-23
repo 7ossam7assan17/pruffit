@@ -1877,7 +1877,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur Tee in sehr kleinen Gläsern"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل ممنوع، لكن زجاجات المياه المقفولة مسموحة.",
+        "explanation_ar": "الأكل ممنوع، لكن زجاجات المياه المغلقة مسموحة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -4005,7 +4005,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Geschlossene Schuhe und Schutzbrille"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مطلوب حذاء مقفول وملابس غير فضفاضة ونظارة حماية.",
+        "explanation_ar": "مطلوب حذاء مغلق وملابس غير فضفاضة ونظارة حماية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

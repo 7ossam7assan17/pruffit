@@ -194,7 +194,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أثناء التنظيف من تسعة لإحدى عشر المطبخ يكون مقفول.",
+        "explanation_ar": "أثناء التنظيف من تسعة لإحدى عشر المطبخ يكون مغلق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -996,7 +996,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Immer am Sonntag am Nachmittag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسبح مقفول كل يوم إثنين للتنظيف.",
+        "explanation_ar": "المسبح مغلق كل يوم إثنين للتنظيف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2502,7 +2502,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur im Sommer dürfen sie zu sein"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم الشبابيك تفضل مقفولة طول ما في مزيكا.",
+        "explanation_ar": "لازم الشبابيك تفضل مغلقة طول ما في مزيكا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

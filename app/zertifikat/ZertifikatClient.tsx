@@ -139,7 +139,7 @@ export default function ZertifikatClient() {
                               ok ? "border-[#8a6a1f] text-[#8a6a1f]" : "border-[#d9c690] text-[#8a7440]"
                             }`}
                           >
-                            {ok ? "شهادة مفتوحة" : "ما زالت مقفولة"}
+                            {ok ? "شهادة مفتوحة" : "ما زالت مغلقة"}
                           </span>
                         </div>
 

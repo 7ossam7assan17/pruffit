@@ -2646,7 +2646,7 @@ export const KURS_B2: KursLektion[] = [
           "",
           "Grundbetrag هذا المبلغ الأصلي قبل الفوائد أو الإضافات",
           "Nebenkonto حساب ثانوي منفصل",
-          "Festgeld هذا استثمار مقفول لمدة محددة"
+          "Festgeld هذا استثمار مغلق لمدة محددة"
         ],
         "typ": "wort"
       },

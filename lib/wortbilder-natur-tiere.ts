@@ -24,7 +24,7 @@ export const WORTBILDER_NATUR = makeWortbilder("natur", [
   ["wurzel", "Wurzel", "die", "Wurzeln", "جذر", "B1", "Die Wurzeln dieses Baumes reichen tief in den Boden.", "جذور هذه الشجرة واصلة إلى عمق كبير في الأرض."],
   ["flussdelta", "Flussdelta", "das", "Flussdeltas", "دلتا النهر", "B2", "Im Flussdelta teilt sich der Fluss in mehrere Arme.", "في الدلتا يتفرّع النهر إلى عدة فروع."],
   ["gletscher", "Gletscher", "der", "Gletscher", "نهر جليدي", "B2", "Der Gletscher zieht sich seit Jahren zurück.", "النهر الجليدي يتراجع منذ سنوات."],
-  ["gebirgspass", "Gebirgspass", "der", "Gebirgspässe", "ممر جبلي", "B2", "Der Gebirgspass bleibt im Winter oft gesperrt.", "الممر الجبلي يبقى مقفولًا كثيرًا في الشتاء."],
+  ["gebirgspass", "Gebirgspass", "der", "Gebirgspässe", "ممر جبلي", "B2", "Der Gebirgspass bleibt im Winter oft gesperrt.", "الممر الجبلي يبقى مغلقًا كثيرًا في الشتاء."],
   ["gezeiten", "Gezeiten", "die", "-", "المدّ والجزر", "B2", "Die Gezeiten bestimmen, wann das Watt frei liegt.", "المدّ والجزر يحددان متى تظهر أرض الساحل."],
 ]);
 

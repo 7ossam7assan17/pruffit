@@ -1079,7 +1079,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Montag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المتحف مقفول يوم الاثنان فقط.",
+        "explanation_ar": "المتحف مغلق يوم الاثنين فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1663,7 +1663,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Sonntag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المغسلة مقفولة يوم الأحد فقط.",
+        "explanation_ar": "المغسلة مغلقة يوم الأحد فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

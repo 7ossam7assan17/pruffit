@@ -332,7 +332,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Am Samstag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المخبز مقفول يوم الأحد فقط.",
+        "explanation_ar": "المخبز مغلق يوم الأحد فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]

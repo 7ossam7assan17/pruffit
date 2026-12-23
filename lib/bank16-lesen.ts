@@ -1171,7 +1171,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es ist immer am Freitag zu dort"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم الأربعاء المبنى مقفول.",
+        "explanation_ar": "يوم الأربعاء المبنى مغلق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1625,7 +1625,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Immer am Freitag und am Samstag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المكتبة مقفولة يومي الأحد والإثنين.",
+        "explanation_ar": "المكتبة مغلقة يومي الأحد والإثنين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -4123,7 +4123,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sicher unten auf dem freien Boden"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشروبات المفتوحة ممنوعة على الميكسر، لكن الزجاجات المقفولة على الأرض مسموحة.",
+        "explanation_ar": "المشروبات المفتوحة ممنوعة على الميكسر، لكن الزجاجات المغلقة على الأرض مسموحة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]

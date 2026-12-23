@@ -2015,7 +2015,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدرس يتلغي أحيانًا لو الباص اتأخر أو المسبح مقفول.",
+        "explanation_ar": "الدرس يتلغي أحيانًا لو الباص اتأخر أو المسبح مغلق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2377,7 +2377,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Herd und Kaffeemaschine"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم تتأكد إن البوتاجاز وماكينة القهوة مقفولين.",
+        "explanation_ar": "لازم تتأكد إن البوتاجاز وماكينة القهوة مغلقين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -2435,7 +2435,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Offene Kaffeebecher drin"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسموح إزازات الرياضة المقفولة فقط.",
+        "explanation_ar": "المسموح إزازات الرياضة المغلقة فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

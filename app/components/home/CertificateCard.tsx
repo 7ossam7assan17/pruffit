@@ -42,7 +42,7 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         </p>
         <span className="inline-flex items-center gap-2 rounded-md border border-[var(--line)] px-2 py-2 text-xs font-normal text-[var(--muted)]">
           <Icon name="lock" className="h-3.5 w-3.5" strokeWidth={1.4} />
-          {unlocked ? "مفتوحة" : "مقفولة"}
+          {unlocked ? "مفتوحة" : "مغلقة"}
         </span>
       </div>
     </Link>
