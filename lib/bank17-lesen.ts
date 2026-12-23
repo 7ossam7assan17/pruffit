@@ -1511,7 +1511,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Vier Personen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "البدال يشيل شخصين بالكتير.",
+        "explanation_ar": "البدّال يحمل شخصين كحد أقصى.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

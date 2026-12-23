@@ -1019,7 +1019,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-sm text-slate-600">
-            كل نص يشتغل مرتين بالكتير، زي الامتحان. وقت الاستماع كله {MODULE_MINUTES.hoeren} دقيقة.
+            كل نص يشتغل مرتين كحد أقصى، زي الامتحان. وقت الاستماع كله {MODULE_MINUTES.hoeren} دقيقة.
           </p>
           <p className="text-xs text-slate-500">
             إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على 4 أجزاء.

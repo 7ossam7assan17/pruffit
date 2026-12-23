@@ -2481,7 +2481,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Höchstens zwölf Personen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العدد محدود لعشرة أشخاص بالكتير.",
+        "explanation_ar": "العدد محدود لعشرة أشخاص كحد أقصى.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -2645,7 +2645,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zehn Teilnehmer"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العدد محدود لتمن أماكن بالكتير.",
+        "explanation_ar": "العدد محدود لتمن أماكن كحد أقصى.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

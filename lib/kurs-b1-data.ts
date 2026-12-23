@@ -2069,7 +2069,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie hat viele Lösungen versucht.",
-            "ar": "هي حاولت حلول كتيرة."
+            "ar": "حاولت حلولًا كثيرة."
           }
         ]
       },
@@ -2567,7 +2567,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Universität bietet viele interessante Seminare an.",
-            "ar": "الجامعة بتقدّم سيمينارات كتيرة مشوّقة."
+            "ar": "الجامعة بتقدّم سيمينارات كثيرة مشوّقة."
           },
           {
             "de": "Das Amt erkennt mein Zeugnis offiziell an.",

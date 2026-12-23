@@ -1350,7 +1350,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Maximal zwölf Personen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العدد محدود لعشرة أشخاص بالكتير.",
+        "explanation_ar": "العدد محدود لعشرة أشخاص كحد أقصى.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1502,7 +1502,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Vierundzwanzig Stunden vorher"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإلغاء قبل الميعاد بـ ٢٤ ساعة بالكتير من خلال الرابط.",
+        "explanation_ar": "الإلغاء قبل الميعاد بـ ٢٤ ساعة كحد أقصى من خلال الرابط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1992,7 +1992,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Zehn Werktage vorher"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الإلغاء بدون رسوم قبلها بخمس أيام عمل بالكتير.",
+        "explanation_ar": "الإلغاء بدون رسوم قبلها بخمس أيام عمل كحد أقصى.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       }
     ]
@@ -2997,7 +2997,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترحوا الاجتماعات الداخلية تبقى نص ساعة بالكتير.",
+        "explanation_ar": "اقترحوا الاجتماعات الداخلية تبقى نص ساعة كحد أقصى.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       }
     ]
@@ -3260,7 +3260,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Achtzig Plätze"
         ],
         "correctIndex": 0,
-        "explanation_ar": "القاعة تشيل ستين شخص بالكتير.",
+        "explanation_ar": "القاعة تشيل ستين شخص كحد أقصى.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3940,7 +3940,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Erst am nächsten Morgen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التنضيف قبل معاد القفل بربع ساعة بالكتير.",
+        "explanation_ar": "التنضيف قبل معاد القفل بربع ساعة كحد أقصى.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
