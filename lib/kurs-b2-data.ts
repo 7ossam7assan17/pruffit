@@ -7088,7 +7088,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الاثنان التانيين تبع صديق B وأخته",
+          "الاثنان الآخران لصديق B وأخته",
           "أخوها هو الذي يتدرب كفني أسنان",
           "أخوها هو الذي يتدرب كفني أسنان",
           ""
@@ -7274,7 +7274,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wann erreiche ich ihn besser?",
-          "ar": "أقدر أوصله متى أحسن؟"
+          "ar": "متى أفضل وقت للوصول؟"
         },
         {
           "speaker": "B",

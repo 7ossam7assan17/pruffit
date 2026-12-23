@@ -3049,7 +3049,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kostet genau zwei Euro extra"
         ],
         "correctIndex": 0,
-        "explanation_ar": "استخدام الساونا داخل في الاشتراك العادي، لكن الفوطة تجيبها أو تأجرها باتنين يورو.",
+        "explanation_ar": "استخدام الساونا مشمول في الاشتراك العادي، لكن المنشفة تجلبها أو تستأجرها بيوروين.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3095,7 +3095,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur im Büro gegenüber an der Kasse"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدفع يتم فقط بدون كاش بالبطاقة أو الهاتف على الشاشة.",
+        "explanation_ar": "يتم الدفع فقط بالبطاقة أو الهاتف على الشاشة، دون نقد.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

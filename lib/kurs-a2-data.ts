@@ -422,7 +422,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Halle zwei, Schalter vier.", ar: "صالة اثنين، شباك أربعة." },
         { speaker: "B", de: "Danke. Wie viel Gepäck darf ich mitnehmen?", ar: "ما شكراً. أقدر آخد شنط قد؟" },
         { speaker: "A", de: "Dreiundzwanzig Kilo.", ar: "ثلاثة وعشرين كيلو." },
-        { speaker: "B", de: "Und wann beginnt das Boarding?", ar: "والطيران يبدأ متى؟" },
+        { speaker: "B", de: "Und wann beginnt das Boarding?", ar: "ومتى يبدأ الطيران؟" },
         { speaker: "A", de: "Um vierzehn Uhr dreißig.", ar: "الساعة الثانية واثنتين وثلاثين بعد الظهر." },
         { speaker: "B", de: "Vielen Dank!", ar: "شكراً جزيلاً!" },
         { speaker: "A", de: "Gute Reise!", ar: "رحلة سعيدة!" },
