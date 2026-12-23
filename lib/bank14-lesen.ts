@@ -1935,7 +1935,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer mittwochs und freitags"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مواعيد الدورة الجديدةة الأربعاء والجمعة من سبعة لتمانية ليلًا.",
+        "explanation_ar": "مواعيد الدورة الجديدة الأربعاء والجمعة من سبعة لتمانية ليلًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
