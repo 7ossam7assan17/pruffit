@@ -1352,7 +1352,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سيرجعوا البيت يوم الاثنان.",
+        "explanation_ar": "سيعودون إلى البيت يوم الاثنين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       }
     ]

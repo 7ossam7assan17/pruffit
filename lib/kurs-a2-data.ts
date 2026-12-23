@@ -742,7 +742,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Wann ist die Hochzeit?", ar: "الفرح متى؟" },
         { speaker: "B", de: "Im Juni, in einem kleinen Garten.", ar: "في يونيو، في جنينة صغيرة." },
         { speaker: "A", de: "Wie viele Gäste kommen?", ar: "كم ضيف سيأتي؟" },
-        { speaker: "B", de: "Nur die Familie, etwa dreißig.", ar: "العيلة فقط، حوالي ثلاثين." },
+        { speaker: "B", de: "Nur die Familie, etwa dreißig.", ar: "العائلة فقط، حوالي ثلاثين." },
         { speaker: "A", de: "Braucht ihr Hilfe?", ar: "محتاجين مساعدة؟" },
         { speaker: "B", de: "Ja, beim Kochen.", ar: "نعم، في الطبخ." },
         { speaker: "A", de: "Dann komme ich am Freitag.", ar: "يبقى سأجلب الجمعة." },

@@ -625,7 +625,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ١ — في الدورة",
         bild: "/szenen/a1-07a.webp",
         zeilen: [
-        { speaker: "A", de: "Guten Morgen! Wann fängt der Deutschkurs heute an?", ar: "صباح الخير! دورة الألماني يبدأ متى اليوم؟" },
+        { speaker: "A", de: "Guten Morgen! Wann fängt der Deutschkurs heute an?", ar: "صباح الخير! متى تبدأ دورة الألمانية اليوم؟" },
         { speaker: "B", de: "Um neun Uhr. Wir haben heute eine wichtige Aufgabe im Buch.", ar: "الساعة تسعة. عندنا اليوم تمرين مهم في الكتاب." },
         { speaker: "A", de: "Macht ihr auch eine Prüfung am Ende vom Kurs?", ar: "هل ستجرون امتحانًا أيضًا في آخر الدورة؟" },
         { speaker: "B", de: "Ja, nächste Woche! Unser Lehrer übt oft das Sprechen mit uns.", ar: "نعم، الأسبوع القادم! مدرسنا يتمرن معنا كثيرًا على الكلام." },
@@ -1280,7 +1280,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Natürlich! Damit können Sie überall günstig einkaufen oder bar zahlen.", ar: "طبعًا! به تستطيع أن تتسوق بسعر جيد في أي مكان أو أن تدفع نقدًا." },
         { speaker: "A", de: "Wunderbar! Wie viel kostet die Karte pro Jahr?", ar: "رائع! كم تكلف البطاقة في السنة؟" },
         { speaker: "B", de: "Die Karte ist für Jugendliche kostenlos. Für andere kostet sie wenig.", ar: "البطاقة مجانية للشباب. وللباقي تكلف قليلًا." },
-        { speaker: "A", de: "Darf ich kurz fragen: Wo liegt die Toilette hier?", ar: "ممكن أسأل بسرعة: التواليت أين هنا؟" },
+        { speaker: "A", de: "Darf ich kurz fragen: Wo liegt die Toilette hier?", ar: "هل يمكنني أن أسأل بسرعة: أين التواليت هنا؟" },
         { speaker: "B", de: "Dort hinten links. Und gehen Sie danach nicht eilig zurück!", ar: "هناك في الخلف على اليسار. ولا تتعجل في العودة!" },
       ],
       },

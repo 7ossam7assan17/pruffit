@@ -133,7 +133,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-01": {
     0: [{ de: "Sie bewirbt sich um einen Platz im Kurs.", ar: "هي تتقدم على مقعد في الدورة." }],
     1: [{ de: "Wir haben den ganzen Tag gearbeitet.", ar: "عملنا طوال اليوم." }],
-    2: [{ de: "Seit wann wohnst du in Berlin?", ar: "ساكن في برلين من متى؟" }],
+    2: [{ de: "Seit wann wohnst du in Berlin?", ar: "منذ متى تسكن في برلين؟" }],
     3: [{ de: "Ich bleibe zu Hause, weil ich krank bin.", ar: "سأجلس في البيت لأنني مريض." }],
   },
   "a2-02": {

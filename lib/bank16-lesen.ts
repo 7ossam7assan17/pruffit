@@ -258,7 +258,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ستجيبه معاها الدورة يوم الثلاثاء.",
+        "explanation_ar": "تستطيع سارة رؤية المعطف يوم الثلاثاء.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]

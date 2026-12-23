@@ -2099,7 +2099,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "نفرق بين Kontoführungsgebühr (رسوم إدارة الحساب)، وZinsentwicklung (تطور أسعار الفائدة)، وGuthabenzins (فايدة الرصيد).",
+        "punktAr": "نفرق بين Kontoführungsgebühr (رسوم إدارة الحساب)، وZinsentwicklung (تطور أسعار الفائدة)، وGuthabenzins (فائدة الرصيد).",
         "beispiele": [
           {
             "de": "Der Guthabenzins hängt von der Zinsentwicklung ab.",
