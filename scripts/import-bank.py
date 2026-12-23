@@ -1,4 +1,4 @@
-"""Check and convert a Gemini-generated question bank into PrüfFit's TS data files.
+"""Check and convert a Gemini-generated question bank into PrüFit's TS data files.
 
 Input:  pruffit-bank-2000.json (the shape the Gemini prompt asks for)
 Output: lib/bank-<section>.ts, plus a printed report

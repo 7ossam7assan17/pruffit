@@ -1,5 +1,5 @@
 // A second extra set of listening texts: five B1 and five B2, written for
-// PrüfFit on the exam's own pattern. Every text has its own recording in
+// PrüFit on the exam's own pattern. Every text has its own recording in
 // public/audio/hoeren; nothing here repeats a text from the banks above.
 import type { HoerenText } from "./hoeren-data";
 

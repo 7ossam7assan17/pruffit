@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import ZertifikatClient from "./ZertifikatClient";
 
 export const metadata: Metadata = {
-  title: "شهادة PrüfFit",
+  title: "شهادة PrüFit",
   description:
-    "شهادة PrüfFit لجاهزية امتحان جوته B1: تصدر حين تصل إلى 60 من 100 في الأجزاء الأربعة. تقدير جاهزية من منصة تدريب مستقلة، لا شهادة رسمية من معهد جوته.",
+    "شهادة PrüFit لجاهزية امتحان جوته B1: تصدر حين تصل إلى 60 من 100 في الأجزاء الأربعة. تقدير جاهزية من منصة تدريب مستقلة، لا شهادة رسمية من معهد جوته.",
 };
 
 export default function ZertifikatPage() {

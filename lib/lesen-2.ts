@@ -1,4 +1,4 @@
-// Model 2 reading paper, written for PrüfFit in the official five-part
+// Model 2 reading paper, written for PrüFit in the official five-part
 // structure. Nothing here repeats a text or a question from model 1.
 import type { ReadingPart } from "./lesen-data";
 

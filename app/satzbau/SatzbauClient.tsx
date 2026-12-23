@@ -175,7 +175,7 @@ export default function SatzbauClient() {
       <header className="relative border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-4">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
+          <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüFit</Link>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/grammatik" className="hover:text-[var(--green)]">خريطة القواعد</Link>
             <Link href="/fortschritt" className="hover:text-[var(--green)]">تقدمي</Link>

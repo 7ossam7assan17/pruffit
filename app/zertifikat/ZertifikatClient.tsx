@@ -60,7 +60,7 @@ function serialFor(name: string, level: string, day: string, values: Record<stri
 
 export default function ZertifikatClient() {
   const [parts, setParts] = useState<Record<string, number | null> | null>(null);
-  const [name, setName] = useState("طالب PrüfFit");
+  const [name, setName] = useState("طالب PrüFit");
   const [level, setLevel] = useState<"B1" | "B2">("B1");
 
   useEffect(() => {
@@ -87,8 +87,8 @@ export default function ZertifikatClient() {
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white print:hidden">
         <div className="mx-auto flex min-h-14 max-w-3xl flex-wrap items-center justify-between gap-2 px-4 py-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
-          <Link href="/" className="text-lg font-bold text-[var(--green)]">PrüfFit</Link>
-          <span className="rounded-full bg-[var(--icon-bg)] px-4 py-2 text-xs font-medium text-[var(--green)]">شهادة PrüfFit</span>
+          <Link href="/" className="text-lg font-bold text-[var(--green)]">PrüFit</Link>
+          <span className="rounded-full bg-[var(--icon-bg)] px-4 py-2 text-xs font-medium text-[var(--green)]">شهادة PrüFit</span>
         </div>
       </header>
 
@@ -108,7 +108,7 @@ export default function ZertifikatClient() {
 
               <div className="relative print:flex-1">
                 <div className="text-center">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.42em] text-[#8a7440]">PrüfFit</p>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.42em] text-[#8a7440]">PrüFit</p>
                   <h1 className="mt-5 text-[27px] font-normal leading-snug tracking-tight text-slate-900">{`شهادات جاهزية امتحان جوته B1`}</h1>
                   <div className="mx-auto mt-5 h-px w-20 bg-[#d9c690]" />
                   <p className="mt-6 text-xs font-normal text-[#8a7440]">
@@ -200,7 +200,7 @@ export default function ZertifikatClient() {
                     </svg>
                     <div className="mx-auto mt-1 h-px w-48 bg-[#c9b273]" />
                     <p className="mt-2 text-xs font-normal text-slate-600">توقيع الطالب — {name}</p>
-                    <p className="mt-1 text-xs font-normal text-[#8a7440]">عن منصة PrüfFit — تدريب مستقل</p>
+                    <p className="mt-1 text-xs font-normal text-[#8a7440]">عن منصة PrüFit — تدريب مستقل</p>
                   </div>
 
                   <div className="flex justify-start">
@@ -224,7 +224,7 @@ export default function ZertifikatClient() {
 
             <p className="mt-4 text-center text-xs text-slate-500 print:hidden">
               تريد أن ترى كل محاولاتك؟ صفحة{" "}
-              <Link href="/fortschritt" className="font-bold text-[var(--green)] underline">تقدمي</Link> فيها درجة PrüfFit وكل جزء.
+              <Link href="/fortschritt" className="font-bold text-[var(--green)] underline">تقدمي</Link> فيها درجة PrüFit وكل جزء.
             </p>
           </>
         )}

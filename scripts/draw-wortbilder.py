@@ -1,4 +1,4 @@
-"""Compact original SVG scenes in the PrüfFit picture-card palette."""
+"""Compact original SVG scenes in the PrüFit picture-card palette."""
 from pathlib import Path
 
 DEST = Path('public/wortbilder')

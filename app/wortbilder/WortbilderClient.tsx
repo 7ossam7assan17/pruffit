@@ -108,7 +108,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
           <div className="flex items-center gap-2">
             <div className="min-[1025px]:hidden"><MobileMenu /></div>
-            <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
+            <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüFit</Link>
           </div>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/karten" className="hover:text-[var(--green)]">بطاقاتي</Link>

@@ -12,7 +12,7 @@ import { PLAN_WORDS } from "@/lib/plan-index";
 import HomeAccountLinks from "@/app/components/HomeAccountLinks";
 
 export const metadata: Metadata = {
-  title: "PrüfFit — خطتك اليوم",
+  title: "PrüFit — خطتك اليوم",
   description:
     `منصة التدريب على امتحان جوته B1 و B2: خطة يومية، دروس، قراءة واستماع، تصحيح كتابة بالعربية، وقاموس ${PLAN_WORDS.length} كلمة.`,
 };

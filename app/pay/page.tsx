@@ -7,7 +7,7 @@ import { MANUAL_PAYMENT, SUBSCRIPTION_PLAN } from "@/lib/plans";
 import CopyWallet from "./CopyWallet";
 
 export const metadata: Metadata = {
-  title: "اشترك في PrüfFit",
+  title: "اشترك في PrüFit",
   description: "رابط الدفع: تحويل فودافون كاش، وبعدها كود تفعيل يفتح كل الامتحانات والتصحيح.",
 };
 
@@ -26,7 +26,7 @@ export default function PayPage() {
     <main dir="rtl" className="mx-auto max-w-2xl px-4 py-10">
       <PageIntro
         kicker="ABO"
-        title="اشترك في PrüfFit"
+        title="اشترك في PrüFit"
         lead="دفعة واحدة لثلاثة أشهر تفتح كل شيء دون حد يومي."
       />
 

@@ -14,7 +14,7 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
           <p className="text-xs font-normal tracking-[0.28em] text-[var(--gold-ink)]">PRÜFFIT</p>
-          <h3 className="mt-2 text-2xl font-bold text-[var(--ink)]">شهادة PrüfFit</h3>
+          <h3 className="mt-2 text-2xl font-bold text-[var(--ink)]">شهادة PrüFit</h3>
           <p className="mt-2 text-sm font-normal text-[var(--muted)]">
             جاهزية امتحان جوته <span dir="ltr">B1</span>
           </p>
@@ -32,7 +32,7 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         <span className="text-left text-[var(--ink)]">—</span>
         <span>التاريخ</span>
         <span className="text-left text-[var(--ink)]">يوم ما تعدّي</span>
-        <span>درجة PrüfFit</span>
+        <span>درجة PrüFit</span>
         <span className="text-left text-[var(--ink)]">60 من 100 أو أكثر</span>
       </div>
 

@@ -756,7 +756,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
     <main dir="rtl" className="mx-auto max-w-4xl px-4 py-8" {...(proctorActive ? { "data-exam-paper": "" } : {})}>
       <div className="mb-4 flex items-center justify-between gap-4">
         <Link href="/" className="inline-flex min-h-11 items-center font-bold text-[var(--green)] text-lg">
-          PrüfFit
+          PrüFit
         </Link>
         {stage !== "intro" ? (
           <span className="text-xs text-slate-500">الامتحان بالوقت — اترك الصفحة مفتوحة حتى تنتهي.</span>
@@ -1378,12 +1378,12 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
             <p>
-              درجة PrüfFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — هذه
+              درجة PrüFit: <span className="font-mono">{average === null ? "—" : `${average} من 100`}</span> — هذه
               متوسط أجزائك، وحد النجاح الرسمي 60 من 100 في كل جزء على حدة.
             </p>
             <p className="mt-2 text-xs text-slate-500">
               وصل 60 في الأجزاء الأربعة وستفتح{" "}
-              <a href="/zertifikat" className="font-bold text-[var(--green)] underline">شهادة PrüfFit</a>.
+              <a href="/zertifikat" className="font-bold text-[var(--green)] underline">شهادة PrüFit</a>.
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">

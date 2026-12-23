@@ -6,7 +6,7 @@ export default function SiteFooter() {
   return (
     <footer dir="rtl" className="mt-10 border-t border-[var(--line)] bg-[var(--card)]">
       <div className="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-5 text-[var(--ink-soft)]">
-        <p className="text-[13px]">PrüfFit — منصة تدريب مستقلة، غير تابعة لمعهد جوته.</p>
+        <p className="text-[13px]">PrüFit — منصة تدريب مستقلة، غير تابعة لمعهد جوته.</p>
         <div className="footer-contact flex flex-col items-start gap-1 text-xs leading-5">
           <span>بنها، محافظة القليوبية، مصر</span>
           <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="hover:underline">

@@ -53,7 +53,7 @@ export default function SiteHeader({
                 : "text-lg text-[#1f5c4a]"
           }`}
         >
-          PrüfFit
+          PrüFit
         </Link>
 
         {/* Wide screen: five items, three of them menus. */}

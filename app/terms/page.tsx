@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "شروط الاستخدام",
-  description: "شروط استخدام منصة PrüfFit للتدريب على امتحان جوته B1 وB2.",
+  description: "شروط استخدام منصة PrüFit للتدريب على امتحان جوته B1 وB2.",
 };
 
 export default function TermsPage() {
@@ -13,7 +13,7 @@ export default function TermsPage() {
 
       <h2 className="mt-8 text-lg font-semibold text-slate-900">١. ما هذه المنصة</h2>
       <p className="mt-2">
-        PrüfFit منصة تدريب مستقلة على امتحان اللغة الألمانية بمستويي B1 وB2. نحن لسنا معهد جوته،
+        PrüFit منصة تدريب مستقلة على امتحان اللغة الألمانية بمستويي B1 وB2. نحن لسنا معهد جوته،
         ولسنا مرتبطين به، ولا تصدر أي شهادة من هنا. النصوص والتمارين على الموقع مكتوبة
         بأنفسنا على نمط الامتحان، وليست نسخًا من امتحانات جوته الرسمية.
       </p>

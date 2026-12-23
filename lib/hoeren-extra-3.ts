@@ -1,5 +1,5 @@
 // A fourth practice set of listening texts: five B1 and five B2, written on the
-// exam's own pattern for PrüfFit. Every topic is new; nothing here repeats a
+// exam's own pattern for PrüFit. Every topic is new; nothing here repeats a
 // text from the banks above. Recordings live in public/audio/hoeren.
 import type { HoerenText } from "./hoeren-data";
 

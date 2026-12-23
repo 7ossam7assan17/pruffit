@@ -224,7 +224,7 @@ export default function FortschrittClient() {
                   </span>
                 </div>
                 <div className="flex-1">
-                  <p className="font-bold mb-2">درجة PrüfFit (تقدير من تدريبك)</p>
+                  <p className="font-bold mb-2">درجة PrüFit (تقدير من تدريبك)</p>
                   <p className="text-xs text-slate-500 leading-relaxed">
                     محسوبة من {results.length} محاولة تدريب مسجلة عندك: كل قسم بوزن متساوي (٢٥٪)، والأقسام التي عندك
                     فيها نتائج فقط هي الداخلة في الحساب. لا يوجد رقم متألّف — وهذا تقدير من تدريب، لا تنبؤ بنتيجة
@@ -234,7 +234,7 @@ export default function FortschrittClient() {
                     href="/zertifikat"
                     className="mt-2 inline-block text-xs font-bold text-[var(--green)] underline"
                   >
-                    شهادة PrüfFit — تتفتح عند ٦٠ في الأجزاء الأربعة
+                    شهادة PrüFit — تتفتح عند ٦٠ في الأجزاء الأربعة
                   </Link>
                   {results.length < MIN_ATTEMPTS && (
                     <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">

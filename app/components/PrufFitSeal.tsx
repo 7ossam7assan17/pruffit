@@ -1,4 +1,4 @@
-// The seal that closes a PrüfFit certificate. Everything is vector: gradients,
+// The seal that closes a PrüFit certificate. Everything is vector: gradients,
 // strokes and text placed along the rim, so the browser print dialog draws it
 // sharp instead of dropping in a picture. The rim text is placed one word (Arabic)
 // or one letter (Latin) at a time and rotated around the centre, because a text
@@ -29,7 +29,7 @@ export default function PrufFitSeal({ level }: { level: "B1" | "B2" }) {
     <svg
       viewBox="0 0 200 200"
       role="img"
-      aria-label={`PrüfFit Trainingszertifikat ${level}`}
+      aria-label={`PrüFit Trainingszertifikat ${level}`}
       className="h-[150px] w-[150px] shrink-0 print:h-[32mm] print:w-[32mm]"
       style={{ printColorAdjust: "exact", WebkitPrintColorAdjust: "exact" }}
     >
@@ -120,7 +120,7 @@ export default function PrufFitSeal({ level }: { level: "B1" | "B2" }) {
         fill="#6b4d0c"
         fontFamily="Georgia, 'Times New Roman', serif"
       >
-        PrüfFit
+        PrüFit
       </text>
       <line x1="68" y1="104" x2="132" y2="104" stroke="#8f6a10" strokeOpacity="0.5" strokeWidth="0.9" />
       <text x={CX} y="126" textAnchor="middle" fontSize="19" fontWeight="800" fill="#6b4d0c" letterSpacing="1.5">

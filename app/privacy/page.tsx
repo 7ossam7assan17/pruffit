@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "الخصوصية",
-  description: "ما البيانات التي يحفظها PrüfFit، ولماذا، ومن يراها.",
+  description: "ما البيانات التي يحفظها PrüFit، ولماذا، ومن يراها.",
 };
 
 export default function PrivacyPage() {

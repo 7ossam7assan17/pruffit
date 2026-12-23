@@ -30,7 +30,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
     <div className="rounded-lg border border-slate-200 bg-white p-6 sm:p-6">
       <div className="flex items-end justify-between gap-4">
         <div>
-          <p className="text-sm font-normal text-slate-500">درجة PrüfFit</p>
+          <p className="text-sm font-normal text-slate-500">درجة PrüFit</p>
           <p className="mt-2 text-[2.5rem] font-bold leading-none text-slate-900">
             <span dir="ltr">{score} / 100</span>
           </p>

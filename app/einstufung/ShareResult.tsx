@@ -48,7 +48,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     ctx.textAlign = "right";
     ctx.fillStyle = "#ffffff";
     ctx.font = "bold 64px Cairo, system-ui, sans-serif";
-    ctx.fillText("PrüfFit", 980, 150);
+    ctx.fillText("PrüFit", 980, 150);
 
     ctx.font = "bold 52px Cairo, system-ui, sans-serif";
     ctx.fillStyle = "rgba(255,255,255,0.85)";
@@ -118,7 +118,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     }
   }, [shareUrl]);
 
-  const whatsapp = `https://wa.me/?text=${encodeURIComponent(`مستواي في اختبار تحديد المستوى ${level} على PrüfFit: ${shareUrl()}`)}`;
+  const whatsapp = `https://wa.me/?text=${encodeURIComponent(`مستواي في اختبار تحديد المستوى ${level} على PrüFit: ${shareUrl()}`)}`;
 
   return (
     <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">

@@ -8,7 +8,7 @@ import { SCHREIBEN_TASKS } from "@/lib/schreiben-data";
 import "./vorschau.css";
 
 export const metadata: Metadata = {
-  title: "عينة التصميم — PrüfFit",
+  title: "عينة التصميم — PrüFit",
   robots: { index: false, follow: false },
 };
 

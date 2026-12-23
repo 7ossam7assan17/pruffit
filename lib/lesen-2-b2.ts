@@ -1,4 +1,4 @@
-// Model 2 reading paper for B2, five parts, written for PrüfFit in the exam
+// Model 2 reading paper for B2, five parts, written for PrüFit in the exam
 // structure. Nothing repeats model 1.
 import type { ReadingPart } from "./lesen-data";
 

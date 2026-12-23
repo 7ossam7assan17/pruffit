@@ -6,7 +6,7 @@ import { TEXTS } from "@/lib/hoeren-data";
 import "../vorschau.css";
 
 export const metadata: Metadata = {
-  title: "عينة سؤال — PrüfFit",
+  title: "عينة سؤال — PrüFit",
   robots: { index: false, follow: false },
 };
 

@@ -1,4 +1,4 @@
-// New themes for the picture vocabulary, written for PrüfFit in the same shape
+// New themes for the picture vocabulary, written for PrüFit in the same shape
 // as the first eight themes: article, plural, level, Arabic meaning and one
 // German example sentence with its Arabic translation.
 import type { Wortbild } from "./wortbilder-data";

@@ -25,7 +25,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   const correct = pickNumber(params.c, 0, 15);
   const total = pickNumber(params.t, 15, 15);
   const title = `نتيجة اختبار تحديد المستوى: ${level} (${correct}/${total})`;
-  const description = `مستوى ${level} — ${LEVEL_AR[level]} في اختبار تحديد المستوى المجاني على PrüfFit. جرّبه من غير تسجيل.`;
+  const description = `مستوى ${level} — ${LEVEL_AR[level]} في اختبار تحديد المستوى المجاني على PrüFit. جرّبه من غير تسجيل.`;
   return {
     title,
     description,
@@ -43,7 +43,7 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
   return (
     <main dir="rtl" className="mx-auto max-w-xl px-4 py-10">
       <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-[0_18px_40px_-34px_rgba(10,18,32,0.45)]">
-        <p className="text-sm text-slate-500">PrüfFit — اختبار تحديد المستوى</p>
+        <p className="text-sm text-slate-500">PrüFit — اختبار تحديد المستوى</p>
         <p className="mt-4 text-7xl font-extrabold text-[var(--green)]" dir="ltr">{level}</p>
         <p className="mt-2 text-lg font-semibold text-slate-900">{LEVEL_AR[level]}</p>
         <p className="mt-6 text-base text-slate-700">

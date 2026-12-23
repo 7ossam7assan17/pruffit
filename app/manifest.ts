@@ -4,8 +4,8 @@ import type { MetadataRoute } from "next";
 // site, so the home-screen icon and the splash screen never flash the old look.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "PrüfFit — تدريب امتحان جوته",
-    short_name: "PrüfFit",
+    name: "PrüFit — تدريب امتحان جوته",
+    short_name: "PrüFit",
     description: "تدريب على امتحان جوته من A1 لـ B2 بالعربي: تصحيح Schreiben، ونماذج Lesen، وخطة يومية.",
     start_url: "/",
     display: "standalone",

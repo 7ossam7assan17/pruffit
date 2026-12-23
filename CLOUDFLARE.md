@@ -1,4 +1,4 @@
-# نشر PrüfFit على Cloudflare
+# نشر PrüFit على Cloudflare
 
 الريبو متجهّز للنشر على Cloudflare عن طريق OpenNext (`.open-next/worker.js` + أصول ثابتة).
 فيرسل فاضل هو الأساس، والملفات دي زيادة عليه ومش بتأثر على بناء فيرسل.

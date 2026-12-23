@@ -135,7 +135,7 @@ export default function FehlerClient() {
         <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <div className="flex items-center justify-between gap-4">
-            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüfFit</Link>
+            <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüFit</Link>
             <span className="text-xs font-medium bg-rose-50 text-rose-700 min-h-11 min-h-11 px-4 py-2 rounded-full">
             خريطة الأخطاء
             </span>

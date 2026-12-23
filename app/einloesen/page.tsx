@@ -3,7 +3,7 @@ import EinloesenClient from "@/app/components/EinloesenClient";
 
 export const metadata: Metadata = {
   title: "تفعيل كود",
-  description: "فعّل اشتراكك في PrüfFit بكود التفعيل.",
+  description: "فعّل اشتراكك في PrüFit بكود التفعيل.",
   robots: { index: false, follow: false },
 };
 

@@ -1,4 +1,4 @@
-// The stamp that closes a PrüfFit certificate. Everything is vector and drawn
+// The stamp that closes a PrüFit certificate. Everything is vector and drawn
 // with plain strokes and text: no displacement filters and no grain, because a
 // rough edge at 150px just reads as a blurry image instead of a stamp.
 //
@@ -34,7 +34,7 @@ export default function CertStamp({
       width={size}
       height={size}
       role="img"
-      aria-label={`PrüfFit Trainingszertifikat ${level}`}
+      aria-label={`PrüFit Trainingszertifikat ${level}`}
       className={`shrink-0 ${className}`.trim()}
       style={{ transform: `rotate(${tilt}deg)`, printColorAdjust: "exact", WebkitPrintColorAdjust: "exact" }}
       shapeRendering="geometricPrecision"

@@ -1,4 +1,4 @@
-// The PrüfFit score as a dial: the arc fills to the score, the pass line sits at
+// The PrüFit score as a dial: the arc fills to the score, the pass line sits at
 // 60 with its number on it, and the two part scores are marked on the same ring
 // as small ticks. Everything is SVG so it stays sharp and costs no image.
 // It sits on a white card now, so every stroke and label is drawn in ink.
@@ -38,7 +38,7 @@ export default function Gauge({
   return (
     <div className="flex flex-col items-center">
       <div className="relative" style={{ width: SIZE, height: SIZE }}>
-        <svg width={SIZE} height={SIZE} viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`درجة PrüfFit ${score} من 100، وخط النجاح ${target}`}>
+        <svg width={SIZE} height={SIZE} viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`درجة PrüFit ${score} من 100، وخط النجاح ${target}`}>
           <defs>
             <linearGradient id="gaugeFill" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stopColor="#4c8570" />
@@ -98,7 +98,7 @@ export default function Gauge({
         </svg>
 
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-xs font-normal tracking-wide text-[var(--muted)]">درجة PrüfFit</span>
+          <span className="text-xs font-normal tracking-wide text-[var(--muted)]">درجة PrüFit</span>
           <span className="mt-2 text-[2.5rem] font-bold leading-none text-[var(--ink)]">
             <span dir="ltr">{score}</span>
           </span>

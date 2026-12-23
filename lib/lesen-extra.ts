@@ -1,4 +1,4 @@
-// Extra reading practice. Same shape as the official parts, written for PrüfFit;
+// Extra reading practice. Same shape as the official parts, written for PrüFit;
 // none of these texts or questions repeats an existing one. They appear on the
 // practice page only, so the timed exam keeps the official five-part structure.
 import type { ReadingPart } from "./lesen-data";

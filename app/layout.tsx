@@ -40,18 +40,18 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://pruffit.vercel.app"),
   title: {
-    default: "PrüfFit — تدريب امتحان جوته B1 و B2",
-    template: "%s | PrüfFit",
+    default: "PrüFit — تدريب امتحان جوته B1 و B2",
+    template: "%s | PrüFit",
   },
   description: siteDescription,
-  applicationName: "PrüfFit",
+  applicationName: "PrüFit",
   keywords: ["جوته", "Goethe", "B1", "B2", "Schreiben", "Lesen", "امتحان ألماني"],
   openGraph: {
     type: "website",
     locale: "ar_EG",
     url: "https://pruffit.vercel.app",
-    siteName: "PrüfFit",
-    title: "PrüfFit — تدريب امتحان جوته B1 و B2",
+    siteName: "PrüFit",
+    title: "PrüFit — تدريب امتحان جوته B1 و B2",
     description: siteDescription,
     images: [
       {
@@ -59,13 +59,13 @@ export const metadata: Metadata = {
         type: "image/png",
         width: 1200,
         height: 630,
-        alt: "PrüfFit — منصة تدريب لامتحان جوته B1 و B2",
+        alt: "PrüFit — منصة تدريب لامتحان جوته B1 و B2",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PrüfFit — تدريب امتحان جوته B1 و B2",
+    title: "PrüFit — تدريب امتحان جوته B1 و B2",
     description: siteDescription,
     images: ["/og-card.png"],
   },

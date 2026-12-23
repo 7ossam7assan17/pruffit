@@ -1,6 +1,6 @@
 // Writing tasks in the exam style, one per official part, with the points the
 // task must cover and a model answer to compare against. These are practice
-// tasks written for PrüfFit, not the official Goethe Aufgaben.
+// tasks written for PrüFit, not the official Goethe Aufgaben.
 
 export interface SchreibenTask {
   id: string;
