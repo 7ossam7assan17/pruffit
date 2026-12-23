@@ -3865,7 +3865,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Entscheidend ist, dass jedes Treibhausgas und jede unnötige Emission deutlich reduziert werden.",
-          "ar": "الحاسم إن كل غاز من غازات الدفيئة وكل انبعاث ملوش لازمة يقلّوا بوضوح."
+          "ar": "الحاسم أن كل غاز من غازات الدفيئة وكل انبعاث لا لزوم له يقلّون بوضوح."
         },
         {
           "speaker": "A",

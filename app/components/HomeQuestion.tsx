@@ -92,7 +92,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
         </p>
         {correctCount === items.length ? (
           <p className="mt-2 text-sm font-normal leading-7 text-slate-600">
-            كله صح. جرّب ورقة كاملة بالوقت وشوف الفرق.
+            كله صحيح. جرّب ورقة كاملة بالوقت وانظر الفرق.
           </p>
         ) : weakest ? (
           <p className="mt-2 text-sm font-normal leading-7 text-slate-600">

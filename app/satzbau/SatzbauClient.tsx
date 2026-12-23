@@ -187,7 +187,7 @@ export default function SatzbauClient() {
         <PageIntro
           kicker="SATZBAU"
           title="خريطة الجملة الحية"
-          lead="اسحب أجزاء الجملة وشوف الترتيب يُضبط كيف."
+          lead="اسحب أجزاء الجملة وانظر كيف يُضبط الترتيب."
         />
 
         <div className="mt-4 flex flex-wrap gap-2">
@@ -338,7 +338,7 @@ export default function SatzbauClient() {
                 </p>
               </div>
             ) : (
-              <p className="text-sm text-slate-500">حط جزء المكان (an die Wand أو an der Wand) وشوف الحالة تتغير.</p>
+              <p className="text-sm text-slate-500">ضع جزء المكان (an die Wand أو an der Wand) وانظر كيف تتغير الحالة.</p>
             )
           ) : (
             <div className="space-y-2">

@@ -21,7 +21,7 @@ const words: WordRow[] = [
   ["stoff", "Stoff", "der", "Stoffe", "قماش", "B1", "Dieser Stoff ist weich und leicht.", "هذا القماش ناعم وخفيف."],
   ["futter", "Futter", "das", "Futter", "بطانة", "B1", "Das Futter des Mantels ist gerissen.", "بطانة البالطو اتقطعت."],
   ["aermel", "Ärmel", "der", "Ärmel", "كُمّ", "B1", "Kannst du die Ärmel etwas kürzen?", "ممكن تقصّر الأكمام قليلًا؟"],
-  ["pflegeetikett", "Pflegeetikett", "das", "Pflegeetiketten", "تيكت تعليمات الغسيل", "B1", "Auf dem Pflegeetikett steht, wie man das Kleid wäscht.", "تيكت الغسيل مكتوب عليه نغسل الفستان كيف."],
+  ["pflegeetikett", "Pflegeetikett", "das", "Pflegeetiketten", "بطاقة تعليمات الغسيل", "B1", "Auf dem Pflegeetikett steht, wie man das Kleid wäscht.", "بطاقة الغسيل مكتوب عليها كيف نغسل الفستان."],
   ["warnweste", "Warnweste", "die", "Warnwesten", "فيست فسفوري عاكس", "B2", "Bei der Panne zog sie zuerst die Warnweste an.", "لما العربية عطلت، لبست الفيست العاكس الأول."],
   ["schnittmuster", "Schnittmuster", "das", "Schnittmuster", "باترون تفصيل", "B2", "Ich übertrage das Schnittmuster auf den Stoff.", "بنقل الباترون على القماش."],
   ["nahtzugabe", "Nahtzugabe", "die", "Nahtzugaben", "الزيادة التي تُترك للخياطة", "B2", "Lass rund um das Schnittmuster einen Zentimeter Nahtzugabe.", "اترك سنتيمترًا زيادة حول الباترون من أجل الخياطة."],

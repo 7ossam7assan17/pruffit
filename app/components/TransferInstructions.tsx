@@ -39,7 +39,7 @@ export default function TransferInstructions() {
               className="inline-flex items-center gap-2 rounded-lg border border-amber-300 bg-white px-4 py-2 font-mono text-xs font-bold text-amber-900"
             >
               فودافون كاش <span dir="ltr">{MANUAL_PAYMENT.wallet}</span>
-              <span className="font-sans font-normal">{copied === "wallet" ? "اتنسخ" : "انسخ"}</span>
+              <span className="font-sans font-normal">{copied === "wallet" ? "نُسخ" : "انسخ"}</span>
             </button>
           </span>
         </li>

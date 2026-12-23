@@ -26,7 +26,7 @@ export default function CopyWallet({ number }: { number: string }) {
         onClick={() => void copy()}
         className="mt-3 min-h-11 rounded-xl border border-slate-300 bg-white px-4 text-sm font-bold text-slate-800 hover:bg-slate-100"
       >
-        {copied ? "اتنسخ ✓" : "انسخ الرقم"}
+        {copied ? "نُسخ ✓" : "انسخ الرقم"}
       </button>
     </div>
   );

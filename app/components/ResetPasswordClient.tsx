@@ -108,7 +108,7 @@ export default function ResetPasswordClient() {
     <main dir="rtl" className="mx-auto max-w-md px-4 py-16">
       <h1 className="text-2xl font-bold text-slate-900">كلمة سر جديدة</h1>
 
-      {phase === "checking" && <p className="mt-4 text-slate-600">نتأكد من اللينك…</p>}
+      {phase === "checking" && <p className="mt-4 text-slate-600">نتأكد من الرابط…</p>}
 
       {(phase === "expired" || phase === "error") && (
         <div className="mt-4 space-y-4">

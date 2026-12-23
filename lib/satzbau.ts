@@ -263,12 +263,12 @@ const REPARATUR: Familie = {
   kurzAr:
     "جملة فيها مفعول ومكان: الفاعل، الفعل، الزمن، المفعول، وبعدها المكان. جرّب أن تضع المكان قبل المفعول وشاهد الملاحظة التي تظهر.",
   varianten: [
-    baue("reparatur", M5O, { id: "reparatur-1", subjekt: "Der Techniker", verb: "repariert", zeit: "morgen", objekt: "die Heizung", ort: "im Keller", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Keller = im Keller.", hinweise: { "reparatur-1-objekt": "reparieren + Akkusativ، والاسم المؤنث مبيتغيرش: die Heizung." } }),
+    baue("reparatur", M5O, { id: "reparatur-1", subjekt: "Der Techniker", verb: "repariert", zeit: "morgen", objekt: "die Heizung", ort: "im Keller", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Keller = im Keller.", hinweise: { "reparatur-1-objekt": "reparieren + Akkusativ، والاسم المؤنث لا يتغير: die Heizung." } }),
     baue("reparatur", M5O, { id: "reparatur-2", subjekt: "Ich", verb: "kaufe", zeit: "heute", objekt: "einen Tisch", ort: "im Möbelhaus", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Möbelhaus = im Möbelhaus.", hinweise: { "reparatur-2-objekt": "kaufen + Akkusativ، والمذكر يأخذ einen: einen Tisch." } }),
     baue("reparatur", M5O, { id: "reparatur-3", subjekt: "Sie", verb: "sucht", zeit: "heute", objekt: "die Schlüssel", ort: "in der Küche", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in der Küche.", hinweise: { "reparatur-3-objekt": "suchen + Akkusativ، والجمع مبيتغيرش: die Schlüssel." } }),
-    baue("reparatur", M5O, { id: "reparatur-4", subjekt: "Der Hausmeister", verb: "prüft", zeit: "heute", objekt: "die Leitungen", ort: "im Gebäude", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Gebäude = im Gebäude.", hinweise: { "reparatur-4-objekt": "prüfen + Akkusativ، والجمع مبيتغيرش: die Leitungen." } }),
+    baue("reparatur", M5O, { id: "reparatur-4", subjekt: "Der Hausmeister", verb: "prüft", zeit: "heute", objekt: "die Leitungen", ort: "im Gebäude", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Gebäude = im Gebäude.", hinweise: { "reparatur-4-objekt": "prüfen + Akkusativ، والجمع لا يتغير: die Leitungen." } }),
     baue("reparatur", M5O, { id: "reparatur-5", subjekt: "Ich", verb: "finde", zeit: "heute", objekt: "den Schlüssel", ort: "im Auto", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Auto = im Auto.", hinweise: { "reparatur-5-objekt": "finden + Akkusativ، والمذكر يصبح den: den Schlüssel." } }),
-    baue("reparatur", M5O, { id: "reparatur-6", subjekt: "Sie", verb: "kauft", zeit: "morgen", objekt: "das Brot", ort: "im Supermarkt", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Supermarkt = im Supermarkt.", hinweise: { "reparatur-6-objekt": "kaufen + Akkusativ، والمحايد مبيتغيرش: das Brot." } }),
+    baue("reparatur", M5O, { id: "reparatur-6", subjekt: "Sie", verb: "kauft", zeit: "morgen", objekt: "das Brot", ort: "im Supermarkt", ortFall: "Dativ", grundAr: "مكان ثابت (Wo?) → Dativ: in dem Supermarkt = im Supermarkt.", hinweise: { "reparatur-6-objekt": "kaufen + Akkusativ، والمحايد لا يتغير: das Brot." } }),
   ],
 };
 

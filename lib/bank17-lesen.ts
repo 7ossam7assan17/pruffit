@@ -2016,7 +2016,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مكتوب العيادة في الدور الثاني ومن غير أسانسير.",
+        "explanation_ar": "مكتوب أن العيادة في الطابق الثاني ودون مصعد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {

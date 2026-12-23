@@ -539,7 +539,7 @@ export default function PanelClient() {
               </button>
               {copied && (
                 <p className="mt-2 text-xs text-emerald-700">
-                  {copied === "all" ? "اتنسخوا كلهم." : `اتنسخ ${copied}.`}
+                  {copied === "all" ? "نُسخوا كلهم." : `اتنسخ ${copied}.`}
                 </p>
               )}
             </div>

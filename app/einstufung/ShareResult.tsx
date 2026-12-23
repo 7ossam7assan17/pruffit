@@ -112,7 +112,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     const url = shareUrl();
     try {
       await navigator.clipboard.writeText(url);
-      setNote("اللينك اتنسخ.");
+      setNote("نُسخ الرابط.");
     } catch {
       setNote(url);
     }
