@@ -1118,7 +1118,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "reparieren", ich: "repariere", du: "reparierst", er: "repariert", wir: "reparieren", ihr: "repariert", sie: "reparieren" },
     ],
     fragen: [
-      { q: "Wie viele ___ sind es heute? Es sind zwanzig!", options: ["Hund", "Grad", "Wind", "Test"], optionsAr: ["كلب", "درجة", "ريح", "الاختبار"], correct: 1, whyWrong: ["هذا الكلب", "", "هذا الهوا", "هذا الاختبار"], typ: "wort" },
+      { q: "Wie viele ___ sind es heute? Es sind zwanzig!", options: ["Hund", "Grad", "Wind", "Test"], optionsAr: ["كلب", "درجة", "ريح", "الاختبار"], correct: 1, whyWrong: ["هذا الكلب", "", "هذا الهواء", "هذا الاختبار"], typ: "wort" },
       { q: "Am Himmel scheint am Tag die warme ___.", options: ["Sonne", "Wetter", "Restaurant", "Müller"], optionsAr: ["شمس", "الجو", "المطعم", "مولر (اسم عيلة)"], correct: 0, whyWrong: ["", "هذا الطقس عموماً", "هذا المطعم", "هذا اسم عيلة"], typ: "wort" },
       { q: "Mein Fahrrad ist kaputt, ich muss es ___.", options: ["warten", "reparieren", "öffnen", "geben"], optionsAr: ["ينتظر", "يصلّح", "يفتح", "يدّي"], correct: 1, whyWrong: ["هذا ينتظر", "", "هذا يفتح", "هذا يعطي"], typ: "wort" },
       { q: "Das Gegenteil von 'groß' ist nicht lang, sondern ___.", options: ["weit", "schnell", "tot", "kurz / klein"], optionsAr: ["بعيد", "بسرعة", "ميت", "قصير / صغير"], correct: 3, whyWrong: ["هذه بعيد", "هذه سريع", "هذه ميت", ""], typ: "wort" },

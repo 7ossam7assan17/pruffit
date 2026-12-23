@@ -3703,7 +3703,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأشجار الكبيرة تقلل الحرارة المحسوسة وتنقي الهوا.",
+        "explanation_ar": "الأشجار الكبيرة تقلل الحرارة المحسوسة وتنقي الهواء.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -2054,7 +2054,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Bewegung an der frischen Luft.",
-          "ar": "حركة في الهوا الطلق."
+          "ar": "حركة في الهواء الطلق."
         },
         ]
       }

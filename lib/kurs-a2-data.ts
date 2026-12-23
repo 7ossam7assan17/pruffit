@@ -890,7 +890,7 @@ export const KURS_A2: KursLektion[] = [
       { verb: "regnen", ich: "regne", du: "regnest", er: "regnet", wir: "regnen", ihr: "regnet", sie: "regnen" },
     ],
     fragen: [
-      { q: "Das Wasser, das aus den Wolken fällt, ist der ___.", options: ["Meer", "Wind", "Regen", "Messer"], optionsAr: ["البحر", "الهوا", "المطر", "السكينة"], correct: 2, whyWrong: ["هذا البحر", "هذا الهواء", "", "هذه السكينة"], typ: "wort" },
+      { q: "Das Wasser, das aus den Wolken fällt, ist der ___.", options: ["Meer", "Wind", "Regen", "Messer"], optionsAr: ["البحر", "الهواء", "المطر", "السكينة"], correct: 2, whyWrong: ["هذا البحر", "هذا الهواء", "", "هذه السكينة"], typ: "wort" },
       { q: "Wenn es sehr kalt ist, fällt weißer ___ vom Himmel.", options: ["Sonne", "Menge", "Mitte", "Schnee"], optionsAr: ["شمس", "كمية", "وسط", "تلج"], correct: 3, whyWrong: ["هذه الشمس", "هذه كمية", "هذا النص", ""], typ: "wort" },
       { q: "Eine Gruppe von Sportlern, die zusammen spielt, ist eine ___.", options: ["Mannschaft", "Maschine", "Meinung", "Messe"], optionsAr: ["فريق", "ماكينة", "رأي", "معرض"], correct: 0, whyWrong: ["", "هذه ماكينة", "هذا رأي", "هذا معرض"], typ: "wort" },
       { q: "Das Gegenteil von 'kalt' ist ___.", options: ["eng", "aufregend", "heiß", "windig"], optionsAr: ["ضيق", "مثير", "سخن/حر", "هناك هواء"], correct: 2, whyWrong: ["عكس بارد هو سخن/حر", "عكس بارد هو سخن/حر", "", "عكس بارد هو سخن/حر"], typ: "wort" },

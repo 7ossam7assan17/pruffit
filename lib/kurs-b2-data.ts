@@ -4120,7 +4120,7 @@ export const KURS_B2: KursLektion[] = [
           "Bodenerosion انجراف التربة",
           "",
           "Treibhauseffekt ظاهرة الاحتباس",
-          "Luftverschmutzung تلوث الهوا"
+          "Luftverschmutzung تلوث الهواء"
         ],
         "typ": "wort"
       },
@@ -6824,7 +6824,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Sie hat ihre Qualifikation offiziell anerkennen lassen.",
-            "ar": "هي خلّت مؤهلها يتعترف بيه رسمياً."
+            "ar": "جعلت مؤهلها يُعترف به رسميًا."
           },
           {
             "de": "Er lässt das Bewerbungsschreiben noch einmal prüfen.",
@@ -7014,7 +7014,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "ماضي بسيط",
           "التصريف الثالث عادي",
-          "خلّت/تركت (مع فعل آخر)",
+          "جعلت/تركت (مع فعل آخر)",
           "مضارع أنتم"
         ],
         "correct": 2,
@@ -7546,7 +7546,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "ماضي بسيط",
           "التصريف الثالث عادي",
-          "خلّت (Ersatzinfinitiv)",
+          "جعلت (Ersatzinfinitiv)",
           "مضارع أنتم"
         ],
         "correct": 2,

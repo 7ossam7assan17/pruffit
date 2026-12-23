@@ -3,7 +3,7 @@ import { makeWortbilder, type WordRow } from "./wortbilder-builder";
 const words: WordRow[] = [
   ["t-shirt", "T-Shirt", "das", "T-Shirts", "تيشيرت", "A1", "Ich trage heute ein blaues T-Shirt.", "أنا لابس تيشيرت أزرق اليوم."],
   ["hemd", "Hemd", "das", "Hemden", "قميص", "A1", "Das weiße Hemd hängt im Schrank.", "القميص الأبيض معلق في الخزانة."],
-  ["hose", "Hose", "die", "Hosen", "بنطلون", "A1", "Die Hose ist mir zu lang.", "البنطلون طويل عليّا."],
+  ["hose", "Hose", "die", "Hosen", "بنطلون", "A1", "Die Hose ist mir zu lang.", "البنطلون طويل عليّ."],
   ["rock", "Rock", "der", "Röcke", "جيبة", "A1", "Der Rock ist rot.", "الجيبة حمرا."],
   ["kleid", "Kleid", "das", "Kleider", "فستان", "A1", "Sie trägt ein Kleid mit Blumen.", "هي لابسة فستان عليه ورد."],
   ["schuh", "Schuh", "der", "Schuhe", "جزمة", "A1", "Mein linker Schuh ist nass.", "فردة الحذاء الشمال مبلولة."],
@@ -12,7 +12,7 @@ const words: WordRow[] = [
   ["schal", "Schal", "der", "Schals", "كوفية", "A2", "Bei Wind binde ich mir einen Schal um.", "حين يكون الجو هواءً، ألف وشاحًا حول رقبتي."],
   ["handschuh", "Handschuh", "der", "Handschuhe", "قفاز", "A2", "Im Winter brauche ich warme Handschuhe.", "في الشتاء أحتاج قفازًا يدفئ يديّ."],
   ["guertel", "Gürtel", "der", "Gürtel", "حزام", "A2", "Der Gürtel ist aus Leder.", "الحزام معمول من جلد."],
-  ["stiefel", "Stiefel", "der", "Stiefel", "بوت", "A2", "Mit diesen Stiefeln bleiben meine Füße trocken.", "هذا الحذاء يجعل قدمي تبقى جافة."],
+  ["stiefel", "Stiefel", "der", "Stiefel", "بوت", "A2", "Mit diesen Stiefeln bleiben meine Füße trocken.", "هذا الحذاء يُبقي قدمي جافة."],
   ["mantel", "Mantel", "der", "Mäntel", "بالطو", "A2", "Ich ziehe meinen Mantel an, bevor ich rausgehe.", "ألبس البالطو قبل أن أخرج."],
   ["badeanzug", "Badeanzug", "der", "Badeanzüge", "مايوه قطعة واحدة", "A2", "Pack deinen Badeanzug für das Schwimmbad ein.", "ضعي المايوه في الحقيبة من أجل حمام السباحة."],
   ["kapuze", "Kapuze", "die", "Kapuzen", "غطا راس في الملابس", "A2", "Bei Regen setze ich die Kapuze auf.", "عندما تمطر أرفع غطاء الرأس."],

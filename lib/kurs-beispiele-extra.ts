@@ -192,7 +192,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-11": {
     0: [{ de: "Ich habe das Rezept vergessen.", ar: "أنا نسيت الوصفة الطبية." }],
-    1: [{ de: "Die Suppe schmeckt mir zu salzig.", ar: "الشوربة مالحة زيادة عليّا." }],
+    1: [{ de: "Die Suppe schmeckt mir zu salzig.", ar: "الشوربة مالحة زيادة عليّ." }],
     2: [{ de: "Wir essen jeden Tag frisches Obst.", ar: "نحن نأكل فاكهة طازجة كل يوم." }],
     3: [{ de: "Wir haben heute Tee getrunken.", ar: "شربنا الشاي اليوم." }],
   },
