@@ -265,8 +265,8 @@ export default function GespraechClient() {
                   <h1 className="text-lg font-bold mb-2">دروس المحادثة</h1>
                   <p className="text-sm text-slate-600 leading-relaxed">
                     مواقف حقيقية من الحياة في ألمانيا. الـAI يلعب الطرف الآخر بالألمانية، وأنت ترد بصوتك، وهو يرد
-                    عليك في الشخصية كما يحدث فعلًا. في الآخر تأخذ تصحيحًا كاملًا: هل تم الموقف أم لا، وكل خطأ
-                    بالصح الخاص بها.
+                    عليك في الشخصية كما يحدث فعلًا. وفي النهاية تأخذ تصحيحًا كاملًا: هل تم الموقف أم لا، وكل خطأ
+                    مع تصحيحه الخاص به.
                   </p>
                 </div>
               </div>
@@ -362,7 +362,7 @@ export default function GespraechClient() {
             <div className="bg-white border border-slate-200 rounded-2xl p-4 card-soft">
               <div className="flex items-center justify-between text-xs text-slate-500 mb-4">
                 <span>دور {Math.min(turn + 1, MAX_TURNS)} من {MAX_TURNS}</span>
-                <span>{finalArmed ? "هذه آخر جملة" : `فاضل ${remaining} أدوار`}</span>
+                <span>{finalArmed ? "هذه آخر جملة" : `يتبقى ${remaining} من الأدوار`}</span>
               </div>
 
               {status === "recording" ? (

@@ -36,7 +36,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
           </p>
         </div>
         <p className="text-sm font-normal text-slate-600">
-          فاضل <span dir="ltr" className="font-bold text-slate-900">{gap}</span> للخط
+          يتبقى <span dir="ltr" className="font-bold text-slate-900">{gap}</span> للخط
         </p>
       </div>
 
