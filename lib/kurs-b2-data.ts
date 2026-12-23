@@ -6322,7 +6322,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und das Frühstück?",
-          "ar": "والفطار؟"
+          "ar": "وماذا عن الفطور؟"
         },
         {
           "speaker": "B",
