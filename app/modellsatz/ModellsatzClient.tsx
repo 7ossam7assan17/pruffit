@@ -684,7 +684,7 @@ export default function ModellsatzClient({
               onClick={goToHoeren}
               className="w-full mt-6 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
-              خلّصت القراءة — روح للاستماع
+              أنهيت القراءة — انتقل إلى الاستماع
             </button>
           </div>
         )}
@@ -754,7 +754,7 @@ export default function ModellsatzClient({
               onClick={goToSchreiben}
               className="w-full mt-6 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
-              خلّصت الاستماع — روح للكتابة
+              أنهيت الاستماع — انتقل إلى الكتابة
             </button>
           </div>
         )}
@@ -797,7 +797,7 @@ export default function ModellsatzClient({
                 onClick={goToSprechen}
                 className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
-                روح للمحادثة (Sprechen)
+                انتقل إلى المحادثة (Sprechen)
               </button>
             </div>
           </div>

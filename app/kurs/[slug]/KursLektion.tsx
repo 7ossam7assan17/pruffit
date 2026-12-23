@@ -30,9 +30,9 @@ const SCHRITT_KEY = "pruffit.kurs.step.v1";
 // A button says where it takes you. "Weiter" tells a learner nothing about what
 // comes next, and the four steps are different enough to be named.
 const WEITER_TEXT: Record<string, string> = {
-  worte: "روح للشرح",
-  regeln: "روح للتمرين",
-  uebung: "روح للحوار",
+  worte: "انتقل إلى الشرح",
+  regeln: "انتقل إلى التمرين",
+  uebung: "انتقل إلى الحوار",
   dialog: "أنهيت الدرس",
 };
 
