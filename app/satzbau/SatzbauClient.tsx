@@ -218,7 +218,7 @@ export default function SatzbauClient() {
           </div>
           <p className="mt-2 text-sm leading-7 text-slate-700">{familie.kurzAr}</p>
           <div className="mt-3 flex items-center justify-between gap-3 border-t border-slate-100 pt-3">
-            <p className="text-xs text-slate-500">كل مرة تفتح الصفحة تأتيك جملة من بنك القاعدة هذا، مختلفة عن التي قبلها حتى ينتهي البنك.</p>
+            <p className="text-xs text-slate-500">كل مرة تفتح فيها الصفحة تأتيك جملة من بنك القاعدة هذا، مختلفة عن التي قبلها حتى ينتهي البنك.</p>
             <button
               type="button"
               onClick={() => neueJmla(familieId)}
@@ -243,7 +243,7 @@ export default function SatzbauClient() {
                   : "bg-amber-50 text-amber-900"
               }`}
             >
-              {verdict.ok ? `الترتيب والمعنى مظبوطين: ${scenario.satz}` : verdict.notes[0]}
+              {verdict.ok ? `الترتيب والمعنى صحيحان: ${scenario.satz}` : verdict.notes[0]}
             </p>
           )}
         </section>
@@ -280,7 +280,7 @@ export default function SatzbauClient() {
                       <span className="mt-2 block text-xs font-normal text-slate-500">{chip.etikettAr ?? rolleAr(chip.rolle)}</span>
                     </button>
                   ) : (
-                    <span className="text-xs text-slate-300">حط الجزء هنا</span>
+                    <span className="text-xs text-slate-300">ضع الجزء هنا</span>
                   )}
                 </div>
               );
@@ -296,7 +296,7 @@ export default function SatzbauClient() {
         <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
           <p className="mb-2 text-xs font-semibold text-slate-500">الأجزاء — اسحبها لفوق</p>
           <div className="flex flex-wrap gap-2">
-            {tray.length === 0 && <span className="text-xs text-slate-400">كل الأجزاء اتحطت.</span>}
+            {tray.length === 0 && <span className="text-xs text-slate-400">وُضعت كل الأجزاء.</span>}
             {tray.map((chip) => {
               const color = colorOf(chip);
               return (
