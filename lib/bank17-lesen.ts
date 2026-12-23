@@ -2215,7 +2215,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Nur acht Plätze"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأماكن محدودة لتمن أشخاص فقط.",
+        "explanation_ar": "الأماكن محدودة لثمانية أشخاص فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

@@ -615,7 +615,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "طلب منها تسقيهم مرتين في الأسبوع فقط.",
+        "explanation_ar": "طلب منها أن تسقيهم مرتين في الأسبوع فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1287,7 +1287,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Immer am Abend zwei Wochen lang"
         ],
         "correctIndex": 0,
-        "explanation_ar": "دورة المستوى التاني بعد الظهر لمدة أربع أسابيع.",
+        "explanation_ar": "دورة المستوى الثاني بعد الظهر لمدة أربعة أسابيع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
