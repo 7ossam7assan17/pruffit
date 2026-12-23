@@ -4,7 +4,7 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const BANK7_WORTSCHATZ: Wortbild[] = [
-  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الدورة من يوم الاثنان." },
+  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الدورة من يوم الاثنين." },
   { id: "gb7-w-a1-0002", wort: "aber", arabisch: "فقط / لكن", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0002", beispiel: "Ich komme, aber ich bin spät.", beispielAr: "سآتي، لكن ستأخر." },
   { id: "gb7-w-a1-0003", wort: "abfahren", arabisch: "يمشي / يقوم (قطر أو باص)", niveau: "A1", thema: "verkehr", icon: "gb7-w-a1-0003", beispiel: "Der Zug fährt um acht Uhr ab.", beispielAr: "يقلع القطار الساعة الثامنة." },
   { id: "gb7-w-a1-0004", wort: "abgeben", arabisch: "يسلّم (ورقة أو شيء)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0004", beispiel: "Sie müssen das Formular hier abgeben.", beispielAr: "يجب أن تسلّم الاستمارة هنا." },

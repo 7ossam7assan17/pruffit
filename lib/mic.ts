@@ -41,7 +41,7 @@ export function micErrorMessage(error: unknown): string {
       return "لا يوجد ميكروفون متاح على هذا الجهاز. وصّل ميكروفونًا أو حاول من هاتف آخر.";
     case "NotReadableError":
     case "TrackStartError":
-      return "الميك مشغول بتطبيق تاني (مكالمة أو تسجيل شغال). اقفل التطبيق الثاني وجرّب مرة أخرى.";
+      return "الميكروفون مشغول بتطبيق آخر (مكالمة أو تسجيل يعمل). أغلق التطبيق الآخر وجرّب مرة أخرى.";
     case "SecurityError":
       return "المتصفح لن يسمح بالميكروفون على رابط غير آمن. افتح الموقع على https وحاول مرة أخرى.";
     case "AbortError":

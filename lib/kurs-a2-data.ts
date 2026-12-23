@@ -210,7 +210,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — الدورة والامتحان",
         bild: "/szenen/a2-04a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Mona! Nimmst du nächste Woche am neuen Kurs teil?", ar: "أهلًا يا منى! هل ستشاركين الأسبوع القادم في الدورة الجديدةةة؟" },
+        { speaker: "A", de: "Hallo Mona! Nimmst du nächste Woche am neuen Kurs teil?", ar: "أهلًا يا منى! هل ستشاركين الأسبوع القادم في الدورة الجديدة؟" },
         { speaker: "B", de: "Ja! Ich bereite mich schon auf die Prüfung in der Schule vor.", ar: "نعم! أجهز نفسي بالفعل للامتحان في المدرسة." },
         { speaker: "A", de: "Super! Willst du später ein Studium an der Universität machen?", ar: "ممتاز! هل تريدين أن تدرسي في الجامعة بعد ذلك؟" },
         { speaker: "B", de: "Auf jeden Fall! Dafür brauche ich ein sehr gutes Zeugnis.", ar: "بكل تأكيد! لذلك أحتاج شهادة جيدة جدًا." },
