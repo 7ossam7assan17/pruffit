@@ -173,7 +173,7 @@ export default function StartClient() {
       });
       setStudy(allStudy());
     } catch (error) {
-      setWritingResult({ error: error instanceof Error ? error.message : "حصلت مشكلة في التصحيح." });
+      setWritingResult({ error: error instanceof Error ? error.message : "حدثت مشكلة في التصحيح." });
     } finally {
       setWritingBusy(false);
     }
@@ -253,8 +253,8 @@ export default function StartClient() {
           <>
             <section className="mt-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
-                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقائق، وبعده كتابة قصيرة.
-                من إجاباتك سأصعد مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
+                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلًا بك. سأبدأ معك بامتحان مستوى قصير: ٢٠ سؤالًا من A2 إلى B2 في حدود ١٠ دقائق، وبعده كتابة قصيرة.
+                من إجاباتك سأرفع مستواك وأحدد أضعف ٣ نقاط، وأجهز لك خطتي على أساسها.
               </p>
             </section>
 
@@ -263,7 +263,7 @@ export default function StartClient() {
                 "امتحان المستوى (٢٠ سؤال + كتابة قصيرة)",
                 "نتيجتك: مستواك + أضعف ٣ نقاط",
                 "خطتي: جرامر ١٠ دقائق كل يوم + تدريب واحد",
-                "محاكاة كاملة بعد الأسبوع، والخطة تتحدث وحدها على نتيجتها",
+                "محاكاة كاملة بعد الأسبوع، والخطة تتحدث وحدها حسب نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">
