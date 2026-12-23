@@ -127,7 +127,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سيعزمه على بيتزا بعد ما يساعده يوم السبت الصبح.",
+        "explanation_ar": "سيعزمه على بيتزا بعد أن يساعده يوم السبت صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -159,7 +159,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "شغله بعد الظهر من واحدة لسبعة بالليل.",
+        "explanation_ar": "شغله بعد الظهر من واحدة لسبعة ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -308,7 +308,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Um acht Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يفتحوا السبت الساعة ستة الصبح ويقفلوا واحدة.",
+        "explanation_ar": "يفتحوا السبت الساعة ستة صباحًا ويقفلوا واحدة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -354,7 +354,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Um zehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأتوبيس يتحرك الساعة تسعة الصبح قدام البلدية.",
+        "explanation_ar": "الأتوبيس يتحرك الساعة تسعة صباحًا قدام البلدية.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -506,7 +506,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Jeden Sonntagabend"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المطلوب كل يوم جمعة بالليل من سبعة لحداشر.",
+        "explanation_ar": "المطلوب كل يوم جمعة ليلًا من سبعة لحداشر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -564,7 +564,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Am Sonntagabend"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الحفلة يوم السبت بالليل في الميدان.",
+        "explanation_ar": "الحفلة يوم السبت ليلًا في الميدان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1956,7 +1956,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Erst sehr spät am Samstagmittag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تسليم المفتاح يوم الجمعة من عشرة الصبح لأربعة العصر.",
+        "explanation_ar": "تسليم المفتاح يوم الجمعة من عشرة صباحًا لأربعة العصر.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2223,7 +2223,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "جانين شايفة الإعلانات تقفل بعد عشرة بالليل لتوفير الكهرباء وحماية الطبيعة.",
+        "explanation_ar": "جانين شايفة الإعلانات تقفل بعد عشرة ليلًا لتوفير الكهرباء وحماية الطبيعة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -2693,7 +2693,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العطل بدأ من يوم الاثنان الصبح.",
+        "explanation_ar": "العطل بدأ من يوم الاثنان صباحًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -2715,7 +2715,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "متوقع القطعة توصل الجمعة الصبح والإصلاح ينتهي قبل عطلة نهاية الأسبوع.",
+        "explanation_ar": "متوقع القطعة توصل الجمعة صباحًا والإصلاح ينتهي قبل عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -3928,7 +3928,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Er ist grundsätzlich untersagt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ممنوع تشغيل الأجهزة بالليل من غير مشرف موجود.",
+        "explanation_ar": "ممنوع تشغيل الأجهزة ليلًا من غير مشرف موجود.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3974,7 +3974,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Sechs Uhr dreißig bis neun Uhr dreißig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الموظف يقدر يبدأ بين ستة ونص وتسعة ونص الصبح.",
+        "explanation_ar": "الموظف يقدر يبدأ بين ستة ونص وتسعة ونص صباحًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

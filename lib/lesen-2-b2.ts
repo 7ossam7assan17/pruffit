@@ -83,7 +83,7 @@ Aussagen:
         text: "8. Diese Person schläft besser, seit sie das Gerät nicht mehr nutzt.",
         options: ["a) Miriam", "b) Tobias", "c) Anna", "d) Pedro"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ميريام تنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل بالليل.",
+        explanation_ar: "الإجابة (a) — ميريام تنام أحسن لأنها مبقتش تفضل تتفرج على الرسايل ليلًا.",
       },
       {
         id: "m2-b2t1-q9",

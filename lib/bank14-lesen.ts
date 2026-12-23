@@ -103,7 +103,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden Abend bis zwanzig Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مواعيد الفتح من الإثنين للجمعة الصبح من تسعة لواحدة.",
+        "explanation_ar": "مواعيد الفتح من الإثنين للجمعة صباحًا من تسعة لواحدة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -395,7 +395,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um sechs Uhr dreißig morgens"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أول باص يطلع الساعة أربعة ونص الصبح.",
+        "explanation_ar": "أول باص يطلع الساعة أربعة ونص صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1211,7 +1211,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er startet um zehn Uhr früh"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الحصة تبدأ الساعة تسعة الصبح بالضبط.",
+        "explanation_ar": "الحصة تبدأ الساعة تسعة صباحًا بالضبط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1713,7 +1713,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Etwa zehn Minuten vorher nur"
         ],
         "correctIndex": 1,
-        "explanation_ar": "السواقين سيتصلوا قبل ما يوصلوا بحوالي نص ساعة.",
+        "explanation_ar": "السواقين سيتصلوا قبل أن يوصلوا بحوالي نص ساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1935,7 +1935,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer mittwochs und freitags"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مواعيد الدورة الجديدةة الأربعاء والجمعة من سبعة لتمانية بالليل.",
+        "explanation_ar": "مواعيد الدورة الجديدةة الأربعاء والجمعة من سبعة لتمانية ليلًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2087,7 +2087,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ja, nur eine Jahreskarte ist gültig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التذاكر العادية نفسها الخاصة بالنهار صالحة في الليل.",
+        "explanation_ar": "التذاكر العادية نفسها الخاصة نهارًا صالحة في الليل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2367,7 +2367,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis spätestens zehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم الصناديق تطلع على الرصيف قبل ستة ونص الصبح.",
+        "explanation_ar": "لازم الصناديق تطلع على الرصيف قبل ستة ونص صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2681,7 +2681,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Jeden Freitagabend von sechs bis sieben"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التمرين كل سبت الصبح من تسعة لعشرة.",
+        "explanation_ar": "التمرين كل سبت صباحًا من تسعة لعشرة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2891,7 +2891,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Erst ab acht Uhr am Morgen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "العيش الطازج يتخبز ويطلع من الساعة سبعة الصبح يوم الأحد.",
+        "explanation_ar": "العيش الطازج يتخبز ويطلع من الساعة سبعة صباحًا يوم الأحد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3911,7 +3911,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Einmal im Monat am ersten Sonntag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الفحص الأسبوعي والتخلص من الأكل المنتهي يتم يوم الإثنين الصبح.",
+        "explanation_ar": "الفحص الأسبوعي والتخلص من الأكل المنتهي يتم يوم الإثنين صباحًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

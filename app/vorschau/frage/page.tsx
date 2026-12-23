@@ -96,7 +96,7 @@ export default function VorschauFrage() {
               <span className="pf2-btn">تحقق</span>
               <span className="pf2-btn pf2-btn-ghost">تخطي</span>
             </div>
-            <p className="pf2-hint">تسمع النص مرتين قبل ما تجاوب، والشرح يطلع بالعربي بعد التحقق.</p>
+            <p className="pf2-hint">تسمع النص مرتين قبل أن تجاوب، والشرح يطلع بالعربي بعد التحقق.</p>
           </article>
 
           <p className="pf2-next">

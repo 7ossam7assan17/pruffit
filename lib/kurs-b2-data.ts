@@ -1054,7 +1054,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Vergiss nicht, das Dokument auf das Dienstsiegel zu prüfen, bevor du den Steuerbescheid ablegst!",
-          "ar": "ما تنساش تتأكد إن المستند عليه الختم الرسمي قبل ما تحفظ القرار الضريبي!"
+          "ar": "ما تنساش تتأكد إن المستند عليه الختم الرسمي قبل أن تحفظ القرار الضريبي!"
         },
         ]
       },
@@ -2540,7 +2540,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Nachdem die Karte gesperrt worden war, rief ich an.",
-            "ar": "بعد ما أُوقفت البطاقة، اتصلت."
+            "ar": "بعد أن أُوقفت البطاقة، اتصلت."
           },
           {
             "de": "Nachdem er die Jahresabrechnung gelesen hatte, zahlte er.",
@@ -2975,7 +2975,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Morgens die wichtigen Aufgaben, nachmittags Termine.",
-          "ar": "الصباح المهام المهمة، وبعد الضهر المواعيد."
+          "ar": "الصباح المهام المهمة، وبعد الظهر المواعيد."
         },
         {
           "speaker": "A",

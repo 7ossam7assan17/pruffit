@@ -180,7 +180,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
         text: "3. Sie hat sofort eine Arbeit gefunden.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — دوّرت أربع أسابيع قبل ما تلاقي شغل (nach vier Wochen).",
+        explanation_ar: "خطأ — دوّرت أربع أسابيع قبل أن تلاقي شغل (nach vier Wochen).",
       },
       {
         id: "b1b-q4",
@@ -675,7 +675,7 @@ Befürworter fordern deshalb mehr politische Unterstützung. Sie verlangen nicht
         ],
         correctIndex: 1,
         explanation_ar:
-          "الإجابة (b) — المقال يقول إن القطارات السريعة بالنهار والطيران الرخيص جعلا السفر بالليل غير مربح.",
+          "الإجابة (b) — المقال يقول إن القطارات السريعة نهارًا والطيران الرخيص جعلا السفر ليلًا غير مربح.",
       },
       {
         id: "b2t3-q2",

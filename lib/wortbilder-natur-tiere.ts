@@ -45,7 +45,7 @@ export const WORTBILDER_TIERE = makeWortbilder("tiere", [
   ["biene", "Biene", "die", "Bienen", "نحلة", "A2", "Die Biene fliegt von Blüte zu Blüte.", "النحلة تطير من زهرة إلى أخرى."],
   ["schnecke", "Schnecke", "die", "Schnecken", "حلزون", "A2", "Nach dem Regen sah ich eine Schnecke auf dem Weg.", "بعد المطر شفت حلزون على الطريق."],
   ["fuchs", "Fuchs", "der", "Füchse", "ثعلب", "B1", "Am Waldrand tauchte ein Fuchs auf.", "ظهر ثعلب عند طرف الغابة."],
-  ["eule", "Eule", "die", "Eulen", "بومة", "B1", "Nachts hörten wir eine Eule rufen.", "سمعنا صوت بومة بالليل."],
+  ["eule", "Eule", "die", "Eulen", "بومة", "B1", "Nachts hörten wir eine Eule rufen.", "سمعنا صوت بومة ليلًا."],
   ["fledermaus", "Fledermaus", "die", "Fledermäuse", "خفّاش", "B1", "In der Dämmerung fliegen die Fledermäuse aus der Höhle.", "مع الغروب تطير الخفافيش من الكهف."],
   ["kralle", "Kralle", "die", "Krallen", "مخلب", "B1", "Die Katze schärft ihre Krallen am Kratzbaum.", "القطة تسنّ مخالبها على عمودها."],
   ["schnabel", "Schnabel", "der", "Schnäbel", "منقار", "B1", "Der Vogel pickt die Körner mit dem Schnabel auf.", "الطائر يلتقط الحبوب بمنقاره."],

@@ -211,7 +211,7 @@ export default async function GoetheTerminePage() {
       {(!data.ok || stale) && (
         <div className="mt-4 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm leading-7 text-red-900">
           {data.ok
-            ? `المواعيد أدناه كان آخر تحديث ناجح لها يوم ${updatedLabel} (${ageDays} يوم). المعهد يغيّر المواعيد، فتأكد من صفحةه قبل ما تحجز.`
+            ? `المواعيد أدناه كان آخر تحديث ناجح لها يوم ${updatedLabel} (${ageDays} يوم). المعهد يغيّر المواعيد، فتأكد من صفحةه قبل أن تحجز.`
             : `آخر محاولة تحديث للمواعيد فشلت، والمعروض هو آخر نسخة ناجحة من يوم ${updatedLabel}. تأكد من صفحة المعهد قبل أن تحجزز.`}
         </div>
       )}

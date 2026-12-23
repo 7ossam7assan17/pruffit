@@ -47,7 +47,7 @@ export default function VorschauHome() {
           <p className="pf2-kicker">جوته B1 و B2 · تدريب بالعربي</p>
           <h1 className="pf2-h1">
             اتدرّب على الامتحان
-            <span className="pf2-h1-line2">بنفس شكل الورقة، وقبل ما تدخل.</span>
+            <span className="pf2-h1-line2">بنفس شكل الورقة، وقبل أن تدخل.</span>
           </h1>
           <p className="pf2-lead">
             قراءة واستماع وكتابة ومحادثة، وكل إجابة تتصحح بالعربي وتقولك غلطت أين.

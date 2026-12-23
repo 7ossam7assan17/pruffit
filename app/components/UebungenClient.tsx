@@ -81,7 +81,7 @@ function Exercise({ row }: { row: Row }) {
 
       {passage && (
         <details className="mt-4 rounded-xl bg-slate-50 p-4">
-          <summary className="cursor-pointer text-sm text-slate-600">النص (بعد ما تحاول)</summary>
+          <summary className="cursor-pointer text-sm text-slate-600">النص (بعد أن تحاول)</summary>
           <p dir="ltr" className="mt-2 text-right leading-7 text-slate-700">
             {passage}
           </p>

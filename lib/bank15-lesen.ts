@@ -280,7 +280,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عادةً تنظيف السلم يكون الخميس الصبح.",
+        "explanation_ar": "عادةً تنظيف السلم يكون الخميس صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -649,7 +649,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الساعة واحدة الظهر سيأكلون شوربة سخنة سوا.",
+        "explanation_ar": "الساعة واحدة الظهر سيأكلون شوربة ساخنة سوا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -670,7 +670,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "وقت الهدوء من عشرة بالليل لستة الصبح.",
+        "explanation_ar": "وقت الهدوء من عشرة ليلًا لستة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -681,7 +681,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع تشغيل الغسالة في وقت الهدوء بالليل.",
+        "explanation_ar": "ممنوع تشغيل الغسالة في وقت الهدوء ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -714,7 +714,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فترة الهدوء تنتهي الساعة ستة الصبح.",
+        "explanation_ar": "فترة الهدوء تنتهي الساعة ستة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -746,7 +746,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الهدوم جاهزة للاستلام من الخميس الساعة عشرة الصبح.",
+        "explanation_ar": "الهدوم جاهزة للاستلام من الخميس الساعة عشرة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -930,7 +930,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لقوهم إمبارح بالليل على المقعد جنب صناديق البريد.",
+        "explanation_ar": "لقوهم إمبارح ليلًا على المقعد جنب صناديق البريد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1206,7 +1206,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Jeden Freitag um zehn Uhr morgens"
         ],
         "correctIndex": 0,
-        "explanation_ar": "دورة المستوى الأول يوم الإثنين والأربعاء الصبح.",
+        "explanation_ar": "دورة المستوى الأول يوم الإثنين والأربعاء صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1242,7 +1242,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Ein gemeinsames Frühstück im Büro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يوم الجمعة الصبح في ورشة قواعد لكل المستويات.",
+        "explanation_ar": "يوم الجمعة صباحًا في ورشة قواعد لكل المستويات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1288,7 +1288,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Um acht Uhr zwanzig am Morgen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قطار هامبورغ يتحرك سبعة ونصف الصبح.",
+        "explanation_ar": "قطار هامبورغ يتحرك سبعة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1556,7 +1556,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von vierzehn bis sechzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تحليل الدم من سبعة ونصف لتسعة ونص الصبح.",
+        "explanation_ar": "تحليل الدم من سبعة ونصف لتسعة ونص صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2338,7 +2338,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Er öffnet rund um die Uhr immer"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تفتح يوميًا من ستة الصبح لعشرة بالليل.",
+        "explanation_ar": "تفتح يوميًا من ستة صباحًا لعشرة ليلًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2536,7 +2536,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Ob außen neue Kratzer sind"
         ],
         "correctIndex": 2,
-        "explanation_ar": "قبل ما تتحرك تشيك على أي خدوش خارجية وتبلغ بصورة لو في جديد.",
+        "explanation_ar": "قبل أن تتحرك تشيك على أي خدوش خارجية وتبلغ بصورة لو في جديد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2654,7 +2654,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von zweiundzwanzig bis sechs Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الحاجز يتقفل بالليل من عشرة لستة الصبح.",
+        "explanation_ar": "الحاجز يتقفل ليلًا من عشرة لستة صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3026,7 +3026,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Bis spätestens zwölf Uhr mittags"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تسليم الغرفة في يوم المغادرة قبل الساعة عشرة الصبح.",
+        "explanation_ar": "تسليم الغرفة في يوم المغادرة قبل الساعة عشرة صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3050,7 +3050,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von acht bis zehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفطار من سبعة لتسعة ونص الصبح.",
+        "explanation_ar": "الفطار من سبعة لتسعة ونص صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3342,7 +3342,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Das langsame Schieben auf der Straße"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإضاءة إجبارية بالليل دايمًا.",
+        "explanation_ar": "الإضاءة إجبارية ليلًا دايمًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -396,7 +396,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الميعاد يوم الجمعة من خمسة لتمانية بالليل.",
+        "explanation_ar": "الميعاد يوم الجمعة من خمسة لتمانية ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -439,7 +439,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سيارة القمامة تأتي الاثنان والجمعة الصبح.",
+        "explanation_ar": "سيارة القمامة تأتي الاثنان والجمعة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -526,7 +526,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ستحط المفتاح في صندوق البريد الاثنان بالليل.",
+        "explanation_ar": "ستحط المفتاح في صندوق البريد الاثنان ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1289,7 +1289,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Um zehn Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أول رحلة تتحرك الساعة عشرة الصبح.",
+        "explanation_ar": "أول رحلة تتحرك الساعة عشرة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1951,7 +1951,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بعتت الأرقام بالفعل إمبارح بالليل بالبريد إلكتروني.",
+        "explanation_ar": "بعتت الأرقام بالفعل إمبارح ليلًا بالبريد إلكتروني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -2331,7 +2331,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Freitag von sechzehn bis zwanzig Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الميعاد يوم السبت من عشرة الصبح لاتنين الظهر.",
+        "explanation_ar": "الميعاد يوم السبت من عشرة صباحًا لاتنين الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2599,7 +2599,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Samstag zehn bis dreizehn Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السوق يوم السبت من عشرة الصبح لواحدة الظهر.",
+        "explanation_ar": "السوق يوم السبت من عشرة صباحًا لواحدة الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2891,7 +2891,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Mittwoch und Freitag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التدريب كل أربع وجمعة الصبح من تسعة ونص لعشرة ونص.",
+        "explanation_ar": "التدريب كل أربع وجمعة صباحًا من تسعة ونص لعشرة ونص.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3393,7 +3393,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Um zweiundzwanzig Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ساعات الهدوء بالليل تبدأ الساعة عشرة مساءً.",
+        "explanation_ar": "ساعات الهدوء ليلًا تبدأ الساعة عشرة مساءً.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3825,7 +3825,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Um dreiundzwanzig Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الساعة عشرة بالليل لازم السماعات تقفل والكلام يبقى بهدوء.",
+        "explanation_ar": "الساعة عشرة ليلًا لازم السماعات تقفل والكلام يبقى بهدوء.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -1,6 +1,6 @@
 // The line under the hero title, set once so the homepage and the Sprechen page
 // use the same treatment. Wording is fixed by the project owner; do not rewrite.
-const SUB = "اتدرب على الألماني بشرح عربي، وكل غلطة تتصحح قدامك — قبل ما تدخل جوته.";
+const SUB = "اتدرب على الألماني بشرح عربي، وكل غلطة تتصحح قدامك — قبل أن تدخل جوته.";
 
 export default function SloganBand({ compact = false }: { compact?: boolean }) {
   return (

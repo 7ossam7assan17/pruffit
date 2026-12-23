@@ -43,7 +43,7 @@ export default function FoundingOfferCounter() {
         setMessage("مقدرناش نسجّل السعر للحساب. راجع إنك داخل بحساب مؤلف وجرّب تاني.");
       }
     } catch {
-      setMessage("مقدرناش نسجّل السعر للحساب. جرّب تاني قبل ما تبعت تأكيد السعر.");
+      setMessage("مقدرناش نسجّل السعر للحساب. جرّب تاني قبل أن تبعت تأكيد السعر.");
     } finally {
       setBusy(false);
     }
@@ -53,7 +53,7 @@ export default function FoundingOfferCounter() {
     <section className="rounded-2xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-semibold text-slate-900">العرض التأسيسي</h2>
       {count === null ? (
-        <p className="mt-2 text-sm text-slate-600">العدد غير ظاهر الآن. حدّث الصفحة قبل ما تأكد سعر.</p>
+        <p className="mt-2 text-sm text-slate-600">العدد غير ظاهر الآن. حدّث الصفحة قبل أن تأكد سعر.</p>
       ) : (
         <p className="mt-2 text-sm text-slate-700">
           {number.format(count)} من {number.format(offer.accountLimit)} حساب اتأكد له سعر {number.format(offer.priceEGP)} جنيه.

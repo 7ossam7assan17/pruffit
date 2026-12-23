@@ -62,7 +62,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "القطار يتحرك الساعة تسعة الصبح.",
+        "explanation_ar": "القطار يتحرك الساعة تسعة صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -877,7 +877,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سيرجعوهم مكانهم القديم يوم الجمعة بالليل.",
+        "explanation_ar": "سيرجعوهم مكانهم القديم يوم الجمعة ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -1319,7 +1319,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مكتوب الصبح الجو هادئ وجميل جدًا.",
+        "explanation_ar": "مكتوب صباحًا الجو هادئ وجميل جدًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -1341,7 +1341,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اتمشوا ساعتين لكوخ قديم وكلوا شوربة سخنة.",
+        "explanation_ar": "اتمشوا ساعتين لكوخ قديم وكلوا شوربة ساخنة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -2587,7 +2587,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Jeden zweiten Samstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "اللقاء كل سبت تاني الساعة عشرة الصبح.",
+        "explanation_ar": "اللقاء كل سبت تاني الساعة عشرة صباحًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       }
     ]
@@ -2703,7 +2703,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am Montagabend spät"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سيبعتوا النسخة المراجعة الجمعة قبل الضهر.",
+        "explanation_ar": "سيبعتوا النسخة المراجعة الجمعة قبل الظهر.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2932,7 +2932,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترحت المتاحف تفضل مفتوحة وقت أطول بالليل.",
+        "explanation_ar": "اقترحت المتاحف تفضل مفتوحة وقت أطول ليلًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       }
     ]
@@ -3969,7 +3969,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Viele lange Kontrollen am Gleis"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تركب بالليل وتوصل الصبح مرتاح في قلب المدينة التانية.",
+        "explanation_ar": "تركب ليلًا وتوصل صباحًا مرتاح في قلب المدينة التانية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

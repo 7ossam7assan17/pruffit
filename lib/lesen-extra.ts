@@ -244,7 +244,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "1. Lina hat ihre Wohnung in Freiburg schon vor dem Umzug gefunden.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — دوّرت على الشقة في الصيف، قبل ما تنتقل بأسبوع.",
+        explanation_ar: "صح — دوّرت على الشقة في الصيف، قبل أن تنتقل بأسبوع.",
       },
       {
         id: "x-b1-t1-q2",
@@ -381,7 +381,7 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
         text: "1. Wann ist das Wasser an Werktagen meistens abgestellt?",
         options: ["a) von 8 bis 16 Uhr", "b) von 16 bis 20 Uhr", "c) den ganzen Tag"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — المياه مقطوعة من ٨ الصبح لـ ٤ العصر أيام الأسبوع.",
+        explanation_ar: "الإجابة (a) — المياه مقطوعة من ٨ صباحًا لـ ٤ العصر أيام الأسبوع.",
       },
       {
         id: "x-b1-t5-q2",
@@ -399,7 +399,7 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
         text: "3. Wann darf man in den Keller?",
         options: ["a) jederzeit", "b) nur morgens vor 8 Uhr", "c) nur am Wochenende"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — القبو متاح فقط الصبح قبل ٨.",
+        explanation_ar: "الإجابة (b) — القبو متاح فقط صباحًا قبل ٨.",
       },
       {
         id: "x-b1-t5-q4",
@@ -605,7 +605,7 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
         text: "12. Diese Person sagt, dass die eigene Arbeit danach liegen bleibt.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يوناس اتأخر شغل يومين بالليل لأن محدش خد مهامه.",
+        explanation_ar: "الإجابة (b) — يوناس اتأخر شغل يومين ليلًا لأن محدش خد مهامه.",
       },
       {
         id: "x-b2-t2-q4",

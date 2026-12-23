@@ -527,7 +527,7 @@ export const BANK16_LESEN: ReadingPart[] = [
     "id": "gb16-l-a1-009",
     "level": "A1",
     "part": 4,
-    "title": "لافتة: إرشاد إغلاق باب العمارة الرئيسي بالليل (صح/خطأ)",
+    "title": "لافتة: إرشاد إغلاق باب العمارة الرئيسي ليلًا (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Hausbewohner, in der letzten Woche stand unsere Haustür zweimal nachts offen. Das ist für alle gefährlich, weil fremde Personen hereinkommen können. Bitte schließen Sie die Tür immer gut ab, wenn Sie nach zwanzig Uhr nach Hause kommen oder das Haus verlassen. Legen Sie auch keine Steine oder Taschen in den Eingang, damit die Tür richtig zufällt. Vielen Dank für Ihre Mithilfe und einen sicheren Abend!",
     "questions": [
@@ -1113,7 +1113,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Bis genau fünfzehn Uhr abends"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفرش شغال كل سبت من سبعة الصبح لواحدة الظهر.",
+        "explanation_ar": "الفرش شغال كل سبت من سبعة صباحًا لواحدة الظهر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -2081,7 +2081,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Immer an jedem Mittwochabend spät"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاستفسارات السريعة بالتليفون مجانية كل جمعة الصبح.",
+        "explanation_ar": "الاستفسارات السريعة بالتليفون مجانية كل جمعة صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2395,7 +2395,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "In der Nacht nach zweiundzwanzig Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع في أوقات الذروة الصبح من ٧ لـ٩ والعصر من ٤ لـ٧.",
+        "explanation_ar": "ممنوع في أوقات الذروة صباحًا من ٧ لـ٩ والعصر من ٤ لـ٧.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2769,7 +2769,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Weil die Cloud immer schneller ist"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الجهاز يتعمله ضبط مصنع كامل بعد ما يرجع.",
+        "explanation_ar": "الجهاز يتعمله ضبط مصنع كامل بعد أن يرجع.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3773,7 +3773,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur von Montag bis Samstag mittags"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدخول متاح يوميًا من خمسة الصبح لنص الليل بالكود الشخصي.",
+        "explanation_ar": "الدخول متاح يوميًا من خمسة صباحًا لنص الليل بالكود الشخصي.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]
@@ -4111,7 +4111,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur einmal am Ende jedes Monats"
         ],
         "correctIndex": 1,
-        "explanation_ar": "القرص المحلي يتفرمت تلقائيًا كل أحد بالليل فاحفظ ملفاتك معاك.",
+        "explanation_ar": "القرص المحلي يتفرمت تلقائيًا كل أحد ليلًا فاحفظ ملفاتك معاك.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

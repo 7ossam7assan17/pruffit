@@ -1413,7 +1413,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               <p className="mt-1 text-xs leading-6 text-rose-800">
                 خرجت <bdi dir="ltr">{proctorSummary.exits}</bdi> مرة، والحد المسموح{" "}
                 <bdi dir="ltr">{EXIT_LIMIT}</bdi>. المحاولة سُلّمت تلقائيًا بالأجزاء التي أنجزتها، وتحتاج
-                مراجعة بشرية قبل ما تتحسب.
+                مراجعة بشرية قبل أن تتحسب.
               </p>
             </div>
           )}

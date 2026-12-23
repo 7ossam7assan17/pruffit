@@ -13,7 +13,7 @@ const words: WordRow[] = [
   ["handschuh", "Handschuh", "der", "Handschuhe", "جوانتي", "A2", "Im Winter brauche ich warme Handschuhe.", "في الشتا بحتاج جوانتي يدفّي إيديا."],
   ["guertel", "Gürtel", "der", "Gürtel", "حزام", "A2", "Der Gürtel ist aus Leder.", "الحزام معمول من جلد."],
   ["stiefel", "Stiefel", "der", "Stiefel", "بوت", "A2", "Mit diesen Stiefeln bleiben meine Füße trocken.", "هذا الحذاء يجعل قدمي تبقى جافة."],
-  ["mantel", "Mantel", "der", "Mäntel", "بالطو", "A2", "Ich ziehe meinen Mantel an, bevor ich rausgehe.", "بلبس البالطو قبل ما أخرج."],
+  ["mantel", "Mantel", "der", "Mäntel", "بالطو", "A2", "Ich ziehe meinen Mantel an, bevor ich rausgehe.", "بلبس البالطو قبل أن أخرج."],
   ["badeanzug", "Badeanzug", "der", "Badeanzüge", "مايوه قطعة واحدة", "A2", "Pack deinen Badeanzug für das Schwimmbad ein.", "ضعي المايوه في الحقيبة من أجل حمام السباحة."],
   ["kapuze", "Kapuze", "die", "Kapuzen", "غطا راس في الهدوم", "A2", "Bei Regen setze ich die Kapuze auf.", "لما الدنيا تمطر، برفع غطا الراس."],
   ["reissverschluss", "Reißverschluss", "der", "Reißverschlüsse", "سوستة", "B1", "Der Reißverschluss meiner Jacke klemmt.", "سحّاب السترة يعلق."],

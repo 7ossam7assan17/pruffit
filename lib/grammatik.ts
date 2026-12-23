@@ -517,7 +517,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "الصفة التي تأتي قبل الاسم تأخذ نهاية حسب الحالة والجنس والأداة التي قبلها (der/die/das أو ein/eine أو دون أداة).",
     beispiele: [
-      { de: "Ich trinke jeden Morgen einen heißen Kaffee.", ar: "بشرب قهوة سخنة كل صباح." },
+      { de: "Ich trinke jeden Morgen einen heißen Kaffee.", ar: "أشرب قهوة ساخنة كل صباح." },
       { de: "Die neue Wohnung hat einen großen Balkon.", ar: "الشقة الجديدة عندها شرفة كبيرة." },
     ],
     uebungen: [
@@ -755,7 +755,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1/B2",
     kurz_ar: "bevor وnachdem وseitdem وsobald وsolange وbis وwährend وehe. كل واحدة تحدد ترتيب الحدثين.",
     beispiele: [
-      { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد ما أكلت، خرجت أتمشى." },
+      { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد أن أكلت، خرجت أتمشى." },
       { de: "Während sie kocht, deckt er den Tisch.", ar: "وهي تطبخ، هو يجهز السفرة." },
     ],
     uebungen: [
@@ -807,7 +807,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الأفعال المنتظمة في المضارع نحذف منها النهاية الأصلية ونضع نهاية حسب الفاعل. مع المتكلم نضع نهاية واحدة، ومع المخاطب نهاية أخرى، ومع الغائب المفرد ونحن وأنتم لهم نهايات ثابتة. انتبه للأفعال التي ينتهي جذرها بحرف التاء أو الدال، فنضيف قبل النهاية حرف علة صغير ليسهل النطق.",
     beispiele: [
       { de: "Ich wohne seit zwei Monaten in Kairo.", ar: "أنا ساكن في القاهرة بقالي شهرين." },
-      { de: "Du lernst jeden Abend neue Wörter.", ar: "أنت تذاكر كلمات جديدة كل يوم بالليل." },
+      { de: "Du lernst jeden Abend neue Wörter.", ar: "أنت تذاكر كلمات جديدة كل يوم ليلًا." },
       { de: "Er arbeitet in einer kleinen Firma in Gizeh.", ar: "هو يعمل في شركة صغيرة في الجيزة." },
       { de: "Wir kochen am Freitag zusammen mit der Familie.", ar: "نحن نطبخ يوم الجمعة مع العائلة." },
     ],
@@ -851,7 +851,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "الفعل المنفصل يتكون من جزء أول وجزء أساسي، وفي الجملة العادية الجزء الأساسي يتصرف في المكان التاني والجزء الأول يطير لآخر الجملة. نستخدمها طول اليوم في الكلام عن الصحيان والتسوق والمكالمات والبدء. أوعى تسيب الفعل لازق في بعضه في الجملة الرئيسية، وأوعى تحط الجزء المنفصل بعد الفعل على طول.",
     beispiele: [
-      { de: "Ich stehe jeden Tag um sechs Uhr auf.", ar: "أنا بصحى كل يوم الساعة ستة." },
+      { de: "Ich stehe jeden Tag um sechs Uhr auf.", ar: "أنا أستيقظ كل يوم الساعة ستة." },
       { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا يتسوق يوم السبت في السوبر ماركت." },
       { de: "Der Deutschkurs fängt am Montag um neun an.", ar: "دورة الألمانية تبدأ يوم الاثنين الساعة التاسعة." },
       { de: "Rufst du mich heute Abend kurz an?", ar: "هل ستكلمني قليلًا الليلة؟" },
@@ -1094,7 +1094,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Der Film beginnt um acht Uhr.", ar: "الفيلم يبدأ الساعة الثامنة." },
       { de: "Am Freitag besuchen wir meine Tante.", ar: "يوم الجمعة سنزور خالتي." },
       { de: "Im Winter regnet es in Alexandria oft.", ar: "في الشتاء تمطر في الإسكندرية كثيرًا." },
-      { de: "In der Nacht ist die Straße ruhig.", ar: "بالليل الشارع يكون هادئ." },
+      { de: "In der Nacht ist die Straße ruhig.", ar: "في الليل يكون الشارع هادئًا." },
     ],
     uebungen: [],
   },
@@ -1136,7 +1136,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذه الروابط الأربعة تُسمى روابط المكان صفر، أي أنها لا تغيّر ترتيب الجملة الثانية إطلاقًا. الفعل في الجملة التي بعدها يبقى في المكان الثاني مثل الجملة العادية. اختر الرابط حسب المعنى: إضافة أو اختيار أو تضاد أو سبب، ولا تنسَ الفاصلة قبل روابط التضاد والسبب.",
     beispiele: [
-      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا بشرب قهوة، لكن مراتي تشرب شاي." },
+      { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا أشرب قهوة، لكن زوجتي تشرب شاي." },
       { de: "Er kommt heute nicht, denn er ist krank.", ar: "هو غير قادم اليوم، لأنه مريض." },
       { de: "Möchtest du zu Hause bleiben oder ausgehen?", ar: "تحب تقعد في البيت ولا تخرج؟" },
       { de: "Wir lernen Deutsch und wir üben jeden Tag.", ar: "نحن نتعلم ألماني ونتدرب كل يوم." },
@@ -1181,7 +1181,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "حين تريد أن تقول إنك تحب فعل شيء تضع هذا الظرف الصغير بعد الفعل، لا تضع فعلًا منفصلًا وحده قبل الفعل الثاني. وإن كنت تقارن بين نشاطين تستخدم درجة المقارنة، وإن أردت أن تقول أكثر شيء في الدنيا تستخدم صيغة التفضيل الأعلى. الفخ المشهور أن يضع الناس أداة تعريف قبل صيغة التفضيل الأعلى.",
     beispiele: [
-      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا بحب أسمع مزيكا هادية بالليل." },
+      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا أحب أن أسمع مزيكا هادية ليلًا." },
       { de: "Sie trinkt lieber Tee als kalte Cola.", ar: "هي تفضل الشاي على الكولا المثلجة." },
       { de: "Am liebsten reise ich mit dem Zug.", ar: "أكثر شيء أحبه أن أسافر بالقطار." },
       { de: "Wir spielen am Freitag sehr gern Fußball.", ar: "نحن نحب نلعب كرة القدم يوم الجمعة." },
@@ -1226,7 +1226,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "في الماضي التام مع الأفعال المنفصلة، تبقى بادئة التصريف الثالث في الوسط بين الجزء الأول وجذر الفعل. أي أنها لا تأتي في البداية مثل الأفعال العادية. كذلك انتبه إلى أن اختيار الفعل المساعد يعتمد على معنى الفعل الأساسي نفسه، لا على الجزء المنفصل.",
     beispiele: [
-      { de: "Ich habe das Fenster gestern Abend zugemacht.", ar: "أنا قفلت الشباك إمبارح بالليل." },
+      { de: "Ich habe das Fenster gestern Abend zugemacht.", ar: "أنا قفلت الشباك إمبارح ليلًا." },
       { de: "Wann seid ihr heute Morgen aufgestanden?", ar: "متى استيقظتم اليوم صباحًا؟" },
       { de: "Mein Freund hat uns zum Essen eingeladen.", ar: "صاحبي عزمنا على الأكل." },
       { de: "Der Bus ist leider sehr spät abgefahren.", ar: "الحافلة تحركت متأخرة جدًا للأسف." },
@@ -1256,7 +1256,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل التاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
     beispiele: [
-      { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد ما أكلت، خرجت أتمشى." },
+      { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد أن أكلت، خرجت أتمشى." },
       { de: "Der Zug war schon abgefahren, als ich ankam.", ar: "كان القطار قد تحرك بالفعل حين وصلت." },
       { de: "Sie hatten die Tickets schon vorher gekauft.", ar: "كانوا قد اشتروا التذاكر قبل ذلك." },
       { de: "Nachdem er aufgestanden war, trank er Kaffee.", ar: "بعد ما صحي، شرب قهوة." },
@@ -1497,7 +1497,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "بعد أداة التنكير وأداة النفي وأدوات الملكية، يجب أن توضح الصفة نوع الاسم في الحالات التي لا تبيّن فيها الأداة النوع. أي مع المذكر في الفاعل والمحايد في الفاعل والمفعول المباشر تأخذ الصفة نهاية واضحة تعوض النقص في الأداة. أما في المفعول غير المباشر ومع الجمع فترجع النهاية إلى الموحدة السهلة.",
     beispiele: [
       { de: "Das ist ein interessanter Film über Ägypten.", ar: "هذا فيلم شائق عن مصر." },
-      { de: "Ich trinke gern einen heißen Tee am Morgen.", ar: "أنا بحب أشرب شاي سخن الصباح." },
+      { de: "Ich trinke gern einen heißen Tee am Morgen.", ar: "أنا أحب أن أشرب شاي سخن الصباح." },
       { de: "Sie hat ein schönes Kleid für die Hochzeit.", ar: "هي عندها فستان حلو للفرح." },
       { de: "Er hat heute keine guten Nachrichten bekommen.", ar: "لم تأته أخبار جيدة اليوم." },
     ],
@@ -1587,7 +1587,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الروابط الثنائية تأتي في أزواج وتمنح الكلام ربطًا أنيقًا ومنظمًا مثل النفي المزدوج والتخيير والإضافة والتوازن. يجب حفظ كل زوج كامل معًا ولا تبدل نصف زوج بنصف من زوج آخر. وانتبه إلى أن الفعل يتطابق مع الفاعل الأقرب إليه أو الجمع حسب معنى الزوج الذي تستخدمه.",
     beispiele: [
       { de: "Er spricht sowohl Deutsch als auch Arabisch.", ar: "هو يتكلم الألمانية وكذلك العربية." },
-      { de: "Ich trinke weder Kaffee noch schwarzen Tee.", ar: "أنا لا بشرب قهوة ولا شاي أسود." },
+      { de: "Ich trinke weder Kaffee noch schwarzen Tee.", ar: "أنا لا أشرب قهوة ولا شاي أسود." },
       { de: "Entweder fahren wir heute oder erst morgen.", ar: "إما أن نسافر اليوم وإما غدًا فقط." },
       { de: "Das Hotel ist nicht nur sauber, sondern auch günstig.", ar: "الفندق ليس نظيفًا فقط، بل هو رخيص أيضًا." },
     ],
@@ -1633,7 +1633,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.", ar: "أنا مسافر غدًا من أجل العمل بالقطار إلى برلين." },
       { de: "Wir gehen heute aus Spaß zusammen ins Kino.", ar: "نحن ذاهبون اليوم للترفيه معًا إلى السينما." },
-      { de: "Sie lernt abends sehr fleißig in der Bibliothek.", ar: "هي تذاكر بالليل باجتهاد جدا في المكتبة." },
+      { de: "Sie lernt abends sehr fleißig in der Bibliothek.", ar: "هي تذاكر ليلًا باجتهاد جدا في المكتبة." },
       { de: "Er kommt heute wegen des Staus zu spät ins Büro.", ar: "هو قادم اليوم بسبب الزحام متأخرًا إلى المكتب." },
     ],
     uebungen: [],

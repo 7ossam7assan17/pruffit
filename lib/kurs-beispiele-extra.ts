@@ -12,7 +12,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Meine Schwester arbeitet in einer Bank.", ar: "أختي تعمل في بنك." }],
     1: [{ de: "Wo wohnen Sie jetzt, Frau Weber?", ar: "حضرتك ساكنة أين الآن يا مدام فيبر؟" }],
     2: [{ de: "Woher kommt Ihr Kollege?", ar: "من أين يأتي زميلك؟" }],
-    3: [{ de: "Ich lese gern ein Buch über Land und Leute.", ar: "بحب أقرأ كتاب عن البلد والناس." }],
+    3: [{ de: "Ich lese gern ein Buch über Land und Leute.", ar: "أحب أن أقرأ كتاب عن البلد والناس." }],
     4: [{ de: "Ich komme später mit.", ar: "سآتي معكم بعد ذلك." }],
   },
   "a1-02": {
@@ -30,8 +30,8 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a1-04": {
     0: [{ de: "Er isst jeden Tag ein Ei zum Frühstück.", ar: "هو يأكل بيضة كل يوم في الفطور." }],
-    1: [{ de: "Ich trinke morgens Tee mit Milch.", ar: "بشرب شاي بلبن الصباح." }],
-    2: [{ de: "Wir möchten heute Abend Pizza essen.", ar: "عايزين ناكل بيتزا اليوم بالليل." }],
+    1: [{ de: "Ich trinke morgens Tee mit Milch.", ar: "أشرب شايًا بالحليب صباحًا." }],
+    2: [{ de: "Wir möchten heute Abend Pizza essen.", ar: "عايزين ناكل بيتزا اليوم ليلًا." }],
     3: [{ de: "Die Kinder haben großen Durst.", ar: "الأطفال عطشانين جداً." }],
   },
   "a1-05": {
@@ -77,7 +77,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Wir freuen uns auf das Wochenende.", ar: "نحن ننتظر عطلة نهاية الأسبوع بفارغ الصبر." }],
   },
   "a1-12": {
-    0: [{ de: "Ich lese abends gern.", ar: "بحب أقرأ بالليل." }],
+    0: [{ de: "Ich lese abends gern.", ar: "أحب أن أقرأ ليلًا." }],
     1: [{ de: "Wir sehen heute Abend fern.", ar: "سنشاهد التلفزيون الليلة." }],
     2: [{ de: "Sie spielt jeden Tag Tennis.", ar: "هي تلعب التنس كل يوم." }],
     3: [{ de: "Ich fahre mit dem Fahrrad zur Arbeit.", ar: "بروح الشغل بالعجلة." }],

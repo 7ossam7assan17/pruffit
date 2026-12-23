@@ -130,7 +130,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Weil ich gern im Team arbeite.",
-          "ar": "لأني بحب الشغل في فريق."
+          "ar": "لأني أحب الشغل في فريق."
         },
         {
           "speaker": "A",
@@ -1015,7 +1015,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich habe gestern Abend eine interessante Nachricht in einem sozialen Netzwerk gesehen.",
-          "ar": "شفت أمس بالليل خبر حلو على شبكة تواصل اجتماعي."
+          "ar": "شفت أمس ليلًا خبر حلو على شبكة تواصل اجتماعي."
         },
         {
           "speaker": "B",
@@ -2345,7 +2345,7 @@ export const KURS_B1: KursLektion[] = [
           "Am Freitag"
         ],
         "optionsAr": [
-          "اليوم بالليل",
+          "اليوم ليلًا",
           "الشهر القادم",
           "يوم الاثنان",
           "يوم الجمعة"
@@ -2929,7 +2929,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kannst du dir die Zimmer heute Abend ansehen?",
-          "ar": "تقدر تشوف الأوض اليوم بالليل؟"
+          "ar": "تقدر تشوف الأوض اليوم ليلًا؟"
         },
         {
           "speaker": "B",
@@ -2969,7 +2969,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Vergiss die höfliche Anrede in der E-Mail nicht, bevor du dem Vermieter antwortest!",
-          "ar": "ما تنساش صيغة التحية المهذبة في البريد إلكتروني قبل ما ترد على المؤجّر!"
+          "ar": "ما تنساش صيغة التحية المهذبة في البريد إلكتروني قبل أن ترد على المؤجّر!"
         },
         ]
       },
@@ -4372,7 +4372,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Manchmal muss man zuerst das alte Gerät neu starten, bevor man die Daten speichern kann.",
-          "ar": "أحياناً لازم الأول تعيد تشغيل الجهاز القديم قبل ما تقدر تحفظ البيانات."
+          "ar": "أحياناً لازم الأول تعيد تشغيل الجهاز القديم قبل أن تقدر تحفظ البيانات."
         },
         {
           "speaker": "A",
@@ -6164,7 +6164,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "لم تقل ذلك عن الاستعلام",
-          "الاستثناء كان للخروجة بالليل",
+          "الاستثناء كان للخروجة ليلًا",
           "ما زالت ستبحث عن شقة وتنتقل"
         ],
         "typ": "dialog"
@@ -7133,7 +7133,7 @@ export const KURS_B1: KursLektion[] = [
           "بعد الفرح",
           "بعد موعد الاستشارة",
           "قبل الفطار",
-          "يوم الحد بالليل"
+          "يوم الحد ليلًا"
         ],
         "correct": 1,
         "whyWrong": [
