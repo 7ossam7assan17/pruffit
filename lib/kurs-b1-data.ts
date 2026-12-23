@@ -5902,7 +5902,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Ich hatte Angst vor dem ersten Tag.",
-            "ar": "كنت خايف من أول يوم."
+            "ar": "كنت خائفًا من أول يوم."
           }
         ]
       },

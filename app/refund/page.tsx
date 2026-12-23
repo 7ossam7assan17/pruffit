@@ -11,7 +11,7 @@ export default function RefundPage() {
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-10 text-slate-800">
       <h1 className="text-2xl font-bold text-slate-900">سياسة الاسترجاع والاستبدال</h1>
       <p className="mt-3 text-sm leading-7 text-slate-600">
-        PrüfFit منصة تدريب على امتحان جوته B1 و B2. الاشتراك يتدفع مرة واحدة لمدة 3 شهور، ويتفعّل بكود
+        PrüfFit منصة تدريب على امتحان جوته B1 و B2. الاشتراك يُدفع مرة واحدة لمدة 3 شهور، ويتفعّل بكود
         تفعيل يتسلّم بعد تأكيد الدفع.
       </p>
 

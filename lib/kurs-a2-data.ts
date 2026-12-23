@@ -1135,7 +1135,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "للتعبير عن الخوف نستخدم Angst haben vor + Dativ.", beispiele: [{ de: "Er hat Angst vor der schweren Prüfung.", ar: "هو خايف من الامتحان الصعب." }, { de: "Ich habe keine Angst vor Problemen.", ar: "معنديش خوف من المشاكل." }] },
+      { punktAr: "للتعبير عن الخوف نستخدم Angst haben vor + Dativ.", beispiele: [{ de: "Er hat Angst vor der schweren Prüfung.", ar: "هو خائف من الامتحان الصعب." }, { de: "Ich habe keine Angst vor Problemen.", ar: "ليس عندي خوف من من المشاكل." }] },
       { punktAr: "الفعل المنعكس sich ärgern يأخذ über + Akkusativ (يضايق من...).", beispiele: [{ de: "Sie ärgert sich über die Verspätung.", ar: "هي متضايقة من التأخير." }, { de: "Der Fehler hat ihn sehr geärgert.", ar: "الخطأ أزعجه جدًا." }] },
       { punktAr: "الصفات المتضادة للمشاعر: glücklich (سعيد) عكس traurig (حزين)، و ruhig (هادئ) عكس nervös (متوتر).", beispiele: [{ de: "Nach der Reparatur bin ich glücklich.", ar: "بعد التصليح أنا مسرور." }, { de: "Diese Aufgabe ist leider sehr schwierig.", ar: "هذا التمرين للأسف صعب جدًا." }] },
       { punktAr: "الصفات المنتهية بـ -ig: traurig، ruhig، schwierig، wichtig.", beispiele: [{ de: "Deine Meinung ist hier sehr wichtig.", ar: "رأيك مهم جداً هنا." }, { de: "Das Kind sitzt ruhig im Raum.", ar: "الطفل قاعد هادئ في الغرفة." }] },
