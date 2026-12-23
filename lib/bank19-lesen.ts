@@ -725,7 +725,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "نصحوا يطلعوا العربية بالليل لو محتاجينها الصبح.",
+        "explanation_ar": "نصحوا بإخراج السيارة ليلًا إذا احتاجوها صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -2201,7 +2201,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Gar nicht überhaupt"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع يركبوا لوحدهم، لازم مع حد كبير.",
+        "explanation_ar": "ممنوع أن يركبوا وحدهم، بل مع شخص كبير.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3040,7 +3040,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الطلاب يظنون أنهم فهموا حتى يجربوا الحل وحدهم.",
+        "explanation_ar": "يظن الطلاب أنهم فهموا حتى يجربوا الحل وحدهم.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -3062,7 +3062,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الثلاثة يشوفوا إنها مفيدة لما تتستخدم صح.",
+        "explanation_ar": "الثلاثة يرون أنها مفيدة عندما تُستخدم بشكل صحيح.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       }
     ]
@@ -3116,7 +3116,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اقترحت يحطوا كمية صغيرة على مدخل السوبرماركت للي عاوزها.",
+        "explanation_ar": "اقترحت أن يضعوا كمية صغيرة عند مدخل السوبرماركت لمن يحتاجها.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -3456,7 +3456,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أول مرة يقدموا بث مباشر على الإنترنت.",
+        "explanation_ar": "لأول مرة يقدمون بثًا مباشرًا على الإنترنت.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -3771,7 +3771,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Das Schreiben neuer Codes"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بعد الظهر يعملوا محاكاة لهجوم إلكتروني وطرق التصرف.",
+        "explanation_ar": "بعد الظهر يقومون بمحاكاة هجوم إلكتروني وطرق التصرف.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {

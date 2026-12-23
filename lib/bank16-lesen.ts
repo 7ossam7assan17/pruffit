@@ -117,7 +117,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ناويين يتمشوا جنب النهر وياكلوا آيس كريم.",
+        "explanation_ar": "ينوون التنزه بجوار النهر وتناول آيس كريم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -377,7 +377,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترح يروحوا الخميس الساعة سبعة بالليل.",
+        "explanation_ar": "اقترح أن يذهبوا الخميس الساعة السابعة مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -1941,7 +1941,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Alle Kinder unter zehn Jahren"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأطفال أقل من عشر سنين يركبوا مجانًا مع أهلهم.",
+        "explanation_ar": "الأطفال أقل من عشر سنوات يركبون مجانًا مع أهلهم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -1999,7 +1999,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie zahlen genau zehn Euro dafür"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الورشة مجانية للشباب والطلبة، والكبار يدفعوا عشرة يورو.",
+        "explanation_ar": "الورشة مجانية للشباب والطلبة، ويدفع الكبار عشرة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2185,7 +2185,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Einfach auf der schmalen Straße"
         ],
         "correctIndex": 1,
-        "explanation_ar": "دخول العربيات بيقف عشرة بالليل والمتأخرين يركنوا برّه الحاجز.",
+        "explanation_ar": "دخول السيارات يتوقف عند العاشرة مساءً، والراجعون متأخرًا يركنون خارج الحاجز.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2513,7 +2513,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Gar nicht mehr am ganzen Abend"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المتأخرين يدخلوا القاعة فقط في وقت الاستراحة.",
+        "explanation_ar": "يدخل المتأخرون القاعة فقط في وقت الاستراحة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3305,7 +3305,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nach Norden zum großen Bahnhof"
         ],
         "correctIndex": 0,
-        "explanation_ar": "غرفتين النوم الهادئين يطلوا على الفناء الداخلي.",
+        "explanation_ar": "غرفتا النوم الهادئتان تطلان على الفناء الداخلي.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
