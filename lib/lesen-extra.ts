@@ -682,7 +682,7 @@ h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tag
         text: "25. Diese Person nennt Personalprobleme als Grund gegen das Modell.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — بيرند: صعب يلاقي ناس شغالة كويسة.",
+        explanation_ar: "الإجابة (d) — بيرند: من الصعب أن يجد أشخاصًا يعملون جيدًا.",
       },
       {
         id: "x-b2-t4-q5",

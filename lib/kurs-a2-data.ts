@@ -255,7 +255,7 @@ export const KURS_A2: KursLektion[] = [
       { q: "Mein Bruder nimmt ___ einem neuen Kurs teil.", options: ["bei", "mit", "an", "in"], optionsAr: ["عند", "مع", "في (مع teilnehmen)", "في (مكان)"], correct: 2, whyWrong: ["teilnehmen يأخذ an + Dativ دايماً", "teilnehmen يأخذ an + Dativ دايماً", "", "teilnehmen يأخذ an + Dativ دايماً"], typ: "regel" },
       { q: "___ du am Freitag an der Prüfung teil?", options: ["Nehmst", "Nimmst", "Nimmt", "Nehmen"], optionsAr: ["صيغة غلط", "تشارك (أنت)", "يشارك (هو)", "نشارك (نحن)"], correct: 1, whyWrong: ["تغيير حرف العلة لـ i مع du", "", "تغيير حرف العلة لـ i مع du", "تغيير حرف العلة لـ i مع du"], typ: "regel" },
       { q: "Hast du ___ Bleistift und ein Blatt Papier?", options: ["ein", "einen", "eine", "der"], optionsAr: ["واحد (محايد)", "واحد (مذكر مفعول)", "واحدة (مؤنث)", "الـ (مذكر فاعل)"], correct: 1, whyWrong: ["Bleistift مذكر وبعد haben يأخذ einen", "", "Bleistift مذكر وبعد haben يأخذ einen", "Bleistift مذكر وبعد haben يأخذ einen"], typ: "regel" },
-      { q: "Was braucht Mona für ihr Studium später?", options: ["Eine neue Bluse", "Ein sehr gutes Zeugnis", "Einen Basketball", "Einen Brief"], optionsAr: ["بلوزة جديدة", "شهادة كويسة جداً", "كورة سلة", "جواب"], correct: 1, whyWrong: ["الحوار يقول شهادة كويسة جداً", "", "الحوار يقول شهادة كويسة جداً", "الحوار يقول شهادة كويسة جداً"], typ: "dialog" },
+      { q: "Was braucht Mona für ihr Studium später?", options: ["Eine neue Bluse", "Ein sehr gutes Zeugnis", "Einen Basketball", "Einen Brief"], optionsAr: ["بلوزة جديدة", "شهادة جيدة جدًا", "كورة سلة", "جواب"], correct: 1, whyWrong: ["الحوار يقول شهادة جيدة جدًا", "", "الحوار يقول شهادة جيدة جدًا", "الحوار يقول شهادة جيدة جدًا"], typ: "dialog" },
       { q: "Was spielen sie nach dem Unterricht?", options: ["Fußball", "Tennis", "Volleyball", "Basketball"], optionsAr: ["كورة قدم", "تنس", "كورة طائرة", "كرة سلة"], correct: 3, whyWrong: ["الحوار يقول Basketball", "الحوار يقول Basketball", "الحوار يقول Basketball", ""], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'teilnehmen'?", options: ["nehmen teil", "nimmst teil", "nimmt teil", "nehmt teil"], optionsAr: ["نشارك (نحن)", "تشارك (أنت)", "يشارك (هو)", "تشاركون (أنتم)"], correct: 2, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف du", "", "هذا تصريف ihr"], typ: "verb" },
     ],
@@ -405,7 +405,7 @@ export const KURS_A2: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Tarek! Wohin machst du in den Ferien deinen nächsten Urlaub?", ar: "أهلًا يا طارق! أين ستقضي إجازتك القادمة؟" },
         { speaker: "B", de: "Ich möchte mit meiner Familie nach Wien verreisen.", ar: "أريد أن أسافر في إجازة مع عائلتي إلى فيينا." },
-        { speaker: "A", de: "Toll! Fliegst du mit dem Flugzeug oder fährst du mit der Bahn?", ar: "تحفة! ستسافر بالطيارة ولا ستركب القطار؟" },
+        { speaker: "A", de: "Toll! Fliegst du mit dem Flugzeug oder fährst du mit der Bahn?", ar: "رائع! هل ستسافر بالطائرة أم بالقطار؟" },
         { speaker: "B", de: "Wir haben schon Tickets für den Flug gekauft. Der Flughafen ist ganz nah.", ar: "اشترينا تذاكر الطيران بالفعل. المطار قريب جدًا." },
         { speaker: "A", de: "Habt ihr auch ein schönes Hotel dort reserviert?", ar: "هل حجزتم فندقًا جميلًا هناك أيضًا؟" },
         { speaker: "B", de: "Ja, ich habe gestern ein Zimmer online reserviert.", ar: "نعم، حجزت غرفة عبر الإنترنت أمس." },
@@ -614,7 +614,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Nein, ich habe kein Netz.", ar: "لا، ليس لديّ شبكة." },
         { speaker: "A", de: "Geh mal ans Fenster.", ar: "قرب من الشباك." },
         { speaker: "B", de: "Moment, jetzt geht es.", ar: "لحظة، الآن أصبحت تعمل." },
-        { speaker: "A", de: "Super. Schickst du mir die Datei?", ar: "تحفة. ستبعتهالي؟" },
+        { speaker: "A", de: "Super. Schickst du mir die Datei?", ar: "رائع. هل سترسله لي؟" },
         { speaker: "B", de: "Ja, aber sie ist groß.", ar: "نعم، لكنها كبيرة." },
         { speaker: "A", de: "Dann schick sie heute Abend.", ar: "يبقى ابعتها اليوم بالليل." },
         { speaker: "B", de: "Gut, bis dann!", ar: "تمام، أشوفك!" },
@@ -663,7 +663,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Ich habe ein leckeres Gericht mit Hähnchen und frischem Gemüse gekocht.", ar: "طبخت أكلة لذيذة بالفراخ والخضار الطازة." },
         { speaker: "A", de: "Super! Hast du auch Kartoffeln oder Fleisch gemacht?", ar: "ممتاز! هل أعددتِ بطاطس أو لحمًا أيضًا؟" },
         { speaker: "B", de: "Nein, nur Hähnchen. Und für später gibt es Obst und Kuchen.", ar: "لا، دجاج فقط. وبعد ذلك فاكهة وكيك." },
-        { speaker: "A", de: "Lecker! Deine Idee war wirklich toll. Möchtest du einen Kaffee trinken?", ar: "لذيذ! فكرتك كانت تحفة فعلاً. تحبي تشربي قهوة؟" },
+        { speaker: "A", de: "Lecker! Deine Idee war wirklich toll. Möchtest du einen Kaffee trinken?", ar: "لذيذ! كانت فكرتك رائعة فعلًا. هل تحبين شرب قهوة؟" },
         { speaker: "B", de: "Ja, gern! Oh, ich habe leider den Zucker im Supermarkt vergessen!", ar: "نعم بكل سرور! أوه، للأسف نسيت السكر في السوبرماركت!" },
         { speaker: "A", de: "Kein Problem, ich kaufe ihn gleich. Ich brauche auch meine neue Jacke.", ar: "لا مشكلة، سأحضره حالًا. أحتاج جاكيتي الجديد أيضًا." },
         { speaker: "B", de: "Nimm auch deine Kamera mit, wir machen später ein schönes Interview.", ar: "خذ كاميرتك معك أيضًا، سنجري مقابلة جميلة بعد ذلك." },
@@ -859,7 +859,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Gut! Gestern war es wirklich heiß, fast dreißig Grad.", ar: "تمام! أمس كان حر فعلاً، تقريباً ثلاثين درجة." },
         { speaker: "B", de: "Stimmt! Auf dem Markt gibt es heute frische Milch und Mineralwasser.", ar: "صحيح! في السوق اليوم لبن طازج وماء معدني." },
         { speaker: "A", de: "Ich kaufe das schnell ein. Was ist deine Meinung zu dem Ausflug?", ar: "سأشتريه بسرعة. ما رأيك في الرحلة؟" },
-        { speaker: "B", de: "Eine tolle Idee! Es wird sicher sehr aufregend für die Mannschaft.", ar: "فكرة تحفة! أكيد ستبقى مثيرة جداً للفريق." },
+        { speaker: "B", de: "Eine tolle Idee! Es wird sicher sehr aufregend für die Mannschaft.", ar: "فكرة رائعة! ستكون بالتأكيد مثيرة جدًا للفريق." },
       ],
       },
       {
@@ -1115,7 +1115,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Kein Wunder! Die Reparatur dauert aber zum Glück nicht lange.", ar: "ليس غريبًا! لكن التصليح والحمد لله لا يأخذ وقتًا طويلًا." },
         { speaker: "B", de: "Das ist sehr wichtig für mich. Danach bin ich endlich wieder zufrieden.", ar: "هذا مهم جدًا بالنسبة لي. بعدها سأعود راضيًا أخيرًا." },
         { speaker: "A", de: "Wollen wir heute Abend ein kleines Quiz im Radio hören?", ar: "تحب نسمع مسابقة صغيرة في الراديو اليوم بالليل؟" },
-        { speaker: "B", de: "Danke, ich bin wieder glücklich! Ein bisschen Glück hilft immer.", ar: "شكراً، رجعت مبسوط تاني! قليلًا حظ يساعدوا دايماً." },
+        { speaker: "B", de: "Danke, ich bin wieder glücklich! Ein bisschen Glück hilft immer.", ar: "شكرًا، عدت مسرورًا مرة أخرى! قليل من الحظ يساعد دائمًا." },
       ],
       },
       {
@@ -1137,7 +1137,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "للتعبير عن الخوف نستخدم Angst haben vor + Dativ.", beispiele: [{ de: "Er hat Angst vor der schweren Prüfung.", ar: "هو خايف من الامتحان الصعب." }, { de: "Ich habe keine Angst vor Problemen.", ar: "معنديش خوف من المشاكل." }] },
       { punktAr: "الفعل المنعكس sich ärgern يأخذ über + Akkusativ (يضايق من...).", beispiele: [{ de: "Sie ärgert sich über die Verspätung.", ar: "هي متضايقة من التأخير." }, { de: "Der Fehler hat ihn sehr geärgert.", ar: "الغلطة ضايقته جداً." }] },
-      { punktAr: "الصفات المتضادة للمشاعر: glücklich (سعيد) عكس traurig (حزين)، و ruhig (هادئ) عكس nervös (متوتر).", beispiele: [{ de: "Nach der Reparatur bin ich glücklich.", ar: "بعد التصليح أنا مبسوط." }, { de: "Diese Aufgabe ist leider sehr schwierig.", ar: "هذا التمرين للأسف صعب جدًا." }] },
+      { punktAr: "الصفات المتضادة للمشاعر: glücklich (سعيد) عكس traurig (حزين)، و ruhig (هادئ) عكس nervös (متوتر).", beispiele: [{ de: "Nach der Reparatur bin ich glücklich.", ar: "بعد التصليح أنا مسرور." }, { de: "Diese Aufgabe ist leider sehr schwierig.", ar: "هذا التمرين للأسف صعب جدًا." }] },
       { punktAr: "الصفات المنتهية بـ -ig: traurig، ruhig، schwierig، wichtig.", beispiele: [{ de: "Deine Meinung ist hier sehr wichtig.", ar: "رأيك مهم جداً هنا." }, { de: "Das Kind sitzt ruhig im Raum.", ar: "الطفل قاعد هادئ في الأوضة." }] },
     ],
     konjugation: [
@@ -1201,7 +1201,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "أفعال الحركة والتغير (kommen، ankommen، gehen، bleiben) تأخذ sein في الماضي التام.", beispiele: [{ de: "Der Zug ist pünktlich angekommen.", ar: "القطار وصل في ميعاده." }, { de: "Er ist gestern nach Hause gekommen.", ar: "هو جه البيت أمس." }] },
       { punktAr: "الأفعال المنفصلة تأخذ ge- في النص في التصريف التالت: abgegeben، ausgegeben.", beispiele: [{ de: "Ich habe den Brief gestern abgegeben.", ar: "سلّمت الجواب أمس." }, { de: "Sie hat zu viel Geld ausgegeben.", ar: "هي صرفت مالًا كثيرًا جدًا." }] },
-      { punktAr: "الأفعال غير المنفصلة (bekommen، erklären، versuchen) لا تأخذ ge-.", beispiele: [{ de: "Er hat eine gute Note bekommen.", ar: "هو أخد درجة كويسة." }, { de: "Die Lehrerin hat das Wort erklärt.", ar: "المدرسة شرحت الكلمة." }] },
+      { punktAr: "الأفعال غير المنفصلة (bekommen، erklären، versuchen) لا تأخذ ge-.", beispiele: [{ de: "Er hat eine gute Note bekommen.", ar: "هو حصل على درجة جيدة." }, { de: "Die Lehrerin hat das Wort erklärt.", ar: "المدرسة شرحت الكلمة." }] },
       { punktAr: "مقارنة سريعة: aufmachen (يفتح) ↔ ausmachen (يطفي)، anmachen (يشغّل) ↔ abschließen (يقفل بالمفتاح).", beispiele: [{ de: "Mach bitte das kleine Radio an.", ar: "شغّل الراديو الصغير لو سمحت." }, { de: "Wir schließen abends alle Türen ab.", ar: "نقفل كل الأبواب ليلًا بالمفتاح." }] },
     ],
     konjugation: [

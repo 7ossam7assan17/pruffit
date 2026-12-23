@@ -1516,7 +1516,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Wer war gestern bei der Sitzung abwesend?",
-          "ar": "مين كان غايب أمس عن الاجتماع؟"
+          "ar": "من كان غائبًا أمس عن الاجتماع؟"
         },
         {
           "speaker": "A",
@@ -2453,7 +2453,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein Lehrer hat zehn Jahre lang an einem Seminar unterrichtet und gute Tipps gegeben.",
-          "ar": "مدرّسي درّس عشر سنين في سيمينار وادانا نصايح كويسة."
+          "ar": "درّس مدرّبي عشر سنوات في دورة وأعطانا نصائح جيدة."
         },
         {
           "speaker": "B",
@@ -5852,7 +5852,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Du siehst glücklich aus. Was ist passiert?",
-          "ar": "ما شكلك مبسوط. حصل؟"
+          "ar": "تبدو مسرورًا. ماذا حدث؟"
         },
         {
           "speaker": "B",
@@ -8069,7 +8069,7 @@ export const KURS_B1: KursLektion[] = [
           "الكلب كان قصة قديمة",
           "المجموعة تلعب في فريق لا سباحة فقط",
           "",
-          "ما قالوش إن الكورس مجاني"
+          "ما قالوش إن الدورة مجانية"
         ],
         "typ": "dialog"
       },
@@ -8292,7 +8292,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie hat viele gute Tipps bekommen.",
-            "ar": "هي استلمت نصايح كتيرة كويسة."
+            "ar": "تلقّت نصائح كثيرة جيدة."
           }
         ]
       },

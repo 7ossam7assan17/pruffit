@@ -11,7 +11,7 @@ export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Verkehr und Reisen
 
   // Gesundheit
-  { id: "w3-tierarzt", wort: "Tierarzt", artikel: "der", plural: "Tierärzte", arabisch: "دكتور بيطري", niveau: "A2", thema: "tiere", icon: "arzt", beispiel: "Der Tierarzt hat gesagt, dass die Katze gesund ist.", beispielAr: "الدكتور البيطري قال إن القطة كويسة." },
+  { id: "w3-tierarzt", wort: "Tierarzt", artikel: "der", plural: "Tierärzte", arabisch: "دكتور بيطري", niveau: "A2", thema: "tiere", icon: "arzt", beispiel: "Der Tierarzt hat gesagt, dass die Katze gesund ist.", beispielAr: "قال الطبيب البيطري إن القطة بخير." },
 
   // Ämter und Papiere
 

@@ -489,7 +489,7 @@ export default function PanelClient() {
                     <th className="p-2">الباقة</th>
                     <th className="p-2">اتعمل</th>
                     <th className="p-2">الاستخدام</th>
-                    <th className="p-2">مين فعّله</th>
+                    <th className="p-2">من فعّله</th>
                   </tr>
                 </thead>
                 <tbody>

@@ -23,7 +23,7 @@ const KEYWORDS: { de: string; ar: string }[] = [
   { de: "Wohin?", ar: "أين؟" },
   { de: "Wie fahren wir?", ar: "نروح كيف؟" },
   { de: "Was mitbringen?", ar: "ماذا نحضر معنا؟" },
-  { de: "Wer macht was?", ar: "ما مين يعمل؟" },
+  { de: "Wer macht was?", ar: "من يفعل ماذا؟" },
   { de: "Kosten?", ar: "التكلفة؟" },
 ];
 

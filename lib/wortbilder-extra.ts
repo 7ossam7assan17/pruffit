@@ -27,7 +27,7 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "grad", wort: "Grad", artikel: "das", plural: "Grad", arabisch: "درجة", niveau: "A2", thema: "wetter", icon: "thermometer", beispiel: "Morgen werden es dreißig Grad.", beispielAr: "غدًا ستصل الحرارة إلى ٣٠ درجة." },
 
   // Sport und Freizeit
-  { id: "schwimmen", wort: "Schwimmen", artikel: "das", plural: "-", arabisch: "سباحة", niveau: "A2", thema: "sport", icon: "schwimmen", beispiel: "Schwimmen ist gut für den Rücken.", beispielAr: "السباحة كويسة للضهر." },
+  { id: "schwimmen", wort: "Schwimmen", artikel: "das", plural: "-", arabisch: "سباحة", niveau: "A2", thema: "sport", icon: "schwimmen", beispiel: "Schwimmen ist gut für den Rücken.", beispielAr: "السباحة جيدة للظهر." },
   { id: "fitnessstudio", wort: "Fitnessstudio", artikel: "das", plural: "Fitnessstudios", arabisch: "جيم", niveau: "B1", thema: "sport", icon: "hantel", beispiel: "Das Fitnessstudio kostet 30 Euro im Monat.", beispielAr: "الجيم بـ٣٠ يورو في الشهر." },
   { id: "mitglied", wort: "Mitglied", artikel: "das", plural: "Mitglieder", arabisch: "عضو", niveau: "B1", thema: "sport", icon: "person", beispiel: "Der Verein hat über zweihundert Mitglieder.", beispielAr: "النادي يضم أكثر من ٢٠٠ عضو." },
   { id: "eintritt", wort: "Eintritt", artikel: "der", plural: "Eintritte", arabisch: "تذكرة دخول", niveau: "B1", thema: "sport", icon: "ticket", beispiel: "Der Eintritt ins Museum ist am Sonntag frei.", beispielAr: "الدخول للمتحف مجاني يوم الأحد." },
