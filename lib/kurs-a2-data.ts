@@ -14,7 +14,7 @@ export const KURS_A2: KursLektion[] = [
     dialoge: [
       {
         titelDe: "Im Beruf",
-        titelAr: "الحوار ١ — الشغل",
+        titelAr: "الحوار ١ — العمل",
         bild: "/szenen/a2-01a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen, Nora! Hast du endlich eine neue Arbeit gefunden?", ar: "صباح الخير يا نورا! لقيتي شغل جديد أخيراً؟" },
@@ -496,7 +496,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "كلمات المواصلات والشارع: der Verkehr، der Unfall، der Fahrplan، der Automat.", beispiele: [{ de: "Der Verkehr am Morgen ist sehr stark.", ar: "المرور الصباح زحمة جداً." }, { de: "Wegen des Unfalls kommt der Bus spät.", ar: "بسبب الحادث تأتي الحافلة متأخرة." }] },
       { punktAr: "الظرف automatisch معناه أوتوماتيكي/تلقائي، والاسم منه Automat.", beispiele: [{ de: "Die Tür öffnet hier ganz automatisch.", ar: "الباب يفتح هنا تلقائي تماماً." }, { de: "Das Ticket kommt aus dem Automat.", ar: "التذكرة تطلع من الماكينة." }] },
-      { punktAr: "لما توصف اتجاه المشي نقول zu Fuß (مشي على الرجلين).", beispiele: [{ de: "Ich gehe jeden Tag zu Fuß zur Arbeit.", ar: "بروح كل يوم الشغل مشي." }, { de: "Das Restaurant ist fünf Minuten zu Fuß.", ar: "المطعم على خمس دقائق سيرًا على الأقدام." }] },
+      { punktAr: "لما توصف اتجاه المشي نقول zu Fuß (مشي على الرجلين).", beispiele: [{ de: "Ich gehe jeden Tag zu Fuß zur Arbeit.", ar: "بروح كل يوم العمل مشي." }, { de: "Das Restaurant ist fünf Minuten zu Fuß.", ar: "المطعم على خمس دقائق سيرًا على الأقدام." }] },
       { punktAr: "مقارنة: das Foto (الصورة)، der Fotoapparat (الكاميرا)، die Frage (السؤال)، die Geldbörse (المحفظة).", beispiele: [{ de: "Meine Geldbörse liegt in der Garage.", ar: "محفظتي في الجراج." }, { de: "Er macht gern Fotos am Fluss.", ar: "هو يحب أن يتصور على النهر." }] },
     ],
     konjugation: [

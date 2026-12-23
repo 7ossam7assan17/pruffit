@@ -47,7 +47,7 @@ export const KURS_B1: KursLektion[] = [
     "dialoge": [
       {
         "titelDe": "Arbeit und Beruf",
-        "titelAr": "الحوار ١ — الشغل",
+        "titelAr": "الحوار ١ — العمل",
         "bild": "/szenen/b1-01a.webp",
         "zeilen": [
         {
@@ -109,7 +109,7 @@ export const KURS_B1: KursLektion[] = [
       },
       {
         "titelDe": "Das Vorstellungsgespräch",
-        "titelAr": "الحوار ٢ — مقابلة الشغل",
+        "titelAr": "الحوار ٢ — مقابلة العمل",
         "bild": "/szenen/b1-01b.webp",
         "zeilen": [
         {
@@ -130,7 +130,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Weil ich gern im Team arbeite.",
-          "ar": "لأني أحب الشغل في فريق."
+          "ar": "لأني أحب العمل في فريق."
         },
         {
           "speaker": "A",
@@ -287,7 +287,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "معناها يسيب الشغل أو ينهي عقد",
+          "معناها يسيب العمل أو ينهي عقد",
           "",
           "معناها يطلب شيئًا من مطعم أو متجر",
           "معناها يمسك أو يلقي كلمة"
@@ -6893,7 +6893,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Das Basteln dauerte den ganzen Abend.",
-            "ar": "الشغل اليدوي طوّل طول الليل."
+            "ar": "العمل اليدوي طوّل طول الليل."
           }
         ]
       }

@@ -33,7 +33,7 @@ const SUGGESTIONS = ["Termin", "Wohnung", "Bewerbung", "Verspätung", "Behörde"
 // the themes a B1/B2 student meets every week, and every word here is in the
 // platform's own dictionary.
 const TOPICS: { title: string; words: string[] }[] = [
-  { title: "الشغل", words: ["Bewerbung", "Ausbildung", "Vertrag", "Termin"] },
+  { title: "العمل", words: ["Bewerbung", "Ausbildung", "Vertrag", "Termin"] },
   { title: "السكن والفلوس", words: ["Miete", "Rechnung", "Konto", "Versicherung"] },
   { title: "المدينة والبيئة", words: ["Umwelt", "Verkehr", "Nachbar", "Krankmeldung"] },
 ];

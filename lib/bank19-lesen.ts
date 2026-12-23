@@ -2123,7 +2123,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تسمع كتب صوتية في العربية وهي رايحة الشغل.",
+        "explanation_ar": "تسمع كتب صوتية في العربية وهي رايحة العمل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3935,7 +3935,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Neue Bürostühle allein"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لازم قواعد واضحة تحترم وقت الشغل الهادئ.",
+        "explanation_ar": "لازم قواعد واضحة تحترم وقت العمل الهادئ.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

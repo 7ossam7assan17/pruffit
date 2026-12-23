@@ -2024,7 +2024,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Alte Kleidung die schmutzig darf"
         ],
         "correctIndex": 2,
-        "explanation_ar": "يفضل لبس ملابس قديمة ينفع تتوسخ أثناء الشغل.",
+        "explanation_ar": "يفضل لبس ملابس قديمة ينفع تتوسخ أثناء العمل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]

@@ -523,7 +523,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er öffnet bis zwanzig Uhr abends"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مواعيد الشغل من عشرة لسبعة (تسعة عشر) مساءً.",
+        "explanation_ar": "مواعيد العمل من عشرة لسبعة (تسعة عشر) مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -593,7 +593,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Von Dienstag bis zum Freitag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الشغل من الثلاثاء للجمعة.",
+        "explanation_ar": "العمل من الثلاثاء للجمعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -2017,7 +2017,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Montag ist der Service zu"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أيام الشغل من الثلاثاء للسبت، فالإثنين إجازة.",
+        "explanation_ar": "أيام العمل من الثلاثاء للسبت، فالإثنين إجازة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

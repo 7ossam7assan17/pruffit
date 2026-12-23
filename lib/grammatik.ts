@@ -619,7 +619,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "المقارنة: -er + als. التفضيل: am -sten أو der/die/das -ste. وهناك صفات شاذة مثل gut → besser → am besten.",
     beispiele: [
-      { de: "Der Zug ist schneller als der Bus.", ar: "القطر أسرع من الأتوبيس." },
+      { de: "Der Zug ist schneller als der Bus.", ar: "القطار أسرع من الأتوبيس." },
       { de: "Das ist das beste Restaurant in der Stadt.", ar: "هذا أفضل مطعم في المدينة." },
     ],
     uebungen: [
@@ -653,7 +653,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "müssen وkönnen وdürfen وsollen + مصدر تعبر عن افتراض لا قدرة: Er muss krank sein = غالبًا مريض.",
     beispiele: [
-      { de: "Er muss den Zug verpasst haben.", ar: "غالبًا القطر فاته." },
+      { de: "Er muss den Zug verpasst haben.", ar: "غالبًا القطار فاته." },
       { de: "Sie könnte im Stau stehen.", ar: "ممكن تكون في الزحمة." },
     ],
     uebungen: [
@@ -722,7 +722,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "werden + Partizip II + haben/sein: لشيء سيكون قد انتهى قبل وقت في المستقبل، أو افتراض أنه انتهى بالفعل.",
     beispiele: [
       { de: "Bis Freitag werde ich die Arbeit beendet haben.", ar: "حتى الجمعة سأكون قد أنهيت العمل." },
-      { de: "Er wird den Zug wohl verpasst haben.", ar: "غالبًا القطر فاته." },
+      { de: "Er wird den Zug wohl verpasst haben.", ar: "غالبًا القطار فاته." },
     ],
     uebungen: [
       u("futur2-1", "Bis morgen ___ ich das Buch gelesen haben.", ["werde", "habe", "bin"], 0, "Futur II: werden + Partizip II + haben."),
@@ -1154,7 +1154,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich bleibe heute zu Hause, weil ich müde bin.", ar: "سأبقى في البيت اليوم لأنني متعب." },
       { de: "Mein Chef sagt, dass wir morgen frei haben.", ar: "مديري يقول إننا في إجازة غدًا." },
       { de: "Sie lernt Deutsch, weil sie in Berlin studieren will.", ar: "هي تتعلم الألمانية لأنها تريد أن تدرس في برلين." },
-      { de: "Ich glaube, dass der Zug pünktlich kommt.", ar: "أعتقد إن القطر سيأتي في معاده." },
+      { de: "Ich glaube, dass der Zug pünktlich kommt.", ar: "أعتقد إن القطار سيأتي في معاده." },
     ],
     uebungen: [],
   },
@@ -1436,7 +1436,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "هذه الحروف دائمًا يأتي بعدها حالة المفعول غير المباشر، ولا علاقة لها بوجود حركة أو سكون. احفظ المجموعة كلها معًا حتى لا تفكر مرتين وقت الامتحان. الفخ الشائع أن يرى المتعلم حركة انتقال مع بعض هذه الحروف فيضع حالة المفعول به المباشر بالخطأ.",
     beispiele: [
-      { de: "Ich fahre jeden Tag mit dem Zug zur Arbeit.", ar: "أنا بروح الشغل كل يوم بالقطر." },
+      { de: "Ich fahre jeden Tag mit dem Zug zur Arbeit.", ar: "أنا بروح العمل كل يوم بالقطر." },
       { de: "Nach dem Unterricht gehen wir zusammen essen.", ar: "بعد الحصة سنذهب لنأكل معًا." },
       { de: "Mein Bruder wohnt noch bei meinen Eltern.", ar: "أخي ما زال يسكن مع والدي ووالدتي." },
       { de: "Seit einem Monat lerne ich jeden Tag Deutsch.", ar: "بقالي شهر تعلم ألماني كل يوم." },

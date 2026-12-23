@@ -55,7 +55,7 @@ export interface Wortbild {
 
 export const THEMEN: { id: Thema; ar: string; de: string }[] = [
   { id: "wohnen", ar: "السكن", de: "Wohnen" },
-  { id: "arbeit", ar: "الشغل", de: "Arbeit" },
+  { id: "arbeit", ar: "العمل", de: "Arbeit" },
   { id: "gesundheit", ar: "الصحة", de: "Gesundheit" },
   { id: "reisen", ar: "السفر", de: "Reisen" },
   { id: "amt", ar: "المصالح والأوراق", de: "Ämter" },

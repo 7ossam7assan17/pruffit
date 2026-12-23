@@ -46,7 +46,7 @@ export const KURS_B2: KursLektion[] = [
     "dialoge": [
       {
         "titelDe": "Arbeit und Beruf (1)",
-        "titelAr": "الحوار ١ — الشغل",
+        "titelAr": "الحوار ١ — العمل",
         "bild": "/szenen/b2-01a.webp",
         "zeilen": [
         {
@@ -917,7 +917,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "قبل مقابلة التوظيف",
-          "لو فكرت تغيّر مكان الشغل",
+          "لو فكرت تغيّر مكان العمل",
           "بعد الإجازة",
           "من أجل ضريبة الدخل"
         ],
@@ -6772,7 +6772,7 @@ export const KURS_B2: KursLektion[] = [
       },
       {
         "titelDe": "Fachbegriffe",
-        "titelAr": "الحوار ٢ — كلام الشغل",
+        "titelAr": "الحوار ٢ — كلام العمل",
         "bild": "/szenen/b2-15b.webp",
         "zeilen": [
         {
@@ -6859,7 +6859,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "نفرق بين Probezeit (فترة التجربة في الشغل)، وPraktikumsstelle (مكان تدريب عملي)، وAusbildungsplatz (مقعد تدريب مهني).",
+        "punktAr": "نفرق بين Probezeit (فترة التجربة في العمل)، وPraktikumsstelle (مكان تدريب عملي)، وAusbildungsplatz (مقعد تدريب مهني).",
         "beispiele": [
           {
             "de": "Die Probezeit dauert meistens sechs Monate.",

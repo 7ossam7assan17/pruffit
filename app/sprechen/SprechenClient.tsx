@@ -20,7 +20,7 @@ const KEYWORDS: { de: string; ar: string }[] = [
   { de: "Name", ar: "الاسم" },
   { de: "Alter", ar: "السن" },
   { de: "Herkunft / Wohnort", ar: "البلد ومكان السكن" },
-  { de: "Beruf", ar: "الشغل" },
+  { de: "Beruf", ar: "العمل" },
   { de: "Sprachen", ar: "اللغات" },
   { de: "Familie", ar: "العيلة" },
   { de: "Hobbys", ar: "الهوايات" },

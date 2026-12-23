@@ -80,7 +80,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Ich lese abends gern.", ar: "أحب أن أقرأ ليلًا." }],
     1: [{ de: "Wir sehen heute Abend fern.", ar: "سنشاهد التلفزيون الليلة." }],
     2: [{ de: "Sie spielt jeden Tag Tennis.", ar: "هي تلعب التنس كل يوم." }],
-    3: [{ de: "Ich fahre mit dem Fahrrad zur Arbeit.", ar: "بروح الشغل بالعجلة." }],
+    3: [{ de: "Ich fahre mit dem Fahrrad zur Arbeit.", ar: "بروح العمل بالعجلة." }],
   },
   "a1-13": {
     0: [{ de: "Er zieht seine Jacke aus.", ar: "هو يخلع سترته." }],

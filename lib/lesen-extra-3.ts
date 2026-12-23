@@ -240,7 +240,7 @@ Bohrmaschinen, Sägen und Leitern können Sie bei uns tageweise leihen. Eine Boh
     id: "x3-b1-teil4-mittagessen",
     level: "B1",
     part: 4,
-    title: "سبع آراء: أكل مجاني في الشغل؟ (Ja/Nein)",
+    title: "سبع آراء: أكل مجاني في العمل؟ (Ja/Nein)",
     instruction_ar:
       "اقرأ آراء الأشخاص السبعة (a–g)، ثم أجب عن كل سؤال بـJa أو Nein: هل الكلام في السؤال مطابق لرأي الشخص؟ النص تدريب على نمط الامتحان.",
     passage: `Sieben Meinungen: Soll der Betrieb das Mittagessen bezahlen?

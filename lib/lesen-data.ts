@@ -414,7 +414,7 @@ d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Ab
         text: "8. Diese Person hat durch das Ehrenamt einen neuen Berufswunsch entwickelt.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (c) — خطته اتغيرت من طبيب بيطري لـ Tierpfleger بسبب الشغل مع الحيوانات.",
+        explanation_ar: "الإجابة (c) — خطته اتغيرت من طبيب بيطري لـ Tierpfleger بسبب العمل مع الحيوانات.",
       },
       {
         id: "b2t1-q9",

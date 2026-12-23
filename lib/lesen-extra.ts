@@ -494,7 +494,7 @@ Nicht alles ist perfekt. Wer außerhalb der Stadt wohnt, braucht weiterhin ein A
     id: "x-b1-teil4-homeoffice",
     level: "B1",
     part: 4,
-    title: "سبع آراء عن الشغل من البيت (Ja/Nein)",
+    title: "سبع آراء عن العمل من البيت (Ja/Nein)",
     instruction_ar:
       "اقرأ آراء الأشخاص السبعة (a–g) ثم أجب عن كل سؤال بـJa أو Nein: هل الكلام في السؤال مطابق لرأي الشخص؟ النص تدريب على نمط الامتحان.",
     passage: `Sieben Meinungen: Arbeiten von zu Hause

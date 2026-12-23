@@ -54,7 +54,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
   ],
   dativpraepositionen: [
     d("dativpraep-x1", "Seit ___ Jahr wohne ich in dieser Straße.", ["einem", "einen", "ein"], 0, "seit + Dativ: seit einem Jahr."),
-    d("dativpraep-x2", "Sie kommt gerade ___ Arbeit.", ["von der", "von die", "aus der"], 0, "من الشغل بمعنى رجوع من مكان: von der Arbeit."),
+    d("dativpraep-x2", "Sie kommt gerade ___ Arbeit.", ["von der", "von die", "aus der"], 0, "من العمل بمعنى رجوع من مكان: von der Arbeit."),
   ],
   temporalepraepositionen: [
     d("temporal-x1", "___ Montag habe ich einen Termin beim Arzt.", ["Am", "Im", "Um"], 0, "الأيام تأخذ am: am Montag."),
