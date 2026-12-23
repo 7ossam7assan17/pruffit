@@ -2723,7 +2723,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Unten im Flur vor der Teeküche"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع الأكل السخن في قاعة الاجتماعات، مكانه الكانتين في الدور الأول.",
+        "explanation_ar": "ممنوع الأكل السخن في قاعة الاجتماعات، مكانه المقصف في الطابق الأول.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       }
     ]

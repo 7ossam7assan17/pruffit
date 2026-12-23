@@ -2621,7 +2621,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Schwierige Lieder singen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يشرحوا كيف تحمي الخشب من الجفاف في الشتا.",
+        "explanation_ar": "يشرحون كيف يُحمى الخشب من الجفاف في الشتاء.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

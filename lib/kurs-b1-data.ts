@@ -7476,7 +7476,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "الوصفة هذه ورقة الطريقة",
-          "الجرسون يعمل في مطعم",
+          "النادل يعمل في مطعم",
           "Biologie مادة علمية",
           ""
         ],

@@ -848,7 +848,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "لوصف الوجع نستخدم weh tun: للمفرد tut weh، وللجمع tun weh.", beispiele: [{ de: "Mein Kopf tut mir sehr weh.", ar: "راسي واجعاني جداً." }, { de: "Meine Augen tun heute weh.", ar: "عيني توجعني اليوم." }] },
       { punktAr: "مع الأمراض نقول «أنا عندي» (haben) لا «أنا أكون»، أما مع الصفات فنقول bin.", beispiele: [{ de: "Ich habe heute hohes Fieber.", ar: "لديّ حمّى عالية اليوم." }, { de: "Er ist leider sehr krank und müde.", ar: "هو للأسف مريض ومتعب جدًا." }] },
-      { punktAr: "حرف الجر seit يأخذ Dativ دائمًا ويدل على شيء بدأ في الماضي وما زال مستمرًا.", beispiele: [{ de: "Ich arbeite seit drei Tagen hier.", ar: "بشتغل هنا بقالي ثلاث أيام." }, { de: "Er raucht seit einem Jahr nicht.", ar: "هو لا يدخن منذ سنة." }] },
+      { punktAr: "حرف الجر seit يأخذ Dativ دائمًا ويدل على شيء بدأ في الماضي وما زال مستمرًا.", beispiele: [{ de: "Ich arbeite seit drei Tagen hier.", ar: "أعمل هنا منذ ثلاثة أيام." }, { de: "Er raucht seit einem Jahr nicht.", ar: "هو لا يدخن منذ سنة." }] },
       { punktAr: "الضمير الشخصي er يعود على المذكر المفرد، و dies- تأخذ نهاية حسب الجنس.", beispiele: [{ de: "Der Arzt ist da, er hilft uns.", ar: "الدكتور وصل، هو يساعدنا." }, { de: "Diese Zigarette ist sehr schlecht.", ar: "هذه السيجارة سيئة جدًا." }] },
     ],
     konjugation: [

@@ -30,7 +30,7 @@ const AUFGABEN: Aufgabe[] = [
       { de: "ich heiße", ar: "اسمي" },
       { de: "ich komme aus", ar: "أنا من" },
       { de: "ich wohne in", ar: "أنا ساكن في" },
-      { de: "ich arbeite als", ar: "بشتغل" },
+      { de: "ich arbeite als", ar: "أعمل" },
       { de: "ich spreche", ar: "تكلم" },
       { de: "mein Hobby ist", ar: "هوايتي" },
       { de: "ich lerne Deutsch", ar: "تعلم ألماني" },
