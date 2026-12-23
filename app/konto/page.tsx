@@ -109,7 +109,7 @@ export default function KontoPage() {
               <button type="button" onClick={() => void signOut()} className="app-row app-row-button">
                 <span className="app-row-text">
                   <span className="app-row-label">تسجيل الخروج</span>
-                  <span className="app-row-sub">الخطة والستريك يبقيان محفوظين في حسابك</span>
+                  <span className="app-row-sub">الخطة وسلسلة الأيام تبقى محفوظة في حسابك</span>
                 </span>
               </button>
             ) : null}

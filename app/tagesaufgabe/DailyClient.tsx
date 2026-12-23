@@ -73,7 +73,7 @@ export default function DailyClient() {
               <p className="text-xs text-slate-500 mb-2">{task.date}</p>
               <h1 className="text-lg font-bold mb-2">تحدي اليوم</h1>
               <p className="text-sm text-slate-600 leading-relaxed">
-                أربع أسئلة من نص قراءة حقيقي. يتغير كل يوم، والستريك يزيد لما تحله كل يوم.
+                أربع أسئلة من نص قراءة حقيقي. يتغير كل يوم، وتزيد سلسلة الأيام كل يوم تحله.
               </p>
             </div>
             <div className="text-center shrink-0">
@@ -135,7 +135,7 @@ export default function DailyClient() {
               disabled={answered < total}
               className="w-full mt-4 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:opacity-40 text-white font-semibold py-4 rounded-xl transition"
             >
-              {answered < total ? `أجب عن ${total - answered} أخرى` : "اعتمد الإجابات"}
+              {answered < total ? `أجب عن ${total - answered} أسئلة أخرى` : "اعتمد الإجابات"}
             </button>
           ) : (
             <div className="mt-4 space-y-4">
@@ -158,7 +158,7 @@ export default function DailyClient() {
         <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft flex items-center gap-4">
           <Mark className="w-14 shrink-0" />
           <p className="text-xs text-slate-600 leading-relaxed">
-            التحدي يأخذ من نصوص القراءة الموجودة، لا أسئلة مخترعة. الستريك يُحفظ على جهازك، ويُصفَّر إن فوّت يومًا.
+            التحدي يأخذ من نصوص القراءة الموجودة، لا أسئلة مخترعة. سلسلة الأيام تُحفظ على جهازك، وتُصفَّر إن فوّتت يومًا.
           </p>
         </div>
       </div>
