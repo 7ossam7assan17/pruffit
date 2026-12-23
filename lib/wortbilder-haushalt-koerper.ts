@@ -31,7 +31,7 @@ export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
 export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["auge", "Auge", "das", "Augen", "عين", "A1", "Sie hat braune Augen.", "عينيها بني."],
   ["ohr", "Ohr", "das", "Ohren", "ودن", "A1", "Mein rechtes Ohr tut weh.", "أذني اليمنى تؤلمني."],
-  ["hand", "Hand", "die", "Hände", "إيد", "A1", "Wasch dir bitte die Hände.", "اغسل إيديك لو سمحت."],
+  ["hand", "Hand", "die", "Hände", "إيد", "A1", "Wasch dir bitte die Hände.", "اغسل يديك من فضلك."],
   ["fuss", "Fuß", "der", "Füße", "قدم", "A1", "Mein linker Fuß ist kalt.", "قدمي الشمال بردانة."],
   ["mund", "Mund", "der", "Münder", "بُقّ", "A1", "Mach bitte den Mund auf.", "افتح بقّك لو سمحت."],
   ["nase", "Nase", "die", "Nasen", "مناخير", "A1", "Meine Nase ist kalt.", "مناخيري بردانة."],
@@ -46,7 +46,7 @@ export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["ruecken", "Rücken", "der", "Rücken", "ظهر", "A2", "Er trägt den Rucksack auf dem Rücken.", "هو حامل الحقيبة على ظهره."],
   ["handgelenk", "Handgelenk", "das", "Handgelenke", "رسغ الإيد", "B1", "Die Uhr sitzt locker am Handgelenk.", "الساعة واسعة على رسغ الإيد."],
   ["knoechel", "Knöchel", "der", "Knöchel", "كاحل", "B1", "Nach dem Umknicken war der Knöchel dick.", "بعد ما رجلي اتلوحت، الكاحل ورم."],
-  ["kiefer", "Kiefer", "der", "Kiefer", "فكّ", "B1", "Beim Kauen tat mir der Kiefer weh.", "فكي كان يوجعني وأنا أمضغ."],
+  ["kiefer", "Kiefer", "der", "Kiefer", "فكّ", "B1", "Beim Kauen tat mir der Kiefer weh.", "فكي كان يؤلمني وأنا أمضغ."],
   ["augenbraue", "Augenbraue", "die", "Augenbrauen", "حاجب", "B1", "Über der linken Augenbraue hat er eine Narbe.", "لديه أثر جرح فوق حاجبه الأيسر."],
   ["wimper", "Wimper", "die", "Wimpern", "رموش", "B1", "Mir ist eine Wimper ins Auge geraten.", "رمش دخل في عيني."],
   ["daumen", "Daumen", "der", "Daumen", "إبهام", "B1", "Sie hebt den Daumen, um ihr Einverständnis zu zeigen.", "هي ترفع إبهامها لتبيّن أنها موافقة."],

@@ -625,7 +625,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gut, dann warten wir die Personalrunde ab.",
-          "ar": "تمام، يبقى نستنى جلسة الموارد البشرية."
+          "ar": "تمام، إذن ننتظر جلسة الموارد البشرية."
         },
         ]
       }
@@ -1877,7 +1877,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "الحوار قال صراحةً beim Finanzamt vorsprechen",
           "",
-          "الثلاثة الثانيين ما اتذكروش",
+          "الثلاثة الآخرون لم يُذكروا",
           "الحوار قال صراحةً beim Finanzamt vorsprechen"
         ],
         "typ": "dialog"
@@ -9178,7 +9178,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Brauchst du es jetzt?",
-          "ar": "محتاجه الآن؟"
+          "ar": "هل تحتاجه الآن؟"
         },
         {
           "speaker": "B",

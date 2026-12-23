@@ -174,7 +174,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأفعال غير المنفصلة التي تبدأ بـ ver- أو un-/unter- لا تأخذ ge في التصريف الثالث.", beispiele: [{ de: "Der Arzt hat meinen Arm untersucht.", ar: "الدكتور كشف على دراعي." }, { de: "Er hat sich beim Fußball verletzt.", ar: "هو اتعوّر وهو يلعب كورة." }] },
-      { punktAr: "لما توصف إصابة نفسك نستخدم ضمير منعكس (sich verletzen).", beispiele: [{ de: "Ich habe mich an der Hand verletzt.", ar: "أنا عوّرت نفسي في إيدي." }, { de: "Hast du dich gestern verletzt?", ar: "هل أُصبت أمس؟" }] },
+      { punktAr: "لما توصف إصابة نفسك نستخدم ضمير منعكس (sich verletzen).", beispiele: [{ de: "Ich habe mich an der Hand verletzt.", ar: "أنا جرحت نفسي في يدي." }, { de: "Hast du dich gestern verletzt?", ar: "هل أُصبت أمس؟" }] },
       { punktAr: "في الماضي التام لفعل schimpfen نستخدم haben.", beispiele: [{ de: "Die Ärztin hat über das späte Kommen geschimpft.", ar: "الطبيبة صرخت بسبب التأخير." }, { de: "Mein Vater hat kurz geschimpft.", ar: "والدي زعق قليلًا." }] },
       { punktAr: "الفرق بين Apotheke (صيدلية) و Rezept (وصفة طبية طبية) و Tablette (قرص دواء).", beispiele: [{ de: "Das Rezept gibt man in der Apotheke ab.", ar: "الوصفة الطبية تتسلم في الصيدلية." }, { de: "Nehmen Sie eine Tablette pro Tag.", ar: "خذ قرصًا واحدًا في اليوم." }] },
     ],

@@ -65,7 +65,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Der Abflug nach Kairo ist um zehn Uhr.", ar: "الإقلاع لمصر الساعة عشرة." }],
   },
   "a1-10": {
-    0: [{ de: "Mein Rücken tut mir heute sehr weh.", ar: "ظهري يوجعني جدًا اليوم." }],
+    0: [{ de: "Mein Rücken tut mir heute sehr weh.", ar: "ظهري يؤلمني جدًا اليوم." }],
     1: [{ de: "Ich habe starke Kopfschmerzen.", ar: "أشعر بصداع شديد." }],
     2: [{ de: "Seit einer Woche habe ich Husten.", ar: "أعاني من سعال منذ أسبوع." }],
     3: [{ de: "Diese Tabletten helfen schnell.", ar: "هذه الحبوب تساعد بسرعة." }],
