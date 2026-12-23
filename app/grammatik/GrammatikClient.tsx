@@ -264,7 +264,7 @@ export default function GrammatikClient() {
 
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
         <span className="flex items-center gap-2">
-          <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لم تجربه بعد
+          <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لم تجرّبه بعد
         </span>
         <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-rose-600 bg-rose-100" /> تحت ٤٠٪
@@ -282,7 +282,7 @@ export default function GrammatikClient() {
           viewBox={`0 0 ${layout.width} ${layout.height}`}
           className="h-auto w-full"
           role="img"
-          aria-label="خريطة قواعد الألماني"
+          aria-label="خريطة قواعد الألمانية"
         >
           <defs>
             <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
