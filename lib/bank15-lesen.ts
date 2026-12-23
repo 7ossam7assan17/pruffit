@@ -2934,7 +2934,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Es kostet genau einen Euro am Tag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التمشية حوالين البحيرة مجانية طول السنة.",
+        "explanation_ar": "التمشية حول البحيرة مجانية طوال السنة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

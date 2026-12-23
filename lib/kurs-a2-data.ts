@@ -790,7 +790,7 @@ export const KURS_A2: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Paul! Welches Datum haben wir für den wichtigen Termin?", ar: "أهلًا يا بول! ما تاريخ الموعد المهم؟" },
         { speaker: "B", de: "Nächsten Freitag um zehn Uhr. Hoffentlich habe ich keine Verspätung!", ar: "الجمعة القادمة الساعة العاشرة. أرجو ألا يكون لديّ تأخير!" },
-        { speaker: "A", de: "Sei bitte pünktlich! Wie lange wird das Gespräch dauern?", ar: "ما خليك في ميعادك لو سمحت! المقابلة ستأخذ وقت قد؟" },
+        { speaker: "A", de: "Sei bitte pünktlich! Wie lange wird das Gespräch dauern?", ar: "كن في موعدك من فضلك! كم ستستغرق المقابلة؟" },
         { speaker: "B", de: "Ungefähr eine Stunde. Danach habe ich endlich etwas Freizeit.", ar: "حوالي ساعة. بعدها أخيرًا لديّ قليل من وقت الفراغ." },
         { speaker: "A", de: "Hast du auch eine Einladung zur Hochzeit am Samstag?", ar: "هل لديك دعوة للزفاف يوم السبت أيضًا؟" },
         { speaker: "B", de: "Ja, ich freue mich! Ich habe dir gerade eine Mail mit dem Link geschickt.", ar: "نعم، أنا سعيد! أرسلت لك الآن بريدًا إلكترونيًا بالرابط." },
