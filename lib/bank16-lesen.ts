@@ -507,7 +507,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العيلة طالبة أربعين يورو في العجلة.",
+        "explanation_ar": "العيلة طالبة أربعين يورو في الدراجة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -702,7 +702,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ترجع تشتغل طبيعي من واحدة ونص.",
+        "explanation_ar": "ترجع تشتغل طبيعي من واحدة ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1065,7 +1065,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet drei Euro fünfzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كيلو الطماطم بتلاتة يورو ونص.",
+        "explanation_ar": "كيلو الطماطم بتلاتة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1323,7 +1323,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur mit einer ausländischen Karte"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدفع بتحويل بنكي أو كاش في المكتب.",
+        "explanation_ar": "الدفع بتحويل بنكي أو نقدًا في المكتب.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1381,7 +1381,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau neun Euro am Tag"
         ],
         "correctIndex": 1,
-        "explanation_ar": "إيجار العجلة بعشرة يورو في اليوم.",
+        "explanation_ar": "إيجار الدراجة بعشرة يورو في اليوم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1567,7 +1567,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet vier Euro fünfzig genau"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الفطار الصغير بأربعة يورو ونص.",
+        "explanation_ar": "الفطار الصغير بأربعة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2127,7 +2127,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sechs Euro fünfzig pro Kilo dort"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كيلو الفراولة الطازجة بخمسة يورو ونص.",
+        "explanation_ar": "كيلو الفراولة الطازجة بخمسة يورو ونصف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2407,7 +2407,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau zwei Euro extra"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تذكرة العجلة الإضافية باتنين يورو.",
+        "explanation_ar": "تذكرة الدراجة الإضافية باتنين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2443,7 +2443,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie ist am ganzen Wochenende erlaubt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في عطلة نهاية الأسبوع كله مسموح تركب بعجلتك بتذكرة العجلة.",
+        "explanation_ar": "في عطلة نهاية الأسبوع كله مسموح تركب بعجلتك بتذكرة الدراجة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -2489,7 +2489,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Wenn das Theater selbst absagt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو المسرح ألغى أو أجّل العرض، ترجعلك الفلوس كاملة خلال ١٤ يوم.",
+        "explanation_ar": "لو المسرح ألغى أو أجّل العرض، ترجعلك النقود كاملة خلال ١٤ يوم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

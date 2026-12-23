@@ -173,7 +173,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Samstag, den zehnten Oktober"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الميعاد يوم السبت عشرة أكتوبر.",
+        "explanation_ar": "الموعد يوم السبت عشرة أكتوبر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -279,7 +279,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur mit kleinen Münzen zahlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدفع ممكن كاش أو بالبطاقة عند الخزينة.",
+        "explanation_ar": "الدفع ممكن نقدًا أو بالبطاقة عند الخزينة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -395,7 +395,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um sechs Uhr dreißig morgens"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أول باص يطلع الساعة أربعة ونص صباحًا.",
+        "explanation_ar": "أول باص يطلع الساعة الرابعة والنصف صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -617,7 +617,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Fünfzehn Euro pro Stunde genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأجر في الساعة تلتاشر يورو ونص.",
+        "explanation_ar": "الأجر في الساعة تلتاشر يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1527,7 +1527,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein großes Hotelzimmer suchen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طلبت منها تأجل حجز الطاولة في مطعم البيتزا لوحدة ونص.",
+        "explanation_ar": "طلبت منها تأجل حجز الطاولة في مطعم البيتزا لوحدة ونصف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2367,7 +2367,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bis spätestens zehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم الصناديق تطلع على الرصيف قبل ستة ونص صباحًا.",
+        "explanation_ar": "لازم الصناديق تطلع على الرصيف قبل ستة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2787,7 +2787,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist immer völlig kostenlos"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العجلة تركب بتلاتة يورو زيادة لو في مكان.",
+        "explanation_ar": "الدراجة تركب بتلاتة يورو زيادة لو في مكان.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3749,7 +3749,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Innerhalb von zehn Werktagen genau"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو الأكاديمية ألغت الدورة ترجع الفلوس كاملة خلال عشر أيام عمل.",
+        "explanation_ar": "لو الأكاديمية ألغت الدورة ترجع النقود كاملة خلال عشر أيام عمل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]
@@ -4063,7 +4063,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine eigene Tasche mitzunehmen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ممنوع تسليم العجلة المؤجرة لشخص آخر حسب العقد.",
+        "explanation_ar": "ممنوع تسليم الدراجة المؤجرة لشخص آخر حسب العقد.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -4145,7 +4145,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Mindestens vierundzwanzig Stunden"
         ],
         "correctIndex": 0,
-        "explanation_ar": "إلغاء حجز القاعة لازم يكون قبل الميعاد باتناشر ساعة على الأقل.",
+        "explanation_ar": "إلغاء حجز القاعة لازم يكون قبل الموعد باتناشر ساعة على الأقل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

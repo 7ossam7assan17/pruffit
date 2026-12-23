@@ -120,7 +120,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke. Ich habe mich um die Stelle beworben.",
-          "ar": "شكرًاً. أنا قدمت على الوظيفة."
+          "ar": "شكرًا. أنا قدمت على الوظيفة."
         },
         {
           "speaker": "A",
@@ -150,7 +150,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke für das Gespräch.",
-          "ar": "شكرًاً على المقابلة."
+          "ar": "شكرًا على المقابلة."
         },
         ]
       }
@@ -2019,7 +2019,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Guten Tag! Ich fühle mich seit Wochen erschöpft.",
-          "ar": "نهارك سعيد! حاسس بإرهاق من أسابيع."
+          "ar": "طاب نهارك! حاسس بإرهاق من أسابيع."
         },
         {
           "speaker": "A",
@@ -2981,7 +2981,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Guten Tag! Ich rufe wegen der Anzeige an.",
-          "ar": "نهارك سعيد! بكلمك بخصوص الإعلان."
+          "ar": "طاب نهارك! بكلمك بخصوص الإعلان."
         },
         {
           "speaker": "B",
@@ -6798,7 +6798,7 @@ export const KURS_B1: KursLektion[] = [
       },
       {
         "titelDe": "Der Termin wird verschoben",
-        "titelAr": "الحوار ٢ — تأجيل الميعاد",
+        "titelAr": "الحوار ٢ — تأجيل الموعد",
         "bild": "/szenen/b1-15b.webp",
         "zeilen": [
         {
@@ -8084,14 +8084,14 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "مزاجها الحلو",
           "التذكرة",
-          "العجلة",
+          "الدراجة",
           "التيشيرت القديم"
         ],
         "correct": 0,
         "whyWrong": [
           "",
           "لم تُذكر التذكرة في الحوار",
-          "العجلة ما اتذكرتش في الحوار",
+          "الدراجة ما اتذكرتش في الحوار",
           "التيشيرت ما اتذكرش في الحوار"
         ],
         "typ": "dialog"
@@ -8125,7 +8125,7 @@ export const KURS_B1: KursLektion[] = [
     "id": "b1-18",
     "slug": "b1-18-geld-und-rechnungen",
     "nummer": 18,
-    "titelAr": "الفلوس والفواتير",
+    "titelAr": "النقود والفواتير",
     "titelDe": "Geld und Rechnungen",
     "kern": [
       "Beispiel",

@@ -1076,7 +1076,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الفلوس اتخصمت بالفعل من حسابه.",
+        "explanation_ar": "النقود اتخصمت بالفعل من حسابه.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -1502,7 +1502,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Vierundzwanzig Stunden vorher"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإلغاء قبل الميعاد بـ ٢٤ ساعة كحد أقصى من خلال الرابط.",
+        "explanation_ar": "الإلغاء قبل الموعد بـ ٢٤ ساعة كحد أقصى من خلال الرابط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1642,7 +1642,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Erst nach vier ganzen Wochen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفلوس ترجع خلال سبعة أيام بنفس طريقة الدفع.",
+        "explanation_ar": "النقود ترجع خلال سبعة أيام بنفس طريقة الدفع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -3224,7 +3224,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Um neunzehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الندوة يوم الخميس الساعة ستة ونص المغرب.",
+        "explanation_ar": "الندوة يوم الخميس الساعة ستة ونصف المغرب.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3974,7 +3974,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Sechs Uhr dreißig bis neun Uhr dreißig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الموظف يقدر يبدأ بين ستة ونص وتسعة ونص صباحًا.",
+        "explanation_ar": "الموظف يقدر يبدأ بين ستة ونصف وتسعة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3986,7 +3986,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Zehn bis sechzehn Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "وقت التواجد الأساسي من تسعة ونص لتلاتة العصر.",
+        "explanation_ar": "وقت التواجد الأساسي من تسعة ونصف لتلاتة العصر.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

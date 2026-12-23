@@ -165,7 +165,7 @@ j) Fahrradverleih am See: Räder ab 12 Euro pro Tag, letzte Ausleihe um 18 Uhr. 
         text: "13. Sie möchten am Wochenende Ihr Fahrrad reparieren lassen.",
         options: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ورشة العجل تفتح السبت من ١٠ لـ٢.",
+        explanation_ar: "الإجابة (a) — ورشة الدراجات تفتح السبت من ١٠ لـ٢.",
       },
       {
         id: "m2-b1t3-q2",

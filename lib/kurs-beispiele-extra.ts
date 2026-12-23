@@ -167,7 +167,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Dieses Handy ist wirklich preiswert.", ar: "سعر هذا الهاتف جيد فعلًا." }],
   },
   "a2-07": {
-    0: [{ de: "Ich habe den Termin reserviert.", ar: "أنا حجزت الميعاد." }],
+    0: [{ de: "Ich habe den Termin reserviert.", ar: "أنا حجزت الموعد." }],
     1: [{ de: "Wir sind letzte Woche verreist.", ar: "سافرنا في إجازة الأسبوع الماضي." }],
     2: [{ de: "Der Flughafen liegt weit von der Stadt.", ar: "المطار بعيد عن المدينة." }],
     3: [{ de: "In den Ferien bleiben wir zu Hause.", ar: "في الإجازة سنجلس في البيت." }],
@@ -180,7 +180,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-09": {
     0: [{ de: "Wir haben einen Termin für Montag vereinbart.", ar: "اتفقنا على موعد يوم الاثنان." }],
-    1: [{ de: "Ich zahle lieber bar.", ar: "أنا بفضل أدفع كاش." }],
+    1: [{ de: "Ich zahle lieber bar.", ar: "أنا أُفضّل الدفع نقدًا." }],
     2: [{ de: "Der Film war furchtbar lang.", ar: "الفيلم كان طويل بشكل بشع." }],
     3: [{ de: "Die Fahrkarte kostet drei Euro.", ar: "تذكرة المواصلات تكلف ثلاثة يورو." }],
   },

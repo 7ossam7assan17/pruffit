@@ -164,7 +164,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Das ist ein interessantes Buch.", ar: "هذا كتاب مشوق." },
     ],
     uebungen: [
-      u("nominativ-1", "___ Mann dort ist mein Lehrer.", ["Der", "Den", "Dem"], 0, "فاعل الجملة، فبنستخدم Der."),
+      u("nominativ-1", "___ Mann dort ist mein Lehrer.", ["Der", "Den", "Dem"], 0, "فاعل الجملة، فنستخدم Der."),
       u("nominativ-2", "___ Frau arbeitet im Krankenhaus.", ["Die", "Der", "Den"], 0, "مؤنث فاعل: Die."),
       u("nominativ-3", "___ Kinder spielen im Garten.", ["Die", "Den", "Dem"], 0, "جمع فاعل: Die."),
     ],
@@ -1046,7 +1046,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "في الوقت والتاريخ والأسعار يجب أن تنتبه لحروف الجر ولشكل العدد الترتيبي. في الساعة غير الرسمية حين نقول ونصف نشير إلى الساعة القادمة لا الساعة الماضية، وهذا يربك دائمًا في البداية. وكذلك مع التاريخ نستخدم حرف الجر المخصص للأيام مع نهاية معينة للعدد الترتيبي.",
     beispiele: [
-      { de: "Mein Termin beim Arzt ist um halb zehn.", ar: "معادي عند الدكتور الساعة تسعة ونص." },
+      { de: "Mein Termin beim Arzt ist um halb zehn.", ar: "معادي عند الدكتور الساعة تسعة ونصف." },
       { de: "Ich habe am dritten Mai Geburtstag.", ar: "عيد ميلادي يوم ثلاثة مايو." },
       { de: "Die Wohnung kostet vierhundertfünfzig Euro im Monat.", ar: "الشقة تمنها أربعمائة وخمسين يورو في الشهر." },
       { de: "Es ist jetzt zwanzig Minuten vor acht.", ar: "الساعة الآن الثامنة إلا ثلثًا." },
@@ -1138,7 +1138,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich trinke Kaffee, aber meine Frau trinkt Tee.", ar: "أنا أشرب قهوة، لكن زوجتي تشرب شاي." },
       { de: "Er kommt heute nicht, denn er ist krank.", ar: "هو غير قادم اليوم، لأنه مريض." },
-      { de: "Möchtest du zu Hause bleiben oder ausgehen?", ar: "تحب تقعد في البيت ولا تخرج؟" },
+      { de: "Möchtest du zu Hause bleiben oder ausgehen?", ar: "هل تحب أن تبقى في البيت أم أن تخرج؟" },
       { de: "Wir lernen Deutsch und wir üben jeden Tag.", ar: "نحن نتعلم ألماني ونتدرب كل يوم." },
     ],
     uebungen: [],
@@ -1244,7 +1244,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich habe meinen Nachbarn im Treppenhaus besucht.", ar: "أنا زرت جاري في السلم." },
       { de: "Er hat die ganze Nacht für die Prüfung studiert.", ar: "هو ذاكر طوال الليل من أجل الامتحان." },
       { de: "Hast du das neue Passwort endlich verstanden?", ar: "فهمت كلمة السر الجديدة أخيرًا؟" },
-      { de: "Wir haben das Treffen telefonisch vereinbart.", ar: "نحن اتفقنا على الميعاد بالتليفون." },
+      { de: "Wir haben das Treffen telefonisch vereinbart.", ar: "نحن اتفقنا على الموعد بالتليفون." },
     ],
     uebungen: [],
   },
@@ -1543,7 +1543,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich hätte gern einen ruhigen Urlaub am Meer.", ar: "نفسي في إجازة هادية على البحر." },
       { de: "An deiner Stelle würde ich sofort anrufen.", ar: "لو كنت مكانك لتكلمت فورًا." },
-      { de: "Wäre es möglich, den Termin zu verschieben?", ar: "هل ممكن نأجل الميعاد؟" },
+      { de: "Wäre es möglich, den Termin zu verschieben?", ar: "هل ممكن نأجل الموعد؟" },
       { de: "Könnten Sie mir bitte den Weg zeigen?", ar: "ممكن حضرتك توريني الطريق من فضلك؟" },
     ],
     uebungen: [],

@@ -389,7 +389,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طلبت منه يديها العشرين يورو كاش في عطلة نهاية الأسبوع.",
+        "explanation_ar": "طلبت منه يديها العشرين يورو نقدًا في عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -454,7 +454,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تطلب اللافتة إغلاق العجلة جيدًا.",
+        "explanation_ar": "تطلب اللافتة إغلاق الدراجة جيدًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -887,7 +887,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الميعاد الجديد الساعة أربعة ونص العصر.",
+        "explanation_ar": "الموعد الجديد الساعة أربعة ونصف العصر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1556,7 +1556,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von vierzehn bis sechzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تحليل الدم من سبعة ونصف لتسعة ونص صباحًا.",
+        "explanation_ar": "تحليل الدم من سبعة ونصف لتسعة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2478,7 +2478,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie liegt bei zweihundert Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التأمين مائة يورو كاش وقت استلام المفتاح.",
+        "explanation_ar": "التأمين مائة يورو نقدًا وقت استلام المفتاح.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2816,7 +2816,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Mindestens eine volle Woche vorher"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الإلغاء لازم يكون قبل الميعاد بأربعة وعشرين ساعة على الأقل.",
+        "explanation_ar": "الإلغاء لازم يكون قبل الموعد بأربعة وعشرين ساعة على الأقل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3050,7 +3050,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von acht bis zehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفطار من سبعة لتسعة ونص صباحًا.",
+        "explanation_ar": "الفطار من سبعة لتسعة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3272,7 +3272,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Erst einen Monat nach der Abreise"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدفع يكون عند المغادرة كاش أو بالكارت.",
+        "explanation_ar": "الدفع يكون عند المغادرة نقدًا أو بالكارت.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3330,7 +3330,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Auf schmalen Gehwegen für Fußgänger"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرصيف مخصص للمشاة فقط، القيادة على مسار العجل أو الشارع.",
+        "explanation_ar": "الرصيف مخصص للمشاة فقط، القيادة على مسار الدراجات أو الشارع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

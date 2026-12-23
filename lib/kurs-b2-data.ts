@@ -149,7 +149,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Vielen Dank für Ihre Zeit.",
-          "ar": "شكرًاً على وقتك."
+          "ar": "شكرًا على وقتك."
         },
         ]
       }
@@ -2239,7 +2239,7 @@ export const KURS_B2: KursLektion[] = [
           "Lastschrift تسحبه الجهة الدائنة",
           "",
           "Banknote هي النقود الورقية (نقدًا)",
-          "Kaufkraft قدرة الفلوس على الشراء"
+          "Kaufkraft قدرة النقود على الشراء"
         ],
         "typ": "wort"
       },
@@ -2782,9 +2782,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فبنستخدم damit",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فبنستخدم damit",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فبنستخدم damit"
+          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit",
+          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit",
+          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit"
         ],
         "typ": "regel"
       },
@@ -7264,7 +7264,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Guten Tag, kann ich Herrn Weber sprechen?",
-          "ar": "نهارك سعيد، ممكن أكلم أستاذ فيبر؟"
+          "ar": "طاب نهارك، ممكن أكلم أستاذ فيبر؟"
         },
         {
           "speaker": "B",
@@ -8722,7 +8722,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Danke für die Auskunft.",
-          "ar": "شكرًاً على المعلومة."
+          "ar": "شكرًا على المعلومة."
         },
         {
           "speaker": "B",

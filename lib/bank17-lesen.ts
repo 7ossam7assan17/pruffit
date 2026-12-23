@@ -396,7 +396,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الميعاد يوم الجمعة من خمسة لتمانية ليلًا.",
+        "explanation_ar": "الموعد يوم الجمعة من خمسة لتمانية ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1547,7 +1547,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Um neunzehn Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "آخر تسليم مراكب الساعة خمسة ونص.",
+        "explanation_ar": "آخر تسليم مراكب الساعة الخامسة والنصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1803,7 +1803,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Sechs Euro fünfzig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عرض الجمعة شوربة ومشروب بخمسة يورو ونص.",
+        "explanation_ar": "عرض الجمعة شوربة ومشروب بخمسة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2331,7 +2331,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Am Freitag von sechzehn bis zwanzig Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الميعاد يوم السبت من عشرة صباحًا لاتنين الظهر.",
+        "explanation_ar": "الموعد يوم السبت من عشرة صباحًا لاتنين الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2891,7 +2891,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Mittwoch und Freitag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التدريب كل أربع وجمعة صباحًا من تسعة ونص لعشرة ونص.",
+        "explanation_ar": "التدريب كل أربع وجمعة صباحًا من تسعة ونصف لعشرة ونصف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3159,7 +3159,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Innerhalb von vierzehn Tagen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الحجز يتأكد لما تحول الفلوس خلال سبعة أيام.",
+        "explanation_ar": "الحجز يتأكد لما تحول النقود خلال سبعة أيام.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3207,7 +3207,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Man muss trotzdem zahlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو الدورة أُلغيت بسبب قلة العدد الفلوس ترجع كاملة.",
+        "explanation_ar": "لو الدورة أُلغيت بسبب قلة العدد النقود ترجع كاملة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3591,7 +3591,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Dreißig Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لازم تدفع تأمين عشرين يورو كاش ومعاك البطاقة.",
+        "explanation_ar": "لازم تدفع تأمين عشرين يورو نقدًا ومعاك البطاقة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3967,7 +3967,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترح الفلوس الإضافية تروح لتطوير خطوط القطارات الحديثة.",
+        "explanation_ar": "اقترح النقود الإضافية تروح لتطوير خطوط القطارات الحديثة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]

@@ -238,7 +238,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am Donnerstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الحصص يوم الخميس من سبعة لتمانية ونص.",
+        "explanation_ar": "الحصص يوم الخميس من سبعة لتمانية ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1743,7 +1743,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Einen Tag vorher"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإلغاء قبل الميعاد بيوم كامل على الأقل.",
+        "explanation_ar": "الإلغاء قبل الموعد بيوم كامل على الأقل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -3018,7 +3018,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تحب التوقف وإعادة الشرح على راحتها دون إحراج.",
+        "explanation_ar": "تفضل التوقف وإعادة الشرح كما يريحها دون إحراج.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

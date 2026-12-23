@@ -18,7 +18,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
         question: "An dem Fahrrad wurde das Hinterrad ausgetauscht.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — الورشة قالت إنها غيّرت العجلة الخلفية (das Hinterrad ausgetauscht).",
+        explanation_ar: "صح — الورشة قالت إنها غيّرت الدراجة الخلفية (das Hinterrad ausgetauscht).",
       },
       {
         id: "x3-b1-1-b",

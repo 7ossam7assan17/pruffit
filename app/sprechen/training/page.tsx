@@ -51,7 +51,7 @@ const AUFGABEN: Aufgabe[] = [
       { de: "wie wäre es mit", ar: "ما رأيك لو" },
       { de: "das finde ich gut", ar: "هذا يعجبني" },
       { de: "einverstanden", ar: "موافق" },
-      { de: "sollen wir", ar: "تحب نعمل" },
+      { de: "sollen wir", ar: "هل نفعل" },
       { de: "ich kann", ar: "أنا أقدر" },
     ],
     modell:

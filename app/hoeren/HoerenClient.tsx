@@ -299,7 +299,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                 {level === "B1" ? "نصوص B1 — كل نص تسمعه مرتين" : `${texts.length} نصوص ${level}، كل نص تسمعه مرتين`}
               </p>
               <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-                كل نص معاه سؤالين. استخدم زر التشغيل مرتين فقط مثل الامتحان، وبعد أن تجاوب أسئلة النص اضغط «صحّح إجاباتك» الخاص به لترىلصح والغلط والشرح ونص الاستماع — وباقي النصوص تفضل مفتوحة كما هي.
+                كل نص معاه سؤالين. استخدم زر التشغيل مرتين فقط مثل الامتحان، وبعد أن تجاوب أسئلة النص اضغط «صحّح إجاباتك» الخاص به لترىلصح والغلط والشرح ونصف الاستماع — وباقي النصوص تفضل مفتوحة كما هي.
               </p>
               {level !== "B1" && (
                 <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2 leading-relaxed">
