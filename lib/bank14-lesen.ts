@@ -489,7 +489,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Kaffee und einen großen Kuchen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكان يقدم مية وتفاح مجانًا للزوار.",
+        "explanation_ar": "المكان يقدم ماءً وتفاحًا مجانًا للزوار.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -1247,7 +1247,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein großer Teller mit frischem Obst"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل في البريك فقط، لكن زجاجة المية على الطاولة مسموحة.",
+        "explanation_ar": "الأكل في الاستراحة فقط، لكن زجاجة الماء على الطاولة مسموحة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1445,7 +1445,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Etwas süßen Saft aus Äpfeln"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسموح فقط هو المية العادية من غير غازات.",
+        "explanation_ar": "المسموح فقط هو الماء العادي بلا غازات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2705,7 +2705,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur ein kleines weißes Handtuch"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كل واحدة تجيب سجادة التمرين ومية كفاية.",
+        "explanation_ar": "كل واحدة تجلب سجادة التمرين وماءً كافيًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

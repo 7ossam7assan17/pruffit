@@ -66,7 +66,7 @@ export const KURS_A1: KursLektion[] = [
       {
         punktAr: "حروف نطقها مختلف عن الإنجليزية — هذه أهم نقطة يجب تثبيتها من أول يوم.",
         beispiele: [
-          { de: "W / w → Wasser (مية)", ar: "صوت «ف» لا «و»" },
+          { de: "W / w → Wasser (ماء)", ar: "صوت «ف» لا «و»" },
           { de: "V / v → Vater (أب)", ar: "صوت «ف»" },
           { de: "Z / z → Zug (قطر)", ar: "صوت «تس»" },
           { de: "J / j → Jahr (سنة)", ar: "صوت «ي»" },
@@ -536,7 +536,7 @@ export const KURS_A1: KursLektion[] = [
     fragen: [
       { q: "Wo bezahlt man im Supermarkt?", options: ["An der Kasse", "In der Rechnung", "Im Gespräch", "Beim Kunden"], optionsAr: ["عند الكاشير", "في الفاتورة", "في الكلام", "عند العميل"], correct: 0, whyWrong: ["", "هذه الفاتورة", "هذا الحوار", "هذا الزبون"], typ: "wort" },
       { q: "Das Gegenteil von 'teuer' ist ___.", options: ["spät", "kaputt", "laut", "billig"], optionsAr: ["متأخر", "خربان", "عالي (صوت)", "رخيص"], correct: 3, whyWrong: ["هذه معناها متأخر", "هذه معناها بايظ", "هذه معناها صوت عالي", ""], typ: "wort" },
-      { q: "Der Zettel mit dem Preis nach dem Einkauf ist die ___.", options: ["Postleitzahl", "Flasche", "Literatur", "Rechnung"], optionsAr: ["الرمز البريدي", "إزازة", "الأدب", "الفاتورة"], correct: 3, whyWrong: ["هذا الرمز البريدي", "هذه الإزازة", "هذا الأدب", ""], typ: "wort" },
+      { q: "Der Zettel mit dem Preis nach dem Einkauf ist die ___.", options: ["Postleitzahl", "Flasche", "Literatur", "Rechnung"], optionsAr: ["الرمز البريدي", "زجاجة", "الأدب", "الفاتورة"], correct: 3, whyWrong: ["هذا الرمز البريدي", "هذه الإزازة", "هذا الأدب", ""], typ: "wort" },
       { q: "Ein anderes Wort für 'Geschäft' ist ___.", options: ["Schluss", "Laden", "Wein", "Kunde"], optionsAr: ["النهاية", "المحل", "نبيت", "العميل"], correct: 1, whyWrong: ["هذه النهاية", "", "هذا النبيذ", "هذا الزبون"], typ: "wort" },
       { q: "Ich ___ heute die Rechnung bezahlen.", options: ["müssen", "muss", "müsst", "musst"], optionsAr: ["لازم (هم)", "لازم (أنا أو هو)", "لازم (أنتم)", "لازم (أنت)"], correct: 1, whyWrong: ["هذا تصريف wir/sie", "", "هذا تصريف ihr", "هذا تصريف du"], typ: "regel" },
       { q: "Wie viel ___ die beiden Flaschen?", options: ["kostet", "kostest", "kosten", "koste"], optionsAr: ["يكلف (هو)", "تكلف (أنت)", "يكلفون (هم)", "صيغة غير موجودة"], correct: 2, whyWrong: ["هذه للمفرد", "هذه لـ du", "", "هذه لـ ich"], typ: "regel" },
@@ -995,7 +995,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Mein Bruder ___ jeden Tag eine Stunde fern.", options: ["sieht", "sehen", "seht", "sehe"], optionsAr: ["يشوف (هو)", "يرون (هم)", "ترون (أنتم)", "أرى (أنا)"], correct: 0, whyWrong: ["", "هذا تصريف wir/sie", "هذا تصريف ihr", "هذا تصريف ich"], typ: "regel" },
       { q: "Ich ___ gern im Park und mache Sport.", options: ["laufe", "läufst", "läuft", "laufen"], optionsAr: ["أجري (أنا)", "تجري (أنت)", "يجري (هو)", "يجرون (هم)"], correct: 0, whyWrong: ["", "هذا تصريف du", "هذا تصريف er", "هذا تصريف wir/sie"], typ: "regel" },
       { q: "Ich trinke am Morgen ___ Tee als Kaffee.", options: ["mehr", "gern", "lieber", "auch"], optionsAr: ["أكثر", "أحب أن أفعل هكذا", "أفضل (أكثر)", "أيضًا"], correct: 2, whyWrong: ["gern للدرجة العادية", "مع als نستخدم المقارنة lieber", "", "هذا غير مناسب للسياق النحوي هنا"], typ: "regel" },
-      { q: "Was bringt Person A zur Party mit?", options: ["Einen Fußball", "Eine Kamera", "Ein Geschenk und Tee", "Reis und Wasser"], optionsAr: ["كورة (منصوب)", "كاميرا", "هدية وشاي", "رز ومية"], correct: 2, whyWrong: ["لم يأتِ ذكر كورة أو كاميرا مع الشخص A", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
+      { q: "Was bringt Person A zur Party mit?", options: ["Einen Fußball", "Eine Kamera", "Ein Geschenk und Tee", "Reis und Wasser"], optionsAr: ["كرة (منصوبة)", "كاميرا", "هدية وشاي", "أرز وماء"], correct: 2, whyWrong: ["لم يأتِ ذكر كورة أو كاميرا مع الشخص A", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Warum feiern sie nicht draußen?", options: ["Es ist zu kalt", "Es ist zu spät", "Es gibt keine Halle", "Es regnet ein bisschen"], optionsAr: ["الجو برد جدًا", "الوقت متأخر جدًا", "لا يوجد صالة", "تمطر قليلًا"], correct: 3, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول ستمطر قليلًا", "هذا عكس ما قيل في الحوار", ""], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'laufen'?", options: ["läufst", "laufe", "läuft", "lauft"], optionsAr: ["تجري (أنت)", "أجري (أنا)", "يجري (هو)", "تجرون (أنتم)"], correct: 2, whyWrong: ["هذا تصريف du", "هذا تصريف ich", "", "لازم إمالة مع er"], typ: "verb" },
     ],
@@ -1357,7 +1357,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Guten Tag! Möchten Sie bestellen?", ar: "نهارك سعيد! تحب تطلب؟" },
         { speaker: "B", de: "Ja, eine Suppe und einen Salat, bitte.", ar: "نعم، شوربة وسلطة من فضلك." },
         { speaker: "A", de: "Und zu trinken?", ar: "ما وتشرب؟" },
-        { speaker: "B", de: "Ein Wasser ohne Kohlensäure.", ar: "مية من غير غاز." },
+        { speaker: "B", de: "Ein Wasser ohne Kohlensäure.", ar: "ماء بلا غاز." },
         { speaker: "A", de: "Möchten Sie auch einen Nachtisch?", ar: "هل تحب حلوى أيضًا؟" },
         { speaker: "B", de: "Vielleicht später. Danke!", ar: "ربما بعد ذلك. شكرًا!" },
         { speaker: "A", de: "Guten Appetit!", ar: "بالهنا والشفا!" },

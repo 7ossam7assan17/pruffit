@@ -4097,7 +4097,7 @@ export const KURS_B2: KursLektion[] = [
           "Emission تعني غازات خارجة",
           "",
           "Umweltfreundlichkeit معناها صديق للبيئة",
-          "Überschwemmung عكس الجفاف (مية زيادة)"
+          "Überschwemmung عكس الجفاف (ماء زائد)"
         ],
         "typ": "wort"
       },
@@ -5970,7 +5970,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "السخان الفوري",
           "منفضة التراب",
-          "عداد المية",
+          "عداد الماء",
           "كاشف الدخان"
         ],
         "correct": 3,
@@ -5992,7 +5992,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "بالممسحة",
-          "بميزان المية",
+          "بميزان الماء",
           "بالسفنجة",
           "بالمنشار"
         ],
@@ -6130,7 +6130,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "السخان الفوري",
-          "عداد المية",
+          "عداد الماء",
           "كاشف الدخان",
           "الشنيور"
         ],
@@ -6154,7 +6154,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "سفنجة وفوطة ميكروفايبر وممسحة",
           "مفتاح ألن وشريط قياس",
-          "لزق وميزان مية",
+          "لاصق وميزان ماء",
           "زرجينة ومنشار"
         ],
         "correct": 0,
@@ -8297,7 +8297,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "أدوات الجنينة الأساسية: die Gießkanne (رشاشة مية)، der Rasenmäher (ماكينة قص النجيل)، die Schubkarre (سيارة يد)، der Spaten (جاروف)، der Rechen (مشط).",
+        "punktAr": "أدوات الجنينة الأساسية: die Gießkanne (رشاشة ماء)، der Rasenmäher (ماكينة قص النجيل)، die Schubkarre (سيارة يد)، der Spaten (جاروف)، der Rechen (مشط).",
         "beispiele": [
           {
             "de": "Mit der Schubkarre transportiert er die Pflanzenerde.",
@@ -8889,7 +8889,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "Flächenverbrauch مساحة البناء",
           "Beleuchtungskonzept خطة الإنارة",
-          "Versorgungsnetz كهرباء ومية وغاز",
+          "Versorgungsnetz كهرباء وماء وغاز",
           ""
         ],
         "typ": "wort"

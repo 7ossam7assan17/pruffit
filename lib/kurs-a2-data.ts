@@ -442,7 +442,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     fragen: [
       { q: "Ein Buch mit Tipps für Touristen heißt ___.", options: ["Reiseführer", "Fernseher", "Flughafen", "Bahnsteig"], optionsAr: ["دليل سياحي", "تلفزيون", "مطار", "رصيف قطر"], correct: 0, whyWrong: ["", "هذا التلفزيون", "هذا المطار", "هذا الرصيف"], typ: "wort" },
-      { q: "Ein kurzer Trip am Wochenende ist ein ___.", options: ["Farbe", "Fehler", "Flasche", "Ausflug"], optionsAr: ["لون", "غلطة", "إزازة", "رحلة قصيرة"], correct: 3, whyWrong: ["هذا لون", "هذا خطأ", "هذه زجاجة", ""], typ: "wort" },
+      { q: "Ein kurzer Trip am Wochenende ist ein ___.", options: ["Farbe", "Fehler", "Flasche", "Ausflug"], optionsAr: ["لون", "غلطة", "زجاجة", "رحلة قصيرة"], correct: 3, whyWrong: ["هذا لون", "هذا خطأ", "هذه زجاجة", ""], typ: "wort" },
       { q: "Wenn man auf einer Autobahn schnell fährt, ist man nicht im ___.", options: ["Bus", "Flugzeug", "Auto", "Taxi"], optionsAr: ["الحافلة", "الطيارة", "العربية", "التاكسي"], correct: 1, whyWrong: ["هؤلاء كلهم يسيرون على الطريق السريع", "", "هؤلاء كلهم يسيرون على الطريق السريع", "هؤلاء كلهم يسيرون على الطريق السريع"], typ: "wort" },
       { q: "Alle Koffer auf der Reise sind das ___.", options: ["Urlaub", "Fisch", "Fan", "Gepäck"], optionsAr: ["الإجازة", "السمك", "المشجع", "العفش"], correct: 3, whyWrong: ["هذه الإجازة", "هذا السمك", "هذا المشجع", ""], typ: "wort" },
       { q: "Mein Vater hat ein Doppelzimmer online ___.", options: ["reservierte", "reserviert", "gereserviert", "reservieren"], optionsAr: ["ماضي بسيط", "حجز (تصريف تالت)", "صيغة غلط", "مصدر"], correct: 1, whyWrong: ["الأفعال المنتهية بـ -ieren لا تأخذ ge", "", "الأفعال المنتهية بـ -ieren لا تأخذ ge", "الأفعال المنتهية بـ -ieren لا تأخذ ge"], typ: "regel" },

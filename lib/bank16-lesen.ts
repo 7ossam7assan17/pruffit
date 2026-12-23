@@ -2221,7 +2221,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Im kleinen Fluss hinter dem Platz"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المية المتوسخة تتفضى فقط في المحطة المخصصة جنب مبنى الغسيل.",
+        "explanation_ar": "الماء المتسخ يُفرَّغ فقط في المحطة المخصصة جنب مبنى الغسيل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2815,7 +2815,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Eine private Hütte für jedes Beet"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاشتراك السنوي يغطي استهلاك المية والأدوات المشتركة مثل الجواريف والكنك.",
+        "explanation_ar": "الاشتراك السنوي يغطي استهلاك الماء والأدوات المشتركة مثل الجواريف والكنك.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

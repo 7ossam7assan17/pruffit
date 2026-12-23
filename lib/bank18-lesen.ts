@@ -2190,7 +2190,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Ein Notizblock und Handy"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مسموح قلم وإزازة ميه شفافة من غير ملصق فقط.",
+        "explanation_ar": "مسموح قلم وزجاجة ماء شفافة بلا ملصق فقط.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {

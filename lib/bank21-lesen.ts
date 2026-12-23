@@ -51,7 +51,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مكتوب إن فيها جيب صغير لزجاجة المية.",
+        "explanation_ar": "مكتوب إن فيها جيب صغير لزجاجة الماء.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -513,7 +513,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Ob das Gewicht tragbar ist"
         ],
         "correctIndex": 2,
-        "explanation_ar": "يجب التأكد من تحمل البلكونة لوزن الحوض المليان مية.",
+        "explanation_ar": "يجب التأكد من تحمل الشرفة لوزن الحوض المملوء بالماء.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

@@ -3190,7 +3190,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Eine neue bunte Leine als Geschenk"
         ],
         "correctIndex": 1,
-        "explanation_ar": "في طبق مية طازجة جاهز عند مكتب الاستعلامات.",
+        "explanation_ar": "في طبق ماء طازج جاهز عند مكتب الاستعلامات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

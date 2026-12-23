@@ -6,7 +6,7 @@ import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Essen und Restaurant
-  { id: "w3-wasserflasche", wort: "Wasserflasche", artikel: "die", plural: "Wasserflaschen", arabisch: "زجاجة مية", niveau: "A2", thema: "essen", icon: "getraenk", beispiel: "Eine Wasserflasche kostet hier zwei Euro.", beispielAr: "زجاجة المية هنا بـ٢ يورو." },
+  { id: "w3-wasserflasche", wort: "Wasserflasche", artikel: "die", plural: "Wasserflaschen", arabisch: "زجاجة ماء", niveau: "A2", thema: "essen", icon: "getraenk", beispiel: "Eine Wasserflasche kostet hier zwei Euro.", beispielAr: "زجاجة الماء هنا بـ٢ يورو." },
 
   // Verkehr und Reisen
 

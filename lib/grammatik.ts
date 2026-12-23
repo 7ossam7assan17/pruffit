@@ -1558,7 +1558,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich habe vergessen, die Rechnung zu bezahlen.", ar: "نسيت أدفع الفاتورة." },
       { de: "Er versucht, jeden Morgen früher aufzustehen.", ar: "هو يحاول أن يستيقظ مبكرًا كل يوم صباحًا." },
-      { de: "Es ist wichtig, genug Wasser zu trinken.", ar: "مهم جدا نشرب مية كفاية." },
+      { de: "Es ist wichtig, genug Wasser zu trinken.", ar: "من المهم جدًا أن نشرب ماءً كافيًا." },
       { de: "Wir haben vor, im Mai nach Wien zu fliegen.", ar: "نحن ناويين نسافر فيينا في مايو." },
     ],
     uebungen: [],
