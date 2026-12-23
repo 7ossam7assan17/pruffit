@@ -2502,7 +2502,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur im Sommer dürfen sie zu sein"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم الشبابيك تفضل مغلقة طول ما في مزيكا.",
+        "explanation_ar": "يجب أن تبقى النوافذ مغلقة ما دامت هناك موسيقى.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

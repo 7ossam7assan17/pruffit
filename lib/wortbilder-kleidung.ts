@@ -10,7 +10,7 @@ const words: WordRow[] = [
   ["socke", "Socke", "die", "Socken", "شراب", "A1", "Wo ist meine zweite Socke?", "أين فردة الشراب الثانية؟"],
   ["hut", "Hut", "der", "Hüte", "قبعة", "A1", "Im Sommer trage ich einen Hut.", "في الصيف ألبس قبعة."],
   ["schal", "Schal", "der", "Schals", "كوفية", "A2", "Bei Wind binde ich mir einen Schal um.", "حين يكون الجو هواءً، ألف وشاحًا حول رقبتي."],
-  ["handschuh", "Handschuh", "der", "Handschuhe", "جوانتي", "A2", "Im Winter brauche ich warme Handschuhe.", "في الشتاء أحتاج جوانتي يدفّي إيديا."],
+  ["handschuh", "Handschuh", "der", "Handschuhe", "قفاز", "A2", "Im Winter brauche ich warme Handschuhe.", "في الشتاء أحتاج قفازًا يدفئ يديّ."],
   ["guertel", "Gürtel", "der", "Gürtel", "حزام", "A2", "Der Gürtel ist aus Leder.", "الحزام معمول من جلد."],
   ["stiefel", "Stiefel", "der", "Stiefel", "بوت", "A2", "Mit diesen Stiefeln bleiben meine Füße trocken.", "هذا الحذاء يجعل قدمي تبقى جافة."],
   ["mantel", "Mantel", "der", "Mäntel", "بالطو", "A2", "Ich ziehe meinen Mantel an, bevor ich rausgehe.", "ألبس البالطو قبل أن أخرج."],

@@ -39,7 +39,7 @@ export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["haar", "Haar", "das", "Haare", "شَعرة", "A1", "Auf dem Hemd liegt ein Haar.", "في شعرة على القميص."],
   ["hals", "Hals", "der", "Hälse", "رقبة / زور", "A2", "Bei diesem Wind brauche ich etwas um den Hals.", "مع هذا الهواء أحتاج شيئًا حول رقبتي."],
   ["ellenbogen", "Ellenbogen", "der", "Ellenbogen", "كوع", "A2", "Ich habe mir am Tisch den Ellenbogen gestoßen.", "خبطت كوعي في الطاولة."],
-  ["finger", "Finger", "der", "Finger", "صباع إيد", "A2", "Ich habe fünf Finger an jeder Hand.", "في كل يد لديّ خمسة أصابع."],
+  ["finger", "Finger", "der", "Finger", "إصبع يد", "A2", "Ich habe fünf Finger an jeder Hand.", "في كل يد لديّ خمسة أصابع."],
   ["schulter", "Schulter", "die", "Schultern", "كتف", "A2", "Die Tasche hängt an seiner Schulter.", "الحقيبة معلقة على كتفه."],
   ["knie", "Knie", "das", "Knie", "ركبة", "A2", "Beim Laufen tut das Knie weh.", "وأنا أجري ركبتي تؤلمني."],
   ["bauch", "Bauch", "der", "Bäuche", "بطن", "A2", "Nach dem Essen tut mir der Bauch weh.", "بطني تؤلمني بعد الأكل."],
