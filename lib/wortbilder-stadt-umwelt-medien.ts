@@ -12,7 +12,7 @@ export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["parkhaus", "Parkhaus", "das", "Parkhäuser", "جراج متعدد الأدوار", "B1", "Im Parkhaus sind alle Plätze belegt.", "الجراج كله مليان."],
   ["museum", "Museum", "das", "Museen", "متحف", "A2", "Das Museum ist montags geschlossen.", "المتحف مغلق يوم الاثنين."],
   ["theater", "Theater", "das", "Theater", "مسرح", "A2", "Im Theater läuft heute ein Stück für Kinder.", "اليوم في مسرحية للأطفال في المسرح."],
-  ["bibliothek", "Bibliothek", "die", "Bibliotheken", "مكتبة عامة", "B1", "In der Bibliothek kann man Bücher kostenlos ausleihen.", "في المكتبة تقدر تستعير كتب ببلاش."],
+  ["bibliothek", "Bibliothek", "die", "Bibliotheken", "مكتبة عامة", "B1", "In der Bibliothek kann man Bücher kostenlos ausleihen.", "في المكتبة يمكنك استعارة كتب مجانًا."],
   ["supermarkt", "Supermarkt", "der", "Supermärkte", "سوبر ماركت", "A1", "Der Supermarkt ist bis 22 Uhr offen.", "السوبر ماركت مفتوح إلى العاشرة ليلًا."],
   ["wochenmarkt", "Wochenmarkt", "der", "Wochenmärkte", "سوق أسبوعي", "B1", "Auf dem Wochenmarkt kaufe ich frisches Gemüse.", "أشتري خضار طازة من السوق الأسبوعي."],
   ["stadtplan", "Stadtplan", "der", "Stadtpläne", "خريطة المدينة", "A2", "Ich habe den Stadtplan auf dem Handy.", "الخريطة على هاتفي."],

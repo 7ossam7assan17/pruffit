@@ -1013,7 +1013,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im Kühlschrank in der Küche"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأكل (شوربة خضار وعيش) موجود في التلاجة.",
+        "explanation_ar": "الأكل (شوربة خضار وخبز) موجود في التلاجة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {

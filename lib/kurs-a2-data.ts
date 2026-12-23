@@ -238,7 +238,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الفعل المنفصل teilnehmen يأتي دائمًا مع حرف الجر an + Dativ.", beispiele: [{ de: "Ich nehme an einem Deutschkurs teil.", ar: "أنا مشارك في دورة ألمانية." }, { de: "Nimmst du morgen am Test teil?", ar: "ستشارك غدًا في الاختبار؟" }] },
-      { punktAr: "كلمات الأكل والشرب الشائعة تُجمع هكذا: Banane → Bananen، Birne → Birnen، Brötchen → Brötchen.", beispiele: [{ de: "Auf dem Tisch liegen frische Brötchen.", ar: "على الطاولة خبز طازج." }, { de: "Er kauft Bohnen und frisches Brot.", ar: "هو يشتري فاصوليا وعيش طازة." }] },
+      { punktAr: "كلمات الأكل والشرب الشائعة تُجمع هكذا: Banane → Bananen، Birne → Birnen، Brötchen → Brötchen.", beispiele: [{ de: "Auf dem Tisch liegen frische Brötchen.", ar: "على الطاولة خبز طازج." }, { de: "Er kauft Bohnen und frisches Brot.", ar: "هو يشتري فاصولياء وخبزًا طازجًا." }] },
       { punktAr: "تعبير Bescheid geben معناه يدي خبر أو يبلغ.", beispiele: [{ de: "Gib mir bitte kurz Bescheid.", ar: "اديني خبر بسرعة لو سمحت." }, { de: "Er gibt uns wegen dem Besuch Bescheid.", ar: "هو يدينا خبر بخصوص الزيارة." }] },
       { punktAr: "جمع أسماء الدراسة: Schule → Schulen، Prüfung → Prüfungen، Zeugnis → Zeugnisse.", beispiele: [{ de: "Viele Studenten bestehen die Prüfungen gut.", ar: "طلاب كثيرون ينجحون في الامتحانات جيدًا." }, { de: "Das Zeugnis liegt auf dem Bett.", ar: "الشهادة محطوطة على السرير." }] },
     ],

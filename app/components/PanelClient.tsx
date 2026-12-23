@@ -569,11 +569,11 @@ export default function PanelClient() {
           <h2 className="text-lg font-semibold text-slate-900">الصوت — اليوم</h2>
           <p className="mt-2 text-sm text-slate-500">
             {audioStats
-              ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الكاش، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`
+              ? `${audioStats.ok} طلب للمزوّد، ${audioStats.cached} من الذاكرة المؤقتة، ${audioStats.quota} رفضوا بسبب الحصة، ${audioStats.fail} فشل.`
               : "لا توجد بيانات بعد."}
           </p>
           <p className="mt-2 text-xs text-slate-400">
-            كل طلب للمزوّد ياكل من حصة المفتاح، والكاش يوفّر الطلبات المتكررة.
+            كل طلب للمزوّد ياكل من حصة المفتاح، والذاكرة المؤقتة توفر الطلبات المتكررة.
           </p>
         </section>
 

@@ -2321,7 +2321,7 @@ export const KURS_B2: KursLektion[] = [
           "Durch ein höheres Zahlungsziel"
         ],
         "optionsAr": [
-          "بسحب الكاش",
+          "بسحب النقد",
           "بإنشاء خطة ادخار ثابتة بأمر دفع دائم",
           "بعقد قرض جديد",
           "بمهلة سداد أطول"
