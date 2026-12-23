@@ -63,6 +63,11 @@ export default function SatzbauClient() {
     setHoverSlot(null);
   }, [varianteId, scenario]);
 
+  const verdict = useMemo(
+    () => (scenario ? judgeOrder(scenario, placed) : { ok: false, notes: [] as string[] }),
+    [scenario, placed],
+  );
+
   if (!scenario) {
     return (
       <main dir="rtl" className="min-h-screen bg-slate-50 px-4 pt-16 text-center text-sm text-slate-500">
@@ -73,10 +78,6 @@ export default function SatzbauClient() {
 
   const tray = scenario.chips.filter((chip) => !placed.includes(chip.id));
   const placedChips = placed.map((id) => chipById(scenario, id));
-  const verdict = useMemo(
-    () => (scenario ? judgeOrder(scenario, placed) : { ok: false, notes: [] as string[] }),
-    [scenario, placed],
-  );
   const filled = placedChips.filter(Boolean).length;
   const complete = filled === scenario.slots.length;
 
