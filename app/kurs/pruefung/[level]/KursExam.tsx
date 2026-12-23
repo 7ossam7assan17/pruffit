@@ -12,6 +12,10 @@ const TYP_LABEL: Record<string, string> = {
   regel: "القواعد",
   dialog: "فهم الحوار",
   verb: "التصريف",
+  luecke: "الفراغات",
+  mc: "الاختيار",
+  ordnung: "الترتيب",
+  konjugation: "التصريف",
 };
 
 export default function KursExam({

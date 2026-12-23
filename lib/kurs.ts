@@ -30,7 +30,8 @@ export interface KursFrage {
   optionsAr?: string[];
   correct: number;
   whyWrong: string[];
-  typ: "wort" | "regel" | "dialog" | "verb";
+  /** Four kinds came with the first course, four more with the new batch. */
+  typ: "wort" | "regel" | "dialog" | "verb" | "luecke" | "mc" | "ordnung" | "konjugation";
 }
 
 /** A lesson may hold more than one scene, the way a textbook prints two

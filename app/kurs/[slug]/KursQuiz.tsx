@@ -12,6 +12,10 @@ const TYP_LABEL: Record<KursFrage["typ"], string> = {
   regel: "قاعدة",
   dialog: "الحوار",
   verb: "تصريف",
+  luecke: "فراغ",
+  mc: "اختيار",
+  ordnung: "ترتيب",
+  konjugation: "تصريف",
 };
 
 export default function KursQuiz({
