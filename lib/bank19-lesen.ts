@@ -2921,7 +2921,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "شايفة يوم واحد مجاني في الشهر كفاية جدًا.",
+        "explanation_ar": "شايفة يوم واحد مجاني في الشهر، وهذا يكفي جدًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

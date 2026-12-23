@@ -149,7 +149,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Vielen Dank für Ihre Zeit.",
-          "ar": "شكراً على وقتك."
+          "ar": "شكرًاً على وقتك."
         },
         ]
       }
@@ -675,7 +675,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Falls Sie ein Flipchart brauchen, sagen Sie Bescheid.",
-            "ar": "لو حضرتك تحتاج فليب شارت، قل لي."
+            "ar": "إذا كنت تحتاج لوحًا ورقيًا، فقل لي."
           },
           {
             "de": "Er beantragt ein Zwischenzeugnis, falls er wechselt.",
@@ -8722,7 +8722,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Danke für die Auskunft.",
-          "ar": "شكراً على المعلومة."
+          "ar": "شكرًاً على المعلومة."
         },
         {
           "speaker": "B",

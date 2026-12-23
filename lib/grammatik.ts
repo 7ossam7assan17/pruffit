@@ -1167,7 +1167,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "هذا الفعل نستخدمه للطلب بلطف في المطاعم والمحلات والمكاتب الرسمية بدل صيغة الإرادة المباشرة. تصريفه مع المتكلم والغائب المفرد متشابه ودون نهاية، وإن جاء معه فعل آخر يذهب الفعل الثاني إلى آخر الجملة في المصدر. انتبه إلى أن صيغة الاحترام أو السؤال تجعل الطلب ألطف بكثير في الامتحان.",
     beispiele: [
       { de: "Ich möchte bitte ein Glas Wasser bestellen.", ar: "أريد أن أطلب كوب ماء من فضلك." },
-      { de: "Möchten Sie lieber mit Karte zahlen?", ar: "تحب حضرتك تدفع بالكارت أحسن؟" },
+      { de: "Möchten Sie lieber mit Karte zahlen?", ar: "هل تفضل الدفع بالبطاقة؟" },
       { de: "Mein Sohn möchte heute eine Pizza essen.", ar: "ابني يرغب في أكل بيتزا اليوم." },
       { de: "Was möchten die Gäste noch trinken?", ar: "ماذا يريد الضيوف أن يشربوا أيضًا؟" },
     ],

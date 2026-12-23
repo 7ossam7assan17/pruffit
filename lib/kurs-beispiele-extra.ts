@@ -10,7 +10,7 @@ export interface KursBeispiel {
 export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a1-01": {
     0: [{ de: "Meine Schwester arbeitet in einer Bank.", ar: "أختي تعمل في بنك." }],
-    1: [{ de: "Wo wohnen Sie jetzt, Frau Weber?", ar: "حضرتك ساكنة أين الآن يا مدام فيبر؟" }],
+    1: [{ de: "Wo wohnen Sie jetzt, Frau Weber?", ar: "أين تسكنين الآن يا سيدة فيبر؟" }],
     2: [{ de: "Woher kommt Ihr Kollege?", ar: "من أين يأتي زميلك؟" }],
     3: [{ de: "Ich lese gern ein Buch über Land und Leute.", ar: "أحب أن أقرأ كتاب عن البلد والناس." }],
     4: [{ de: "Ich komme später mit.", ar: "سآتي معكم بعد ذلك." }],
@@ -116,7 +116,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Wir wollen heute draußen essen.", ar: "نريد أن نأكل خارج المنزل اليوم." }],
     1: [{ de: "Die Antwort ist richtig.", ar: "الإجابة صح." }],
     2: [{ de: "Ich muss den Vertrag heute unterschreiben.", ar: "لازم أمضي العقد اليوم." }],
-    3: [{ de: "Was für ein Getränk möchten Sie?", ar: "ما حضرتك تريد أن تشرب؟" }],
+    3: [{ de: "Was für ein Getränk möchten Sie?", ar: "ماذا تريد أن تشرب؟" }],
   },
   "a1-19": {
     0: [{ de: "Wir gratulieren dir zur Hochzeit.", ar: "نهنئك على الزواج." }],

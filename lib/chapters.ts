@@ -42,7 +42,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "b1-05", level: "B1", nummer: 5, titelDe: "Umweltfreundlich?", titelAr: "صديق للبيئة؟" },
   { id: "b1-06", level: "B1", nummer: 6, titelDe: "Blick nach vorn", titelAr: "نظرة لقدام" },
   { id: "b1-07", level: "B1", nummer: 7, titelDe: "Zwischenmenschliches", titelAr: "العلاقات بين الناس" },
-  { id: "b1-08", level: "B1", nummer: 8, titelDe: "Rund um Körper und Geist", titelAr: "حوالين الجسم والعقل" },
+  { id: "b1-08", level: "B1", nummer: 8, titelDe: "Rund um Körper und Geist", titelAr: "حول الجسم والعقل" },
   { id: "b1-09", level: "B1", nummer: 9, titelDe: "Kunststücke", titelAr: "أشياء فنية" },
   { id: "b1-10", level: "B1", nummer: 10, titelDe: "Miteinander", titelAr: "مع بعض" },
   { id: "b1-11", level: "B1", nummer: 11, titelDe: "Stadt, Land, Fluss", titelAr: "مدينة وبلد ونهر" },

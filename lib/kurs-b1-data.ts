@@ -120,7 +120,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke. Ich habe mich um die Stelle beworben.",
-          "ar": "شكراً. أنا قدمت على الوظيفة."
+          "ar": "شكرًاً. أنا قدمت على الوظيفة."
         },
         {
           "speaker": "A",
@@ -150,7 +150,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Danke für das Gespräch.",
-          "ar": "شكراً على المقابلة."
+          "ar": "شكرًاً على المقابلة."
         },
         ]
       }
@@ -1957,7 +1957,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Du siehst heute müde aus! Hast du gestern nicht genug geschlafen?",
-          "ar": "شكلك تعبان اليوم! ما نمتش كفاية أمس؟"
+          "ar": "تبدو متعبًا اليوم! ألم تنم جيدًا أمس؟"
         },
         {
           "speaker": "B",
