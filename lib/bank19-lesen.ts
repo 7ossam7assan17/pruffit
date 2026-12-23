@@ -332,7 +332,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am Sonntag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يفضل تحجز بالتليفون يوم السبت.",
+        "explanation_ar": "يفضل تحجز بالهاتف يوم السبت.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]

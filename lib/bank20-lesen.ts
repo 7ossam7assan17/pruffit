@@ -2328,7 +2328,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "في الجليد والثلج الكثيف تركب الأتوبيس.",
+        "explanation_ar": "في الجليد والثلج الكثيف تركب الحافلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

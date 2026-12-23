@@ -3477,7 +3477,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ist das Frühstück inklusive?",
-          "ar": "الفطار شامل؟"
+          "ar": "الفطور شامل؟"
         },
         {
           "speaker": "B",
@@ -4755,7 +4755,7 @@ export const KURS_B1: KursLektion[] = [
           "المشمش كانت اقتراح من الشخص A",
           "",
           "المهندسة فقط طلبت طباعة المخططات",
-          "الكتيب موجود بالفعل معاها"
+          "الكتيب موجود بالفعل معها"
         ],
         "typ": "dialog"
       },
@@ -5698,7 +5698,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "صورة الطفل",
-          "رقم التليفون",
+          "رقم الهاتف",
           "الإيصال",
           "الدعوة"
         ],
@@ -6306,7 +6306,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wir können den Kuchen auf dem Balkon essen und eine Banane dazu schneiden.",
-          "ar": "نقدر ناكل الكيكة على البلكونة ونقطّع معاها موزة."
+          "ar": "نقدر ناكل الكيكة على الشرفة ونقطّع معها موزة."
         },
         {
           "speaker": "B",
@@ -6541,7 +6541,7 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "البطاقة/الهوية",
           "الموزة",
-          "البلكونة",
+          "الشرفة",
           "الطلب"
         ],
         "correct": 0,
@@ -6657,7 +6657,7 @@ export const KURS_B1: KursLektion[] = [
           "وقت الباسكت",
           "في البار",
           "في المصلحة",
-          "على البلكونة"
+          "على الشرفة"
         ],
         "correct": 3,
         "whyWrong": [
@@ -7132,7 +7132,7 @@ export const KURS_B1: KursLektion[] = [
         "optionsAr": [
           "بعد الفرح",
           "بعد موعد الاستشارة",
-          "قبل الفطار",
+          "قبل الفطور",
           "يوم الحد ليلًا"
         ],
         "correct": 1,

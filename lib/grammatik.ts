@@ -619,7 +619,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "المقارنة: -er + als. التفضيل: am -sten أو der/die/das -ste. وهناك صفات شاذة مثل gut → besser → am besten.",
     beispiele: [
-      { de: "Der Zug ist schneller als der Bus.", ar: "القطار أسرع من الأتوبيس." },
+      { de: "Der Zug ist schneller als der Bus.", ar: "القطار أسرع من الحافلة." },
       { de: "Das ist das beste Restaurant in der Stadt.", ar: "هذا أفضل مطعم في المدينة." },
     ],
     uebungen: [
@@ -973,7 +973,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، لكنه جيد." },
       { de: "Wo ist meine Tasche? Sie liegt im Auto.", ar: "أين شنطتي؟ هي في العربية." },
-      { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الأوضة منورة وهي هادية." },
+      { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الأوضة منورة وهي هادئة." },
       { de: "Meine Freunde wohnen nah, sie kommen oft.", ar: "أصدقائي يسكنون قريبًا، وهم يأتون كثيرًا." },
     ],
     uebungen: [],
@@ -1181,7 +1181,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "حين تريد أن تقول إنك تحب فعل شيء تضع هذا الظرف الصغير بعد الفعل، لا تضع فعلًا منفصلًا وحده قبل الفعل الثاني. وإن كنت تقارن بين نشاطين تستخدم درجة المقارنة، وإن أردت أن تقول أكثر شيء في الدنيا تستخدم صيغة التفضيل الأعلى. الفخ المشهور أن يضع الناس أداة تعريف قبل صيغة التفضيل الأعلى.",
     beispiele: [
-      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا أحب أن أسمع مزيكا هادية ليلًا." },
+      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا أحب أن أسمع مزيكا هادئة ليلًا." },
       { de: "Sie trinkt lieber Tee als kalte Cola.", ar: "هي تفضل الشاي على الكولا المثلجة." },
       { de: "Am liebsten reise ich mit dem Zug.", ar: "أكثر شيء أحبه أن أسافر بالقطار." },
       { de: "Wir spielen am Freitag sehr gern Fußball.", ar: "نحن نحب نلعب كرة القدم يوم الجمعة." },
@@ -1244,7 +1244,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich habe meinen Nachbarn im Treppenhaus besucht.", ar: "أنا زرت جاري في السلم." },
       { de: "Er hat die ganze Nacht für die Prüfung studiert.", ar: "هو ذاكر طوال الليل من أجل الامتحان." },
       { de: "Hast du das neue Passwort endlich verstanden?", ar: "فهمت كلمة السر الجديدة أخيرًا؟" },
-      { de: "Wir haben das Treffen telefonisch vereinbart.", ar: "نحن اتفقنا على الموعد بالتليفون." },
+      { de: "Wir haben das Treffen telefonisch vereinbart.", ar: "نحن اتفقنا على الموعد بالهاتف." },
     ],
     uebungen: [],
   },
@@ -1377,7 +1377,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "أهم فخ في الأفعال المساعدة أن نفي فعل الضرورة لا يعني ممنوعًا، بل يعني غير لازم أي أنت حر. إن أردت منع أحد من شيء أو الكلام عن قانون تستخدم نفي فعل الإذن. هذا الفرق يظهر في امتحانات القراءة والكتابة باستمرار ويجب أن تفهمه بالمعنى لا بالترجمة الحرفية.",
     beispiele: [
       { de: "Du musst heute nicht so früh aufstehen.", ar: "لا يجب أن تستيقظ مبكرًا جدًا اليوم." },
-      { de: "Im Krankenhaus darf man nicht laut telefonieren.", ar: "في المستشفى ممنوع تتكلم في التليفون بصوت عالي." },
+      { de: "Im Krankenhaus darf man nicht laut telefonieren.", ar: "في المستشفى ممنوع تتكلم في الهاتف بصوت عالي." },
       { de: "Hier muss man an der Kasse zahlen.", ar: "هنا لازم تدفع عند الكاشير." },
       { de: "Wir brauchen morgen keinen Termin zu machen.", ar: "نحن لا نحتاج إلى أخذ موعد غدًا." },
     ],
@@ -1406,7 +1406,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "أفعال كثيرة في الألمانية مرتبطة بحرف جر ثابت وحالة إعرابية ثابتة لا علاقة لها بالعربيةة. يجب حفظ الفعل مع حرف الجر الخاص به والحالة التي بعده ككتلة واحدة لا تتجزأ. أكبر غلطة أن تترجم حرف الجر حرفيًا من العربية أو تستبدله بحرف جر قريب في المعنى.",
     beispiele: [
-      { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا مستني الأتوبيس بقالي عشرين دقيقة." },
+      { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا مستني الحافلة بقالي عشرين دقيقة." },
       { de: "Denkst du oft an deine Schulzeit?", ar: "هل تفكر كثيرًا في أيام المدرسة؟" },
       { de: "Wir interessieren uns für moderne Architektur.", ar: "نحن مهتمين بالعمارة الحديثة." },
       { de: "Er bedankt sich herzlich für das Geschenk.", ar: "هو يشكر بحرارة على الهدية." },
@@ -1421,7 +1421,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "هناك أزواج أفعال تفرق بين حركة الوضع والمكان الثابت: فعل الوضع نفسه يأخذ حالة المفعول به المباشر وحرف الجر معه الحالة نفسها، أما فعل الثبات فيأخذ حالة المفعول غير المباشر. وكذلك في الماضي التام أفعال الوضع منتظمة وتأخذ فعل الملكية، أما أفعال الثبات فلها تصريف ثالث مختلف. ركز دائمًا على المعنى: هل أنت تضع الشيء أم هو موضوع بالفعل؟",
     beispiele: [
-      { de: "Ich stelle die Vase auf den Balkon.", ar: "أنا بحط الفازة على البلكونة." },
+      { de: "Ich stelle die Vase auf den Balkon.", ar: "أنا بحط الفازة على الشرفة." },
       { de: "Die Vase steht schon auf dem Balkon.", ar: "الفازة موضوعة بالفعل على الشرفة." },
       { de: "Er legt sein Handy neben das Buch.", ar: "هو يضع هاتفه جنب الكتاب." },
       { de: "Das Handy liegt neben dem Buch.", ar: "الهاتف موجود جنب الكتاب." },
@@ -1541,7 +1541,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "صيغة الشرط تجعل الكلام ألطف وأكثر أدبًا وتعبر عن الأمنيات والافتراضات والنصائح. مع أغلب الأفعال نستخدم الفعل المساعد في صيغة الشرط ومعه المصدر في آخر الجملة، لكن مع فعل الكينونة وفعل الملكية والأفعال المساعدة نستخدم الصيغ القصيرة المباشرة. احذر أن تخلط بين الصيغتين وتضع الفعل المساعد مع صيغة الكينونة أو الملكية.",
     beispiele: [
-      { de: "Ich hätte gern einen ruhigen Urlaub am Meer.", ar: "نفسي في إجازة هادية على البحر." },
+      { de: "Ich hätte gern einen ruhigen Urlaub am Meer.", ar: "نفسي في إجازة هادئة على البحر." },
       { de: "An deiner Stelle würde ich sofort anrufen.", ar: "لو كنت مكانك لتكلمت فورًا." },
       { de: "Wäre es möglich, den Termin zu verschieben?", ar: "هل ممكن نأجل الموعد؟" },
       { de: "Könnten Sie mir bitte den Weg zeigen?", ar: "ممكن حضرتك توريني الطريق من فضلك؟" },

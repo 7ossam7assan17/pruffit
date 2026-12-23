@@ -489,7 +489,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Schwere Bäume im Keller"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاتجاه المنتشر هو عمل برك مائية صغيرة في أحواض على البلكونة.",
+        "explanation_ar": "الاتجاه المنتشر هو عمل برك مائية صغيرة في أحواض على الشرفة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

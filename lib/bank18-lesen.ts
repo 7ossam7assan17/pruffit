@@ -40,7 +40,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كلارا ستركب الأتوبيس لوحدها لشقة صوفيا.",
+        "explanation_ar": "كلارا ستركب الحافلة لوحدها لشقة صوفيا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -262,7 +262,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "In einem Stoffladen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التسجيل بالتليفون أو في الاستعلامات بالدور الأرضي.",
+        "explanation_ar": "التسجيل بالهاتف أو في الاستعلامات بالدور الأرضي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -354,7 +354,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Um zehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأتوبيس يتحرك الساعة تسعة صباحًا قدام البلدية.",
+        "explanation_ar": "الحافلة يتحرك الساعة تسعة صباحًا قدام البلدية.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -402,7 +402,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Essen und Getränke"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المطلوب كل أسرة تجيب أكلها وشربها معاها.",
+        "explanation_ar": "المطلوب كل أسرة تجيب أكلها وشربها معها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -2737,7 +2737,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإدارة وفرت خدمة شراء وحمل مجانية بالتليفون.",
+        "explanation_ar": "الإدارة وفرت خدمة شراء وحمل مجانية بالهاتف.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       }
     ]
@@ -3528,7 +3528,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Möglichst wenig Tageslicht"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يستخدموا خشب وألوان هادية وغرف راحة للأهالي.",
+        "explanation_ar": "يستخدموا خشب وألوان هادئة وغرف راحة للأهالي.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

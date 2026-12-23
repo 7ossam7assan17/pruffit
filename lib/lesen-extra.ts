@@ -353,7 +353,7 @@ Jeden Donnerstag 18.30 bis 20 Uhr üben wir Deutsch für den Alltag: Arzttermine
         text: "7. Sie haben kein Geld und suchen trotzdem etwas zum Lesen.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — أتوبيس الكتب استعارته مجانية بأربع أسابيع.",
+        explanation_ar: "الإجابة (b) — حافلة الكتب استعارته مجانية بأربع أسابيع.",
       },
     ],
   },

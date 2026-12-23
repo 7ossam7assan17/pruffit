@@ -1001,7 +1001,7 @@ export const BANK17_LESEN: ReadingPart[] = [
     "id": "gb17-l-a1-016",
     "level": "A1",
     "part": 4,
-    "title": "رسالة: استبدال زهور البلكونة المكسورة (صح/خطأ)",
+    "title": "رسالة: استبدال زهور الشرفة المكسورة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Hallo liebe Nachbarin in Wohnung vier! Es tut mir wirklich sehr leid. Gestern Abend hat mein großer Hund leider beim Spielen auf der Treppe Ihren kleinen Blumentopf neben der Tür umgestoßen. Der Topf ist kaputt und die Erde liegt nicht mehr da — ich habe schon alles sauber gefegt. Heute Nachmittag fahre ich ins Gartencenter und kaufe Ihnen einen neuen Topf mit schönen Blumen. Wann darf ich ihn vorbeibringen? Liebe Grüße, Mark aus Wohnung sechs.",
     "questions": [
@@ -2124,7 +2124,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "السعر شامل الفطار للاثنين.",
+        "explanation_ar": "السعر شامل الفطور للاثنين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {

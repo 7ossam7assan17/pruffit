@@ -1357,7 +1357,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau neun Euro dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "بوفيه الفطار بتسعة يورو لكل شخص.",
+        "explanation_ar": "بوفيه الفطور بتسعة يورو لكل شخص.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1567,7 +1567,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet vier Euro fünfzig genau"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الفطار الصغير بأربعة يورو ونصف.",
+        "explanation_ar": "الفطور الصغير بأربعة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2081,7 +2081,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Immer an jedem Mittwochabend spät"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاستفسارات السريعة بالتليفون مجانية كل جمعة صباحًا.",
+        "explanation_ar": "الاستفسارات السريعة بالهاتف مجانية كل جمعة صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

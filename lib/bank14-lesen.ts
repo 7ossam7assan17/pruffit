@@ -2449,7 +2449,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer direkt am selben Nachmittag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأفضل تحجز التذاكر بالتليفون قبلها بيوم.",
+        "explanation_ar": "الأفضل تحجز التذاكر بالهاتف قبلها بيوم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2939,7 +2939,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man kann sie telefonisch reservieren"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تقدر تطلب يحجزولك عيش للبيت بالتليفون.",
+        "explanation_ar": "تقدر تطلب يحجزولك عيش للبيت بالهاتف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]

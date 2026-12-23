@@ -7437,7 +7437,7 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "App-Benachrichtigung تنبيه من برنامج",
-          "Bildschirmsperre لقفل التليفون",
+          "Bildschirmsperre لقفل الهاتف",
           "",
           "Anrufweiterleitung لتحويل مكالمة لرقم مرة أخرى"
         ],
@@ -7592,7 +7592,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "بعد الساعة ستة",
           "أثناء اختبار الاتصال",
-          "قبل الفطار",
+          "قبل الفطور",
           "في النفق فقط"
         ],
         "correct": 0,

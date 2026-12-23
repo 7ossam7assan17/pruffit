@@ -201,7 +201,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "في الألمانية يقف الفعل دائمًا في الموضع الثاني في الجملة العادية.", beispiele: [{ de: "Ich wohne jetzt in Kairo.", ar: "أنا ساكن الآن في القاهرة." }, { de: "Heute kommt mein Freund an.", ar: "اليوم صاحبي يوصل." }] },
       { punktAr: "مع صيغة الاحترام (Sie) نضع الفعل في المصدر ونستخدم Ihre للمؤنث والجمع.", beispiele: [{ de: "Wie heißen Sie, Frau Weber?", ar: "ما اسم حضرتك يا مدام فيبر؟" }, { de: "Wie ist Ihre Adresse bitte?", ar: "ما عنوان حضرتك لو سمحت؟" }] },
-      { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودائمًا يأتي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "من أين أنت أصلًا؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو قادم من خارج البلاد." }] },
+      { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودائمًا يأتي معها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "من أين أنت أصلًا؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو قادم من خارج البلاد." }] },
       { punktAr: "الأسماء في الألمانية كلها تبدأ بحرف كبير مثل Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي جميلة جدًا." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "هل معك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen ينفصل: mit تروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "هل ستأتي معنا الليلة؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو يحب أن يأتي معنا في الاستراحة." }] },
       {
@@ -273,7 +273,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "danken", ich: "danke", du: "dankst", er: "dankt", wir: "danken", ihr: "dankt", sie: "danken" },
     ],
     fragen: [
-      { q: "Was bedeutet 'Vorname'?", options: ["die Telefonnummer", "der Nachname", "die Adresse", "der erste Name"], optionsAr: ["رقم التليفون", "اسم الأسرة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["هذه Telefonnummer", "هذا Nachname", "هذه Adresse", ""], typ: "wort" },
+      { q: "Was bedeutet 'Vorname'?", options: ["die Telefonnummer", "der Nachname", "die Adresse", "der erste Name"], optionsAr: ["رقم الهاتف", "اسم الأسرة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["هذه Telefonnummer", "هذا Nachname", "هذه Adresse", ""], typ: "wort" },
       { q: "Ich habe morgen ___. Wir feiern zusammen.", options: ["Ausland", "Schalter", "Geburtstag", "Pause"], optionsAr: ["الخارج", "الشباك", "عيد الميلاد", "الاستراحة"], correct: 2, whyWrong: ["هذا معناه خارج البلاد", "هذا الشباك في المكتب أو المحطة", "", "هذه الاستراحة"], typ: "wort" },
       { q: "Bitte schreiben Sie das mit dem ___.", options: ["Land", "Alter", "Kugelschreiber", "Geburtsjahr"], optionsAr: ["البلد", "السن", "قلم جاف", "سنة الميلاد"], correct: 2, whyWrong: ["هذه البلدة", "هذا العمر لا أداة كتابة", "", "هذه سنة الميلاد"], typ: "wort" },
       { q: "Ich ___ dir herzlich für deine Hilfe.", options: ["danke", "wohne", "heiße", "entschuldige"], optionsAr: ["شكرًا", "أسكن (أنا)", "اسمي (أنا)", "لا بأس (أنا)"], correct: 0, whyWrong: ["", "هذه معناها ساكن", "هذه معناها اسمي", "هذه معناها أعتذر"], typ: "wort" },
@@ -404,7 +404,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "einkaufen", ich: "kaufe ein", du: "kaufst ein", er: "kauft ein", wir: "kaufen ein", ihr: "kauft ein", sie: "kaufen ein" },
     ],
     fragen: [
-      { q: "Wo kühlt man Milch und Essen?", options: ["Auf dem Balkon", "In der Treppe", "Im Kühlschrank", "Im Schrank"], optionsAr: ["على البلكونة", "على السلم (حرف الجر غلط)", "في التلاجة", "في الدولاب"], correct: 2, whyWrong: ["هذه الشرفة", "هذا السلم", "", "هذه خزانة الملابس"], typ: "wort" },
+      { q: "Wo kühlt man Milch und Essen?", options: ["Auf dem Balkon", "In der Treppe", "Im Kühlschrank", "Im Schrank"], optionsAr: ["على الشرفة", "على السلم (حرف الجر غلط)", "في التلاجة", "في الدولاب"], correct: 2, whyWrong: ["هذه الشرفة", "هذا السلم", "", "هذه خزانة الملابس"], typ: "wort" },
       { q: "Ein Zimmer für eine Person heißt ___.", options: ["Garten", "Einzelzimmer", "Doppelzimmer", "Badezimmer"], optionsAr: ["الجنينة", "غرفة فردية", "غرفة مزدوجة", "الحمام"], correct: 1, whyWrong: ["هذه الحديقة", "", "هذه غرفة لفردين", "هذا الحمام"], typ: "wort" },
       { q: "Der Mann, dem die Wohnung gehört, ist der ___.", options: ["Aufzug", "Schlüssel", "Herd", "Vermieter"], optionsAr: ["الأسانسير/المصعد", "المفتاح", "البوتاجاز", "صاحب الشقة"], correct: 3, whyWrong: ["هذا المصعد", "هذا المفتاح", "هذا البوتاجاز", ""], typ: "wort" },
       { q: "Das Licht ist ___, bitte mach es aus.", options: ["teuer", "böse", "an", "klein"], optionsAr: ["غالي", "متضايق", "شغّال (مفتوح)", "صغير"], correct: 2, whyWrong: ["هذه معناها غالي", "هذه معناها غاضب/شرير", "", "هذه معناها صغير"], typ: "wort" },
@@ -988,7 +988,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "fernsehen", ich: "sehe fern", du: "siehst fern", er: "sieht fern", wir: "sehen fern", ihr: "seht fern", sie: "sehen fern" },
     ],
     fragen: [
-      { q: "Was macht man im Wasser im Schwimmbad?", options: ["tanzen", "schwimmen", "studieren", "frühstücken"], optionsAr: ["يرقص", "يعوم", "يدرس", "يفطر"], correct: 1, whyWrong: ["هذا الرقص", "", "هذه الدراسة", "هذا الفطار"], typ: "wort" },
+      { q: "Was macht man im Wasser im Schwimmbad?", options: ["tanzen", "schwimmen", "studieren", "frühstücken"], optionsAr: ["يرقص", "يعوم", "يدرس", "يفطر"], correct: 1, whyWrong: ["هذا الرقص", "", "هذه الدراسة", "هذا الفطور"], typ: "wort" },
       { q: "Zum Geburtstag bringt man oft ein ___ mit.", options: ["Geschenk", "Foto", "Hobby", "Moment"], optionsAr: ["الهدية", "الصورة", "الهواية", "لحظة"], correct: 0, whyWrong: ["", "هذه الصورة", "هذه الهواية", "هذه اللحظة"], typ: "wort" },
       { q: "Wo schaut man einen neuen Film auf einer großen Leinwand?", options: ["Im Reis", "Im Tee", "In der Halle", "Im Kino"], optionsAr: ["في الرز", "في الشاي", "في الصالة", "في السينما"], correct: 3, whyWrong: ["هذا الرز", "هذا الشاي", "هذه القاعة", ""], typ: "wort" },
       { q: "Das Gegenteil von 'drinnen' ist ___.", options: ["besser", "leider", "draußen", "auch"], optionsAr: ["أفضل", "للأسف", "خارج", "أيضًا"], correct: 2, whyWrong: ["هذه أحسن", "هذه للأسف", "", "هذه أيضًا"], typ: "wort" },
@@ -1199,7 +1199,7 @@ export const KURS_A1: KursLektion[] = [
     id: "a1-16",
     slug: "a1-16-telefon-und-medien",
     nummer: 16,
-    titelAr: "التليفون والنت",
+    titelAr: "الهاتف والنت",
     titelDe: "Telefon und Medien",
     kern: ["Anruf", "Ansage", "Appetit", "Computer", "Internet", "anklicken", "anrufen", "ausfüllen", "Information", "Ordnung", "Saft", "Thema", "all-", "aus", "bleiben", "dürfen", "euer", "gefallen", "gültig", "ja"],
     extra: ["lachen", "lieb-", "mitnehmen", "noch", "richtig", "schon", "sie", "treffen", "unser-", "verstehen", "warum", "weiter"],

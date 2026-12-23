@@ -324,7 +324,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب شغال بالتليفون من الإثنين للجمعة فقط.",
+        "explanation_ar": "المكتب شغال بالهاتف من الإثنين للجمعة فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -508,7 +508,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لحسن الحظ ميا معاها مفتاحها.",
+        "explanation_ar": "لحسن الحظ ميا معها مفتاحها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -3050,7 +3050,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Von acht bis zehn Uhr dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفطار من سبعة لتسعة ونصف صباحًا.",
+        "explanation_ar": "الفطور من سبعة لتسعة ونصف صباحًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
