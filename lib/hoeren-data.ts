@@ -533,7 +533,7 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
         question: "Für wie lange empfiehlt der Redner eine Verpflichtung?",
         options: ["a) für ein halbes Jahr", "b) für ein Jahr", "c) für drei Monate"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — نص سنة، وبعدها يراجع بصراحة.",
+        explanation_ar: "الإجابة (a) — نصف سنة، وبعد ذلك يراجع بصراحة.",
       },
       {
         id: "b2-4-h",

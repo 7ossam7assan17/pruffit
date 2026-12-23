@@ -175,7 +175,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-08": {
     0: [{ de: "Der Fahrplan hängt an der Haltestelle.", ar: "جدول المواعيد معلق في المحطة." }],
     1: [{ de: "Der Automat nimmt keine Karten.", ar: "الماكينة لا تأخذ بطاقات." }],
-    2: [{ de: "Das Hotel ist zehn Minuten zu Fuß.", ar: "الفندق عشر دقائق مشي." }],
+    2: [{ de: "Das Hotel ist zehn Minuten zu Fuß.", ar: "الفندق على عشر دقائق سيرًا على الأقدام." }],
     3: [{ de: "Der Fotoapparat liegt in der Tasche.", ar: "الكاميرا في الحقيبة." }],
   },
   "a2-09": {

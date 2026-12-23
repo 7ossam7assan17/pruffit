@@ -597,7 +597,7 @@ export const KURS_A2: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Hallo Omar! Hast du gestern meinen Anruf auf dem Handy gesehen?", ar: "أهلًا يا عمر! هل رأيت مكالمتي على الهاتف أمس؟" },
         { speaker: "B", de: "Tut mir leid, mein Computer und das Internet waren aus!", ar: "لا بأس، كمبيوتري والنت كانوا مغلقين!" },
-        { speaker: "A", de: "Kein Problem! Ich habe dir danach eine Nachricht geschickt.", ar: "لا مشكلة! أرسلت لك رسالة بعدها." },
+        { speaker: "A", de: "Kein Problem! Ich habe dir danach eine Nachricht geschickt.", ar: "لا مشكلة! أرسلت لك رسالة بعد ذلك." },
         { speaker: "B", de: "Danke! Ich konnte leider mein Passwort für die Homepage nicht finden.", ar: "شكرًا! للأسف لم أستطع أن أجد كلمة المرور للموقع." },
         { speaker: "A", de: "Das neue Programm hilft dir dabei. Soll ich dich später noch anrufen?", ar: "البرنامج الجديد يساعدك في هذا. هل أكلمك لاحقًا مرة أخرى؟" },
         { speaker: "B", de: "Ja, sehr gern! Ich telefoniere abends oft mit meiner Familie.", ar: "نعم بكل سرور! أتكلم في الهاتف ليلًا كثيرًا مع عائلتي." },
@@ -935,7 +935,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Ich gehe ins Fitnessstudio.", ar: "سأذهب الجيم." },
         { speaker: "A", de: "Wie oft trainierst du?", ar: "تتمرن كم مرة؟" },
         { speaker: "B", de: "Dreimal pro Woche.", ar: "ثلاث مرات في الأسبوع." },
-        { speaker: "A", de: "Kommst du danach mit ins Kino?", ar: "هل ستأتي معي إلى السينما بعدها؟" },
+        { speaker: "A", de: "Kommst du danach mit ins Kino?", ar: "هل ستأتي معي إلى السينما بعد ذلك؟" },
         { speaker: "B", de: "Welcher Film läuft?", ar: "ما الفيلم المعروض؟" },
         { speaker: "A", de: "Ein neuer Krimi.", ar: "فيلم بوليسي جديد." },
         { speaker: "B", de: "Klingt gut, ich komme mit.", ar: "هذا جميل، سآتي معك." },
