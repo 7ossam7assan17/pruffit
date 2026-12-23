@@ -4478,7 +4478,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Sie hat die Datei auf dem Laptop gespeichert.",
-            "ar": "هي حفظت الملف على اللابتوب."
+            "ar": "هي حفظت الملف على الحاسوب المحمول."
           },
           {
             "de": "Bitte speichern Sie den Artikel jetzt!",
@@ -8247,7 +8247,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was ist falsch?",
-          "ar": "ما الغلط؟"
+          "ar": "ما الخطأ؟"
         },
         {
           "speaker": "B",
