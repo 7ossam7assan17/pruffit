@@ -390,7 +390,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Zwölf Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكبار يدفعوا خمستاشر يورو شاملة الأتوبيس والدخول.",
+        "explanation_ar": "يدفع الكبار خمسة عشر يورو شاملة الحافلة والدخول.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1338,7 +1338,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "In der Altstadt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "بعد أول ساعة في القاعة يخرجوا يطبقوا في المدينة القديمة.",
+        "explanation_ar": "بعد الساعة الأولى في القاعة يخرجون ليطبقوا في المدينة القديمة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1758,7 +1758,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Gespräche führen und fotografieren"
         ],
         "correctIndex": 2,
-        "explanation_ar": "يوم السبت يخرجوا يعملوا لقاءات مع السكان ويصوروا.",
+        "explanation_ar": "يوم السبت يخرجون لإجراء لقاءات مع السكان والتصوير.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -1852,7 +1852,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Jeden zweiten Montag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "البستانيين يقدموا استشارات زراعية أول خميس في كل شهر.",
+        "explanation_ar": "يقدم البستانيون استشارات زراعية أول خميس من كل شهر.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       }
     ]
@@ -2802,7 +2802,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترحت يراجعوا النسخة المعدلة الخميس الصبح في مكالمة فيديو.",
+        "explanation_ar": "اقترحت أن يراجعوا النسخة المعدلة صباح الخميس في مكالمة فيديو.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       }
     ]
@@ -3412,7 +3412,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Wenn Personal Störungen lösen kann"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لما العمال يبقوا مدربين ويتدخلوا صح وقت الأعطال.",
+        "explanation_ar": "عندما يكون العمال مدربين ويتدخلون في الوقت المناسب عند الأعطال.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       }
     ]
@@ -3516,7 +3516,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Es hat gar keinen Einfluss"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإضاءة الطبيعية ومنظر الشجر يقللوا التوتر واحتياج المسكنات.",
+        "explanation_ar": "الإضاءة الطبيعية ومنظر الشجر يقللان التوتر والحاجة إلى المسكنات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {
@@ -3682,7 +3682,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عاوزة ولادها يلاقوا وقت للرياضة والقراءة الحرة بعد الظهر.",
+        "explanation_ar": "تريد أن يجد أبناؤها وقتًا للرياضة والقراءة الحرة بعد الظهر.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3736,7 +3736,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترحت الجيران يشاركوا في السقي وتبني الأشجار الصغيرة.",
+        "explanation_ar": "اقترحت أن يشارك الجيران في السقي وزراعة الأشجار الصغيرة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3768,7 +3768,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "نادية شايفة يومين مدفوعين يشجعوا الموظفين يتطوعوا.",
+        "explanation_ar": "ترى نادية أن يومين مدفوعين يشجعان الموظفين على التطوع.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
