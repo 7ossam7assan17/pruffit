@@ -277,7 +277,7 @@ export default function KartenClient() {
               ))}
             </ul>
             {cards.length > 20 && (
-              <p className="text-xs text-slate-500 mt-2">وباقي {cards.length - 20} بطاقة كمان.</p>
+              <p className="text-xs text-slate-500 mt-2">وباقي {cards.length - 20} بطاقة.</p>
             )}
           </div>
         )}

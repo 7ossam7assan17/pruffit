@@ -1004,7 +1004,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {lesenIdx < lesenGroups.length - 1
-              ? `خلصت الجزء ${lesenGroup.part} — روح للجزء ${lesenGroup.part + 1}`
+              ? `أنهيت الجزء ${lesenGroup.part} — انتقل إلى الجزء ${lesenGroup.part + 1}`
               : "أنهيت القراءة — انتقل إلى الاستماع"}
           </button>
         </section>
@@ -1128,7 +1128,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
           >
             {hoerenIdx < hoerenGroups.length - 1
-              ? `خلصت الجزء ${hoerenGroup.part} — روح للجزء ${hoerenGroup.part + 1}`
+              ? `أنهيت الجزء ${hoerenGroup.part} — انتقل إلى الجزء ${hoerenGroup.part + 1}`
               : "أنهيت الاستماع — انتقل إلى الكتابة"}
           </button>
         </section>
@@ -1198,7 +1198,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           >
             {busy ||
               (schreibenIdx < schreibenTasks.length - 1
-                ? `خلصت المهمة ${schreibenIdx + 1} — روح للمهمة ${schreibenIdx + 2}`
+                ? `أنهيت المهمة ${schreibenIdx + 1} — انتقل إلى المهمة ${schreibenIdx + 2}`
                 : "أنهيت الكتابة — انتقل إلى المحادثة")}
           </button>
         </section>
@@ -1323,7 +1323,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
           >
             {sprechenIdx < sprechenParts.length - 1
-              ? `خلصت الجزء ${sprechenIdx + 1} — روح للجزء ${sprechenIdx + 2}`
+              ? `أنهيت الجزء ${sprechenIdx + 1} — انتقل إلى الجزء ${sprechenIdx + 2}`
               : "أنهيت المحادثة — اعرض التقرير"}
           </button>
         </section>

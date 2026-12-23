@@ -84,7 +84,7 @@ export default function DailyClient() {
           </div>
           {doneToday && (
             <p className="text-xs text-emerald-700 bg-[var(--icon-bg)] border border-[var(--line)] rounded-lg p-2 mt-4">
-              أنجزت تحدي اليوم ✓ — تعال غدًا لتكمل الستريك.
+              أنجزت تحدي اليوم ✓ — عُد غدًا لتكمل السلسلة.
             </p>
           )}
         </div>
@@ -135,7 +135,7 @@ export default function DailyClient() {
               disabled={answered < total}
               className="w-full mt-4 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:opacity-40 text-white font-semibold py-4 rounded-xl transition"
             >
-              {answered < total ? `جاوب ${total - answered} كمان` : "اعتمد الإجابات"}
+              {answered < total ? `أجب عن ${total - answered} أخرى` : "اعتمد الإجابات"}
             </button>
           ) : (
             <div className="mt-4 space-y-4">

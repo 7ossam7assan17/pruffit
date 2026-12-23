@@ -38,7 +38,7 @@ export default function FoundingOfferCounter() {
       } else if (data?.status === "no_account") {
         setMessage("لا يوجد حساب بهذا البريد. راجع البريد أو اطلب من الطالب أن يسجل أولًا.");
       } else if (data?.status === "full") {
-        setMessage(`العرض خلص. السعر ${number.format(SUBSCRIPTION_PLAN.priceEGP)} جنيه.`);
+        setMessage(`انتهى العرض. السعر ${number.format(SUBSCRIPTION_PLAN.priceEGP)} جنيه.`);
       } else {
         setMessage("مقدرناش نسجّل السعر للحساب. راجع إنك داخل بحساب مؤلف وجرّب تاني.");
       }

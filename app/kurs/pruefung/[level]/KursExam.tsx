@@ -104,7 +104,7 @@ export default function KursExam({
                 href={`/kurs#${naechstes}`}
                 className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
               >
-                روح للمستوى {naechstes}
+                انتقل إلى المستوى {naechstes}
               </Link>
             ) : null}
           </div>

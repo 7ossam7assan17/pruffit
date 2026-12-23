@@ -56,7 +56,7 @@ export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
                     : "border-slate-900 bg-slate-900 text-white"
                 }`}
               >
-                {istFertig ? "خلص" : "افتح"}
+                {istFertig ? "أنهيت" : "افتح"}
               </span>
             </>
           );

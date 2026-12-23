@@ -56,7 +56,7 @@ export default async function ErgebnisPage({ searchParams }: PageProps) {
           href="/preise"
           className="rounded-xl bg-[var(--green-deep)] px-6 py-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
-          ابدأ من مستواك ({level}) — شوف الباقة
+          ابدأ من مستواك ({level}) — اطّلع على الباقة
         </Link>
         <Link
           href="/einstufung"

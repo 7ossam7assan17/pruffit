@@ -321,14 +321,14 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
                 أجبت صحيحًا <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
-                <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة جاوبت فيها
+                <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة أجبت فيها
                 <span dir="ltr" className="font-bold"> 3 </span> أسئلة على الأقل بنسبة
                 <span dir="ltr" className="font-bold"> 70٪ </span> أو أكثر، وكل درجة تحتها نصفها صحيح على الأقل.
                 {!verdict.enoughData && "عدد الأسئلة قليل، فخذ هذا الرقم كبداية لا حكمًا نهائيًا."}
               </p>
               <div className="flex flex-wrap gap-2 mt-4">
                 <Link href="/preise" className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
-                  ابدأ من مستواك ({verdict.level}) — شوف الباقة
+                  ابدأ من مستواك ({verdict.level}) — اطّلع على الباقة
                 </Link>
                 <Link href="/mein-plan" className="min-h-11 text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
                   ابدأ خطتي

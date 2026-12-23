@@ -397,7 +397,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                       <span className="mt-1 block text-xs text-slate-500">
                         {done
                           ? "انتهيت — انظر النتيجة"
-                          : `جاوبت ${answeredInPart(text)} من ${text.items.length}`}
+                          : `أجبت عن ${answeredInPart(text)} من ${text.items.length}`}
                       </span>
                     </span>
                     <span className="shrink-0 rounded-lg border border-[var(--line)] px-3 py-2 text-xs font-bold text-[var(--green)]">
@@ -490,7 +490,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                             سؤال {shown + 1} من {total}
                           </span>
                           <span className="text-xs text-slate-400">
-                            جاوبت {text.items.filter((q) => answers[q.id] !== undefined).length} من {total}
+                            أجبت عن {text.items.filter((q) => answers[q.id] !== undefined).length} من {total}
                           </span>
                         </div>
                         <div className="mb-3 h-2 w-full overflow-hidden rounded-full bg-slate-100">
