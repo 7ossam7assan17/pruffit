@@ -1136,7 +1136,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie kostet sieben Euro fünfzig genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "شوربة الخضار بالعيش بأربعة يورو ونص.",
+        "explanation_ar": "شوربة الخضار مع الخبز بأربعة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2152,7 +2152,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Er liegt bei genau zwanzig Prozent"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في خصم عشرين في المية على حبوب القهوة للبيت.",
+        "explanation_ar": "في خصم عشرين في المائة على حبوب القهوة للبيت.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -2478,7 +2478,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie liegt bei zweihundert Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التأمين مية يورو كاش وقت استلام المفتاح.",
+        "explanation_ar": "التأمين مائة يورو كاش وقت استلام المفتاح.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2898,7 +2898,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Weil die Enten dann wegfliegen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أكل البط العيش يتعبهم ويلوّث المية.",
+        "explanation_ar": "إطعام البط بالخبز يتعبهم ويلوث الماء.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3248,7 +3248,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Achtzig Prozent der ersten Nacht"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تتدفع تمانين في المية من سعر أول ليلة.",
+        "explanation_ar": "تتدفع تمانين في المائة من سعر أول ليلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

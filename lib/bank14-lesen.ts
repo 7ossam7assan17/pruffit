@@ -2891,7 +2891,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Erst ab acht Uhr am Morgen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "العيش الطازج يتخبز ويطلع من الساعة سبعة صباحًا يوم الأحد.",
+        "explanation_ar": "الخبز الطازج يُخبز ويخرج من الساعة السابعة صباحًا يوم الأحد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

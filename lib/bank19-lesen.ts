@@ -3391,7 +3391,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "خصم خمسة في المية تعويض عن الانتظار.",
+        "explanation_ar": "خصم خمسة في المائة تعويض عن الانتظار.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {

@@ -448,7 +448,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Viele Laufschuhe"
         ],
         "correctIndex": 2,
-        "explanation_ar": "جزم الجري عليها خصم يوصل لأربعين في المية.",
+        "explanation_ar": "جزم الجري عليها خصم يوصل لأربعين في المائة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -2624,7 +2624,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Acht Vorstellungen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاشتراك السنوي يشمل ست عروض بخصم عشرين في المية.",
+        "explanation_ar": "الاشتراك السنوي يشمل ست عروض بخصم عشرين في المائة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -2845,7 +2845,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المكافأة الشهرية تمنمية يورو لـ ٣٥ ساعة أسبوعيًا.",
+        "explanation_ar": "المكافأة الشهرية تمنمائة يورو لـ ٣٥ ساعة أسبوعيًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -3858,7 +3858,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nach jeder kurzen Fahrt immer"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو البطارية أقل من تمانين في المية لازم تتوصل بالشاحن.",
+        "explanation_ar": "لو البطارية أقل من تمانين في المائة لازم تتوصل بالشاحن.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

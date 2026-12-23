@@ -2979,7 +2979,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es erfolgt gar keine Zahlung mehr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بعد الموعد النهائي تتخصم خمسين في المية من سعر التذكرة.",
+        "explanation_ar": "بعد الموعد النهائي تتخصم خمسين في المائة من سعر التذكرة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3469,7 +3469,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Zweitausendzweihundert Euro monatlich"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قيمة المنحة ألف وتمنمية يورو شهريًا بالإضافة لتذاكر السفر.",
+        "explanation_ar": "قيمة المنحة ألف وتمنمائة يورو شهريًا بالإضافة لتذاكر السفر.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {

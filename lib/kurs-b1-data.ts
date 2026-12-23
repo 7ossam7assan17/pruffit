@@ -3006,7 +3006,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Neunhundert Euro warm.",
-          "ar": "تسعمية يورو شامل."
+          "ar": "تسعمائة يورو شامل."
         },
         {
           "speaker": "A",
@@ -4019,7 +4019,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie hat jeden Monat hundert Euro gespart.",
-            "ar": "هي وفّرت كل شهر مية يورو."
+            "ar": "هي وفّرت كل شهر مائة يورو."
           }
         ]
       },

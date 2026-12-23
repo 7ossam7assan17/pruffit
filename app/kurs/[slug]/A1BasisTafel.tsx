@@ -56,7 +56,7 @@ const ZAHLEN: { de: string; ar: string }[] = [
   { de: "siebzig", ar: "سبعين" },
   { de: "achtzig", ar: "تمانين" },
   { de: "neunzig", ar: "تسعين" },
-  { de: "hundert", ar: "مية" },
+  { de: "hundert", ar: "مائة" },
 ];
 
 type Reihe = "buchstaben" | "pronomen" | "zahlen";

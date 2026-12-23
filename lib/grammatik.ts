@@ -1048,7 +1048,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Mein Termin beim Arzt ist um halb zehn.", ar: "معادي عند الدكتور الساعة تسعة ونص." },
       { de: "Ich habe am dritten Mai Geburtstag.", ar: "عيد ميلادي يوم ثلاثة مايو." },
-      { de: "Die Wohnung kostet vierhundertfünfzig Euro im Monat.", ar: "الشقة تمنها أربعمية وخمسين يورو في الشهر." },
+      { de: "Die Wohnung kostet vierhundertfünfzig Euro im Monat.", ar: "الشقة تمنها أربعمائة وخمسين يورو في الشهر." },
       { de: "Es ist jetzt zwanzig Minuten vor acht.", ar: "الساعة الآن الثامنة إلا ثلثًا." },
     ],
     uebungen: [],

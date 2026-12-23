@@ -126,7 +126,7 @@ export const KURS_A1: KursLektion[] = [
           { de: "16 sechzehn", ar: "ستة عشر — لاحظ إن السين تتشال" },
           { de: "17 siebzehn", ar: "سبعة عشر — لاحظ إن en تتشال" },
           { de: "21 einundzwanzig", ar: "واحد وعشرين — كلمة واحدة" },
-          { de: "100 hundert · 1000 tausend", ar: "مية · ألف" },
+          { de: "100 hundert · 1000 tausend", ar: "مائة · ألف" },
         ],
       },
       {

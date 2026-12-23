@@ -605,7 +605,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zehn Prozent mehr, verteilt auf zwei Jahre.",
-          "ar": "عشرة في المية زيادة على سنتين."
+          "ar": "عشرة في المائة زيادة على سنتين."
         },
         {
           "speaker": "A",
@@ -2519,7 +2519,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Derzeit vier Komma zwei Prozent.",
-          "ar": "الآن أربعة فاصلة اثنين في المية."
+          "ar": "الآن أربعة فاصلة اثنين في المائة."
         },
         {
           "speaker": "B",

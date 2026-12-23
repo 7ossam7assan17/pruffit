@@ -1407,7 +1407,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwanzig Prozent"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الطلبة ليهم خصم عشرين في المية على النسخ.",
+        "explanation_ar": "الطلبة ليهم خصم عشرين في المائة على النسخ.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
