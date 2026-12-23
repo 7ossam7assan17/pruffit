@@ -2094,7 +2094,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Erst nach einer ganzen Woche lang"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التعديلات البسيطة تخلص خلال أربعة وعشرين ساعة.",
+        "explanation_ar": "التعديلات البسيطة تُنجز خلال أربع وعشرين ساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]

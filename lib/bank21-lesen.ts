@@ -315,7 +315,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Sofort in fünf Minuten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأعمال الصغيرة تخلص غالبًا في اليوم التالي.",
+        "explanation_ar": "الأعمال الصغيرة تنتهي غالبًا في اليوم التالي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {

@@ -3981,7 +3981,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur erfahrene Mitglieder über dreißig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاستخدام مسموح فقط للي خلصوا تدريب السلامة الموثق.",
+        "explanation_ar": "الاستخدام مسموح فقط لمن أنهوا تدريب السلامة الموثق.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

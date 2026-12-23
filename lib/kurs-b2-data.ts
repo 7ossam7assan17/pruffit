@@ -9193,7 +9193,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Und wenn es dann weg ist?",
-          "ar": "ولو خلص؟"
+          "ar": "وإن انتهى؟"
         },
         {
           "speaker": "A",
@@ -9218,7 +9218,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Er rief an, bevor die Frist abgelaufen war.",
-            "ar": "هو اتصل قبل ما المهلة تخلص."
+            "ar": "اتصل قبل أن تنتهي المهلة."
           }
         ]
       },

@@ -602,7 +602,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Ein kurzes Training in einer Firma heißt ___.", options: ["Gewicht", "Urlaub", "Haltestelle", "Praktikum"], optionsAr: ["الوزن", "الأجازة", "محطة المواصلات", "التدريب العملي"], correct: 3, whyWrong: ["هذا الوزن", "هذه الإجازة", "هذه المحطة", ""], typ: "wort" },
       { q: "Wer arbeitet zusammen mit dir im Büro?", options: ["Dein Lkw", "Deine Praxis", "Dein Kollege", "Dein Welt"], optionsAr: ["عربيتك النقل", "عيادتك", "زميلك", "عالمك (الملكية غلط)"], correct: 2, whyWrong: ["هذه شاحنة", "هذه العيادة", "", "هذا العالم"], typ: "wort" },
       { q: "Ich habe um zehn Uhr einen wichtigen ___ beim Chef.", options: ["Termin", "See", "Job", "Beruf"], optionsAr: ["الميعاد", "البحيرة", "العمل", "المهنة"], correct: 0, whyWrong: ["", "هذه البحيرة", "هذه الوظيفة", "هذه المهنة"], typ: "wort" },
-      { q: "Wenn alles erledigt ist, bist du ___.", options: ["weit", "fertig", "lang", "gestorben"], optionsAr: ["بعيد", "خلص", "طويل", "مات"], correct: 1, whyWrong: ["هذه بعيد", "", "هذه طويل", "هذه معناها ميت"], typ: "wort" },
+      { q: "Wenn alles erledigt ist, bist du ___.", options: ["weit", "fertig", "lang", "gestorben"], optionsAr: ["بعيد", "منتهٍ", "طويل", "ميت"], correct: 1, whyWrong: ["هذه بعيد", "", "هذه طويل", "هذه معناها ميت"], typ: "wort" },
       { q: "Er arbeitet ___ einer großen Firma.", options: ["bei", "für", "ohne", "nach"], optionsAr: ["عند", "لـ", "من غير", "بعد"], correct: 0, whyWrong: ["", "هذه معناها لأجل", "هذه معناها بدون", "هذه للبلاد"], typ: "regel" },
       { q: "Kannst du ___ bitte bei dem Termin helfen?", options: ["mir", "mich", "mein", "ich"], optionsAr: ["ليّا (حالة الجر)", "نفسي", "الخاص بي (مذكر)", "أنا"], correct: 0, whyWrong: ["", "هذه Akkusativ", "هذه ملكية", "هذه Nominativ"], typ: "regel" },
       { q: "Der Lehrer ___ dir den neuen Kollegen vor.", options: ["stellt", "stellst", "stellen", "stelle"], optionsAr: ["يعرّف (هو)", "تضع (أنت)", "يضعون (هم)", "أضع (أنا)"], correct: 0, whyWrong: ["", "هذا تصريف du", "هذا تصريف wir/sie", "هذا تصريف ich"], typ: "regel" },
@@ -652,7 +652,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعلين المنفصلين anfangen (يبدأ) و aufhören (ينتهي) يتقسموا في الجملة.", beispiele: [{ de: "Unser Kurs fängt um acht Uhr an.", ar: "دورةنا يبدأ الساعة ثمانية." }, { de: "Die Schule hört um zwei Uhr auf.", ar: "المدرسة تخلص الساعة اثنين." }] },
+      { punktAr: "الفعلين المنفصلين anfangen (يبدأ) و aufhören (ينتهي) يتقسموا في الجملة.", beispiele: [{ de: "Unser Kurs fängt um acht Uhr an.", ar: "دورةنا يبدأ الساعة ثمانية." }, { de: "Die Schule hört um zwei Uhr auf.", ar: "المدرسة تنتهي الساعة الثانية." }] },
       { punktAr: "الأفعال lesen و sprechen تغيّر حرف العلة مع du و er/sie.", beispiele: [{ de: "Du liest das Buch sehr schnell.", ar: "أنت تقرأ الكتاب بسرعة جدًا." }, { de: "Er spricht schon sehr gut Deutsch.", ar: "هو يتكلم الألمانية جيدًا جدًا بالفعل." }] },
       { punktAr: "أداة الملكية dein تأخذ e مع المؤنث والجمع (deine Papiere).", beispiele: [{ de: "Ist das dein Buch hier?", ar: "هذا كتابك هنا؟" }, { de: "Wo sind deine Papiere bitte?", ar: "أين أوراقك لو سمحت؟" }] },
       { punktAr: "كلمة Klasse وكلمة Kurs نستخدمها لمجموعة الدراسة، و Lehrer للمدرس.", beispiele: [{ de: "Alle Schüler in der Klasse hören zu.", ar: "كل الطلبة في الفصل يسمعوا." }, { de: "Der Preis vom Kurs ist gut.", ar: "سعر الدورة جيد." }] },

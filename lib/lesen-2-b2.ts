@@ -271,7 +271,7 @@ h) Nora, 22, Wien: Ich habe beide Systeme erlebt: In Österreich war ich mit ach
         text: "25. Ein früher Abschluss hat mir ein Jahr im Ausland ermöglicht.",
         options: ["a) Katrin", "b) Herr Adeyemi", "c) Sabine", "d) Yusuf", "e) Markus", "f) Frau Kolb", "g) Herr Brandt", "h) Nora"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (d) — يوسف خلص في ١٧ وسافر واشتغل واتعلم لغة قبل الجامعة.",
+        explanation_ar: "الإجابة (d) — يوسف أنهى في السابعة عشرة، وسافر وعمل وتعلم لغة قبل الجامعة.",
       },
       {
         id: "m2-b2t4-q5",

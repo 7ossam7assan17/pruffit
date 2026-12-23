@@ -143,7 +143,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "شيء حدث قبل شيء آخر في الماضي. hatte/war + Partizip II، وغالبًا مع nachdem.",
     beispiele: [
-      { de: "Nachdem er gegessen hatte, ging er schlafen.", ar: "بعد ما خلص أكل، راح ينام." },
+      { de: "Nachdem er gegessen hatte, ging er schlafen.", ar: "بعد أن انتهى من الأكل ذهب لينام." },
       { de: "Sie war schon gegangen, als ich ankam.", ar: "كانت قد مشت بالفعل حين وصلت." },
     ],
     uebungen: [

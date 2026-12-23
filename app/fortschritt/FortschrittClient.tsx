@@ -168,7 +168,7 @@ export default function FortschrittClient() {
             <p className="text-xs text-slate-600">
               {studyStats.tasks === 0
                 ? "لم تبدأ بعد. امتحان مستوى قصير وبعده خطة أسبوع على أضعف نقاطك."
-                : `${studyStats.tasks} تاسك خلصت في ${studyStats.days} ${studyStats.days === 1 ? "يوم" : "أيام"}، و${studyStats.grammar} تدريب جرامر${studyStats.grammarPct !== null ? ` بمتوسط ${studyStats.grammarPct}%` : ""}.`}
+                : `${studyStats.tasks} مهمة أُنجزت في ${studyStats.days} ${studyStats.days === 1 ? "يوم" : "أيام"}، و${studyStats.grammar} تدريب جرامر${studyStats.grammarPct !== null ? ` بمتوسط ${studyStats.grammarPct}%` : ""}.`}
             </p>
           </div>
           <span className="rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white">افتح المسار</span>

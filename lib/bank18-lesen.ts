@@ -3904,7 +3904,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Fünf Jahre Arbeit in einer Fabrik"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تكون خلصت إرشادات السلامة الأول.",
+        "explanation_ar": "يجب أن تكون قد أنهيت إرشادات السلامة أولًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

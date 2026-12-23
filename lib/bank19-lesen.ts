@@ -2080,7 +2080,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "خايفة البطارية تخلص لحظة الدفع.",
+        "explanation_ar": "تخشى أن تنفد البطارية لحظة الدفع.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

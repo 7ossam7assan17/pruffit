@@ -42,7 +42,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0036", wort: "aufhören", arabisch: "يبطّل / يوقف", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0036", beispiel: "Hör bitte auf!", beispielAr: "بطّل لو سمحت!" },
   { id: "gb7-w-a1-0037", wort: "aufstehen", arabisch: "يقوم من النوم", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0037", beispiel: "Ich stehe um sechs auf.", beispielAr: "أنا بقوم الساعة ستة." },
   { id: "gb7-w-a1-0038", wort: "aus", arabisch: "من (داخل شيء) / مُطفأ", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0038", beispiel: "Ich komme aus Ägypten.", beispielAr: "أنا من مصر." },
-  { id: "gb7-w-a1-0039", wort: "aus sein", arabisch: "مطفي / خلص", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0039", beispiel: "Das Licht ist aus.", beispielAr: "النور مطفى." },
+  { id: "gb7-w-a1-0039", wort: "aus sein", arabisch: "مطفي / منتهٍ", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0039", beispiel: "Das Licht ist aus.", beispielAr: "النور مطفى." },
   { id: "gb7-w-a1-0040", wort: "ausfüllen", arabisch: "يملا استمارة", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0040", beispiel: "Füllen Sie das Formular aus.", beispielAr: "املا الاستمارة." },
   { id: "gb7-w-a1-0041", wort: "Ausgang", artikel: "der", plural: "Ausgänge", arabisch: "مخرج", niveau: "A1", thema: "stadt", icon: "gb7-w-a1-0041", beispiel: "Der Ausgang ist rechts.", beispielAr: "المخرج على اليمين." },
   { id: "gb7-w-a1-0042", wort: "Auskunft", artikel: "die", plural: "Auskünfte", arabisch: "استعلامات / معلومة", niveau: "A1", thema: "reisen", icon: "gb7-w-a1-0042", beispiel: "Fragen Sie an der Auskunft.", beispielAr: "اسأل في الاستعلامات." },

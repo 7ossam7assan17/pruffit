@@ -497,7 +497,7 @@ export default function ModellsatzClient({
             <h1 className="text-lg font-bold mb-2">تدريب بالوقت على ترتيب الامتحان (Modellsatz مصغّر)</h1>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               هذا <span className="font-bold">تدريب</span> على ترتيب امتحان جوته: Lesen ثم Hören ثم Schreiben ثم
-              Sprechen، وكل قسم يتقفل لما وقته يخلص. الأوقات هنا مضغوطة لتتمكن من الإنهاء في نصف ساعة تقريبًا،
+              Sprechen، وكل قسم يُقفل عندما ينتهي وقته. الأوقات هنا مضغوطة لتتمكن من الإنهاء في نصف ساعة تقريبًا،
               <span className="font-bold"> وليست أوقات الامتحان الرسمي</span> — الأوقات الرسمية مكتوبة جنب كل قسم.
               الدرجة في الآخر تدريب، ليست درجة جوته ولا تنبؤًا بنتيجتك.
             </p>

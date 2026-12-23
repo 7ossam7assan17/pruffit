@@ -459,7 +459,7 @@ export default function GrammatikClient() {
                         تمرين {shown + 1} من {total}
                       </span>
                       <span className="text-xs text-slate-400">
-                        خلصت {doneCount} من {total}
+                        أنجزت {doneCount} من {total}
                       </span>
                     </div>
                     <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">

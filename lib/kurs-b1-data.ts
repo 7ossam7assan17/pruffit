@@ -7315,7 +7315,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gleich sind wir fertig.",
-          "ar": "خلصنا حالاً."
+          "ar": "انتهينا حالًا."
         },
         ]
       }

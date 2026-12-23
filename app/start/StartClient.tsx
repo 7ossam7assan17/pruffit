@@ -473,7 +473,7 @@ export default function StartClient() {
                 </span>
               </div>
               <p className="mt-2 text-xs text-slate-500">
-                كل يوم: جرامر ١٠ دقائق على نقطة ضعف + تدريب واحد. كل تاسك تخلصه يتسجل في حسابك ويظهر في «تقدمي».
+                كل يوم: جرامر ١٠ دقائق على نقطة ضعف + تدريب واحد. كل مهمة تنجزها تُسجل في حسابك ويظهر في «تقدمي».
               </p>
               <div className="mt-4 space-y-4">
                 {week.map((day) => (
@@ -507,7 +507,7 @@ export default function StartClient() {
                                   done ? "border-emerald-300 bg-[var(--icon-bg)] text-emerald-700" : "border-slate-300 text-slate-700"
                                 }`}
                               >
-                                {done ? "خلصته ✓" : "خلصته"}
+                                {done ? "أنجزته ✓" : "أنجزته"}
                               </button>
                             </div>
                           </div>
