@@ -2245,7 +2245,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "شاف إطفاء أو تخفيف الإضاءة من نص الليل حل وسط عادل.",
+        "explanation_ar": "رأى أن إطفاء الإضاءة أو تخفيفها من منتصف الليل حل وسط عادل.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

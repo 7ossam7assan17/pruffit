@@ -97,7 +97,7 @@ export async function consumeDeviceLimit(kind: LimitKind): Promise<LimitResult> 
 }
 
 export function limitMessage(kind: LimitKind, limit: number): string {
-  return `خلص حدك المجاني اليوم: ${LABELS[kind]} ${limit} في اليوم. يتجدد بعد نص الليل بتوقيت القاهرة، والاشتراك يفتحه من غير حد.`;
+  return `انتهى حدك المجاني اليوم: ${LABELS[kind]} ${limit} في اليوم. يتجدد بعد منتصف الليل بتوقيت القاهرة، والاشتراك يفتحه دون حد.`;
 }
 
 export interface LimitResult {

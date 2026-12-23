@@ -354,7 +354,7 @@ export default function ModellsatzClient({
 
   async function submitSchreiben() {
     if (schreibenText.trim().split(/\s+/).length < 15) {
-      setSchreibenError("اكتب 15 كلمة على الأقل قبل أن تخلّص القسم.");
+      setSchreibenError("اكتب 15 كلمة على الأقل قبل أن تُكمل القسم.");
       return;
     }
     setSchreibenLoading(true);
