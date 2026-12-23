@@ -3747,7 +3747,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الثلاثة مع فكرة زيادة الخضرة لكن بضوابط وصيانة.",
+        "explanation_ar": "الثلاثة يؤيدون فكرة زيادة الخضرة لكن بضوابط وصيانة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
@@ -3779,7 +3779,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أوفه عنده ورشة صغيرة بست موظفين فقط.",
+        "explanation_ar": "أوه، لديه ورشة صغيرة بستة موظفين فقط.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

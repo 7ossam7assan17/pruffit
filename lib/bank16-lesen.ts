@@ -713,7 +713,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشغل أربع ساعات الصبح فقط.",
+        "explanation_ar": "العمل أربع ساعات صباحًا فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]

@@ -392,7 +392,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "لوصف ما هو موجود في مكان نستخدم es gibt + Akkusativ (المذكر يأخذ einen).", beispiele: [{ de: "Hier gibt es einen Aufzug.", ar: "يوجد مصعد هنا." }, { de: "Die Wohnung hat keinen Balkon.", ar: "الشقة مفيهاش شرفة." }] },
+      { punktAr: "لوصف ما هو موجود في مكان نستخدم es gibt + Akkusativ (المذكر يأخذ einen).", beispiele: [{ de: "Hier gibt es einen Aufzug.", ar: "يوجد مصعد هنا." }, { de: "Die Wohnung hat keinen Balkon.", ar: "الشقة ليس فيها شرفة." }] },
       { punktAr: "الفرق بين mieten و vermieten: mieten تعني يستأجر، وvermieten تعني يؤجر لشخص آخر.", beispiele: [{ de: "Ich möchte ein Einzelzimmer mieten.", ar: "أريد استئجار غرفة فردية." }, { de: "Herr Klein vermietet ein großes Haus.", ar: "أستاذ كلاين يأجر بيت كبير." }] },
       { punktAr: "الفعلين stehen و liegen نستخدمها للمكان الثابت (رأسي أو أفقي).", beispiele: [{ de: "Der Tisch steht in der Küche.", ar: "الترابيزة في المطبخ." }, { de: "Der Schlüssel liegt auf dem Sofa.", ar: "المفتاح على الكنبة." }] },
       { punktAr: "لنفي الأسماء التي معها أداة نكرة نستخدم kein / keine / keinen.", beispiele: [{ de: "Ich habe keinen Schrank im Zimmer.", ar: "معنديش دولاب في الأوضة." }, { de: "In der Küche gibt es keine Treppe.", ar: "لا توجد سلالم في المطبخ." }] },
@@ -1367,7 +1367,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأفعال المساعدة wollen (يريد) و mögen (يحب) يتصرفوا بشكل شاذ مع ich و er.", beispiele: [{ de: "Ich will heute im Café bleiben.", ar: "أريد أن أجلس في المقهى اليوم." }, { de: "Er mag leider kein kaltes Getränk.", ar: "هو للأسف لا يحب المشروب المثلج." }] },
-      { punktAr: "الفرق بين falsch (خطأ) و richtig (صحيح)، وبين wenig (قليل) و viel (كثير).", beispiele: [{ de: "Diese Rechnung ist leider falsch.", ar: "هذه الفاتورة للأسف خطأ." }, { de: "Ich esse nur wenig Salz.", ar: "باكل ملح قليل فقط." }] },
+      { punktAr: "الفرق بين falsch (خطأ) و richtig (صحيح)، وبين wenig (قليل) و viel (كثير).", beispiele: [{ de: "Diese Rechnung ist leider falsch.", ar: "هذه الفاتورة للأسف خطأ." }, { de: "Ich esse nur wenig Salz.", ar: "آكل ملحًا قليلًا فقط." }] },
       { punktAr: "فعل unterschreiben (يمضي) لا ينفصل لأن unter هنا ملتصقة بالفعل.", beispiele: [{ de: "Bitte unterschreiben Sie hier unten.", ar: "لو سمحت امضي هنا تحت." }, { de: "Er unterschreibt den Vertrag schnell.", ar: "هو يمضي العقد بسرعة." }] },
       { punktAr: "لكي تسأل عن نوع شيء نستخدم was für ein.", beispiele: [{ de: "Was für ein Getränk magst du?", ar: "أي نوع من المشروبات تحب؟" }, { de: "Was für ein Film läuft heute?", ar: "أي فيلم يُعرض اليوم؟" }] },
     ],

@@ -967,7 +967,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am besten zehn Minuten früher"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لوكاس نصحه يوصل قبل الميعاد بعشر دقائق.",
+        "explanation_ar": "نصحه لوكاس بالوصول قبل الموعد بعشر دقائق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {

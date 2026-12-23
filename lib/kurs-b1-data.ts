@@ -7233,7 +7233,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Fast alle, aber ich habe leider den Zucker für die Soße vergessen.",
-          "ar": "تقريباً كلهم، لكن للأسف نسيت السكر للصلصة."
+          "ar": "تقريبًا كلهم، لكن للأسف نسيت السكر للصلصة."
         },
         {
           "speaker": "A",
@@ -8431,7 +8431,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "معروف",
-          "تقريباً",
+          "تقريبًا",
           "مريح",
           "بالفعل"
         ],

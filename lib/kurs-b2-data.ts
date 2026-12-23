@@ -1480,7 +1480,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein Behördengang zur Ausländerbehörde hat gestern fast den ganzen Vormittag gedauert.",
-          "ar": "مشواري لمصلحة الأجانب أمس أخد الصباح كله تقريباً."
+          "ar": "مشواري لمصلحة الأجانب أمس أخد الصباح كله تقريبًا."
         },
         {
           "speaker": "B",
@@ -2099,7 +2099,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "نفرق بين Kontoführungsgebühr (رسوم إدارة الحساب)، وZinsentwicklung (تطور أسعار الفايدة)، وGuthabenzins (فايدة الرصيد).",
+        "punktAr": "نفرق بين Kontoführungsgebühr (رسوم إدارة الحساب)، وZinsentwicklung (تطور أسعار الفائدة)، وGuthabenzins (فايدة الرصيد).",
         "beispiele": [
           {
             "de": "Der Guthabenzins hängt von der Zinsentwicklung ab.",
