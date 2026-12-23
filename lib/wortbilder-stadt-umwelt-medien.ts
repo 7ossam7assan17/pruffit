@@ -3,7 +3,7 @@ import { makeWortbilder } from "./wortbilder-builder";
 export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["rathaus", "Rathaus", "das", "Rathäuser", "مبنى البلدية", "A2", "Der Antrag liegt im Rathaus aus.", "الطلب موجود في مبنى البلدية."],
   ["kirche", "Kirche", "die", "Kirchen", "كنيسة", "A1", "Die Kirche steht mitten im Dorf.", "الكنيسة في وسط القرية."],
-  ["bruecke", "Brücke", "die", "Brücken", "كوبري", "A2", "Die Brücke führt über den Fluss.", "الكوبري يمرّ فوق النهر."],
+  ["bruecke", "Brücke", "die", "Brücken", "كوبري", "A2", "Die Brücke führt über den Fluss.", "الجسر يمر فوق النهر."],
   ["platz", "Platz", "der", "Plätze", "ميدان", "A1", "Am Samstag ist der Platz voll.", "يوم السبت يكون الميدان مليئًا."],
   ["ampel", "Ampel", "die", "Ampeln", "إشارة مرور", "A1", "An der Ampel musst du warten.", "عند إشارة المرور لازم تستنى."],
   ["fussgaengerzone", "Fußgängerzone", "die", "Fußgängerzonen", "منطقة للمشاة", "B1", "In der Fußgängerzone fahren keine Autos.", "في منطقة المشاة لا توجد سيارات تمرّ."],

@@ -101,7 +101,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Ja, seit zwei Wochen.", ar: "نعم، منذ أسبوعين." },
         { speaker: "B", de: "Ich bin Ihr Nachbar von unten.", ar: "أنا جارك من تحت." },
         { speaker: "A", de: "Freut mich! Ist es hier ruhig?", ar: "أهلاً! المكان هنا هادئ؟" },
-        { speaker: "B", de: "Meistens. Nur morgens ist es laut.", ar: "أغلب الوقت. فقط الصباح يبقى في دوشة." },
+        { speaker: "B", de: "Meistens. Nur morgens ist es laut.", ar: "أغلب الوقت. فقط الصباح يبقى فيه ضجيج." },
         { speaker: "A", de: "Danke für die Information.", ar: "شكرًا على المعلومة." },
         { speaker: "B", de: "Wenn Sie etwas brauchen, klingeln Sie.", ar: "إن احتجت شيئًا، اضغط الجرس." },
         { speaker: "A", de: "Gern, bis bald!", ar: "تمام، أراك قريب!" },
@@ -443,7 +443,7 @@ export const KURS_A2: KursLektion[] = [
     fragen: [
       { q: "Ein Buch mit Tipps für Touristen heißt ___.", options: ["Reiseführer", "Fernseher", "Flughafen", "Bahnsteig"], optionsAr: ["دليل سياحي", "تلفزيون", "مطار", "رصيف قطر"], correct: 0, whyWrong: ["", "هذا التلفزيون", "هذا المطار", "هذا الرصيف"], typ: "wort" },
       { q: "Ein kurzer Trip am Wochenende ist ein ___.", options: ["Farbe", "Fehler", "Flasche", "Ausflug"], optionsAr: ["لون", "غلطة", "زجاجة", "رحلة قصيرة"], correct: 3, whyWrong: ["هذا لون", "هذا خطأ", "هذه زجاجة", ""], typ: "wort" },
-      { q: "Wenn man auf einer Autobahn schnell fährt, ist man nicht im ___.", options: ["Bus", "Flugzeug", "Auto", "Taxi"], optionsAr: ["الحافلة", "الطائرة", "العربية", "التاكسي"], correct: 1, whyWrong: ["هؤلاء كلهم يسيرون على الطريق السريع", "", "هؤلاء كلهم يسيرون على الطريق السريع", "هؤلاء كلهم يسيرون على الطريق السريع"], typ: "wort" },
+      { q: "Wenn man auf einer Autobahn schnell fährt, ist man nicht im ___.", options: ["Bus", "Flugzeug", "Auto", "Taxi"], optionsAr: ["الحافلة", "الطائرة", "العربية", "سيارة الأجرة"], correct: 1, whyWrong: ["هؤلاء كلهم يسيرون على الطريق السريع", "", "هؤلاء كلهم يسيرون على الطريق السريع", "هؤلاء كلهم يسيرون على الطريق السريع"], typ: "wort" },
       { q: "Alle Koffer auf der Reise sind das ___.", options: ["Urlaub", "Fisch", "Fan", "Gepäck"], optionsAr: ["الإجازة", "السمك", "المشجع", "العفش"], correct: 3, whyWrong: ["هذه الإجازة", "هذا السمك", "هذا المشجع", ""], typ: "wort" },
       { q: "Mein Vater hat ein Doppelzimmer online ___.", options: ["reservierte", "reserviert", "gereserviert", "reservieren"], optionsAr: ["ماضي بسيط", "حجز (التصريف الثالث)", "صيغة غلط", "مصدر"], correct: 1, whyWrong: ["الأفعال المنتهية بـ -ieren لا تأخذ ge", "", "الأفعال المنتهية بـ -ieren لا تأخذ ge", "الأفعال المنتهية بـ -ieren لا تأخذ ge"], typ: "regel" },
       { q: "In den ___ reisen wir gern in die Berge.", options: ["Ferien", "Koffer", "Urlaub", "Flug"], optionsAr: ["الإجازة المدرسية (جمع)", "حقيبة", "إجازة شغل", "رحلة طيران"], correct: 0, whyWrong: ["", "in den يأتي معها الجمع Ferien", "in den يأتي معها الجمع Ferien", "in den يأتي معها الجمع Ferien"], typ: "regel" },
@@ -996,7 +996,7 @@ export const KURS_A2: KursLektion[] = [
         bild: "/szenen/a2-16b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist das Museum?", ar: "لو سمحت، المتحف أين؟" },
-        { speaker: "A", de: "Gehen Sie über die Brücke.", ar: "عدّي الكوبري." },
+        { speaker: "A", de: "Gehen Sie über die Brücke.", ar: "اعبر الجسر." },
         { speaker: "B", de: "Und dann?", ar: "وبعد ذلك؟" },
         { speaker: "A", de: "Dann links, hinter dem Park.", ar: "ثم يسارًا، خلف الحديقة." },
         { speaker: "B", de: "Ist es weit?", ar: "هو بعيد؟" },

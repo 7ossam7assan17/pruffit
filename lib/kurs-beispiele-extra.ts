@@ -101,7 +101,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Kannst du das bitte wiederholen?", ar: "ممكن تعيدها لو سمحت؟" }],
   },
   "a1-16": {
-    0: [{ de: "Bitte füllen Sie das Formular aus.", ar: "لو سمحت املا الاستمارة." }],
+    0: [{ de: "Bitte füllen Sie das Formular aus.", ar: "لو سمحت املأ الاستمارة." }],
     1: [{ de: "Du darfst hier nicht rauchen.", ar: "غير مسموح بالتدخين هنا." }],
     2: [{ de: "Ich bin noch nicht fertig.", ar: "أنا لم أنتهِ بعد." }],
     3: [{ de: "Der Film gefällt den Kindern sehr.", ar: "الفيلم عاجب الأطفال جداً." }],
@@ -234,7 +234,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-18": {
     0: [{ de: "Das Kind hat Angst vor dem Hund.", ar: "الطفل خايف من الكلب." }],
-    1: [{ de: "Ich ärgere mich über den Lärm.", ar: "أنا متضايق من الدوشة." }],
+    1: [{ de: "Ich ärgere mich über den Lärm.", ar: "أنا متضايق من الضجيج." }],
     2: [{ de: "Sie ist heute sehr traurig.", ar: "هي حزينة جداً اليوم." }],
     3: [{ de: "Diese Prüfung ist wirklich schwierig.", ar: "هذا الامتحان صعب فعلًا." }],
   },

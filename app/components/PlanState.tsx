@@ -70,7 +70,7 @@ export function HeaderCta() {
       href="/grader"
       className="flex min-h-11 items-center whitespace-nowrap rounded-lg bg-[#1f5c4a] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#184a3b]"
     >
-      {plan.paid ? "صحّح كتابتك" : "جرب التصحيح مجاناً"}
+      {plan.paid ? "صحّح كتابتك" : "جرّب التصحيح مجانًا"}
     </Link>
   );
 }

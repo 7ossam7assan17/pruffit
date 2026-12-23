@@ -107,7 +107,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الماضي البسيط",
     gruppe: "zeiten",
     level: "B1/B2",
-    kurz_ar: "ماضي الحكي المكتوب والقصص، ويُستخدم كثيرًا مع الأفعال المساعدة (war, hatte) وفي النصوص الرسمية.",
+    kurz_ar: "ماضي السرد المكتوب والقصص، ويُستخدم كثيرًا مع الأفعال المساعدة (war, hatte) وفي النصوص الرسمية.",
     beispiele: [
       { de: "Als Kind schwamm ich oft im See.", ar: "وأنا صغير كنت أسبح في البحيرة كثيرًا." },
       { de: "Ich hatte keine Zeit, deshalb rief ich nicht an.", ar: "لم يكن لدي وقت، ولذلك لم أتصل." },
@@ -926,7 +926,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "المفعول به المباشر هو الشيء الذي وقع عليه الفعل، وينها الشيء الوحيد الذي يتغير هو أداة المذكر. المؤنث والمحايد والجمع يبقون كما هم بالضبط دون أي تغيير. كذلك تتغير ضمائر الشخص في هذه الحالة، فأهم شيء أن تتأكد أنك لا تغيّر أداة المحايد أو المؤنث بالخطأ.",
     beispiele: [
-      { de: "Ich kaufe einen neuen Mantel für den Winter.", ar: "أنا أشتري بالطو جديد للشتا." },
+      { de: "Ich kaufe einen neuen Mantel für den Winter.", ar: "أنا أشتري معطفًا جديدًا للشتاء." },
       { de: "Sie sucht den Schlüssel für ihre Wohnung.", ar: "هي تدور على مفتاح شقتها." },
       { de: "Kennst du ihn aus dem Deutschkurs?", ar: "تعرفه من دورة الألماني؟" },
       { de: "Wir trinken jeden Morgen eine Tasse Kaffee.", ar: "نحن نشرب فنجان قهوة كل يوم الصباح." },
@@ -1181,7 +1181,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "حين تريد أن تقول إنك تحب فعل شيء تضع هذا الظرف الصغير بعد الفعل، لا تضع فعلًا منفصلًا وحده قبل الفعل الثاني. وإن كنت تقارن بين نشاطين تستخدم درجة المقارنة، وإن أردت أن تقول أكثر شيء في الدنيا تستخدم صيغة التفضيل الأعلى. الفخ المشهور أن يضع الناس أداة تعريف قبل صيغة التفضيل الأعلى.",
     beispiele: [
-      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا أحب أن أسمع مزيكا هادئة ليلًا." },
+      { de: "Ich höre abends gern ruhige Musik.", ar: "أنا أحب أن أسمع موسيقى هادئة ليلًا." },
       { de: "Sie trinkt lieber Tee als kalte Cola.", ar: "هي تفضل الشاي على الكولا المثلجة." },
       { de: "Am liebsten reise ich mit dem Zug.", ar: "أكثر شيء أحبه أن أسافر بالقطار." },
       { de: "Wir spielen am Freitag sehr gern Fußball.", ar: "نحن نحب نلعب كرة القدم يوم الجمعة." },
