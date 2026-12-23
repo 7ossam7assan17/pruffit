@@ -196,7 +196,7 @@ export default function Aussprache({
             disabled={status === "processing"}
             className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:opacity-50"
           >
-            {status === "processing" ? "نسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الغلط فقط" : "سجّل نطقك"}
+            {status === "processing" ? "نسجل ونسمع…" : repeatTarget ? "سجّل الكلمات الخطأ فقط" : "سجّل نطقك"}
           </button>
         )}
         {repeatTarget && (

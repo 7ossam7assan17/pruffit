@@ -844,7 +844,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Neben der Tür"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأكواب البيضاء داخل الدولاب الذي على اليسار.",
+        "explanation_ar": "الأكواب البيضاء داخل الخزانة التي على اليسار.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {

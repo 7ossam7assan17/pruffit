@@ -4403,7 +4403,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Papier, Plastik, Glas und Restmüll.",
-          "ar": "ورق، بلاستيك، إزاز، وباقي."
+          "ar": "ورق، بلاستيك، زجاج، وباقي."
         },
         {
           "speaker": "A",

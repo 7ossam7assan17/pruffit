@@ -951,7 +951,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "دورة الغسيل باتنين يورو.",
+        "explanation_ar": "دورة الغسيل باثنين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -2407,7 +2407,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau zwei Euro extra"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تذكرة الدراجة الإضافية باتنين يورو.",
+        "explanation_ar": "تذكرة الدراجة الإضافية باثنين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2732,7 +2732,7 @@ export const BANK16_LESEN: ReadingPart[] = [
     "id": "gb16-l-b1-002",
     "level": "B1",
     "part": 5,
-    "title": "لائحة: ضوابط استعارة أجهزة اللابتوب للطلبة بالجامعة (اختيار من متعدد)",
+    "title": "لائحة: ضوابط استعارة الحواسيب المحمولة للطلبة بالجامعة (اختيار من متعدد)",
     "instruction_ar": "اقرأ النص ثم اختر الإجابة الصحيحة.",
     "passage": "Ausleihbedingungen des Medienzentrums: Eingeschriebene Studierende können bei Bedarf einen Laptop samt Ladekabel kostenlos für maximal sieben Tage ausleihen. Für die Abholung sind ein gültiger Studierendenausweis sowie ein Personalausweis vorzulegen. Eine einmalige Verlängerung um weitere drei Tage ist nur dann möglich, wenn keine Vormerkung durch andere Studierende vorliegt. Bitte speichern Sie sämtliche Hausarbeiten und privaten Dateien ausschließlich auf eigenen Datenträgern oder in der Cloud, da alle Geräte nach der Rückgabe vollständig zurückgesetzt werden. Bei verspäteter Abgabe fällt eine Gebühr von drei Euro pro Werktag an. Schäden durch Flüssigkeit oder Stürze sind sofort zu melden; eigenständige Reparaturversuche sind ausdrücklich untersagt. Die Ausgabe erfolgt montags bis freitags zwischen zehn und sechzehn Uhr an der Medientheke im zweiten Stock. Bei technischen Problemen wenden Sie sich bitte direkt an unseren Support.",
     "questions": [
@@ -3073,7 +3073,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau zwei Euro dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تأجير الفوطة عند الاستقبال باتنين يورو.",
+        "explanation_ar": "تأجير المنشفة عند الاستقبال باثنين يورو.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       }
     ]

@@ -4372,7 +4372,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Manchmal muss man zuerst das alte Gerät neu starten, bevor man die Daten speichern kann.",
-          "ar": "أحياناً لازم الأول تعيد تشغيل الجهاز القديم قبل أن تقدر تحفظ البيانات."
+          "ar": "أحيانًا يجب أولًا إعادة تشغيل الجهاز القديم قبل أن تقدر تحفظ البيانات."
         },
         {
           "speaker": "A",
@@ -4413,13 +4413,13 @@ export const KURS_B1: KursLektion[] = [
       },
       {
         "titelDe": "Der Laptop ist kaputt",
-        "titelAr": "الحوار ٢ — اللابتوب باظ",
+        "titelAr": "الحوار ٢ — تعطل الحاسوب المحمول",
         "bild": "/szenen/b1-10b.webp",
         "zeilen": [
         {
           "speaker": "B",
           "de": "Mein Laptop startet nicht mehr.",
-          "ar": "اللابتوب لا يفتح مرة أخرى."
+          "ar": "الحاسوب المحمول لا يعمل مرة أخرى."
         },
         {
           "speaker": "A",
@@ -9052,7 +9052,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "التذاكر للمدينة والباص",
+          "التذاكر للمدينة والحافلة",
           "الغرفة ما اتباعتش أو اتشرت",
           "المراسل كتب مقال عن الجبل"
         ],
@@ -9204,7 +9204,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Meine Familie und das Essen.",
-          "ar": "عيلتي والأكل."
+          "ar": "أسرتي والطعام."
         },
         {
           "speaker": "A",

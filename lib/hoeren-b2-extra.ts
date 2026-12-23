@@ -17,7 +17,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
         question: "Der Flug startet von Gate B12.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — البوابة اتغيرت من B12 لـA7.",
+        explanation_ar: "خطأ — البوابة تغيّرت من B12 إلى A7.",
       },
       {
         id: "b2-6-b",

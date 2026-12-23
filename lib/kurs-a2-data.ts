@@ -488,7 +488,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Das macht vierzehn Euro.", ar: "الحساب أربعة عشر يورو." },
         { speaker: "A", de: "Wann fährt der Zug?", ar: "القطار يقوم متى؟" },
         { speaker: "B", de: "In zehn Minuten von Gleis zwei.", ar: "بعد عشر دقائق من رصيف اثنين." },
-        { speaker: "A", de: "Danke. Und wo ist der Aufzug?", ar: "شكرًا. والأسانسير أين؟" },
+        { speaker: "A", de: "Danke. Und wo ist der Aufzug?", ar: "شكرًا. وأين المصعد؟" },
         { speaker: "B", de: "Gleich links, hinter der Treppe.", ar: "مباشرة يسارًا، خلف السلم." },
         ],
       },
@@ -1199,10 +1199,10 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "أفعال الحركة والتغير (kommen، ankommen، gehen، bleiben) تأخذ sein في الماضي التام.", beispiele: [{ de: "Der Zug ist pünktlich angekommen.", ar: "القطار وصل في ميعاده." }, { de: "Er ist gestern nach Hause gekommen.", ar: "هو جه البيت أمس." }] },
+      { punktAr: "أفعال الحركة والتغير (kommen، ankommen، gehen، bleiben) تأخذ sein في الماضي التام.", beispiele: [{ de: "Der Zug ist pünktlich angekommen.", ar: "القطار وصل في موعده." }, { de: "Er ist gestern nach Hause gekommen.", ar: "هو جه البيت أمس." }] },
       { punktAr: "الأفعال المنفصلة تأخذ ge- في النص في التصريف الثالث: abgegeben، ausgegeben.", beispiele: [{ de: "Ich habe den Brief gestern abgegeben.", ar: "سلّمت الجواب أمس." }, { de: "Sie hat zu viel Geld ausgegeben.", ar: "هي صرفت مالًا كثيرًا جدًا." }] },
       { punktAr: "الأفعال غير المنفصلة (bekommen، erklären، versuchen) لا تأخذ ge-.", beispiele: [{ de: "Er hat eine gute Note bekommen.", ar: "هو حصل على درجة جيدة." }, { de: "Die Lehrerin hat das Wort erklärt.", ar: "المدرسة شرحت الكلمة." }] },
-      { punktAr: "مقارنة سريعة: aufmachen (يفتح) ↔ ausmachen (يطفي)، anmachen (يشغّل) ↔ abschließen (يقفل بالمفتاح).", beispiele: [{ de: "Mach bitte das kleine Radio an.", ar: "شغّل الراديو الصغير لو سمحت." }, { de: "Wir schließen abends alle Türen ab.", ar: "نقفل كل الأبواب ليلًا بالمفتاح." }] },
+      { punktAr: "مقارنة سريعة: aufmachen (يفتح) ↔ ausmachen (يطفئ)، anmachen (يشغّل) ↔ abschließen (يقفل بالمفتاح).", beispiele: [{ de: "Mach bitte das kleine Radio an.", ar: "شغّل الراديو الصغير لو سمحت." }, { de: "Wir schließen abends alle Türen ab.", ar: "نقفل كل الأبواب ليلًا بالمفتاح." }] },
     ],
     konjugation: [
       { verb: "abgeben", ich: "gebe ab", du: "gibst ab", er: "gibt ab", wir: "geben ab", ihr: "gebt ab", sie: "geben ab" },
@@ -1211,7 +1211,7 @@ export const KURS_A2: KursLektion[] = [
       { verb: "erklären", ich: "erkläre", du: "erklärst", er: "erklärt", wir: "erklären", ihr: "erklärt", sie: "erklären" },
     ],
     fragen: [
-      { q: "Das Gegenteil von 'aufmachen' beim Licht ist ___.", options: ["ausmachen", "bringen", "bleiben", "abholen"], optionsAr: ["يطفي", "يجيب", "يفضل", "يروح يجيب"], correct: 0, whyWrong: ["", "هذه يجلب", "هذه يفضل", "هذه معناها يجلب شخصًا"], typ: "wort" },
+      { q: "Das Gegenteil von 'aufmachen' beim Licht ist ___.", options: ["ausmachen", "bringen", "bleiben", "abholen"], optionsAr: ["يطفئ", "يجيب", "يفضل", "يذهب ويجيب"], correct: 0, whyWrong: ["", "هذه يجلب", "هذه يفضل", "هذه معناها يجلب شخصًا"], typ: "wort" },
       { q: "Eine Tür mit dem Schlüssel zumachen heißt ___.", options: ["finden", "abschließen", "ankommen", "ausgehen"], optionsAr: ["يلاقي", "يقفل بالمفتاح", "يوصل", "يخرج يتفسح"], correct: 1, whyWrong: ["هذا يجد", "", "هذا يصل", "هذا يخرج"], typ: "wort" },
       { q: "Viel Geld im Geschäft bezahlen heißt Geld ___.", options: ["bekommen", "ausgeben", "erklären", "abgeben"], optionsAr: ["يستلم", "يصرف", "يشرح", "يسلّم"], correct: 1, whyWrong: ["هذا يستلم", "", "هذا يشرح", "هذا يسلم"], typ: "wort" },
       { q: "Etwas schweres für Schüler klar machen heißt ___.", options: ["erklären", "brauchen", "holen", "helfen"], optionsAr: ["يشرح", "يحتاج", "يجيب", "يساعد"], correct: 0, whyWrong: ["", "هذا يحتاج", "هذا يجلب", "هذا يساعد"], typ: "wort" },

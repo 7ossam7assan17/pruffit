@@ -2,7 +2,7 @@ import { makeWortbilder, type WordRow } from "./wortbilder-builder";
 
 const words: WordRow[] = [
   ["t-shirt", "T-Shirt", "das", "T-Shirts", "تيشيرت", "A1", "Ich trage heute ein blaues T-Shirt.", "أنا لابس تيشيرت أزرق اليوم."],
-  ["hemd", "Hemd", "das", "Hemden", "قميص", "A1", "Das weiße Hemd hängt im Schrank.", "القميص الأبيض متعلّق في الدولاب."],
+  ["hemd", "Hemd", "das", "Hemden", "قميص", "A1", "Das weiße Hemd hängt im Schrank.", "القميص الأبيض معلق في الخزانة."],
   ["hose", "Hose", "die", "Hosen", "بنطلون", "A1", "Die Hose ist mir zu lang.", "البنطلون طويل عليّا."],
   ["rock", "Rock", "der", "Röcke", "جيبة", "A1", "Der Rock ist rot.", "الجيبة حمرا."],
   ["kleid", "Kleid", "das", "Kleider", "فستان", "A1", "Sie trägt ein Kleid mit Blumen.", "هي لابسة فستان عليه ورد."],

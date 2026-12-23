@@ -42,7 +42,7 @@ export default function PrivacyPage() {
         <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-sky-700 hover:underline">
           hossam.h.abdullah@gmail.com
         </a>{" "}
-        وسنمسح الحساب والنتايج المرتبطة بيه. وتقدر في أي وقت تمسح بيانات المتصفح بنفسك.
+        وسنمسح الحساب والنتائج المرتبطة به. وتقدر في أي وقت تمسح بيانات المتصفح بنفسك.
       </p>
 
       <h2 className="mt-8 text-lg font-semibold text-slate-900">ملفات تعريف الارتباط</h2>

@@ -495,7 +495,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
       } catch (error) {
         lastError =
           error instanceof Error && error.name === "TimeoutError"
-            ? "التصحيح اتأخر. حاول مرة أخرى."
+            ? "تأخر التصحيح. حاول مرة أخرى."
             : "لا يوجد اتصال بالتصحيح. حاول مرة أخرى.";
         continue;
       }

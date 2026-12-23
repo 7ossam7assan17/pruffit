@@ -1491,7 +1491,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil das Personal gestreikt hat"
         ],
         "correctIndex": 0,
-        "explanation_ar": "القطار اتأخر لأن في شجرة وقعت على القضبان.",
+        "explanation_ar": "تأخر القطار لأن شجرة وقعت على القضبان.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {

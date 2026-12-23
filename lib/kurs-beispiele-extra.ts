@@ -25,7 +25,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a1-03": {
     0: [{ de: "Im Wohnzimmer gibt es einen großen Tisch.", ar: "في الصالة طاولة كبيرة." }],
     1: [{ de: "Wir mieten eine kleine Wohnung in der Stadt.", ar: "نحن نستأجر شقة صغيرة في المدينة." }],
-    2: [{ de: "Die Tassen stehen im Schrank.", ar: "الفناجين واقفة في الدولاب." }],
+    2: [{ de: "Die Tassen stehen im Schrank.", ar: "الفناجين واقفة في الخزانة." }],
     3: [{ de: "Es gibt keine Heizung im Bad.", ar: "لا توجد مدفأة في الحمام." }],
   },
   "a1-04": {

@@ -656,7 +656,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع وضع أجهزة مكسورة أو إزاز.",
+        "explanation_ar": "ممنوع وضع أجهزة مكسورة أو زجاج.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1815,7 +1815,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwei Euro fünfzig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشاي السخن أو القهوة باتنين يورو.",
+        "explanation_ar": "الشاي الساخن أو القهوة باثنين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

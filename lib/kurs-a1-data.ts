@@ -285,7 +285,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Wie lautet die 'wir'-Form von 'wohnen'?", options: ["wohne", "wohnen", "wohnst", "wohnt"], optionsAr: ["أسكن (أنا)", "يسكنون (هم)", "تسكن (أنت)", "يسكن (هو)"], correct: 1, whyWrong: ["هذا تصريف ich", "", "هذا تصريف du", "هذا تصريف er أو ihr"], typ: "verb" },
       { q: "Wie fragt man höflich nach dem Namen?", options: ["Woher kommen Sie?", "Wie heißen Sie?", "Wo wohnen Sie?", "Was sprechen Sie?"], optionsAr: ["من أين أنت؟", "ما اسم حضرتك؟", "أين تسكن؟", "تتكلم أنهي لغة؟"], correct: 1, whyWrong: ["هذا سؤال عن البلدة", "", "هذا سؤال عن السكن", "هذا سؤال عن اللغة"], typ: "regel" },
       { q: "Ich ___ aus Ägypten, aber ich wohne in Berlin.", options: ["komme", "kommt", "kommen", "kommst"], optionsAr: ["آتي (أنا)", "يأتي (هو)", "يأتون (هم)", "تأتي (أنت)"], correct: 0, whyWrong: ["", "هذا تصريف er/sie/es", "هذا تصريف wir/sie", "هذا تصريف du"], typ: "verb" },
-      { q: "Welcher Satz ist richtig?", options: ["Ich komme aus Deutschland.", "Komme ich aus Deutschland.", "Aus Deutschland ich komme.", "Ich aus Deutschland komme."], optionsAr: ["الترتيب صح", "هذا ترتيب سؤال", "يجب أن يأتي الفعل مرة أخرى", "الفعل اتأخر"], correct: 0, whyWrong: ["", "هذا ترتيب سؤال لا جملة", "الفعل لازم يقف في المركز الثاني", "يجب أن يقف الفعل ثانيًا لا أخيرًا"], typ: "regel" },
+      { q: "Welcher Satz ist richtig?", options: ["Ich komme aus Deutschland.", "Komme ich aus Deutschland.", "Aus Deutschland ich komme.", "Ich aus Deutschland komme."], optionsAr: ["الترتيب صح", "هذا ترتيب سؤال", "يجب أن يأتي الفعل مرة أخرى", "الفعل تأخر"], correct: 0, whyWrong: ["", "هذا ترتيب سؤال لا جملة", "الفعل لازم يقف في المركز الثاني", "يجب أن يقف الفعل ثانيًا لا أخيرًا"], typ: "regel" },
       { q: "Wie sagt man „@“ auf Deutsch?", options: ["ät", "Punkt", "Strich", "Raute"], optionsAr: ["آت", "نقطة", "شرطة", "وسم"], correct: 0, whyWrong: ["", "هذا معناه نقطة", "هذه شرطة", "هذا الهاش"], typ: "wort" },
       { q: "Am ersten Tag im Kurs: Was sagst du dem Lehrer?", options: ["Guten Tag, ich heiße Karim.", "Gute Nacht, ich heiße Karim.", "Tschüss, ich heiße Karim.", "Auf Wiedersehen, ich heiße Karim."], optionsAr: ["طاب نهارك، اسمي كريم", "تصبح على خير، اسمي كريم", "سلام، اسمي كريم", "مع السلامة، اسمي كريم"], correct: 0, whyWrong: ["", "هذه وقت النوم", "هذه وقت المشي", "هذه وقت الوداع"], typ: "dialog" },
     ],
@@ -294,7 +294,7 @@ export const KURS_A1: KursLektion[] = [
     id: "a1-02",
     slug: "a1-02-familie-und-menschen",
     nummer: 2,
-    titelAr: "عيلتي والناس",
+    titelAr: "أسرتي والناس",
     titelDe: "Familie und Menschen",
     kern: ["Automat", "Baby", "Bruder", "Ehemann", "Eltern", "Familie", "Freund", "Großeltern", "Hausmann", "Kind", "Kindergarten", "Leute", "Mann", "Mensch", "Mutter", "Oma", "Opa", "Schwester", "Sohn", "Tochter"],
     extra: ["Tomate", "Vater", "Verwandte", "automatisch", "Gast", "Licht", "Plan", "Schild", "Vorwahl", "an", "aussteigen", "buchstabieren"],
@@ -404,7 +404,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "einkaufen", ich: "kaufe ein", du: "kaufst ein", er: "kauft ein", wir: "kaufen ein", ihr: "kauft ein", sie: "kaufen ein" },
     ],
     fragen: [
-      { q: "Wo kühlt man Milch und Essen?", options: ["Auf dem Balkon", "In der Treppe", "Im Kühlschrank", "Im Schrank"], optionsAr: ["على الشرفة", "على السلم (حرف الجر غلط)", "في التلاجة", "في الدولاب"], correct: 2, whyWrong: ["هذه الشرفة", "هذا السلم", "", "هذه خزانة الملابس"], typ: "wort" },
+      { q: "Wo kühlt man Milch und Essen?", options: ["Auf dem Balkon", "In der Treppe", "Im Kühlschrank", "Im Schrank"], optionsAr: ["على الشرفة", "على السلم (حرف الجر غلط)", "في الثلاجة", "في الخزانة"], correct: 2, whyWrong: ["هذه الشرفة", "هذا السلم", "", "هذه خزانة الملابس"], typ: "wort" },
       { q: "Ein Zimmer für eine Person heißt ___.", options: ["Garten", "Einzelzimmer", "Doppelzimmer", "Badezimmer"], optionsAr: ["الحديقة", "غرفة فردية", "غرفة مزدوجة", "الحمام"], correct: 1, whyWrong: ["هذه الحديقة", "", "هذه غرفة لفردين", "هذا الحمام"], typ: "wort" },
       { q: "Der Mann, dem die Wohnung gehört, ist der ___.", options: ["Aufzug", "Schlüssel", "Herd", "Vermieter"], optionsAr: ["المصعد/المصعد", "المفتاح", "الموقد", "صاحب الشقة"], correct: 3, whyWrong: ["هذا المصعد", "هذا المفتاح", "هذا الموقد", ""], typ: "wort" },
       { q: "Das Licht ist ___, bitte mach es aus.", options: ["teuer", "böse", "an", "klein"], optionsAr: ["غالي", "متضايق", "شغّال (مفتوح)", "صغير"], correct: 2, whyWrong: ["هذه معناها غالي", "هذه معناها غاضب/شرير", "", "هذه معناها صغير"], typ: "wort" },
@@ -783,9 +783,9 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "نستخدم حرف الجر mit + Dativ مع كل وسائل المواصلات.", beispiele: [{ de: "Ich fahre mit dem Zug nach Berlin.", ar: "أسافر إلى برلين بالقطار." }, { de: "Sie kommt mit der Straßenbahn an.", ar: "هي توصل بالترام." }] },
-      { punktAr: "الفعل المنفصل abfahren معناه يغادر (للقطر/الحافلة/العربية).", beispiele: [{ de: "Unser Bus fährt um acht Uhr ab.", ar: "أتوبيسنا يقوم الساعة ثمانية." }, { de: "Die Bahn fährt pünktlich ab.", ar: "القطار يقوم في ميعاده." }] },
+      { punktAr: "الفعل المنفصل abfahren معناه يغادر (للقطر/الحافلة/العربية).", beispiele: [{ de: "Unser Bus fährt um acht Uhr ab.", ar: "أتوبيسنا يقوم الساعة ثمانية." }, { de: "Die Bahn fährt pünktlich ab.", ar: "القطار ينطلق في موعده." }] },
       { punktAr: "عندما يكون الطريق قصيرًا أو متجهًا إلى مبنى عام نستخدم zum / zur.", beispiele: [{ de: "Der Bus fährt direkt zum Flughafen.", ar: "الحافلة تذهب مباشرة إلى المطار." }, { de: "Wir gehen zu Fuß zur Straße.", ar: "نحن ماشيين للشارع." }] },
-      { punktAr: "مقارنة: Abflug (إقلاع الطائرة) و Ankunft (وصولها أو وصول القطار).", beispiele: [{ de: "Der Abflug ist schon um sieben Uhr.", ar: "الإقلاع الساعة السابعة بالفعل." }, { de: "Die Ankunft in München ist pünktlich.", ar: "الوصول لميونيخ في ميعاده." }] },
+      { punktAr: "مقارنة: Abflug (إقلاع الطائرة) و Ankunft (وصولها أو وصول القطار).", beispiele: [{ de: "Der Abflug ist schon um sieben Uhr.", ar: "الإقلاع الساعة السابعة بالفعل." }, { de: "Die Ankunft in München ist pünktlich.", ar: "الوصول إلى ميونيخ في موعده." }] },
     ],
     konjugation: [
       { verb: "abfahren", ich: "fahre ab", du: "fährst ab", er: "fährt ab", wir: "fahren ab", ihr: "fahrt ab", sie: "fahren ab" },
@@ -1508,7 +1508,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "gehen", ich: "gehe", du: "gehst", er: "geht", wir: "gehen", ihr: "geht", sie: "gehen" },
     ],
     fragen: [
-      { q: "Wer den Brief bekommt, ist der ___.", options: ["Doktor", "Absender", "Empfänger", "Fehler"], optionsAr: ["الدكتور", "المُرسِل", "المُستقبِل", "الغلط"], correct: 2, whyWrong: ["هذا الدكتور", "هذا الراسل", "", "هذا الغلط"], typ: "wort" },
+      { q: "Wer den Brief bekommt, ist der ___.", options: ["Doktor", "Absender", "Empfänger", "Fehler"], optionsAr: ["الدكتور", "المُرسِل", "المُستقبِل", "الغلط"], correct: 2, whyWrong: ["هذا الدكتور", "هذا الراسل", "", "هذا الخطأ"], typ: "wort" },
       { q: "Auf einen Brief klebt man eine ___.", options: ["Blume", "Birne", "Briefmarke", "Dusche"], optionsAr: ["وردة", "كمثرى", "طابع بريد", "الدش"], correct: 2, whyWrong: ["هذه الوردة", "هذه الكمثرى", "", "هذا الدش"], typ: "wort" },
       { q: "Morgens isst man in Deutschland oft ein frisches ___.", options: ["Feuer", "Bild", "Brötchen", "Fax"], optionsAr: ["نار", "الصورة", "عيش صغير", "الفاكس"], correct: 2, whyWrong: ["هذه النار", "هذه الصورة", "", "هذا الفاكس"], typ: "wort" },
       { q: "Eine kurze Information über Lautsprecher am Bahnhof ist eine ___.", options: ["CD", "Durchsage", "Anrede", "Disco"], optionsAr: ["تسجيلات صوتية", "الإعلان الصوتي", "صيغة المخاطبة", "الديسكو"], correct: 1, whyWrong: ["هذه الأسطوانة المدمجة", "", "هذه التحية في الجواب", "هذا الديسكو"], typ: "wort" },

@@ -98,7 +98,7 @@ export default function ResetPasswordClient() {
       return;
     }
     setPhase("done");
-    setMessage("كلمة السر اتغيرت. نأخذك على لوحة التأليف…");
+    setMessage("تغيّرت كلمة السر. نأخذك إلى لوحة التأليف…");
     setTimeout(() => {
       router.push("/panel");
     }, 1200);

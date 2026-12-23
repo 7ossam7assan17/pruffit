@@ -33,7 +33,7 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "eintritt", wort: "Eintritt", artikel: "der", plural: "Eintritte", arabisch: "تذكرة دخول", niveau: "B1", thema: "sport", icon: "ticket", beispiel: "Der Eintritt ins Museum ist am Sonntag frei.", beispielAr: "الدخول للمتحف مجاني يوم الأحد." },
 
   // Familie und Kinder
-  { id: "familie", wort: "Familie", artikel: "die", plural: "Familien", arabisch: "عيلة", niveau: "A2", thema: "familie", icon: "familie", beispiel: "Meine Familie lebt in Kairo.", beispielAr: "عيلتي عايشة في القاهرة." },
+  { id: "familie", wort: "Familie", artikel: "die", plural: "Familien", arabisch: "عيلة", niveau: "A2", thema: "familie", icon: "familie", beispiel: "Meine Familie lebt in Kairo.", beispielAr: "أسرتي تعيش في القاهرة." },
   { id: "geschwister", wort: "Geschwister", artikel: "die", plural: "-", arabisch: "أخوات", niveau: "A2", thema: "familie", icon: "gruppe", beispiel: "Hast du Geschwister?", beispielAr: "هل لديك إخوة؟" },
   { id: "kita-platz", wort: "Kita-Platz", artikel: "der", plural: "Kita-Plätze", arabisch: "مكان حضانة", niveau: "B1", thema: "familie", icon: "kindergarten", beispiel: "Einen Kita-Platz zu finden ist sehr schwer.", beispielAr: "إيجاد مكان في الحضانة صعب جدًا." },
 

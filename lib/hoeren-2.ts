@@ -99,7 +99,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Von welchem Gate fliegt der Flug jetzt?",
         options: ["a) B 12", "b) A 4", "c) A 12"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البوابة اتغيرت من B12 لـA4.",
+        explanation_ar: "الإجابة (b) — البوابة تغيّرت من B12 إلى A4.",
       },
     ],
   },

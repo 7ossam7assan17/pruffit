@@ -963,7 +963,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اتحطوا في الدولاب الصغير في الممر.",
+        "explanation_ar": "وُضعت في الخزانة الصغيرة في الممر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1044,7 +1044,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie kostet drei Euro zum Leihen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تأجير البونيه أو النظارة عند الخزينة باتنين يورو.",
+        "explanation_ar": "تأجير قبعة الرأس أو النظارة عند الخزينة باثنين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1160,7 +1160,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Ein Glas Saft für zwei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أرخص مشروب هو الشاي باتنين يورو.",
+        "explanation_ar": "أرخص مشروب هو الشاي باثنين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -3096,7 +3096,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Für kleine Toaster oder Kaffeekocher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفيش مسموحة فقط للهواتف والتابلت واللابتوب.",
+        "explanation_ar": "المقابس مسموحة فقط للهواتف والحواسيب اللوحية والمحمولة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

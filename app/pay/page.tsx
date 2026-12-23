@@ -80,7 +80,7 @@ export default function PayPage() {
         سيبعتلك كود التفعيل أول ما نتأكد من التحويل.
       </p>
       <p className="mt-1 text-xs leading-6 text-slate-500">
-        تراجع التحويلات يدويًا — لو اتأخر عليك الكود اكتب على نفس رقم الواتساب.
+        تراجع التحويلات يدويًا — إذا تأخر عليك الكود فاكتب على رقم الواتساب نفسه.
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">

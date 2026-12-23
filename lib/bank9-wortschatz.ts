@@ -122,7 +122,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0129", wort: "machen", arabisch: "يعمل", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0129", beispiel: "Was machen Sie heute?", beispielAr: "ماذا تفعل اليوم؟" },
   { id: "gb9-w-a1-0130", wort: "können", arabisch: "يقدر", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0130", beispiel: "Können Sie das wiederholen?", beispielAr: "هل يمكنك إعادة ذلك؟" },
   { id: "gb9-w-a1-0131", wort: "bekannt", arabisch: "معروف", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0131", beispiel: "Das Wort ist mir bekannt.", beispielAr: "هذه الكلمة معروفة لي." },
-  { id: "gb9-w-a1-0132", wort: "Nachname", artikel: "der", plural: "Nachnamen", arabisch: "اسم الأسرة / اللقب", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0132", beispiel: "Mein Nachname ist Kern.", beispielAr: "اسم عيلتي كيرن." },
+  { id: "gb9-w-a1-0132", wort: "Nachname", artikel: "der", plural: "Nachnamen", arabisch: "اسم الأسرة / اللقب", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0132", beispiel: "Mein Nachname ist Kern.", beispielAr: "اسم أسرتي كيرن." },
   { id: "gb9-w-a1-0133", wort: "Antwort", artikel: "die", plural: "Antworten", arabisch: "إجابة", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0133", beispiel: "Die Antwort ist richtig.", beispielAr: "الإجابة صح." },
   { id: "gb9-w-a1-0134", wort: "Gespräch", artikel: "das", plural: "Gespräche", arabisch: "محادثة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0134", beispiel: "Das Gespräch ist kurz.", beispielAr: "المحادثة قصيرة." },
   { id: "gb9-w-a1-0135", wort: "Dialog", artikel: "der", plural: "Dialoge", arabisch: "حوار", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0135", beispiel: "Hören Sie den Dialog noch einmal.", beispielAr: "اسمع الحوار مرة أخرى." },

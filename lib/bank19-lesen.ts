@@ -2015,7 +2015,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدرس يُلغى أحيانًا لو الحافلة اتأخر أو المسبح مغلق.",
+        "explanation_ar": "الدرس يُلغى أحيانًا إذا تأخرت الحافلة أو كان المسبح مغلقًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2435,7 +2435,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Offene Kaffeebecher drin"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسموح إزازات الرياضة المغلقة فقط.",
+        "explanation_ar": "المسموح زجاجات الرياضة المغلقة فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
