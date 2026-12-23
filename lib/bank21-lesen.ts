@@ -1237,7 +1237,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Man verschiebt auf Montag"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو الدنيا مطرت جامد سيتنقلوا للقاعة المشتركة بالدور الأرضي.",
+        "explanation_ar": "إذا أمطرت بغزارة سينتقلون للقاعة المشتركة بالدور الأرضي.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       }
     ]

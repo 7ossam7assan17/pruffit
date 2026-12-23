@@ -2996,7 +2996,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zwei Zimmer, achtzig Quadratmeter.",
-          "ar": "أوضتين، تمانين متر."
+          "ar": "أوضتان، ثمانون مترًا."
         },
         {
           "speaker": "A",
@@ -6400,7 +6400,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Insgesamt kostet die Steuer zwei hundert Euro.",
-            "ar": "إجمالاً الضريبة تكلّف ميتين يورو."
+            "ar": "إجمالًا تكلّف الضريبة مئتي يورو."
           },
           {
             "de": "Wir haben insgesamt drei Formulare ausgefüllt.",

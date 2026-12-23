@@ -5846,7 +5846,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Etwa achtzig Euro plus Material.",
-          "ar": "حوالي تمانين يورو زائد الخامات."
+          "ar": "حوالي ثمانين يورو زائد الخامات."
         },
         {
           "speaker": "B",
@@ -7765,7 +7765,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Baujahr neunzehnhundertachtzig.",
-          "ar": "اتبنى سنة ألف وتسعمية وتمانين."
+          "ar": "اتبنى سنة ألف وتسعمائة وثمانين."
         },
         {
           "speaker": "A",

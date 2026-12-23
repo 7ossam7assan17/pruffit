@@ -258,7 +258,7 @@ Was mir am meisten hilft: jeden Tag zwanzig Minuten Nachrichten auf Deutsch hör
         text: "3. Für die Anmeldung beim Amt hat sie keinen Termin gebraucht.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — استنت أربعتاشر يوم لميعاد التسجيل (vierzehn Tage gewartet).",
+        explanation_ar: "خطأ — مُددت أربعة عشر يومًا لموعد التسجيل (vierzehn Tage gewartet).",
       },
       {
         id: "x-b1-t1-q4",

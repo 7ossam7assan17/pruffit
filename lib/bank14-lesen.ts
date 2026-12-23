@@ -2261,7 +2261,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am Samstag von neun bis zwölf Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "البازار يوم السبت أربعتاشر مارس من واحدة لخمسة العصر.",
+        "explanation_ar": "البازار يوم السبت الرابع عشر من مارس من واحدة لخمسة العصر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2425,7 +2425,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Maximal dreißig Personen pro Gruppe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أقصى عدد في المجموعة الواحدة خمستاشر شخص.",
+        "explanation_ar": "أقصى عدد في المجموعة الواحدة خمسة عشر شخصًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

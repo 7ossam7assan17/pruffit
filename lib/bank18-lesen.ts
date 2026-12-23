@@ -472,7 +472,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Die alte Tüte"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاستبدال متاح خلال أربعتاشر يوم بإيصال الدفع.",
+        "explanation_ar": "الاستبدال متاح خلال أربعة عشر يومًا بإيصال الدفع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -1420,7 +1420,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Fünfzehn Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأجر خمستاشر يورو في الساعة.",
+        "explanation_ar": "الأجر خمسة عشر يورو في الساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -2566,7 +2566,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Vierzehn Tage"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مدة الاستعارة العادية أربعتاشر يوم.",
+        "explanation_ar": "مدة الاستعارة العادية أربعة عشر يومًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3154,7 +3154,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Zwanzig Betriebe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أربعتاشر مطعم ومخبز اشتركوا في نظام العلب متعددة الاستخدام.",
+        "explanation_ar": "أربعة عشر مطعمًا ومخبزًا اشتركوا في نظام العلب متعددة الاستخدام.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3858,7 +3858,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nach jeder kurzen Fahrt immer"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو البطارية أقل من تمانين في المائة لازم تتوصل بالشاحن.",
+        "explanation_ar": "لو البطارية أقل من ثمانين في المائة لازم تتوصل بالشاحن.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
@@ -3882,7 +3882,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Fünfzehn Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "غرامة التأخير خمستاشر يورو لكل ساعة.",
+        "explanation_ar": "غرامة التأخير خمسة عشر يورو لكل ساعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]

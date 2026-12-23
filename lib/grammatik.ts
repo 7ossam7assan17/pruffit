@@ -1454,7 +1454,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Das Geschenk ist für meinen kleinen Bruder.", ar: "هذه الهدية لأخي الصغير." },
       { de: "Ohne einen guten Plan schaffen wir das nicht.", ar: "دون خطة جيدة لن نتمكن من إنجازها." },
       { de: "Wir spazieren jeden Abend durch den Park.", ar: "نحن نتمشى كل يوم مساءً في الحديقة." },
-      { de: "Er hat gegen den starken Wind gekämpft.", ar: "هو قاوم الهوا الجامد." },
+      { de: "Er hat gegen den starken Wind gekämpft.", ar: "هو قاوم الهواء الشديد." },
     ],
     uebungen: [],
   },

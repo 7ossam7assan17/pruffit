@@ -367,7 +367,7 @@ export const TEXTS_TEIL3: HoerenText[] = [
         question: "Die Gäste müssen das Becken zehn Minuten vorher verlassen.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — مطلوب يسيبوا الحوض قبلها بخمستاشر دقيقة.",
+        explanation_ar: "خطأ — مطلوب يسيبوا الحوض قبلها بخمس عشرة دقيقة.",
       },
       {
         id: "b1t3-2-c",

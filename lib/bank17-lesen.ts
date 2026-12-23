@@ -2495,7 +2495,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Sechzehn Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأجر أربعتاشر يورو في الساعة.",
+        "explanation_ar": "الأجر أربعة عشر يورو في الساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3649,7 +3649,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Innerhalb von vierzehn Tagen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإرجاع أو التبديل متاح خلال أربعتاشر يوم.",
+        "explanation_ar": "الإرجاع أو التبديل متاح خلال أربعة عشر يومًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -1275,7 +1275,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Er kostet genau zweihundert Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "دورة المستوى الأول الصباحي بميتين يورو.",
+        "explanation_ar": "دورة المستوى الأول الصباحي بمئتي يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1847,7 +1847,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie ist immer völlig kostenlos dort"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التوصيل لباب البيت بخمستاشر يورو في يوم العمل التالي.",
+        "explanation_ar": "التوصيل لباب البيت بخمسة عشر يورو في يوم العمل التالي.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2501,7 +2501,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Erst nach genau zwei Monaten dann"
         ],
         "correctIndex": 0,
-        "explanation_ar": "خلال أربعتاشر يوم تسترد المبلغ.",
+        "explanation_ar": "خلال أربعة عشر يومًا تسترد المبلغ.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3597,7 +3597,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Weil die Unterlagen extra bezahlt sind"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الندوات مدعومة من جهة عامة فالرسوم فقط خمستاشر يورو للتلات أمسيات.",
+        "explanation_ar": "الندوات مدعومة من جهة عامة فالرسوم فقط خمسة عشر يورو للثلاث الأمسيات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {

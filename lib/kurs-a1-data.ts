@@ -122,7 +122,7 @@ export const KURS_A1: KursLektion[] = [
       {
         punktAr: "من ١٣ لـ١٩ نضع الرقم + zehn. من ٢١ وطالع نقول الوحدات الأول وبعدها und وبعدها العشرات، ويتكتبوا كلمة واحدة.",
         beispiele: [
-          { de: "13 dreizehn · 14 vierzehn", ar: "تلاتاشر · أربعتاشر" },
+          { de: "13 dreizehn · 14 vierzehn", ar: "ثلاثة عشر · أربعة عشر" },
           { de: "16 sechzehn", ar: "ستة عشر — لاحظ إن السين تتشال" },
           { de: "17 siebzehn", ar: "سبعة عشر — لاحظ إن en تتشال" },
           { de: "21 einundzwanzig", ar: "واحد وعشرين — كلمة واحدة" },
@@ -153,7 +153,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Welches Pronomen benutzt man für eine fremde Person höflich?", options: ["du", "ihr", "Sie", "es"], optionsAr: ["أنت", "أنتم", "حضرتك", "هو/هي للمحايد"], correct: 2, whyWrong: ["هذا للمعرفة", "هذا لجمع تعرفهم", "", "هذا للأشياء"], typ: "wort" },
       { q: "Welche Zahl ist „sieben“?", options: ["6", "7", "9", "17"], optionsAr: ["٦", "٧", "٩", "١٧"], correct: 1, whyWrong: ["هذا sechs", "", "هذا neun", "هذا siebzehn"], typ: "wort" },
       { q: "Wie schreibt man 21 auf Deutsch?", options: ["zwölf", "einundzwanzig", "zweiundzehn", "zwanzigeins"], optionsAr: ["اثنا عشر", "واحد وعشرين", "غلط", "غلط"], correct: 1, whyWrong: ["هذا ١٢", "", "الترتيب غلط: الوحدات الأول وبعدها und", "الترتيب مقلوب"], typ: "regel" },
-      { q: "„16“ heißt …", options: ["sechzehn", "sechszehn", "sechzig", "sechstel"], optionsAr: ["ستة عشر", "غلط — السين تتشال", "ستين", "سدس"], correct: 0, whyWrong: ["", "سين زائدة، والصحيح sechzehn", "هذا ٦٠", "هذا كسر"], typ: "regel" },
+      { q: "„16“ heißt …", options: ["sechzehn", "sechszehn", "sechzig", "sechstel"], optionsAr: ["ستة عشر", "غلط — السين تتشال", "ستون", "سدس"], correct: 0, whyWrong: ["", "سين زائدة، والصحيح sechzehn", "هذا ٦٠", "هذا كسر"], typ: "regel" },
       { q: "Du buchstabierst deinen Namen. Was sagst du?", options: ["Mein Name ist Karim.", "Ich buchstabiere: K-A-R-I-M.", "Ich heiße Karim.", "Wie bitte?"], optionsAr: ["اسمي كريم", "تهجى: ك-آ-ر-إ-إم", "اسمي كريم", "لا بأس؟"], correct: 1, whyWrong: ["هذا تعريف عادي لا تهجئة", "", "هذا تعريف عادي لا تهجئة", "هذا طلب تكرار"], typ: "dialog" },
     ],
   },

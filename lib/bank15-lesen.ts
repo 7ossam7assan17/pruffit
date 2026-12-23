@@ -573,7 +573,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ترجع تفتح يوم الإثنين خمستاشر أغسطس.",
+        "explanation_ar": "ترجع تفتح يوم الإثنين الخامس عشر من أغسطس.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -757,7 +757,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المبلغ الإجمالي أربعتاشر يورو.",
+        "explanation_ar": "المبلغ الإجمالي أربعة عشر يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1744,7 +1744,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Er liegt bei zwanzig Euro im Monat"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الاشتراك الشهري خمستاشر يورو.",
+        "explanation_ar": "الاشتراك الشهري خمسة عشر يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -3248,7 +3248,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Achtzig Prozent der ersten Nacht"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تتدفع تمانين في المائة من سعر أول ليلة.",
+        "explanation_ar": "تتدفع ثمانين في المائة من سعر أول ليلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3306,7 +3306,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Ab genau achtzehn Jahren erst dort"
         ],
         "correctIndex": 0,
-        "explanation_ar": "السن المسموح به أربعتاشر سنة.",
+        "explanation_ar": "السن المسموح به أربعة عشر عامًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
