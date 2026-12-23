@@ -2998,7 +2998,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب كان على بعد ١٠ دقائق فقط من الشقة.",
+        "explanation_ar": "كان المكتب على بعد ١٠ دقائق فقط من الشقة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {

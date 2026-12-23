@@ -2910,7 +2910,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur im markierten Teil am Nordufer"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السباحة في الصيف فقط في الجزء المعلّم عند الشط الشمالي.",
+        "explanation_ar": "السباحة في الصيف فقط في الجزء المعلّم عند الشاطئ الشمالي.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

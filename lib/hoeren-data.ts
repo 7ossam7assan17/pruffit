@@ -236,7 +236,7 @@ export const TEXTS_B2: HoerenText[] = [
         question: "Die Präsentation ist noch nicht fertig.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — العرض جاهز، الناقص فقط أرقام المحاسبة.",
+        explanation_ar: "خطأ — العرض جاهز، والناقص فقط أرقام المحاسبة.",
       },
       {
         id: "b2-3-b",

@@ -2833,7 +2833,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet fünf Euro pro Gerät"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مساعدة الفنيين مجانية، تدفع فقط ثمن قطع الغيار لو احتاجت.",
+        "explanation_ar": "مساعدة الفنيين مجانية، ولا تدفع إلا ثمن قطع الغيار عند الحاجة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

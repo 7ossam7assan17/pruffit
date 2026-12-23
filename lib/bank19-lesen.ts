@@ -600,7 +600,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Ab fünfzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المواعيد من الاثنين للجمعة من أربعة لتمانية بالليل.",
+        "explanation_ar": "المواعيد من الاثنين إلى الجمعة من الرابعة إلى الثامنة مساءً.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
