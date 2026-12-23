@@ -574,7 +574,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-          "ar": "زمان بالعربية النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
+          "ar": "زمان بالعربيةة النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
         },
         {
           "speaker": "A",
@@ -3989,7 +3989,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich kaufe heute nur Obst ein.",
-            "ar": "أنا بشتري اليوم فاكهة فقط."
+            "ar": "أنا أشتري اليوم فاكهة فقط."
           },
           {
             "de": "Er kaufte gestern einen Anzug ein.",
@@ -7268,7 +7268,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Genau! Eine wichtige Bedingung dafür ist, dass wir unsere Mahlzeit in Ruhe beenden.",
-          "ar": "بالظبط! شرط مهم لده إننا نخلّص وجبتنا بهدوء."
+          "ar": "بالضبط! شرط مهم لده إننا نخلّص وجبتنا بهدوء."
         },
         ]
       },
@@ -8733,7 +8733,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zwei Stunden mit dem Auto.",
-          "ar": "ساعتين بالعربية."
+          "ar": "ساعتين بالعربيةة."
         },
         {
           "speaker": "A",

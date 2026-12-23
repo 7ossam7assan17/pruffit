@@ -256,7 +256,7 @@ export default async function GoetheTerminePage() {
             </a>
           </li>
           <li>
-            المكان مكتوب زي ما المعهد ناشره بالظبط: <span dir="ltr">Dokki</span> (الدقي، القاهرة) و
+            المكان مكتوب زي ما المعهد ناشره بالضبط: <span dir="ltr">Dokki</span> (الدقي، القاهرة) و
             <span dir="ltr"> Hurghada</span> (الغردقة). إن أضاف المعهد فرعًا آخر، فسيظهر في هذه الصفحة بعد
             التحديث القادم.
           </li>

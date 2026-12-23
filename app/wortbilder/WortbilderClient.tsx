@@ -121,7 +121,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         <h1 className="text-2xl font-bold">بطاقات الكلمات بالصور</h1>
         <p className="mt-2 text-sm text-slate-600">
           <span dir="ltr" className="font-semibold">{words.length}</span> كلمة من مفردات الامتحان، مقسمة على{" "}
-          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربي وجملة ألمانية صحيحة وترجمتها.
+          <span dir="ltr">{THEMEN.length}</span> مواضيع. كل كلمة ليها معنى بالعربية وجملة ألمانية صحيحة وترجمتها.
           الصور التي تراها أُنشئت للمنصة، وليست صورًا من الإنترنت — والكلمة التي ليس لها صورة يعبر عنها
           بشكل حقيقي تظهر دون صورة إطلاقًا، بدل صورة تضللك.
         </p>

@@ -38,7 +38,7 @@ export default async function SuchePage({ searchParams }: { searchParams: Promis
         </form>
 
         {query.length < 2 ? (
-          <p className="app-hint">اكتب حرفين على الأقل، بالعربي أو بالألماني.</p>
+          <p className="app-hint">اكتب حرفين على الأقل، بالعربية أو بالألماني.</p>
         ) : hits.length === 0 ? (
           <p className="app-hint">لا نتيجة لـ«{query}». جرّب كلمة أقصر.</p>
         ) : (

@@ -12,7 +12,7 @@ import HomeAccountLinks from "@/app/components/HomeAccountLinks";
 export const metadata: Metadata = {
   title: "PrüfFit — خطتك اليوم",
   description:
-    `منصة التدريب على امتحان جوته B1 و B2: خطة يومية، دروس، قراءة واستماع، تصحيح كتابة بالعربي، وقاموس ${PLAN_WORDS.length} كلمة.`,
+    `منصة التدريب على امتحان جوته B1 و B2: خطة يومية، دروس، قراءة واستماع، تصحيح كتابة بالعربية، وقاموس ${PLAN_WORDS.length} كلمة.`,
 };
 
 // Two rows carry a number instead of a phrase, and both are counted from the

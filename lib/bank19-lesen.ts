@@ -3488,7 +3488,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مر سنة بالظبط من تشغيل الطاقة الشمسية فوق الصالة.",
+        "explanation_ar": "مر سنة بالضبط من تشغيل الطاقة الشمسية فوق الصالة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {

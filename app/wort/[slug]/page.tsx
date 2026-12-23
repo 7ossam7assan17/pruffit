@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const found = bySlug(slug);
   if (!found) return { title: "الكلمة غير موجودة" };
   const { wort } = found;
-  const title = `معنى ${wort.wort} بالعربي — ${fullWord(wort)}`;
+  const title = `معنى ${wort.wort} بالعربية — ${fullWord(wort)}`;
   const description = `${wort.arabisch}. ${fullWord(wort)}${
     hatPlural(wort) ? ` (الجمع: ${wort.plural})` : ""
   } — ${wort.beispiel} ${wort.beispielAr}`;

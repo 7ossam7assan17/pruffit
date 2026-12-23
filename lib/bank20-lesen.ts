@@ -2426,7 +2426,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الطبخ في البيت يخليك عارف بالظبط كمية الملح والسكر.",
+        "explanation_ar": "الطبخ في البيت يخليك عارف بالضبط كمية الملح والسكر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

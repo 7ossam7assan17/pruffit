@@ -189,7 +189,7 @@ export default function SprechenClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <div className="max-w-5xl mx-auto px-4 mt-6">
-        <p className="max-w-[46ch] text-sm leading-7 text-slate-600">سجّل صوتك وخد تقييم المعايير الأربعة بالعربي.</p>
+        <p className="max-w-[46ch] text-sm leading-7 text-slate-600">سجّل صوتك وخد تقييم المعايير الأربعة بالعربية.</p>
       </div>
 
       <div className="max-w-5xl mx-auto px-4 mt-6 grid lg:grid-cols-12 gap-6">

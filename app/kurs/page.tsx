@@ -35,7 +35,7 @@ export default function KursPage() {
 
       <div className="mb-6 rounded-2xl border border-slate-200 bg-white p-4">
         <p className="text-sm leading-7 text-slate-700">
-          الدرس فيه: هدف بسطر، حوار بصوتين، شرح بالعربية، جدول تصريف، كلمات الدرس بصوتها، وتمرين عشرة
+          الدرس فيه: هدف بسطر، حوار بصوتين، شرح بالعربيةة، جدول تصريف، كلمات الدرس بصوتها، وتمرين عشرة
           أسئلة بمزيج جديد كل محاولة. التمرين هو الذي يعتبر الدرس منتهيًا.
         </p>
         <Link href="/grammatik" className="mt-2 inline-block text-sm font-semibold text-[var(--green)] underline">

@@ -13,7 +13,7 @@ import HoerenClient, { type PublicHoerenText } from "./HoerenClient";
 export const metadata: Metadata = {
   title: "محاكي الاستماع (Hören) — Goethe B1 Teil 1",
   description:
-    "تدرّب على Hören Teil 1 من امتحان جوته B1: خمسة نصوص قصيرة، كل نص تسمعه مرتين، سؤالان لكل نص، والنص والشرح بالعربي بعد الاعتماد.",
+    "تدرّب على Hören Teil 1 من امتحان جوته B1: خمسة نصوص قصيرة، كل نص تسمعه مرتين، سؤالان لكل نص، والنص والشرح بالعربية بعد الاعتماد.",
 };
 
 // The answer key stays on the server: the browser gets the transcript, the

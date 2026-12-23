@@ -251,7 +251,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                   يقول لك من أين تبدأ وما الذي ينقصك.
                 </p>
                 <ul className="text-xs text-slate-500 space-y-2 mb-4">
-                  <li>• خمسة عشر سؤال بالظبط، أو عشر دقائق، أيهما أقرب.</li>
+                  <li>• خمسة عشر سؤال بالضبط، أو عشر دقائق، أيهما أقرب.</li>
                   <li>• لا يوجد شرح أثناء الأسئلة، وفي الآخر ترى كل سؤال وإجابته الصحيحة.</li>
                   <li>• الحكم على أساس إجاباتك نفسها، لا على تخمين.</li>
                 </ul>

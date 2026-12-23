@@ -121,7 +121,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `schreiben-${level}-${index}`,
       kind: "schreiben",
       title: `اكتب موضوع ${level} وصححه`,
-      detail: "اكتب 80–120 كلمة، ثم أرسل الموضوع للمصحح وخد الدرجة والتصحيح بالعربية.",
+      detail: "اكتب 80–120 كلمة، ثم أرسل الموضوع للمصحح وخد الدرجة والتصحيح بالعربيةة.",
       href: `/grader#${level.toLowerCase()}`,
       minutes: 30,
     };

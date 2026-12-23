@@ -44,13 +44,13 @@ export default function VorschauHome() {
 
       <section className="pf2-hero">
         <div>
-          <p className="pf2-kicker">جوته B1 و B2 · تدريب بالعربي</p>
+          <p className="pf2-kicker">جوته B1 و B2 · تدريب بالعربية</p>
           <h1 className="pf2-h1">
             اتدرّب على الامتحان
             <span className="pf2-h1-line2">بنفس شكل الورقة، وقبل أن تدخل.</span>
           </h1>
           <p className="pf2-lead">
-            قراءة واستماع وكتابة ومحادثة، وكل إجابة تتصحح بالعربي وتقولك غلطت أين.
+            قراءة واستماع وكتابة ومحادثة، وكل إجابة تتصحح بالعربية وتقولك غلطت أين.
           </p>
           <Link href="/lesen" className="pf2-btn">
             ابدأ مجانًا
@@ -105,7 +105,7 @@ export default function VorschauHome() {
             </h3>
             <p className="pf2-card-q">{schreiben.points_ar.join(" · ")}</p>
             <p className="pf2-card-meta">
-              {schreiben.minWords} كلمة على الأقل · تصحيح بالعربي
+              {schreiben.minWords} كلمة على الأقل · تصحيح بالعربية
             </p>
           </article>
         </div>

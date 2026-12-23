@@ -277,7 +277,7 @@ export default function Teil2Client() {
             </span>
             <h1 className="text-lg font-bold mb-4">خطّطوا مع بعض (Etwas gemeinsam planen)</h1>
             <p className="text-sm text-slate-600 mb-4 leading-relaxed">
-              الشريك في الامتحان يسألك ويقترح، وأنت ترد وتقترح. هنا الشريك ذكاء اصطناعي: يكلمك بالألمانية بصوت، ويرد على ما أنت قلته بالظبط. أربع جولات وبعدها التقييم.
+              الشريك في الامتحان يسألك ويقترح، وأنت ترد وتقترح. هنا الشريك ذكاء اصطناعي: يكلمك بالألمانية بصوت، ويرد على ما أنت قلته بالضبط. أربع جولات وبعدها التقييم.
             </p>
 
             <div dir="ltr" className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800">

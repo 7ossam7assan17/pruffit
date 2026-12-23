@@ -911,7 +911,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "للسؤال عن الوقت نقول Wann أو Um wie viel Uhr، والرد مع الساعة يأخذ um.", beispiele: [{ de: "Wann beginnt der Film heute?", ar: "الفيلم يبدأ متى اليوم؟" }, { de: "Er beginnt genau um acht Uhr.", ar: "يبدأ الساعة ثمانية بالظبط." }] },
+      { punktAr: "للسؤال عن الوقت نقول Wann أو Um wie viel Uhr، والرد مع الساعة يأخذ um.", beispiele: [{ de: "Wann beginnt der Film heute?", ar: "الفيلم يبدأ متى اليوم؟" }, { de: "Er beginnt genau um acht Uhr.", ar: "يبدأ الساعة ثمانية بالضبط." }] },
       { punktAr: "ترتيب كلمات التكرار من الأكثر إلى الأقل: immer (دائمًا) ← oft (كثيرًا) ← nie (أبدًا).", beispiele: [{ de: "Ich stehe immer um sieben auf.", ar: "أستيقظ دايماً الساعة سبعة." }, { de: "Sie kommt nie zu spät.", ar: "هي عمرها ما تتأخر." }] },
       { punktAr: "كلمات الوقت الأساسية: gestern (أمس)، heute (اليوم)، morgen (غدًا)، bald (قريب).", beispiele: [{ de: "Gestern war es sehr kalt.", ar: "أمس الجو كان برد جداً." }, { de: "Morgen fahren wir nach Bonn.", ar: "غدًا سنسافر بون." }] },
       { punktAr: "فعل sich freuen يأخذ ضمير منعكس: ich freue mich، du freust dich.", beispiele: [{ de: "Ich freue mich auf morgen.", ar: "أنا متحمس ومبسوط لبكرة." }, { de: "Er freut sich über die E-Mail.", ar: "هو فرحان بالبريد إلكتروني." }] },
@@ -1043,7 +1043,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعلين المنفصلين anziehen (يلبس) و ausziehen (يقلع) عكس بعض.", beispiele: [{ de: "Ich ziehe meine warme Jacke an.", ar: "بلبس جاكيتي الدافي." }, { de: "Bitte ziehen Sie die Schuhe aus.", ar: "لو سمحت اقلع الجزمة." }] },
       { punktAr: "كلمة nicht تنفي الفعل أو الصفة، وaber (لكن) تربط فكرتين عكس بعض.", beispiele: [{ de: "Die Tasche ist schön, aber nicht billig.", ar: "الحقيبة جميلة، لكنها ليست رخيصة." }, { de: "Ich suche keine Jacke, nicht wahr?", ar: "لا أبحث عن جاكيت، صحيح؟" }] },
-      { punktAr: "حرف الجر für دايماً يأخذ Akkusativ (den / die / das).", beispiele: [{ de: "Ich kaufe eine Jacke für den Winter.", ar: "بشتري جاكيت للشتا." }, { de: "Das Geschenk ist für das Mädchen.", ar: "هذه الهدية للبنت." }] },
+      { punktAr: "حرف الجر für دايماً يأخذ Akkusativ (den / die / das).", beispiele: [{ de: "Ich kaufe eine Jacke für den Winter.", ar: "أشتري جاكيت للشتا." }, { de: "Das Geschenk ist für das Mädchen.", ar: "هذه الهدية للبنت." }] },
       { punktAr: "للسؤال عن المكان الثابت نستخدم wo، و mitbringen فعل منفصل.", beispiele: [{ de: "Wo liegt meine neue Tasche?", ar: "أين شنطتي الجديدة؟" }, { de: "Bringst du morgen dein Buch mit?", ar: "هل ستحضر كتابك معك غدًا؟" }] },
     ],
     konjugation: [
@@ -1190,7 +1190,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "___ Sie mir bitte den Weg zeigen?", options: ["Könnt", "Können", "Kannst", "Kann"], optionsAr: ["تقدرون (أنتم)", "تقدر (حضرتك)", "تقدر (أنت)", "يقدر (هو)"], correct: 1, whyWrong: ["هذه مع ihr", "", "هذه مع du", "هذه مع ich/er"], typ: "regel" },
       { q: "Die Bank liegt ___ der Post und der Schule.", options: ["links", "zwischen", "geradeaus", "dort"], optionsAr: ["شمال", "بين", "على طول", "هناك"], correct: 1, whyWrong: ["zwischen للمكان بين حاجتين", "", "هذا غير مناسب للسياق النحوي هنا", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
       { q: "Ich ___ jeden Morgen um sieben Uhr auf.", options: ["steht", "stehe", "stehen", "stehst"], optionsAr: ["واقف (هو)", "أقوم (أنا)", "واقفين (هم)", "واقف (أنت)"], correct: 1, whyWrong: ["هذه er/ihr", "", "هذه wir/sie", "هذه du"], typ: "regel" },
-      { q: "Wo liegt die Post genau?", options: ["Direkt in der Mitte vom Platz", "Im Dorf", "Vor der Ecke", "Zwischen der Bank und dem Hotel"], optionsAr: ["في نص المكان بالظبط", "في القرية", "قبل الناصية", "بين البنك والفندق"], correct: 3, whyWrong: ["الشخص B قال لا، ليس في وسط الميدان", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", ""], typ: "dialog" },
+      { q: "Wo liegt die Post genau?", options: ["Direkt in der Mitte vom Platz", "Im Dorf", "Vor der Ecke", "Zwischen der Bank und dem Hotel"], optionsAr: ["في نص المكان بالضبط", "في القرية", "قبل الناصية", "بين البنك والفندق"], correct: 3, whyWrong: ["الشخص B قال لا، ليس في وسط الميدان", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", ""], typ: "dialog" },
       { q: "Was gibt es unten?", options: ["Einen neuen Ausgang", "Frisches Obst", "Ein großes Hotel", "Eine kleine Bank"], optionsAr: ["خروج جديد (منصوب)", "فاكهة طازة", "فندق كبير", "بنك صغير"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "المخرج خلف والفاكهة أسفل", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'ich'-Form von 'können'?", options: ["könne", "kann", "können", "kannst"], optionsAr: ["صيغة غير موجودة هنا", "يقدر (أنا أو هو)", "يقدرون (هم)", "تقدر (أنت)"], correct: 1, whyWrong: ["هذه du", "", "هذه المصدر", "الفعل المساعد له صيغة خاصة مع ich"], typ: "verb" },
     ],
@@ -1496,7 +1496,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "في الخطابات الرسمية دائمًا يوجد: Absender (الراسل)، Empfänger (المستلم)، Anrede (التحية)، Briefmarke (طابع البريد).", beispiele: [{ de: "Der Absender steht oben links.", ar: "الراسل مكتوب فوق على الشمال." }, { de: "Ich kaufe eine Briefmarke am Schalter.", ar: "بشتري طابع بريد من الشباك." }] },
+      { punktAr: "في الخطابات الرسمية دائمًا يوجد: Absender (الراسل)، Empfänger (المستلم)، Anrede (التحية)، Briefmarke (طابع البريد).", beispiele: [{ de: "Der Absender steht oben links.", ar: "الراسل مكتوب فوق على الشمال." }, { de: "Ich kaufe eine Briefmarke am Schalter.", ar: "أشتري طابع بريد من الشباك." }] },
       { punktAr: "جمع الكلمات الشائعة في الدرس: Briefe، Bilder، Blumen، Bäume، Fehler.", beispiele: [{ de: "Im Garten stehen viele schöne Bäume.", ar: "في الحديقة أشجار جميلة كثيرة." }, { de: "Der Text hat leider drei Fehler.", ar: "النص يحتوي على ثلاثة أخطاء للأسف." }] },
       { punktAr: "كلمات تبدأ بحرف كبير حتى لو لم تكن أسماء أشخاص: Achtung (انتباه)، Auskunft (استعلامات)، Ergebnis (نتيجة).", beispiele: [{ de: "Achtung, der Zug fährt ab!", ar: "انتباه، القطار يقوم!" }, { de: "Wo finde ich die Auskunft?", ar: "ألاقي الاستعلامات أين؟" }] },
       { punktAr: "الفعلين finden و bekommen أفعال أساسية في الحياة اليومية.", beispiele: [{ de: "Ich bekomme morgen ein neues Apartment.", ar: "سستلم غدًا شقة جديدة." }, { de: "Er findet die richtige Antwort schnell.", ar: "هو يجد الإجابة الصحيحة بسرعة." }] },

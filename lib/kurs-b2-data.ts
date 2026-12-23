@@ -1049,7 +1049,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau, sofern die Verhältnismäßigkeit gewahrt bleibt und alle Voraussetzungen erfüllt sind.",
-          "ar": "بالظبط، بشرط إن التناسب يتراعى وكل الشروط تكون متوفرة."
+          "ar": "بالضبط، بشرط إن التناسب يتراعى وكل الشروط تكون متوفرة."
         },
         {
           "speaker": "A",
@@ -7713,7 +7713,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau! Und ein sauberer Untermietvertrag hilft, sofern der Eigentümer schriftlich zustimmt.",
-          "ar": "بالظبط! وعقد الإيجار من الباطن المنظم يساعد بشرط أن يوافق المالك كتابيًا."
+          "ar": "بالضبط! وعقد الإيجار من الباطن المنظم يساعد بشرط أن يوافق المالك كتابيًا."
         },
         {
           "speaker": "A",
@@ -9111,7 +9111,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Genau! Vor jeder größeren Kaufentscheidung achte ich inzwischen streng auf Preistransparenz und lange Lebensdauer.",
-          "ar": "بالظبط! قبل أي قرار شراء كبير بقيت أهتم بشدة بشفافية الأسعار وطول العمر الافتراضي."
+          "ar": "بالضبط! قبل أي قرار شراء كبير بقيت أهتم بشدة بشفافية الأسعار وطول العمر الافتراضي."
         },
         {
           "speaker": "A",

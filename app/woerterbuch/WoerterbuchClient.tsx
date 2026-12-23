@@ -164,7 +164,7 @@ export default function WoerterbuchClient() {
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="اكتب كلمة بالألماني أو بالعربي…"
+            placeholder="اكتب كلمة بالألماني أو بالعربية…"
             className="flex-1 border border-slate-300 rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-[var(--green)] outline-none bg-white"
           />
           <button
@@ -294,7 +294,7 @@ export default function WoerterbuchClient() {
                     <p className="text-xs font-semibold text-slate-500 mb-2">
                       {entry.source === "gemini"
                         ? "ترجمة آلية · Gemini (الكلمة غير موجودة في ويكشنري)"
-                        : "المعنى بالعربي · من القاموس"}
+                        : "المعنى بالعربية · من القاموس"}
                     </p>
                     <p className="text-lg font-bold text-slate-900 leading-snug">{entry.meanings.join(" ، ")}</p>
                     {entry.examples.length > 0 && (
