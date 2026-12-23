@@ -3049,7 +3049,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kostet genau zwei Euro extra"
         ],
         "correctIndex": 0,
-        "explanation_ar": "استخدام الساونا مشمول في الاشتراك العادي، لكن المنشفة تجلبها أو تستأجرها بيوروين.",
+        "explanation_ar": "استخدام الساونا مشمول في الاشتراك العادي، لكن المنشفة تجلبها أو تستأجرها مقابل يوروين.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
