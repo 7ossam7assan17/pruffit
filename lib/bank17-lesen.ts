@@ -3999,7 +3999,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قالت الدرجة النهائية مينفعش خوارزمية تحددها لوحدها.",
+        "explanation_ar": "قالت إن الدرجة النهائية لا يمكن أن تحددها خوارزمية وحدها.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

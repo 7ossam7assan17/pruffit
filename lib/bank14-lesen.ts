@@ -3274,7 +3274,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "حذّر إن المجتمع مينفعش يعزل فئة كاملة عن الأخبار الموثوقة.",
+        "explanation_ar": "حذّر من أن المجتمع لا يستطيع عزل فئة كاملة عن الأخبار الموثوقة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]

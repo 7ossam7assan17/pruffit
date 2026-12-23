@@ -178,7 +178,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Ja. Der Kurs beginnt um neun.", ar: "نعم. الدورة تبدأ الساعة التاسعة." },
         { speaker: "A", de: "Wo ist der Raum, bitte?", ar: "الأوضة أين لو سمحت؟" },
         { speaker: "B", de: "Im zweiten Stock, Zimmer zwölf.", ar: "الدور التاني، غرفة اثنا عشر." },
-        { speaker: "A", de: "Danke. Wo bekomme ich das Buch?", ar: "شكراً. والكتاب ألاقيه أين؟" },
+        { speaker: "A", de: "Danke. Wo bekomme ich das Buch?", ar: "شكرًا. وأين أجد الكتاب؟" },
         { speaker: "B", de: "Unten am Schalter.", ar: "تحت عند الشباك." },
       ],
       },

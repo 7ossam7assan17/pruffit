@@ -45,7 +45,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 1 — التخطيط المشترك",
       titleDe: "Teil 1 — Gemeinsam etwas planen",
       noteAr:
-        "تخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: تقترح، وتأخذ رأيه، وتوصلوا لقرار مع بعض. (التقديم القصير في أول الامتحان موجود في الإجراء فقط مش يتحسب في الدرجة.)",
+        "تخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: تقترح، وتأخذ رأيه، وتوصلوا لقرار مع بعض. (التقديم القصير في أول الامتحان موجود في الإجراء فقط ولا يُحتسب في الدرجة.)",
       examiner_de: [
         "Wir möchten für unseren Deutschkurs etwas planen. Wann und wo sollen wir uns treffen?",
         "Was sollen wir mitbringen, und wer kümmert sich um was?",

@@ -284,7 +284,7 @@ export default function TagesplanClient() {
                 onClick={() => toggle(item.key)}
                 className={`plan-tick${checked ? " is-on" : ""}`}
                 aria-pressed={checked}
-                aria-label={checked ? "شيل العلامة" : "تم"}
+                aria-label={checked ? "إزالة العلامة" : "تم"}
               >
                 {checked ? "✓" : ""}
               </button>
