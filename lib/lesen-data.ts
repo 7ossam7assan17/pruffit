@@ -393,7 +393,7 @@ d) Frau Ott, 71, Lesementorin: Als ich jung war, hat mir eine Nachbarin jeden Ab
         text: "5. Diese Person ist unsicher, ob sie ihre Aufgabe richtig macht.",
         options: ["a) Sabine", "b) Yusuf", "c) Marek", "d) Frau Ott"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يوسف يقول إنه يبقى لا يعرف إن كان أخطأ في شيء حين لا يأتي أحد.",
+        explanation_ar: "الإجابة (b) — يوسف يقول إنه لا يعرف إن كان أخطأ في شيء حين لا يأتي أحد.",
       },
       {
         id: "b2t1-q6",

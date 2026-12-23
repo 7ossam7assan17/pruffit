@@ -51,7 +51,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الجو متوقع يبقى بارد وممطر.",
+        "explanation_ar": "من المتوقع أن يكون الجو باردًا وممطرًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {

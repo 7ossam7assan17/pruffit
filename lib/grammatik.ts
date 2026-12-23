@@ -532,7 +532,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأسماء مع الأفعال الثابتة",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، مثل eine Entscheidung treffen. الفعل يتحدد بالاسم، وأي فعل تاني يبقى غلط.",
+    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، مثل eine Entscheidung treffen. الفعل يتحدد بالاسم، وأي فعل آخر يكون خطأً.",
     beispiele: [
       { de: "Wir müssen heute eine wichtige Entscheidung treffen.", ar: "يجب أن نتخذ قرارًا مهمًا اليوم." },
       { de: "Bitte nehmen Sie Rücksicht auf die Nachbarn.", ar: "لو سمحت راعي الجيران." },

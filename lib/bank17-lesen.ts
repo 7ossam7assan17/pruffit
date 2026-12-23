@@ -3825,7 +3825,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Um dreiundzwanzig Uhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الساعة عشرة ليلًا لازم السماعات تقفل والكلام يبقى بهدوء.",
+        "explanation_ar": "في الساعة العاشرة ليلًا يجب أن تُغلق السماعات وأن يكون الكلام هادئًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -161,7 +161,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Was empfiehlt Frau Kessler?",
         options: ["a) sofort einen Pflegedienst zu beauftragen", "b) ein Gespräch, bevor es dringend ist", "c) den Umzug in ein Heim"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — تناقشوا في الأسرة قبل ما الموضوع يبقى طارئ.",
+        explanation_ar: "الإجابة (b) — تناقشوا في الأسرة قبل أن يصبح الموضوع طارئًا.",
       },
       {
         id: "m2-b2h6-d",
