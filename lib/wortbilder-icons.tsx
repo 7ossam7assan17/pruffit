@@ -30,7 +30,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "geld":
       return (
-        <Svg className={className} label="فلوس">
+        <Svg className={className} label="نقود">
           <rect x="12" y="42" width="84" height="44" rx="6" fill="#dcfce7" stroke="#166534" strokeWidth="3" />
           <circle cx="54" cy="64" r="14" fill="#bbf7d0" stroke="#166534" strokeWidth="3" />
           <path d="M48 64 L52 68 L61 58" fill="none" stroke="#166534" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
@@ -161,7 +161,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "karte":
       return (
-        <Svg className={className} label="كارت">
+        <Svg className={className} label="بطاقة">
           <rect x="14" y="40" width="92" height="52" rx="8" fill="#e0f2fe" stroke="#0369a1" strokeWidth="3" />
           <rect x="24" y="50" width="22" height="16" rx="3" fill="#bae6fd" stroke="#0369a1" strokeWidth="2" />
           <path d="M24 78 H80 M24 88 H60" stroke="#0369a1" strokeWidth="3" strokeLinecap="round" />
@@ -238,7 +238,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "koffer":
       return (
-        <Svg className={className} label="شنطة">
+        <Svg className={className} label="حقيبة">
           <rect x="24" y="40" width="72" height="60" rx="8" fill="#e0e7ff" stroke="#4338ca" strokeWidth="3" />
           <path d="M48 40 V30 A6 6 0 0 1 54 24 H66 A6 6 0 0 1 72 30 V40" fill="none" stroke="#4338ca" strokeWidth="3" />
           <path d="M24 62 H96" stroke="#4338ca" strokeWidth="2.5" />
@@ -341,7 +341,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "heft":
       return (
-        <Svg className={className} label="كشكول">
+        <Svg className={className} label="دفتر">
           <rect x="26" y="18" width="68" height="84" rx="5" fill="#e0f2fe" stroke="#0369a1" strokeWidth="3" />
           <path d="M40 18 V102" stroke="#0369a1" strokeWidth="3" />
           <path d="M50 40 H84 M50 54 H78 M50 68 H70" stroke="#7dd3fc" strokeWidth="4" strokeLinecap="round" />
@@ -369,7 +369,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "tasche":
       return (
-        <Svg className={className} label="شنطة تسوق">
+        <Svg className={className} label="حقيبة تسوق">
           <path d="M28 46 H92 L86 100 H34 Z" fill="#fef3c7" stroke="#b45309" strokeWidth="3" strokeLinejoin="round" />
           <path d="M44 46 Q44 26 60 26 Q76 26 76 46" fill="none" stroke="#b45309" strokeWidth="3" />
           <path d="M48 62 H72" stroke="#fbbf24" strokeWidth="4" strokeLinecap="round" />
@@ -377,7 +377,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "handy":
       return (
-        <Svg className={className} label="موبايل">
+        <Svg className={className} label="هاتف محمول">
           <rect x="38" y="14" width="44" height="92" rx="8" fill="#0f172a" stroke="#0f172a" strokeWidth="3" />
           <rect x="44" y="24" width="32" height="66" rx="3" fill="#e0f2fe" />
           <path d="M52 40 H68 M52 52 H64" stroke="#0ea5e9" strokeWidth="3" strokeLinecap="round" />
@@ -484,7 +484,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "bus":
       return (
-        <Svg className={className} label="أتوبيس">
+        <Svg className={className} label="حافلة">
           <rect x="20" y="30" width="80" height="46" rx="8" fill="#fef3c7" stroke="#b45309" strokeWidth="3" />
           <rect x="30" y="38" width="24" height="16" rx="3" fill="#fff" stroke="#b45309" strokeWidth="2.5" />
           <rect x="62" y="38" width="26" height="16" rx="3" fill="#fff" stroke="#b45309" strokeWidth="2.5" />
@@ -559,7 +559,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "telefon":
       return (
-        <Svg className={className} label="تليفون">
+        <Svg className={className} label="هاتف">
           <path d="M34 26 Q46 26 50 40 Q52 48 44 54 Q52 70 66 76 Q72 68 80 70 Q94 74 94 86 Q94 96 82 96 Q50 94 32 68 Q22 52 24 34 Q26 26 34 26 Z" fill="#bbf7d0" stroke="#15803d" strokeWidth="3" />
         </Svg>
       );
@@ -709,7 +709,7 @@ export function WortIcon({ icon, className }: Props) {
       );
     case "note":
       return (
-        <Svg className={className} label="مزيكا">
+        <Svg className={className} label="موسيقى">
           <circle cx="42" cy="80" r="12" fill="#fbcfe8" stroke="#9d174d" strokeWidth="3" />
           <circle cx="82" cy="72" r="12" fill="#fbcfe8" stroke="#9d174d" strokeWidth="3" />
           <path d="M52 80 V30 L92 22 V72" stroke="#9d174d" strokeWidth="4" strokeLinecap="round" />

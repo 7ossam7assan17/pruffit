@@ -36,6 +36,12 @@ WORDS = re.compile(
     r"مكنش|مقدروش|ماكانش|مقدرتش|محصلش|مبقاش|مبيبقاش|اتحسنت|اتأجلت|اتقال"
     r")(?![\u0621-\u064A\u064B-\u0652])"
 )
+# Loan words that take the article or a preposition in front, so the plain word
+# list never sees them (بالإيميل، والميل).
+LOAN = re.compile(
+    r"(?<![\u0621-\u064A])(?:[وفبلك]|ال|بال|وال|فال|لل|ولل|كال)?"
+    r"(?:إيميل|ايميل|إيميلات|ايميلات)(?![\u0621-\u064A])"
+)
 FEM_NOUNS = "صيغة|نهاية|أداة|درجة|كلمة|حالة|جملة|صفة|مقارنة|قاعدة|حاجة"
 THIS_FEM = re.compile(r"هذا (" + FEM_NOUNS + ")")
 DOUBLE_AL = re.compile(r"(?<![\u0621-\u064A])ال\s+ال(?![\u0621-\u064A])")
@@ -114,6 +120,7 @@ def main():
     findings = []
     paths = (
         sorted(glob.glob("lib/**/*.ts", recursive=True))
+        + sorted(glob.glob("lib/**/*.tsx", recursive=True))
         + sorted(glob.glob("app/**/*.tsx", recursive=True))
         + sorted(glob.glob("app/**/*.ts", recursive=True))
     )
@@ -134,6 +141,7 @@ def main():
             for text in arabic_strings(payload):
                 for pattern, kind in (
                     (WORDS, "word"),
+                    (LOAN, "word"),
                     (EGY_VERB, "verb"),
                     (THIS_FEM, "grammar"),
                     (DOUBLE_AL, "grammar"),

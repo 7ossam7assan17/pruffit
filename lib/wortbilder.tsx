@@ -19,10 +19,10 @@ export const WORTBILDER: Wortbild[] = [
     wort: "Termin",
     artikel: "der",
     plural: "Termine",
-    arabisch: "ميعاد",
+    arabisch: "موعد",
     niveau: "A2",
     beispiel: "Ich habe morgen um zehn Uhr einen Termin beim Arzt.",
-    beispielAr: "عندي بكرة الساعة عشرة ميعاد عند الدكتور.",
+    beispielAr: "غدًا في الساعة العاشرة عندي موعد عند الطبيب.",
   },
   {
     id: "fahrkarte",
@@ -32,7 +32,7 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "تذكرة سفر",
     niveau: "A2",
     beispiel: "Eine Fahrkarte nach München kostet 25 Euro.",
-    beispielAr: "التذكرة لميونخ بـ٢٥ يورو.",
+    beispielAr: "تذكرة إلى ميونخ تكلف ٢٥ يورو.",
   },
   {
     id: "wohnung",
@@ -52,17 +52,17 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "طلب توظيف",
     niveau: "B1",
     beispiel: "Ich schicke meine Bewerbung per E-Mail.",
-    beispielAr: "هبعت طلب التوظيف بالإيميل.",
+    beispielAr: "سأرسل طلب التوظيف بالبريد الإلكتروني.",
   },
   {
     id: "arzt",
     wort: "Arzt",
     artikel: "der",
     plural: "Ärzte",
-    arabisch: "دكتور",
+    arabisch: "طبيب",
     niveau: "A2",
     beispiel: "Der Arzt sagt, ich soll zwei Tage zu Hause bleiben.",
-    beispielAr: "الدكتور بيقول أقعد في البيت يومين.",
+    beispielAr: "يقول الطبيب إن عليّ أن أبقى في البيت يومين.",
   },
   {
     id: "verspaetung",
@@ -72,7 +72,7 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "تأخير",
     niveau: "A2",
     beispiel: "Der Zug hat zwanzig Minuten Verspätung.",
-    beispielAr: "القطر متأخر عشرين دقيقة.",
+    beispielAr: "القطار متأخر عشرين دقيقة.",
   },
   {
     id: "miete",
@@ -82,7 +82,7 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "إيجار",
     niveau: "A2",
     beispiel: "Die Miete für die Wohnung ist zu teuer.",
-    beispielAr: "إيجار الشقة غالي أوي.",
+    beispielAr: "إيجار الشقة مرتفع جدًا.",
   },
   {
     id: "vorstellungsgespraech",
@@ -92,7 +92,7 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "مقابلة عمل",
     niveau: "B1",
     beispiel: "Morgen habe ich ein Vorstellungsgespräch bei einer Firma.",
-    beispielAr: "بكرة عندي مقابلة عمل في شركة.",
+    beispielAr: "غدًا عندي مقابلة عمل في شركة.",
   },
   {
     id: "urlaub",
@@ -102,7 +102,7 @@ export const WORTBILDER: Wortbild[] = [
     arabisch: "إجازة",
     niveau: "A2",
     beispiel: "Im Urlaub fahren wir ans Meer.",
-    beispielAr: "في الإجازة بنروح البحر.",
+    beispielAr: "في الإجازة نذهب إلى البحر.",
   },
 ];
 
