@@ -206,6 +206,12 @@ export default function KursQuiz({
               </p>
             ) : null,
           )}
+          {frage.whyWrong[frage.correct] ? (
+            <details className="mt-2 rounded-lg border border-[var(--line)] bg-white px-3 py-2 text-start">
+              <summary className="cursor-pointer text-start text-xs font-semibold text-[var(--green)]">لماذا هذه الإجابة صحيحة؟</summary>
+              <p className="mt-1 text-xs leading-6 text-slate-600">{frage.whyWrong[frage.correct]}</p>
+            </details>
+          ) : null}
           <button
             type="button"
             onClick={weiter}
