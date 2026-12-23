@@ -263,7 +263,7 @@ export default function StartClient() {
                 "امتحان المستوى (٢٠ سؤال + كتابة قصيرة)",
                 "نتيجتك: مستواك + أضعف ٣ نقاط",
                 "خطتي: جرامر ١٠ دقائق كل يوم + تدريب واحد",
-                "محاكاة كاملة بعد الأسبوع، والخطة تتحدث لوحدها على نتيجتها",
+                "محاكاة كاملة بعد الأسبوع، والخطة تتحدث وحدها على نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">

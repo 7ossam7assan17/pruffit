@@ -2700,7 +2700,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Alle empfindlichen Glasflaschen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ممنوع الزجاجات القزاز على النجيلة، مسموح بالبلاستيك.",
+        "explanation_ar": "ممنوع الزجاجات الزجاجية على العشب، والمسموح بالبلاستيك.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2828,7 +2828,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie kann genau zwanzig Euro betragen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو لغيت متأخر من غير سبب مهم ممكن تتدفع عشرين يورو.",
+        "explanation_ar": "إذا ألغيت متأخرًا دون سبب مهم فقد تُدفع عشرون يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

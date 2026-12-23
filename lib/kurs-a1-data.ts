@@ -476,7 +476,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Ich ___ jetzt großen Hunger.", options: ["möchte", "werde", "habe", "bin"], optionsAr: ["أريد (أنا)", "أنا (werden)", "لديّ/قد (فعل بالمركز 2)", "أكون (أنا)"], correct: 2, whyWrong: ["لا نستخدمها مع Hunger", "هذه صيغة التغير", "", "الجوع والعطش يأخذان haben لا sein"], typ: "regel" },
       { q: "Ich kaufe ___ Apfel und ___ Banane.", options: ["eine / ein", "einen / eine", "ein / einen", "den / das"], optionsAr: ["مؤنث / مذكر (نكرة)", "مذكر منصوب / مؤنث", "نكرة / منصوب", "مذكر / محايد"], correct: 1, whyWrong: ["الأداة غير مضبوطة", "", "عكست الأجناس", "هذه أدوات تعريف لا نكرة"], typ: "regel" },
       { q: "Wir brauchen ___ frisches Brot.", options: ["einen", "(keinen Artikel)", "eine", "einem"], optionsAr: ["أداة نكرة (مذكر منصوب)", "من غير أداة", "أداة نكرة (مؤنث)", "أداة نكرة (حالة الجر)"], correct: 1, whyWrong: ["مذكر لا لـ Brot", "", "مؤنث", "مجرور"], typ: "regel" },
-      { q: "Was wollen sie lieber kochen?", options: ["Nur Kuchen", "Fleisch mit Brot", "Fisch mit Gemüse", "Kartoffeln mit Bier"], optionsAr: ["كيك فقط", "لحمة مع عيش", "سمك مع خضار", "بطاطس مع بيرة"], correct: 2, whyWrong: ["الكيك من الفرن للتحلية", "هما اختاروا السمك بدل اللحمة", "", "لم يأتِ ذكر البيرة مع البطاطس"], typ: "dialog" },
+      { q: "Was wollen sie lieber kochen?", options: ["Nur Kuchen", "Fleisch mit Brot", "Fisch mit Gemüse", "Kartoffeln mit Bier"], optionsAr: ["كيك فقط", "لحمة مع عيش", "سمك مع خضار", "بطاطس مع بيرة"], correct: 2, whyWrong: ["الكيك من الفرن للتحلية", "هما اختارا السمك بدل اللحم", "", "لم يأتِ ذكر البيرة مع البطاطس"], typ: "dialog" },
       { q: "Wie viele Eier nehmen sie mit?", options: ["Sechs Eier", "Zwei Eier", "Zehn Eier", "Ein Ei"], optionsAr: ["ستة بيض", "يضتين", "عشرة بيض", "بيضة واحدة"], correct: 0, whyWrong: ["", "لم يأتِ ذكر اثنين", "لم يأتِ ذكر عشرة", "لا يوجد بيض في البيت فاشتروا ستة"], typ: "dialog" },
       { q: "Wie lautet die 'du'-Form von 'nehmen'?", options: ["nimmt", "nehmst", "nehmen", "nimmst"], optionsAr: ["يأخذ (هو)", "صيغة غير موجودة", "يأخذون (هم)", "تأخذ (أنت)"], correct: 3, whyWrong: ["هذا تصريف er/sie", "الفعل يشهد تغيير حرف علة مع du", "هذا تصريف wir/sie", ""], typ: "verb" },
     ],
@@ -665,7 +665,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     fragen: [
       { q: "Der große Test am Ende des Kurses ist die ___.", options: ["Aufgabe", "Prüfung", "Preis", "Klasse"], optionsAr: ["المهمة", "الامتحان", "سعر", "الفصل"], correct: 1, whyWrong: ["هذا التمرين", "", "هذا السعر", "هذا الفصل"], typ: "wort" },
-      { q: "A, B, C und D sind ___.", options: ["Gläser", "Wörter", "Bücher", "Buchstaben"], optionsAr: ["كوبايات", "كلمات", "كتب", "حروف"], correct: 3, whyWrong: ["هذه كوبايات", "هذه كلمات", "هذه كتب", ""], typ: "wort" },
+      { q: "A, B, C und D sind ___.", options: ["Gläser", "Wörter", "Bücher", "Buchstaben"], optionsAr: ["أكواب", "كلمات", "كتب", "حروف"], correct: 3, whyWrong: ["هذه أكواب", "هذه كلمات", "هذه كتب", ""], typ: "wort" },
       { q: "Der Lehrer stellt eine Frage und ich ___.", options: ["höre auf", "steige ein", "fange an", "antworte"], optionsAr: ["أتوقف (أنا)", "أركب (أنا)", "أبدأ (أنا)", "أجيب (أنا)"], correct: 3, whyWrong: ["هذا فعل ينتهي", "هذا فعل يركب مواصلات", "هذا فعل يبدأ", ""], typ: "wort" },
       { q: "Die Universität ist für mein ___ sehr wichtig.", options: ["Glas", "Lokal", "Studium", "Wiedersehen"], optionsAr: ["كوب", "المطعم", "الدراسة الجامعية", "إلى اللقاء"], correct: 2, whyWrong: ["هذه الكوباية", "هذا المطعم", "", "هذه كلمة وداع"], typ: "wort" },
       { q: "Wann ___ der Deutschunterricht heute an?", options: ["fangen", "fangt", "fänge", "fängt"], optionsAr: ["يمسكون (هم)", "تمسكون (أنتم)", "صيغة غير موجودة هنا", "يبدأ (هو)"], correct: 3, whyWrong: ["للجمع لا للمفرد", "من غير إمالة غلط", "تصريف غلط", ""], typ: "regel" },
@@ -846,7 +846,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "لوصف الوجع نستخدم weh tun: للمفرد tut weh، وللجمع tun weh.", beispiele: [{ de: "Mein Kopf tut mir sehr weh.", ar: "راسي واجعاني جداً." }, { de: "Meine Augen tun heute weh.", ar: "عيني توجعني اليوم." }] },
+      { punktAr: "لوصف الوجع نستخدم weh tun: للمفرد tut weh، وللجمع tun weh.", beispiele: [{ de: "Mein Kopf tut mir sehr weh.", ar: "رأسي يؤلمني جدًا." }, { de: "Meine Augen tun heute weh.", ar: "عيني تؤلمني اليوم." }] },
       { punktAr: "مع الأمراض نقول «أنا عندي» (haben) لا «أنا أكون»، أما مع الصفات فنقول bin.", beispiele: [{ de: "Ich habe heute hohes Fieber.", ar: "لديّ حمّى عالية اليوم." }, { de: "Er ist leider sehr krank und müde.", ar: "هو للأسف مريض ومتعب جدًا." }] },
       { punktAr: "حرف الجر seit يأخذ Dativ دائمًا ويدل على شيء بدأ في الماضي وما زال مستمرًا.", beispiele: [{ de: "Ich arbeite seit drei Tagen hier.", ar: "أعمل هنا منذ ثلاثة أيام." }, { de: "Er raucht seit einem Jahr nicht.", ar: "هو لا يدخن منذ سنة." }] },
       { punktAr: "الضمير الشخصي er يعود على المذكر المفرد، و dies- تأخذ نهاية حسب الجنس.", beispiele: [{ de: "Der Arzt ist da, er hilft uns.", ar: "الدكتور وصل، هو يساعدنا." }, { de: "Diese Zigarette ist sehr schlecht.", ar: "هذه السيجارة سيئة جدًا." }] },
@@ -858,7 +858,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "legen", ich: "lege", du: "legst", er: "legt", wir: "legen", ihr: "legt", sie: "legen" },
     ],
     fragen: [
-      { q: "Mit den ___ sehen wir die Welt.", options: ["Haaren", "Armen", "Augen", "Händen"], optionsAr: ["الشعر (حالة الجر)", "الدراعات (حالة الجر)", "العينين", "اليدين (حالة الجر)"], correct: 2, whyWrong: ["هذا الشعر", "هذه الدراعات", "", "هذه الإيدين"], typ: "wort" },
+      { q: "Mit den ___ sehen wir die Welt.", options: ["Haaren", "Armen", "Augen", "Händen"], optionsAr: ["الشعر (حالة الجر)", "الدراعات (حالة الجر)", "العينين", "اليدين (حالة الجر)"], correct: 2, whyWrong: ["هذا الشعر", "هذه الدراعات", "", "هذه اليدين"], typ: "wort" },
       { q: "Wenn der Körper sehr heiß ist, hat man ___.", options: ["Meer", "Gruß", "Stock", "Fieber"], optionsAr: ["البحر", "تحية", "الدور", "حرارة"], correct: 3, whyWrong: ["هذا البحر", "هذه التحية", "هذا الدور", ""], typ: "wort" },
       { q: "Ich gehe zum ___, weil ich krank bin.", options: ["Arzt", "Handy", "Mund", "Bauch"], optionsAr: ["الدكتور", "الهاتف", "البق", "البطن"], correct: 0, whyWrong: ["", "هذا الهاتف", "هذا البوق", "هذه البطن"], typ: "wort" },
       { q: "Nach viel Arbeit bin ich sehr ___ und möchte schlafen.", options: ["herzlich", "fremd", "müde", "klein"], optionsAr: ["بكل قلبي", "غريب", "متعب", "صغير"], correct: 2, whyWrong: ["هذه من القلب", "هذه غريب", "", "هذه معناها صغير"], typ: "wort" },
@@ -903,7 +903,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Guten Tag. Ich brauche einen Termin.", ar: "طاب نهارك. أحتاج موعدًا." },
         { speaker: "A", de: "Wann passt es Ihnen?", ar: "متى يناسب حضرتك؟" },
         { speaker: "B", de: "Am Dienstag um zehn.", ar: "الثلاث الساعة عشرة." },
-        { speaker: "A", de: "Der ist leider voll. Um elf?", ar: "للأسف مليان. أحد عشر؟" },
+        { speaker: "A", de: "Der ist leider voll. Um elf?", ar: "للأسف ممتلئ. أحد عشر؟" },
         { speaker: "B", de: "Ja, elf ist gut.", ar: "نعم، الحادية عشرة مناسبة." },
         { speaker: "A", de: "Wie ist Ihr Name?", ar: "ما اسم حضرتك؟" },
         { speaker: "B", de: "Hassan. Bis Dienstag!", ar: "حسن. أشوفكم الثلاث!" },
@@ -1062,7 +1062,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Er ___ heute Morgen einen neuen Pullover an.", options: ["ziehe", "ziehen", "ziehst", "zieht"], optionsAr: ["ألبس (أنا)", "يلبسون (هم)", "تلبس (أنت)", "يلبس (هو)"], correct: 3, whyWrong: ["هذا تصريف ich", "هذا تصريف wir/sie", "هذا تصريف du", ""], typ: "regel" },
       { q: "Warum zieht Sara die blaue Jacke wieder aus?", options: ["Sie ist zu teuer", "Die Farbe ist schlecht", "Sie ist etwas klein", "Sie ist hässlich"], optionsAr: ["هي غالية جدًا", "اللون وحش", "هي صغيرة قليلًا", "هي وحشة"], correct: 2, whyWrong: ["الحوار يقول إنها صغيرة قليلًا", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Was braucht Sara morgen in der Stadt nicht?", options: ["Eine Tasche", "Ihr Geld", "Ihren Pass", "Schuhe"], optionsAr: ["حقيبة", "مالك (رسمي)", "باسبورها (منصوب)", "جزم"], correct: 2, whyWrong: ["هذا عكس ما قيل في الحوار", "قالت إن المال نعم، لكن جواز السفر لا", "", "هذا الاختيار يخص شيئًا آخر غير السؤال"], typ: "dialog" },
-      { q: "Wie lautet die 'wir'-Form von 'mitbringen'?", options: ["bringst mit", "bringen mit", "bringt mit", "bringe mit"], optionsAr: ["تحضر معك (أنت)", "يجيبوا معاهم (هم)", "يجيب معه (هو)", "أحضر معي (أنا)"], correct: 1, whyWrong: ["هذا تصريف du", "", "هذا تصريف er/ihr", "هذا تصريف ich"], typ: "verb" },
+      { q: "Wie lautet die 'wir'-Form von 'mitbringen'?", options: ["bringst mit", "bringen mit", "bringt mit", "bringe mit"], optionsAr: ["تحضر معك (أنت)", "يجلبون معهم (هم)", "يجيب معه (هو)", "أحضر معي (أنا)"], correct: 1, whyWrong: ["هذا تصريف du", "", "هذا تصريف er/ihr", "هذا تصريف ich"], typ: "verb" },
     ],
   },
   {
