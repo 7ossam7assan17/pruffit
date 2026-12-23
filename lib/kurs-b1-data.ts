@@ -626,7 +626,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee.",
-          "ar": "فكرة حلوة."
+          "ar": "فكرة جميلة."
         },
         ]
       }
@@ -1015,7 +1015,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich habe gestern Abend eine interessante Nachricht in einem sozialen Netzwerk gesehen.",
-          "ar": "شفت أمس ليلًا خبر حلو على شبكة تواصل اجتماعي."
+          "ar": "رأيت مساء أمس خبرًا جميلًا على شبكة تواصل اجتماعي."
         },
         {
           "speaker": "B",
@@ -3978,7 +3978,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Wahl!",
-          "ar": "اختيار حلو!"
+          "ar": "اختيار جميل!"
         },
         ]
       }
@@ -5386,7 +5386,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Nur gute Laune.",
-          "ar": "مزاج حلو فقط."
+          "ar": "مزاج جميل فقط."
         },
         {
           "speaker": "A",
@@ -5779,7 +5779,7 @@ export const KURS_B1: KursLektion[] = [
     "dialoge": [
       {
         "titelDe": "Beziehungen und Gefühle",
-        "titelAr": "الحوار ١ — خبر حلو",
+        "titelAr": "الحوار ١ — خبر جميل",
         "bild": "/szenen/b1-13a.webp",
         "zeilen": [
         {
@@ -5830,7 +5830,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Vergiss nicht, dir vor dem Umzug eine schöne Wohnung mit guter Aussicht auszusuchen.",
-          "ar": "ما تنساش قبل النقل تختار لنفسك شقة حلوة بإطلالة جميلة."
+          "ar": "لا تنسَ قبل الانتقال أن تختار لنفسك شقة جميلة بإطلالة جميلة."
         },
         {
           "speaker": "B",
@@ -8748,7 +8748,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich wünsche mir gutes Wetter.",
-          "ar": "أتمنى الجو يبقى حلو."
+          "ar": "أتمنى أن يكون الجو جميلًا."
         },
         {
           "speaker": "B",

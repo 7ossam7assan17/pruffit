@@ -202,7 +202,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "في الألمانية يقف الفعل دائمًا في الموضع الثاني في الجملة العادية.", beispiele: [{ de: "Ich wohne jetzt in Kairo.", ar: "أنا ساكن الآن في القاهرة." }, { de: "Heute kommt mein Freund an.", ar: "اليوم صاحبي يوصل." }] },
       { punktAr: "مع صيغة الاحترام (Sie) نضع الفعل في المصدر ونستخدم Ihre للمؤنث والجمع.", beispiele: [{ de: "Wie heißen Sie, Frau Weber?", ar: "ما اسم حضرتك يا مدام فيبر؟" }, { de: "Wie ist Ihre Adresse bitte?", ar: "ما عنوان حضرتك لو سمحت؟" }] },
       { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودائمًا يأتي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "من أين أنت أصلًا؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو قادم من خارج البلاد." }] },
-      { punktAr: "الأسماء في الألمانية كلها تبدأ بحرف كبير مثل Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي حلوة جداً." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "هل معك قلم جاف؟" }] },
+      { punktAr: "الأسماء في الألمانية كلها تبدأ بحرف كبير مثل Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي جميلة جدًا." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "هل معك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen ينفصل: mit تروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "هل ستأتي معنا الليلة؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو يحب أن يأتي معنا في الاستراحة." }] },
       {
         punktAr: "السؤال بـ W: أول كلمة W-Wort (Wie, Wo, Woher, Was, Wer)، وبعدها الفعل على طول، وبعدها الشخص.",

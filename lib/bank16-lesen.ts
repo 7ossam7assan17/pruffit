@@ -149,7 +149,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشمس طالعة والجو حلو عشرين درجة.",
+        "explanation_ar": "الشمس ساطعة والجو جميل، عشرون درجة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {

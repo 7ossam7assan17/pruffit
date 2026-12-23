@@ -2467,7 +2467,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
-          "ar": "فكرة حلوة! فقط عند فتح الحساب المفروض الأول يتعمل فحص جدارة ائتمانية عادل."
+          "ar": "فكرة جميلة! لكن عند فتح الحساب يجب أولًا إجراء فحص جدارة ائتمانية عادل."
         },
         {
           "speaker": "A",
@@ -7745,7 +7745,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die Lage ist gut, aber der Preis hoch.",
-          "ar": "المكان حلو، لكن السعر عالي."
+          "ar": "المكان جميل، لكن السعر عالي."
         },
         {
           "speaker": "A",

@@ -84,7 +84,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a1-13": {
     0: [{ de: "Er zieht seine Jacke aus.", ar: "هو يخلع سترته." }],
-    1: [{ de: "Das Hemd ist teuer, aber sehr schön.", ar: "القميص غالي، لكن حلو جداً." }],
+    1: [{ de: "Das Hemd ist teuer, aber sehr schön.", ar: "القميص غالي، لكنه جميل جدًا." }],
     2: [{ de: "Diese Schuhe sind für den Sommer.", ar: "هذه الأحذية للصيف." }],
     3: [{ de: "Wo ist meine Jacke?", ar: "أين سترتي؟" }],
   },
@@ -120,7 +120,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a1-19": {
     0: [{ de: "Wir gratulieren dir zur Hochzeit.", ar: "نهنئك على الزواج." }],
-    1: [{ de: "Das Kleid sieht sehr schön aus.", ar: "الفستان شكله حلو جداً." }],
+    1: [{ de: "Das Kleid sieht sehr schön aus.", ar: "الفستان شكله جميل جدًا." }],
     2: [{ de: "Ich überweise das Geld morgen.", ar: "سأحوّل النقود غدًا." }],
     3: [{ de: "Mir fehlt noch ein Löffel.", ar: "ما زلت ناقصًا ملعقة." }],
   },

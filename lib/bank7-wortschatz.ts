@@ -78,7 +78,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0072", wort: "bitte", arabisch: "من فضلك / تفضل", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0072", beispiel: "Einen Kaffee, bitte.", beispielAr: "قهوة، لو سمحت." },
   { id: "gb7-w-a1-0073", wort: "bitter", arabisch: "مُر (طعم)", niveau: "A1", thema: "essen", icon: "gb7-w-a1-0073", beispiel: "Der Kaffee ist zu bitter.", beispielAr: "القهوة مرة جدًا." },
   { id: "gb7-w-a1-0074", wort: "bleiben", arabisch: "يبقى / يظل", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0074", beispiel: "Ich bleibe heute zu Hause.", beispielAr: "أنا في البيت اليوم." },
-  { id: "gb7-w-a1-0075", wort: "Blick", artikel: "der", plural: "Blicke", arabisch: "نظرة / منظر", niveau: "A1", thema: "wohnen", icon: "gb7-w-a1-0075", beispiel: "Der Blick aus dem Fenster ist schön.", beispielAr: "المنظر من الشباك حلو." },
+  { id: "gb7-w-a1-0075", wort: "Blick", artikel: "der", plural: "Blicke", arabisch: "نظرة / منظر", niveau: "A1", thema: "wohnen", icon: "gb7-w-a1-0075", beispiel: "Der Blick aus dem Fenster ist schön.", beispielAr: "المنظر من النافذة جميل." },
   { id: "gb7-w-a1-0076", wort: "Bogen", artikel: "der", plural: "Bögen", arabisch: "ورقة الاستمارة / قوس", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0076", beispiel: "Füllen Sie den Bogen aus.", beispielAr: "املا الاستمارة." },
   { id: "gb7-w-a1-0077", wort: "brauchen", arabisch: "يحتاج", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0077", beispiel: "Ich brauche noch Milch.", beispielAr: "أحتاج حليبًا أيضًا." },
   { id: "gb7-w-a1-0078", wort: "breit", arabisch: "عريض", niveau: "A1", thema: "wohnen", icon: "gb7-w-a1-0078", beispiel: "Die Straße ist sehr breit.", beispielAr: "الشارع عريض جدًا." },

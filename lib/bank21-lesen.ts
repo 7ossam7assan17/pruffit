@@ -1788,7 +1788,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يرى إن الأحاديث العفوية تطلع أفكار حلوة وتساعد الموظفين الجدد.",
+        "explanation_ar": "يرى أن الأحاديث العفوية تُخرج أفكارًا جميلة وتساعد الموظفين الجدد.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

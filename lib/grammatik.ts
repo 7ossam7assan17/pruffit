@@ -1498,7 +1498,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Das ist ein interessanter Film über Ägypten.", ar: "هذا فيلم شائق عن مصر." },
       { de: "Ich trinke gern einen heißen Tee am Morgen.", ar: "أنا أحب أن أشرب شاي سخن الصباح." },
-      { de: "Sie hat ein schönes Kleid für die Hochzeit.", ar: "هي عندها فستان حلو للفرح." },
+      { de: "Sie hat ein schönes Kleid für die Hochzeit.", ar: "لديها فستان جميل للزفاف." },
       { de: "Er hat heute keine guten Nachrichten bekommen.", ar: "لم تأته أخبار جيدة اليوم." },
     ],
     uebungen: [],
