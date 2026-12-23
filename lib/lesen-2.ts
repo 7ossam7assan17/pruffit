@@ -70,7 +70,7 @@ Am Wochenende fahre ich meistens mit dem Rad an die Elbe. Hamburg ist teuer, abe
     id: "m2-b1-teil2",
     level: "B1",
     part: 2,
-    title: "B1 · Teil 2 — نص 1 من 1 — إعلانان: كورس لغة ونادي رياضي",
+    title: "B1 · Teil 2 — نص 1 من 1 — إعلانان: دورة لغة ونادي رياضي",
     instruction_ar:
       "اقرأ الإعلانين واختر الإجابة الصحيحة لكل سؤال. النصان تدريب على نمط الامتحان.",
     passage: `Anzeige A — Sprachschule Nordwind
@@ -100,7 +100,7 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
         text: "9. Was kostet der Prüfungsvorbereitungskurs?",
         options: ["a) 290 Euro", "b) 390 Euro", "c) 450 Euro"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — البلوك كورس ٤ أسابيع بـ٣٩٠ يورو.",
+        explanation_ar: "الإجابة (b) — البلوك دورة ٤ أسابيع بـ٣٩٠ يورو.",
       },
       {
         id: "m2-b1t2-q4",

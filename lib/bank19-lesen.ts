@@ -170,7 +170,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الموبايل والمحفظة كانوا في جيبه الحمد لله.",
+        "explanation_ar": "الهاتف والمحفظة كانوا في جيبه الحمد لله.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -250,7 +250,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Hundert Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "السعر تسعين يورو للكورس كله.",
+        "explanation_ar": "السعر تسعين يورو للدورة كله.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -600,7 +600,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Ab fünfzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المواعيد من الاثنان للجمعة من أربعة لتمانية بالليل.",
+        "explanation_ar": "المواعيد من الاثنين للجمعة من أربعة لتمانية بالليل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -2102,7 +2102,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الطابور يمشي أسرع مع الدفع بالموبايل.",
+        "explanation_ar": "الطابور يمشي أسرع مع الدفع بالهاتف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]

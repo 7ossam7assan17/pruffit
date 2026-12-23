@@ -258,7 +258,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ستجيبه معاها الكورس يوم الثلاثاء.",
+        "explanation_ar": "ستجيبه معاها الدورة يوم الثلاثاء.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -1275,7 +1275,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Er kostet genau zweihundert Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كورس المستوى الأول الصباحي بميتين يورو.",
+        "explanation_ar": "دورة المستوى الأول الصباحي بميتين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1287,7 +1287,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Immer am Abend zwei Wochen lang"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كورس المستوى التاني بعد الظهر لمدة أربع أسابيع.",
+        "explanation_ar": "دورة المستوى التاني بعد الظهر لمدة أربع أسابيع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1695,7 +1695,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Für Arbeitssuchende und Azubis"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الكورس موجه للباحثين عن شغل والمتدربين المهنيين.",
+        "explanation_ar": "الدورة موجهة للباحثين عن شغل والمتدربين المهنيين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3095,7 +3095,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur im Büro gegenüber an der Kasse"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدفع يتم فقط بدون كاش بالبطاقة أو الموبايل على الشاشة.",
+        "explanation_ar": "الدفع يتم فقط بدون كاش بالبطاقة أو الهاتف على الشاشة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {
@@ -3819,7 +3819,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie bleiben zehn Jahre lang öffentlich"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ملفات التدريب تتمسح تلقائيًا خلال تسعين يوم بعد الكورس.",
+        "explanation_ar": "ملفات التدريب تتمسح تلقائيًا خلال تسعين يوم بعد الدورة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

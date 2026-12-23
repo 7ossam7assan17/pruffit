@@ -538,7 +538,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Gut! Die Tagesordnung für das nächste Einstellungsgespräch liegt schon im Besprechungsraum auf dem Flipchart.",
-          "ar": "جيد! جدول أعمال مقابلة التوظيف القادمة موجود بالفعل في قاعة الاجتماعات على لوح الورق."
+          "ar": "جيد! جدول أعمال مقابلة التوظيف القادمة موجود بالفعل في قاعة الاجتماعات على لوح قلاب."
         },
         {
           "speaker": "B",
@@ -5200,7 +5200,7 @@ export const KURS_B2: KursLektion[] = [
           "Eine Rede halten"
         ],
         "optionsAr": [
-          "تقفل الموبايل",
+          "تقفل الهاتف",
           "تغير دار النشر",
           "تبعت استفسار قصير عن الشفافية",
           "تلقي كلمة"
@@ -6837,7 +6837,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "In jedem Fachbereich wird ein Weiterbildungskurs angeboten.",
-            "ar": "في كل قسم يُقدَّم كورس تطوير."
+            "ar": "في كل قسم يُقدَّم دورة تطوير."
           },
           {
             "de": "Während sie als Notarin arbeitet, studiert er weiter.",
@@ -6973,7 +6973,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Qualifizierungsmaßnahme كورس/برنامج تدريب",
+          "Qualifizierungsmaßnahme دورة/برنامج تدريب",
           "Stellenausschreibung هذا الإعلان عن الوظيفة",
           "Abschlussarbeitsthema عنوان البحث",
           ""
@@ -7252,7 +7252,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Klug! Und ohne mein Handyladegerät und die richtige Akkuanzeige im Blick gehe ich gar nicht erst aus dem Haus.",
-          "ar": "ذكي! ومن غير شاحن الموبايل وعيني على مؤشر البطارية لا أخرج أصلًا من البيت."
+          "ar": "ذكي! ومن غير شاحن الهاتف وعيني على مؤشر البطارية لا أخرج أصلًا من البيت."
         },
         ]
       },

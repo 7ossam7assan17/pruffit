@@ -665,7 +665,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Gutes Essen vom Feld"
         ],
         "correctIndex": 1,
-        "explanation_ar": "قد يضعف إرسال الموبايل ولا يوجد برنامج ترفيهي مسائي.",
+        "explanation_ar": "قد يضعف إرسال الهاتف ولا يوجد برنامج ترفيهي مسائي.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
@@ -2235,7 +2235,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Weil sie sonst brechen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأبواب العازلة للصوت تحمي باقي الكورسات من الإزعاج.",
+        "explanation_ar": "الأبواب العازلة للصوت تحمي باقي الدورات من الإزعاج.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

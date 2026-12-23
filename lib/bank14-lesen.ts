@@ -535,7 +535,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet fünf Euro pro Gerät"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تجهيز الموبايل يتم في عشر دقايق ومجاني.",
+        "explanation_ar": "تجهيز الهاتف يتم في عشر دقايق ومجاني.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1198,7 +1198,7 @@ export const BANK14_LESEN: ReadingPart[] = [
     "id": "gb14-l-a1-018",
     "level": "A1",
     "part": 3,
-    "title": "إرشادات: قواعد دخول مكتب الكورس والامتحان (اختيار من متعدد)",
+    "title": "إرشادات: قواعد دخول مكتب الدورة والامتحان (اختيار من متعدد)",
     "instruction_ar": "اقرأ النص ثم اختر الإجابة الصحيحة.",
     "passage": "Willkommen im Kursraum vier! Bitte kommen Sie immer pünktlich um neun Uhr in den Unterricht. Wenn Sie einmal krank sind, schicken Sie bitte vor dem Kurs eine kurze Nachricht an das Büro. Im Klassenzimmer sind Handys auf lautlos zu stellen. Essen dürfen Sie in der Pause im Hof, aber eine Flasche Wasser auf dem Tisch ist natürlich in Ordnung. Am Ende der Woche schreiben wir einen kleinen Test. Haben Sie Fragen? Sprechen Sie einfach unsere Lehrerin Frau Klein an.",
     "questions": [
@@ -1935,7 +1935,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer mittwochs und freitags"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مواعيد الكورس الجديد الأربعاء والجمعة من سبعة لتمانية بالليل.",
+        "explanation_ar": "مواعيد الدورة الجديدةة الأربعاء والجمعة من سبعة لتمانية بالليل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2121,7 +2121,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er dauert vier ganze Wochen lang"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كورس عطلة نهاية الأسبوع مدته يومين فقط (٧ و٨ نوفمبر).",
+        "explanation_ar": "دورة عطلة نهاية الأسبوع مدته يومين فقط (٧ و٨ نوفمبر).",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

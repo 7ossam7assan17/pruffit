@@ -537,7 +537,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "طلبت رسالة نصية على الموبايل.",
+        "explanation_ar": "طلبت رسالة نصية على الهاتف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -2739,7 +2739,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Acht Wochen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الكورس مدته ست أسابيع فقط.",
+        "explanation_ar": "الدورة مدتها ست أسابيع فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2751,7 +2751,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Eine Prüfung im Büro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكورس للمبتدئين تمامًا من الصفر.",
+        "explanation_ar": "الدورة للمبتدئين تمامًا من الصفر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3207,7 +3207,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Man muss trotzdem zahlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو الكورس اتلغى بسبب قلة العدد الفلوس ترجع كاملة.",
+        "explanation_ar": "لو الدورة أُلغيت بسبب قلة العدد الفلوس ترجع كاملة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

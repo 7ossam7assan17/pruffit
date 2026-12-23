@@ -4,7 +4,7 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const BANK7_WORTSCHATZ: Wortbild[] = [
-  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الكورس من يوم الاثنان." },
+  { id: "gb7-w-a1-0001", wort: "ab", arabisch: "من (بداية وقت أو مكان)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0001", beispiel: "Der Kurs ist ab Montag.", beispielAr: "الدورة من يوم الاثنان." },
   { id: "gb7-w-a1-0002", wort: "aber", arabisch: "فقط / لكن", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0002", beispiel: "Ich komme, aber ich bin spät.", beispielAr: "سآتي، لكن ستأخر." },
   { id: "gb7-w-a1-0003", wort: "abfahren", arabisch: "يمشي / يقوم (قطر أو باص)", niveau: "A1", thema: "verkehr", icon: "gb7-w-a1-0003", beispiel: "Der Zug fährt um acht Uhr ab.", beispielAr: "يقلع القطار الساعة الثامنة." },
   { id: "gb7-w-a1-0004", wort: "abgeben", arabisch: "يسلّم (ورقة أو شيء)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0004", beispiel: "Sie müssen das Formular hier abgeben.", beispielAr: "يجب أن تسلّم الاستمارة هنا." },
@@ -24,7 +24,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0018", wort: "ankommen", arabisch: "يوصل", niveau: "A1", thema: "reisen", icon: "gb7-w-a1-0018", beispiel: "Der Zug kommt um zehn an.", beispielAr: "القطر يوصل الساعة عشرة." },
   { id: "gb7-w-a1-0019", wort: "ankreuzen", arabisch: "يعلّم في المربع (اختيار)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0019", beispiel: "Kreuzen Sie die richtige Antwort an.", beispielAr: "ضع علامة على الإجابة الصحيحة." },
   { id: "gb7-w-a1-0020", wort: "anmachen", arabisch: "يشغّل (نور أو جهاز)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0020", beispiel: "Mach bitte das Licht an.", beispielAr: "شغّل النور لو سمحت." },
-  { id: "gb7-w-a1-0021", wort: "anmelden", arabisch: "يسجّل نفسه (في كورس أو موعد)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0021", beispiel: "Ich melde mich für den Kurs an.", beispielAr: "أنا هسجّل في الكورس." },
+  { id: "gb7-w-a1-0021", wort: "anmelden", arabisch: "يسجّل نفسه (في دورة أو موعد)", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0021", beispiel: "Ich melde mich für den Kurs an.", beispielAr: "أنا هسجّل في الدورة." },
   { id: "gb7-w-a1-0022", wort: "Anrede", artikel: "die", plural: "Anreden", arabisch: "صيغة المخاطبة في الخطاب", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0022", beispiel: "Schreiben Sie die Anrede groß.", beispielAr: "اكتب صيغة المخاطبة بحرف كبير." },
   { id: "gb7-w-a1-0023", wort: "anrufen", arabisch: "يتصل بالتليفون", niveau: "A1", thema: "telefon", icon: "gb7-w-a1-0023", beispiel: "Ich rufe dich später an.", beispielAr: "سأتصل بك لاحقًا." },
   { id: "gb7-w-a1-0024", wort: "Ansage", artikel: "die", plural: "Ansagen", arabisch: "إعلان / بيان بالميكروفون", niveau: "A1", thema: "verkehr", icon: "gb7-w-a1-0024", beispiel: "Die Ansage im Bahnhof war laut.", beispielAr: "الإعلان في المحطة كان عالي." },

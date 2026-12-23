@@ -51,9 +51,9 @@ export const WORTBILDER_EXTRA: Wortbild[] = [
   { id: "bescheid", wort: "Bescheid", artikel: "der", plural: "Bescheide", arabisch: "قرار رسمي", niveau: "B2", thema: "amt", icon: "brief", beispiel: "Der Bescheid kam nach drei Wochen per Post.", beispielAr: "القرار وصل بعد ثلاث أسابيع بالبريد." },
 
 
-  { id: "stunde", wort: "Stunde", artikel: "die", plural: "Stunden", arabisch: "ساعة (مدة)", niveau: "A2", thema: "schule", icon: "uhr", beispiel: "Der Kurs dauert zwei Stunden.", beispielAr: "الكورس يستغرق ساعتين." },
+  { id: "stunde", wort: "Stunde", artikel: "die", plural: "Stunden", arabisch: "ساعة (مدة)", niveau: "A2", thema: "schule", icon: "uhr", beispiel: "Der Kurs dauert zwei Stunden.", beispielAr: "الدورة تستغرق ساعتين." },
   { id: "lehrbuch", wort: "Lehrbuch", artikel: "das", plural: "Lehrbücher", arabisch: "كتاب المنهج", niveau: "A2", thema: "schule", icon: "heft", beispiel: "Das Lehrbuch kostet fünfundzwanzig Euro.", beispielAr: "كتاب المنهج بـ٢٥ يورو." },
-  { id: "grammatik-wort", wort: "Grammatik", artikel: "die", plural: "Grammatiken", arabisch: "قواعد", niveau: "A2", thema: "schule", icon: "tafel", beispiel: "Die Grammatik im B1-Kurs ist nicht schwer.", beispielAr: "القواعد في كورس B1 ليست صعبة." },
+  { id: "grammatik-wort", wort: "Grammatik", artikel: "die", plural: "Grammatiken", arabisch: "قواعد", niveau: "A2", thema: "schule", icon: "tafel", beispiel: "Die Grammatik im B1-Kurs ist nicht schwer.", beispielAr: "القواعد في دورة B1 ليست صعبة." },
 
   { id: "besuch", wort: "Besuch", artikel: "der", plural: "Besuche", arabisch: "زيارة", niveau: "A2", thema: "alltag", icon: "person", beispiel: "Wir bekommen am Sonntag Besuch.", beispielAr: "عندنا زيارة يوم الأحد." },
   { id: "putzmittel", wort: "Putzmittel", artikel: "das", plural: "Putzmittel", arabisch: "منظف", niveau: "A2", thema: "alltag", icon: "putzmittel", beispiel: "Die Putzmittel stehen unter der Spüle.", beispielAr: "المنظفات واقفة تحت الحوض." },

@@ -1206,7 +1206,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Jeden Freitag um zehn Uhr morgens"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كورس المستوى الأول يوم الإثنين والأربعاء الصبح.",
+        "explanation_ar": "دورة المستوى الأول يوم الإثنين والأربعاء الصبح.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1906,7 +1906,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Immer dienstags von sechs bis acht"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الكورس كل ثلاثاء من ستة لتمانية مساءً.",
+        "explanation_ar": "الدورة كل ثلاثاء من ستة لتمانية مساءً.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1954,7 +1954,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur ein Studium in Medien hilft"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الإعلان واضح إن الكورس من غير أي خبرة سابقة.",
+        "explanation_ar": "الإعلان واضح إن الدورة من غير أي خبرة سابقة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]
@@ -3096,7 +3096,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Für kleine Toaster oder Kaffeekocher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفيش مسموحة فقط للموبايلات والتابلت واللابتوب.",
+        "explanation_ar": "الفيش مسموحة فقط للهواتف والتابلت واللابتوب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -644,7 +644,7 @@ Die Schule behält sich vor, den Kurs bei weniger als acht Anmeldungen abzusagen
           "c) wenn man die Prüfung nicht besteht",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الاسترداد الكامل فقط لو المدرسة ألغت الكورس لقلة العدد، والتحويل لكورس تاني عليه رسوم ٢٠ يورو.",
+        explanation_ar: "الإجابة (b) — الاسترداد الكامل فقط لو المدرسة ألغت الدورة لقلة العدد، والتحويل لدورة تاني عليه رسوم ٢٠ يورو.",
       },
     ],
   },

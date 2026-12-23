@@ -169,7 +169,7 @@ export const KURS_A1: KursLektion[] = [
     dialoge: [
       {
         titelDe: "An der Rezeption",
-        titelAr: "الحوار ١ — استقبال الكورس",
+        titelAr: "الحوار ١ — استقبال الدورة",
         bild: "/szenen/a1-01a.webp",
         zeilen: [
         { speaker: "A", de: "Guten Morgen! Ich bin Leila Hassan.", ar: "صباح الخير! أنا ليلى حسن." },
@@ -190,7 +190,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Guten Tag! Ich bin wieder da.", ar: "نهارك سعيد! أنا رجعت." },
         { speaker: "B", de: "Hallo Frau Hassan. Wie war der erste Tag?", ar: "أهلاً يا مدام حسن. أول يوم كان كيف؟" },
         { speaker: "A", de: "Gut, aber schnell.", ar: "جيد، لكن سريع." },
-        { speaker: "B", de: "Morgen beginnt der Kurs um zehn.", ar: "غدًا الكورس يبدأ الساعة عشرة." },
+        { speaker: "B", de: "Morgen beginnt der Kurs um zehn.", ar: "غدًا الدورة تبدأ الساعة عشرة." },
         { speaker: "A", de: "Danke. Muss ich das Buch mitbringen?", ar: "شكراً. لازم أجيب الكتاب؟" },
         { speaker: "B", de: "Ja, und ein Heft.", ar: "نعم، ودفتر." },
         { speaker: "A", de: "Gut. Bis morgen!", ar: "تمام. أشوفك غدًا!" },
@@ -615,17 +615,17 @@ export const KURS_A1: KursLektion[] = [
     id: "a1-07",
     slug: "a1-07-schule-und-kurs",
     nummer: 7,
-    titelAr: "الدراسة والكورس",
+    titelAr: "الدراسة والدورة",
     titelDe: "Schule und Kurs",
     kern: ["Aufgabe", "Buch", "Buchstabe", "Klasse", "Kurs", "Lehrer", "Papier", "Papiere", "Prüfung", "Schule", "Studium", "Unterricht", "Wiederhören", "Wort", "antworten", "aufhören", "fragen", "gehören", "hören", "lernen"],
     extra: ["lesen", "sprechen", "Glas", "Lokal", "Preis", "Sehenswürdigkeit", "Wiedersehen", "anfangen", "beide", "dein-", "einsteigen", "finden"],
     dialoge: [
       {
         titelDe: "Im Kurs",
-        titelAr: "الحوار ١ — في الكورس",
+        titelAr: "الحوار ١ — في الدورة",
         bild: "/szenen/a1-07a.webp",
         zeilen: [
-        { speaker: "A", de: "Guten Morgen! Wann fängt der Deutschkurs heute an?", ar: "صباح الخير! كورس الألماني يبدأ متى اليوم؟" },
+        { speaker: "A", de: "Guten Morgen! Wann fängt der Deutschkurs heute an?", ar: "صباح الخير! دورة الألماني يبدأ متى اليوم؟" },
         { speaker: "B", de: "Um neun Uhr. Wir haben heute eine wichtige Aufgabe im Buch.", ar: "الساعة تسعة. عندنا اليوم تمرين مهم في الكتاب." },
         { speaker: "A", de: "Macht ihr auch eine Prüfung am Ende vom Kurs?", ar: "هل ستجرون امتحانًا أيضًا في آخر الدورة؟" },
         { speaker: "B", de: "Ja, nächste Woche! Unser Lehrer übt oft das Sprechen mit uns.", ar: "نعم، الأسبوع القادم! مدرسنا يتمرن معنا كثيرًا على الكلام." },
@@ -652,7 +652,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعلين المنفصلين anfangen (يبدأ) و aufhören (ينتهي) يتقسموا في الجملة.", beispiele: [{ de: "Unser Kurs fängt um acht Uhr an.", ar: "كورسنا يبدأ الساعة ثمانية." }, { de: "Die Schule hört um zwei Uhr auf.", ar: "المدرسة تخلص الساعة اثنين." }] },
+      { punktAr: "الفعلين المنفصلين anfangen (يبدأ) و aufhören (ينتهي) يتقسموا في الجملة.", beispiele: [{ de: "Unser Kurs fängt um acht Uhr an.", ar: "دورةنا يبدأ الساعة ثمانية." }, { de: "Die Schule hört um zwei Uhr auf.", ar: "المدرسة تخلص الساعة اثنين." }] },
       { punktAr: "الأفعال lesen و sprechen تغيّر حرف العلة مع du و er/sie.", beispiele: [{ de: "Du liest das Buch sehr schnell.", ar: "أنت تقرأ الكتاب بسرعة جدًا." }, { de: "Er spricht schon sehr gut Deutsch.", ar: "هو يتكلم الألمانية جيدًا جدًا بالفعل." }] },
       { punktAr: "أداة الملكية dein تأخذ e مع المؤنث والجمع (deine Papiere).", beispiele: [{ de: "Ist das dein Buch hier?", ar: "هذا كتابك هنا؟" }, { de: "Wo sind deine Papiere bitte?", ar: "أين أوراقك لو سمحت؟" }] },
       { punktAr: "كلمة Klasse وكلمة Kurs نستخدمها لمجموعة الدراسة، و Lehrer للمدرس.", beispiele: [{ de: "Alle Schüler in der Klasse hören zu.", ar: "كل الطلبة في الفصل يسمعوا." }, { de: "Der Preis vom Kurs ist gut.", ar: "سعر الدورة جيد." }] },
@@ -860,7 +860,7 @@ export const KURS_A1: KursLektion[] = [
     fragen: [
       { q: "Mit den ___ sehen wir die Welt.", options: ["Haaren", "Armen", "Augen", "Händen"], optionsAr: ["الشعر (حالة الجر)", "الدراعات (حالة الجر)", "العينين", "الإيدين (حالة الجر)"], correct: 2, whyWrong: ["هذا الشعر", "هذه الدراعات", "", "هذه الإيدين"], typ: "wort" },
       { q: "Wenn der Körper sehr heiß ist, hat man ___.", options: ["Meer", "Gruß", "Stock", "Fieber"], optionsAr: ["البحر", "تحية", "الدور", "حرارة"], correct: 3, whyWrong: ["هذا البحر", "هذه التحية", "هذا الدور", ""], typ: "wort" },
-      { q: "Ich gehe zum ___, weil ich krank bin.", options: ["Arzt", "Handy", "Mund", "Bauch"], optionsAr: ["الدكتور", "الموبايل", "البق", "البطن"], correct: 0, whyWrong: ["", "هذا الموبايل", "هذا البوق", "هذه البطن"], typ: "wort" },
+      { q: "Ich gehe zum ___, weil ich krank bin.", options: ["Arzt", "Handy", "Mund", "Bauch"], optionsAr: ["الدكتور", "الهاتف", "البق", "البطن"], correct: 0, whyWrong: ["", "هذا الهاتف", "هذا البوق", "هذه البطن"], typ: "wort" },
       { q: "Nach viel Arbeit bin ich sehr ___ und möchte schlafen.", options: ["herzlich", "fremd", "müde", "klein"], optionsAr: ["بكل قلبي", "غريب", "متعب", "صغير"], correct: 2, whyWrong: ["هذه من القلب", "هذه غريب", "", "هذه معناها صغير"], typ: "wort" },
       { q: "Meine beiden Arme ___ mir weh.", options: ["tue", "tut", "tust", "tun"], optionsAr: ["أعمل (أنا)", "يعمل (هو)", "تعمل (أنت)", "توجع (هم)"], correct: 3, whyWrong: ["هذه لـ ich", "هذه للمفرد", "هذه لـ du", ""], typ: "regel" },
       { q: "Ich wohne ___ einem Jahr am Meer.", options: ["seit", "für", "vor", "ohne"], optionsAr: ["من", "لـ", "من (مع Angst)", "من غير"], correct: 0, whyWrong: ["", "هذه لأجل", "هذه معناها قبل", "هذه بدون"], typ: "regel" },
@@ -1126,7 +1126,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Heute ___ es in München zwanzig Grad.", options: ["geben", "gibst", "gebe", "gibt"], optionsAr: ["يدّي", "تصرف (أنت)", "أصرف (أنا)", "يوجد (موجود)"], correct: 3, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف du", "هذا تصريف ich", ""], typ: "regel" },
       { q: "Der Weg führt ___ den kleinen Park.", options: ["durch", "bis", "in", "wie"], optionsAr: ["من خلال / عبر", "حتى", "في", "مثل (تساوي)"], correct: 0, whyWrong: ["", "durch معناها من خلال وتأخذ Akkusativ", "هذه حتى", "هذه في"], typ: "regel" },
       { q: "Wie viele Grad sind es in Hamburg?", options: ["Fünfundzwanzig Grad", "Null Grad", "Acht Grad", "Zehn Grad"], optionsAr: ["خمسة وعشرين درجة", "صفر درجة", "تمان درجات", "عشر درجات"], correct: 2, whyWrong: ["25 درجة هذه عند الشخص A", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
-      { q: "Was möchte Person B vor dem Besuch reparieren?", options: ["Den Tisch", "Sein Auto", "Sein Fahrrad", "Sein Handy"], optionsAr: ["الترابيزة (منصوب)", "عربيته", "عجّلته", "موبايله"], correct: 2, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول عجلته", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
+      { q: "Was möchte Person B vor dem Besuch reparieren?", options: ["Den Tisch", "Sein Auto", "Sein Fahrrad", "Sein Handy"], optionsAr: ["الترابيزة (منصوب)", "عربيته", "عجّلته", "هاتفه"], correct: 2, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول عجلته", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'du'-Form von 'geben'?", options: ["geben", "gibst", "gibt", "gebst"], optionsAr: ["يدّي", "تعطي (أنت)", "يصرف (هو)", "صيغة غير موجودة"], correct: 1, whyWrong: ["هذا تصريف wir/sie", "", "هذا تصريف er/es", "تغيير حرف العلة لـ i مع du"], typ: "verb" },
     ],
   },
@@ -1221,7 +1221,7 @@ export const KURS_A1: KursLektion[] = [
       },
       {
         titelDe: "Nachrichten auf dem Handy",
-        titelAr: "الحوار ٢ — رسايل على الموبايل",
+        titelAr: "الحوار ٢ — رسايل على الهاتف",
         bild: "/szenen/a1-16b.webp",
         zeilen: [
         { speaker: "A", de: "Hast du meine Nachricht gelesen?", ar: "قريت الرسالة تاعتي؟" },
@@ -1239,7 +1239,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "الأفعال المنفصلة anrufen و ausfüllen و anklicken تتقسم في الجملة العادية.", beispiele: [{ de: "Ich rufe dich morgen früh an.", ar: "سكلمك غدًا الصباح." }, { de: "Füllen Sie bitte alles hier aus.", ar: "املأ كل شيء هنا لو سمحت." }] },
       { punktAr: "الفعل المساعد dürfen معناه مسموح، وتصريفه مع ich و er هو darf.", beispiele: [{ de: "Darf ich hier den Computer benutzen?", ar: "مسموح أستخدم الكمبيوتر هنا؟" }, { de: "Man darf hier nicht telefonieren.", ar: "غير مسموح بالكلام في الهاتف هنا." }] },
       { punktAr: "الفرق بين noch (ما زال) و schon (بالفعل).", beispiele: [{ de: "Bist du schon im Internet?", ar: "هل دخلت الإنترنت بالفعل؟" }, { de: "Nein, mein Computer ist noch aus.", ar: "لا، حاسوبي ما زال مغلقًا." }] },
-      { punktAr: "فعل gefallen يأخذ Dativ، ومعناه يعجب.", beispiele: [{ de: "Dieses Thema gefällt mir sehr gut.", ar: "هذا الموضوع يعجبني جدًا." }, { de: "Wie gefällt dir unser neuer Kurs?", ar: "ما رأيك في كورسنا الجديد؟" }] },
+      { punktAr: "فعل gefallen يأخذ Dativ، ومعناه يعجب.", beispiele: [{ de: "Dieses Thema gefällt mir sehr gut.", ar: "هذا الموضوع يعجبني جدًا." }, { de: "Wie gefällt dir unser neuer Kurs?", ar: "ما رأيك في دورةنا الجديد؟" }] },
     ],
     konjugation: [
       { verb: "anrufen", ich: "rufe an", du: "rufst an", er: "ruft an", wir: "rufen an", ihr: "ruft an", sie: "rufen an" },

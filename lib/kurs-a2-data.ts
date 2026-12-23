@@ -200,17 +200,17 @@ export const KURS_A2: KursLektion[] = [
     id: "a2-04",
     slug: "a2-04-schule-und-kurse",
     nummer: 4,
-    titelAr: "التعليم والكورسات",
+    titelAr: "التعليم والدورات",
     titelDe: "Schule und Kurse",
     kern: ["Kurs", "Prüfung", "Schule", "Studium", "Universität", "Zeugnis", "teilnehmen", "Ball", "Banane", "Band", "Basketball", "Baum", "Bekannte", "Berg", "Bescheid", "Besuch", "Bett", "Bier", "Bild", "Birne"],
     extra: ["Blatt", "Bleistift", "Blume", "Bluse", "Bohne", "Brief", "Briefmarke", "Brille", "Brot", "Brötchen"],
     dialoge: [
       {
         titelDe: "Schule und Kurse",
-        titelAr: "الحوار ١ — الكورس والامتحان",
+        titelAr: "الحوار ١ — الدورة والامتحان",
         bild: "/szenen/a2-04a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Mona! Nimmst du nächste Woche am neuen Kurs teil?", ar: "أهلًا يا منى! هل ستشاركين الأسبوع القادم في الدورة الجديدة؟" },
+        { speaker: "A", de: "Hallo Mona! Nimmst du nächste Woche am neuen Kurs teil?", ar: "أهلًا يا منى! هل ستشاركين الأسبوع القادم في الدورة الجديدةةة؟" },
         { speaker: "B", de: "Ja! Ich bereite mich schon auf die Prüfung in der Schule vor.", ar: "نعم! أجهز نفسي بالفعل للامتحان في المدرسة." },
         { speaker: "A", de: "Super! Willst du später ein Studium an der Universität machen?", ar: "ممتاز! هل تريدين أن تدرسي في الجامعة بعد ذلك؟" },
         { speaker: "B", de: "Auf jeden Fall! Dafür brauche ich ein sehr gutes Zeugnis.", ar: "بكل تأكيد! لذلك أحتاج شهادة جيدة جدًا." },
@@ -237,7 +237,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعل المنفصل teilnehmen يأتي دايماً مع حرف الجر an + Dativ.", beispiele: [{ de: "Ich nehme an einem Deutschkurs teil.", ar: "أنا مشارك في كورس ألماني." }, { de: "Nimmst du morgen am Test teil?", ar: "ستشارك غدًا في الاختبار؟" }] },
+      { punktAr: "الفعل المنفصل teilnehmen يأتي دايماً مع حرف الجر an + Dativ.", beispiele: [{ de: "Ich nehme an einem Deutschkurs teil.", ar: "أنا مشارك في دورة ألمانية." }, { de: "Nimmst du morgen am Test teil?", ar: "ستشارك غدًا في الاختبار؟" }] },
       { punktAr: "كلمات الأكل والشرب الشائعة تُجمع هكذا: Banane → Bananen، Birne → Birnen، Brötchen → Brötchen.", beispiele: [{ de: "Auf dem Tisch liegen frische Brötchen.", ar: "على الطاولة خبز طازج." }, { de: "Er kauft Bohnen und frisches Brot.", ar: "هو يشتري فاصوليا وعيش طازة." }] },
       { punktAr: "تعبير Bescheid geben معناه يدي خبر أو يبلغ.", beispiele: [{ de: "Gib mir bitte kurz Bescheid.", ar: "اديني خبر بسرعة لو سمحت." }, { de: "Er gibt uns wegen dem Besuch Bescheid.", ar: "هو يدينا خبر بخصوص الزيارة." }] },
       { punktAr: "جمع أسماء الدراسة: Schule → Schulen، Prüfung → Prüfungen، Zeugnis → Zeugnisse.", beispiele: [{ de: "Viele Studenten bestehen die Prüfungen gut.", ar: "طلاب كثيرون ينجحون في الامتحانات جيدًا." }, { de: "Das Zeugnis liegt auf dem Bett.", ar: "الشهادة محطوطة على السرير." }] },
@@ -595,7 +595,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ١ — المكالمة الفايتة",
         bild: "/szenen/a2-10a.webp",
         zeilen: [
-        { speaker: "A", de: "Hallo Omar! Hast du gestern meinen Anruf auf dem Handy gesehen?", ar: "أهلاً يا عمر! شفت مكالمتي على الموبايل أمس؟" },
+        { speaker: "A", de: "Hallo Omar! Hast du gestern meinen Anruf auf dem Handy gesehen?", ar: "أهلاً يا عمر! شفت مكالمتي على الهاتف أمس؟" },
         { speaker: "B", de: "Tut mir leid, mein Computer und das Internet waren aus!", ar: "لا بأس، كمبيوتري والنت كانوا مقفولين!" },
         { speaker: "A", de: "Kein Problem! Ich habe dir danach eine Nachricht geschickt.", ar: "لا مشكلة! أرسلت لك رسالة بعدها." },
         { speaker: "B", de: "Danke! Ich konnte leider mein Passwort für die Homepage nicht finden.", ar: "شكرًا! للأسف لم أستطع أن أجد كلمة المرور للموقع." },
@@ -640,7 +640,7 @@ export const KURS_A2: KursLektion[] = [
       { q: "Ich ___ meinen Kollegen sofort zurück.", options: ["rufen", "rufe", "rufst", "ruft"], optionsAr: ["نكلم (نحن)", "أكلّم (أنا)", "تكلم (أنت)", "يكلم (هو)"], correct: 1, whyWrong: ["الفاعل ich فالتصريف rufe", "", "الفاعل ich فالتصريف rufe", "الفاعل ich فالتصريف rufe"], typ: "regel" },
       { q: "Er hat gestern mit seinem Bruder ___.", options: ["telefoniert", "telefonieren", "getelefoniert", "telefonierte"], optionsAr: ["اتكلم بالتليفون (تصريف تالت)", "مصدر", "صيغة غلط", "ماضي بسيط"], correct: 0, whyWrong: ["", "الأفعال المنتهية بـ -ieren لا تأخذ ge", "الأفعال المنتهية بـ -ieren لا تأخذ ge", "الأفعال المنتهية بـ -ieren لا تأخذ ge"], typ: "regel" },
       { q: "Wir telefonieren oft ___ unseren Freunden.", options: ["mit", "nach", "für", "bei"], optionsAr: ["مع", "بعد/إلى", "لأجل", "عند"], correct: 0, whyWrong: ["", "telefonieren يأخذ mit + Dativ", "telefonieren يأخذ mit + Dativ", "telefonieren يأخذ mit + Dativ"], typ: "regel" },
-      { q: "Warum hat Omar den Anruf nicht gesehen?", options: ["Computer und Internet waren aus", "Er war im Urlaub", "Er hat geschlafen", "Sein Handy war weg"], optionsAr: ["الكمبيوتر والنت كانوا مقفولين", "كان في إجازة", "كان نايم", "موبايله ضاع"], correct: 0, whyWrong: ["", "الحوار يقول waren aus", "الحوار يقول waren aus", "الحوار يقول waren aus"], typ: "dialog" },
+      { q: "Warum hat Omar den Anruf nicht gesehen?", options: ["Computer und Internet waren aus", "Er war im Urlaub", "Er hat geschlafen", "Sein Handy war weg"], optionsAr: ["الكمبيوتر والنت كانوا مقفولين", "كان في إجازة", "كان نايم", "هاتفه ضاع"], correct: 0, whyWrong: ["", "الحوار يقول waren aus", "الحوار يقول waren aus", "الحوار يقول waren aus"], typ: "dialog" },
       { q: "Wer kocht bei Omar auf dem Herd?", options: ["Seine Chefin", "Sein Bruder", "Sein Nachbar", "Seine Mutter"], optionsAr: ["مديرته", "أخوه", "جاره", "أمه"], correct: 1, whyWrong: ["الحوار يقول mein Bruder kocht", "", "الحوار يقول mein Bruder kocht", "الحوار يقول mein Bruder kocht"], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'telefonieren'?", options: ["telefonierst", "telefoniere", "telefoniert", "telefonieren"], optionsAr: ["تتكلم (أنت)", "تكلم (أنا)", "يتكلم هاتف (هو)", "نتكلم (نحن)"], correct: 2, whyWrong: ["هذا تصريف du", "هذا تصريف ich", "", "هذا تصريف wir/sie"], typ: "verb" },
     ],
@@ -751,7 +751,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعل المنفصل kennenlernen في المضارع: lernt kennen، وفي الماضي التام: hat kennengelernt.", beispiele: [{ de: "Ich lerne hier viele nette Leute kennen.", ar: "تتعرف هنا على أناس لطفاء كثيرين." }, { de: "Wir haben uns im Kurs kennengelernt.", ar: "اتعرفنا على بعض في الكورس." }] },
+      { punktAr: "الفعل المنفصل kennenlernen في المضارع: lernt kennen، وفي الماضي التام: hat kennengelernt.", beispiele: [{ de: "Ich lerne hier viele nette Leute kennen.", ar: "تتعرف هنا على أناس لطفاء كثيرين." }, { de: "Wir haben uns im Kurs kennengelernt.", ar: "اتعرفنا على بعض في الدورة." }] },
       { punktAr: "الفرق بين kennen (يعرف شخص/مكان) و kennenlernen (يتعرف لأول مرة).", beispiele: [{ de: "Ich kenne diesen netten Freund schon lange.", ar: "أعرف هذا الصاحب اللطيف منذ زمن." }, { de: "Er möchte seine Nachbarin kennenlernen.", ar: "هو يريد أن يتعرف على جارته." }] },
       { punktAr: "في الماضي التام لفعل heiraten نستخدم haben مع ge- في الآخر.", beispiele: [{ de: "Mein Bruder hat seine Partnerin geheiratet.", ar: "أخويا اتجوز شريكته." }, { de: "Sie haben im letzten Mai geheiratet.", ar: "هما تزوجا في مايو الماضي." }] },
       { punktAr: "جمع أسماء العلاقات والملابس: Freunde، Freundinnen، Familien، Kleider.", beispiele: [{ de: "Die Kinder spielen im Kindergarten gern.", ar: "الأطفال يحبوا يلعبوا في الحضانة." }, { de: "Sie interessiert sich für Kultur und Kunst.", ar: "هي مهتمة بالثقافة والفن." }] },

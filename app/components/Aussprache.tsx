@@ -224,7 +224,7 @@ export default function Aussprache({
         <div className="mt-2">
           <p className="text-xs text-red-600">{error}</p>
           <label className="mt-2 inline-flex min-h-11 cursor-pointer items-center rounded-xl border border-[var(--line)] bg-white px-4 text-xs font-bold text-[var(--green)]">
-            أو سجّل من مسجل الموبايل
+            أو سجّل من مسجل الهاتف
             <input
               type="file"
               accept="audio/*"
@@ -246,7 +246,7 @@ export default function Aussprache({
             <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
               <li>لو اللينك مفتوح من واتساب أو انستجرام: اضغط «…» واختار «افتح في Safari».</li>
               <li>في Safari دوس على «aA» جنب العنوان، ثم «إعدادات الموقع»، ثم الميكروفون، واختار «اسمح».</li>
-              <li>إن لم تجدها: إعدادات الموبايل → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
+              <li>إن لم تجدها: إعدادات الهاتف → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
               <li>بعد السماح اعمل refresh للصفحة، ثم اضغط «سجّل نطقك» تاني.</li>
             </ol>
           </details>

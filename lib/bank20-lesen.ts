@@ -29,7 +29,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تُعقد الدورة يومي الاثنين والأربعاء، أي مرتين في الأسبوع.",
+        "explanation_ar": "تُعقد الدورة يومية الاثنين والأربعاء، أي مرتين في الأسبوع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -40,7 +40,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكورس يبدأ الساعة ١٨ وينتهي الساعة ٢٠، وليس يبدأ ٢٠.",
+        "explanation_ar": "الدورة تبدأ الساعة ١٨ وينتهي الساعة ٢٠، وليس يبدأ ٢٠.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -349,7 +349,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Für echte Anfänger"
         ],
         "correctIndex": 2,
-        "explanation_ar": "العنوان يوضح إن الكورس مخصص للمبتدئين.",
+        "explanation_ar": "العنوان يوضح إن الدورة مخصص للمبتدئين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -361,7 +361,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Sechs volle Wochen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مدة الكورس المذكورة بالنص هي أربعة أسابيع.",
+        "explanation_ar": "مدة الدورة المذكورة بالنص هي أربعة أسابيع.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1217,7 +1217,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Es am Eingang abgeben"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يجب إغلاق الموبايل أو وضعه على الصامت قبل الفيلم.",
+        "explanation_ar": "يجب إغلاق الهاتف أو وضعه على الصامت قبل الفيلم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -2037,7 +2037,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Über die Handy-App"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تعمل كل التحويلات بسهولة من تطبيق الموبايل.",
+        "explanation_ar": "تعمل كل التحويلات بسهولة من تطبيق الهاتف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -3235,7 +3235,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Aufstehen und etwas trinken"
         ],
         "correctIndex": 2,
-        "explanation_ar": "يفضل الوقوف أو شرب ماء أو النظر من الشباك بدلًا من الموبايل.",
+        "explanation_ar": "يفضل الوقوف أو شرب ماء أو النظر من الشباك بدلًا من الهاتف.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

@@ -416,7 +416,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "أفعال تأتي بحرف جر ثابت وحالة محددة: warten auf + Akk، sich freuen über + Akk، teilnehmen an + Dat.",
     beispiele: [
       { de: "Ich warte auf den Bus.", ar: "أنا مستني الباص." },
-      { de: "Sie nimmt an dem Kurs teil.", ar: "هي تشارك في الكورس." },
+      { de: "Sie nimmt an dem Kurs teil.", ar: "هي تشارك في الدورة." },
     ],
     uebungen: [
       u("verbprep-1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "von"], 0, "sich freuen auf + Akk (ترقّب شيء قادم)."),
@@ -928,7 +928,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich kaufe einen neuen Mantel für den Winter.", ar: "أنا بشتري بالطو جديد للشتا." },
       { de: "Sie sucht den Schlüssel für ihre Wohnung.", ar: "هي تدور على مفتاح شقتها." },
-      { de: "Kennst du ihn aus dem Deutschkurs?", ar: "تعرفه من كورس الألماني؟" },
+      { de: "Kennst du ihn aus dem Deutschkurs?", ar: "تعرفه من دورة الألماني؟" },
       { de: "Wir trinken jeden Morgen eine Tasse Kaffee.", ar: "نحن نشرب فنجان قهوة كل يوم الصباح." },
     ],
     uebungen: [],
@@ -1212,7 +1212,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "هذا الماضي البسيط زمن الحكايات المكتوبة والرسائل الرسمية والأخبار. الأفعال المنتظمة تأخذ علامة الماضي البسيط بعد جذر الفعل، أما الأفعال الشاذة فيتغير حرف العلة فيها ودون نهاية مع المتكلم والغائب المفرد. الفخ الأكبر أن يخلط الناس بين نهايات المضارع والماضي أو يضيفوا علامة المنتظم لفعل شاذ.",
     beispiele: [
       { de: "Er machte die Tür leise hinter sich zu.", ar: "هو قفل الباب بهدوء وراه." },
-      { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا الكافيه بعد الكورس." },
+      { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا الكافيه بعد الدورة." },
       { de: "Meine Schwester schrieb mir eine lange Nachricht.", ar: "أختي كتبتلي رسالة طويلة." },
       { de: "Früher wohnten unsere Großeltern in Tanta.", ar: "زمان جدودي كانوا ساكنين في طنطا." },
     ],
@@ -1424,7 +1424,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich stelle die Vase auf den Balkon.", ar: "أنا بحط الفازة على البلكونة." },
       { de: "Die Vase steht schon auf dem Balkon.", ar: "الفازة موضوعة بالفعل على الشرفة." },
       { de: "Er legt sein Handy neben das Buch.", ar: "هو يضع هاتفه جنب الكتاب." },
-      { de: "Das Handy liegt neben dem Buch.", ar: "الموبايل موجود جنب الكتاب." },
+      { de: "Das Handy liegt neben dem Buch.", ar: "الهاتف موجود جنب الكتاب." },
     ],
     uebungen: [],
   },

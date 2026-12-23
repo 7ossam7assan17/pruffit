@@ -211,7 +211,7 @@ Bohrmaschinen, Sägen und Leitern können Sie bei uns tageweise leihen. Eine Boh
         text: "4. Sie möchten lernen, wie man selbst Brot backt.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C", "d) Anzeige D", "e) Anzeige E", "f) Anzeige F", "g) Anzeige G"],
         correctIndex: 3,
-        explanation_ar: "الإجابة (D) — كورس عيش يوم السبت، والمكونات داخلة في السعر.",
+        explanation_ar: "الإجابة (D) — دورة عيش يوم السبت، والمكونات داخلة في السعر.",
       },
       {
         id: "x3-b1-t3-q5",

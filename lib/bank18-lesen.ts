@@ -761,7 +761,7 @@ export const BANK18_LESEN: ReadingPart[] = [
     "id": "gb18-l-a1-012",
     "level": "A1",
     "part": 3,
-    "title": "رسالة: تذكير بإجراءات أول يوم في كورس السباحة (اختيار من متعدد)",
+    "title": "رسالة: تذكير بإجراءات أول يوم في دورة السباحة (اختيار من متعدد)",
     "instruction_ar": "اقرأ النص ثم اختر الإجابة الصحيحة.",
     "passage": "Hallo liebe Kursteilnehmer, am kommenden Mittwoch beginnt unser neuer Anfängerkurs im Hallenbad Mitte. Bitte kommen Sie schon fünfzehn Minuten früher und warten Sie im Eingang neben dem Automaten. Denken Sie unbedingt an Ihre Badesachen, ein großes Handtuch und saubere Badeschuhe. Eine Badekappe ist nicht nötig, aber lange Haare sollen zusammengebunden werden. Für die Schließfächer brauchen Sie eine Münze von einem Euro; Sie bekommen das Geld danach wieder zurück. Bis Mittwoch, Ihr Trainer Paul.",
     "questions": [
@@ -1314,7 +1314,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Einen schweren Laptop"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المطلوب موبايلك العادي فقط من غير كاميرا غالية.",
+        "explanation_ar": "المطلوب هاتفك العادي فقط من غير كاميرا غالية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1490,7 +1490,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nur mit einem Stempel vom Chef"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تطبعها أو تحفظها على الموبايل وتوريها ليهم.",
+        "explanation_ar": "تطبعها أو تحفظها على الهاتف وتوريها ليهم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {

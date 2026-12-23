@@ -67,7 +67,7 @@ export const TEXTS: HoerenText[] = [
         question: "Der Kurs findet dreimal pro Woche statt.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — الكورس مرتين في الأسبوع: الثلاثاء والخميس (zweimal pro Woche).",
+        explanation_ar: "خطأ — الدورة مرتين في الأسبوع: الثلاثاء والخميس (zweimal pro Woche).",
       },
       {
         id: "t2-b",

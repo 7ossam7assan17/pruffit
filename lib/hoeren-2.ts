@@ -213,7 +213,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Der Kurs am Donnerstag wechselt auch den Raum.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — كورس الخميس فضل في 204.",
+        explanation_ar: "خطأ — دورة الخميس فضل في 204.",
       },
     ],
   },
