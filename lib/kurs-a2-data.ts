@@ -1265,7 +1265,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "أدوات التعريف المهمة في الدرس: der Rucksack، der Ring، der Rock، der Schlüssel، der Schirm.", beispiele: [{ de: "Der Schlüssel liegt auf dem Tisch.", ar: "المفتاح موجود على الطاولة." }, { de: "Er trägt einen schönen goldenen Ring.", ar: "هو يرتدي خاتم ذهب جميلًا." }] },
-      { punktAr: "الأسماء المحايدة الشائعة: das Schiff، das Schild، das Schloss، das Rätsel، das Salz.", beispiele: [{ de: "Das große Schiff fährt über den See.", ar: "السفينة الكبيرة تمشي في البحيرة." }, { de: "Auf dem Schild steht ein kurzer Satz.", ar: "على اليافطة مكتوب جملة قصيرة." }] },
+      { punktAr: "الأسماء المحايدة الشائعة: das Schiff، das Schild، das Schloss، das Rätsel، das Salz.", beispiele: [{ de: "Das große Schiff fährt über den See.", ar: "السفينة الكبيرة تمشي في البحيرة." }, { de: "Auf dem Schild steht ein kurzer Satz.", ar: "على اللافتة جملة قصيرة مكتوبة." }] },
       { punktAr: "الأسماء المؤنثة الشائعة: die Ruhe، die Rose، die Sache، die Schere، die Seife.", beispiele: [{ de: "Nach der Arbeit brauche ich viel Ruhe.", ar: "بعد العمل أحتاج راحة كثيرة." }, { de: "Er wäscht seine Hände mit Seife.", ar: "هو يغسل إيديه بالصابون." }] },
       { punktAr: "جمع الكلمات المهمة: Ringe، Röcke، Schirme، Schlösser، Schlüssel، Schüler.", beispiele: [{ de: "Die Schüler suchen die richtige Lösung.", ar: "الطلاب يبحثون عن الحل الصحيح." }, { de: "In Bayern gibt es alte Schlösser.", ar: "في بافاريا قلاع قديمة." }] },
     ],

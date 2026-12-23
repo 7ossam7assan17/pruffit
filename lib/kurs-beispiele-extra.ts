@@ -233,7 +233,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Er hat sich am Arm verletzt.", ar: "هو جرح دراعه." }],
   },
   "a2-18": {
-    0: [{ de: "Das Kind hat Angst vor dem Hund.", ar: "الطفل خايف من الكلب." }],
+    0: [{ de: "Das Kind hat Angst vor dem Hund.", ar: "الطفل خائف من الكلب." }],
     1: [{ de: "Ich ärgere mich über den Lärm.", ar: "أنا متضايق من الضجيج." }],
     2: [{ de: "Sie ist heute sehr traurig.", ar: "هي حزينة جداً اليوم." }],
     3: [{ de: "Diese Prüfung ist wirklich schwierig.", ar: "هذا الامتحان صعب فعلًا." }],

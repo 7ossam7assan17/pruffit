@@ -232,7 +232,7 @@ Bohrmaschinen, Sägen und Leitern können Sie bei uns tageweise leihen. Eine Boh
         text: "7. Sie brauchen eine Bohrmaschine, aber nur für ein Wochenende.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C", "d) Anzeige D", "e) Anzeige E", "f) Anzeige F", "g) Anzeige G"],
         correctIndex: 6,
-        explanation_ar: "الإجابة (G) — تأجير عدد، الشنيور بـ٨ يورو في اليوم.",
+        explanation_ar: "الإجابة (G) — تأجير عدد، المثقاب بـ٨ يورو في اليوم.",
       },
     ],
   },

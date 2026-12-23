@@ -3318,7 +3318,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Zu teure Eintrittspreise"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المنتقدين خايفين الضوضاء تضايق القراء التقليديين.",
+        "explanation_ar": "المنتقدون خائفون من أن تضايق الضوضاء القراء التقليديين.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

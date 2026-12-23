@@ -43,7 +43,7 @@ export const WORTBILDER_UMWELT = makeWortbilder("umwelt", [
   ["wasserverbrauch", "Wasserverbrauch", "der", "-", "استهلاك الميّه", "B2", "Der Wasserverbrauch sinkt im Winter.", "استهلاك الماء يقل في الشتاء."],
   ["nachhaltigkeit", "Nachhaltigkeit", "die", "-", "الاستدامة", "B2", "Nachhaltigkeit bedeutet, nicht mehr zu verbrauchen als nachwächst.", "الاستدامة معناها ألا نستهلك أكثر مما يُعوَّض."],
   ["oekostrom", "Ökostrom", "der", "-", "كهربا من مصادر متجددة", "B1", "Unser Haushalt nutzt seit einem Jahr Ökostrom.", "بيتنا يستخدم كهرباء متجددة منذ سنة."],
-  ["pfand", "Pfand", "das", "Pfänder", "تأمين قابل للاسترجاع على القزازة", "A2", "Für die Flasche bekommst du 25 Cent Pfand zurück.", "ستأخذ ٢٥ سنتًا تأمينًا على القارورة عند إرجاعها."],
+  ["pfand", "Pfand", "das", "Pfänder", "تأمين قابل للاسترجاع على الزجاجة", "A2", "Für die Flasche bekommst du 25 Cent Pfand zurück.", "ستأخذ ٢٥ سنتًا تأمينًا على القارورة عند إرجاعها."],
   ["muelltrennung", "Mülltrennung", "die", "-", "فصل القمامة", "B1", "Mülltrennung ist in Deutschland Pflicht.", "فصل القمامة إجباري في ألمانيا."],
   ["kompost", "Kompost", "der", "Komposte", "سماد عضوي", "B1", "Gemüsereste kommen auf den Kompost.", "بقايا الخضار تذهب إلى الكومبوست."],
   ["artenschutz", "Artenschutz", "der", "-", "حماية أنواع الحيوانات", "B2", "Artenschutz rettet seltene Tiere.", "حماية الأنواع تُنجي حيوانات نادرة."],

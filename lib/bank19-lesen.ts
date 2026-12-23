@@ -2761,7 +2761,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Auf dem weißen Schild"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الرقم موجود على اليافطة البيضا فوق الباب.",
+        "explanation_ar": "الرقم موجود على اللافتة البيضاء فوق الباب.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
