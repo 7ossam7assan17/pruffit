@@ -127,7 +127,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Drei Euro für die ganze Familie"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدخول بتلاتة يورو للعيلة كلها.",
+        "explanation_ar": "الدخول بثلاثة يورو للأسرة كلها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1935,7 +1935,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer mittwochs und freitags"
         ],
         "correctIndex": 2,
-        "explanation_ar": "مواعيد الدورة الجديدة الأربعاء والجمعة من سبعة لتمانية ليلًا.",
+        "explanation_ar": "مواعيد الدورة الجديدة الأربعاء والجمعة من السابعة إلى الثامنة ليلًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2787,7 +2787,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist immer völlig kostenlos"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدراجة تركب بتلاتة يورو زيادة لو في مكان.",
+        "explanation_ar": "الدراجة تركب بثلاثة يورو زيادة إن وُجد مكان.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

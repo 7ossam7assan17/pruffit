@@ -396,7 +396,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الموعد يوم الجمعة من خمسة لتمانية ليلًا.",
+        "explanation_ar": "الموعد يوم الجمعة من الخامسة إلى الثامنة ليلًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -3067,7 +3067,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Das Aufwärmen von Brot"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يفضل تجنب تسخين أكل ريحته نفاذة جدًا في الميكروويف.",
+        "explanation_ar": "يفضل تجنب تسخين طعام رائحته نفاذة جدًا في الميكروويف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -4010,7 +4010,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قلقان إن النماذج تسيء فهم الأفكار الإبداعية كخطأ.",
+        "explanation_ar": "قلق من أن تفهم النماذج الأفكار الإبداعية خطأً.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

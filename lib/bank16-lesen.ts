@@ -1019,7 +1019,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau drei Euro allein"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تذكرة الطلاب بتلاتة يورو.",
+        "explanation_ar": "تذكرة الطلاب بثلاثة يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1065,7 +1065,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet drei Euro fünfzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كيلو الطماطم بتلاتة يورو ونصف.",
+        "explanation_ar": "كيلو الطماطم بثلاثة يورو ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

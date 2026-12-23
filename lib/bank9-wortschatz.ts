@@ -116,7 +116,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0123", wort: "sagen", arabisch: "يقول", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0123", beispiel: "Wie sagt man das auf Deutsch?", beispielAr: "كيف تقول هذا بالألمانية؟" },
   { id: "gb9-w-a1-0124", wort: "schreiben", arabisch: "يكتب", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0124", beispiel: "Schreiben Sie bitte Ihren Namen.", beispielAr: "اكتب اسمك لو سمحت." },
   { id: "gb9-w-a1-0125", wort: "hören", arabisch: "يسمع", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0125", beispiel: "Hören Sie den Dialog.", beispielAr: "اسمع الحوار." },
-  { id: "gb9-w-a1-0126", wort: "lesen", arabisch: "يقرا", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0126", beispiel: "Lesen Sie den Text laut.", beispielAr: "اقرا النص بصوت عالي." },
+  { id: "gb9-w-a1-0126", wort: "lesen", arabisch: "يقرا", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0126", beispiel: "Lesen Sie den Text laut.", beispielAr: "اقرأ النص بصوت عالي." },
   { id: "gb9-w-a1-0127", wort: "spielen", arabisch: "يلعب", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0127", beispiel: "Wir spielen ein Spiel.", beispielAr: "نلعب لعبة." },
   { id: "gb9-w-a1-0128", wort: "fragen", arabisch: "يسأل", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0128", beispiel: "Fragen Sie bitte langsam.", beispielAr: "اسأل بالراحة لو سمحت." },
   { id: "gb9-w-a1-0129", wort: "machen", arabisch: "يعمل", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0129", beispiel: "Was machen Sie heute?", beispielAr: "ماذا تفعل اليوم؟" },

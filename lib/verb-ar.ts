@@ -14,7 +14,7 @@ export const VERB_AR: Record<string, string> = {
   absagen: "يلغي",
   abstimmen: "يصوّت / يتفق على",
   achten: "ينتبه / يحترم",
-  abwaschen: "يغسل المواعين",
+  abwaschen: "يغسل الأواني",
   aussuchen: "يختار",
   unterrichten: "يدرّس",
   analysieren: "يحلل",

@@ -3,7 +3,7 @@ import { makeWortbilder } from "./wortbilder-builder";
 export const WORTBILDER_NATUR = makeWortbilder("natur", [
   ["baum", "Baum", "der", "Bäume", "شجرة", "A1", "Der Baum steht vor dem Haus.", "الشجرة قدّام البيت."],
   ["blume", "Blume", "die", "Blumen", "وردة", "A1", "Die Blume ist gelb.", "الوردة صفرا."],
-  ["berg", "Berg", "der", "Berge", "جبل", "A1", "Wir sehen einen hohen Berg.", "شايفين جبل عالي."],
+  ["berg", "Berg", "der", "Berge", "جبل", "A1", "Wir sehen einen hohen Berg.", "نرى جبلًا عاليًا."],
   ["fluss", "Fluss", "der", "Flüsse", "نهر", "A1", "Der Fluss fließt durch die Stadt.", "النهر يمرّ وسط المدينة."],
   ["see", "See", "der", "Seen", "بحيرة", "A1", "Im Sommer baden wir im See.", "في الصيف نعوم في البحيرة."],
   ["wald", "Wald", "der", "Wälder", "غابة", "A1", "Hinter dem Dorf beginnt der Wald.", "الغابة تبدأ خلف القرية."],

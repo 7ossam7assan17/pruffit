@@ -142,7 +142,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
       {/* The question never appears without the text it was asked about. */}
       <details open className="mt-4 rounded-xl border border-slate-200 bg-slate-50">
         <summary className="min-h-11 cursor-pointer list-none px-4 py-3 text-xs font-bold text-slate-700">
-          اقرا النص — <span className="font-normal text-slate-500">{item.instructionAr}</span>
+          اقرأ النص — <span className="font-normal text-slate-500">{item.instructionAr}</span>
         </summary>
         <p dir="ltr" lang="de" className="border-t border-slate-200 px-4 py-3 text-sm leading-7 text-slate-800">
           {item.passage}

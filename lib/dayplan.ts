@@ -142,7 +142,7 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
     key: `lesen:${settings.level}:${index}`,
     kind: "lesen",
     title: `قطعة قراءة ${settings.level}`,
-    sub: "اقرا وجاوب",
+    sub: "اقرأ وجاوب",
     href: "/lesen",
     minutes: LESEN_MINUTES,
   });

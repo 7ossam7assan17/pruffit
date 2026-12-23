@@ -1854,7 +1854,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B",
           "",
-          "المحكمة ما اتذكرتش في الحوار",
+          "لم تُذكر المحكمة في الحوار",
           "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B"
         ],
         "typ": "dialog"
@@ -5308,7 +5308,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein altes Tageszeitungsabo habe ich durch eine Streamingplattform mit Sendungsarchiv ersetzt.",
-          "ar": "استبدلت اشتراكي القديم في الجرنال اليومي بمنصة بث فيها أرشيف برامج."
+          "ar": "استبدلت اشتراكي القديم في الجريدة اليومية بمنصة بث فيها أرشيف برامج."
         },
         {
           "speaker": "B",
@@ -7718,7 +7718,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Bei unserer Wohnungsübergabe wurden sogar Doppelverglasung, Estrich und jedes Heizungsventil protokolliert.",
-          "ar": "وقت تسليم شقتنا اتوثّق حتى الزجاج المزدوج والأرضية الخرسانية وكل محبس دفاية."
+          "ar": "وُثّق وقت تسليم شقتنا حتى الزجاج المزدوج والأرضية الخرسانية وكل محبس مدفأة."
         },
         {
           "speaker": "B",
@@ -7812,7 +7812,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Jedes Heizungsventil wurde genau geprüft.",
-            "ar": "كل محبس دفاية اتفحص بدقة."
+            "ar": "فُحص كل محبس مدفأة بدقة."
           },
           {
             "de": "Alle Schäden wurden bei der Wohnungsübergabe protokolliert.",
@@ -8044,8 +8044,8 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "إيجار متدرج عالي",
-          "أرضية خرسانية بايظة",
-          "ماسورة صرف بايظة",
+          "أرضية خرسانية تالفة",
+          "ماسورة صرف تالفة",
           "زجاج مزدوج مكسور"
         ],
         "correct": 2,

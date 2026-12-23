@@ -3725,7 +3725,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قلقان الجذور تكسر كابلات الكهرباء ومواسير الماء.",
+        "explanation_ar": "قلق من أن تكسر الجذور كابلات الكهرباء ومواسير الماء.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

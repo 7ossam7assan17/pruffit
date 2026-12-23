@@ -1148,7 +1148,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Drei Euro zwanzig pro Stück"
         ],
         "correctIndex": 2,
-        "explanation_ar": "قطعة كيكة الشوكولاتة بتلاتة يورو وعشرين سنت.",
+        "explanation_ar": "قطعة كيك الشوكولاتة بثلاثة يورو وعشرين سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1906,7 +1906,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Immer dienstags von sechs bis acht"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدورة كل ثلاثاء من ستة لتمانية مساءً.",
+        "explanation_ar": "الدورة كل ثلاثاء من السادسة إلى الثامنة مساءً.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {

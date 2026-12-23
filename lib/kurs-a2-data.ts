@@ -46,7 +46,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعل المنعكس sich bewerben يأتي مع حرف الجر um + Akkusativ.", beispiele: [{ de: "Ich bewerbe mich um diese neue Stelle.", ar: "أنا أتقدم على هذه الوظيفة الجديدة." }, { de: "Er hat sich bei einer Firma beworben.", ar: "هو قدّم في شركة." }] },
       { punktAr: "المضارع التام (Perfekt) لـ arbeiten و kündigen يأخذ haben في الآخر التصريف الثالث.", beispiele: [{ de: "Ich habe drei Jahre im Büro gearbeitet.", ar: "اشتغلت ثلاث سنين في المكتب." }, { de: "Mein Kollege hat seinen alten Job gekündigt.", ar: "زميلي استقال من شغله القديم." }] },
-      { punktAr: "للسؤال عن المدة المستمرة حتى الآن نستخدم Seit wann + مضارع.", beispiele: [{ de: "Seit wann arbeitest du im Reisebüro?", ar: "منذ متى تعمل في شركة السياحة؟" }, { de: "Ich arbeite seit zwei Monaten hier.", ar: "أنا شغال هنا بقالي شهرين." }] },
+      { punktAr: "للسؤال عن المدة المستمرة حتى الآن نستخدم Seit wann + مضارع.", beispiele: [{ de: "Seit wann arbeitest du im Reisebüro?", ar: "منذ متى تعمل في شركة السياحة؟" }, { de: "Ich arbeite seit zwei Monaten hier.", ar: "أعمل هنا منذ شهرين." }] },
       { punktAr: "في الجملة الثانية بعد denn أو weil: مع weil الفعل يروح الآخر.", beispiele: [{ de: "Sie ist froh, weil sie einen Vertrag hat.", ar: "هي سعيدة لأن لديها عقدًا." }, { de: "Er lernt viel, weil die Ausbildung startet.", ar: "هو يتعلم كثيرًا لأن التدريب يبدأ." }] },
     ],
     konjugation: [
@@ -185,7 +185,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     fragen: [
       { q: "Wo kauft man Medikamente und Tabletten?", options: ["An der Rezeption", "Im Aufzug", "In der Apotheke", "In der Ausstellung"], optionsAr: ["في الاستقبال", "في المصعد", "في الصيدلية", "في المعرض"], correct: 2, whyWrong: ["هذا مكتب الاستقبال", "هذا المصعد", "", "هذا المعرض"], typ: "wort" },
-      { q: "Der Zettel vom Arzt für die Apotheke heißt ___.", options: ["Tablette", "Rezept", "Fieber", "Untersuchung"], optionsAr: ["دوا / حباية", "وصفة طبية", "سخونية", "كشف / فحص"], correct: 1, whyWrong: ["هذه الحبة نفسها", "", "هذه الحمى نفسها", "هذا الفحص لا الوصفة الطبية"], typ: "wort" },
+      { q: "Der Zettel vom Arzt für die Apotheke heißt ___.", options: ["Tablette", "Rezept", "Fieber", "Untersuchung"], optionsAr: ["دواء / حبة", "وصفة طبية", "حمى", "كشف / فحص"], correct: 1, whyWrong: ["هذه الحبة نفسها", "", "هذه الحمى نفسها", "هذا الفحص لا الوصفة الطبية"], typ: "wort" },
       { q: "Der Doktor will meinen kranken Arm genau ___.", options: ["untersuchen", "verletzen", "schimpfen", "kochen"], optionsAr: ["يفحص / يكشف", "يعوّر", "يزعق", "يطبخ"], correct: 0, whyWrong: ["", "هذا يوجع", "هذا فعل يصرخ", "هذا يطبخ"], typ: "wort" },
       { q: "Wenn man beim Sport hinfällt, kann man sich ___.", options: ["reservieren", "bezahlen", "anmelden", "verletzen"], optionsAr: ["يحجز", "يدفع", "يسجل", "يتعوّر"], correct: 3, whyWrong: ["هذا يحجز", "هذا يدفع", "هذا يسجل", ""], typ: "wort" },
       { q: "Die Ärztin hat das kleine Kind ___.", options: ["untersuchen", "untersucht", "untersuchte", "geuntersucht"], optionsAr: ["مصدر", "كشفت (التصريف الثالث)", "ماضي بسيط", "صيغة غلط"], correct: 1, whyWrong: ["المضارع التام يحتاج Partizip II", "", "هذا ماضٍ بسيط", "الفعل غير المنفصل لا يأخذ ge"], typ: "regel" },
@@ -762,7 +762,7 @@ export const KURS_A2: KursLektion[] = [
       { verb: "kennenlernen", ich: "lerne kennen", du: "lernst kennen", er: "lernt kennen", wir: "lernen kennen", ihr: "lernt kennen", sie: "lernen kennen" },
     ],
     fragen: [
-      { q: "Ein anderes Wort für Mann oder Frau in einer Ehe ist ___.", options: ["Kontakt", "Keller", "Kiosk", "Ehepartner"], optionsAr: ["تواصل", "بدروم", "كشك", "شريك الحياة"], correct: 3, whyWrong: ["هذا تواصل", "هذا القبو", "هذا الكشك", ""], typ: "wort" },
+      { q: "Ein anderes Wort für Mann oder Frau in einer Ehe ist ___.", options: ["Kontakt", "Keller", "Kiosk", "Ehepartner"], optionsAr: ["تواصل", "قبو", "كشك", "شريك الحياة"], correct: 3, whyWrong: ["هذا تواصل", "هذا القبو", "هذا الكشك", ""], typ: "wort" },
       { q: "Wo zwei Straßen zusammenkommen, ist eine ___.", options: ["Kunst", "Kultur", "Kreuzung", "Kette"], optionsAr: ["فن", "ثقافة", "تقاطع طرق", "سلسلة"], correct: 2, whyWrong: ["هذا فن", "هذه ثقافة", "", "هذه سلسلة"], typ: "wort" },
       { q: "Ein spannendes Buch mit einem Geheimnis oder Mord ist ein ___.", options: ["Krimi", "Klavier", "Klub", "Kleid"], optionsAr: ["رواية بوليسية", "بيانو", "نادي", "فستان"], correct: 0, whyWrong: ["", "هذا بيانو", "هذا نادٍ", "هذا فستان"], typ: "wort" },
       { q: "Ein Musikinstrument mit schwarzen und weißen Tasten ist das ___.", options: ["Klavier", "Kindergarten", "Kleidung", "Kosmetik"], optionsAr: ["بيانو", "حضانة", "ملابس", "تجميل"], correct: 0, whyWrong: ["", "هذه حضانة", "هذه ملابس", "هذه مستحضرات"], typ: "wort" },
@@ -882,7 +882,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "لوصف الطقس نستخدم: es ist + صفة (kalt، warm، heiß، windig) أو اسم (Regen، Schnee).", beispiele: [{ de: "Im Winter gibt es oft Schnee.", ar: "في الشتاء ينزل ثلج كثير." }, { de: "Heute ist es draußen ziemlich windig.", ar: "اليوم هناك ريح قوية خارجًا." }] },
       { punktAr: "الأسماء والصفات المشتقة من الطقس: der Wind → windig، die Wolke → bewölkt، die Sonne → sonnig.", beispiele: [{ de: "Eine dunkle Wolke zieht vorbei.", ar: "سحابة غامقة تعدي." }, { de: "Der starke Wind macht es kalt.", ar: "الهواء الشديد يبرد الجو." }] },
       { punktAr: "الماضي التام لفعل heißen هو hat geheißen (اسمه كان).", beispiele: [{ de: "Wie hat dieser alte Mann geheißen?", ar: "ما كان اسم هذا الرجل الكبير؟" }, { de: "Der kleine Ort hat anders geheißen.", ar: "البلد الصغيرة كان اسمها مختلف." }] },
-      { punktAr: "كلمات السوق والصحة: der Markt، die Milch، das Medikament، das Messer.", beispiele: [{ de: "Er kauft frische Milch auf dem Markt.", ar: "هو يشتري لبنًا طازجًا من السوق." }, { de: "Das Medikament hilft gegen Fieber.", ar: "الدوا يساعد ضد السخونية." }] },
+      { punktAr: "كلمات السوق والصحة: der Markt، die Milch، das Medikament، das Messer.", beispiele: [{ de: "Er kauft frische Milch auf dem Markt.", ar: "هو يشتري لبنًا طازجًا من السوق." }, { de: "Das Medikament hilft gegen Fieber.", ar: "الدواء يساعد ضد الحمى." }] },
     ],
     konjugation: [
       { verb: "heißen", ich: "heiße", du: "heißt", er: "heißt", wir: "heißen", ihr: "heißt", sie: "heißen" },
@@ -1018,7 +1018,7 @@ export const KURS_A2: KursLektion[] = [
       { verb: "schicken", ich: "schicke", du: "schickst", er: "schickt", wir: "schicken", ihr: "schickt", sie: "schicken" },
     ],
     fragen: [
-      { q: "Ein Ort, an dem man Bücher kostenlos leihen kann, ist die ___.", options: ["Rathaus", "Post", "Kirche", "Bibliothek"], optionsAr: ["البلدية", "البوستة", "الكنيسة", "المكتبة"], correct: 3, whyWrong: ["هذا مبنى البلدية", "هذا مكتب البريد", "هذه كنيسة", ""], typ: "wort" },
+      { q: "Ein Ort, an dem man Bücher kostenlos leihen kann, ist die ___.", options: ["Rathaus", "Post", "Kirche", "Bibliothek"], optionsAr: ["البلدية", "مكتب البريد", "الكنيسة", "المكتبة"], correct: 3, whyWrong: ["هذا مبنى البلدية", "هذا مكتب البريد", "هذه كنيسة", ""], typ: "wort" },
       { q: "Eine Karte, die Straßen und Plätze zeigt, ist der ___.", options: ["Papier", "Pass", "Stadtplan", "Poster"], optionsAr: ["ورق", "باسبور", "خريطة المدينة", "بوستر"], correct: 2, whyWrong: ["هذا ورق", "هذا جواز سفر", "", "هذا ملصق"], typ: "wort" },
       { q: "Die wichtigste Stadt eines Landes heißt ___.", options: ["Hauptstadt", "Ort", "Ausgang", "Dorf"], optionsAr: ["العاصمة", "المكان", "المخرج", "القرية"], correct: 0, whyWrong: ["", "هذا المكان", "هذا المخرج", "هذه القرية"], typ: "wort" },
       { q: "Ein kleiner geschriebener Zettel als Erinnerung ist eine ___.", options: ["Orange", "Notiz", "Note", "Nummer"], optionsAr: ["برتقانة", "ملاحظة", "درجة امتحان", "رقم"], correct: 1, whyWrong: ["هذه برتقالة", "", "هذه درجة", "هذا رقم"], typ: "wort" },
@@ -1281,7 +1281,7 @@ export const KURS_A2: KursLektion[] = [
       { q: "Womit schließt man eine Haustür auf und zu?", options: ["Schuh", "Schokolade", "Schlüssel", "Schirm"], optionsAr: ["جزمة", "شوكولاتة", "مفتاح", "شمسية"], correct: 2, whyWrong: ["هذا حذاء", "هذه شوكولاتة", "", "هذه مظلة"], typ: "wort" },
       { q: "Welcher Artikel passt zu 'Schiff' und 'Salz'?", options: ["der", "das", "die", "den"], optionsAr: ["الـ (مذكر)", "الـ (محايد)", "الـ (مؤنث)", "الـ (مذكر مفعول)"], correct: 1, whyWrong: ["الاثنان محايد: das Schiff / das Salz", "", "الاثنان محايد: das Schiff / das Salz", "الاثنان محايد: das Schiff / das Salz"], typ: "regel" },
       { q: "Wie lautet der Plural von 'Schloss'?", options: ["Schloss", "Schlösser", "Schlossen", "Schlosse"], optionsAr: ["مفرد", "قلاع", "صيغة غلط", "صيغة غلط"], correct: 1, whyWrong: ["الجمع الصحيح هو die Schlösser", "", "الجمع الصحيح هو die Schlösser", "الجمع الصحيح هو die Schlösser"], typ: "regel" },
-      { q: "Die Kinder ___ auf dem See mit dem Schiff.", options: ["fahren", "fährt", "fahre", "fährst"], optionsAr: ["يركبوا/يسافروا (جمع)", "مفرد غائب", "أنا", "أنت"], correct: 0, whyWrong: ["", "الفاعل جمع فبنقول fahren", "الفاعل جمع فبنقول fahren", "الفاعل جمع فبنقول fahren"], typ: "regel" },
+      { q: "Die Kinder ___ auf dem See mit dem Schiff.", options: ["fahren", "fährt", "fahre", "fährst"], optionsAr: ["يركبوا/يسافروا (جمع)", "مفرد غائب", "أنا", "أنت"], correct: 0, whyWrong: ["", "الفاعل جمع فنقول fahren", "الفاعل جمع فنقول fahren", "الفاعل جمع فنقول fahren"], typ: "regel" },
       { q: "Wo liegt der Rucksack?", options: ["Auf dem Schiff", "Im Schloss", "Neben dem großen Schirm", "Am Schalter"], optionsAr: ["على السفينة", "في القلعة", "جنب الشمسية الكبيرة", "عند الشباك"], correct: 2, whyWrong: ["الحوار يقول neben dem großen Schirm", "الحوار يقول neben dem großen Schirm", "", "الحوار يقول neben dem großen Schirm"], typ: "dialog" },
       { q: "Was machen der Schüler und die Schülerin?", options: ["Sie lösen ein Rätsel", "Sie kaufen Schokolade", "Sie schlafen", "Sie essen Salat"], optionsAr: ["يحلوا لغز", "يشتروا شوكولاتة", "يناموا", "يأكلون سلطة"], correct: 0, whyWrong: ["", "الحوار يقول lösen ein Rätsel", "الحوار يقول lösen ein Rätsel", "الحوار يقول lösen ein Rätsel"], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'stehen'?", options: ["stehen", "stehe", "stehst", "steht"], optionsAr: ["واقفين (نحن)", "واقف (أنا)", "واقف (أنت)", "واقف/موجود (هو)"], correct: 3, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف ich", "هذا تصريف du", ""], typ: "verb" },

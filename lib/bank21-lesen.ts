@@ -1485,7 +1485,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قلقان إن البطارية تفضى في البرد ويتعرض لغرامة وقت التفتيش.",
+        "explanation_ar": "قلق من أن تفرغ البطارية في البرد فيتعرض لغرامة عند التفتيش.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

@@ -16,7 +16,7 @@ const words: WordRow[] = [
   ["mantel", "Mantel", "der", "Mäntel", "بالطو", "A2", "Ich ziehe meinen Mantel an, bevor ich rausgehe.", "ألبس البالطو قبل أن أخرج."],
   ["badeanzug", "Badeanzug", "der", "Badeanzüge", "مايوه قطعة واحدة", "A2", "Pack deinen Badeanzug für das Schwimmbad ein.", "ضعي المايوه في الحقيبة من أجل حمام السباحة."],
   ["kapuze", "Kapuze", "die", "Kapuzen", "غطا راس في الملابس", "A2", "Bei Regen setze ich die Kapuze auf.", "عندما تمطر أرفع غطاء الرأس."],
-  ["reissverschluss", "Reißverschluss", "der", "Reißverschlüsse", "سوستة", "B1", "Der Reißverschluss meiner Jacke klemmt.", "سحّاب السترة يعلق."],
+  ["reissverschluss", "Reißverschluss", "der", "Reißverschlüsse", "سحّاب", "B1", "Der Reißverschluss meiner Jacke klemmt.", "سحّاب السترة يعلق."],
   ["knopfloch", "Knopfloch", "das", "Knopflöcher", "عروة زرار", "B1", "Der Knopf passt nicht durch das Knopfloch.", "الزر لا يمر من العروة."],
   ["stoff", "Stoff", "der", "Stoffe", "قماش", "B1", "Dieser Stoff ist weich und leicht.", "هذا القماش ناعم وخفيف."],
   ["futter", "Futter", "das", "Futter", "بطانة", "B1", "Das Futter des Mantels ist gerissen.", "بطانة البالطو اتقطعت."],

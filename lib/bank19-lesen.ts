@@ -238,7 +238,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am Donnerstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الحصص يوم الخميس من سبعة لتمانية ونصف.",
+        "explanation_ar": "الحصص يوم الخميس من السابعة إلى الثامنة والنصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {

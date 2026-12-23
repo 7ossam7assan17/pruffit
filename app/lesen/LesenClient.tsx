@@ -239,7 +239,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
 
       <div className="max-w-6xl mx-auto px-4 mt-4">
         <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">
-          اقرا النص وجاوب، وكل إجابة تتصحح فورًا بالعربية.
+          اقرأ النص وجاوب، وكل إجابة تتصحح فورًا بالعربية.
         </p>
 
         {/* Level, part and text stay one compact choice: the screen belongs to
