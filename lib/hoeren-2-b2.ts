@@ -122,7 +122,7 @@ export const HOEREN_B2_2: HoerenText[] = [
         question: "Der Übungstermin am Donnerstag ändert sich auch.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — الإعلان قال إن تمرين الخميس زي ما هو.",
+        explanation_ar: "خطأ — الإعلان قال إن تمرين الخميس كما هو.",
       },
       {
         id: "m2-b2h5-b",

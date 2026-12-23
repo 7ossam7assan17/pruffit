@@ -2309,7 +2309,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Der Eintritt ist immer ganz frei"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدخول للزوار مجاني زي كل مرة.",
+        "explanation_ar": "الدخول للزوار مجاني مثل كل مرة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -3009,7 +3009,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die monatliche Miete online bezahlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تقدر كمان تدي حاجاتك هدية أو تبدّلها مع الجيران.",
+        "explanation_ar": "يمكنك أيضًا أن تعطي أشياءك هدية أو تبدّلها مع الجيران.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]

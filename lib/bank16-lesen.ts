@@ -236,7 +236,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اشترت كمان طاقية رمادي.",
+        "explanation_ar": "اشترت أيضًا طاقية رمادي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -2815,7 +2815,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Eine private Hütte für jedes Beet"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاشتراك السنوي يغطي استهلاك المية والأدوات المشتركة زي الجواريف والكنك.",
+        "explanation_ar": "الاشتراك السنوي يغطي استهلاك المية والأدوات المشتركة مثل الجواريف والكنك.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

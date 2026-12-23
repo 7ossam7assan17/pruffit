@@ -158,7 +158,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الفاعل",
     gruppe: "faelle",
     level: "B1",
-    kurz_ar: "حالة الفاعل: der/die/das/die. تأتي كمان بعد sein وwerden (خبر).",
+    kurz_ar: "حالة الفاعل: der/die/das/die. تأتي أيضًا بعد sein وwerden (خبر).",
     beispiele: [
       { de: "Der Mann dort ist mein Lehrer.", ar: "هذا الرجل مدرّس." },
       { de: "Das ist ein interessantes Buch.", ar: "هذا كتاب مشوق." },
@@ -192,7 +192,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة المفعول غير المباشر",
     gruppe: "faelle",
     level: "B1",
-    kurz_ar: "المفعول غير المباشر: dem/der/dem/den. وبعد حروف جر زي mit, nach, bei, seit, von, zu, aus, gegenüber.",
+    kurz_ar: "المفعول غير المباشر: dem/der/dem/den. وبعد حروف جر مثل mit, nach, bei, seit, von, zu, aus, gegenüber.",
     beispiele: [
       { de: "Ich helfe der Frau.", ar: "أنا بساعد الست." },
       { de: "Er fährt mit dem Bus.", ar: "هو يذهب بالحافلة." },
@@ -209,7 +209,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الملكية",
     gruppe: "faelle",
     level: "B2",
-    kurz_ar: "الملكية: des/der/des/der، ويأتي بعد حروف جر زي wegen, trotz, während, statt.",
+    kurz_ar: "الملكية: des/der/des/der، ويأتي بعد حروف جر مثل wegen, trotz, während, statt.",
     beispiele: [
       { de: "Das Auto des Nachbarn ist neu.", ar: "سيارة الجار جديدة." },
       { de: "Wegen des Regens blieben wir zu Hause.", ar: "بسبب المطر قعدنا في البيت." },
@@ -345,7 +345,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المنفصلة",
     gruppe: "verben",
     level: "B1",
-    kurz_ar: "أفعال زي aufstehen, anrufen, einkaufen: المقطع ينفصل ويروح آخر الجملة في الحاضر والماضي البسيط.",
+    kurz_ar: "أفعال مثل aufstehen, anrufen, einkaufen: المقطع ينفصل ويروح آخر الجملة في الحاضر والماضي البسيط.",
     beispiele: [
       { de: "Er steht heute früh auf.", ar: "هو يستيقظ مبكرًا اليوم." },
       { de: "Ich rufe dich später an.", ar: "سأتصل بك لاحقًا." },
@@ -532,7 +532,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأسماء مع الأفعال الثابتة",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، زي eine Entscheidung treffen. الفعل يتحدد بالاسم، وأي فعل تاني يبقى غلط.",
+    kurz_ar: "تعبيرات ثابتة فيها اسم + فعل، مثل eine Entscheidung treffen. الفعل يتحدد بالاسم، وأي فعل تاني يبقى غلط.",
     beispiele: [
       { de: "Wir müssen heute eine wichtige Entscheidung treffen.", ar: "يجب أن نتخذ قرارًا مهمًا اليوم." },
       { de: "Bitte nehmen Sie Rücksicht auf die Nachbarn.", ar: "لو سمحت راعي الجيران." },
@@ -770,7 +770,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "ظروف الربط",
     gruppe: "konnektoren",
     level: "B1",
-    kurz_ar: "ظروف زي deshalb وtrotzdem وdanach وsonst وaußerdem. تأتي في أول الجملة وبعدها الفعل على طول.",
+    kurz_ar: "ظروف مثل deshalb وtrotzdem وdanach وsonst وaußerdem. تأتي في أول الجملة وبعدها الفعل على طول.",
     beispiele: [
       { de: "Es regnet, deshalb bleiben wir zu Hause.", ar: "إنها تمطر، ولذلك سنبقى في البيت." },
       { de: "Danach gehen wir noch etwas trinken.", ar: "بعد ذلك سنخرج لنشرب شيئًا." },
@@ -787,7 +787,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "روابط إضافية B2",
     gruppe: "konnektoren",
     level: "B2",
-    kurz_ar: "روابط B2 زي sodass وindem وdadurch dass وzumal وwobei وsofern وals ob. كل واحدة ليها معنى دقيق.",
+    kurz_ar: "روابط B2 مثل sodass وindem وdadurch dass وzumal وwobei وsofern وals ob. كل واحدة ليها معنى دقيق.",
     beispiele: [
       { de: "Er spricht leise, sodass man ihn kaum versteht.", ar: "هو يتكلم بصوت منخفض لدرجة أنك بالكاد تسمعه." },
       { de: "Sie lernt Deutsch, indem sie jeden Tag Podcasts hört.", ar: "هي تتعلم الألمانية بأنها تسمع بودكاست كل يوم." },
@@ -1122,7 +1122,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "حين تقارن بين شيئين فإن كانا متساويين تستخدم تركيب المساواة، وإن كان أحدهما أكبر أو أفضل من الآخر تزيد نهاية المقارنة للصفة وتضع أداة المقارنة بعدها. انتبه للصفات القصيرة التي تأخذ إمالة على حرف العلة، وكذلك الصفات الشاذة في المقارنة. أكبر فخ أن يستخدم المتعلم أداة المساواة مكان أداة المقارنة.",
     beispiele: [
       { de: "Im Sommer ist Kairo wärmer als Alexandria.", ar: "في الصيف القاهرة أحر من إسكندرية." },
-      { de: "Mein Fahrrad ist so alt wie deins.", ar: "عجلتي قديمة زي عجلتك بالضبط." },
+      { de: "Mein Fahrrad ist so alt wie deins.", ar: "عجلتي قديمة مثل عجلتك بالضبط." },
       { de: "Diese Tasche ist größer als die schwarze.", ar: "هذه الحقيبة أكبر من السوداء." },
       { de: "Deutsch ist für mich interessanter als Geschichte.", ar: "الألماني بالنسبة لي أمتع من التاريخ." },
     ],
@@ -1299,7 +1299,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "wenn و als",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والثاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. كن حذرًا ولا تعتمد على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
+    kurz_ar: "الرابطان يعنيان «عندما» في الماضي، لكن الفرق بينهما دقيق ومهم جدًا في الامتحان. نستخدم أحدهما لحدث وقع مرة واحدة فقط في الماضي، والثاني للمضارع والمستقبل وكذلك لأي حدث كان يتكرر في الماضي. كن حذرًا ولا تعتمد على زمن الجملة وحده، بل اسأل نفسك: هل وقع الحدث مرة واحدة أم تكرر؟",
     beispiele: [
       { de: "Als ich zehn Jahre alt war, wohnte ich in Assuan.", ar: "لما كان عندي عشر سنين كنت ساكن في أسوان." },
       { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دائمًا لما كنا نأخذ إجازة كنا نذهب البحر." },

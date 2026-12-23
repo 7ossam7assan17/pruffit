@@ -129,7 +129,7 @@ const PRACTICE: Record<string, { title: string; detail: string; href: string; mi
   },
   hoeren: {
     title: "اسمع نصين وأجب",
-    detail: "كل نص يتسمع مرتين فقط زي الامتحان.",
+    detail: "كل نص يتسمع مرتين فقط مثل الامتحان.",
     href: "/hoeren",
     minutes: 20,
   },

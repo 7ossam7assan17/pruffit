@@ -898,7 +898,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الحصة مدتها خمسة وأربعين دقيقة زي كل مرة.",
+        "explanation_ar": "الحصة مدتها خمسة وأربعين دقيقة مثل كل مرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -3692,7 +3692,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie machen jede Planung überflüssig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "إجراءات بسيطة زي عزل الأبواب والتحكم الذكي في التدفئة تقلل الاستهلاك.",
+        "explanation_ar": "إجراءات بسيطة مثل عزل الأبواب والتحكم الذكي في التدفئة تقلل الاستهلاك.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

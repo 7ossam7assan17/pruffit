@@ -661,7 +661,7 @@ h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tag
         text: "22. Diese Person sagt, dass die Leistung trotz kürzerer Arbeitszeit gleich blieb.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ميريام: الإنتاجية فضلت زي ما هي لأن الاجتماعات قلت.",
+        explanation_ar: "الإجابة (a) — ميريام: الإنتاجية فضلت كما هي لأن الاجتماعات قلت.",
       },
       {
         id: "x-b2-t4-q2",

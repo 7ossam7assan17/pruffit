@@ -3096,7 +3096,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "النقاش مع المخرجة مستمر زي ما كان مخطط.",
+        "explanation_ar": "النقاش مع المخرجة مستمر كما كان مخططًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {

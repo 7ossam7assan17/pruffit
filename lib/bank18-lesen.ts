@@ -506,7 +506,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Jeden Sonntagabend"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المطلوب كل يوم جمعة ليلًا من سبعة لحداشر.",
+        "explanation_ar": "المطلوب كل يوم جمعة ليلًا من سبعة إلى أحد عشر.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -3120,7 +3120,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Hundertfünfzig Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المؤسسة تغطي الرسوم وكمان ١٥٠ يورو شهريًا للمواد.",
+        "explanation_ar": "المؤسسة تغطي الرسوم و١٥٠ يورو أيضًا شهريًا للمواد.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3552,7 +3552,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Niemand sonst"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التصميم المريح يزود كمان من راحة أطقم التمريض.",
+        "explanation_ar": "التصميم المريح يزيد أيضًا من راحة أطقم التمريض.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       }
     ]

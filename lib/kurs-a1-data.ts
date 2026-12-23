@@ -201,7 +201,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "في الألمانية يقف الفعل دائمًا في الموضع الثاني في الجملة العادية.", beispiele: [{ de: "Ich wohne jetzt in Kairo.", ar: "أنا ساكن الآن في القاهرة." }, { de: "Heute kommt mein Freund an.", ar: "اليوم صاحبي يوصل." }] },
       { punktAr: "مع صيغة الاحترام (Sie) نضع الفعل في المصدر ونستخدم Ihre للمؤنث والجمع.", beispiele: [{ de: "Wie heißen Sie, Frau Weber?", ar: "ما اسم حضرتك يا مدام فيبر؟" }, { de: "Wie ist Ihre Adresse bitte?", ar: "ما عنوان حضرتك لو سمحت؟" }] },
-      { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودايماً يأتي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "من أين أنت أصلًا؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو قادم من خارج البلاد." }] },
+      { punktAr: "للسؤال عن البلد الأصلي نستخدم Woher ودائمًا يأتي معاها aus.", beispiele: [{ de: "Woher kommen Sie eigentlich?", ar: "من أين أنت أصلًا؟" }, { de: "Er kommt aus dem Ausland.", ar: "هو قادم من خارج البلاد." }] },
       { punktAr: "الأسماء في الألمانية كلها تبدأ بحرف كبير مثل Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي حلوة جداً." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "هل معك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen ينفصل: mit تروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "هل ستأتي معنا الليلة؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو يحب أن يأتي معنا في الاستراحة." }] },
       {
@@ -328,7 +328,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "أداة الملكية mein تأخذ e مع المؤنث والجمع: meine Mutter، meine Eltern.", beispiele: [{ de: "Mein Bruder ist sehr nett.", ar: "أخويا لطيف جداً." }, { de: "Meine Schwester wohnt in Kairo.", ar: "أختي ساكنة في القاهرة." }] },
-      { punktAr: "الجمع في اللغة الألمانية يأخذ أداة التعريف die دايماً.", beispiele: [{ de: "Die Großeltern kommen heute zu Besuch.", ar: "الجد والجدة قادمان في زيارة اليوم." }, { de: "Viele Leute warten am Automaten.", ar: "ناس كثيرون ينتظرون عند الماكينة." }] },
+      { punktAr: "الجمع في اللغة الألمانية يأخذ أداة التعريف die دائمًا.", beispiele: [{ de: "Die Großeltern kommen heute zu Besuch.", ar: "الجد والجدة قادمان في زيارة اليوم." }, { de: "Viele Leute warten am Automaten.", ar: "ناس كثيرون ينتظرون عند الماكينة." }] },
       { punktAr: "للسؤال عن الأشخاص نستخدم Wer لا Was.", beispiele: [{ de: "Wer ist dieser nette Mann?", ar: "من هذا الرجل اللطيف؟" }, { de: "Wer kommt morgen als Gast?", ar: "من يأتي غدًا كضيف؟" }] },
       { punktAr: "الفعل المنفصل aussteigen يتقسم والمقطع aus بيقف في آخر الجملة.", beispiele: [{ de: "Ich steige an der nächsten Station aus.", ar: "أنزل في المحطة القادمة." }, { de: "Die Frau steigt schnell aus.", ar: "الست تنزل بسرعة." }] },
       { punktAr: "كلمة Mensch وكلمة Mann مذكر، لكن Mann معناها راجل أو زوج.", beispiele: [{ de: "Dieser Mensch hilft allen gern.", ar: "هذا الإنسان يحب مساعدة الجميع." }, { de: "Ihr Mann arbeitet im Büro.", ar: "جوزها يشتغل في مكتب." }] },
@@ -590,7 +590,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "لما تقول وظيفتك في الألماني نستخدم من غير أداة بعد als أو bin.", beispiele: [{ de: "Er arbeitet als Arzt in Berlin.", ar: "هو يشتغل دكتور في برلين." }, { de: "Meine Schwester ist Lehrerin von Beruf.", ar: "أختي مدرسة." }] },
       { punktAr: "حرف الجر bei يأخذ Dativ دائمًا ونستخدمه مع اسم الشركة أو الطبيب.", beispiele: [{ de: "Ich habe einen Termin beim Arzt.", ar: "لديّ موعد عند الطبيب." }, { de: "Sie hat eine Stelle bei Bosch.", ar: "لديها وظيفة في شركة بوش." }] },
       { punktAr: "الفعل المنفصل vorstellen يتقسم: vor تروح آخر الجملة.", beispiele: [{ de: "Ich stelle dir meinen Kollegen vor.", ar: "سأعرفك على زميلي." }, { de: "Stell dich bitte kurz vor!", ar: "عرّف نفسك بسرعة لو سمحت!" }] },
-      { punktAr: "فعل helfen يأخذ دايماً Dativ (mir / dir / ihm).", beispiele: [{ de: "Mein Chef hilft mir sehr oft.", ar: "مديري يساعدني كثيرًا جدًا." }, { de: "Kann ich dir bei der Stelle helfen?", ar: "أقدر أساعدك في الوظيفة؟" }] },
+      { punktAr: "فعل helfen يأخذ دائمًا Dativ (mir / dir / ihm).", beispiele: [{ de: "Mein Chef hilft mir sehr oft.", ar: "مديري يساعدني كثيرًا جدًا." }, { de: "Kann ich dir bei der Stelle helfen?", ar: "أقدر أساعدك في الوظيفة؟" }] },
     ],
     konjugation: [
       { verb: "helfen", ich: "helfe", du: "hilfst", er: "hilft", wir: "helfen", ihr: "helft", sie: "helfen" },
@@ -717,7 +717,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "في المصالح الرسمية نستخدم صيغة الاحترام Sie دايماً بحرف كبير.", beispiele: [{ de: "Haben Sie Ihren Pass dabei?", ar: "مع حضرتك باسبورك؟" }, { de: "Nehmen Sie bitte kurz Platz.", ar: "تفضل بالجلوس قليلًا لو سمحت." }] },
+      { punktAr: "في المصالح الرسمية نستخدم صيغة الاحترام Sie دائمًا بحرف كبير.", beispiele: [{ de: "Haben Sie Ihren Pass dabei?", ar: "مع حضرتك باسبورك؟" }, { de: "Nehmen Sie bitte kurz Platz.", ar: "تفضل بالجلوس قليلًا لو سمحت." }] },
       { punktAr: "أداة الربط denn (لأن) تشرح السبب ولا تغيّر موضع الفعل في الجملة الثانية.", beispiele: [{ de: "Ich bleibe hier, denn ich warte.", ar: "أنا جالس هنا لأنني أنتظر." }, { de: "Er kommt pünktlich, denn der Bus ist da.", ar: "هو يصل في موعده لأن الحافلة وصلت." }] },
       { punktAr: "كلمة verboten معناها ممنوع، وعكسها erlaubt (مسموح).", beispiele: [{ de: "Rauchen ist im Büro verboten.", ar: "التدخين ممنوع في المكتب." }, { de: "Hier ist das Parken leider verboten.", ar: "الركن ممنوع هنا للأسف." }] },
       { punktAr: "فعل wissen (يعرف معلومة) له تصريف شاذ مع ich و er (weiß).", beispiele: [{ de: "Ich weiß nicht, wo der Beamte ist.", ar: "معرفش الموظف أين." }, { de: "Weißt du die Lösung schon?", ar: "هل تعرف الحل بالفعل؟" }] },
@@ -891,7 +891,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Oh, danke! Ich freue mich schon auf unser Treffen morgen.", ar: "أوه شكراً! متحمس جداً لمقابلتنا غدًا." },
         { speaker: "B", de: "Wollen wir dann eine Stunde lang die Altstadt besichtigen?", ar: "تحب نزور المدينة القديمة لمدة ساعة وقتها؟" },
         { speaker: "A", de: "Ja, gern! Früher war ich oft dort. Ich nehme ein Taxi.", ar: "نعم بكل سرور! في الماضي كنت أذهب إلى هناك كثيرًا. سآخذ سيارة أجرة." },
-        { speaker: "B", de: "Keine Sorge, ich bin immer pünktlich da! Bis gleich!", ar: "متقلقش، أنا دايماً في ميعادي هناك! أشوفك حالاً!" },
+        { speaker: "B", de: "Keine Sorge, ich bin immer pünktlich da! Bis gleich!", ar: "متقلقش، أنا دائمًا في ميعادي هناك! أشوفك حالاً!" },
       ],
       },
       {
@@ -912,7 +912,7 @@ export const KURS_A1: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "للسؤال عن الوقت نقول Wann أو Um wie viel Uhr، والرد مع الساعة يأخذ um.", beispiele: [{ de: "Wann beginnt der Film heute?", ar: "الفيلم يبدأ متى اليوم؟" }, { de: "Er beginnt genau um acht Uhr.", ar: "يبدأ الساعة ثمانية بالضبط." }] },
-      { punktAr: "ترتيب كلمات التكرار من الأكثر إلى الأقل: immer (دائمًا) ← oft (كثيرًا) ← nie (أبدًا).", beispiele: [{ de: "Ich stehe immer um sieben auf.", ar: "أستيقظ دايماً الساعة سبعة." }, { de: "Sie kommt nie zu spät.", ar: "هي عمرها ما تتأخر." }] },
+      { punktAr: "ترتيب كلمات التكرار من الأكثر إلى الأقل: immer (دائمًا) ← oft (كثيرًا) ← nie (أبدًا).", beispiele: [{ de: "Ich stehe immer um sieben auf.", ar: "أستيقظ دائمًا الساعة سبعة." }, { de: "Sie kommt nie zu spät.", ar: "هي عمرها ما تتأخر." }] },
       { punktAr: "كلمات الوقت الأساسية: gestern (أمس)، heute (اليوم)، morgen (غدًا)، bald (قريب).", beispiele: [{ de: "Gestern war es sehr kalt.", ar: "أمس الجو كان برد جداً." }, { de: "Morgen fahren wir nach Bonn.", ar: "غدًا سنسافر بون." }] },
       { punktAr: "فعل sich freuen يأخذ ضمير منعكس: ich freue mich، du freust dich.", beispiele: [{ de: "Ich freue mich auf morgen.", ar: "أنا متحمس ومبسوط لبكرة." }, { de: "Er freut sich über die E-Mail.", ar: "هو فرحان بالبريد إلكتروني." }] },
     ],
@@ -1043,7 +1043,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعلين المنفصلين anziehen (يلبس) و ausziehen (يقلع) عكس بعض.", beispiele: [{ de: "Ich ziehe meine warme Jacke an.", ar: "بلبس جاكيتي الدافي." }, { de: "Bitte ziehen Sie die Schuhe aus.", ar: "لو سمحت اقلع الجزمة." }] },
       { punktAr: "كلمة nicht تنفي الفعل أو الصفة، وaber (لكن) تربط فكرتين عكس بعض.", beispiele: [{ de: "Die Tasche ist schön, aber nicht billig.", ar: "الحقيبة جميلة، لكنها ليست رخيصة." }, { de: "Ich suche keine Jacke, nicht wahr?", ar: "لا أبحث عن جاكيت، صحيح؟" }] },
-      { punktAr: "حرف الجر für دايماً يأخذ Akkusativ (den / die / das).", beispiele: [{ de: "Ich kaufe eine Jacke für den Winter.", ar: "أشتري جاكيت للشتا." }, { de: "Das Geschenk ist für das Mädchen.", ar: "هذه الهدية للبنت." }] },
+      { punktAr: "حرف الجر für دائمًا يأخذ Akkusativ (den / die / das).", beispiele: [{ de: "Ich kaufe eine Jacke für den Winter.", ar: "أشتري جاكيت للشتا." }, { de: "Das Geschenk ist für das Mädchen.", ar: "هذه الهدية للبنت." }] },
       { punktAr: "للسؤال عن المكان الثابت نستخدم wo، و mitbringen فعل منفصل.", beispiele: [{ de: "Wo liegt meine neue Tasche?", ar: "أين شنطتي الجديدة؟" }, { de: "Bringst du morgen dein Buch mit?", ar: "هل ستحضر كتابك معك غدًا؟" }] },
     ],
     konjugation: [
@@ -1106,7 +1106,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "لوصف الطقس دايماً نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم هناك ريح قوية." }] },
+      { punktAr: "لوصف الطقس دائمًا نستخدم الضمير es مع الفعل.", beispiele: [{ de: "Es ist heute sehr warm draußen.", ar: "الجو دافئ جدًا خارجًا اليوم." }, { de: "Heute gibt es starken Wind.", ar: "اليوم هناك ريح قوية." }] },
       { punktAr: "حرف الجر durch يأخذ Akkusativ، وحرف الجر in للمكان الثابت يأخذ Dativ.", beispiele: [{ de: "Wir gehen durch den großen Park.", ar: "نحن نعبر من الحديقة الكبيرة." }, { de: "Es ist heiß in der Stadt.", ar: "الجو حر في المدينة." }] },
       { punktAr: "الأداة und تربط كلمتين أو جملتين بنفس الوزن من غير ما تغيّر ترتيب الفعل.", beispiele: [{ de: "Die Sonne scheint und es ist warm.", ar: "الشمس ساطعة والجو دافئ." }, { de: "Er kocht schnell und gut.", ar: "هو يطبخ بسرعة وبإتقان." }] },
       { punktAr: "للسؤال عن المكان الأصلي نقول Woher، وعن الصفة نقول Wie.", beispiele: [{ de: "Wie ist das Wetter morgen?", ar: "كيف الجو غدًا؟" }, { de: "Woher kommt dein neuer Kollege?", ar: "زميلك الجديد منين؟" }] },
@@ -1431,7 +1431,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "فعل gratulieren يأخذ دايماً Dativ (dir / Ihnen / meinem Freund) + zu.", beispiele: [{ de: "Ich gratuliere dir zum Geburtstag.", ar: "بباركلك بعيد ميلادك." }, { de: "Wir gratulieren Ihnen herzlich!", ar: "نبارك لحضرتك من قلبنا!" }] },
+      { punktAr: "فعل gratulieren يأخذ دائمًا Dativ (dir / Ihnen / meinem Freund) + zu.", beispiele: [{ de: "Ich gratuliere dir zum Geburtstag.", ar: "بباركلك بعيد ميلادك." }, { de: "Wir gratulieren Ihnen herzlich!", ar: "نبارك لحضرتك من قلبنا!" }] },
       { punktAr: "فعل aussehen معناه شكله / يبدو، وهو فعل منفصل.", beispiele: [{ de: "Die Torte sieht wirklich schön aus.", ar: "التورتة شكلها جميل جدًا فعلًا." }, { de: "Du siehst heute etwas müde aus.", ar: "تبدو متعبًا قليلًا اليوم." }] },
       { punktAr: "الفرق بين bringen (يجيب) و überweisen (يحوّل مال في البنك).", beispiele: [{ de: "Ich bringe dir morgen das Buch.", ar: "سجيبلك الكتاب غدًا." }, { de: "Er überweist die Miete sofort.", ar: "هو يحوّل الإيجار فورًا." }] },
       { punktAr: "فعل fehlen يأخذ Dativ لو تقصد ناقصني أو واحشني.", beispiele: [{ de: "Uns fehlt noch eine Flasche Öl.", ar: "ما زلنا ناقصين زجاجة زيت." }, { de: "Du fehlst mir wirklich sehr.", ar: "أنت عزيز عليّ جدًا فعلًا." }] },

@@ -220,7 +220,7 @@ export default async function GoetheTerminePage() {
         <strong>رسوم امتحان <span dir="ltr" lang="de">B1</span> جوته:</strong>
         <span dir="ltr"> {b1.length ? fmtPrice(b1[0].price) : "—"} </span> جنيه، و
         <strong>رسوم امتحان <span dir="ltr" lang="de">B2</span> جوته:</strong>
-        <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (زي ما منشور في بيانات
+        <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (كما هو منشور في بيانات
         المعهد، والرسوم ممكن تتغير).
         <div className="mt-2 text-xs text-amber-800">
           المواعيد والرسوم تأتي من المعهد وتتغير. تأكد من صفحة المعهد الرسمية قبل أن تحوّل مالًا أو
@@ -256,7 +256,7 @@ export default async function GoetheTerminePage() {
             </a>
           </li>
           <li>
-            المكان مكتوب زي ما المعهد ناشره بالضبط: <span dir="ltr">Dokki</span> (الدقي، القاهرة) و
+            المكان مكتوب كما نشرها المعهد بالضبط: <span dir="ltr">Dokki</span> (الدقي، القاهرة) و
             <span dir="ltr"> Hurghada</span> (الغردقة). إن أضاف المعهد فرعًا آخر، فسيظهر في هذه الصفحة بعد
             التحديث القادم.
           </li>

@@ -118,7 +118,7 @@ export default function ZertifikatClient() {
                 </div>
 
                 <p className="mt-8 border-y border-[#e4d5ac] px-1 py-4 text-xs font-normal leading-6 text-slate-600">
-                  زي جوته بالضبط: كل موديول ناجح لوحده لماذا شهادته. عدّيت <bdi dir="ltr">{open.length}</bdi> من{" "}
+                  مثل جوته بالضبط: كل موديول ناجح لوحده لماذا شهادته. عدّيت <bdi dir="ltr">{open.length}</bdi> من{" "}
                   <bdi dir="ltr">4</bdi> موديولات — كل واحد فيهم شهادته تحت، ومحتاجش الثلاثة الثانيين.
                   {complete ? " والأربعة مع بعض = الشهادة الكاملة." : ""}
                 </p>

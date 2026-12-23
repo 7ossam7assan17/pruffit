@@ -6391,7 +6391,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Der Termin war kurz, außerdem war er sehr klar.",
-            "ar": "المعاد كان قصير، وكمان كان واضح جداً."
+            "ar": "المعاد كان قصير، وكان واضحًا أيضًا جداً."
           }
         ]
       },
@@ -8548,7 +8548,7 @@ export const KURS_B1: KursLektion[] = [
           "تبيع العربية",
           "تسوق في الإجازة فقط",
           "تستخدم تطبيق لمراقبة الأسعار",
-          "تمشي دايماً"
+          "تمشي دائمًا"
         ],
         "correct": 2,
         "whyWrong": [

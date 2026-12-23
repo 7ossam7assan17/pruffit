@@ -9198,7 +9198,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Es gibt immer Alternativen.",
-          "ar": "في بدائل دايماً."
+          "ar": "في بدائل دائمًا."
         },
         {
           "speaker": "B",

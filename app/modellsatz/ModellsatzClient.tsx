@@ -693,7 +693,7 @@ export default function ModellsatzClient({
           <div className="bg-white p-6 rounded-2xl border border-slate-200">
             <h1 className="font-bold text-lg mb-4">القسم 2: Hören</h1>
             <p className="text-sm text-slate-600 mb-4">
-              كل نص يتسمع مرتين فقط، زي الامتحان. اسمع أولًا ثم أجب.
+              كل نص يتسمع مرتين فقط، مثل الامتحان. اسمع أولًا ثم أجب.
             </p>
             <div className="space-y-6">
               {hoerenTexts.map((text) => (

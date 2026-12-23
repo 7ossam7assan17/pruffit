@@ -3125,7 +3125,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Auf Bänken sitzen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ممنوع لمس الإطارات أو اللوحات، وكمان ممنوع الأكل والشرب.",
+        "explanation_ar": "ممنوع لمس الإطارات أو اللوحات، وكذلك ممنوع الأكل والشرب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
