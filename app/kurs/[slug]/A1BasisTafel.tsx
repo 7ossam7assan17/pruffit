@@ -121,7 +121,7 @@ export default function A1BasisTafel() {
   return (
     <div className="tafel">
       <section className="tafel-block">
-        {kopf("buchstaben", "نطق الحروف · دوس على أي حرف تسمعه", BUCHSTABEN)}
+        {kopf("buchstaben", "نطق الحروف · اضغط على أي حرف لتسمعه", BUCHSTABEN)}
         <div className="tafel-buchstaben">
           {BUCHSTABEN.map((buchstabe) => (
             <span

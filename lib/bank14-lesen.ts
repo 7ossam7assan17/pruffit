@@ -3877,7 +3877,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die jeweiligen Hausaufgänge anteilig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو في فرز غلط وتكلفة تفريغ إضافي، تتوزع على سكان المدخل المعني.",
+        "explanation_ar": "إذا كان هناك فرز خاطئ وتكلفة تفريغ إضافية، توزَّع على سكان المدخل المعني.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

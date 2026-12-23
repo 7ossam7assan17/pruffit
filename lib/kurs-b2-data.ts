@@ -939,7 +939,7 @@ export const KURS_B2: KursLektion[] = [
           "hältst ein"
         ],
         "optionsAr": [
-          "صيغة غلط",
+          "صيغة خاطئة",
           "ألتزم (أنا)",
           "يلتزم بـ (هو)",
           "تلتزم (أنت)"
@@ -1786,7 +1786,7 @@ export const KURS_B2: KursLektion[] = [
           "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
           "",
           "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
-          "würde + worden غلط"
+          "würde + worden خطأ"
         ],
         "typ": "regel"
       },
@@ -2437,7 +2437,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Hattest du vielleicht eine Teilzahlung vereinbart oder wurde der Sicherheitscode falsch eingegeben?",
-          "ar": "يمكن كنت اتفقت على دفع بالتقسيط ولا كود الأمان اتكتب غلط؟"
+          "ar": "يمكن كنت اتفقت على دفع بالتقسيط ولا كود الأمان كُتب خطأً؟"
         },
         {
           "speaker": "A",
@@ -3205,7 +3205,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "التصريف الثالث",
-          "ترتيب غلط",
+          "ترتيب خاطئ",
           "مضارع",
           "يمكن تجاهله (sein + zu + Inf.)"
         ],
@@ -3703,7 +3703,7 @@ export const KURS_B2: KursLektion[] = [
           "berücksichtigen"
         ],
         "optionsAr": [
-          "صيغة غلط",
+          "صيغة خاطئة",
           "راعت (التصريف الثالث)",
           "ماضي بسيط",
           "مصدر"
@@ -3726,10 +3726,10 @@ export const KURS_B2: KursLektion[] = [
           "auf"
         ],
         "optionsAr": [
-          "مقطع غلط",
-          "مقطع غلط",
+          "مقطع خاطئ",
+          "مقطع خاطئ",
           "مقطع zustimmen",
-          "مقطع غلط"
+          "مقطع خاطئ"
         ],
         "correct": 2,
         "whyWrong": [
@@ -4203,7 +4203,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "جمع",
-          "صيغة غلط",
+          "صيغة خاطئة",
           "يرهق/يلوّث (مفرد)",
           "تصريف du"
         ],
@@ -4679,7 +4679,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "مضارع",
-          "ترتيب غلط",
+          "ترتيب خاطئ",
           "التصريف الثالث",
           "يمكن تحقيقها (sein + zu + Inf.)"
         ],
@@ -6084,7 +6084,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "تُستبدل (Passiv)",
-          "صيغة غلط",
+          "صيغة خاطئة",
           "ماضي بسيط",
           "مصدر"
         ],
@@ -6178,7 +6178,7 @@ export const KURS_B2: KursLektion[] = [
           "يسخّن (هو)",
           "نسخّن (نحن)",
           "أسخّن (أنا)",
-          "صيغة غلط"
+          "صيغة خاطئة"
         ],
         "correct": 0,
         "whyWrong": [
@@ -6652,7 +6652,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "يقطع (هو)",
-          "صيغة غلط",
+          "صيغة خاطئة",
           "أقطع (أنا)",
           "تقطع (أنت)"
         ],
@@ -7128,7 +7128,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "أحصل (أنا)",
-          "صيغة غلط",
+          "صيغة خاطئة",
           "يحصل على (هو)",
           "تحصل (أنت)"
         ],
@@ -8565,7 +8565,7 @@ export const KURS_B2: KursLektion[] = [
           "gießt"
         ],
         "optionsAr": [
-          "صيغة غلط",
+          "صيغة خاطئة",
           "نسقي (نحن)",
           "أسقي (أنا)",
           "يسقي (هو)"
@@ -9425,7 +9425,7 @@ export const KURS_B2: KursLektion[] = [
           "giltst"
         ],
         "optionsAr": [
-          "صيغة غلط",
+          "صيغة خاطئة",
           "يسري/يُنفَّذ (مفرد)",
           "جمع",
           "تصريف du"

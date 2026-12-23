@@ -416,7 +416,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                     onClick={() => setOpenTextId(null)}
                     className="rounded-lg border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700"
                   >
-                    اقفل النص
+                    إغلاق النص
                   </button>
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-4">

@@ -53,7 +53,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0049", wort: "Zahl", artikel: "die", plural: "Zahlen", arabisch: "رقم", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0049", beispiel: "Die Zahl 21 schreibt man einundzwanzig.", beispielAr: "الرقم ٢١ يتكتب einundzwanzig." },
   { id: "gb9-w-a1-0050", wort: "bar", arabisch: "نقد (نقود نقدية)", niveau: "A1", thema: "bank", icon: "gb9-w-a1-0050", beispiel: "Ich zahle bar.", beispielAr: "أنا أدفع نقدًا." },
   { id: "gb9-w-a1-0051", wort: "schön", arabisch: "جميل / حلو", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0051", beispiel: "Das Wetter ist heute schön.", beispielAr: "الجو اليوم جميل." },
-  { id: "gb9-w-a1-0052", wort: "drücken", arabisch: "يدوس / يضغط", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0052", beispiel: "Drücken Sie bitte den Knopf.", beispielAr: "دوس على الزرار لو سمحت." },
+  { id: "gb9-w-a1-0052", wort: "drücken", arabisch: "يضغط", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0052", beispiel: "Drücken Sie bitte den Knopf.", beispielAr: "اضغط على الزر من فضلك." },
   { id: "gb9-w-a1-0053", wort: "Telefon", artikel: "das", plural: "Telefone", arabisch: "هاتف", niveau: "A1", thema: "telefon", icon: "gb9-w-a1-0053", beispiel: "Das Telefon klingelt.", beispielAr: "الهاتف يرن." },
   { id: "gb9-w-a1-0065", wort: "Guten Tag", arabisch: "طاب نهارك (تحية رسمية)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0065", beispiel: "Guten Tag, Frau Weber!", beispielAr: "طاب نهارك يا سيدة فيبر!" },
   { id: "gb9-w-a1-0066", wort: "Guten Morgen", arabisch: "صباح الخير", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0066", beispiel: "Guten Morgen, Herr Klein!", beispielAr: "صباح الخير يا أستاذ كلاين!" },

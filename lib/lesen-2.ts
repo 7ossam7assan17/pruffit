@@ -135,7 +135,7 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
     part: 3,
     title: "B1 · Teil 3 — نص 1 من 1 — مواقف وإعلانات",
     instruction_ar:
-      "لكل موقف اختار الإعلان المناسب. الإعلانات تدريب على نمط الامتحان.",
+      "لكل موقف اختر الإعلان المناسب. الإعلانات تدريب على نمط الامتحان.",
     passage: `a) Fahrradwerkstatt „Zwei Räder“: Reparatur in 24 Stunden, Öffnungszeiten Mo–Fr 10–18 Uhr, Samstag 10–14 Uhr. Wir verkaufen auch gebrauchte Räder mit einem Jahr Garantie.
 
 b) Kino „Lichtblick“: Jeden Mittwoch Kinotag – alle Filme für 6 Euro. Reservierung online oder an der Kasse. Für Kinder unter 12 Jahren nur mit einem Erwachsenen.

@@ -31,7 +31,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Bis achtzehn Uhr"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يوم السبت المحل فاتح من عشرة لواحدة الظهر فقط، وباقي الأوقات غلط.",
+        "explanation_ar": "يوم السبت يفتح المحل من العاشرة حتى الواحدة ظهرًا فقط، وبقية الأوقات خاطئة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {

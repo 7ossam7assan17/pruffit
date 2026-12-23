@@ -98,7 +98,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
       {answered && (
         <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700">
           <p className={`mb-1 font-bold ${picked === item.correctIndex ? "text-emerald-700" : "text-rose-700"}`}>
-            {picked === item.correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
+            {picked === item.correctIndex ? "إجابة صحيحة ✓" : "إجابة خاطئة ✗"}
           </p>
           {item.erklaerung_ar}
           {picked === item.correctIndex && (

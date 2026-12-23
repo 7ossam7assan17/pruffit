@@ -277,7 +277,7 @@ Wir haben jeden Tag von 9 bis 18 Uhr geöffnet, auch am Wochenende. Eine Reservi
     id: "b1-teil3",
     level: "B1",
     part: 3,
-    title: "نمط Goethe B1 – Lesen Teil 3 (إعلانات: اختار الإعلان المناسب)",
+    title: "نمط Goethe B1 – Lesen Teil 3 (إعلانات: اختر الإعلان المناسب)",
     instruction_ar: "اقرأ الإعلانات الثلاثة، ثم اختر الإعلان (a أو b أو c) المناسب لكل موقف:",
     passage: `Anzeige A — Sprachcafé im Kulturhaus
 

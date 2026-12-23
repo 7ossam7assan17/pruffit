@@ -709,7 +709,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       {
         key: "sprechen",
         points: average,
-        detail: `اتسجل ${scores.length} من ${sprechenParts.length} أجزاء`,
+        detail: `سُجِّل ${scores.length} من ${sprechenParts.length} أجزاء`,
         note: average === null ? "من غير تسجيل" : undefined,
       },
     ]);
@@ -1443,7 +1443,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               <li>تبديل تاب أو نافذة: <bdi dir="ltr">{proctorSummary.tabSwitches}</bdi> مرة</li>
               <li>محاولات نسخ أو لصق أو كليك يمين: <bdi dir="ltr">{proctorSummary.blocked}</bdi></li>
               <li>
-                إجابات متسجلة: <bdi dir="ltr">{proctorSummary.answered}</bdi>
+                إجابات مسجَّلة: <bdi dir="ltr">{proctorSummary.answered}</bdi>
                 {proctorSummary.averageSeconds !== null && (
                   <>
                     {" "}— متوسط الزمن للسؤال{" "}

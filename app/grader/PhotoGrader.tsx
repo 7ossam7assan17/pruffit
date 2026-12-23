@@ -47,7 +47,7 @@ export default function PhotoGrader() {
     event.preventDefault();
 
     if (!file) {
-      setError("اختار صورة لكتابتك الأول.");
+      setError("اختر صورة لكتابتك أولًا.");
       return;
     }
     const gate = await consumeDeviceLimit("schreiben");

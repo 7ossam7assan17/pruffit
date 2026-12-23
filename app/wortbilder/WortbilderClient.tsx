@@ -127,7 +127,7 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
         </p>
 
         <div className="mt-4 flex items-center justify-between gap-4">
-          <h2 id="wortbilder-themes" className="font-semibold">اختار موضوع</h2>
+          <h2 id="wortbilder-themes" className="font-semibold">اختر موضوعًا</h2>
           <button
             type="button"
             onClick={() => void selectTheme("alle")}

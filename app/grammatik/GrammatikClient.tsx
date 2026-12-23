@@ -229,7 +229,7 @@ export default function GrammatikClient() {
   return (
     <main dir="rtl" className="mx-auto max-w-6xl px-4 py-8">
       <p className="max-w-[52ch] text-sm leading-7 text-slate-600">
-        كل القواعد من A1 لـ B2 على خريطة واحدة. دوس على أي قاعدة تشوف شرحها وأمثلتها وتتدرب عليها.
+        كل القواعد من A1 إلى B2 على خريطة واحدة. اضغط على أي قاعدة لترى شرحها وأمثلتها وتتدرب عليها.
       </p>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">

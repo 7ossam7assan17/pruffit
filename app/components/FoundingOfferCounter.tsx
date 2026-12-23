@@ -33,7 +33,7 @@ export default function FoundingOfferCounter() {
       if (error) throw error;
       if (typeof data?.count === "number") setCount(data.count);
       if (data?.status === "assigned" || data?.status === "already_assigned") {
-        setMessage(`سعر الحساب متسجل: ${number.format(offer.priceEGP)} جنيه. أكّد المبلغ لصاحب الحساب قبل التحويل.`);
+        setMessage(`سعر الحساب مسجَّل: ${number.format(offer.priceEGP)} جنيه. أكّد المبلغ لصاحب الحساب قبل التحويل.`);
         setEmail("");
       } else if (data?.status === "no_account") {
         setMessage("لا يوجد حساب بهذا البريد. راجع البريد أو اطلب من الطالب أن يسجل أولًا.");

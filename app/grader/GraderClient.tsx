@@ -225,7 +225,7 @@ export default function GraderClient() {
                     onClick={() => setShowModel((value) => !value)}
                     className="mt-2 text-sm text-sky-700 hover:underline"
                   >
-                    {showModel ? "اقفل النموذج" : "اعرض نموذج إجابة"}
+                    {showModel ? "إغلاق النموذج" : "اعرض نموذج إجابة"}
                   </button>
                   {showModel && (
                     <p dir="ltr" className="mt-2 whitespace-pre-line text-right leading-7 text-slate-700">

@@ -410,7 +410,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                       <div className="flex items-center justify-between mb-2">
                         <span className="text-xs font-bold text-slate-400">سؤال {index + 1} · {question.level}</span>
                         <span className={`text-xs font-bold ${answer.correct ? "text-emerald-600" : "text-rose-600"}`}>
-                          {answer.correct ? "صح" : "غلط"}
+                          {answer.correct ? "صحيح" : "خطأ"}
                         </span>
                       </div>
                       <p dir="ltr" className="text-sm text-slate-800 mb-2">{question.prompt}</p>

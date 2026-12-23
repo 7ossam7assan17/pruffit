@@ -144,7 +144,7 @@ export default function KursDialog({
                       onClick={() => uebersetze(index)}
                       aria-expanded={offen.includes(index)}
                     >
-                      {offen.includes(index) ? "اقفل الترجمة" : "الترجمة"}
+                      {offen.includes(index) ? "إغلاق الترجمة" : "الترجمة"}
                     </button>
                     <AudioButton text={zeile.de} label="اسمع وكرر" compact />
                   </span>

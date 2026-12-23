@@ -158,7 +158,7 @@ export default function FehlerClient() {
         <div>
           <h1 className="text-lg font-bold">خريطة الأخطاء</h1>
           <p className="text-xs text-slate-500 mt-2">
-            كل خطأ اتسجل عليك، متصنّف بعدد. التصنيف بقواعد لغوية على تصحيح المصحح نفسه — لا تخمين ولا أرقام مزوّقة.
+            كل خطأ يُسجَّل عليك، مصنَّفًا بعدد. التصنيف بقواعد لغوية على تصحيح المصحح نفسه — لا تخمين ولا أرقام مزوّقة.
           </p>
         </div>
 
@@ -166,8 +166,8 @@ export default function FehlerClient() {
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center card-soft">
             <Mark className="w-12 mx-auto mb-4" />
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
-              لا توجد أخطاء مسجلة بعد. أول موضوع تكتبه في مصحح Schreiben أو تسجّله في Sprechen، كل تصحيح سيتحول هنا
-              لخريطة تُريك أكثر نوع خطأ تكرره.
+              لا توجد أخطاء مسجلة بعد. أول موضوع تكتبه في مصحح Schreiben أو تسجّله في Sprechen، سيتحول كل تصحيح هنا
+              إلى خريطة تُريك أكثر أنواع الأخطاء تكرارًا.
             </p>
             <Link
               href="/grader"
@@ -182,7 +182,7 @@ export default function FehlerClient() {
               <div className="flex items-center gap-6">
                 <div className="shrink-0 text-center">
                   <div className="text-3xl font-extrabold text-slate-900">{total}</div>
-                  <div className="text-xs text-slate-500 mt-2">خطأ متسجل</div>
+                  <div className="text-xs text-slate-500 mt-2">خطأ مسجَّل</div>
                 </div>
                 <div className="flex-1 text-sm">
                   {top ? (
@@ -199,7 +199,7 @@ export default function FehlerClient() {
                       راجع البطاقات
                     </Link>
                     <Link href="/grader" className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition">
-                      اكتب موضوع جديد
+                      اكتب موضوعًا جديدًا
                     </Link>
                   </div>
                 </div>
@@ -208,7 +208,7 @@ export default function FehlerClient() {
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
               <h2 className="font-bold mb-2">أخطاؤك حسب النوع</h2>
-              <p className="text-xs text-slate-500 mb-4">دوس على أي نوع تشوف الأخطاء نفسها.</p>
+              <p className="text-xs text-slate-500 mb-4">اضغط على أي نوع لترى الأخطاء نفسها.</p>
               <div className="space-y-2">
                 {counts.map(({ category, count }) => {
                   const isSelected = selected === category;
@@ -243,7 +243,7 @@ export default function FehlerClient() {
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="font-bold">{CATEGORIES[selected].ar} — {shown.length} خطأ</h2>
                   <button type="button" onClick={() => setSelected(null)} className="text-xs text-slate-500 hover:text-[var(--green)]">
-                    اقفل
+                    إغلاق
                   </button>
                 </div>
                 <ul className="space-y-2">
@@ -277,7 +277,7 @@ export default function FehlerClient() {
 
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
                 <h2 className="font-bold mb-2">أخطاء الفهم (Lesen و Hören)</h2>
-                <p className="text-xs text-slate-500 mb-4">هذه ليست أخطاء قواعد، فتُحسب وحدها: إجابات غلط في القراءة والاستماع.</p>
+                <p className="text-xs text-slate-500 mb-4">هذه ليست أخطاء قواعد، فتُحسب وحدها: إجابات خاطئة في القراءة والاستماع.</p>
                 <div className="space-y-2">
                   {(["lesen", "hoeren"] as const).map((section) => (
                     <div key={section} className="flex items-center gap-4 bg-slate-50 rounded-xl px-4 py-2">

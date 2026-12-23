@@ -407,7 +407,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                 {key[current.id] && (
                   <div className="mt-4 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm leading-7 text-slate-700">
                     <p className={`mb-1 font-bold ${answers[current.id] === key[current.id].correctIndex ? "text-emerald-700" : "text-red-700"}`}>
-                      {answers[current.id] === key[current.id].correctIndex ? "إجابة صح ✓" : "إجابة غلط ✗"}
+                      {answers[current.id] === key[current.id].correctIndex ? "إجابة صحيحة ✓" : "إجابة خاطئة ✗"}
                     </p>
                     {key[current.id].why}
                     {current.reference ? (

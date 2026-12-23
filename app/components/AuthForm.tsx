@@ -9,7 +9,7 @@ import { supabase } from "@/lib/supabase";
 import { syncCardsQuietly } from "@/lib/cards-sync";
 
 const AR_ERRORS: Record<string, string> = {
-  "Invalid login credentials": "البريد إلكتروني أو كلمة السر غلط.",
+  "Invalid login credentials": "البريد الإلكتروني أو كلمة السر غير صحيحة.",
   "Email not confirmed": "يجب أن تؤكد البريد أولًا من الرسالة التي أرسلناها.",
   "User already registered": "هذا البريد عليه حساب بالفعل. جرّب تسجيل الدخول.",
   "Password should be at least 6 characters": "كلمة السر لازم تكون 6 حروف على الأقل.",

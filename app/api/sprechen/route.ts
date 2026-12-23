@@ -227,7 +227,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "نص المهمة طويل جداً." }, { status: 400 });
     }
     if (!LEVELS.includes(levelValue as Level)) {
-      return NextResponse.json({ error: "المستوى غير معروف. اختار A1 أو A2 أو B1 أو B2." }, { status: 400 });
+      return NextResponse.json({ error: "المستوى غير معروف. اختر A1 أو A2 أو B1 أو B2." }, { status: 400 });
     }
 
     const apiKey = process.env.GEMINI_API_KEY?.trim();

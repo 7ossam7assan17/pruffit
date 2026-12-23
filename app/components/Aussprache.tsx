@@ -177,7 +177,7 @@ export default function Aussprache({
       <p dir="ltr" className="mt-2 text-sm font-semibold text-slate-900">{activeTarget}</p>
 
       <p className="mt-2 text-xs leading-5 text-slate-500">
-        قبل أن تسجل: المتصفح سيطلب إذن المايك، اختار «اسمح» مرة واحدة. اقرأ النص بصوت واضح، 20 ثانية بحد أقصى.
+        قبل أن تسجل: سيطلب المتصفح إذن الميكروفون، اختر «اسمح» مرة واحدة. اقرأ النص بصوت واضح، 20 ثانية كحد أقصى.
       </p>
 
       <div className="mt-2 flex flex-wrap gap-2">
@@ -216,7 +216,7 @@ export default function Aussprache({
       {inApp && !error && (
         <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs leading-5 text-amber-900">
           أنت فاتح الرابط من داخل تطبيق (واتساب أو انستجرام). الميكروفون لا يعمل داخل هذه التطبيقات — اضغط على «…» فوق
-          واختار «افتح في Safari»، وبعدها سجّل من هناك.
+          واختر «افتح في Safari»، ثم سجّل من هناك.
         </p>
       )}
 
@@ -244,8 +244,8 @@ export default function Aussprache({
               كيف أسمح بالميك على الآيفون؟
             </summary>
             <ol className="mt-1 list-decimal space-y-1 pr-5 text-xs leading-5 text-slate-600">
-              <li>إذا كان الرابط مفتوحًا من واتساب أو إنستجرام: اضغط «…» واختار «افتح في Safari».</li>
-              <li>في Safari دوس على «aA» جنب العنوان، ثم «إعدادات الموقع»، ثم الميكروفون، واختار «اسمح».</li>
+              <li>إذا كان الرابط مفتوحًا من واتساب أو إنستجرام: اضغط «…» واختر «افتح في Safari».</li>
+              <li>في Safari اضغط على «aA» بجوار العنوان، ثم «إعدادات الموقع»، ثم الميكروفون، واختر «اسمح».</li>
               <li>إن لم تجدها: إعدادات الهاتف → Safari → الميكروفون → «اسأل» أو «اسمح».</li>
               <li>بعد السماح حدّث الصفحة، ثم اضغط «سجّل نطقك» مرة أخرى.</li>
             </ol>

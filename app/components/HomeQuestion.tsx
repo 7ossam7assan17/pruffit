@@ -191,7 +191,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
       ) : (
         <div className="mt-4 rounded-lg bg-slate-50 p-4">
           <p className={`text-sm font-bold ${answered.correct ? "text-emerald-700" : "text-rose-700"}`}>
-            {answered.correct ? "صح." : "غلط."}
+            {answered.correct ? "صحيح." : "خطأ."}
           </p>
           <p className="mt-2 text-xs leading-6 text-slate-700">{answered.why}</p>
           <button

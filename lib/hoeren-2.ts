@@ -245,7 +245,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Der Patient hat seinen Termin am Montag um neun Uhr.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — هو اختار الاثنان الساعة تسعة.",
+        explanation_ar: "صحيح — اختار كلاهما الساعة التاسعة.",
       },
       {
         id: "m2-b1h9-d",

@@ -144,7 +144,7 @@ function parseBody(raw: unknown): { body: GradeBody } | { error: string } {
 
   const cleanLevel = typeof level === "string" ? level.trim().toUpperCase() : "";
   if (!LEVELS.includes(cleanLevel as Level)) {
-    return { error: "اختار المستوى الأول: A1 أو A2 أو B1 أو B2." };
+    return { error: "اختر المستوى أولًا: A1 أو A2 أو B1 أو B2." };
   }
 
   const wanted = typeof minWords === "number" && Number.isFinite(minWords) && minWords > 0

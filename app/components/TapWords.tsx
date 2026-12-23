@@ -118,7 +118,7 @@ export default function TapWords({
       </p>
 
       {hint && (
-        <p className="text-xs text-slate-500 mt-2">دوس على أي كلمة ألماني تشوف معناها وتحفظها في بطاقاتك.</p>
+        <p className="text-xs text-slate-500 mt-2">اضغط على أي كلمة ألمانية لترى معناها وتحفظها في بطاقاتك.</p>
       )}
 
       {word && (
@@ -133,7 +133,7 @@ export default function TapWords({
               {entry?.plural && <p className="text-xs text-slate-400">Plural: {entry.plural}</p>}
             </div>
             <button type="button" onClick={close} className="text-xs text-slate-500 hover:text-[var(--green)] shrink-0">
-              اقفل
+              إغلاق
             </button>
           </div>
 
