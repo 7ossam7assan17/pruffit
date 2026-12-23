@@ -3371,7 +3371,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "بالفعل وصفتها كمساحة استجمام مجانية للي معندهمش جنينة.",
+        "explanation_ar": "بالفعل وصفتها كمساحة استجمام مجانية لمن ليس لديهم حديقة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -1102,7 +1102,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Im dritten Stock mit Terrasse"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الكافيه بالتراس موجود في الدور التالت.",
+        "explanation_ar": "الكافيه بالتراس موجود في الدور الثالث.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1114,7 +1114,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Erster Stock und zweiter Stock"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الحمامات موجودة في الدور تحت الأرضي والدور التالت جنب الكافيه.",
+        "explanation_ar": "الحمامات موجودة في الدور تحت الأرضي والدور الثالث جنب الكافيه.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]

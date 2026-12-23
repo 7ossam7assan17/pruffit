@@ -205,7 +205,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "الأسماء في الألمانية كلها تبدأ بحرف كبير مثل Name وAdresse وLand.", beispiele: [{ de: "Mein Land ist sehr schön.", ar: "بلدي جميلة جدًا." }, { de: "Hast du einen Kugelschreiber dabei?", ar: "هل معك قلم جاف؟" }] },
       { punktAr: "الفعل المنفصل mitkommen ينفصل: mit تروح آخر الجملة.", beispiele: [{ de: "Kommst du heute Abend mit?", ar: "هل ستأتي معنا الليلة؟" }, { de: "Er kommt gern zur Pause mit.", ar: "هو يحب أن يأتي معنا في الاستراحة." }] },
       {
-        punktAr: "السؤال بـ W: أول كلمة W-Wort (Wie, Wo, Woher, Was, Wer)، وبعدها الفعل على طول، وبعدها الشخص.",
+        punktAr: "السؤال بـ W: أول كلمة W-Wort (Wie, Wo, Woher, Was, Wer)، وبعدها الفعل مباشرة، ثم الشخص.",
         beispiele: [
           { de: "Wie heißen Sie?", ar: "ما اسم حضرتك؟" },
           { de: "Woher kommen Sie?", ar: "حضرتك منين؟" },
@@ -784,7 +784,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "نستخدم حرف الجر mit + Dativ مع كل وسائل المواصلات.", beispiele: [{ de: "Ich fahre mit dem Zug nach Berlin.", ar: "بسافر برلين بالقطر." }, { de: "Sie kommt mit der Straßenbahn an.", ar: "هي توصل بالترام." }] },
       { punktAr: "الفعل المنفصل abfahren معناه يغادر (للقطر/الحافلة/العربية).", beispiele: [{ de: "Unser Bus fährt um acht Uhr ab.", ar: "أتوبيسنا يقوم الساعة ثمانية." }, { de: "Die Bahn fährt pünktlich ab.", ar: "القطار يقوم في ميعاده." }] },
-      { punktAr: "عندما يكون الطريق قصيرًا أو متجهًا إلى مبنى عام نستخدم zum / zur.", beispiele: [{ de: "Der Bus fährt direkt zum Flughafen.", ar: "الحافلة يروح على طول للمطار." }, { de: "Wir gehen zu Fuß zur Straße.", ar: "نحن ماشيين للشارع." }] },
+      { punktAr: "عندما يكون الطريق قصيرًا أو متجهًا إلى مبنى عام نستخدم zum / zur.", beispiele: [{ de: "Der Bus fährt direkt zum Flughafen.", ar: "الحافلة تذهب مباشرة إلى المطار." }, { de: "Wir gehen zu Fuß zur Straße.", ar: "نحن ماشيين للشارع." }] },
       { punktAr: "مقارنة: Abflug (إقلاع الطائرة) و Ankunft (وصولها أو وصول القطار).", beispiele: [{ de: "Der Abflug ist schon um sieben Uhr.", ar: "الإقلاع الساعة السابعة بالفعل." }, { de: "Die Ankunft in München ist pünktlich.", ar: "الوصول لميونيخ في ميعاده." }] },
     ],
     konjugation: [
@@ -1150,7 +1150,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Gehen Sie hier immer geradeaus bis zur Kreuzung.", ar: "امشِ هنا مباشرة حتى التقاطع." },
         { speaker: "A", de: "Und dann gehe ich links oder rechts?", ar: "وبعد ذلك أمشي يسارًا أم يمينًا؟" },
         { speaker: "B", de: "An der Ecke gehen Sie rechts. Dort ist ein großer Platz.", ar: "عند الناصية انعطف يمينًا. هناك ميدان كبير." },
-        { speaker: "A", de: "Liegt die Post direkt in der Mitte vom Platz?", ar: "البوستة موجودة في نص الميدان على طول؟" },
+        { speaker: "A", de: "Liegt die Post direkt in der Mitte vom Platz?", ar: "هل مكتب البريد في وسط الميدان مباشرة؟" },
         { speaker: "B", de: "Nein, sie ist zwischen der Bank und dem Hotel.", ar: "لا، هي بين البنك والفندق." },
       ],
       },
@@ -1162,7 +1162,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Entschuldigung, welcher Bus fährt zum Bahnhof?", ar: "لو سمحت، أنهي حافلة يروح المحطة؟" },
         { speaker: "A", de: "Die Linie fünf.", ar: "خط خمسة." },
         { speaker: "B", de: "Wo ist die Haltestelle?", ar: "الموقف أين؟" },
-        { speaker: "A", de: "Gleich um die Ecke, links.", ar: "على الناصية على طول، شمال." },
+        { speaker: "A", de: "Gleich um die Ecke, links.", ar: "عند الناصية مباشرة، شمالًا." },
         { speaker: "B", de: "Wie lange dauert die Fahrt?", ar: "ما الرحلة تأخذ قد؟" },
         { speaker: "A", de: "Zehn Minuten.", ar: "عشر دقائق." },
         { speaker: "B", de: "Muss ich umsteigen?", ar: "لازم أغيّر؟" },
@@ -1171,7 +1171,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "لوصف الاتجاهات نستخدم: geradeaus (طوالي)، links (شمال)، rechts (يمين).", beispiele: [{ de: "Gehen Sie einfach geradeaus weiter.", ar: "امشي طوالي على طول." }, { de: "Die Bank ist dort links.", ar: "البنك هناك على الشمال." }] },
+      { punktAr: "لوصف الاتجاهات نستخدم: geradeaus (طوالي)، links (شمال)، rechts (يمين).", beispiele: [{ de: "Gehen Sie einfach geradeaus weiter.", ar: "امشِ إلى الأمام مباشرة." }, { de: "Die Bank ist dort links.", ar: "البنك هناك على الشمال." }] },
       { punktAr: "كلمات المكان أعلى/أسفل/أمام/خلف: oben، unten، vorn، hinten.", beispiele: [{ de: "Die Rezeption ist ganz unten.", ar: "الاستقبال في الأسفل تمامًا." }, { de: "Unser Zimmer liegt hinten.", ar: "غرفتنا في الخلف." }] },
       { punktAr: "حرف الجر zwischen يأخذ Dativ لما المكان يكون ثابت.", beispiele: [{ de: "Die Post liegt zwischen Bank und Café.", ar: "البوستة بين البنك والكافيه." }, { de: "Das Auto steht zwischen den Häusern.", ar: "العربية واقفة بين البيوت." }] },
       { punktAr: "الفعل المساعد können يأتي في الموضع الثاني من الجملة، والفعل الثاني في آخرها في صيغة المصدر.", beispiele: [{ de: "Können Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }, { de: "Wir können hier gut essen.", ar: "نستطيع أن نأكل جيدًا هنا." }] },
@@ -1188,7 +1188,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Äpfel, Bananen und Orangen zusammen sind ___.", options: ["Obst", "Hähnchen", "Text", "Platz"], optionsAr: ["فاكهة", "فراخ", "النص", "المكان"], correct: 0, whyWrong: ["", "هذه فراخ", "هذا نص", "هذا ميدان"], typ: "wort" },
       { q: "Wo schläft man? Oben. Wo ist der Ausgang? ___.", options: ["Mittel", "International", "Unten", "Gut"], optionsAr: ["الوسط", "دولي", "تحت", "جيد"], correct: 2, whyWrong: ["هذه وسط", "هذه دولي", "", "هذه جيد"], typ: "wort" },
       { q: "___ Sie mir bitte den Weg zeigen?", options: ["Könnt", "Können", "Kannst", "Kann"], optionsAr: ["تقدرون (أنتم)", "تقدر (حضرتك)", "تقدر (أنت)", "يقدر (هو)"], correct: 1, whyWrong: ["هذه مع ihr", "", "هذه مع du", "هذه مع ich/er"], typ: "regel" },
-      { q: "Die Bank liegt ___ der Post und der Schule.", options: ["links", "zwischen", "geradeaus", "dort"], optionsAr: ["شمال", "بين", "على طول", "هناك"], correct: 1, whyWrong: ["zwischen للمكان بين حاجتين", "", "هذا غير مناسب للسياق النحوي هنا", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
+      { q: "Die Bank liegt ___ der Post und der Schule.", options: ["links", "zwischen", "geradeaus", "dort"], optionsAr: ["شمال", "بين", "مباشرة", "هناك"], correct: 1, whyWrong: ["zwischen للمكان بين حاجتين", "", "هذا غير مناسب للسياق النحوي هنا", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
       { q: "Ich ___ jeden Morgen um sieben Uhr auf.", options: ["steht", "stehe", "stehen", "stehst"], optionsAr: ["واقف (هو)", "أقوم (أنا)", "واقفين (هم)", "واقف (أنت)"], correct: 1, whyWrong: ["هذه er/ihr", "", "هذه wir/sie", "هذه du"], typ: "regel" },
       { q: "Wo liegt die Post genau?", options: ["Direkt in der Mitte vom Platz", "Im Dorf", "Vor der Ecke", "Zwischen der Bank und dem Hotel"], optionsAr: ["في نص المكان بالضبط", "في القرية", "قبل الناصية", "بين البنك والفندق"], correct: 3, whyWrong: ["الشخص B قال لا، ليس في وسط الميدان", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", ""], typ: "dialog" },
       { q: "Was gibt es unten?", options: ["Einen neuen Ausgang", "Frisches Obst", "Ein großes Hotel", "Eine kleine Bank"], optionsAr: ["خروج جديد (منصوب)", "فاكهة طازجة", "فندق كبير", "بنك صغير"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "المخرج خلف والفاكهة أسفل", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
@@ -1290,7 +1290,7 @@ export const KURS_A1: KursLektion[] = [
         bild: "/szenen/a1-17b.webp",
         zeilen: [
         { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحتَ، أين ماكينة الصراف الآلي؟" },
-        { speaker: "A", de: "Direkt neben dem Eingang.", ar: "على طول جنب المدخل." },
+        { speaker: "A", de: "Direkt neben dem Eingang.", ar: "مباشرة بجوار المدخل." },
         { speaker: "B", de: "Nimmt er auch ausländische Karten?", ar: "هل تقبل بطاقات أجنبية أيضًا؟" },
         { speaker: "A", de: "Ja, aber nur mit PIN.", ar: "نعم، لكن بالرقم السري." },
         { speaker: "B", de: "Danke. Kann ich hier auch Geld wechseln?", ar: "شكرًا. وهل أستطيع صرف نقود هنا أيضًا؟" },

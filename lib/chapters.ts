@@ -29,7 +29,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "a2-04", level: "A2", nummer: 4, titelDe: "Große und kleine Gefühle", titelAr: "أحاسيس كبيرة وصغيرة" },
   { id: "a2-05", level: "A2", nummer: 5, titelDe: "Leben in der Stadt", titelAr: "الحياة في المدينة" },
   { id: "a2-06", level: "A2", nummer: 6, titelDe: "Arbeitswelten", titelAr: "عوالم العمل" },
-  { id: "a2-07", level: "A2", nummer: 7, titelDe: "Ganz schön mobil", titelAr: "على طول في الطريق" },
+  { id: "a2-07", level: "A2", nummer: 7, titelDe: "Ganz schön mobil", titelAr: "على الطريق مباشرة" },
   { id: "a2-08", level: "A2", nummer: 8, titelDe: "Gelernt ist gelernt!", titelAr: "ما تعلمته لا يضيع" },
   { id: "a2-09", level: "A2", nummer: 9, titelDe: "Sportlich, sportlich", titelAr: "رياضي رياضي" },
   { id: "a2-10", level: "A2", nummer: 10, titelDe: "Zusammen leben", titelAr: "نعيش مع بعض" },

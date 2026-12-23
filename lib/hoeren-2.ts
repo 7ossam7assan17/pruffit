@@ -174,7 +174,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Mit der neuen Linie braucht man keinen Umstieg mehr zum Krankenhaus.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — الخط يوصل المستشفى بالجامعة على طول، من غير تغيير.",
+        explanation_ar: "صحيح — الخط يوصل المستشفى بالجامعة مباشرة، دون تغيير.",
       },
       {
         id: "m2-b1h7-b",

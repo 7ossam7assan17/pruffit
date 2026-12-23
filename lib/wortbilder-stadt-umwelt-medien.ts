@@ -62,7 +62,7 @@ export const WORTBILDER_MEDIEN = makeWortbilder("medien", [
   ["sendung", "Sendung", "die", "Sendungen", "برنامج يُعرض", "B1", "Die Sendung läuft jeden Donnerstag.", "البرنامج يُعرض كل خميس."],
   ["zeitung", "Zeitung", "die", "Zeitungen", "جريدة", "A2", "Ich lese die Zeitung beim Frühstück.", "بقرا الجريدة وأنا بفطر."],
   ["zeitschrift", "Zeitschrift", "die", "Zeitschriften", "مجلة", "A2", "Im Wartezimmer liegen Zeitschriften.", "في غرفة الانتظار مجلات."],
-  ["radio", "Radio", "das", "Radios", "راديو", "A1", "Im Auto höre ich immer Radio.", "في العربية بسمع راديو على طول."],
+  ["radio", "Radio", "das", "Radios", "راديو", "A1", "Im Auto höre ich immer Radio.", "في السيارة أسمع الراديو على الدوام."],
   ["podcast", "Podcast", "der", "Podcasts", "بودكاست", "B1", "Ich höre beim Kochen einen Podcast.", "بسمع بودكاست وأنا بطبيخ."],
   ["werbung", "Werbung", "die", "Werbungen", "إعلانات", "B1", "Zwischen den Filmen kommt viel Werbung.", "بين الأفلام تأتي إعلانات كثيرة."],
   ["anzeige", "Anzeige", "die", "Anzeigen", "إعلان في جريدة", "B1", "Er hat die Wohnung über eine Anzeige gefunden.", "هو لقى الشقة من إعلان."],

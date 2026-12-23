@@ -2726,7 +2726,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الخصم في المصاريف الجانبية للأدوار من التالت لفوق فقط.",
+        "explanation_ar": "الخصم في المصاريف الجانبية للأدوار من الثالث لفوق فقط.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {

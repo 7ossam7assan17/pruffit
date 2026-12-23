@@ -1873,7 +1873,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Der Kinderarzt"
         ],
         "correctIndex": 2,
-        "explanation_ar": "دكتور الأطفال هوفمان في الدور التالت غرفة سبعة.",
+        "explanation_ar": "دكتور الأطفال هوفمان في الدور الثالث غرفة سبعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

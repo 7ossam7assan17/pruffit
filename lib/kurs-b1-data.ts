@@ -4208,7 +4208,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "مع hat لازم Partizip II",
-          "sparen فعل منتظم فتصريفه التالت gespart",
+          "sparen فعل منتظم فتصريفه الثالث gespart",
           "",
           "هذا Präteritum لا Perfekt"
         ],
@@ -7335,7 +7335,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الأفعال القوية messen وvergessen وsitzen تصريفها التالت شاذ: gemessen / vergessen / gesessen.",
+        "punktAr": "الأفعال القوية messen وvergessen وsitzen تصريفها الثالث شاذ: gemessen / vergessen / gesessen.",
         "beispiele": [
           {
             "de": "Sie hat das Gemüse genau gemessen.",
@@ -7523,7 +7523,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "هذا Präteritum لا Perfekt",
           "",
-          "sitzen فعل شاذ وتصريفه التالت gesessen",
+          "sitzen فعل شاذ وتصريفه الثالث gesessen",
           "مع haben لازم Partizip II"
         ],
         "typ": "regel"
@@ -7570,7 +7570,7 @@ export const KURS_B1: KursLektion[] = [
           "هذا Präteritum لا Perfekt",
           "مع hat لازم Partizip II",
           "",
-          "messen فعل شاذ وتصريفه التالت gemessen"
+          "messen فعل شاذ وتصريفه الثالث gemessen"
         ],
         "typ": "regel"
       },
