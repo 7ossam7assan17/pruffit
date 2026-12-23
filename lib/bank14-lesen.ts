@@ -815,7 +815,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie schwimmen im alten Hallenbad"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اتفقوا يروحوا متحف الفن الجديد بدل الجنينة.",
+        "explanation_ar": "اتفقوا على الذهاب إلى متحف الفن الجديد بدل الحديقة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -979,7 +979,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie wollen ins Kino gehen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "بعد الميعاد سيتقابلوا يشربوا قهوة سوا.",
+        "explanation_ar": "بعد الموعد سيتقابلون لشرب قهوة معًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       }
     ]
@@ -1399,7 +1399,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Immer erst am Anfang des Monats"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الفنيين يوصلوا غالبًا خلال أربعة وعشرين ساعة.",
+        "explanation_ar": "يصل الفنيون غالبًا خلال أربع وعشرين ساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1679,7 +1679,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Dass sie kurz Bescheid geben"
         ],
         "correctIndex": 2,
-        "explanation_ar": "طلب منهم يردوا عليه بمعلومة سريعة بالميعاد المناسب.",
+        "explanation_ar": "طلب منهم أن يردوا عليه بمعلومة سريعة عن الموعد المناسب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]
@@ -1725,7 +1725,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Der Weg ohne Räder oder Schuhe"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الممر والسلم لازم يكونوا فاضيين من غير عجل أو جزم.",
+        "explanation_ar": "يجب أن يكون الممر والسلم خاليين من الدراجات والأحذية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2623,7 +2623,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Fünf Euro für zwanzig Minuten"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المتطوعين يقدموا الاستشارة مجانًا تمامًا.",
+        "explanation_ar": "يقدم المتطوعون الاستشارة مجانًا تمامًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2799,7 +2799,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur Eis und kleine Süßigkeiten"
         ],
         "correctIndex": 1,
-        "explanation_ar": "على سطح المركب يبيعوا مشروبات باردة وقهوة وبريتزل.",
+        "explanation_ar": "على سطح المركب يبيعون مشروبات باردة وقهوة وبريتزل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -3469,7 +3469,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فعلاً نبّه إن محدودي الميزانية ممكن يضطروا للأجهزة المستعملة غير المضمونة.",
+        "explanation_ar": "فعلًا نبّه إلى أن محدودي الميزانية قد يضطرون إلى أجهزة مستعملة غير مضمونة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]
