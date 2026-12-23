@@ -303,7 +303,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "المصطلحات الأساسية للمصالح الحكومية: der Ausweis، das Formular، die Unterschrift، der Empfänger.", beispiele: [{ de: "Ohne Ausweis geht im Amt nichts.", ar: "دون البطاقة لا شيء يسير في المصلحة." }, { de: "Das Formular liegt schon auf dem Drucker.", ar: "الاستمارة موضوعة على الطابعة بالفعل." }] },
       { punktAr: "الكلمات المركبة للأماكن داخل المبنى: das Erdgeschoss (الدور الأرضي).", beispiele: [{ de: "Unser Büro ist direkt im Erdgeschoss.", ar: "مكتبنا في الدور الأرضي على طول." }, { de: "Die Cafeteria liegt neben dem Eingang.", ar: "الكافتيريا جنب المدخل." }] },
-      { punktAr: "المثنى والزوجين: der Ehemann (الزوج) و die Ehefrau (الزوجة).", beispiele: [{ de: "Ihr Ehemann wartet an der Ecke.", ar: "جوزها مستني على الناصية." }, { de: "Seine Ehefrau kauft frische Butter.", ar: "مراته تشتري زبدة طازة." }] },
+      { punktAr: "المثنى والزوجين: der Ehemann (الزوج) و die Ehefrau (الزوجة).", beispiele: [{ de: "Ihr Ehemann wartet an der Ecke.", ar: "جوزها مستني على الناصية." }, { de: "Seine Ehefrau kauft frische Butter.", ar: "زوجته تشتري زبدة طازجة." }] },
       { punktAr: "جمع الأسماء الشائعة: Buch → Bücher، Buchstabe → Buchstaben، Datei → Dateien.", beispiele: [{ de: "Jede Datei braucht einen klaren Namen.", ar: "كل ملف يحتاج اسمًا واضحًا." }, { de: "Ich lese abends gern mein E-Book.", ar: "أحب أن أقرا كتابي الإلكتروني ليلًا." }] },
     ],
     konjugation: [
@@ -660,7 +660,7 @@ export const KURS_A2: KursLektion[] = [
         bild: "/szenen/a2-11a.webp",
         zeilen: [
         { speaker: "A", de: "Ich habe großen Hunger! Was essen wir heute zum Mittagessen?", ar: "أنا جائع جدًا! ماذا سنأكل اليوم على الغداء؟" },
-        { speaker: "B", de: "Ich habe ein leckeres Gericht mit Hähnchen und frischem Gemüse gekocht.", ar: "طبخت أكلة لذيذة بالفراخ والخضار الطازة." },
+        { speaker: "B", de: "Ich habe ein leckeres Gericht mit Hähnchen und frischem Gemüse gekocht.", ar: "طبخت طبقًا لذيذًا بالدجاج والخضار الطازج." },
         { speaker: "A", de: "Super! Hast du auch Kartoffeln oder Fleisch gemacht?", ar: "ممتاز! هل أعددتِ بطاطس أو لحمًا أيضًا؟" },
         { speaker: "B", de: "Nein, nur Hähnchen. Und für später gibt es Obst und Kuchen.", ar: "لا، دجاج فقط. وبعد ذلك فاكهة وكيك." },
         { speaker: "A", de: "Lecker! Deine Idee war wirklich toll. Möchtest du einen Kaffee trinken?", ar: "لذيذ! كانت فكرتك رائعة فعلًا. هل تحبين شرب قهوة؟" },
@@ -687,8 +687,8 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأفعال القوية essen (hat gegessen) و vergessen (hat vergessen) لا تأخذ ge مع vergessen.", beispiele: [{ de: "Ich habe heute Mittag Fisch gegessen.", ar: "أكلت سمك اليوم الظهر." }, { de: "Er hat seinen Kaffee leider vergessen.", ar: "هو للأسف نسي قهوته." }] },
-      { punktAr: "فعل schmecken يأتي مع Dativ (mir / dir / ihm) لتقول إن الأكل يعجبني.", beispiele: [{ de: "Das Hähnchen schmeckt mir sehr gut.", ar: "الفراخ طعمها عاجبني جداً." }, { de: "Wie schmeckt dir der frische Kuchen?", ar: "ما رأيك في طعم الكيك الطازة؟" }] },
-      { punktAr: "مقارنة: das Gemüse (الخضار) و das Obst (الفاكهة) أسماء مفردة ولا تُجمع عادة.", beispiele: [{ de: "Wir kaufen jeden Tag frisches Gemüse.", ar: "نشتري كل يوم خضار طازة." }, { de: "Obst ist gesund für den Körper.", ar: "الفاكهة صحية للجسم." }] },
+      { punktAr: "فعل schmecken يأتي مع Dativ (mir / dir / ihm) لتقول إن الأكل يعجبني.", beispiele: [{ de: "Das Hähnchen schmeckt mir sehr gut.", ar: "الفراخ طعمها عاجبني جداً." }, { de: "Wie schmeckt dir der frische Kuchen?", ar: "ما رأيك في طعم الكيك الطازج؟" }] },
+      { punktAr: "مقارنة: das Gemüse (الخضار) و das Obst (الفاكهة) أسماء مفردة ولا تُجمع عادة.", beispiele: [{ de: "Wir kaufen jeden Tag frisches Gemüse.", ar: "نشتري كل يوم خضارًا طازجًا." }, { de: "Obst ist gesund für den Körper.", ar: "الفاكهة صحية للجسم." }] },
       { punktAr: "الفعل trinken ماضيه التام hat getrunken، و essen ماضيه التام hat gegessen.", beispiele: [{ de: "Sie hat ein Glas Wasser getrunken.", ar: "هي شربت كوب ماء." }, { de: "Habt ihr schon etwas gegessen?", ar: "هل أكلتم شيئًا بالفعل؟" }] },
     ],
     konjugation: [
@@ -882,7 +882,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "لوصف الطقس نستخدم: es ist + صفة (kalt، warm، heiß، windig) أو اسم (Regen، Schnee).", beispiele: [{ de: "Im Winter gibt es oft Schnee.", ar: "في الشتاء ينزل ثلج كثير." }, { de: "Heute ist es draußen ziemlich windig.", ar: "اليوم هناك ريح قوية خارجًا." }] },
       { punktAr: "الأسماء والصفات المشتقة من الطقس: der Wind → windig، die Wolke → bewölkt، die Sonne → sonnig.", beispiele: [{ de: "Eine dunkle Wolke zieht vorbei.", ar: "سحابة غامقة تعدي." }, { de: "Der starke Wind macht es kalt.", ar: "الهواء الشديد يبرد الجو." }] },
       { punktAr: "الماضي التام لفعل heißen هو hat geheißen (اسمه كان).", beispiele: [{ de: "Wie hat dieser alte Mann geheißen?", ar: "ما كان اسم هذا الرجل الكبير؟" }, { de: "Der kleine Ort hat anders geheißen.", ar: "البلد الصغيرة كان اسمها مختلف." }] },
-      { punktAr: "كلمات السوق والصحة: der Markt، die Milch، das Medikament، das Messer.", beispiele: [{ de: "Er kauft frische Milch auf dem Markt.", ar: "هو يشتري لبن طازة من السوق." }, { de: "Das Medikament hilft gegen Fieber.", ar: "الدوا يساعد ضد السخونية." }] },
+      { punktAr: "كلمات السوق والصحة: der Markt، die Milch، das Medikament، das Messer.", beispiele: [{ de: "Er kauft frische Milch auf dem Markt.", ar: "هو يشتري لبنًا طازجًا من السوق." }, { de: "Das Medikament hilft gegen Fieber.", ar: "الدوا يساعد ضد السخونية." }] },
     ],
     konjugation: [
       { verb: "heißen", ich: "heiße", du: "heißt", er: "heißt", wir: "heißen", ihr: "heißt", sie: "heißen" },

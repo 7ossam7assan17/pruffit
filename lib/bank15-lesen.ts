@@ -410,7 +410,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "دهان جدران جراج الدراجات سيكون السبت والأحد.",
+        "explanation_ar": "دهان جدران مرآب الدراجات سيكون السبت والأحد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

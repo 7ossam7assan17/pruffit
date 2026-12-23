@@ -812,7 +812,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عرض يجيب شاي طازة كشكر للجيران.",
+        "explanation_ar": "عرض يقدم شايًا طازجًا شكرًا للجيران.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]

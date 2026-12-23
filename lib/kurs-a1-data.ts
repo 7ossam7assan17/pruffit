@@ -432,7 +432,7 @@ export const KURS_A1: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Ich habe großen Hunger! Wollen wir zur Bäckerei gehen?", ar: "أنا جائع جدًا! هل تحب أن نذهب إلى المخبز؟" },
         { speaker: "B", de: "Ja, super Idee! Ich habe auch Durst und möchte einen Kaffee.", ar: "نعم، فكرة رائعة! أنا عطشان أيضًا وأريد قهوة." },
-        { speaker: "A", de: "In der Bäckerei kaufen wir frisches Brot, Butter und ein Stück Kuchen.", ar: "في الفرن سنشتري عيش طازة وزبدة وحتة كيك." },
+        { speaker: "A", de: "In der Bäckerei kaufen wir frisches Brot, Butter und ein Stück Kuchen.", ar: "في الفرن سنشتري خبزًا طازجًا وزبدة وقطعة كيك." },
         { speaker: "B", de: "Und danach kochen wir zusammen. Wir brauchen Fisch oder Fleisch.", ar: "وبعد ذلك نطبخ معًا. نحتاج سمكًا أو لحمًا." },
         { speaker: "A", de: "Lieber Fisch mit Gemüse und Kartoffeln. Das ist gesund!", ar: "الأفضل سمك مع خضار وبطاطس. هذا صحي!" },
         { speaker: "B", de: "Gute Idee! Kaufen wir noch einen Apfel und eine Banane für später?", ar: "فكرة جميلة! هل نشتري أيضًا تفاحة وموزة لاحقًا؟" },
@@ -1191,7 +1191,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Die Bank liegt ___ der Post und der Schule.", options: ["links", "zwischen", "geradeaus", "dort"], optionsAr: ["شمال", "بين", "على طول", "هناك"], correct: 1, whyWrong: ["zwischen للمكان بين حاجتين", "", "هذا غير مناسب للسياق النحوي هنا", "هذه الصيغة خطأ مع الفاعل أو الجملة"], typ: "regel" },
       { q: "Ich ___ jeden Morgen um sieben Uhr auf.", options: ["steht", "stehe", "stehen", "stehst"], optionsAr: ["واقف (هو)", "أقوم (أنا)", "واقفين (هم)", "واقف (أنت)"], correct: 1, whyWrong: ["هذه er/ihr", "", "هذه wir/sie", "هذه du"], typ: "regel" },
       { q: "Wo liegt die Post genau?", options: ["Direkt in der Mitte vom Platz", "Im Dorf", "Vor der Ecke", "Zwischen der Bank und dem Hotel"], optionsAr: ["في نص المكان بالضبط", "في القرية", "قبل الناصية", "بين البنك والفندق"], correct: 3, whyWrong: ["الشخص B قال لا، ليس في وسط الميدان", "هذا عكس ما قيل في الحوار", "هذا الاختيار يخص شيئًا آخر غير السؤال", ""], typ: "dialog" },
-      { q: "Was gibt es unten?", options: ["Einen neuen Ausgang", "Frisches Obst", "Ein großes Hotel", "Eine kleine Bank"], optionsAr: ["خروج جديد (منصوب)", "فاكهة طازة", "فندق كبير", "بنك صغير"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "المخرج خلف والفاكهة أسفل", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
+      { q: "Was gibt es unten?", options: ["Einen neuen Ausgang", "Frisches Obst", "Ein großes Hotel", "Eine kleine Bank"], optionsAr: ["خروج جديد (منصوب)", "فاكهة طازجة", "فندق كبير", "بنك صغير"], correct: 1, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "", "المخرج خلف والفاكهة أسفل", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'ich'-Form von 'können'?", options: ["könne", "kann", "können", "kannst"], optionsAr: ["صيغة غير موجودة هنا", "يقدر (أنا أو هو)", "يقدرون (هم)", "تقدر (أنت)"], correct: 1, whyWrong: ["هذه du", "", "هذه المصدر", "الفعل المساعد له صيغة خاصة مع ich"], typ: "verb" },
     ],
   },
