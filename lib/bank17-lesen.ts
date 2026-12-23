@@ -183,7 +183,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التبديل مجاني تمامًا، لا يورو ولا يوروين.",
+        "explanation_ar": "التبديل مجاني تمامًا، لا يورو واحد ولا اثنان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1675,7 +1675,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Achtzehn Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سعر البرنامج الثالث ١٦ يورو وينقص يوروين يوم الأربعاء فيصبح ١٤.",
+        "explanation_ar": "سعر البرنامج الثالث ١٦ يورو وينقص اثنين يورو يوم الأربعاء فيصبح ١٤.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2623,7 +2623,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Fünf bis sechs Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "إن لم يكن هناك شيء تستبدله يمكنك شراء الأصيص يورو أو يوروين.",
+        "explanation_ar": "إن لم يكن هناك شيء تستبدله يمكنك شراء الأصيص يورو أو اثنين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3241,7 +3241,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Drei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "بعد ذلك الساعة يوروين.",
+        "explanation_ar": "بعد ذلك الساعة اثنين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

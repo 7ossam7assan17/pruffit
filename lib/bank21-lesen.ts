@@ -1420,7 +1420,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "بيرند يرى إن الموظفين محتاجين يوم إجازة موثوق مع عائلاتهم.",
+        "explanation_ar": "بيرند يرى إن الموظفين بحاجة يوم إجازة موثوق مع عائلاتهم.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

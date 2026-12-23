@@ -238,7 +238,7 @@ export default function StartClient() {
           <Link href="/" className="shrink-0 text-lg font-bold text-[var(--green)]">PrüfFit</Link>
           <div className="hidden min-[1025px]:flex items-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/fortschritt" className="hover:text-[var(--green)]">تقدمي</Link>
-            <Link href="/grammatik" className="hover:text-[var(--green)]">خريطة الجرامر</Link>
+            <Link href="/grammatik" className="hover:text-[var(--green)]">خريطة القواعد</Link>
           </div>
         </div>
       </header>
@@ -246,7 +246,7 @@ export default function StartClient() {
       <div className="mx-auto max-w-3xl px-4 pt-6">
         <h1 className="text-2xl font-bold">أول أسبوع</h1>
         <p className="mt-2 text-sm text-slate-600">
-          امتحان مستوى قصير، وبعده خطة أسبوع مبنية على أضعف ٣ نقاط عندك، وكل نقطة مربوطة بعقدة في خريطة الجرامر.
+          امتحان مستوى قصير، وبعده خطة أسبوع مبنية على أضعف ٣ نقاط عندك، وكل نقطة مربوطة بعقدة في خريطة القواعد.
         </p>
 
         {step === "intro" && (

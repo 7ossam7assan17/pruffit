@@ -173,7 +173,7 @@ Im Dezember kommt meine Schwester zu Besuch. Sie bleibt zwei Wochen und will unb
         text: "2. Sie hat die Wohnung über eine Anzeige im Internet gefunden.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — لقت الشقة من خلال إعلان على النت (über eine Anzeige im Internet).",
+        explanation_ar: "صح — لقت الشقة من خلال إعلان على الإنترنت (über eine Anzeige im Internet).",
       },
       {
         id: "b1b-q3",

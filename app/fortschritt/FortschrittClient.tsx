@@ -179,7 +179,7 @@ export default function FortschrittClient() {
           className="flex items-center justify-between gap-4 rounded-2xl border border-indigo-200 bg-gradient-to-l from-indigo-50 to-white p-4"
         >
           <div>
-            <p className="font-semibold text-slate-900">خريطة الجرامر</p>
+            <p className="font-semibold text-slate-900">خريطة القواعد</p>
             <p className="text-xs text-slate-600">
               كل قواعد B1 وB2 على خريطة واحدة، والعقدة تتلون حسب مستواك فيها.
             </p>

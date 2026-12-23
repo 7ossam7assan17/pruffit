@@ -56,7 +56,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     task_de:
       "In einem Onlineforum lesen Sie: „Bewerbungen sollten ohne Foto, Alter und Herkunft gelesen werden – nur so entscheidet die Qualifikation.“ Schreiben Sie einen Forumsbeitrag: Gehen Sie auf die Aussage ein, nennen Sie zwei Argumente und äußern Sie Ihre eigene Position mit Begründung.",
     points_ar: [
-      "اتكلم عن فكرة التقديم من غير صورة وسن",
+      "أتحدث عن فكرة التقديم من غير صورة وسن",
       "اذكر حجتين (واحدة مع وواحدة ضد)",
       "اذكر رأيك مع تبرير",
       "اقترح خطوة عملية",

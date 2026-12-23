@@ -295,7 +295,7 @@ export default function SprechenTrainingPage() {
         <span style={{ fontSize: 13, color: "#6b7280" }}>تصحيح فوري · من غير سيرفر</span>
       </div>
 
-      <h1 style={{ fontSize: 22, fontWeight: 800, margin: "0 0 6px" }}>اتكلم واتصحّح في نفس اللحظة</h1>
+      <h1 style={{ fontSize: 22, fontWeight: 800, margin: "0 0 6px" }}>أتحدث واتصحّح في نفس اللحظة</h1>
       <p style={{ fontSize: 14, lineHeight: 1.8, color: "#4b5563", margin: "0 0 16px" }}>
         اختار مهمة، اضغط سجّل، واتكلم بالألماني. المتصفح يحول كلامك إلى نص، ونقيس عليه: العبارات التي قالها الممتحن يبحث عنها، سرعة الكلام، والوقت، وكام كلمة حشو.
       </p>

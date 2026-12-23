@@ -48,7 +48,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "b1-11", level: "B1", nummer: 11, titelDe: "Stadt, Land, Fluss", titelAr: "مدينة وبلد ونهر" },
   { id: "b1-12", level: "B1", nummer: 12, titelDe: "Geld regiert die Welt?", titelAr: "النقود تحكم العالم؟" },
   { id: "b2-01", level: "B2", nummer: 1, titelDe: "Heimat ist …", titelAr: "الوطن هو…" },
-  { id: "b2-02", level: "B2", nummer: 2, titelDe: "Sprich mit mir!", titelAr: "اتكلم معايا" },
+  { id: "b2-02", level: "B2", nummer: 2, titelDe: "Sprich mit mir!", titelAr: "أتحدث معايا" },
   { id: "b2-03", level: "B2", nummer: 3, titelDe: "Arbeit ist das halbe Leben?", titelAr: "العمل نص الحياة؟" },
   { id: "b2-04", level: "B2", nummer: 4, titelDe: "Zusammen leben", titelAr: "نعيش مع بعض" },
   { id: "b2-05", level: "B2", nummer: 5, titelDe: "Wer Wissen schafft, macht Wissenschaft", titelAr: "من يصنع المعرفة يصنع العلم" },

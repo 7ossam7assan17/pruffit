@@ -45,7 +45,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist völlig kostenlos hier"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يكلفان يوروين.",
+        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يكلفان اثنين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -337,7 +337,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Rund um die Uhr jeden Tag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ماكينة الصراف شغالة أربعة وعشرين ساعة كل يوم وحتى في الإجازات.",
+        "explanation_ar": "ماكينة الصراف تعمل أربعة وعشرين ساعة كل يوم وحتى في الإجازات.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -2273,7 +2273,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten einen oder zwei Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو يوروين فقط.",
+        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو اثنين يورو فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2437,7 +2437,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten neun Euro zusammen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدخول بسبعة يورو + يوروين للجولة = تسعة يورو.",
+        "explanation_ar": "الدخول بسبعة يورو + اثنين يورو للجولة = تسعة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

@@ -5568,7 +5568,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Internetverbindung خط النت",
+          "Internetverbindung خط الإنترنت",
           "Mausklick ضغطة بالماوس",
           "Artikelüberschrift عنوان المقال فقط",
           ""
@@ -8241,7 +8241,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Die Bauern brauchen Bewässerung.",
-          "ar": "المزارعين محتاجين ري."
+          "ar": "المزارعين بحاجة ري."
         },
         {
           "speaker": "A",

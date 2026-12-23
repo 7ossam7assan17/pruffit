@@ -1108,7 +1108,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Die Wohnung in Maadi ist sehr hell.", ar: "الشقة التي في المعادي مضيئة جدًا." },
       { de: "Das Essen in diesem Restaurant ist billig.", ar: "الطعام في هذا المطعم رخيص." },
-      { de: "Die neuen Schuhe sind wirklich bequem.", ar: "الجزمة الجديدة فعلا مريحة." },
+      { de: "Die neuen Schuhe sind wirklich bequem.", ar: "الحذاء الجديدة فعلا مريحة." },
       { de: "Mein Lehrer bleibt heute ziemlich ruhig.", ar: "مدرّسي يبقى هادئًا جدًا اليوم." },
     ],
     uebungen: [],
@@ -1404,7 +1404,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "أفعال تأخذ حرف جر",
     gruppe: "verben",
     level: "A2",
-    kurz_ar: "أفعال كثيرة في الألمانية مرتبطة بحرف جر ثابت وحالة إعرابية ثابتة لا علاقة لها بالعربيةة. يجب حفظ الفعل مع حرف الجر الخاص به والحالة التي بعده ككتلة واحدة لا تتجزأ. أكبر غلطة أن تترجم حرف الجر حرفيًا من العربية أو تستبدله بحرف جر قريب في المعنى.",
+    kurz_ar: "أفعال كثيرة في الألمانية مرتبطة بحرف جر ثابت وحالة إعرابية ثابتة لا علاقة لها بالعربية. يجب حفظ الفعل مع حرف الجر الخاص به والحالة التي بعده ككتلة واحدة لا تتجزأ. أكبر غلطة أن تترجم حرف الجر حرفيًا من العربية أو تستبدله بحرف جر قريب في المعنى.",
     beispiele: [
       { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا أنتظر الحافلة بقالي عشرين دقيقة." },
       { de: "Denkst du oft an deine Schulzeit?", ar: "هل تفكر كثيرًا في أيام المدرسة؟" },

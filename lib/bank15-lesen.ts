@@ -1358,7 +1358,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Rund um die Uhr jeden Tag dort"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الشرطة (١١٠) شغالة ٢٤ ساعة.",
+        "explanation_ar": "الشرطة (١١٠) تعمل ٢٤ ساعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2186,7 +2186,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Täglich rund um die Uhr immer"
         ],
         "correctIndex": 1,
-        "explanation_ar": "خدمة التوصيل شغالة من الإثنين للجمعة.",
+        "explanation_ar": "خدمة التوصيل تعمل من الإثنين للجمعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -2234,7 +2234,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie zahlen genau zwei Euro Gebühr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "بقية العملاء يدفعون يوروين فقط رسم توصيل.",
+        "explanation_ar": "بقية العملاء يدفعون اثنين يورو فقط رسم توصيل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]
@@ -3598,7 +3598,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur in kleinen Agenturen für Design"
         ],
         "correctIndex": 0,
-        "explanation_ar": "خدمة العملاء والإنتاج والتمريض محتاجين جداول ثابتة وتسليمات واضحة.",
+        "explanation_ar": "خدمة العملاء والإنتاج والتمريض بحاجة جداول ثابتة وتسليمات واضحة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

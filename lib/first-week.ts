@@ -140,7 +140,7 @@ const PRACTICE: Record<string, { title: string; detail: string; href: string; mi
     minutes: 25,
   },
   sprechen: {
-    title: "اتكلم دقيقتين عن نفسك",
+    title: "أتحدث دقيقتين عن نفسك",
     detail: "سجّل صوتك أو اكتب ما ستقوله، وسمّعه لنفسك مرة أخرى.",
     href: "/sprechen",
     minutes: 15,

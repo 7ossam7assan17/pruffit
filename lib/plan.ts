@@ -121,7 +121,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
       id: `schreiben-${level}-${index}`,
       kind: "schreiben",
       title: `اكتب موضوع ${level} وصححه`,
-      detail: "اكتب 80–120 كلمة، ثم أرسل الموضوع للمصحح وخد الدرجة والتصحيح بالعربيةة.",
+      detail: "اكتب 80–120 كلمة، ثم أرسل الموضوع للمصحح وخد الدرجة والتصحيح بالعربية.",
       href: `/grader#${level.toLowerCase()}`,
       minutes: 30,
     };
@@ -130,7 +130,7 @@ function sectionTask(section: PlanSection, results: SavedResult[], level: "B1" |
   return {
     id: `sprechen-${teil2 ? "teil2" : "teil1"}-${index}`,
     kind: "sprechen",
-    title: teil2 ? "اتكلم مع الشريك (Teil 2)" : "قدّم نفسك بصوتك (Teil 1)",
+    title: teil2 ? "أتحدث مع الشريك (Teil 2)" : "قدّم نفسك بصوتك (Teil 1)",
     detail: teil2
       ? "خطّط مهمة مع الشريك، وردّ عليه في نفس الحوار، وفي النهاية احصل على تقييم بالمعايير."
       : "سجّل دقيقتين عن نفسك، واسمع نفسك، ثم أرسل التسجيل للمصحح.",

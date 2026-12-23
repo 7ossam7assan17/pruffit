@@ -20,7 +20,7 @@ export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Studium und Schule
 
   // Wohnen und Haushalt
-  { id: "w3-staubsauger", wort: "Staubsauger", artikel: "der", plural: "Staubsauger", arabisch: "مكنسة كهربا", niveau: "A2", thema: "haushalt", icon: "haushalt-staubsauger", beispiel: "Der Staubsauger ist kaputt, wir brauchen einen neuen.", beispielAr: "المكنسة باظت، محتاجين واحدة جديدة." },
+  { id: "w3-staubsauger", wort: "Staubsauger", artikel: "der", plural: "Staubsauger", arabisch: "مكنسة كهربا", niveau: "A2", thema: "haushalt", icon: "haushalt-staubsauger", beispiel: "Der Staubsauger ist kaputt, wir brauchen einen neuen.", beispielAr: "المكنسة باظت، بحاجة واحدة جديدة." },
   { id: "w3-buegeleisen", wort: "Bügeleisen", artikel: "das", plural: "Bügeleisen", arabisch: "مكواة", niveau: "A2", thema: "haushalt", icon: "haushalt-buegeleisen", beispiel: "Das Bügeleisen steht im Schrank.", beispielAr: "المكواة في الدولاب." },
   { id: "w3-muelltrennung", wort: "Mülltrennung", artikel: "die", plural: "-", arabisch: "فصل القمامة", niveau: "B1", thema: "umwelt", icon: "muell", beispiel: "In Deutschland ist die Mülltrennung wichtig.", beispielAr: "في ألمانيا يعد فصل النفايات أمرًا مهمًا." },
   { id: "w3-pfand", wort: "Pfand", artikel: "das", plural: "Pfänder", arabisch: "تأمين الزجاجة", niveau: "A2", thema: "umwelt", icon: "getraenk", beispiel: "Auf die Flasche gibt es 25 Cent Pfand.", beispielAr: "على الزجاجة ٢٥ سنتًا تأمينًا تُسترد." },

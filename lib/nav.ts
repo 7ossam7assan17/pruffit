@@ -57,7 +57,7 @@ export const NAV_GROUPS: NavGroup[] = [
     key: "tools",
     label: "أدوات",
     links: [
-      { href: "/grammatik", label: "الجرامر", sub: "خريطة القواعد", icon: "map" },
+      { href: "/grammatik", label: "القواعد", sub: "خريطة القواعد", icon: "map" },
       { href: "/woerterbuch", label: "الكلمات والقواميس", sub: "قاموس + بطاقات", icon: "notebook-tabs" },
       { href: "/fehlerheft", label: "الأخطاء", sub: "دفتر وخريطة", icon: "triangle-alert" },
     ],

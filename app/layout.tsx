@@ -26,7 +26,7 @@ const cairo = Cairo({
 // levels, and the three things a learner actually does here. No claim of any
 // kind of official approval; the course order only follows the Klett book.
 const siteDescription =
-  "منصة عربية للتدريب على امتحان جوته من A1 إلى B2: تصحيح فوري لمواضيع Schreiben بالعربيةة، ونماذج Lesen تفاعلية، وخطة يومية على ٤٦ فصلًا من كتاب Netzwerk neu.";
+  "منصة عربية للتدريب على امتحان جوته من A1 إلى B2: تصحيح فوري لمواضيع Schreiben بالعربية، ونماذج Lesen تفاعلية، وخطة يومية على ٤٦ فصلًا من كتاب Netzwerk neu.";
 
 export const viewport: Viewport = {
   themeColor: [

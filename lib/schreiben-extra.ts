@@ -58,7 +58,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     task_de:
       "In einem Onlineforum lesen Sie: „Ein Praktikum sollte für alle Studierenden Pflicht sein – nur so lernt man den Beruf wirklich kennen.“ Schreiben Sie einen Forumsbeitrag: Gehen Sie auf die Aussage ein, nennen Sie zwei Argumente und äußern Sie Ihre eigene Position mit Begründung.",
     points_ar: [
-      "اتكلم عن فكرة الإلزام نفسها",
+      "أتحدث عن فكرة الإلزام نفسها",
       "اذكر حجتين (واحدة مع وواحدة ضد)",
       "اذكر موقفك النهائي مع تبرير",
     ],

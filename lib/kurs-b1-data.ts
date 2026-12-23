@@ -574,7 +574,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-          "ar": "زمان بالعربيةة النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
+          "ar": "زمان بالعربية النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
         },
         {
           "speaker": "A",
@@ -3193,7 +3193,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "ممثل",
-          "كافيه",
+          "مقهى",
           "حي",
           "مبنى البلدية"
         ],
@@ -8733,7 +8733,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zwei Stunden mit dem Auto.",
-          "ar": "ساعتين بالعربيةة."
+          "ar": "ساعتين بالعربية."
         },
         {
           "speaker": "A",

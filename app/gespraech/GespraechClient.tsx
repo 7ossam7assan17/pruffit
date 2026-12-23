@@ -419,7 +419,7 @@ export default function GespraechClient() {
 
               {error && <p className="text-xs text-red-600 mt-4">{error}</p>}
               <p className="text-xs text-slate-400 mt-4 leading-relaxed">
-                اتكلم ألماني فقط. الطرف الآخر لا يصحح في النص — التصحيح كله في الآخر لتبقى في جو المحادثة.
+                أتحدث ألماني فقط. الطرف الآخر لا يصحح في النص — التصحيح كله في الآخر لتبقى في جو المحادثة.
               </p>
             </div>
           </div>
