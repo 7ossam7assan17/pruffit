@@ -576,7 +576,7 @@ export const TEXTS_B2_EXTRA: HoerenText[] = [
         question: "Bei welchen Produkten ist das Selbstabfüllen schwierig?",
         options: ["a) bei Nüssen und Müsli", "b) bei Fleisch und Milchprodukten", "c) bei Getränken"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — اللحمة والألبان فيها قواعد نظافة صارمة.",
+        explanation_ar: "الإجابة (b) — اللحم والألبان فيها قواعد نظافة صارمة.",
       },
     ],
   },

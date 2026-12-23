@@ -817,7 +817,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Per Brief nach Hause"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الرسوم (١٠ يورو) تتدفع بالبطاقة فقط.",
+        "explanation_ar": "الرسوم (١٠ يورو) تُدفع بالبطاقة فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       }
     ]

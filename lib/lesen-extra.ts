@@ -569,7 +569,7 @@ g) Tom (29, Lehrer): Homeoffice ist nichts für mich. Ich brauche den Weg zur Ar
     level: "B2",
     part: 2,
     title:
-      "ستة أصوات: التطوع والشغل (مطابقة)",
+      "ستة أصوات: التطوع والعمل (مطابقة)",
     instruction_ar:
       "اقرأ النصوص الستة (a–f) وحدد لكل جملة (10–15) النص الذي يناسبها. كل نص يُختار مرة واحدة.",
     passage: `Sechs Stimmen: Ehrenamt und Arbeitgeber

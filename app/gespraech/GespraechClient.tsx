@@ -413,7 +413,7 @@ export default function GespraechClient() {
                   onClick={() => setFinalArmed(true)}
                   className="w-full mt-2 text-xs font-semibold text-slate-600 hover:text-[var(--green)] py-2"
                 >
-                  خلّص الحوار وخد التصحيح
+                  أنهِ الحوار وخذ التصحيح
                 </button>
               )}
 

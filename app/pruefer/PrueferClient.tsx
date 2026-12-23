@@ -445,7 +445,7 @@ export default function PrueferClient() {
                     onClick={() => setFinalArmed(true)}
                     className="text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-50 min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
                   >
-                    خلّص وخد التقييم
+                    أنهِ وخذ التقييم
                   </button>
                 )}
                 {finalArmed && isLastPhase && (

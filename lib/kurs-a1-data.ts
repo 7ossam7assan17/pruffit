@@ -858,7 +858,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "legen", ich: "lege", du: "legst", er: "legt", wir: "legen", ihr: "legt", sie: "legen" },
     ],
     fragen: [
-      { q: "Mit den ___ sehen wir die Welt.", options: ["Haaren", "Armen", "Augen", "Händen"], optionsAr: ["الشعر (حالة الجر)", "الدراعات (حالة الجر)", "العينين", "الإيدين (حالة الجر)"], correct: 2, whyWrong: ["هذا الشعر", "هذه الدراعات", "", "هذه الإيدين"], typ: "wort" },
+      { q: "Mit den ___ sehen wir die Welt.", options: ["Haaren", "Armen", "Augen", "Händen"], optionsAr: ["الشعر (حالة الجر)", "الدراعات (حالة الجر)", "العينين", "اليدين (حالة الجر)"], correct: 2, whyWrong: ["هذا الشعر", "هذه الدراعات", "", "هذه الإيدين"], typ: "wort" },
       { q: "Wenn der Körper sehr heiß ist, hat man ___.", options: ["Meer", "Gruß", "Stock", "Fieber"], optionsAr: ["البحر", "تحية", "الدور", "حرارة"], correct: 3, whyWrong: ["هذا البحر", "هذه التحية", "هذا الدور", ""], typ: "wort" },
       { q: "Ich gehe zum ___, weil ich krank bin.", options: ["Arzt", "Handy", "Mund", "Bauch"], optionsAr: ["الدكتور", "الهاتف", "البق", "البطن"], correct: 0, whyWrong: ["", "هذا الهاتف", "هذا البوق", "هذه البطن"], typ: "wort" },
       { q: "Nach viel Arbeit bin ich sehr ___ und möchte schlafen.", options: ["herzlich", "fremd", "müde", "klein"], optionsAr: ["بكل قلبي", "غريب", "متعب", "صغير"], correct: 2, whyWrong: ["هذه من القلب", "هذه غريب", "", "هذه معناها صغير"], typ: "wort" },

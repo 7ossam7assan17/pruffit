@@ -3019,7 +3019,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "In die Spülmaschine"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأطباق والكوبايات المستعملة تتحط في غسالة الأطباق مباشرة.",
+        "explanation_ar": "تُوضع الأطباق والأكواب المستعملة في غسالة الأطباق مباشرة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

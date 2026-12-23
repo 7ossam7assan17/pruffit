@@ -30,7 +30,7 @@ export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
 
 export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["auge", "Auge", "das", "Augen", "عين", "A1", "Sie hat braune Augen.", "عينيها بني."],
-  ["ohr", "Ohr", "das", "Ohren", "ودن", "A1", "Mein rechtes Ohr tut weh.", "أذني اليمنى توجعني."],
+  ["ohr", "Ohr", "das", "Ohren", "ودن", "A1", "Mein rechtes Ohr tut weh.", "أذني اليمنى تؤلمني."],
   ["hand", "Hand", "die", "Hände", "إيد", "A1", "Wasch dir bitte die Hände.", "اغسل إيديك لو سمحت."],
   ["fuss", "Fuß", "der", "Füße", "قدم", "A1", "Mein linker Fuß ist kalt.", "قدمي الشمال بردانة."],
   ["mund", "Mund", "der", "Münder", "بُقّ", "A1", "Mach bitte den Mund auf.", "افتح بقّك لو سمحت."],
@@ -42,7 +42,7 @@ export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["finger", "Finger", "der", "Finger", "صباع إيد", "A2", "Ich habe fünf Finger an jeder Hand.", "في كل يد لديّ خمسة أصابع."],
   ["schulter", "Schulter", "die", "Schultern", "كتف", "A2", "Die Tasche hängt an seiner Schulter.", "الحقيبة معلقة على كتفه."],
   ["knie", "Knie", "das", "Knie", "ركبة", "A2", "Beim Laufen tut das Knie weh.", "وأنا أجري ركبتي توجعني."],
-  ["bauch", "Bauch", "der", "Bäuche", "بطن", "A2", "Nach dem Essen tut mir der Bauch weh.", "بطني توجعني بعد الأكل."],
+  ["bauch", "Bauch", "der", "Bäuche", "بطن", "A2", "Nach dem Essen tut mir der Bauch weh.", "بطني تؤلمني بعد الأكل."],
   ["ruecken", "Rücken", "der", "Rücken", "ضهر", "A2", "Er trägt den Rucksack auf dem Rücken.", "هو حامل الحقيبة على ظهره."],
   ["handgelenk", "Handgelenk", "das", "Handgelenke", "رسغ الإيد", "B1", "Die Uhr sitzt locker am Handgelenk.", "الساعة واسعة على رسغ الإيد."],
   ["knoechel", "Knöchel", "der", "Knöchel", "كاحل", "B1", "Nach dem Umknicken war der Knöchel dick.", "بعد ما رجلي اتلوحت، الكاحل ورم."],

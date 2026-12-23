@@ -1050,7 +1050,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Nein, nur hier am Auge und im Bauch. Ich muss zum Arzt in die Praxis.", ar: "لا، لكن الألم هنا في عيني وبطني. يجب أن أذهب إلى الطبيب في العيادة." },
         { speaker: "A", de: "Mach erst eine kurze Pause und nimm eine warme Dusche!", ar: "خذ استراحة قصيرة أولًا وخذ حمامًا دافئًا!" },
         { speaker: "B", de: "Gute Idee! Ich habe ein großes Handtuch im Bad liegen.", ar: "فكرة جميلة! لديّ منشفة كبيرة في الحمام." },
-        { speaker: "A", de: "Danach kannst du vielleicht eine kleine Pizza oder Pommes frites essen.", ar: "بعدها تقدر تاكل بيتزا صغيرة أو بطاطس محمرة." },
+        { speaker: "A", de: "Danach kannst du vielleicht eine kleine Pizza oder Pommes frites essen.", ar: "بعدها يمكنك أن تأكل بيتزا صغيرة أو بطاطس محمرة." },
         { speaker: "B", de: "Ja, ich gehe jetzt früh schlafen. Bis morgen!", ar: "نعم، سننام مبكرًا الآن. أراك غدًا!" },
       ],
       },

@@ -40,7 +40,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كلارا ستركب الحافلة لوحدها لشقة صوفيا.",
+        "explanation_ar": "كلارا ستركب الحافلة وحدها إلى شقة صوفيا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {

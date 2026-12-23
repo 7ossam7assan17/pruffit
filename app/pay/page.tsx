@@ -77,7 +77,7 @@ export default function PayPage() {
       </section>
 
       <p className="mt-4 text-sm leading-7 text-slate-600">
-        سيبعتلك كود التفعيل أول ما نتأكد من التحويل.
+        سنرسل إليك كود التفعيل أول ما نتأكد من التحويل.
       </p>
       <p className="mt-1 text-xs leading-6 text-slate-500">
         تراجع التحويلات يدويًا — إذا تأخر عليك الكود فاكتب على رقم الواتساب نفسه.

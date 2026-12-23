@@ -152,7 +152,7 @@ export default function WoerterbuchClient() {
   return (
     <main dir="rtl" className="min-h-screen bg-slate-50 text-slate-900 pb-16">
       <div className="max-w-3xl mx-auto px-4 mt-8">
-        <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">اكتب كلمة ألماني أو عربي، وخد معناها وأمثلتها.</p>
+        <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">اكتب كلمة ألماني أو عربي، وخذ معناها وأمثلتها.</p>
 
         <form
           onSubmit={(event) => {

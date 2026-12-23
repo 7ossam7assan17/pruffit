@@ -7330,7 +7330,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Der Hund hat das ganze Fleisch gefressen.",
-            "ar": "الكلب أكل اللحمة كلها."
+            "ar": "الكلب أكل اللحم كله."
           }
         ]
       },
@@ -7592,7 +7592,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "الماء كان اقتراحًا للشرب مع الأكل",
-          "اللحمة والخضار اشتراهم من الجزار",
+          "اللحم والخضار اشتراهما من الجزار",
           "الحوار قال den Zucker vergessen"
         ],
         "typ": "dialog"

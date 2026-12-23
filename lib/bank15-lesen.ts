@@ -2676,7 +2676,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Alle Kinder unter vierzehn Jahren"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأطفال أقل من تمان سنين لازم يكون معاهم حد كبير.",
+        "explanation_ar": "الأطفال أقل من تمان سنين لازم يكون معهم شخص كبير.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3248,7 +3248,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Achtzig Prozent der ersten Nacht"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تتدفع ثمانين في المائة من سعر أول ليلة.",
+        "explanation_ar": "تُدفع ثمانون في المائة من سعر أول ليلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
