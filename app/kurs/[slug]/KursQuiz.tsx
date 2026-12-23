@@ -87,7 +87,7 @@ export default function KursQuiz({
     return (
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
         <p className="text-sm leading-7 text-slate-600">
-          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، ترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وتشوف التصحيح بعد كل إجابة.
+          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، ترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وتاعرض التصحيح بعد كل إجابة.
         </p>
         <button
           type="button"

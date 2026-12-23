@@ -186,7 +186,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
           disabled={picked === null || loading}
           className="mt-4 min-h-11 w-full rounded-lg bg-[var(--green-deep)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)] disabled:bg-slate-200 disabled:text-slate-600 sm:w-auto"
         >
-          {loading ? "نصحح…" : "شوف التصحيح"}
+          {loading ? "نصحح…" : "اعرض التصحيح"}
         </button>
       ) : (
         <div className="mt-4 rounded-lg bg-slate-50 p-4">

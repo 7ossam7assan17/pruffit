@@ -6607,7 +6607,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "نريد أن يتجهوا إلى طعام نباتي أكثر",
           "نسوها",
-          "اللحمة مالهاش صلاحية",
+          "اللحم ليس صالحًا",
           "لم يكن هناك لحم في السوق"
         ],
         "correct": 0,
@@ -7252,7 +7252,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Klug! Und ohne mein Handyladegerät und die richtige Akkuanzeige im Blick gehe ich gar nicht erst aus dem Haus.",
-          "ar": "ذكي! ومن غير شاحن الموبايل وعيني على مؤشر البطارية ما بخرجش أصلاً من البيت."
+          "ar": "ذكي! ومن غير شاحن الموبايل وعيني على مؤشر البطارية لا أخرج أصلًا من البيت."
         },
         ]
       },

@@ -5319,7 +5319,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wie schön! Wo hat sie sich eigentlich in ihn verliebt?",
-          "ar": "يا سلام! هي أصلاً حبته أين؟"
+          "ar": "يا سلام! وأين أحبته أصلًا؟"
         },
         {
           "speaker": "B",

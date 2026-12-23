@@ -22,7 +22,7 @@ export const SCHREIBEN_TASKS_2: SchreibenTask[] = [
     title: "Aufgabe 2 — Beitrag im Forum",
     task_de:
       "In einem Internetforum lesen Sie folgenden Beitrag: „In unserer Stadt sollen alle Busse und Bahnen kostenlos werden – dafür werden die Steuern höher.“ Schreiben Sie einen Beitrag. Äußern Sie Ihre Meinung, nennen Sie ein Argument und ein Beispiel aus Ihrer Erfahrung.",
-    points_ar: ["قول رأيك بصراحة", "اذكر حجة واحدة على الأقل", "مثال من تجربتك"],
+    points_ar: ["اذكر رأيك بصراحة", "اذكر حجة واحدة على الأقل", "مثال من تجربتك"],
     minWords: 80,
     model_de:
       "Ich finde die Idee grundsätzlich gut, aber ich habe auch Zweifel. Wenn Busse und Bahnen kostenlos sind, fahren mehr Menschen mit ihnen, und das ist gut für die Umwelt und für die Leute, die wenig Geld haben. In meiner Heimatstadt kostet die Monatskarte fast ein Drittel meines Gehalts, deshalb fahren viele lieber mit dem Auto. Das ist doch verrückt. Aber ich verstehe auch die Leute, die nicht mehr Steuern zahlen wollen. Vielleicht wäre es besser, zuerst die Preise für Schüler und Studenten auf null zu setzen und dann zu sehen, ob es funktioniert.",

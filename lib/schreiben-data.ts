@@ -21,7 +21,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 1 — E-Mail an eine Freundin",
     task_de:
       "Ihre Freundin Julia hat Ihnen geschrieben, dass sie im Sommer in eine andere Stadt ziehen will. Antworten Sie ihr. Bedanken Sie sich für die Nachricht, erklären Sie, wie Sie sich fühlen, und schlagen Sie vor, sich vor dem Umzug noch einmal zu treffen.",
-    points_ar: ["رد على الرسالة واشكرها", "قول إحساسك من الخبر", "اقترح موعدًا ومكانًا قبل النقل"],
+    points_ar: ["رد على الرسالة واشكرها", "اذكر إحساسك من الخبر", "اقترح موعدًا ومكانًا قبل النقل"],
     minWords: 80,
     model_de:
       "Liebe Julia,\n\nvielen Dank für deine Nachricht. Ich freue mich, dass du mir geschrieben hast, aber ich bin auch ein bisschen traurig. Du wohnst seit drei Jahren hier, und wir haben so viel zusammen gemacht. Natürlich verstehe ich, dass die neue Stadt dir mehr Chancen gibt, und das wünsche ich dir von ganzem Herzen.\n\nBevor du umziehst, möchte ich dich gern noch einmal sehen. Hast du am Samstag Zeit? Wir könnten ins Café am Markt gehen oder zusammen kochen.\n\nLiebe Grüße\nHossam",
@@ -33,7 +33,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 2 — Beitrag im Forum",
     task_de:
       "Sie lesen in einem Internetforum folgenden Beitrag: „Kinder sollten schon mit sechs Jahren ein eigenes Handy bekommen – dann sind sie immer erreichbar.“ Schreiben Sie einen Beitrag. Äußern Sie Ihre Meinung, nennen Sie einen Grund und geben Sie ein Beispiel aus Ihrem Leben.",
-    points_ar: ["قول رأيك صريح", "اذكر سبب واحد", "مثال من حياتك"],
+    points_ar: ["اذكر رأيك بصراحة", "اذكر سبب واحد", "مثال من حياتك"],
     minWords: 80,
     model_de:
       "Ich finde, sechs Jahre ist zu früh für ein eigenes Handy. In diesem Alter spielen Kinder lieber draußen und brauchen das Handy nicht wirklich. Mein Neffe hat mit sieben ein Handy bekommen, und danach hat er fast nur noch Spiele gespielt und weniger mit seinen Freunden im Hof gespielt. Natürlich möchten die Eltern wissen, wo die Kinder sind, aber dafür gibt es bessere Wege. Meiner Meinung nach sollte man ab zehn Jahren darüber reden, nicht schon in der ersten Klasse.",
@@ -57,7 +57,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 1 — Forumsbeitrag",
     task_de:
       "In einem Onlineforum lesen Sie: „In immer mehr Städten gibt es Autofreie Tage. Manche finden das gut für Umwelt und Stadtleben, andere fühlen sich eingeschränkt.“ Schreiben Sie einen Forumsbeitrag. Nehmen Sie Bezug auf die beiden Positionen, äußern Sie Ihre eigene Meinung mit Begründung und gehen Sie auf die Situation in Ihrem Land ein.",
-    points_ar: ["اتكلم عن الرأيين", "قول رأيك مع تبرير", "اربط الموضوع ببلدك", "اقترح خطوة عملية"],
+    points_ar: ["اتكلم عن الرأيين", "اذكر رأيك مع تبرير", "اربط الموضوع ببلدك", "اقترح خطوة عملية"],
     minWords: 150,
     model_de:
       "Der Vorschlag von autofreien Tagen in der Innenstadt wird oft sehr emotional diskutiert. Die Befürworter argumentieren, dass weniger Autos sauberere Luft, weniger Lärm und mehr Platz für Fußgänger und Kinder bedeuten. Die Gegner sagen, dass nicht alle Menschen auf Bus und Bahn umsteigen können, zum Beispiel Handwerker oder Menschen mit Behinderung, und dass Geschäfte dadurch Kunden verlieren.\n\nIch finde, ein autofreier Tag pro Monat ist ein guter Anfang, aber er löst nicht das ganze Problem. In meinem Land ist das Auto für viele Familien sehr wichtig, weil die öffentlichen Verkehrsmittel auf dem Land kaum vorhanden sind. In der Innenstadt dagegen fahren viele nur kurze Strecken mit dem Auto, und das könnte man ändern. Außerdem würden die Geschäfte in der Innenstadt mehr Laufkundschaft bekommen, weil ruhigere Straßen mehr Menschen zum Bummeln einladen.\n\nMein Vorschlag: Man sollte autofreie Tage nur in Bereichen einführen, wo Busse und Bahnen wirklich gut fahren, und gleichzeitig das Parken am Stadtrand günstiger machen. So bleiben die Städte lebendig und die Menschen beweglich.",

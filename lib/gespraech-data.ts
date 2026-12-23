@@ -35,7 +35,7 @@ export const SCENARIOS: GespraechScenario[] = [
       "Verstehen, was die Praxis vorschlägt",
     ],
     openingDe: "Praxis Dr. Weber, guten Tag. Was kann ich für Sie tun?",
-    tipsAr: ["قول من متى عندك الأعراض", "اسأل عن أقرب موعد", "تأكد من الأوراق التي ستحضرها"],
+    tipsAr: ["اذكر متى بدأت الأعراض", "اسأل عن أقرب موعد", "تأكد من الأوراق التي ستحضرها"],
   },
   {
     id: "wohnungssuche",
@@ -55,7 +55,7 @@ export const SCENARIOS: GespraechScenario[] = [
     ],
     openingDe:
       "Hallo, kommen Sie rein. Das ist die Wohnung — 48 Quadratmeter, zwei Zimmer. Haben Sie die Anzeige gelesen?",
-    tipsAr: ["اسأل عن التأمين (Kaution) والمصاريف الإضافية (Nebenkosten)", "قول شغلك ومدة السكن", "اسأل عن موعد الدخول"],
+    tipsAr: ["اسأل عن التأمين (Kaution) والمصاريف الإضافية (Nebenkosten)", "اذكر عملك ومدة السكن", "اسأل عن موعد الدخول"],
   },
   {
     id: "bewerbungsgespraech",
@@ -113,7 +113,7 @@ export const SCENARIOS: GespraechScenario[] = [
       "Eine Lösung oder einen neuen Termin aushandeln",
     ],
     openingDe: "Guten Morgen, Nummer 42? Was kann ich für Sie tun?",
-    tipsAr: ["قول طلبك في جملة واحدة واضحة", "اسأل: Welche Unterlagen brauche ich genau?", "لو ناقص ورقة، اقترح حل"],
+    tipsAr: ["اذكر طلبك في جملة واحدة واضحة", "اسأل: Welche Unterlagen brauche ich genau?", "لو ناقص ورقة، اقترح حل"],
   },
   {
     id: "smalltalk",

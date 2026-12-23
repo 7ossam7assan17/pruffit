@@ -28,7 +28,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     title: "Aufgabe 2 — Beitrag im Forum (Hausaufgaben am Wochenende)",
     task_de:
       "In einem Internetforum lesen Sie folgenden Beitrag: „Hausaufgaben am Wochenende sollten verboten werden – Kinder brauchen Zeit für Familie und Sport.“ Schreiben Sie einen Beitrag: Äußern Sie Ihre Meinung, nennen Sie ein Argument und geben Sie ein Beispiel.",
-    points_ar: ["قول رأيك بصراحة", "اذكر حجة واحدة على الأقل", "مثال من حياتك أو من محيطك"],
+    points_ar: ["اذكر رأيك بصراحة", "اذكر حجة واحدة على الأقل", "مثال من حياتك أو من محيطك"],
     minWords: 80,
     model_de:
       "Ich verstehe den Vorschlag, aber ich bin nicht ganz einverstanden. Ein Wochenende ohne Hausaufgaben klingt schön, doch viele Kinder vergessen dann alles bis Montag. In meiner Schule hatten wir früher am Montag immer Probleme, weil niemand am Wochenende wiederholt hatte.\n\nIch finde, die Lösung ist nicht „keine Hausaufgaben“, sondern „weniger Hausaufgaben“. Ein Kind sollte am Wochenende höchstens eine halbe Stunde arbeiten und danach wirklich frei haben. So bleibt Zeit für Familie und Sport, und der Unterricht am Montag funktioniert trotzdem. Bei meinem Neffen ist es so geregelt, und es klappt gut.",
@@ -43,7 +43,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     points_ar: [
       "تحية رسمية",
       "اشرح المشكلة وامتى بدأت",
-      "قول إنك اتصلت مرتين ومحدش جه",
+      "قل إنك اتصلت مرتين ولم يأت أحد",
       "اطلب حل بسرعة وخاتمة رسمية",
     ],
     minWords: 40,
@@ -60,7 +60,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     points_ar: [
       "اتكلم عن فكرة الإلزام نفسها",
       "اذكر حجتين (واحدة مع وواحدة ضد)",
-      "قول موقفك النهائي مع تبرير",
+      "اذكر موقفك النهائي مع تبرير",
     ],
     minWords: 150,
     model_de:

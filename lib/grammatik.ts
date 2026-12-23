@@ -586,7 +586,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الأمر: مع du تحذف -st، ومع ihr تحذف -t، ومع Sie تضع الفعل قبل Sie. هناك أفعال تغيّر الحرف مثل sprechen → Sprich.",
     beispiele: [
       { de: "Mach bitte das Fenster zu!", ar: "اقفل الشباك لو سمحت!" },
-      { de: "Kommen Sie bitte pünktlich!", ar: "لو سمحت تعالى في الميعاد بالظبط!" },
+      { de: "Kommen Sie bitte pünktlich!", ar: "لو سمحت، تعال في الموعد بالضبط!" },
     ],
     uebungen: [
       u("imperativ-1", "___ bitte langsamer!", ["Sprich", "Sprichst", "Sprechen"], 0, "أمر لـ du من sprechen: Sprich! الحرف e يتحول i."),
@@ -899,7 +899,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Komm bitte sofort ins Büro!", ar: "تعالَ إلى المكتب فورًا من فضلك!" },
       { de: "Lesen Sie den Text noch einmal langsam!", ar: "اقرأ النص مرة تانية ببطء لو سمحت!" },
       { de: "Macht bitte die Fenster zu!", ar: "اقفلوا الشبابيك من فضلكم!" },
-      { de: "Nimm eine Jacke mit, es ist kalt.", ar: "خد معاك جاكيت، الجو برد." },
+      { de: "Nimm eine Jacke mit, es ist kalt.", ar: "خذ معك جاكيت، الجو بارد." },
     ],
     uebungen: [],
   },
@@ -1299,7 +1299,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "wenn و als",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. خد بالك متعتمدش على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
+    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. كن حذرًا ولا تعتمد على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
     beispiele: [
       { de: "Als ich zehn Jahre alt war, wohnte ich in Assuan.", ar: "لما كان عندي عشر سنين كنت ساكن في أسوان." },
       { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دائمًا لما كنا نأخذ إجازة كنا نذهب البحر." },

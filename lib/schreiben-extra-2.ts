@@ -26,7 +26,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     title: "Aufgabe 2 — Beitrag im Forum (Kinder im Haushalt)",
     task_de:
       "In einem Internetforum lesen Sie folgenden Beitrag: „Kinder sollten im Haushalt mithelfen – auch wenn es länger dauert.“ Schreiben Sie einen Beitrag: Äußern Sie Ihre Meinung, nennen Sie ein Argument und geben Sie ein Beispiel.",
-    points_ar: ["قول رأيك بوضوح", "اذكر حجة واحدة", "مثال من حياتك أو من عيلتك"],
+    points_ar: ["اذكر رأيك بوضوح", "اذكر حجة واحدة", "مثال من حياتك أو من عيلتك"],
     minWords: 80,
     model_de:
       "Ich stimme dem Beitrag zu, aber mit einer Einschränkung. Kinder sollten im Haushalt helfen, weil sie so lernen, dass eine Wohnung nicht von selbst sauber wird. Wer nie etwas machen musste, weiß später nicht, wie viel Arbeit dahintersteckt.\n\nBei uns zu Hause war es so: Meine Mutter hat uns ab acht Jahren kleine Aufgaben gegeben, zum Beispiel den Tisch decken oder den Müll rausbringen. Am Anfang habe ich das gehasst, und es hat auch länger gedauert als bei ihr. Aber heute mache ich alles ohne nachzudenken.\n\nWichtig ist nur, dass die Aufgaben zum Alter passen. Ein Kind von fünf Jahren kann nicht die ganze Küche putzen.",
@@ -58,7 +58,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     points_ar: [
       "اتكلم عن فكرة التقديم من غير صورة وسن",
       "اذكر حجتين (واحدة مع وواحدة ضد)",
-      "قول رأيك مع تبرير",
+      "اذكر رأيك مع تبرير",
       "اقترح خطوة عملية",
     ],
     minWords: 100,
@@ -75,7 +75,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     points_ar: [
       "تحية رسمية وبيانات الشقة",
       "صف الشامواه والمدة والاتصالات التي أجريتها",
-      "قول تأثيرها عليك (صحة/استخدام الحمام)",
+      "اذكر تأثيرها عليك (صحة/استخدام الحمام)",
       "اطلب حل خلال مدة محددة واذكر إنك ستخفض الإيجار لو مردوش",
     ],
     minWords: 100,

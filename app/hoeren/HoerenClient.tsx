@@ -396,7 +396,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                       </span>
                       <span className="mt-1 block text-xs text-slate-500">
                         {done
-                          ? "خلص — شوف النتيجة"
+                          ? "انتهيت — انظر النتيجة"
                           : `جاوبت ${answeredInPart(text)} من ${text.items.length}`}
                       </span>
                     </span>
