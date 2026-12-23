@@ -2362,7 +2362,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Saubere Hallenschuhe für Sport"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم حذاء صالة نظيف وجزم الشارع تتساب في الدولاب برّه.",
+        "explanation_ar": "يلزم حذاء صالة نظيف، وتُترك أحذية الشارع في الخزانة في الخارج.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

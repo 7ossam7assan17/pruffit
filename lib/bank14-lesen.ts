@@ -465,7 +465,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Draußen auf der grünen Wiese"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التمارين الخفيفة تتعمل برّه في الجنينة على النجيلة.",
+        "explanation_ar": "تُؤدى التمارين الخفيفة في الخارج في الحديقة على العشب.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1643,7 +1643,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er war ein ganzes Jahr im Ausland"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أخوه كان مسافر برّه سنة كاملة.",
+        "explanation_ar": "كان أخوه مسافرًا إلى الخارج سنة كاملة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -3317,7 +3317,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يانا وضّحت إن الشركات الصغيرة معندهاش ميزانية إعلانات تلفزيون وتعتمد على البريد إلكترونيات والمنشورات.",
+        "explanation_ar": "أوضحت يانا أن الشركات الصغيرة ليس لديها ميزانية إعلانات تلفزيونية وتعتمد على البريد الإلكتروني والمنشورات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
@@ -3667,7 +3667,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie beträgt genau ein volles Prozent"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدفع بعملة أجنبية برّه اليورو عليه عمولة واحد في المية.",
+        "explanation_ar": "الدفع بعملة أجنبية خارج اليورو عليه عمولة واحد في المئة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

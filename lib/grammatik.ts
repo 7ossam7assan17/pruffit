@@ -177,7 +177,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "المفعول المباشر: den/die/das/die. وبعد حروف الجر für, ohne, gegen, um, durch, entlang.",
     beispiele: [
-      { de: "Ich sehe den Hund jeden Tag.", ar: "أنا بشوف الكلب كل يوم." },
+      { de: "Ich sehe den Hund jeden Tag.", ar: "أرى الكلب كل يوم." },
       { de: "Das Geschenk ist für dich.", ar: "هذه الهدية لك." },
     ],
     uebungen: [
@@ -246,7 +246,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "mit, nach, bei, seit, von, zu, aus, gegenüber: دائمًاً بعدها Dativ، مهما كان المعنى.",
     beispiele: [
       { de: "Seit einem Jahr lerne ich Deutsch.", ar: "من سنة وأنا تعلم ألماني." },
-      { de: "Nach dem Unterricht gehe ich nach Hause.", ar: "بعد الحصة بروح البيت." },
+      { de: "Nach dem Unterricht gehe ich nach Hause.", ar: "بعد الحصة أذهب إلى البيت." },
     ],
     uebungen: [
       u("dativprep-1", "Seit ___ Jahr wohne ich hier.", ["ein", "einem", "einen"], 1, "seit + Dativ: einem Jahr."),
@@ -1211,7 +1211,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "هذا الماضي البسيط زمن الحكايات المكتوبة والرسائل الرسمية والأخبار. الأفعال المنتظمة تأخذ علامة الماضي البسيط بعد جذر الفعل، أما الأفعال الشاذة فيتغير حرف العلة فيها ودون نهاية مع المتكلم والغائب المفرد. الفخ الأكبر أن يخلط الناس بين نهايات المضارع والماضي أو يضيفوا علامة المنتظم لفعل شاذ.",
     beispiele: [
-      { de: "Er machte die Tür leise hinter sich zu.", ar: "هو قفل الباب بهدوء وراه." },
+      { de: "Er machte die Tür leise hinter sich zu.", ar: "أغلق الباب بهدوء خلفه." },
       { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا الكافيه بعد الدورة." },
       { de: "Meine Schwester schrieb mir eine lange Nachricht.", ar: "أختي كتبتلي رسالة طويلة." },
       { de: "Früher wohnten unsere Großeltern in Tanta.", ar: "زمان جدودي كانوا ساكنين في طنطا." },
@@ -1436,7 +1436,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "هذه الحروف دائمًا يأتي بعدها حالة المفعول غير المباشر، ولا علاقة لها بوجود حركة أو سكون. احفظ المجموعة كلها معًا حتى لا تفكر مرتين وقت الامتحان. الفخ الشائع أن يرى المتعلم حركة انتقال مع بعض هذه الحروف فيضع حالة المفعول به المباشر بالخطأ.",
     beispiele: [
-      { de: "Ich fahre jeden Tag mit dem Zug zur Arbeit.", ar: "أنا بروح العمل كل يوم بالقطر." },
+      { de: "Ich fahre jeden Tag mit dem Zug zur Arbeit.", ar: "أذهب إلى العمل كل يوم بالقطار." },
       { de: "Nach dem Unterricht gehen wir zusammen essen.", ar: "بعد الحصة سنذهب لنأكل معًا." },
       { de: "Mein Bruder wohnt noch bei meinen Eltern.", ar: "أخي ما زال يسكن مع والدي ووالدتي." },
       { de: "Seit einem Monat lerne ich jeden Tag Deutsch.", ar: "بقالي شهر تعلم ألماني كل يوم." },
@@ -1617,7 +1617,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "حين تحذف الاسم وتضع ضميرًا مكانه، يجب أن تعرف أي حالة إعرابية يأخذها الفعل أو حرف الجر. ضمائر المتكلم والمخاطب المفرد تتغير بين الحالتين، وكذلك ضمائر الغائب المفرد والجمع لها أشكال واضحة ومختلفة. أكبر فخ أن تستخدم ضمير المفعول غير المباشر مع فعل يحتاج مفعولًا به مباشرًا أو العكس.",
     beispiele: [
       { de: "Kannst du mir bitte kurz das Salz geben?", ar: "هل يمكن أن تعطيني الملح قليلًا من فضلك؟" },
-      { de: "Ich sehe ihn jeden Morgen an der Haltestelle.", ar: "أنا بشوفه كل يوم الصباح في المحطة." },
+      { de: "Ich sehe ihn jeden Morgen an der Haltestelle.", ar: "أراه كل صباح في المحطة." },
       { de: "Wir helfen euch gern beim Umzug.", ar: "نحن سنساعدكم بكل سرور في النقل." },
       { de: "Wie gefällt dir meine neue Brille?", ar: "ما رأيك في نضارتي الجديدة؟" },
     ],

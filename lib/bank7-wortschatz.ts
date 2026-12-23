@@ -92,7 +92,7 @@ export const BANK7_WORTSCHATZ: Wortbild[] = [
   { id: "gb7-w-a1-0086", wort: "Dame", artikel: "die", plural: "Damen", arabisch: "سيدة", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0086", beispiel: "Die Dame dort ist meine Lehrerin.", beispielAr: "السيدة هناك هي مدرّستي." },
   { id: "gb7-w-a1-0087", wort: "daneben", arabisch: "جنبه", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0087", beispiel: "Die Bank ist daneben.", beispielAr: "البنك جنبه." },
   { id: "gb7-w-a1-0088", wort: "danken", arabisch: "يشكر", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0088", beispiel: "Ich danke dir für die Hilfe.", beispielAr: "شكرًا لك على المساعدة." },
-  { id: "gb7-w-a1-0089", wort: "dann", arabisch: "بعد ذلك / حينها", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0089", beispiel: "Erst esse ich, dann lerne ich.", beispielAr: "الأول باكل، بعدها أذاكر." },
+  { id: "gb7-w-a1-0089", wort: "dann", arabisch: "بعد ذلك / حينها", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0089", beispiel: "Erst esse ich, dann lerne ich.", beispielAr: "أولًا آكل، ثم أدرس." },
   { id: "gb7-w-a1-0090", wort: "Datum", artikel: "das", plural: "Daten", arabisch: "التاريخ", niveau: "A1", thema: "amt", icon: "gb7-w-a1-0090", beispiel: "Schreiben Sie das Datum oben.", beispielAr: "اكتب التاريخ فوق." },
   { id: "gb7-w-a1-0091", wort: "dauern", arabisch: "ياخد وقت", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0091", beispiel: "Der Kurs dauert drei Monate.", beispielAr: "تستغرق الدورة ثلاثة أشهر." },
   { id: "gb7-w-a1-0092", wort: "dein", arabisch: "الخاص بك (ملكك)", niveau: "A1", thema: "alltag", icon: "gb7-w-a1-0092", beispiel: "Ist das dein Handy?", beispielAr: "هل هذا هاتفك؟" },

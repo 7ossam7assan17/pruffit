@@ -1883,7 +1883,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur warme Jacken und Winterschuhe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يبيعوا ترابيزات وكراسي ورفوف وأباجورات مستعملة بحالة حلوة.",
+        "explanation_ar": "يبيعون طاولات وكراسي ورفوفًا وأباجورات مستعملة بحالة جيدة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -3947,7 +3947,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Alle elektrischen Fehler an den Platinen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سوء الاستخدام أو التنظيف أو قطع الاستهلاك والتصليح غير المعتمد برّه الضمان.",
+        "explanation_ar": "سوء الاستخدام أو التنظيف أو قطع الاستهلاك والتصليح غير المعتمد خارج الضمان.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

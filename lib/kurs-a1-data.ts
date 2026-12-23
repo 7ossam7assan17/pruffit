@@ -457,7 +457,7 @@ export const KURS_A1: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "نستخدم أداة النكرة مع الأكل المعدود (ein Apfel، eine Banane، ein Ei).", beispiele: [{ de: "Ich esse morgens einen Apfel.", ar: "باكل الصباح تفاحة." }, { de: "Sie kauft eine gelbe Banane.", ar: "هي تشتري موزة صفرا." }] },
+      { punktAr: "نستخدم أداة النكرة مع الأكل المعدود (ein Apfel، eine Banane، ein Ei).", beispiele: [{ de: "Ich esse morgens einen Apfel.", ar: "آكل في الصباح تفاحة." }, { de: "Sie kauft eine gelbe Banane.", ar: "هي تشتري موزة صفرا." }] },
       { punktAr: "الأكل والشرب غير المعدود (Brot، Kaffee، Fleisch) نستخدمه من غير أداة.", beispiele: [{ de: "Ich trinke gern schwarzen Kaffee.", ar: "أحب أن أشرب قهوة سادة." }, { de: "Wir brauchen Brot und Butter.", ar: "محتاجين عيش وزبدة." }] },
       { punktAr: "مع ich نقول möchte (أريد بأدب) والفعل الأساسي يبقى مصدرًا في الآخر.", beispiele: [{ de: "Ich möchte ein Glas Bier bestellen.", ar: "أريد أن أطلب كوب بيرة." }, { de: "Er möchte frischen Fisch essen.", ar: "هو يريد أن يأكل سمكًا طازجًا." }] },
       { punktAr: "للتعبير عن الجوع والعطش نستخدم فعل haben لا sein.", beispiele: [{ de: "Ich habe jetzt großen Hunger.", ar: "أنا جائع جدًا الآن." }, { de: "Hast du auch etwas Durst?", ar: "هل أنت عطشان قليلًا أيضًا؟" }] },
@@ -607,7 +607,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Kannst du ___ bitte bei dem Termin helfen?", options: ["mir", "mich", "mein", "ich"], optionsAr: ["ليّا (حالة الجر)", "نفسي", "الخاص بي (مذكر)", "أنا"], correct: 0, whyWrong: ["", "هذه Akkusativ", "هذه ملكية", "هذه Nominativ"], typ: "regel" },
       { q: "Der Lehrer ___ dir den neuen Kollegen vor.", options: ["stellt", "stellst", "stellen", "stelle"], optionsAr: ["يعرّف (هو)", "تضع (أنت)", "يضعون (هم)", "أضع (أنا)"], correct: 0, whyWrong: ["", "هذا تصريف du", "هذا تصريف wir/sie", "هذا تصريف ich"], typ: "regel" },
       { q: "Seit wann macht Tarek das Praktikum?", options: ["Seit Freitag", "Seit Montag", "Seit einem Jahr", "Seit August"], optionsAr: ["من يوم الجمعة", "من يوم الاثنان", "من سنة", "من شهر أغسطس"], correct: 1, whyWrong: ["مذكرتش الجمعة", "", "مذكرتش سنة", "أغسطس هذا وقت الإجازة"], typ: "dialog" },
-      { q: "Wo möchte Tarek seinen Urlaub machen?", options: ["Im Ausland", "Bei der Firma", "Am See", "Im Büro"], optionsAr: ["في الخارج", "في الشركة", "عند البحيرة", "في المكتب"], correct: 2, whyWrong: ["مذكرتش برّه البلد", "ليست إجازة", "", "هذا مكان العمل"], typ: "dialog" },
+      { q: "Wo möchte Tarek seinen Urlaub machen?", options: ["Im Ausland", "Bei der Firma", "Am See", "Im Büro"], optionsAr: ["في الخارج", "في الشركة", "عند البحيرة", "في المكتب"], correct: 2, whyWrong: ["مذكرتش خارج البلد", "ليست إجازة", "", "هذا مكان العمل"], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'helfen'?", options: ["hilft", "helft", "helfe", "hilfst"], optionsAr: ["يساعد (هو)", "تساعدون (أنتم)", "أساعد (أنا)", "تساعد (أنت)"], correct: 0, whyWrong: ["", "هذا تصريف ihr", "هذا تصريف ich", "هذا تصريف du"], typ: "verb" },
     ],
   },
@@ -978,8 +978,8 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "إن أردت أن تقول إنك تحب فعل شيء نضع gern بعد الفعل.", beispiele: [{ de: "Ich spiele sehr gern Fußball.", ar: "أحب أن ألعب كورة جداً." }, { de: "Wir tanzen auf Partys gern.", ar: "نحب أن نرقص في الحفلات." }] },
       { punktAr: "الفعل المنفصل fernsehen ينقسم: fern يقف في آخر الجملة.", beispiele: [{ de: "Mein Bruder sieht abends fern.", ar: "أخويا يتفرج على التلفزيون ليلًا." }, { de: "Siehst du am Sonntag fern?", ar: "تتفرج على التلفزيون يوم الأحد؟" }] },
-      { punktAr: "مع الأنشطة الرياضية يمكن أن نستخدم spielen (للكرة) أو فعلًا مباشرًا مثل schwimmen.", beispiele: [{ de: "Wir schwimmen gern im Sommer.", ar: "نحب أن نسبح في الصيف." }, { de: "Er läuft jeden Morgen draußen.", ar: "هو يجري كل صبح برّه." }] },
-      { punktAr: "حرف الجر mit يأخذ Dativ: mit Freunden، mit dem Bus.", beispiele: [{ de: "Ich gehe mit Freunden ins Kino.", ar: "بروح السينما مع صحابي." }, { de: "Kommst du mit zu der Party?", ar: "هل ستأتي معنا إلى الحفلة؟" }] },
+      { punktAr: "مع الأنشطة الرياضية يمكن أن نستخدم spielen (للكرة) أو فعلًا مباشرًا مثل schwimmen.", beispiele: [{ de: "Wir schwimmen gern im Sommer.", ar: "نحب أن نسبح في الصيف." }, { de: "Er läuft jeden Morgen draußen.", ar: "هو يجري كل صباح في الخارج." }] },
+      { punktAr: "حرف الجر mit يأخذ Dativ: mit Freunden، mit dem Bus.", beispiele: [{ de: "Ich gehe mit Freunden ins Kino.", ar: "أذهب إلى السينما مع أصدقائي." }, { de: "Kommst du mit zu der Party?", ar: "هل ستأتي معنا إلى الحفلة؟" }] },
     ],
     konjugation: [
       { verb: "spielen", ich: "spiele", du: "spielst", er: "spielt", wir: "spielen", ihr: "spielt", sie: "spielen" },

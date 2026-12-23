@@ -28,7 +28,7 @@ export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Geld und Einkaufen
 
   // Alltag, Stadt und Medien
-  { id: "w3-freizeit", wort: "Freizeit", artikel: "die", plural: "-", arabisch: "وقت الفراغ", niveau: "A2", thema: "alltag", icon: "ball", beispiel: "In meiner Freizeit spiele ich Fußball.", beispielAr: "في وقت فراغي بلعب كورة." },
+  { id: "w3-freizeit", wort: "Freizeit", artikel: "die", plural: "-", arabisch: "وقت الفراغ", niveau: "A2", thema: "alltag", icon: "ball", beispiel: "In meiner Freizeit spiele ich Fußball.", beispielAr: "في وقت فراغي ألعب كرة القدم." },
   { id: "w3-rathaus", wort: "Rathaus", artikel: "das", plural: "Rathäuser", arabisch: "مبنى البلدية", niveau: "A2", thema: "stadt", icon: "gebaeude", beispiel: "Das Rathaus ist gleich hinter der Kirche.", beispielAr: "البلدية على طول خلف الكنيسة." },
   { id: "w3-oeffnungszeiten", wort: "Öffnungszeiten", artikel: "die", plural: "-", arabisch: "مواعيد العمل", niveau: "A2", thema: "stadt", icon: "kalender", beispiel: "Die Öffnungszeiten stehen an der Tür.", beispielAr: "مواعيد العمل مكتوبة على الباب." },
   { id: "w3-werbung", wort: "Werbung", artikel: "die", plural: "Werbungen", arabisch: "إعلانات", niveau: "B1", thema: "medien", icon: "medien-werbung", beispiel: "Im Fernsehen kommt zu viel Werbung.", beispielAr: "في التلفزيون إعلانات كثيرة جدًا." },
