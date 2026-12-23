@@ -6,17 +6,11 @@ import { useEffect, useState } from "react";
 import { bestandeneLevel, markiereLevelBestanden } from "@/lib/kurs-progress";
 import { zieheAus } from "@/lib/rotation";
 import { BESTEHEN, FRAGEN_ZAHL, type ExamFrage, type KursLevel } from "@/lib/kurs-exam";
+import { KURS_TYP_LABEL_MEHRZAHL } from "@/lib/kurs-typ-label";
 
-const TYP_LABEL: Record<string, string> = {
-  wort: "الكلمات",
-  regel: "القواعد",
-  dialog: "فهم الحوار",
-  verb: "التصريف",
-  luecke: "الفراغات",
-  mc: "الاختيار",
-  ordnung: "الترتيب",
-  konjugation: "التصريف",
-};
+// The breakdown arrives keyed by whatever type the question carries.
+const TYP_LABEL: Record<string, string> = KURS_TYP_LABEL_MEHRZAHL;
+
 
 export default function KursExam({
   level,

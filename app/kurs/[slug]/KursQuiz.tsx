@@ -6,17 +6,8 @@ import { useEffect, useState } from "react";
 import { markiereFertig } from "@/lib/kurs-progress";
 import { mischen, zieheAus } from "@/lib/rotation";
 import type { KursFrage, KursFrageMitKey } from "@/lib/kurs";
+import { KURS_TYP_LABEL as TYP_LABEL } from "@/lib/kurs-typ-label";
 
-const TYP_LABEL: Record<KursFrage["typ"], string> = {
-  wort: "كلمة",
-  regel: "قاعدة",
-  dialog: "الحوار",
-  verb: "تصريف",
-  luecke: "فراغ",
-  mc: "اختيار",
-  ordnung: "ترتيب",
-  konjugation: "تصريف",
-};
 
 export default function KursQuiz({
   lektionId,

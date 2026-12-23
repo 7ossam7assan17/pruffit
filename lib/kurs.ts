@@ -3,6 +3,7 @@ import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
 import { KURS_B2 } from "./kurs-b2-data";
 import { KURS_CHAPTERS } from "./kurs-chapters";
+import { NEUE_FRAGEN } from "./kurs-neue-fragen";
 
 export interface KursSatz {
   de: string;
@@ -71,7 +72,14 @@ export interface KursLektion {
   dialoge?: KursDialogTeil[];
 }
 
-export const KURS_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
+const KURS_BASIS: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
+
+// The new exercise batch hangs off the lesson it belongs to, after the lesson's
+// own questions, so every question keeps its place in the rotation.
+export const KURS_LEKTIONEN: KursLektion[] = KURS_BASIS.map((lektion) => {
+  const extra = NEUE_FRAGEN[lektion.id];
+  return extra ? { ...lektion, fragen: [...lektion.fragen, ...extra] } : lektion;
+});
 
 export function lektionBySlug(slug: string): KursLektion | undefined {
   // A chapter is what the course shows now; an old lesson slug still opens so
