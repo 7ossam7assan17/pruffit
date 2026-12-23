@@ -1428,7 +1428,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Alle Studierenden mit Ausweis"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأطفال أقل من أربع سنين يدخلوا مجانًا.",
+        "explanation_ar": "الأطفال أقل من أربع سنوات يدخلون مجانًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -3622,7 +3622,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Vor der Entgrenzung des Feierabends"
         ],
         "correctIndex": 2,
-        "explanation_ar": "علماء نفس العمل يحذروا من إن المرونة تخلي الموظف يرد على البريد إلكترونيات بالليل وتضيع راحته.",
+        "explanation_ar": "يحذر علماء نفس العمل من أن المرونة تجعل الموظف يرد على البريد الإلكتروني ليلًا وتضيع راحته.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {
@@ -4018,7 +4018,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Überhaupt keine digitalen Verbindungen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الميزانيات المحدودة ونقص المتخصصين يصعبوا الحماية.",
+        "explanation_ar": "الميزانيات المحدودة ونقص المتخصصين يصعبان الحماية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

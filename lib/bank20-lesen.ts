@@ -711,7 +711,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Drei Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأطفال أقل من ١٢ سنة يدفعوا نصف الثمن (١٫٥٠ يورو).",
+        "explanation_ar": "الأطفال أقل من ١٢ سنة يدفعون نصف الثمن (١٫٥٠ يورو).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1181,7 +1181,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Neun Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الطلاب وتلاميذ المدارس يدفعوا ٧ يورو في الأيام العادية.",
+        "explanation_ar": "الطلاب وتلاميذ المدارس يدفعون ٧ يورو في الأيام العادية.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2437,7 +2437,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاثنان يحبوا الطبخ الطازج في الأساس.",
+        "explanation_ar": "الاثنان يحبان الطبخ الطازج في الأساس.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2944,7 +2944,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المدرب خلاهم يتدربوا عمليًا على كل الخطوات.",
+        "explanation_ar": "جعلهم المدرب يتدربون عمليًا على كل الخطوات.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {
@@ -3398,7 +3398,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشباب يتابعوا الأخبار أساسًا عبر منشورات قصيرة على شبكات التواصل.",
+        "explanation_ar": "يتابع الشباب الأخبار أساسًا عبر منشورات قصيرة على شبكات التواصل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

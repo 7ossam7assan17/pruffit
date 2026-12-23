@@ -392,7 +392,7 @@ Die Miete bleibt unverändert. Für entstandene Schäden an Möbeln kommen wir a
           "c) die Wohnung verlassen",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — مطلوب منهم يسيبوا الأسانسير فاضي للعمال.",
+        explanation_ar: "الإجابة (a) — مطلوب منهم ترك المصعد فارغًا للعمال.",
       },
       {
         id: "x-b1-t5-q3",
@@ -689,7 +689,7 @@ h) Luis, Lagerarbeiter: Ich wäre sofort dafür, aber unser Lager muss fünf Tag
         text: "26. Diese Person sagt, dass die Erreichbarkeit am freien Tag ein Problem war.",
         options: ["a) Miriam", "b) Tarek", "c) Lea", "d) Bernd", "e) Erika", "f) Sam", "g) Ivana", "h) Luis"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — ميريام: زميلين مشيوا لأنهم كانوا لازم يبقوا متاحين في يوم الراحة.",
+        explanation_ar: "الإجابة (a) — ميريام: زميلان ذهبا لأنهما كانا يجب أن يبقيا متاحين في يوم الراحة.",
       },
       {
         id: "x-b2-t4-q6",

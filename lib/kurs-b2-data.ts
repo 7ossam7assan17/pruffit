@@ -4827,7 +4827,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Beides muss gewahrt werden, sodass weder der Informationszugang noch die Datensicherheit darunter leiden.",
-          "ar": "الاثنان لازم يتحافظ عليهم، بحيث لا الوصول للمعلومات ولا أمان البيانات يتضرروا."
+          "ar": "يجب الحفاظ عليهما، بحيث لا يتضرر الوصول إلى المعلومات ولا أمان البيانات."
         },
         {
           "speaker": "A",
@@ -8275,7 +8275,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Weder der Gletscher noch der Wald sollen verschwinden.",
-            "ar": "لا النهر الجليدي ولا الغابة المفروض يختفوا."
+            "ar": "من المفترض ألا يختفي النهر الجليدي ولا الغابة."
           },
           {
             "de": "Weder Spaten noch Rechen liegen im Haus.",
@@ -8660,7 +8660,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Sogar die Spielplatzschaukel und der Blumenkiosk sollen im Zuge der Erweiterung modernisiert werden.",
-          "ar": "حتى مرجيحة ساحة اللعب وكشك الورد المفروض يتطوروا ضمن التوسعة."
+          "ar": "حتى أرجوحة ساحة اللعب وكشك الورد من المفترض أن يتطورا ضمن التوسعة."
         },
         {
           "speaker": "B",

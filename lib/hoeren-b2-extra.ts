@@ -99,7 +99,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
         question: "Junge Mitarbeitende lernen durch Zuhören.",
         options: ["Moderator", "Frau Klein", "Herr Roth"],
         correctIndex: 2,
-        explanation_ar: "الإجابة (Herr Roth) — حجته إن الشباب يتعلموا من سماع زمايلهم.",
+        explanation_ar: "الإجابة (Herr Roth) — حجته أن الشباب يتعلمون من سماع زملائهم.",
       },
       {
         id: "b2-9-c",

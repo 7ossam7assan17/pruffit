@@ -3055,7 +3055,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Jeden Freitagabend"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كل جمعة الساعة خمسة يشيلوا الأكل المنتهي الصلاحية.",
+        "explanation_ar": "كل جمعة الساعة الخامسة يزيلون الطعام منتهي الصلاحية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3463,7 +3463,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Auf einem Sitzplatz"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لازم يفضلوا مربوطين بحبل قصير طول الرحلة.",
+        "explanation_ar": "يجب أن يبقوا مربوطين بحبل قصير طوال الرحلة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

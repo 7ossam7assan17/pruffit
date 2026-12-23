@@ -641,7 +641,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Tiere füttern und Eier holen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأطفال يساعدوا في إطعام الحيوانات وجمع البيض الطازج.",
+        "explanation_ar": "يساعد الأطفال في إطعام الحيوانات وجمع البيض الطازج.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {
