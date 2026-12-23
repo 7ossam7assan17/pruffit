@@ -430,7 +430,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الأفعال التي تنتهي بـ -ieren (reservieren) لا تأخذ ge في التصريف الثالث.", beispiele: [{ de: "Ich habe ein Zimmer im Hotel reserviert.", ar: "حجزت غرفة في الفندق." }, { de: "Er hat die Karten sofort reserviert.", ar: "هو حجز التذاكر في الحال." }] },
+      { punktAr: "الأفعال التي تنتهي بـ -ieren (reservieren) لا تأخذ ge في التصريف الثالث.", beispiele: [{ de: "Ich habe ein Zimmer im Hotel reserviert.", ar: "حجزت غرفة في الفندق." }, { de: "Er hat die Karten sofort reserviert.", ar: "حجز التذاكر في الحال." }] },
       { punktAr: "الفرق بين reisen (يسافر عموماً) و verreisen (يسافر إجازة)، الاثنان يأخذان sein في الماضي.", beispiele: [{ de: "Wir sind im Sommer nach Spanien gereist.", ar: "سافرنا إسبانيا في الصيف." }, { de: "Meine Tante ist für eine Woche verreist.", ar: "خالتي سافرت إجازة أسبوع." }] },
       { punktAr: "كلمات المطار والقطر: der Flughafen، der Bahnhof، der Bahnsteig، das Gepäck.", beispiele: [{ de: "Der Zug hält heute auf Bahnsteig drei.", ar: "القطار بيقف اليوم على رصيف ثلاثة." }, { de: "Das Gepäck steht schon neben dem Fenster.", ar: "الأمتعة موضوعة بجانب الشباك بالفعل." }] },
       { punktAr: "كلمة Ferien دايماً جمع (die Ferien) وتيجي مع حرف الجر in den Ferien.", beispiele: [{ de: "In den Ferien fahren wir ans Meer.", ar: "في الإجازة نذهب البحر." }, { de: "Die Kinder haben bald lange Ferien.", ar: "الأطفال سياخدوا إجازة طويلة قريب." }] },

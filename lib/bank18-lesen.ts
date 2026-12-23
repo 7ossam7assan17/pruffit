@@ -94,7 +94,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "كان عليه عرض وبـ تمانين يورو فقط.",
+        "explanation_ar": "كان عليه عرض بثمانين يورو فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {

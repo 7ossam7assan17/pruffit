@@ -3277,7 +3277,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Für die Mitarbeiter"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الأماكن الصفرا مخصصة لسيارات الإسعاف وأطباء الطوارئ فقط.",
+        "explanation_ar": "الأماكن الصفراء مخصصة لسيارات الإسعاف وأطباء الطوارئ فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

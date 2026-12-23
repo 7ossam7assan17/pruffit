@@ -1230,7 +1230,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie dauert neunzig Minuten lang"
         ],
         "correctIndex": 2,
-        "explanation_ar": "من السادسة إلى السابعة والنصف، أي ساعة ونصفف (تسعين دقيقة).",
+        "explanation_ar": "من السادسة إلى السابعة والنصف، أي ساعة ونصف (تسعون دقيقة).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

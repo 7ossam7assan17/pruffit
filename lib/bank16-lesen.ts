@@ -3819,7 +3819,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie bleiben zehn Jahre lang öffentlich"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ملفات التدريب تتمسح تلقائيًا خلال تسعين يوم بعد الدورة.",
+        "explanation_ar": "تُحذف ملفات التدريب تلقائيًا خلال تسعين يومًا بعد الدورة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

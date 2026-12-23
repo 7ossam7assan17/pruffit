@@ -836,7 +836,7 @@ export const KURS_A1: KursLektion[] = [
         zeilen: [
         { speaker: "B", de: "Guten Tag! Ich habe ein Rezept.", ar: "يومك سعيد! معي روشتة." },
         { speaker: "A", de: "Bitte geben Sie mir das Rezept.", ar: "اديني الروشتة لو سمحت." },
-        { speaker: "B", de: "Hier bitte. Wie nehme ich die Tabletten?", ar: "تفضل. كيف آخذ الأقراص؟" },
+        { speaker: "B", de: "Hier bitte. Wie nehme ich die Tabletten?", ar: "تفضل. كيف أتناول الأقراص؟" },
         { speaker: "A", de: "Zweimal am Tag nach dem Essen.", ar: "مرتين في اليوم بعد الأكل." },
         { speaker: "B", de: "Und die Tropfen?", ar: "والقطرة؟" },
         { speaker: "A", de: "Dreimal täglich in das Auge.", ar: "ثلاث مرات في اليوم في العين." },
