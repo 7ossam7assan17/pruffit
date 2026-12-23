@@ -2996,7 +2996,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zwei Zimmer, achtzig Quadratmeter.",
-          "ar": "أوضتان، ثمانون مترًا."
+          "ar": "غرفتان، ثمانون مترًا."
         },
         {
           "speaker": "A",
