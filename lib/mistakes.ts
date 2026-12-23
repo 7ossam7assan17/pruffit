@@ -28,7 +28,7 @@ export const CATEGORIES: Record<MistakeCategory, CategoryMeta> = {
   artikel: { de: "Artikel / Kasus", ar: "أدوات التعريف والحالات", hint: "der/die/das و den/dem الخاص به" },
   grossschreibung: { de: "Großschreibung", ar: "الحروف الكبيرة", hint: "الأسماء في الألماني بحرف كبير" },
   wortstellung: { de: "Wortstellung", ar: "ترتيب الكلمات", hint: "مكان الفعل في الجملة" },
-  zeitform: { de: "Zeitform", ar: "الأزمنة", hint: "haben/sein والفعل التاني في الماضي" },
+  zeitform: { de: "Zeitform", ar: "الأزمنة", hint: "haben/sein والفعل الثاني في الماضي" },
   verbform: { de: "Verbform", ar: "تصريف الفعل", hint: "الفعل مطابق للفاعل" },
   praeposition: { de: "Präposition", ar: "حروف الجر", hint: "حرف الجر الصحيح مع الفعل أو المكان" },
   plural: { de: "Plural / Endung", ar: "الجمع والنهايات", hint: "جمع الاسم ونهاية الحالة" },

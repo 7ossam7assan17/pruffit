@@ -801,7 +801,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "مكتوب عنوانه الدور التاني في النص.",
+        "explanation_ar": "مكتوب عنوانه الدور الثاني في النص.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1384,7 +1384,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب يروح الاستقبال في الدور التاني.",
+        "explanation_ar": "المطلوب يروح الاستقبال في الدور الثاني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -3969,7 +3969,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Viele lange Kontrollen am Gleis"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تركب ليلًا وتوصل صباحًا مرتاح في قلب المدينة التانية.",
+        "explanation_ar": "تركب ليلًا وتوصل صباحًا مرتاح في قلب المدينة الثانية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

@@ -73,7 +73,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "المضارع",
     gruppe: "zeiten",
     level: "B1",
-    kurz_ar: "الحاضر للأحداث اليومية والحقائق. الفعل يتصرف حسب الفاعل، وفي الجملة الرئيسية يأتي في المكان التاني.",
+    kurz_ar: "الحاضر للأحداث اليومية والحقائق. الفعل يتصرف حسب الفاعل، وفي الجملة الرئيسية يأتي في المكان الثاني.",
     beispiele: [
       { de: "Er fährt jeden Tag mit dem Rad zur Arbeit.", ar: "هو يذهب إلى العمل بالدراجة كل يوم." },
       { de: "Sie arbeitet seit zwei Jahren in Berlin.", ar: "هي تشتغل في برلين من سنتين." },
@@ -277,15 +277,15 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الجملة الرئيسية",
     gruppe: "wortstellung",
     level: "B1",
-    kurz_ar: "الفعل دائمًاً في المكان التاني. لو بدأت بظرف زمن، الفاعل يأتي بعد الفعل.",
+    kurz_ar: "الفعل دائمًاً في المكان الثاني. لو بدأت بظرف زمن، الفاعل يأتي بعد الفعل.",
     beispiele: [
       { de: "Morgen fahre ich nach Berlin.", ar: "غدًا سأذهب إلى برلين." },
       { de: "Ich fahre morgen nach Berlin.", ar: "سأذهب إلى برلين غدًا." },
     ],
     uebungen: [
-      u("hauptsatz-1", "Morgen ___ .", ["fahre ich nach Berlin", "ich fahre nach Berlin", "ich nach Berlin fahre"], 0, "لما الظرف يبدأ الجملة، الفعل التاني وبعده الفاعل."),
-      u("hauptsatz-2", "Am Abend ___ .", ["sehe ich fern", "ich sehe fern", "ich fern sehe"], 0, "الفعل في المكان التاني: sehe ich fern."),
-      u("hauptsatz-3", "Heute ___ .", ["hat er keine Zeit", "er hat keine Zeit", "er keine Zeit hat"], 0, "الفعل التاني: hat er."),
+      u("hauptsatz-1", "Morgen ___ .", ["fahre ich nach Berlin", "ich fahre nach Berlin", "ich nach Berlin fahre"], 0, "لما الظرف يبدأ الجملة، الفعل الثاني وبعده الفاعل."),
+      u("hauptsatz-2", "Am Abend ___ .", ["sehe ich fern", "ich sehe fern", "ich fern sehe"], 0, "الفعل في المكان الثاني: sehe ich fern."),
+      u("hauptsatz-3", "Heute ___ .", ["hat er keine Zeit", "er hat keine Zeit", "er keine Zeit hat"], 0, "الفعل الثاني: hat er."),
     ],
   },
   {
@@ -328,7 +328,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المساعدة",
     gruppe: "verben",
     level: "B1",
-    kurz_ar: "können, müssen, dürfen, sollen, wollen, mögen: الفعل المساعد يتصرف في المكان التاني والفعل الأصلي مصدر في الآخر.",
+    kurz_ar: "können, müssen, dürfen, sollen, wollen, mögen: الفعل المساعد يتصرف في المكان الثاني والفعل الأصلي مصدر في الآخر.",
     beispiele: [
       { de: "Du musst heute länger arbeiten.", ar: "يجب أن تعمل وقتًا أطول اليوم." },
       { de: "Ich kann heute nicht kommen.", ar: "لن أستطيع الحضور اليوم." },
@@ -351,9 +351,9 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich rufe dich später an.", ar: "سأتصل بك لاحقًا." },
     ],
     uebungen: [
-      u("trennbar-1", "Er ___ heute früh auf.", ["steht", "aufsteht", "aufstehen"], 0, "aufstehen ينفصل: steht في المكان التاني وauf في الآخر."),
-      u("trennbar-2", "Ich ___ dich später an.", ["rufe", "anrufe", "anrief"], 0, "anrufen: rufe في المكان التاني وan في الآخر."),
-      u("trennbar-3", "Wir ___ am Samstag ein.", ["kaufen", "einkaufen", "kauften"], 0, "einkaufen: kaufen في المكان التاني وein في الآخر."),
+      u("trennbar-1", "Er ___ heute früh auf.", ["steht", "aufsteht", "aufstehen"], 0, "aufstehen ينفصل: steht في المكان الثاني وauf في الآخر."),
+      u("trennbar-2", "Ich ___ dich später an.", ["rufe", "anrufe", "anrief"], 0, "anrufen: rufe في المكان الثاني وan في الآخر."),
+      u("trennbar-3", "Wir ___ am Samstag ein.", ["kaufen", "einkaufen", "kauften"], 0, "einkaufen: kaufen في المكان الثاني وein في الآخر."),
     ],
   },
   {
@@ -430,7 +430,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "السبب والنتيجة",
     gruppe: "konnektoren",
     level: "B1",
-    kurz_ar: "weil + فعل في الآخر (سبب)، deshalb + فعل في المكان التاني (نتيجة).",
+    kurz_ar: "weil + فعل في الآخر (سبب)، deshalb + فعل في المكان الثاني (نتيجة).",
     beispiele: [
       { de: "Es regnet, deshalb bleibe ich zu Hause.", ar: "تمطر، ولذلك سأبقى في البيت." },
       { de: "Ich bleibe zu Hause, weil es regnet.", ar: "سأبقى في البيت لأنها تمطر." },
@@ -447,14 +447,14 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "التناقض",
     gruppe: "konnektoren",
     level: "B1/B2",
-    kurz_ar: "obwohl + فعل في الآخر (رغم إن)، trotzdem + فعل في المكان التاني (ومع ذلك).",
+    kurz_ar: "obwohl + فعل في الآخر (رغم إن)، trotzdem + فعل في المكان الثاني (ومع ذلك).",
     beispiele: [
       { de: "Obwohl es regnet, gehe ich spazieren.", ar: "رغم إنها تمطر، ستمشى." },
       { de: "Es regnet. Trotzdem gehe ich spazieren.", ar: "تمطر. ومع ذلك ستمشى." },
     ],
     uebungen: [
       u("obwohl-1", "___ es regnet, gehe ich spazieren.", ["Obwohl", "Trotzdem", "Deshalb"], 0, "obwohl + فعل في الآخر."),
-      u("obwohl-2", "Es regnet. ___ gehe ich spazieren.", ["Trotzdem", "Obwohl", "Weil"], 0, "trotzdem + فعل في المكان التاني."),
+      u("obwohl-2", "Es regnet. ___ gehe ich spazieren.", ["Trotzdem", "Obwohl", "Weil"], 0, "trotzdem + فعل في المكان الثاني."),
       u("obwohl-3", "___ ich müde war, habe ich weitergearbeitet.", ["Obwohl", "Trotzdem", "Deshalb"], 0, "obwohl للتناقض مع جملة ثانوية."),
     ],
   },
@@ -759,7 +759,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Während sie kocht, deckt er den Tisch.", ar: "وهي تطبخ، هو يجهز السفرة." },
     ],
     uebungen: [
-      u("temporale-konjunktionen-1", "___ ich gegessen habe, gehe ich spazieren.", ["Nachdem", "Bevor", "Bis"], 0, "حدث قبل التاني: nachdem."),
+      u("temporale-konjunktionen-1", "___ ich gegessen habe, gehe ich spazieren.", ["Nachdem", "Bevor", "Bis"], 0, "حدث قبل الثاني: nachdem."),
       u("temporale-konjunktionen-2", "___ sie kocht, deckt er den Tisch.", ["Während", "Nachdem", "Seitdem"], 0, "حدثين في نفس الوقت: während."),
       u("temporale-konjunktionen-3", "Warte hier, ___ ich zurückkomme.", ["bis", "bevor", "seitdem"], 0, "حتى أعود: bis."),
     ],
@@ -776,7 +776,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Danach gehen wir noch etwas trinken.", ar: "بعد ذلك سنخرج لنشرب شيئًا." },
     ],
     uebungen: [
-      u("konjunktionaladverbien-1", "Es regnet, ___ bleiben wir zu Hause.", ["deshalb", "weil", "obwohl"], 0, "نتيجة: deshalb وبعدها الفعل في المركز التاني."),
+      u("konjunktionaladverbien-1", "Es regnet, ___ bleiben wir zu Hause.", ["deshalb", "weil", "obwohl"], 0, "نتيجة: deshalb وبعدها الفعل في المركز الثاني."),
       u("konjunktionaladverbien-2", "Er war müde, ___ ging er noch ins Training.", ["trotzdem", "deshalb", "weil"], 0, "تناقض: trotzdem."),
       u("konjunktionaladverbien-3", "Beeil dich, ___ verpassen wir den Zug.", ["sonst", "deshalb", "danach"], 0, "تحذير: sonst = وإلا."),
     ],
@@ -849,7 +849,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الأفعال المنفصلة",
     gruppe: "verben",
     level: "A1",
-    kurz_ar: "الفعل المنفصل يتكون من جزء أول وجزء أساسي، وفي الجملة العادية الجزء الأساسي يتصرف في المكان التاني والجزء الأول يطير لآخر الجملة. نستخدمها طول اليوم في الكلام عن الصحيان والتسوق والمكالمات والبدء. أوعى تسيب الفعل لازق في بعضه في الجملة الرئيسية، وأوعى تحط الجزء المنفصل بعد الفعل على طول.",
+    kurz_ar: "الفعل المنفصل يتكون من جزء أول وجزء أساسي، وفي الجملة العادية الجزء الأساسي يتصرف في المكان الثاني والجزء الأول يطير لآخر الجملة. نستخدمها طول اليوم في الكلام عن الصحيان والتسوق والمكالمات والبدء. أوعى تسيب الفعل لازق في بعضه في الجملة الرئيسية، وأوعى تحط الجزء المنفصل بعد الفعل على طول.",
     beispiele: [
       { de: "Ich stehe jeden Tag um sechs Uhr auf.", ar: "أنا أستيقظ كل يوم الساعة ستة." },
       { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا يتسوق يوم السبت في السوبر ماركت." },
@@ -897,7 +897,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "نستخدم صيغة الأمر حين نطلب من أحد أن يفعل شيئًا أو نعطي توجيهًا، وينها يأتي الفعل في أول الجملة. مع المخاطب المفرد نحذف الضمير والنهاية، ومع أنتم نضع تصريف أنتم دون ضمير، ومع صيغة الاحترام نترك الضمير بعد الفعل. انتبه: مع الأفعال المنفصلة يذهب الجزء الأول أيضًا إلى آخر الجملة.",
     beispiele: [
       { de: "Komm bitte sofort ins Büro!", ar: "تعالَ إلى المكتب فورًا من فضلك!" },
-      { de: "Lesen Sie den Text noch einmal langsam!", ar: "اقرأ النص مرة تانية ببطء لو سمحت!" },
+      { de: "Lesen Sie den Text noch einmal langsam!", ar: "اقرأ النص مرة أخرى ببطء لو سمحت!" },
       { de: "Macht bitte die Fenster zu!", ar: "اقفلوا الشبابيك من فضلكم!" },
       { de: "Nimm eine Jacke mit, es ist kalt.", ar: "خذ معك جاكيت، الجو بارد." },
     ],
@@ -1026,7 +1026,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
   {
     id: "a1-hauptsatz",
     labelDe: "Hauptsatz: Verb auf Position 2",
-    labelAr: "الجملة الرئيسية: الفعل في المكان التاني",
+    labelAr: "الجملة الرئيسية: الفعل في المكان الثاني",
     gruppe: "wortstellung",
     level: "A1",
     kurz_ar: "أهم قاعدة في ترتيب الجملة الألمانية أن الفعل المتصرف يجب أن يبقى في المكان الثاني دائمًا. إن بدأت الجملة بالزمان أو المكان لتؤكد عليه، يذهب الفاعل بعد الفعل مباشرة، لا قبله. أكبر غلطة أن يكتب المتعلم العربي الزمان ثم الفاعل ثم الفعل كما نفعل في الإنجليزية أو العربية.",
@@ -1254,7 +1254,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الماضي الأسبق",
     gruppe: "zeiten",
     level: "A2",
-    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل التاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
+    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل الثاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
     beispiele: [
       { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد أن أكلت، خرجت أتمشى." },
       { de: "Der Zug war schon abgefahren, als ich ankam.", ar: "كان القطار قد تحرك بالفعل حين وصلت." },
@@ -1299,7 +1299,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "wenn و als",
     gruppe: "konnektoren",
     level: "A2",
-    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والتاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. كن حذرًا ولا تعتمد على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
+    kurz_ar: "الرابطين معناهم عندما في الماضي، لكن الفرق بينهم دقيق ومهم جدا في الامتحان. نستخدم واحد لحدث حصل مرة واحدة فقط في الماضي، والثاني للمضارع والمستقبل وكمان لأي حدث كان يتكرر في الماضي. كن حذرًا ولا تعتمد على زمن الجملة فقط، اسأل نفسك الحدث حصل مرة واحدة ولا اتكرر.",
     beispiele: [
       { de: "Als ich zehn Jahre alt war, wohnte ich in Assuan.", ar: "لما كان عندي عشر سنين كنت ساكن في أسوان." },
       { de: "Immer wenn wir Ferien hatten, fuhren wir ans Meer.", ar: "دائمًا لما كنا نأخذ إجازة كنا نذهب البحر." },

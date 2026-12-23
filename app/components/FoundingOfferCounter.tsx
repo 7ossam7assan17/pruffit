@@ -40,7 +40,7 @@ export default function FoundingOfferCounter() {
       } else if (data?.status === "full") {
         setMessage(`انتهى العرض. السعر ${number.format(SUBSCRIPTION_PLAN.priceEGP)} جنيه.`);
       } else {
-        setMessage("مقدرناش نسجّل السعر للحساب. راجع إنك داخل بحساب مؤلف وجرّب تاني.");
+        setMessage("مقدرناش نسجّل السعر للحساب. راجع إنك داخل بحساب مؤلف وجرّب مرة أخرى.");
       }
     } catch {
       setMessage("مقدرناش نسجّل السعر للحساب. جرّب تاني قبل أن تبعت تأكيد السعر.");

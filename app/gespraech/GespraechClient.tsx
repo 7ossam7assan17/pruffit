@@ -339,7 +339,7 @@ export default function GespraechClient() {
                         onClick={() => speak(item.text)}
                         className="text-xs text-[var(--green)] mt-2 hover:underline"
                       >
-                        {voiceState === "playing" ? "يتكلم…" : "اسمع تاني"}
+                        {voiceState === "playing" ? "يتكلم…" : "اسمع مرة أخرى"}
                       </button>
                     )}
                   </div>
@@ -347,7 +347,7 @@ export default function GespraechClient() {
               ))}
               {busy && (
                 <p className="text-xs text-slate-500 text-center py-2">
-                  {status === "processing" ? "نجهز التسجيل…" : "نسأل الطرف التاني…"}
+                  {status === "processing" ? "نجهز التسجيل…" : "نسأل الطرف الثاني…"}
                 </p>
               )}
             </div>

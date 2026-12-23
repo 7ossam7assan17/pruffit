@@ -1741,7 +1741,7 @@ export const KURS_B1: KursLektion[] = [
           "معناها يغسل المواعين",
           "",
           "معناها يسلّم شيئًا",
-          "معناها ينقل نص من مكان تاني"
+          "معناها ينقل نص من مكان مرة أخرى"
         ],
         "typ": "wort"
       },
@@ -2729,14 +2729,14 @@ export const KURS_B1: KursLektion[] = [
           "Anders"
         ],
         "optionsAr": [
-          "ومن ناحية تانية",
+          "ومن ناحية أخرى",
           "من ناحية",
           "على الرغم من",
           "بشكل مختلف"
         ],
         "correct": 1,
         "whyWrong": [
-          "الجملة التانية فيها andererseits فالأولى لازم einerseits",
+          "الجملة الثانية فيها andererseits فالأولى لازم einerseits",
           "",
           "obwohl يأتي بعدها فعل في الآخر",
           "anders ليست جزءًا من هذا الزوج"
@@ -4474,7 +4474,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل speichern فعل منتظم: في الماضي التام hat gespeichert (ومع ich بشيل الـ e التانية: speichere أو speichre).",
+        "punktAr": "الفعل speichern فعل منتظم: في الماضي التام hat gespeichert (ومع ich بشيل الـ e الثانية: speichere أو speichre).",
         "beispiele": [
           {
             "de": "Sie hat die Datei auf dem Laptop gespeichert.",
@@ -6018,7 +6018,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "في الاستثناء",
-          "في الخارج/دولة تانية",
+          "في الخارج/دولة أخرى",
           "عند المخرج",
           "عند الاستعلامات"
         ],
@@ -6595,7 +6595,7 @@ export const KURS_B1: KursLektion[] = [
           "prüfen يأخذ haben لا sein",
           "الفاعل ich لا er",
           "",
-          "بعد außerdem لازم الفعل ييجي في المركز التاني قبل الفاعل"
+          "بعد außerdem لازم الفعل ييجي في المركز الثاني قبل الفاعل"
         ],
         "typ": "regel"
       },
@@ -9482,7 +9482,7 @@ export const KURS_B1: KursLektion[] = [
           "Der Tee im Café ist zu teuer"
         ],
         "optionsAr": [
-          "اسم الشخص التاني مكتوب مرتين",
+          "اسم الشخص الثاني مكتوب مرتين",
           "المكتبة مغلقة في مايو",
           "القاعة محجوزة بالفعل",
           "الشاي في الكافيه غالي جدًا"

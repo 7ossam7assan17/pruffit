@@ -308,7 +308,7 @@ export function judgeOrder(variante: Variante, placed: (string | null)[]): Order
     const pp = chips.find((chip) => chip.rolle === "pp");
     const verbIndex = placed.findIndex((id) => chipById(variante, id)?.rolle === "verb");
     if (verbIndex !== 1) {
-      notes.push("في الجملة الرئيسية الفعل لازم يبقى في المكان التاني.");
+      notes.push("في الجملة الرئيسية الفعل لازم يبقى في المكان الثاني.");
     }
     if (!pp) {
       notes.push("جزء المكان ناقص: من دونه الجملة غير كاملة.");

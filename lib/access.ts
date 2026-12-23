@@ -75,12 +75,12 @@ export const REASON_AR: Record<string, string> = {
   code_expired: "الكود انتهت صلاحيته.",
   code_used: "الكود استُخدم قبل ذلك.",
   not_author: "هذا الحساب ليس من حسابات التأليف.",
-  error: "حصلت مشكلة، جرّب تاني.",
+  error: "حصلت مشكلة، جرّب مرة أخرى.",
 };
 
 export function reasonAr(reason?: string | null): string {
   if (!reason) return "";
-  return REASON_AR[reason] ?? "حصلت مشكلة، جرّب تاني.";
+  return REASON_AR[reason] ?? "حصلت مشكلة، جرّب مرة أخرى.";
 }
 
 export interface CodeRow {

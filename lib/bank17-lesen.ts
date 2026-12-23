@@ -2016,7 +2016,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مكتوب العيادة في الدور التاني ومن غير أسانسير.",
+        "explanation_ar": "مكتوب العيادة في الدور الثاني ومن غير أسانسير.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -3195,7 +3195,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Einen Monat später kommen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تقدر تدي مكانك لشخص تاني من غير أي مصاريف زيادة.",
+        "explanation_ar": "تقدر تدي مكانك لشخص آخر من غير أي مصاريف زيادة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

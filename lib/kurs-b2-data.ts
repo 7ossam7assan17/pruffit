@@ -735,7 +735,7 @@ export const KURS_B2: KursLektion[] = [
           "دولاب الملفات",
           "الخرامة",
           "مفرمة الورق",
-          "المنتقل من تخصص تاني"
+          "المنتقل من تخصص آخر"
         ],
         "correct": 3,
         "whyWrong": [
@@ -1877,7 +1877,7 @@ export const KURS_B2: KursLektion[] = [
         "whyWrong": [
           "الحوار قال صراحةً beim Finanzamt vorsprechen",
           "",
-          "الثلاثة التانيين ما اتذكروش",
+          "الثلاثة الثانيين ما اتذكروش",
           "الحوار قال صراحةً beim Finanzamt vorsprechen"
         ],
         "typ": "dialog"
@@ -2669,7 +2669,7 @@ export const KURS_B2: KursLektion[] = [
           "Kontoeröffnung تعني فتح حساب جديد",
           "Einzahlung تعني تضع مالًا في الحساب",
           "",
-          "Fremdwährung عملة دولة تانية"
+          "Fremdwährung عملة دولة أخرى"
         ],
         "typ": "wort"
       },
@@ -4899,7 +4899,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Dann suche ich eine zweite Quelle.",
-          "ar": "يبقى أدور على مصدر تاني."
+          "ar": "يبقى أدور على مصدر مرة أخرى."
         },
         {
           "speaker": "A",
@@ -7014,7 +7014,7 @@ export const KURS_B2: KursLektion[] = [
         "optionsAr": [
           "ماضي بسيط",
           "تصريف تالت عادي",
-          "خلّت/تركت (مع فعل تاني)",
+          "خلّت/تركت (مع فعل آخر)",
           "مضارع أنتم"
         ],
         "correct": 2,
@@ -7439,7 +7439,7 @@ export const KURS_B2: KursLektion[] = [
           "App-Benachrichtigung تنبيه من برنامج",
           "Bildschirmsperre لقفل التليفون",
           "",
-          "Anrufweiterleitung لتحويل مكالمة لرقم تاني"
+          "Anrufweiterleitung لتحويل مكالمة لرقم مرة أخرى"
         ],
         "typ": "wort"
       },
@@ -7498,7 +7498,7 @@ export const KURS_B2: KursLektion[] = [
           "hangen"
         ],
         "optionsAr": [
-          "صيغة ضعيفة لمعنى تاني",
+          "صيغة ضعيفة لمعنى مرة أخرى",
           "تصريف تالت",
           "كان عالقاً (ماضي قوي)",
           "جمع"

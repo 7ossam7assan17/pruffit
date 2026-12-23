@@ -62,7 +62,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
   ],
   hauptsatz: [
     d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، الفعل يأتي تاني: Heute gehe ich."),
-    d("hauptsatz-x2", "Morgen ___ wir sehr früh aufstehen.", ["müssen", "müssen wir", "wir müssen"], 0, "بعد Morgen الفعل في المكان التاني: Morgen müssen wir."),
+    d("hauptsatz-x2", "Morgen ___ wir sehr früh aufstehen.", ["müssen", "müssen wir", "wir müssen"], 0, "بعد Morgen الفعل في المكان الثاني: Morgen müssen wir."),
   ],
   nebensatz: [
     d("nebensatz-x1", "Ich weiß, dass er morgen später ___.", ["kommt", "kommen", "komme"], 0, "في الجملة التابعة يذهب الفعل إلى الآخر ولا يتغير ترتيبه: dass er … kommt."),
@@ -77,7 +77,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("modal-x2", "___ ich hier rauchen?", ["Darf", "Darf ich", "Dürfen"], 0, "سؤال بـ du/ich: الفعل الأول: Darf ich …?"),
   ],
   trennbareverben: [
-    d("trennbar-x1", "Er ___ den Fernseher ___.", ["macht … an", "anmacht … -", "macht an … -"], 0, "الفعل المنفصل: macht … an، والجزء التاني في آخر الجملة."),
+    d("trennbar-x1", "Er ___ den Fernseher ___.", ["macht … an", "anmacht … -", "macht an … -"], 0, "الفعل المنفصل: macht … an، والجزء الثاني في آخر الجملة."),
     d("trennbar-x2", "Wann ___ der Zug aus Köln ___?", ["kommt … an", "ankommt … -", "kommt an … -"], 0, "ankommen منفصل: kommt … an."),
   ],
   passiv: [

@@ -3062,7 +3062,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ينفع يتجمع مع عروض التوفير التانية بدون مشكلة.",
+        "explanation_ar": "ينفع يتجمع مع عروض التوفير الثانية بدون مشكلة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       }
     ]

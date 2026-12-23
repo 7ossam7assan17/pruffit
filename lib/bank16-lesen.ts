@@ -1661,7 +1661,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Ein großes Café mit frischem Tee"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدور التاني للروايات وأماكن المذاكرة.",
+        "explanation_ar": "الدور الثاني للروايات وأماكن المذاكرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

@@ -113,7 +113,7 @@ export default function Teil2Client() {
       setVoiceError("الصوت غير متاح الآن، النص مكتوب أسفل — واصل عاديًا.");
     } else if (outcome === "failed") {
       setVoiceError(
-        "الصوت لا يعمل على هذا الجهاز الآن. إن كنت على آيفون تأكد أن زر الصامت (الجانب) غير مغلق، وجرّب زر \"اسمع تاني\". النص الألماني مكتوب أسفل ويمكنك قراءته.",
+        "الصوت لا يعمل على هذا الجهاز الآن. إن كنت على آيفون تأكد أن زر الصامت (الجانب) غير مغلق، وجرّب زر \"استمع مرة أخرى\". النص الألماني مكتوب أسفل ويمكنك قراءته.",
       );
     }
     if (outcome === "audio") {
@@ -339,7 +339,7 @@ export default function Teil2Client() {
                           disabled={voiceState === "loading"}
                           className="text-xs font-semibold text-[var(--green)] hover:underline disabled:text-slate-400 disabled:no-underline"
                         >
-                          {voiceState === "loading" ? "نجهز الصوت…" : "اسمع تاني"}
+                          {voiceState === "loading" ? "نجهز الصوت…" : "اسمع مرة أخرى"}
                         </button>
                       )}
                     </div>

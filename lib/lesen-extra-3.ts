@@ -113,7 +113,7 @@ Beide sagen, dass Sparen nicht bedeutet, auf alles zu verzichten. Lena geht weit
           "c) Sie gibt sie ihren Eltern.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — تحوّل ٨٠ يورو أول الشهر لحساب تاني.",
+        explanation_ar: "الإجابة (b) — تحوّل ٨٠ يورو أول الشهر لحساب مرة أخرى.",
       },
       {
         id: "x3-b1-t2-q4",
@@ -445,7 +445,7 @@ Schäden, die während der Ausleihe entstehen, meldet man sofort unter der Numme
           "c) Man verliert die Mitgliedschaft im Verein.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — التأخير بعد ٢١ يمنعك من الاستعارة ٤ أسابيع. الـ١٠ يورو تاعت المكان التاني.",
+        explanation_ar: "الإجابة (b) — التأخير بعد ٢١ يمنعك من الاستعارة ٤ أسابيع. الـ١٠ يورو تاعت المكان الثاني.",
       },
     ],
   },

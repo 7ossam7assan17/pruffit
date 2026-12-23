@@ -85,7 +85,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "آنا ساكنة في الدور التاني، شقة سبعة.",
+        "explanation_ar": "آنا ساكنة في الدور الثاني، شقة سبعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -1090,7 +1090,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Im dritten Stock des Kaufhauses"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الملابس الرياضية والأحذية في الدور التاني.",
+        "explanation_ar": "الملابس الرياضية والأحذية في الدور الثاني.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

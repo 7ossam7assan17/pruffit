@@ -220,7 +220,7 @@ export default function SprechenClient() {
                 onClick={() => void speakGerman(TASK_DE)}
                 className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-xs font-bold text-white hover:bg-[var(--green-lift)]"
               >
-                اسمع تاني
+                استمع مرة أخرى
               </button>
             </div>
 

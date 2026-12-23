@@ -45,7 +45,7 @@ export default function SatzbauClient() {
   const startRef = useRef<{ x: number; y: number } | null>(null);
   const frameRef = useRef<number | null>(null);
 
-  // every visit (and every "جملة تانية") draws a sentence that has not been seen yet
+  // every visit (and every "جملة أخرى") draws a sentence that has not been seen yet
   function neueJmla(fid: string) {
     const gewaehlt = FAMILIEN.find((item) => item.id === fid) ?? FAMILIEN[0];
     setVarianteId(zieheVariante(gewaehlt.id, gewaehlt.varianten.map((item) => item.id)));
@@ -224,7 +224,7 @@ export default function SatzbauClient() {
               onClick={() => neueJmla(familieId)}
               className="shrink-0 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-800"
             >
-              جملة تانية
+              جملة أخرى
             </button>
           </div>
         </section>
@@ -359,7 +359,7 @@ export default function SatzbauClient() {
                 </ul>
               ) : (
                 <p className="text-sm text-[var(--green)]">
-                  الفعل في المكان التاني، وبعده الزمن ثم الطريقة ثم المكان — هذا الترتيب المحايد.
+                  الفعل في المكان الثاني، وبعده الزمن ثم الطريقة ثم المكان — هذا الترتيب المحايد.
                 </p>
               )}
             </div>

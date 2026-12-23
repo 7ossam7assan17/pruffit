@@ -441,7 +441,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       70000,
     ).catch((error: unknown) => {
       if (error instanceof Error && error.name === "AbortError") {
-        throw new Error("التصحيح ما ردش في الوقت — جرّب تاني");
+        throw new Error("التصحيح ما ردش في الوقت — جرّب مرة أخرى");
       }
       throw error;
     });
@@ -677,7 +677,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       const response = await fetchWithDeadline("/api/sprechen", { method: "POST", body: form }, 70000).catch(
         (error: unknown) => {
           if (error instanceof Error && error.name === "AbortError") {
-            throw new Error("التصحيح ما ردش في الوقت — جرّب تاني");
+            throw new Error("التصحيح ما ردش في الوقت — جرّب مرة أخرى");
           }
           throw error;
         },

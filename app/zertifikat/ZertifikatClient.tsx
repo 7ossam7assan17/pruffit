@@ -119,7 +119,7 @@ export default function ZertifikatClient() {
 
                 <p className="mt-8 border-y border-[#e4d5ac] px-1 py-4 text-xs font-normal leading-6 text-slate-600">
                   زي جوته بالضبط: كل موديول ناجح لوحده لماذا شهادته. عدّيت <bdi dir="ltr">{open.length}</bdi> من{" "}
-                  <bdi dir="ltr">4</bdi> موديولات — كل واحد فيهم شهادته تحت، ومحتاجش الثلاثة التانيين.
+                  <bdi dir="ltr">4</bdi> موديولات — كل واحد فيهم شهادته تحت، ومحتاجش الثلاثة الثانيين.
                   {complete ? " والأربعة مع بعض = الشهادة الكاملة." : ""}
                 </p>
 
@@ -163,7 +163,7 @@ export default function ZertifikatClient() {
                         )}
 
                         <Link href={PRACTICE[part.key]} className="mt-2 inline-block text-xs font-bold text-[#8a6a1f] underline print:hidden">
-                          {ok ? "اتدرّب تاني" : "ابدأ تدريب هذا الموديول"}
+                          {ok ? "اتدرّب مرة أخرى" : "ابدأ تدريب هذا الموديول"}
                         </Link>
                       </div>
                     );

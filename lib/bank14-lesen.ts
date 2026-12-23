@@ -4063,7 +4063,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine eigene Tasche mitzunehmen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ممنوع تسليم العجلة المؤجرة لشخص تاني حسب العقد.",
+        "explanation_ar": "ممنوع تسليم العجلة المؤجرة لشخص آخر حسب العقد.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

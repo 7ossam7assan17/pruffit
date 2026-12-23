@@ -47,7 +47,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "الفعل المنعكس sich bewerben يأتي مع حرف الجر um + Akkusativ.", beispiele: [{ de: "Ich bewerbe mich um diese neue Stelle.", ar: "أنا أتقدم على هذه الوظيفة الجديدة." }, { de: "Er hat sich bei einer Firma beworben.", ar: "هو قدّم في شركة." }] },
       { punktAr: "المضارع التام (Perfekt) لـ arbeiten و kündigen يأخذ haben في الآخر التصريف التالت.", beispiele: [{ de: "Ich habe drei Jahre im Büro gearbeitet.", ar: "اشتغلت ثلاث سنين في المكتب." }, { de: "Mein Kollege hat seinen alten Job gekündigt.", ar: "زميلي استقال من شغله القديم." }] },
       { punktAr: "للسؤال عن المدة المستمرة حتى الآن نستخدم Seit wann + مضارع.", beispiele: [{ de: "Seit wann arbeitest du im Reisebüro?", ar: "منذ متى تعمل في شركة السياحة؟" }, { de: "Ich arbeite seit zwei Monaten hier.", ar: "أنا شغال هنا بقالي شهرين." }] },
-      { punktAr: "في الجملة التانية بعد denn أو weil: مع weil الفعل يروح الآخر.", beispiele: [{ de: "Sie ist froh, weil sie einen Vertrag hat.", ar: "هي سعيدة لأن لديها عقدًا." }, { de: "Er lernt viel, weil die Ausbildung startet.", ar: "هو يتعلم كثيرًا لأن التدريب يبدأ." }] },
+      { punktAr: "في الجملة الثانية بعد denn أو weil: مع weil الفعل يروح الآخر.", beispiele: [{ de: "Sie ist froh, weil sie einen Vertrag hat.", ar: "هي سعيدة لأن لديها عقدًا." }, { de: "Er lernt viel, weil die Ausbildung startet.", ar: "هو يتعلم كثيرًا لأن التدريب يبدأ." }] },
     ],
     konjugation: [
       { verb: "arbeiten", ich: "arbeite", du: "arbeitest", er: "arbeitet", wir: "arbeiten", ihr: "arbeitet", sie: "arbeiten" },
@@ -165,7 +165,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Ihre Werte sind besser geworden.", ar: "نتائجك أصبحت أفضل." },
         { speaker: "A", de: "Muss ich die Tabletten weiternehmen?", ar: "أكمل البرشام؟" },
         { speaker: "B", de: "Ja, noch zwei Wochen.", ar: "نعم، أسبوعان آخران." },
-        { speaker: "A", de: "Und darf ich wieder Sport machen?", ar: "وأقدر ألعب رياضة تاني؟" },
+        { speaker: "A", de: "Und darf ich wieder Sport machen?", ar: "وأقدر ألعب رياضة مرة أخرى؟" },
         { speaker: "B", de: "Leicht ja, aber keinen Leistungssport.", ar: "خفيف نعم، لكن لا يوجد مجهود كبير." },
         { speaker: "A", de: "Danke, Herr Doktor.", ar: "شكراً يا دكتور." },
         { speaker: "B", de: "Gute Besserung!", ar: "سلامتك!" },

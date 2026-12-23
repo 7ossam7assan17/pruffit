@@ -27,7 +27,7 @@ d) Frau Reuter, Umweltberaterin: Der größte Gewinn ist nicht das einzelne Ger�
         text: "1. Diese Person repariert ehrenamtlich alte Geräte.",
         options: ["a) Herr Kalb", "b) Selma", "c) Nils", "d) Frau Reuter"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — السيد كالب كهربائي متقاعد يصلح في Repair-Café كل سبت تاني.",
+        explanation_ar: "الإجابة (a) — السيد كالب كهربائي متقاعد يصلح في Repair-Café كل سبت مرة أخرى.",
       },
       {
         id: "x-b2-t1-q2",
