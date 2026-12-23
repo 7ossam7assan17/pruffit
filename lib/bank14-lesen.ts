@@ -535,7 +535,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet fünf Euro pro Gerät"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تجهيز الهاتف يتم في عشر دقايق ومجاني.",
+        "explanation_ar": "تجهيز الهاتف يتم في عشر دقائق ومجاني.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -967,7 +967,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Am besten zehn Minuten früher"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لوكاس نصحه يوصل قبل الميعاد بعشر دقايق.",
+        "explanation_ar": "لوكاس نصحه يوصل قبل الميعاد بعشر دقائق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1351,7 +1351,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Das Ventil zehn Minuten hochdrehen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "أول خطوة إنك تفتح صمام التدفئة على أعلى درجة لمدة عشر دقايق.",
+        "explanation_ar": "أول خطوة إنك تفتح صمام التدفئة على أعلى درجة لمدة عشر دقائق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1515,7 +1515,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Um dreizehn Uhr zehn nachmittags"
         ],
         "correctIndex": 2,
-        "explanation_ar": "ستوصل المحطة الساعة واحدة وعشر دقايق الظهر.",
+        "explanation_ar": "ستوصل المحطة الساعة واحدة وعشر دقائق الظهر.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1865,7 +1865,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Erst nach einer ganzen Stunde"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو موصلتش خلال عشر دقايق من البداية، الحجز يتلغي تلقائيًا.",
+        "explanation_ar": "لو موصلتش خلال عشر دقائق من البداية، الحجز يتلغي تلقائيًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {

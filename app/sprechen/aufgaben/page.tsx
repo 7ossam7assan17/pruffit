@@ -77,7 +77,7 @@ export default function SprechenAufgabenPage() {
                             {index + 1}. {task.titleAr}
                           </span>
                           <span className="shrink-0 rounded-full bg-[var(--icon-bg)] px-3 py-1 text-xs font-semibold text-[var(--green)]">
-                            {task.minutes} دقايق
+                            {task.minutes} دقائق
                           </span>
                         </div>
                         <p dir="ltr" className="mt-3 text-left text-[15px] leading-relaxed text-slate-800">

@@ -45,7 +45,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       titleAr: "الجزء 1 — التخطيط المشترك",
       titleDe: "Teil 1 — Gemeinsam etwas planen",
       noteAr:
-        "تخطط مع زميلك حاجة مشتركة في حوالي ٣ دقايق: تقترح، وتأخذ رأيه، وتوصلوا لقرار مع بعض. (التقديم القصير في أول الامتحان موجود في الإجراء فقط ولا يُحتسب في الدرجة.)",
+        "تخطط مع زميلك حاجة مشتركة في حوالي ٣ دقائق: تقترح، وتأخذ رأيه، وتوصلوا لقرار مع بعض. (التقديم القصير في أول الامتحان موجود في الإجراء فقط ولا يُحتسب في الدرجة.)",
       examiner_de: [
         "Wir möchten für unseren Deutschkurs etwas planen. Wann und wo sollen wir uns treffen?",
         "Was sollen wir mitbringen, und wer kümmert sich um was?",
@@ -57,7 +57,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       key: "b1-s2",
       titleAr: "الجزء 2 — عرض موضوع",
       titleDe: "Teil 2 — Ein Thema präsentieren",
-      noteAr: "تختار موضوع وتقدم عنه عرض قصير في حوالي ٣ دقايق، وبعدها تجاوب على أسئلة.",
+      noteAr: "تختار موضوع وتقدم عنه عرض قصير في حوالي ٣ دقائق، وبعدها تجاوب على أسئلة.",
       examiner_de: [
         "Präsentieren Sie bitte Ihr Thema. Wie heißt Ihr Thema?",
         "Warum haben Sie dieses Thema gewählt?",
@@ -83,7 +83,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       key: "b2-s1",
       titleAr: "الجزء 1 — عرض قصير",
       titleDe: "Teil 1 — Kurzvortrag",
-      noteAr: "عرض في حوالي ٤ دقايق عن موضوع من قايمة، ترتيب ثابت: مقدمة، خبرات، بلدك، إيجابيات وسلبيات، خاتمة، وبعدها تتكلم مع زميلك عن موضوعك.",
+      noteAr: "عرض في حوالي ٤ دقائق عن موضوع من قايمة، ترتيب ثابت: مقدمة، خبرات، بلدك، إيجابيات وسلبيات، خاتمة، وبعدها تتكلم مع زميلك عن موضوعك.",
       examiner_de: [
         "Stellen Sie Ihr Thema kurz vor.",
         "Welche Erfahrungen haben Sie mit diesem Thema gemacht?",
@@ -96,7 +96,7 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
       key: "b2-s2",
       titleAr: "الجزء 2 — مناقشة مع الشريك",
       titleDe: "Teil 2 — Diskussion",
-      noteAr: "مناقشة مع زميل في حوالي ٥ دقايق: تتفق وتختلف وتدعم رأيك بأمثلة.",
+      noteAr: "مناقشة مع زميل في حوالي ٥ دقائق: تتفق وتختلف وتدعم رأيك بأمثلة.",
       examiner_de: [
         "Was denken Sie über diesen Vorschlag?",
         "Stimmen Sie zu oder nicht? Warum?",

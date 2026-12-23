@@ -869,7 +869,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Ich kann heute leider nicht kommen.", ar: "للأسف لن أستطيع الحضور اليوم." },
       { de: "Du musst das Formular noch unterschreiben.", ar: "يجب أن توقّع الاستمارة بعد." },
       { de: "Darf man hier im Café rauchen?", ar: "مسموح بالتدخين هنا في الكافيه؟" },
-      { de: "Wir wollen im Sommer nach Berlin fliegen.", ar: "نحن عايزين نسافر برلين في الصيف." },
+      { de: "Wir wollen im Sommer nach Berlin fliegen.", ar: "نحن نريد السفر إلى برلين في الصيف." },
     ],
     uebungen: [],
   },
@@ -1254,7 +1254,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الماضي الأسبق",
     gruppe: "zeiten",
     level: "A2",
-    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي وعايزين نوضح إن واحد حصل قبل التاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
+    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل التاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف التالت في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
     beispiele: [
       { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد ما أكلت، خرجت أتمشى." },
       { de: "Der Zug war schon abgefahren, als ich ankam.", ar: "كان القطار قد تحرك بالفعل حين وصلت." },
@@ -1362,7 +1362,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الأفعال المساعدة في الماضي البسيط نستخدمها في الكلام والكتابة أكثر بكثير من الماضي التام، وتركيبها سهل ومنتظم. كل ما تفعله أن تحذف الإمالة إن وجدت وتضع علامة الماضي البسيط المناسبة للفاعل، ويبقى الفعل الأساسي مصدرًا في آخر الجملة. انتبه إلى أن فعل الإرادة وفعل الوجوب دون إمالة أصلًا فيكونان منتظمين تمامًا.",
     beispiele: [
       { de: "Früher durfte ich nicht spät draußen bleiben.", ar: "في الماضي لم يكن مسموحًا لي بالبقاء خارجًا متأخرًا." },
-      { de: "Wir wollten eigentlich am Sonntag nach Dahab fahren.", ar: "نحن أصلا كنا عايزين نسافر دهب يوم الأحد." },
+      { de: "Wir wollten eigentlich am Sonntag nach Dahab fahren.", ar: "نحن أصلًا كنا نريد السفر ذهابًا يوم الأحد." },
       { de: "Sie konnte das Formular nicht allein ausfüllen.", ar: "هي لم تستطع ملء الاستمارة وحدها." },
       { de: "Ihr musstet doch gestern lange warten.", ar: "أنتم اضطررتم إلى الانتظار كثيرًا أمس فعلًا." },
     ],

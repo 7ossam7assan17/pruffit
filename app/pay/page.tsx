@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const STEPS = [
   "حوّل المبلغ إلى رقم فودافون كاش أعلاه.",
-  "ابعت صورة التحويل على واتساب بنفس الرقم.",
+  "أرسل صورة التحويل على واتساب بنفس الرقم.",
   "سيبعتلك كود التفعيل على واتساب.",
   "افتح صفحة تفعيل الكود واكتبه، والاشتراك يتفتح فورًا.",
 ];
@@ -52,7 +52,7 @@ export default function PayPage() {
           rel="noopener noreferrer"
           className="mt-3 flex min-h-12 w-full items-center justify-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
-          ابعت صورة التحويل على واتساب
+          أرسل صورة التحويل على واتساب
         </a>
 
         {/* Card payment is not live yet. The slot is here so the button only has

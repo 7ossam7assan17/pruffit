@@ -1034,7 +1034,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zehn Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "البطارية الجديدة بتمانية يورو وتخلص في خمس دقايق.",
+        "explanation_ar": "البطارية الجديدة بتمانية يورو وتخلص في خمس دقائق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -3219,7 +3219,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zehn Minuten danach"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الباب يتقفل بعد بداية الحصة بخمس دقايق.",
+        "explanation_ar": "الباب يتقفل بعد بداية الحصة بخمس دقائق.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

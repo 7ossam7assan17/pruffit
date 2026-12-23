@@ -175,7 +175,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-08": {
     0: [{ de: "Der Fahrplan hängt an der Haltestelle.", ar: "جدول المواعيد معلق في المحطة." }],
     1: [{ de: "Der Automat nimmt keine Karten.", ar: "الماكينة لا تأخذ بطاقات." }],
-    2: [{ de: "Das Hotel ist zehn Minuten zu Fuß.", ar: "الفندق عشر دقايق مشي." }],
+    2: [{ de: "Das Hotel ist zehn Minuten zu Fuß.", ar: "الفندق عشر دقائق مشي." }],
     3: [{ de: "Der Fotoapparat liegt in der Tasche.", ar: "الكاميرا في الحقيبة." }],
   },
   "a2-09": {
@@ -204,7 +204,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-13": {
     0: [{ de: "Der Kurs dauert drei Monate.", ar: "الدورة تستغرق ثلاثة أشهر." }],
-    1: [{ de: "Der Bus hat heute fünf Minuten Verspätung.", ar: "الحافلة متأخر خمس دقايق اليوم." }],
+    1: [{ de: "Der Bus hat heute fünf Minuten Verspätung.", ar: "الحافلة متأخر خمس دقائق اليوم." }],
     2: [{ de: "Welches Datum haben wir heute?", ar: "اليوم كم في الشهر؟" }],
     3: [{ de: "Ich habe heute keine Lust auf Sport.", ar: "ليست لديّ رغبة في الرياضة اليوم." }],
   },

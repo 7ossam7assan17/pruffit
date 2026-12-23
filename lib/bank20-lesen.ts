@@ -781,7 +781,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Eine Kollegin anrufen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم تسحب رقم انتظار قبل الموعد بعشر دقايق.",
+        "explanation_ar": "لازم تسحب رقم انتظار قبل الموعد بعشر دقائق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -2998,7 +2998,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكتب كان على بعد ١٠ دقايق فقط من الشقة.",
+        "explanation_ar": "المكتب كان على بعد ١٠ دقائق فقط من الشقة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {

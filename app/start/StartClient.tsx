@@ -253,7 +253,7 @@ export default function StartClient() {
           <>
             <section className="mt-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
-                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقايق، وبعده كتابة قصيرة.
+                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقائق، وبعده كتابة قصيرة.
                 من إجاباتك سأصعد مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
               </p>
             </section>
@@ -262,7 +262,7 @@ export default function StartClient() {
               {[
                 "امتحان المستوى (٢٠ سؤال + كتابة قصيرة)",
                 "نتيجتك: مستواك + أضعف ٣ نقاط",
-                "خطتي: جرامر ١٠ دقايق كل يوم + تدريب واحد",
+                "خطتي: جرامر ١٠ دقائق كل يوم + تدريب واحد",
                 "محاكاة كاملة بعد الأسبوع، والخطة تتحدث لوحدها على نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
@@ -473,7 +473,7 @@ export default function StartClient() {
                 </span>
               </div>
               <p className="mt-2 text-xs text-slate-500">
-                كل يوم: جرامر ١٠ دقايق على نقطة ضعف + تدريب واحد. كل تاسك تخلصه يتسجل في حسابك ويظهر في «تقدمي».
+                كل يوم: جرامر ١٠ دقائق على نقطة ضعف + تدريب واحد. كل تاسك تخلصه يتسجل في حسابك ويظهر في «تقدمي».
               </p>
               <div className="mt-4 space-y-4">
                 {week.map((day) => (

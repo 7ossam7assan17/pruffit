@@ -574,7 +574,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-          "ar": "زمان بالعربية النقل، لكن الآن عايزين نعرضها ونوصّلها بالقطر بطريقة صديقة للبيئة."
+          "ar": "زمان بالعربية النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
         },
         {
           "speaker": "A",

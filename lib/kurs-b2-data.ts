@@ -7310,7 +7310,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Er hing zehn Minuten in der Warteschleife.",
-            "ar": "هو فضل عشر دقايق على الانتظار."
+            "ar": "هو فضل عشر دقائق على الانتظار."
           },
           {
             "de": "Ohne Empfangsbalken hängt die Verbindung oft.",

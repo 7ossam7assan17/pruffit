@@ -25,7 +25,7 @@ export const WORTBILDER_STADT = makeWortbilder("stadt", [
   ["radweg", "Radweg", "der", "Radwege", "مسار للدراجات", "B1", "Auf dem Radweg darf man nicht parken.", "ممنوع تقف على مسار الدراجات."],
   ["altstadt", "Altstadt", "die", "Altstädte", "البلدة القديمة", "B1", "In der Altstadt gibt es viele kleine Gassen.", "في البلدة القديمة حارات صغيرة كثيرة."],
   ["polizei", "Polizei", "die", "-", "الشرطة", "A2", "Ruf bitte die Polizei, hier ist ein Unfall passiert.", "اتصل بالشرطة لو سمحت، حصل حادث هنا."],
-  ["feuerwehr", "Feuerwehr", "die", "-", "المطافي", "A2", "Die Feuerwehr war in drei Minuten da.", "المطافي وصلت في ثلاث دقايق."],
+  ["feuerwehr", "Feuerwehr", "die", "-", "المطافي", "A2", "Die Feuerwehr war in drei Minuten da.", "المطافي وصلت في ثلاث دقائق."],
 ]);
 
 export const WORTBILDER_UMWELT = makeWortbilder("umwelt", [

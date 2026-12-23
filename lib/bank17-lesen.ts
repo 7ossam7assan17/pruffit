@@ -1383,7 +1383,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Eine Stunde"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الصور تجهز في عشر دقايق فقط.",
+        "explanation_ar": "الصور تجهز في عشر دقائق فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2845,7 +2845,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Fünf Minuten länger"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التحويلة تزود مدة الرحلة خمس دقايق تقريبًا.",
+        "explanation_ar": "التحويلة تزود مدة الرحلة خمس دقائق تقريبًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

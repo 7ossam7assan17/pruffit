@@ -101,7 +101,7 @@ export function buildFirstWeek(input: {
       tasks.push({
         id: `grammatik-${knoten.id}-${day.date}`,
         kind: "grammatik",
-        title: `جرامر ١٠ دقايق: ${knoten.labelAr}`,
+        title: `جرامر ١٠ دقائق: ${knoten.labelAr}`,
         detail: `قاعدة ${SECTION_LABEL[section]} التي أوقعتك: ${knoten.labelDe}. شرح قصير بالأمثلة، وبعدها ٣ تدريبات.`,
         href: `/grammatik?knoten=${knoten.id}`,
         minutes: 10,
@@ -177,7 +177,7 @@ export function buildPlanFromWeakSpots(input: {
       tasks.push({
         id: `grammatik-${knoten.id}-${dayIso(date)}`,
         kind: "grammatik",
-        title: `جرامر ١٠ دقايق: ${knoten.labelAr}`,
+        title: `جرامر ١٠ دقائق: ${knoten.labelAr}`,
         detail: input.group
           ? `نقطة ضعفك «${spot.tag}» من مجموعة «${input.group.ar}» — جاوبت فيها ${input.group.correct} من ${input.group.total} في امتحان المستوى. عقدة ${knoten.labelDe} في الخريطة.`
           : `نقطة ضعفك «${spot.tag}» — عقدة ${knoten.labelDe} في الخريطة.`,
