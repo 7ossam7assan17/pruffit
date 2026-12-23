@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { heroSlideAt } from "@/lib/hero-rotation";
 
@@ -40,10 +41,16 @@ function Zeile({ link }: { link: NavLink }) {
   );
 }
 
-export const revalidate = 300;
+// The banner picture is picked from the clock. Caching it for five minutes lets
+// the page stay static and still swap to the next picture within one slot.
+async function currentHero() {
+  "use cache";
+  cacheLife({ stale: 0, revalidate: 300, expire: 3600 });
+  return heroSlideAt(Date.now());
+}
 
-export default function HomePage() {
-  const hero = heroSlideAt(Date.now());
+export default async function HomePage() {
+  const hero = await currentHero();
   return (
     <main dir="rtl" className="app-home">
       <div className="app-shell">
@@ -67,7 +74,7 @@ export default function HomePage() {
         <figure className="app-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={hero.src} alt={hero.alt} width={1200} height={700} loading="eager" />
-          <figcaption>هدفك في الآخر: شهادة نجاح</figcaption>
+          <figcaption>{hero.caption}</figcaption>
         </figure>
 
         <PlanCard />

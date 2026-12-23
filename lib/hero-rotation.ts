@@ -1,12 +1,24 @@
 // The home banner cycles through three photos. The choice is a pure function of
 // the clock, so every visitor inside the same three-hour window sees the same
 // picture: no randomness, no per-user state, no client JavaScript.
-export type HeroSlide = { src: string; alt: string };
+export type HeroSlide = { src: string; alt: string; caption: string };
 
 export const HERO_SLIDES: HeroSlide[] = [
-  { src: "/hero-absolvent.webp", alt: "خريجة بلبس جامعي تحتفل في حرم الجامعة وقت الغروب" },
-  { src: "/hero-reise.webp", alt: "مسافر يتطلع إلى طائرة من نافذة صالة المطار وقت الغروب" },
-  { src: "/hero-pass.webp", alt: "يدان تحملان جواز سفر وبطاقة صعود أمام شارع ألماني تقليدي" },
+  {
+    src: "/hero-absolvent.webp",
+    alt: "خريجة بلبس جامعي تحتفل في حرم الجامعة وقت الغروب",
+    caption: "هدفك في الآخر: شهادة نجاح",
+  },
+  {
+    src: "/hero-reise.webp",
+    alt: "مسافر يتطلع إلى طائرة من نافذة صالة المطار وقت الغروب",
+    caption: "الألمانية تفتح لك باب السفر",
+  },
+  {
+    src: "/hero-pass.webp",
+    alt: "يدان تحملان جواز سفر وبطاقة صعود أمام شارع ألماني تقليدي",
+    caption: "من أول خطوة حتى الشهادة",
+  },
 ];
 
 // Three hours, counted from the Unix epoch, so the switch happens at the same

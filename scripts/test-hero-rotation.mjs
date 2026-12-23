@@ -69,5 +69,12 @@ const sizes = HERO_SLIDES.map((s) => size(`public${s.src}`));
 pruefe("التلاتة بنفس المقاس ١٢٠٠×٧٠٠", sizes.every((s) => s.w === 1200 && s.h === 700), JSON.stringify(sizes));
 pruefe("كل صورة ليها alt مكتوب", HERO_SLIDES.every((s) => typeof s.alt === "string" && s.alt.trim().length > 12));
 
+// The caption under the picture travels with the picture: each one keeps the
+// sentence the owner asked for, and the rotation carries it along.
+const erwartet = ["هدفك في الآخر: شهادة نجاح", "الألمانية تفتح لك باب السفر", "من أول خطوة حتى الشهادة"];
+pruefe("كل صورة ليها جملة", HERO_SLIDES.every((s) => typeof s.caption === "string" && s.caption.trim().length > 5));
+pruefe("الجمل هي المطلوبة بالترتيب", HERO_SLIDES.map((s) => s.caption).join("|") === erwartet.join("|"), HERO_SLIDES.map((s) => s.caption).join("|"));
+pruefe("الجملة بتتبدل مع الصورة", heroSlideAt(base + 3 * H).caption === erwartet[1] && heroSlideAt(base + 6 * H).caption === erwartet[2] && heroSlideAt(base + 9 * H).caption === erwartet[0]);
+
 console.log(fehler === 0 ? "\nكل فحوص البانر عدّت" : `\n${fehler} فحص فشل`);
 process.exit(fehler === 0 ? 0 : 1);
