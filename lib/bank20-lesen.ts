@@ -3377,7 +3377,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يطالبون بجداول عمل أكثر وضوحًا وفترات راحة موثوقة.",
+        "explanation_ar": "يطالبون بجدًاول عمل أكثر وضوحًا وفترات راحة موثوقة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]

@@ -2467,7 +2467,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
-          "ar": "فكرة جميلة! لكن عند فتح الحساب يجب أولًا إجراء فحص جدارة ائتمانية عادل."
+          "ar": "فكرة جميلة! لكن عند فتح الحساب يجب أولًا إجراء فحص جدًارة ائتمانية عادل."
         },
         {
           "speaker": "A",
@@ -2553,7 +2553,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Bonitätsprüfung muss sorgfältig durchgeführt werden.",
-            "ar": "يجب أن يُجرى فحص الجدارة الائتمانية بعناية."
+            "ar": "يجب أن يُجرى فحص الجدًارة الائتمانية بعناية."
           },
           {
             "de": "Die Kartensperrung sollte sofort veranlasst werden.",
@@ -2683,7 +2683,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "التسوية السنوية",
-          "فحص الجدارة الائتمانية",
+          "فحص الجدًارة الائتمانية",
           "دفع الاشتراك",
           "دفع جزئي"
         ],
@@ -8640,7 +8640,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Auf der Durchgangsstraße wird nächste Woche eine neue Lärmschutzwand gebaut, sodass die Verkehrsberuhigung spürbar wird.",
-          "ar": "في الشارع الرئيسي العابر الأسبوع القادم سيُبنى جدار عازل للصوت بحيث تتحسن تهدئة المرور."
+          "ar": "في الشارع الرئيسي العابر الأسبوع القادم سيُبنى جدًار عازل للصوت بحيث تتحسن تهدئة المرور."
         },
         {
           "speaker": "B",
@@ -8755,7 +8755,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die Lärmschutzwand soll im Mai gebaut werden.",
-            "ar": "يُفترض أن يُبنى الجدار العازل للصوت في مايو."
+            "ar": "يُفترض أن يُبنى الجدًار العازل للصوت في مايو."
           }
         ]
       },
@@ -8860,7 +8860,7 @@ export const KURS_B2: KursLektion[] = [
           "مرجيحة ملاعب",
           "تطوير حضري",
           "شارع عابر/رئيسي",
-          "جدار عازل للصوت"
+          "جدًار عازل للصوت"
         ],
         "correct": 3,
         "whyWrong": [
@@ -8998,7 +8998,7 @@ export const KURS_B2: KursLektion[] = [
           "كشك ورد جديد",
           "نافورة ميدان",
           "مكتبة حي",
-          "جدار عازل للصوت جديد"
+          "جدًار عازل للصوت جديد"
         ],
         "correct": 3,
         "whyWrong": [

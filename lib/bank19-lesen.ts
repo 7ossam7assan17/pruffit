@@ -2237,7 +2237,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Fünfzehn Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "غرامة تلف المجداف عشرين يورو.",
+        "explanation_ar": "غرامة تلف المجدًاف عشرين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

@@ -91,7 +91,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Für Eltern, Großeltern und Kinder"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المركز مخصص للأهالي والأجداد والأطفال الصغار.",
+        "explanation_ar": "المركز مخصص للأهالي والأجدًاد والأطفال الصغار.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {

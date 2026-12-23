@@ -3598,7 +3598,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Nur in kleinen Agenturen für Design"
         ],
         "correctIndex": 0,
-        "explanation_ar": "خدمة العملاء والإنتاج والتمريض بحاجة جداول ثابتة وتسليمات واضحة.",
+        "explanation_ar": "خدمة العملاء والإنتاج والتمريض بحاجة جدًاول ثابتة وتسليمات واضحة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {
