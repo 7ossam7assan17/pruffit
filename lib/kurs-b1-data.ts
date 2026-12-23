@@ -1400,7 +1400,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "اتفقوا يتفرجوا معًا بالليل عادي",
+          "اتفقوا على المشاهدة معًا ليلًا، وهذا عادي",
           "",
           "ما قالتش إن القطار فاتها",
           "الجهاز قديم فقط ما ضاعش"
@@ -1531,7 +1531,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Wenn die Gäste kommen, müssen wir zuerst alle Tassen in der Küche abwaschen.",
-          "ar": "لما الضيوف يوصلوا، لازم الأول نغسل كل الكوبايات في المطبخ."
+          "ar": "عندما يصل الضيوف، يجب أولًا أن نغسل كل الأكواب في المطبخ."
         },
         ]
       },
@@ -2821,10 +2821,10 @@ export const KURS_B1: KursLektion[] = [
           "Eine Schule zu mieten"
         ],
         "optionsAr": [
-          "كيف يلغوا سيمينار",
-          "كيف يمسحوا رابط",
+          "كيف يلغون ندوة",
+          "كيف يمسحون رابطًا",
           "كيف يحلّلوا رسم توضيحي بدقة",
-          "كيف يأجروا مدرسة"
+          "كيف يستأجرون مدرسة"
         ],
         "correct": 2,
         "whyWrong": [
@@ -3699,7 +3699,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 0,
         "whyWrong": [
           "",
-          "لا الفاعل ولا الفعل يمشوا مع hat",
+          "لا الفاعل ولا الفعل يتوافقان مع hat",
           "الفاعل wir لا er",
           "umsteigen فعل حركة يأخذ sein لا haben"
         ],
@@ -5659,7 +5659,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "bleiben من الأفعال التي تأخذ sein في الماضي",
-          "لا الفاعل ولا الفعل يمشوا مع haben",
+          "لا الفاعل ولا الفعل يتوافقان مع haben",
           "",
           "Freund مفرد لا جمع"
         ],
@@ -7606,9 +7606,9 @@ export const KURS_B1: KursLektion[] = [
           "Wie wichtig gute Ernährung für den Körper ist"
         ],
         "optionsAr": [
-          "كيف يخدموا الجرسون",
+          "كيف يخدمون النادل",
           "أين ساكن الجزار",
-          "كيف يطبخوا سكر",
+          "كيف يطبخون السكر",
           "كم التغذية الجيدة مهمة للجسم"
         ],
         "correct": 3,
@@ -7998,7 +7998,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "الفاعل ich لا er",
-          "لا الفاعل ولا الفعل يمشوا مع hat",
+          "لا الفاعل ولا الفعل يتوافقان مع hat",
           "",
           "begegnen يأخذ sein لا haben في الماضي التام"
         ],
