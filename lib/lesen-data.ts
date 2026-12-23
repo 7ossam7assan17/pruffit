@@ -127,7 +127,7 @@ f) Jonas, Praktikant: Ich arbeite am liebsten im Büro. Wenn ich einem Kollegen 
         text: "13. Diese Person hat feste Zeiten eingeführt, in denen alle erreichbar sein müssen.",
         options: ["a) Kathrin", "b) Elias", "c) Petra", "d) Ahmed", "e) Nina", "f) Jonas"],
         correctIndex: 4,
-        explanation_ar: "الإجابة (e) — نينا حطت قاعدة وقت أساسي من 10 لـ15 ومنع الاجتماعات بعد 4.",
+        explanation_ar: "الإجابة (e) — نينا وضعت قاعدة: وقت أساسي من 10 إلى 15، ومنع الاجتماعات بعد 4.",
       },
       {
         id: "b2-q5",

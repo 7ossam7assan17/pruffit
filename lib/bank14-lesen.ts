@@ -371,7 +371,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie fährt alle sechzig Minuten"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الباص يتحرك كل نص ساعة.",
+        "explanation_ar": "الباص يتحرك كل نصف ساعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1037,7 +1037,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwei Stunden lang mit Freunden"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مسموح لها تتفرج على التلفزيون نص ساعة بعد الواجب.",
+        "explanation_ar": "مسموح لها تتفرج على التلفزيون نصف ساعة بعد الواجب.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1713,7 +1713,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Etwa zehn Minuten vorher nur"
         ],
         "correctIndex": 1,
-        "explanation_ar": "السواقين سيتصلوا قبل أن يوصلوا بحوالي نص ساعة.",
+        "explanation_ar": "السواقين سيتصلوا قبل أن يوصلوا بحوالي نصف ساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2051,7 +2051,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur alle fünfzehn Minuten lang"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الباص يتحرك بنظام كل نص ساعة.",
+        "explanation_ar": "الحافلة تتحرك كل نصف ساعة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

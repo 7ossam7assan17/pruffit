@@ -1243,7 +1243,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich habe meinen Nachbarn im Treppenhaus besucht.", ar: "أنا زرت جاري في السلم." },
       { de: "Er hat die ganze Nacht für die Prüfung studiert.", ar: "هو ذاكر طوال الليل من أجل الامتحان." },
-      { de: "Hast du das neue Passwort endlich verstanden?", ar: "فهمت كلمة السر الجديدة أخيرا؟" },
+      { de: "Hast du das neue Passwort endlich verstanden?", ar: "فهمت كلمة السر الجديدة أخيرًا؟" },
       { de: "Wir haben das Treffen telefonisch vereinbart.", ar: "نحن اتفقنا على الميعاد بالتليفون." },
     ],
     uebungen: [],

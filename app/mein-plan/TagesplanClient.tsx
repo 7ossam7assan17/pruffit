@@ -235,7 +235,7 @@ export default function TagesplanClient() {
                     className={`plan-choice${load === value ? " is-on" : ""}`}
                     onClick={() => setLoad(value)}
                   >
-                    {value === 0.5 ? "نص ساعة" : value === 1 ? "ساعة" : "ساعتين"}
+                    {value === 0.5 ? "نصف ساعة" : value === 1 ? "ساعة" : "ساعتين"}
                   </button>
                 ))}
               </div>

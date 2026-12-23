@@ -1688,7 +1688,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nur bar zu bezahlen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ينصحوا يظبط الحد اليومي للدفع بالبطاقة.",
+        "explanation_ar": "ينصحون بضبط الحد اليومي للدفع بالبطاقة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2154,7 +2154,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Sechzig Minuten vorher"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لازم توصلوا قبل بداية الامتحان بنص ساعة على الأقل.",
+        "explanation_ar": "لازم توصلوا قبل بداية الامتحان بنصف ساعة على الأقل.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2997,7 +2997,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترحوا الاجتماعات الداخلية تبقى نص ساعة كحد أقصى.",
+        "explanation_ar": "اقترحوا ألا تتجاوز الاجتماعات الداخلية نصف ساعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       }
     ]
@@ -3660,7 +3660,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "اقترح مهام منطقية لا تتعدى نص ساعة.",
+        "explanation_ar": "اقترح مهامًا منطقية لا تتجاوز نصف ساعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -56,7 +56,7 @@ Nächstes Jahr möchte ich aufhören und ein Praktikum in einer Firma machen. Di
         text: "5. Am Samstag haben die Mitarbeiter eine längere Pause.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 1,
-        explanation_ar: "خطأ — السبت البريك نص ساعة فقط، وهو أصعب يوم.",
+        explanation_ar: "خطأ — السبت البريك نصف ساعة فقط، وهو أصعب يوم.",
       },
       {
         id: "x3-b1-t1-q6",

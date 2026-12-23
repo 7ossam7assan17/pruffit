@@ -1485,7 +1485,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Konntest du deinen Antrag für die Niederlassungserlaubnis wenigstens abgeben?",
-          "ar": "قدرت على الأقل تسلم طلبك للإقامة الدائمة؟"
+          "ar": "استطعت على الأقل أن تسلم طلبك للإقامة الدائمة؟"
         },
         {
           "speaker": "A",
@@ -9471,7 +9471,7 @@ export const KURS_B2: KursLektion[] = [
           "Die Expresskasse geschlossen"
         ],
         "optionsAr": [
-          "قللت الحد الأدنى وبعتت قسيمة هدية",
+          "خفّضت الحد الأدنى وأرسلت قسيمة هدية",
           "طوّلت مدة التوصيل",
           "ألغت عقد البيع",
           "قفلت الكاشير السريع"

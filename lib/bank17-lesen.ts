@@ -1951,7 +1951,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بعتت الأرقام بالفعل إمبارح ليلًا بالبريد إلكتروني.",
+        "explanation_ar": "أرسلت الأرقام بالفعل مساء أمس بالبريد الإلكتروني.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {

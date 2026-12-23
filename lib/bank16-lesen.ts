@@ -1205,7 +1205,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Alle sechzig Minuten am Morgen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في الأيام العادية الباص يطلع كل نص ساعة.",
+        "explanation_ar": "في الأيام العادية الباص يطلع كل نصف ساعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -2057,7 +2057,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie ist immer völlig kostenlos"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاستشارة الأولى نص ساعة بخمسة يورو.",
+        "explanation_ar": "الاستشارة الأولى نصف ساعة بخمسة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

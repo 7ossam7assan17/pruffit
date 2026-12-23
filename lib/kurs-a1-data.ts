@@ -19,7 +19,7 @@ export const KURS_A1: KursLektion[] = [
         zeilen: [
         { speaker: "A", de: "Guten Tag! Wie heißen Sie?", ar: "ما نهارك سعيد! اسم حضرتك؟" },
         { speaker: "B", de: "Ich heiße Karim. Mein Name ist Karim Mansour.", ar: "اسمي كريم. اسمي كريم منصور." },
-        { speaker: "A", de: "Buchstabieren Sie bitte Ihren Familiennamen.", ar: "تهجّي لي اسم العيلة لو سمحت." },
+        { speaker: "A", de: "Buchstabieren Sie bitte Ihren Familiennamen.", ar: "تهجّي لي اسم الأسرة لو سمحت." },
         { speaker: "B", de: "M-A-N-S-O-U-R.", ar: "إم - آ - إن - إس - أو - يو - إر." },
         { speaker: "A", de: "Danke. Und wie ist Ihre Telefonnummer?", ar: "شكرًا. وما رقم هاتفك؟" },
         { speaker: "B", de: "Null eins sieben sechs, vier vier drei zwei eins null.", ar: "صفر واحد سبعة ستة، أربعة أربعة ثلاثة اثنين واحد صفر." },
@@ -273,7 +273,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "danken", ich: "danke", du: "dankst", er: "dankt", wir: "danken", ihr: "dankt", sie: "danken" },
     ],
     fragen: [
-      { q: "Was bedeutet 'Vorname'?", options: ["die Telefonnummer", "der Nachname", "die Adresse", "der erste Name"], optionsAr: ["رقم التليفون", "اسم العيلة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["هذه Telefonnummer", "هذا Nachname", "هذه Adresse", ""], typ: "wort" },
+      { q: "Was bedeutet 'Vorname'?", options: ["die Telefonnummer", "der Nachname", "die Adresse", "der erste Name"], optionsAr: ["رقم التليفون", "اسم الأسرة", "العنوان", "الاسم الأول"], correct: 3, whyWrong: ["هذه Telefonnummer", "هذا Nachname", "هذه Adresse", ""], typ: "wort" },
       { q: "Ich habe morgen ___. Wir feiern zusammen.", options: ["Ausland", "Schalter", "Geburtstag", "Pause"], optionsAr: ["الخارج", "الشباك", "عيد الميلاد", "الاستراحة"], correct: 2, whyWrong: ["هذا معناه خارج البلاد", "هذا الشباك في المكتب أو المحطة", "", "هذه الاستراحة"], typ: "wort" },
       { q: "Bitte schreiben Sie das mit dem ___.", options: ["Land", "Alter", "Kugelschreiber", "Geburtsjahr"], optionsAr: ["البلد", "السن", "قلم جاف", "سنة الميلاد"], correct: 2, whyWrong: ["هذه البلدة", "هذا العمر لا أداة كتابة", "", "هذه سنة الميلاد"], typ: "wort" },
       { q: "Ich ___ dir herzlich für deine Hilfe.", options: ["danke", "wohne", "heiße", "entschuldige"], optionsAr: ["شكرًا", "أسكن (أنا)", "اسمي (أنا)", "لا بأس (أنا)"], correct: 0, whyWrong: ["", "هذه معناها ساكن", "هذه معناها اسمي", "هذه معناها أعتذر"], typ: "wort" },
@@ -580,7 +580,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Wo ist mein Arbeitsplatz?", ar: "مكان شغلي أين؟" },
         { speaker: "A", de: "Dort am Fenster.", ar: "هناك عند الشباك." },
         { speaker: "B", de: "Und wann ist die Pause?", ar: "والبريك متى؟" },
-        { speaker: "A", de: "Um zwölf Uhr, eine halbe Stunde.", ar: "الساعة اثنا عشر، نص ساعة." },
+        { speaker: "A", de: "Um zwölf Uhr, eine halbe Stunde.", ar: "الساعة اثنا عشر، نصف ساعة." },
         { speaker: "B", de: "Danke. Mit wem arbeite ich heute?", ar: "شكرًا. مع من سأعمل اليوم؟" },
         { speaker: "A", de: "Mit Frau Weber. Sie hilft Ihnen.", ar: "مع مدام فيبر. هي ستساعدك." },
         ],
@@ -1216,7 +1216,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Kein Problem! Hast du schon die Information im Internet gelesen?", ar: "لا مشكلة! هل قرأت المعلومات على الإنترنت بالفعل؟" },
         { speaker: "B", de: "Nein, mein Computer war aus. Was ist das Thema?", ar: "لا، كان حاسوبي مغلقًا. ما الموضوع؟" },
         { speaker: "A", de: "Du musst ein Formular ausfüllen und dann hier anklicken.", ar: "يجب أن تملأي استمارة ثم تضغطي هنا." },
-        { speaker: "B", de: "Ich verstehe jetzt alles. Bis morgen!", ar: "فهمت كله الآن. أشوفك غدًا!" },
+        { speaker: "B", de: "Ich verstehe jetzt alles. Bis morgen!", ar: "فهمت كل شيء الآن. أراك غدًا!" },
       ],
       },
       {

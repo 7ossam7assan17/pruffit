@@ -303,7 +303,7 @@ export default function Aussprache({
                 <p key={`${word.target}-tip-${index}`} className="text-xs leading-5 text-slate-600">
                   <span dir="ltr" className="font-bold text-slate-900">{word.target}</span>
                   {word.heard ? (
-                    <span className="text-slate-500"> — طلعت <span dir="ltr">{word.heard}</span></span>
+                    <span className="text-slate-500"> — سُمعت <span dir="ltr">{word.heard}</span></span>
                   ) : (
                     <span className="text-slate-500"> — لم تنطقها إطلاقًا</span>
                   )}
@@ -324,7 +324,7 @@ export default function Aussprache({
           )}
 
           {wrong.length === 0 && (
-            <p className="mt-2 text-xs font-semibold text-emerald-700">كل الكلمات طلعت صح. جرّب جملة أطول بعد ذلك.</p>
+            <p className="mt-2 text-xs font-semibold text-emerald-700">جاءت كل الكلمات صحيحة. جرّب جملة أطول بعد ذلك.</p>
           )}
         </div>
       )}
