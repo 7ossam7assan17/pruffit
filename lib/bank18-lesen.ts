@@ -2715,7 +2715,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "متوقع القطعة توصل الجمعة الصبح والإصلاح يخلص قبل الويك إند.",
+        "explanation_ar": "متوقع القطعة توصل الجمعة الصبح والإصلاح ينتهي قبل عطلة نهاية الأسبوع.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {

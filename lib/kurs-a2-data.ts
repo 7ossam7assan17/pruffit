@@ -867,7 +867,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ٢ — نشرة الجو",
         bild: "/szenen/a2-14b.webp",
         zeilen: [
-        { speaker: "A", de: "Wie wird das Wochenende?", ar: "ما الويك إند سيبقى؟" },
+        { speaker: "A", de: "Wie wird das Wochenende?", ar: "ماذا سيكون في عطلة نهاية الأسبوع؟" },
         { speaker: "B", de: "Am Samstag sonnig, am Sonntag Regen.", ar: "السبت شمس، والأحد مطر." },
         { speaker: "A", de: "Wie warm wird es?", ar: "الحرارة ستوصل كم؟" },
         { speaker: "B", de: "Bis zweiundzwanzig Grad.", ar: "حتى اثنتين وعشرين درجة." },

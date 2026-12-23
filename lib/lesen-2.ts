@@ -301,7 +301,7 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
         text: "27. Wie lange ist das Studio am Wochenende geöffnet?",
         options: ["a) von 6 bis 23 Uhr", "b) von 8 bis 20 Uhr", "c) von 9 bis 18 Uhr"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الويك إند من ٨ الصبح لـ٨ بالليل.",
+        explanation_ar: "الإجابة (b) — عطلة نهاية الأسبوع من الثامنة صباحًا حتى الثامنة بالليل.",
       },
       {
         id: "m2-b1t5-q2",
