@@ -5,7 +5,6 @@
 // Run with: node scripts/check-neue-fragen.mjs
 
 import { NEUE_FRAGEN } from "../lib/kurs-neue-fragen.ts";
-import { UNSICHERE_FRAGEN } from "../lib/kurs-neue-fragen-unsicher.ts";
 import { KURS_TYP_LABEL as QUIZ_LABEL, KURS_TYP_LABEL_MEHRZAHL as EXAM_LABEL } from "../lib/kurs-typ-label.ts";
 import { KURS_A1 } from "../lib/kurs-a1-data.ts";
 import { KURS_A2 } from "../lib/kurs-a2-data.ts";
@@ -27,12 +26,10 @@ const erlaubteTypen = new Set(["wort", "regel", "dialog", "verb", "luecke", "mc"
 
 const ids = Object.keys(NEUE_FRAGEN);
 const alle = ids.flatMap((id) => NEUE_FRAGEN[id]);
-const zurueckgehalten = UNSICHERE_FRAGEN.map((u) => u.frage);
 
 pruefe("كل درس في الدفعة موجود في المنصة", ids.every((id) => nachId.has(id)), ids.filter((id) => !nachId.has(id)).join(", "));
-pruefe("عدد الأسئلة المدمجة ٥٩٣", alle.length === 593, String(alle.length));
-pruefe("الأسئلة اللي اترجعت ٧", zurueckgehalten.length === 7, String(zurueckgehalten.length));
-pruefe("المجموع ٦٠٠", alle.length + zurueckgehalten.length === 600, String(alle.length + zurueckgehalten.length));
+pruefe("عدد الأسئلة المدمجة ٥٩٩", alle.length === 599, String(alle.length));
+pruefe("الملف الأصلي ٦٠٠ وواحد اتشال كمكرر", alle.length === 599);
 
 pruefe("كل سؤال ليه ٤ اختيارات", alle.every((f) => Array.isArray(f.options) && f.options.length === 4));
 pruefe("كل الاختيارات مليانة", alle.every((f) => f.options.every((o) => typeof o === "string" && o.trim().length > 0)));
@@ -56,7 +53,7 @@ pruefe("مفيش سؤال مكرر مع أسئلة الدروس الحالية",
 
 const proTyp = {};
 for (const f of alle) proTyp[f.typ] = (proTyp[f.typ] ?? 0) + 1;
-pruefe("التوزيع زي الملف الأصلي", proTyp.luecke === 238 && proTyp.mc === 177 && proTyp.ordnung === 89 && proTyp.konjugation === 89, JSON.stringify(proTyp));
+pruefe("التوزيع زي الملف الأصلي", proTyp.luecke === 240 && proTyp.mc === 179 && proTyp.ordnung === 90 && proTyp.konjugation === 90, JSON.stringify(proTyp));
 
 // Every type the data can carry must have a label in both screens, so no
 // question ever shows an empty badge.

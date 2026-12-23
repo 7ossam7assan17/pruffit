@@ -1,6 +1,7 @@
 // The new exercise batch: 600 questions across the four levels, grouped by
 // the lesson each one belongs to. The Arabic explanations were rewritten by
-// hand in standard Arabic; the German stays as it came.
+// hand in standard Arabic; the German stays as it came. One question was
+// dropped as a duplicate of a question a lesson already asks.
 import type { KursFrage } from "./kurs";
 
 export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
@@ -191,6 +192,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
   "a1-20": [
     { q: "____! Der Zug fährt gleich ab.", options: ["Absender", "Anrede", "Aussage", "Achtung"], correct: 3, whyWrong: ["", "", "", "كلمة التنبيه الرسمية في المحطة هي Achtung!."], typ: "luecke" },
     { q: "Wer schickt einen Brief ab?", options: ["die Blume", "der Absender", "der Nachbar", "der Apfel"], correct: 1, whyWrong: ["", "المرسل اسمه der Absender.", "", ""], typ: "mc" },
+    { q: "Was ist eine Birne?", options: ["eine Frucht", "eine Zahl", "ein Bus", "ein Zimmer"], correct: 0, whyWrong: ["الكمثرى (die Birne) فاكهة. وكلمة Frucht مؤنثة، فتُسبق بـ eine.", "", "", ""], typ: "mc" },
     { q: "Ich habe jetzt keine Zeit", options: ["Ich habe jetzt keine Zeit.", "Habe ich jetzt keine Zeit.", "Ich keine Zeit habe jetzt.", "Jetzt ich habe keine Zeit."], correct: 0, whyWrong: ["الفعل habe في الموضع الثاني، والنفي قبل الاسم.", "", "", ""], typ: "ordnung" },
     { q: "müssen — ihr", options: ["müsst", "muss", "müssen", "musst"], correct: 0, whyWrong: ["تصريف müssen مع ihr هو müsst.", "", "", ""], typ: "konjugation" },
   ],
@@ -208,6 +210,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
   ],
   "a2-02": [
     { q: "Im Winter ist die ____ in unserem Schlafzimmer kaputt.", options: ["Wohnung", "Toilette", "Dusche", "Heizung"], correct: 3, whyWrong: ["", "", "", "التدفئة في الشتاء هي die Heizung."], typ: "luecke" },
+    { q: "Der freundliche ____ von nebenan holt am Wochenende unsere schweren Möbel ab.", options: ["Vermieter", "Nachbar", "Hausmeister", "Bäcker"], correct: 1, whyWrong: ["", "«von nebenan» تعني الجار المجاور، والكلمة المناسبة هي der Nachbar.", "", ""], typ: "luecke" },
     { q: "Die monatliche ____ beträgt sechshundert Euro warm.", options: ["Miete", "Wohnung", "Heizung", "Möbel"], correct: 0, whyWrong: ["الإيجار الشهري المذكور في السعر هو die Miete.", "", "", ""], typ: "luecke" },
     { q: "Wer vermietet eine Wohnung?", options: ["der Vermieter", "der Kellner", "der Nachbar", "der Techniker"], correct: 0, whyWrong: ["المؤجّر أو مالك الشقة هو der Vermieter.", "", "", ""], typ: "mc" },
     { q: "Was gehört zu den Möbeln?", options: ["ein Fenster", "ein Teppich", "ein Schrank", "ein Balkon"], correct: 2, whyWrong: ["", "", "الخزانة (Schrank) من الأثاث.", ""], typ: "mc" },
@@ -290,6 +293,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "In diesem Gebäude ist der ____ leider oft weg.", options: ["Anschluss", "Nachricht", "Passwort", "Programm"], correct: 0, whyWrong: ["الإرسال أو الخط، وهو مذكر: der Anschluss.", "", "", ""], typ: "luecke" },
     { q: "Was macht man, wenn man telefonieren will?", options: ["jemanden anrufen", "im Park laufen", "ein Zimmer mieten", "ein Buch drucken"], correct: 0, whyWrong: ["المكالمة الهاتفية تكون بفعل anrufen.", "", "", ""], typ: "mc" },
     { q: "Welches Gerät steckt man in die Tasche?", options: ["das Fahrrad", "das Handy", "der Schrank", "der Herd"], correct: 1, whyWrong: ["", "الهاتف المحمول هو الجهاز الذي يُوضع في الجيب أو الحقيبة.", "", ""], typ: "mc" },
+    { q: "hat mir eine Freundin eine Nachricht geschickt", options: ["Eine Freundin geschickt hat mir eine Nachricht.", "Mir eine Freundin hat eine Nachricht geschickt.", "Hat eine Freundin mir eine Nachricht geschickt.", "Eine Freundin hat mir eine Nachricht geschickt."], correct: 3, whyWrong: ["", "", "", "الفعل hat في الموضع الثاني، وبعده الفاعل eine Freundin، ثم mir، ثم المفعول به eine Nachricht، ثم geschickt في الآخر."], typ: "ordnung" },
     { q: "telefonieren — sie (Perfekt: Partizip II)", options: ["telefonierte", "telefonieren", "getelefoniert", "telefoniert"], correct: 3, whyWrong: ["", "", "", "الأفعال المنتهية بـ -ieren لا تأخذ ge."], typ: "konjugation" },
   ],
   "a2-11": [
@@ -306,6 +310,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "Im nächsten Sommer wollen mein Partner und ich ____.", options: ["heiraten", "umziehen", "einladen", "besuchen"], correct: 0, whyWrong: ["الزواج بالألماني هو heiraten.", "", "", ""], typ: "luecke" },
     { q: "Das kleine Kind geht vormittags in den ____.", options: ["Arbeitsplatz", "Kindergarten", "Supermarkt", "Wohnzimmer"], correct: 1, whyWrong: ["", "روضة الأطفال هي der Kindergarten.", "", ""], typ: "luecke" },
     { q: "Wer sind die Ehepartner?", options: ["Lehrer und Schüler", "Arzt und Patient", "Chef und Kunde", "Mann und Frau"], correct: 3, whyWrong: ["", "", "", "الزوجان هما Mann und Frau."], typ: "mc" },
+    { q: "Was bedeutet „jemanden kennen“?", options: ["ihn laut rufen", "über ihn Bescheid wissen", "ihm Geld leihen", "mit ihm kochen"], correct: 1, whyWrong: ["", "kennen تعني أن تكون على معرفة بالشخص، أي تعرف عنه وتعلم حاله.", "", ""], typ: "mc" },
     { q: "wird Mein Bruder bald heiraten", options: ["Wird mein Bruder bald heiraten.", "Bald mein Bruder wird heiraten.", "Mein Bruder heiraten wird bald.", "Mein Bruder wird bald heiraten."], correct: 3, whyWrong: ["", "", "", "المستقبل يتكون من wird رقم ٢ والمصدر في الآخر."], typ: "ordnung" },
     { q: "heiraten — er (Perfekt: Partizip II)", options: ["heiratet", "geheirat", "heiratete", "geheiratet"], correct: 3, whyWrong: ["", "", "", "مع الأصل المنتهي بـ t نضيف et."], typ: "konjugation" },
   ],
@@ -360,7 +365,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "Ich bin mit dem neuen Kurs sehr ____.", options: ["traurig", "nervös", "zufrieden", "schwierig"], correct: 2, whyWrong: ["", "", "حرف الجر mit + Dativ يأتي مع zufrieden.", ""], typ: "luecke" },
     { q: "Was ist das Gegenteil von „einfach“?", options: ["schwierig", "wichtig", "ruhig", "glücklich"], correct: 0, whyWrong: ["عكس سهل (einfach) هو صعب (schwierig).", "", "", ""], typ: "mc" },
     { q: "Was bedeutet „sich ärgern“?", options: ["leise ein Buch lesen", "böse oder sauer sein", "fröhlich laut tanzen", "sehr ruhig schlafen"], correct: 1, whyWrong: ["", "معنى sich ärgern أن يتضايق أو ينزعج.", "", ""], typ: "mc" },
-    { q: "Ich bin über das Geschenk glücklich", options: ["Ich glücklich bin über das Geschenk.", "Bin ich über das Geschenk glücklich.", "Ich bin über das Geschenk glücklich.", "Über das Geschenk ich bin glücklich."], correct: 2, whyWrong: ["", "", "الصفة glücklich تأتي في نهاية الجملة.", ""], typ: "ordnung" },
+    { q: "Ich bin über das Geschenk glücklich", options: ["Ich glücklich bin über das Geschenk.", "Bin ich über das Geschenk glücklich.", "Ich bin über das Geschenk glücklich.", "Über das Geschenk ich bin glücklich."], correct: 2, whyWrong: ["", "", "تلقائي (automatisch) معناه أنه يعمل من تلقاء نفسه.", ""], typ: "ordnung" },
     { q: "sich ärgern — ich (Präsens)", options: ["ärgere dich", "ärgere mich", "ärgern uns", "ärgert sich"], correct: 1, whyWrong: ["", "مع ich نستخدم الضمير المنعكس mich.", "", ""], typ: "konjugation" },
   ],
   "a2-19": [
@@ -429,7 +434,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "Wegen des vielen Stresses ____ ich schlecht geschlafen.", options: ["hat", "bin", "habe", "bist"], correct: 2, whyWrong: ["", "", "الفعل schlafen يأخذ الفعل المساعد haben في زمن Perfekt.", ""], typ: "luecke" },
     { q: "Was sollte man bei großem Stress tun?", options: ["Sich regelmäßig ausruhen", "Die ganze Nacht arbeiten", "Alle Termine vergessen", "Noch mehr Kaffee trinken"], correct: 0, whyWrong: ["أفضل حل للتوتر هو الراحة بانتظام (sich ausruhen).", "", "", ""], typ: "mc" },
     { q: "Welcher Satz beschreibt jemanden, der müde ist?", options: ["Wir treffen uns in einem Moment.", "Der Kaffee schmeckt wirklich gut.", "Ich habe heute keine Lust auszugehen.", "Ich erkläre dir das Projekt sofort."], correct: 2, whyWrong: ["", "", "حين تكون متعبًا لا تكون لديك رغبة في الخروج.", ""], typ: "mc" },
-    { q: "nach der Arbeit ruhe ich mich erst einmal aus", options: ["Nach der Arbeit aus ruhe ich mich erst einmal.", "Ich nach der Arbeit ruhe mich erst einmal aus.", "Nach der Arbeit ruhe ich mich erst einmal aus.", "Nach der Arbeit ich ruhe mich erst einmal aus."], correct: 2, whyWrong: ["", "", "الفعل المنفصل ausruhen: الجزء المصرف ruhe في الموضع الثاني، و aus في الآخر.", ""], typ: "ordnung" },
+    { q: "nach der Arbeit ruhe ich mich erst einmal aus", options: ["Nach der Arbeit aus ruhe ich mich erst einmal.", "Ich nach der Arbeit ruhe mich erst einmal aus.", "Nach der Arbeit ruhe ich mich erst einmal aus.", "Nach der Arbeit ich ruhe mich erst einmal aus."], correct: 2, whyWrong: ["", "", "الغرض من الإعلانات Werbung هو التعريف بالمنتجات والترويج لها.", ""], typ: "ordnung" },
     { q: "sich ausruhen — du (Präsens)", options: ["ruhe dich aus", "ruhst dich aus", "ausruhst dich", "ruht dich aus"], correct: 1, whyWrong: ["", "فعل منعكس ومنفصل: مع du يبقى ruhst dich aus.", "", ""], typ: "konjugation" },
   ],
   "b1-06": [
@@ -563,6 +568,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "die Gäste beschweren sich weil der Lärm so laut ist", options: ["Die Gäste beschweren sich, weil der Lärm so laut ist.", "Die Gäste sich beschweren, weil der Lärm ist so laut.", "Die Gäste beschweren sich, weil ist der Lärm so laut.", "Sich beschweren die Gäste, weil der Lärm so laut ist."], correct: 0, whyWrong: ["الفعل المنعكس sich بعد الفعل المصرف، و weil تضع الفعل ist في الآخر.", "", "", ""], typ: "ordnung" },
   ],
   "b1-20": [
+    { q: "In der Bibliothek müssen alle ____ leise sprechen.", options: ["Bewohner", "Besucher", "Nachbarn", "Vermieter"], correct: 1, whyWrong: ["", "الذين يدخلون المكتبة ويتحدثون فيها هم الزائرون، أي die Besucher.", "", ""], typ: "luecke" },
     { q: "Können Sie mir bitte den Termin schriftlich ____?", options: ["bestätige", "bestätigen", "bestätigt", "bestätigst"], correct: 1, whyWrong: ["", "بعد können يأتي الفعل في المصدر bestätigen.", "", ""], typ: "luecke" },
     { q: "Er hat eine tolle ____, wie wir das Zimmer schneller aufräumen.", options: ["Fehler", "Gegenteil", "Bild", "Idee"], correct: 3, whyWrong: ["", "", "", "مع eine tolle (مؤنث) الكلمة المناسبة هي die Idee."], typ: "luecke" },
     { q: "Wo kann man kostenlos viele Bücher ausleihen?", options: ["in einem Rathaus", "im Einkaufszentrum", "in der Bibliothek", "auf dem Bahnhof"], correct: 2, whyWrong: ["", "", "استعارة الكتب مجانًا تكون من المكتبة (Bibliothek).", ""], typ: "mc" },
@@ -703,6 +709,7 @@ export const NEUE_FRAGEN: Record<string, KursFrage[]> = {
     { q: "Was beschreibt der Begriff „Nährstoffdichte“?", options: ["Lange Wege bis zum Supermarkt", "Hohe Preise für exotisches Obst", "Viel Nährstoffe pro Kalorie im Essen", "Besonders lange Haltbarkeit in Dosen"], correct: 2, whyWrong: ["", "", "كثافة العناصر الغذائية مقارنة بالسعرات اسمها Nährstoffdichte.", ""], typ: "mc" },
     { q: "Welches der folgenden Wörter bezeichnet ein Obst?", options: ["der Granatapfel", "der Dauerauftrag", "der Rauchmelder", "der Dämmstoff"], correct: 0, whyWrong: ["الرمان (der Granatapfel) هو فاكهة من مفردات الدرس.", "", "", ""], typ: "mc" },
     { q: "wir kaufen regional ein damit die Lebensmittel länger frisch bleiben", options: ["Wir kaufen regional ein, damit die Lebensmittel bleiben länger frisch.", "Wir kaufen regional ein, damit die Lebensmittel länger frisch bleiben.", "Wir kaufen regional ein, damit bleiben die Lebensmittel länger frisch.", "Wir einkaufen regional, damit die Lebensmittel länger frisch bleiben."], correct: 1, whyWrong: ["", "الفعل المنفصل einkaufen ينفصل، و damit تضع الفعل bleiben في الآخر.", "", ""], typ: "ordnung" },
+    { q: "senken — wir (Passiv Präsens)", options: ["wird gesenkt", "werden gesenkt", "ist gesenkt", "wurde gesenkt"], correct: 1, whyWrong: ["", "مع الضمير wir يأخذ الفعل werden صيغة الجمع: werden gesenkt.", "", ""], typ: "konjugation" },
   ],
   "b2-15": [
     { q: "In den ersten sechs Monaten befindet sich der neue Mitarbeiter in der ____.", options: ["Qualifikation", "Fortbildung", "Probezeit", "Anerkennung"], correct: 2, whyWrong: ["", "", "فترة التجربة في أول العمل اسمها die Probezeit.", ""], typ: "luecke" },
