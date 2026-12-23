@@ -70,7 +70,7 @@ export const THEMEN: { id: Thema; ar: string; de: string }[] = [
   { id: "sport", ar: "الرياضة والترفيه", de: "Sport & Freizeit" },
   { id: "familie", ar: "الأسرة والأطفال", de: "Familie & Kinder" },
   { id: "beruf", ar: "العمل والتقديم", de: "Arbeit & Bewerbung" },
-  { id: "kleidung", ar: "الهدوم", de: "Kleidung" },
+  { id: "kleidung", ar: "الملابس", de: "Kleidung" },
   { id: "natur", ar: "الطبيعة", de: "Natur" },
   { id: "tiere", ar: "الحيوانات", de: "Tiere" },
   { id: "haushalt", ar: "أدوات البيت", de: "Haushalt" },

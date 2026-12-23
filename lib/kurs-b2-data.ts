@@ -332,7 +332,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "Arbeitsentlastung عكس المعنى تماماً (تخفيف)",
+          "Arbeitsentlastung عكس المعنى تمامًاً (تخفيف)",
           "Einigung تعني الوصول إلى حل مشترك",
           "Vermittlung تعني توفيق أو وساطة",
           ""
@@ -1262,9 +1262,9 @@ export const KURS_B2: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "الاثنان الآخران ليسا جهات حكومية لتسجيل السكن",
-          "Kfz-Zulassung لترخيص العربيات فقط",
+          "Kfz-Zulassung لترخيص السيارات فقط",
           "",
-          "Kfz-Zulassung لترخيص العربيات فقط"
+          "Kfz-Zulassung لترخيص السيارات فقط"
         ],
         "typ": "wort"
       },
@@ -4330,7 +4330,7 @@ export const KURS_B2: KursLektion[] = [
     "dialoge": [
       {
         "titelDe": "Umwelt und Nachhaltigkeit (2)",
-        "titelAr": "الحوار ١ — فرز الزبالة",
+        "titelAr": "الحوار ١ — فرز القمامة",
         "bild": "/szenen/b2-10a.webp",
         "zeilen": [
         {
@@ -8297,7 +8297,7 @@ export const KURS_B2: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "أدوات الجنينة الأساسية: die Gießkanne (رشاشة ماء)، der Rasenmäher (ماكينة قص النجيل)، die Schubkarre (سيارة يد)، der Spaten (جاروف)، der Rechen (مشط).",
+        "punktAr": "أدوات الحديقة الأساسية: die Gießkanne (رشاشة ماء)، der Rasenmäher (ماكينة قص النجيل)، die Schubkarre (سيارة يد)، der Spaten (جاروف)، der Rechen (مشط).",
         "beispiele": [
           {
             "de": "Mit der Schubkarre transportiert er die Pflanzenerde.",
@@ -8382,7 +8382,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "optionsAr": [
           "سيارة اليد",
-          "مقص الجنينة",
+          "مقص الحديقة",
           "كنكة السقي",
           "المشط الزراعي"
         ],
@@ -8545,7 +8545,7 @@ export const KURS_B2: KursLektion[] = [
           "ممر جبلي عميق",
           "كنكة السقي",
           "شق جليدي كبير",
-          "موطن حيوي صغير في الجنينة"
+          "موطن حيوي صغير في الحديقة"
         ],
         "correct": 3,
         "whyWrong": [
@@ -9146,7 +9146,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Im Supermarkt nutze ich meistens die Expresskasse und einen Einkaufswagenchip — das spart enorm Zeit.",
-          "ar": "في السوبر ماركت أستخدم غالبًا الكاشير السريع وعملة عربة التسوق، وهذا يوفّر وقتًا رائعًا."
+          "ar": "في السوبرماركت ماركت أستخدم غالبًا الكاشير السريع وعملة عربة التسوق، وهذا يوفّر وقتًا رائعًا."
         },
         {
           "speaker": "B",

@@ -24,7 +24,7 @@ export const HOEREN_B1_2: HoerenText[] = [
         question: "Wo gibt man die Rucksäcke ab?",
         options: ["a) im ersten Stock", "b) an der Garderobe im Erdgeschoss", "c) am Südeingang"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الشنط تتساب في الأمانات في الدور الأرضي.",
+        explanation_ar: "الإجابة (b) — الحقائب تتساب في الأمانات في الدور الأرضي.",
       },
     ],
   },

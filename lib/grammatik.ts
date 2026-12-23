@@ -415,7 +415,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "أفعال تأتي بحرف جر ثابت وحالة محددة: warten auf + Akk، sich freuen über + Akk، teilnehmen an + Dat.",
     beispiele: [
-      { de: "Ich warte auf den Bus.", ar: "أنا مستني الباص." },
+      { de: "Ich warte auf den Bus.", ar: "أنا أنتظر الباص." },
       { de: "Sie nimmt an dem Kurs teil.", ar: "هي تشارك في الدورة." },
     ],
     uebungen: [
@@ -654,7 +654,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "müssen وkönnen وdürfen وsollen + مصدر تعبر عن افتراض لا قدرة: Er muss krank sein = غالبًا مريض.",
     beispiele: [
       { de: "Er muss den Zug verpasst haben.", ar: "غالبًا القطار فاته." },
-      { de: "Sie könnte im Stau stehen.", ar: "ممكن تكون في الزحمة." },
+      { de: "Sie könnte im Stau stehen.", ar: "ممكن تكون في الازدحام." },
     ],
     uebungen: [
       u("modal-subjektiv-1", "Das Licht ist an, er ___ zu Hause sein.", ["muss", "kann", "darf"], 0, "افتراض قوي: muss."),
@@ -704,7 +704,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "ضمائر الفاعل والمفعول والملكية: ich/mich/mir/mein. ضمير الملكية يأخذ نهاية حسب الاسم الذي بعده.",
     beispiele: [
-      { de: "Mein Bruder hat mir sein Fahrrad geliehen.", ar: "أخويا سلفني عجلته." },
+      { de: "Mein Bruder hat mir sein Fahrrad geliehen.", ar: "أخي سلفني عجلته." },
       { de: "Ich kenne ihn seit der Schule.", ar: "أنا أعرفه من أيام المدرسة." },
     ],
     uebungen: [
@@ -852,7 +852,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "الفعل المنفصل يتكون من جزء أول وجزء أساسي، وفي الجملة العادية يُصرَّف الجزء الأساسي في المكان الثاني ويذهب الجزء الأول إلى آخر الجملة. نستخدمها طوال اليوم في الكلام عن الاستيقاظ والتسوق والمكالمات والبدء. لا تترك الفعل ملتصقًا في الجملة الرئيسية، ولا تضع الجزء المنفصل بعد الفعل مباشرة.",
     beispiele: [
       { de: "Ich stehe jeden Tag um sechs Uhr auf.", ar: "أنا أستيقظ كل يوم الساعة ستة." },
-      { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا يتسوق يوم السبت في السوبر ماركت." },
+      { de: "Mein Vater kauft am Samstag im Supermarkt ein.", ar: "بابا يتسوق يوم السبت في السوبرماركت ماركت." },
       { de: "Der Deutschkurs fängt am Montag um neun an.", ar: "دورة الألمانية تبدأ يوم الاثنين الساعة التاسعة." },
       { de: "Rufst du mich heute Abend kurz an?", ar: "هل ستكلمني قليلًا الليلة؟" },
     ],
@@ -868,7 +868,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich kann heute leider nicht kommen.", ar: "للأسف لن أستطيع الحضور اليوم." },
       { de: "Du musst das Formular noch unterschreiben.", ar: "يجب أن توقّع الاستمارة بعد." },
-      { de: "Darf man hier im Café rauchen?", ar: "مسموح بالتدخين هنا في الكافيه؟" },
+      { de: "Darf man hier im Café rauchen?", ar: "مسموح بالتدخين هنا في المقهى؟" },
       { de: "Wir wollen im Sommer nach Berlin fliegen.", ar: "نحن نريد السفر إلى برلين في الصيف." },
     ],
     uebungen: [],
@@ -941,7 +941,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذه الحالة تظهر مع الشخص الذي نفعل له شيئًا أو بعد أفعال مشهورة مثل المساعدة والشكر والرد والتصديق والذوق. هنا تتغير كل الأدوات: المذكر والمحايد يصبحان بالشكل نفسه، والمؤنث يتحول، والجمع يأخذ أداة خاصة وكذلك حرف نون في آخر الاسم غالبًا. الغلطة المشهورة أن ينسى المتعلم إضافة حرف النون لاسم الجمع.",
     beispiele: [
-      { de: "Ich helfe dem Mann mit den Taschen.", ar: "أنا بساعد الراجل في الشنط." },
+      { de: "Ich helfe dem Mann mit den Taschen.", ar: "أنا بساعد الراجل في الحقائب." },
       { de: "Die Suppe schmeckt den Kindern sehr gut.", ar: "الشوربة عاجبة الأولاد جدا." },
       { de: "Er schenkt seiner Frau eine rote Blume.", ar: "هو يهدي مراته وردة حمرا." },
       { de: "Wir danken der Ärztin für ihre Hilfe.", ar: "نحن نشكر الدكتورة على مساعدتها." },
@@ -973,7 +973,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Der Film ist lang, aber er ist gut.", ar: "الفيلم طويل، لكنه جيد." },
       { de: "Wo ist meine Tasche? Sie liegt im Auto.", ar: "أين شنطتي؟ هي في العربية." },
-      { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الأوضة منورة وهي هادئة." },
+      { de: "Das Zimmer ist hell und es ist ruhig.", ar: "الغرفة منورة وهي هادئة." },
       { de: "Meine Freunde wohnen nah, sie kommen oft.", ar: "أصدقائي يسكنون قريبًا، وهم يأتون كثيرًا." },
     ],
     uebungen: [],
@@ -1062,7 +1062,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "نستخدم حروف الجر المكانية لنقول إلى أين نذهب أو من أين نأتي أو عند من نوجد. المدن والدول التي دون أداة تأخذ حرف جر معينًا للحركة، أما الأشخاص والمحلات مثل الطبيب أو الحلاق فتأخذ حرف جر آخر. انتبه إلى أن السؤال عن الوطن أو المدينة الأصلية له حرف جر مختلف عن المكان الذي كنت عنده للتو.",
     beispiele: [
       { de: "Ich fliege nächsten Monat nach München.", ar: "أنا مسافر إلى ميونخ الشهر القادم بالطائرة." },
-      { de: "Mein Bruder ist gerade beim Friseur.", ar: "أخويا موجود حاليا عند الحلاق." },
+      { de: "Mein Bruder ist gerade beim Friseur.", ar: "أخي موجود حاليا عند الحلاق." },
       { de: "Kommst du direkt aus der Arbeit?", ar: "هل أنت قادم من العمل مباشرة؟" },
       { de: "Wir bleiben heute Abend zu Hause.", ar: "نحن في البيت الليلة." },
     ],
@@ -1212,7 +1212,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "هذا الماضي البسيط زمن الحكايات المكتوبة والرسائل الرسمية والأخبار. الأفعال المنتظمة تأخذ علامة الماضي البسيط بعد جذر الفعل، أما الأفعال الشاذة فيتغير حرف العلة فيها ودون نهاية مع المتكلم والغائب المفرد. الفخ الأكبر أن يخلط الناس بين نهايات المضارع والماضي أو يضيفوا علامة المنتظم لفعل شاذ.",
     beispiele: [
       { de: "Er machte die Tür leise hinter sich zu.", ar: "أغلق الباب بهدوء خلفه." },
-      { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا الكافيه بعد الدورة." },
+      { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا المقهى بعد الدورة." },
       { de: "Meine Schwester schrieb mir eine lange Nachricht.", ar: "أختي كتبتلي رسالة طويلة." },
       { de: "Früher wohnten unsere Großeltern in Tanta.", ar: "زمان جدودي كانوا ساكنين في طنطا." },
     ],
@@ -1406,7 +1406,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "أفعال كثيرة في الألمانية مرتبطة بحرف جر ثابت وحالة إعرابية ثابتة لا علاقة لها بالعربيةة. يجب حفظ الفعل مع حرف الجر الخاص به والحالة التي بعده ككتلة واحدة لا تتجزأ. أكبر غلطة أن تترجم حرف الجر حرفيًا من العربية أو تستبدله بحرف جر قريب في المعنى.",
     beispiele: [
-      { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا مستني الحافلة بقالي عشرين دقيقة." },
+      { de: "Ich warte schon zwanzig Minuten auf den Bus.", ar: "أنا أنتظر الحافلة بقالي عشرين دقيقة." },
       { de: "Denkst du oft an deine Schulzeit?", ar: "هل تفكر كثيرًا في أيام المدرسة؟" },
       { de: "Wir interessieren uns für moderne Architektur.", ar: "نحن مهتمين بالعمارة الحديثة." },
       { de: "Er bedankt sich herzlich für das Geschenk.", ar: "هو يشكر بحرارة على الهدية." },

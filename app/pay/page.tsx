@@ -58,7 +58,7 @@ export default function PayPage() {
         {/* Card payment is not live yet. The slot is here so the button only has
             to be switched on when the gateway is ready. */}
         <div className="mt-3 rounded-xl border border-dashed border-slate-300 px-4 py-3 text-center text-xs text-slate-500">
-          الدفع بالكارت — قريبًا
+          الدفع بالبطاقة — قريبًا
         </div>
       </section>
 

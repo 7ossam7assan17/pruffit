@@ -57,7 +57,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man zahlt sechs Euro zusammen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ثمن الشاي والبسكوت معًا يوروان.",
+        "explanation_ar": "ثمن الشاي والبسكوت معًا خمسة يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -419,7 +419,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es fährt völlig kostenlos mit"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الشنط الكبيرة تركب مجانًا من غير رسوم.",
+        "explanation_ar": "الحقائب الكبيرة تركب مجانًا من غير رسوم.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -757,7 +757,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet zwei Euro achtzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "سعر التذكرة يوروان وثمانون سنتًا.",
+        "explanation_ar": "سعر التذكرة خمسة يورو وثمانون سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1457,7 +1457,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine kleine Flasche für Blut"
         ],
         "correctIndex": 1,
-        "explanation_ar": "مهم جدًا تجيب بطاقة التأمين الصحي معاك.",
+        "explanation_ar": "مهم جدًا تجيب بطاقة التأمين الصحي معك.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1795,7 +1795,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine zweite warme Regenjacke"
         ],
         "correctIndex": 1,
-        "explanation_ar": "ينصح باول بلبس خوذة رغم أنها ليست إجبارية.",
+        "explanation_ar": "ينصح باول ألبس خوذة رغم أنها ليست إجبارية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2227,7 +2227,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwei Euro fünfzig zusätzlich"
         ],
         "correctIndex": 2,
-        "explanation_ar": "هناك رسم قانوني يوروان ونصف للخدمة الليلية.",
+        "explanation_ar": "هناك رسم قانوني خمسة يورو ونصف للخدمة الليلية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3055,7 +3055,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwanzig Euro für den ganzen Monat"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدعم الدراسي من الطلبة مجاني بالكامل.",
+        "explanation_ar": "الدعم الدراسي من الطلاب مجاني بالكامل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3655,7 +3655,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet genau fünf Euro extra"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بدءًا من السحبة الخامسة هناك رسم يوروان لكل عملية.",
+        "explanation_ar": "بدءًا من السحبة الخامسة هناك رسم خمسة يورو لكل عملية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

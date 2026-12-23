@@ -460,7 +460,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zwei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المسحوق من الآلة بيورو واحد.",
+        "explanation_ar": "المسحوق من الآلة يورو واحد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -691,7 +691,7 @@ export const BANK19_LESEN: ReadingPart[] = [
     "id": "gb19-l-a1-011",
     "level": "A1",
     "part": 4,
-    "title": "لافتة: صيانة أبواب الجراج يوم الجمعة (صح/خطأ)",
+    "title": "لافتة: صيانة أبواب المرآب يوم الجمعة (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Liebe Nachbarn! Am Freitag zwischen acht und zwölf Uhr wird das große Tor der Tiefgarage repariert. In dieser Zeit können leider keine Autos hinein oder hinaus fahren. Wenn Sie Ihr Auto am Freitagvormittag brauchen, parken Sie es bitte schon am Donnerstagabend draußen auf der Straße. Fahrräder können Sie normal durch die kleine Seitentür schieben. Ab dreizehn Uhr öffnet das Tor wieder wie gewohnt. Vielen Dank für Ihr Verständnis.",
     "questions": [
@@ -1012,7 +1012,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Drei Euro genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "رسوم الدراجة في القطار يوروان.",
+        "explanation_ar": "رسوم الدراجة في القطار خمسة يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1509,7 +1509,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Alte Fahrräder und Roller"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يصلحوا السوست وعجل الشنط والمظلات.",
+        "explanation_ar": "يصلحوا السوست وعجل الحقائب والمظلات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -2975,7 +2975,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قلقانة من الزحمة وتأخير التوصيل على الشوارع الرئيسية.",
+        "explanation_ar": "قلقانة من الازدحام وتأخير التوصيل على الشوارع الرئيسية.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -3981,7 +3981,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Fehlendes Interesse der Gäste"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اختلاف أنظمة الكهرباء والأمان بين الدول وتكلفة العربيات الجديدة.",
+        "explanation_ar": "اختلاف أنظمة الكهرباء والأمان بين الدول وتكلفة السيارات الجديدة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

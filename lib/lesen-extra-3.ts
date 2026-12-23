@@ -218,7 +218,7 @@ Bohrmaschinen, Sägen und Leitern können Sie bei uns tageweise leihen. Eine Boh
         text: "5. Sie suchen viele gebrauchte Romane für wenig Geld.",
         options: ["a) Anzeige A", "b) Anzeige B", "c) Anzeige C", "d) Anzeige D", "e) Anzeige E", "f) Anzeige F", "g) Anzeige G"],
         correctIndex: 4,
-        explanation_ar: "الإجابة (E) — سوق كتب مستعملة، الكتاب بيورو.",
+        explanation_ar: "الإجابة (E) — سوق كتب مستعملة، الكتاب يورو.",
       },
       {
         id: "x3-b1-t3-q6",
@@ -285,7 +285,7 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
         text: "4. Diese Person sagt, dass ein solches Angebot bei ihnen gut funktioniert.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — السيد كيرش جرّبوه ولغوه: الأكل كان مكرر ونصف الوجبات راح في الزبالة.",
+        explanation_ar: "Nein — السيد كيرش جرّبوه ولغوه: الأكل كان مكرر ونصف الوجبات راح في القمامة.",
       },
       {
         id: "x3-b1-t4-q5",
@@ -371,7 +371,7 @@ Trotzdem bleibt der Ausbau schwierig. Es fehlen Wagen: Die alten sind verschliss
           "c) weil sie weniger Strom brauchen als Busse",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الطيارة تطلع حوالي ٢٠ ضعف ثاني أكسيد الكربون لنفس المسافة.",
+        explanation_ar: "الإجابة (b) — الطائرة تطلع حوالي ٢٠ ضعف ثاني أكسيد الكربون لنفس المسافة.",
       },
       {
         id: "x3-b2-t2-q5",

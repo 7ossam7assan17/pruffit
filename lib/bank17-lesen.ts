@@ -183,7 +183,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التبديل مجاني تمامًا، لا بيورو ولا يوروين.",
+        "explanation_ar": "التبديل مجاني تمامًا، لا يورو ولا يوروين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -472,7 +472,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العربيات قدام البوابة ستتسحب على حساب صاحبها.",
+        "explanation_ar": "السيارات قدام البوابة ستتسحب على حساب صاحبها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
@@ -1267,7 +1267,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Ein Paar neue Schuhe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب تجيب معاك فوطة وميه.",
+        "explanation_ar": "المطلوب تجيب معك فوطة وميه.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1407,7 +1407,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwanzig Prozent"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الطلبة ليهم خصم عشرين في المائة على النسخ.",
+        "explanation_ar": "الطلاب ليهم خصم عشرين في المائة على النسخ.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -1651,7 +1651,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Drei Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المكنسة الكهربائية في الخارج بيورو واحد لخمس دقائق.",
+        "explanation_ar": "المكنسة الكهربائية في الخارج يورو واحد لخمس دقائق.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1791,7 +1791,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwei Euro achtzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "سعر الساندويتش بالجبنة يوروان وثمانون سنتًا.",
+        "explanation_ar": "سعر الساندويتش بالجبنة خمسة يورو وثمانون سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1827,7 +1827,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Ja, alle Speisen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كل الأكلات ممكن تاخدها معاك تيك أواي.",
+        "explanation_ar": "كل الأكلات ممكن تاخدها معك تيك أواي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -2623,7 +2623,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Fünf bis sechs Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "إن لم يكن هناك شيء تستبدله يمكنك شراء الأصيص بيورو أو يوروين.",
+        "explanation_ar": "إن لم يكن هناك شيء تستبدله يمكنك شراء الأصيص يورو أو يوروين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3615,7 +3615,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Fünf Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يُخصم يوروان عن كل يوم تأخير من التأمين.",
+        "explanation_ar": "يُخصم خمسة يورو عن كل يوم تأخير من التأمين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

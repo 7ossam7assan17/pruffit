@@ -165,6 +165,6 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0172", wort: "welche", arabisch: "أي", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0172", beispiel: "Welche Sprache sprechen Sie?", beispielAr: "أي لغة تتحدث؟" },
   { id: "gb9-w-a1-0173", wort: "darauf", arabisch: "عليها / بعد ذلك", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0173", beispiel: "Darauf antworten wir zusammen.", beispielAr: "بعد ذلك نرد معًا." },
   { id: "gb9-w-a1-0174", wort: "verschieden", arabisch: "مختلف", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0174", beispiel: "Die Sprachen sind sehr verschieden.", beispielAr: "اللغات مختلفة جداً." },
-  { id: "gb9-w-a1-0175", wort: "Kranke", artikel: "der", plural: "Kranken", arabisch: "المريض", niveau: "A1", thema: "gesundheit", icon: "gb9-w-a1-0175", beispiel: "Der Kranke wartet beim Arzt.", beispielAr: "المريض مستني عند الدكتور." },
+  { id: "gb9-w-a1-0175", wort: "Kranke", artikel: "der", plural: "Kranken", arabisch: "المريض", niveau: "A1", thema: "gesundheit", icon: "gb9-w-a1-0175", beispiel: "Der Kranke wartet beim Arzt.", beispielAr: "المريض أنتظر عند الدكتور." },
   { id: "gb9-w-a1-0176", wort: "mitlesen", arabisch: "يقرأ معه", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0176", beispiel: "Lesen Sie bitte mit.", beispielAr: "اقرأ معي من فضلك." },
 ];

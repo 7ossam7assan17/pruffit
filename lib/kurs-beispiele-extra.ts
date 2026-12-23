@@ -36,7 +36,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a1-05": {
     0: [{ de: "Was kostet das Kilo Tomaten?", ar: "كيلو الطماطم بكام؟" }],
-    1: [{ de: "Der Supermarkt hier ist ziemlich günstig.", ar: "السوبر ماركت الذي هنا رخيص قليلًا." }],
+    1: [{ de: "Der Supermarkt hier ist ziemlich günstig.", ar: "السوبرماركت ماركت الذي هنا رخيص قليلًا." }],
     2: [{ de: "Du musst die Rechnung morgen bezahlen.", ar: "لازم تدفع الفاتورة غدًا." }],
     3: [{ de: "Ich habe heute leider kein Geld dabei.", ar: "للأسف، ليس معي مال اليوم." }],
   },
@@ -97,7 +97,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a1-15": {
     0: [{ de: "Gehen Sie hier rechts.", ar: "اتجه يمينًا من هنا." }],
     1: [{ de: "Die Toilette ist oben im ersten Stock.", ar: "الحمام فوق في الدور الأول." }],
-    2: [{ de: "Das Café liegt zwischen dem Kino und der Schule.", ar: "الكافيه بين السينما والمدرسة." }],
+    2: [{ de: "Das Café liegt zwischen dem Kino und der Schule.", ar: "المقهى بين السينما والمدرسة." }],
     3: [{ de: "Kannst du das bitte wiederholen?", ar: "ممكن تعيدها لو سمحت؟" }],
   },
   "a1-16": {
@@ -107,7 +107,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Der Film gefällt den Kindern sehr.", ar: "الفيلم عاجب الأطفال جداً." }],
   },
   "a1-17": {
-    0: [{ de: "Kann ich bitte mit Karte zahlen?", ar: "ممكن أدفع بالكارت لو سمحت؟" }],
+    0: [{ de: "Kann ich bitte mit Karte zahlen?", ar: "ممكن أدفع بالبطاقة لو سمحت؟" }],
     1: [{ de: "Sie schreibt jeden Tag eine E-Mail.", ar: "هي تكتب بريدًا إلكترونيًا كل يوم." }],
     2: [{ de: "Die Katze schläft unter dem Bett.", ar: "القطة نايمة تحت السرير." }],
     3: [{ de: "Viele Leute zahlen heute mit Karte.", ar: "كثير من الناس يدفعون بالبطاقة اليوم." }],
@@ -161,7 +161,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Die Bücher stehen im Regal.", ar: "الكتب واقفة على الرف." }],
   },
   "a2-06": {
-    0: [{ de: "Ich kaufe heute im Supermarkt ein.", ar: "سأشتري اليوم من السوبر ماركت." }],
+    0: [{ de: "Ich kaufe heute im Supermarkt ein.", ar: "سأشتري اليوم من السوبرماركت ماركت." }],
     1: [{ de: "Ich habe das Programm heruntergeladen.", ar: "أنا نزّلت البرنامج." }],
     2: [{ de: "Wir haben zwei Tickets bestellt.", ar: "طلبنا تذكرتين." }],
     3: [{ de: "Dieses Handy ist wirklich preiswert.", ar: "سعر هذا الهاتف جيد فعلًا." }],
@@ -248,6 +248,6 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Mein Rucksack ist sehr schwer.", ar: "حقيبة ظهري ثقيلة جدًا." }],
     1: [{ de: "Das Salz steht neben dem Herd.", ar: "الملح جنب البوتاجاز." }],
     2: [{ de: "Die Schere liegt in der Schublade.", ar: "المقص في الدرج." }],
-    3: [{ de: "Die Schüler machen ihre Aufgaben.", ar: "الطلبة يعملون واجباتهم." }],
+    3: [{ de: "Die Schüler machen ihre Aufgaben.", ar: "الطلاب يعملون واجباتهم." }],
   },
 };

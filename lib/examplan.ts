@@ -214,7 +214,7 @@ export function balanceDay(
     fresh: shortFresh,
     carried: capped,
     note: shortened
-      ? `فاتك ${new Set(capped.map((entry) => entry.from)).size} يوم، فخططنا اليوم أقصر: الناقص رجع معاك وشيلنا مهمة الكتابة بدل ما يتكدس.`
+      ? `فاتك ${new Set(capped.map((entry) => entry.from)).size} يوم، فخططنا اليوم أقصر: الناقص رجع معك وشيلنا مهمة الكتابة بدل ما يتكدس.`
       : null,
   };
 }

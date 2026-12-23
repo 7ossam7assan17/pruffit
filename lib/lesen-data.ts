@@ -514,7 +514,7 @@ d) Tobias, Softwareentwickler: Ich entwickle solche Systeme selbst, und ich sage
     part: 4,
     title: "نمط Goethe B1 – Lesen Teil 4 (رسايل قراء: Ja/Nein)",
     instruction_ar:
-      "اقرأ الرسائل السبعة (a–g) ثم أجب عن كل سؤال بـJa أو Nein: هل صاحب الرسالة مع أن السوبر ماركت يفتح يوم الأحد؟",
+      "اقرأ الرسائل السبعة (a–g) ثم أجب عن كل سؤال بـJa أو Nein: هل صاحب الرسالة مع أن السوبرماركت ماركت يفتح يوم الأحد؟",
     passage: `Sieben Leserinnen und Leser schreiben zum Thema „Supermärkte am Sonntag öffnen?“
 
 a) Frau Berger, Verkäuferin: Ich arbeite seit fünfzehn Jahren im Supermarkt. Sonntag ist der einzige Tag, an dem ich meine Kinder sehe. Bitte nicht!
@@ -536,7 +536,7 @@ g) Frau Neumann, Krankenschwester: Ich arbeite im Krankenhaus auch sonntags, abe
         text: "20. Ist Frau Berger dafür, dass Supermärkte auch am Sonntag öffnen?",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — هي تعمل في السوبر ماركت وتقول إن الأحد يومها الوحيد مع أولادها.",
+        explanation_ar: "Nein — هي تعمل في السوبرماركت ماركت وتقول إن الأحد يومها الوحيد مع أولادها.",
       },
       {
         id: "b1t4-q2",

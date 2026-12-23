@@ -779,7 +779,7 @@ export const KURS_B1: KursLektion[] = [
           "den Strom"
         ],
         "optionsAr": [
-          "الزبالة/النفايات",
+          "القمامة/النفايات",
           "الطقس",
           "المناخ",
           "الكهرباء"
@@ -1212,7 +1212,7 @@ export const KURS_B1: KursLektion[] = [
           "المغادرة/الرحيل",
           "الشهية",
           "المقطع/الفقرة",
-          "الزبالة/المخلفات"
+          "القمامة/المخلفات"
         ],
         "correct": 3,
         "whyWrong": [
@@ -1611,7 +1611,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "التعبير keine Ahnung haben معناه معنديش فكرة، وممكن ييجي بعده سؤال غير مباشر.",
+        "punktAr": "التعبير keine Ahnung haben معناه معنديش فكرة، وممكن يأتي بعده سؤال غير مباشر.",
         "beispiele": [
           {
             "de": "Ich habe keine Ahnung, wer abstimmt.",
@@ -1711,7 +1711,7 @@ export const KURS_B1: KursLektion[] = [
           "حالي",
           "نشيط",
           "غايب",
-          "مطلق/تماماً"
+          "مطلق/تمامًاً"
         ],
         "correct": 2,
         "whyWrong": [
@@ -3467,7 +3467,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was kostet das Zimmer?",
-          "ar": "الأوضة بكام؟"
+          "ar": "الغرفة بكام؟"
         },
         {
           "speaker": "B",
@@ -3512,7 +3512,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "نفرق بين Stau (زحمة مرور) وStaub (تراب/غبار) — فرق حرف واحد فقط المعنى مختلف تماماً.",
+        "punktAr": "نفرق بين Stau (زحمة مرور) وStaub (تراب/غبار) — فرق حرف واحد فقط المعنى مختلف تمامًاً.",
         "beispiele": [
           {
             "de": "Auf der Straße gibt es einen langen Stau.",
@@ -3896,7 +3896,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Achte auf die Preise! In diesem Supermarkt gibt es heute einen guten Rabatt auf Äpfel und Brot.",
-          "ar": "انتبه للأسعار! في هذا السوبر ماركت اليوم خصم جيد على التفاح والخبز."
+          "ar": "انتبه للأسعار! في هذا السوبرماركت ماركت اليوم خصم جيد على التفاح والخبز."
         },
         {
           "speaker": "A",
@@ -4032,7 +4032,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Morgens ziehe ich schnell eine Jacke an.",
-            "ar": "الصباح بلبس جاكيت بسرعة."
+            "ar": "الصباح ألبس جاكيت بسرعة."
           }
         ]
       }
@@ -5047,7 +5047,7 @@ export const KURS_B1: KursLektion[] = [
           "",
           "buchen تعني تحجز تذكرة أو غرفة",
           "aufladen لشحن البطارية",
-          "aufräumen لترتيب الأوضة"
+          "aufräumen لترتيب الغرفة"
         ],
         "typ": "wort"
       },
@@ -6595,7 +6595,7 @@ export const KURS_B1: KursLektion[] = [
           "prüfen يأخذ haben لا sein",
           "الفاعل ich لا er",
           "",
-          "بعد außerdem لازم الفعل ييجي في المركز الثاني قبل الفاعل"
+          "بعد außerdem لازم الفعل يأتي في المركز الثاني قبل الفاعل"
         ],
         "typ": "regel"
       },
@@ -8170,7 +8170,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Hast du bemerkt, dass das Benzin in diesem Bereich wieder teurer geworden ist?",
-          "ar": "هل لاحظت أن البنزين في هذه المنطقة غلا مرة أخرى؟"
+          "ar": "هل لاحظت أن الوقود في هذه المنطقة غلا مرة أخرى؟"
         },
         {
           "speaker": "B",
@@ -8195,7 +8195,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Zum Beispiel benutze ich eine App, um die billigsten Tankstellen zu beobachten.",
-          "ar": "مثلًا أستخدم تطبيقًا لأراقب أرخص محطات البنزين."
+          "ar": "مثلًا أستخدم تطبيقًا لأراقب أرخص محطات الوقود."
         },
         {
           "speaker": "A",
@@ -8575,7 +8575,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "الإيصال كان من محطة البنزين",
+          "الإيصال كان من محطة الوقود",
           "ما فيش توزيع بنزين",
           "",
           "عجلة الشخص A"
@@ -9053,7 +9053,7 @@ export const KURS_B1: KursLektion[] = [
         "whyWrong": [
           "",
           "التذاكر للمدينة والباص",
-          "الأوضة ما اتباعتش أو اتشرت",
+          "الغرفة ما اتباعتش أو اتشرت",
           "المراسل كتب مقال عن الجبل"
         ],
         "typ": "dialog"
@@ -9485,7 +9485,7 @@ export const KURS_B1: KursLektion[] = [
           "اسم الشخص الثاني مكتوب مرتين",
           "المكتبة مغلقة في مايو",
           "القاعة محجوزة بالفعل",
-          "الشاي في الكافيه غالي جدًا"
+          "الشاي في المقهى غالي جدًا"
         ],
         "correct": 0,
         "whyWrong": [

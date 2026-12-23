@@ -17,5 +17,5 @@ export default function ErrorsLine({ fallback }: { fallback: string }) {
 
   if (count === null) return <span className="app-row-sub">{fallback}</span>;
   if (count === 0) return <span className="app-row-sub">لا توجد أخطاء مسجلة بعد</span>;
-  return <span className="app-row-sub">{count} خطأ مستني مراجعة</span>;
+  return <span className="app-row-sub">{count} خطأ أنتظر مراجعة</span>;
 }

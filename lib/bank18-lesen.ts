@@ -946,7 +946,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سألته لو يقدر ييجي من الساعة عشرة.",
+        "explanation_ar": "سألته لو يقدر يأتي من الساعة عشرة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {
@@ -1210,7 +1210,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Alle Lebensmittel"
         ],
         "correctIndex": 2,
-        "explanation_ar": "السعر شامل المكونات والأكل، لكن المريلة تجيبها معاك.",
+        "explanation_ar": "السعر شامل المكونات والأكل، لكن المريلة تجيبها معك.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -1292,7 +1292,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Einen eigenen Helm"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لو عندك خوذة ساتها معاك للتدريب.",
+        "explanation_ar": "لو عندك خوذة ساتها معك للتدريب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]

@@ -104,7 +104,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
         question: "Was soll man zum Kurs mitbringen?",
         options: ["a) etwas zu trinken", "b) eine eigene Matte", "c) neue Sportschuhe"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — طلبت تجيب معاك مطرح (Matte) خاصة.",
+        explanation_ar: "الإجابة (b) — طلبت تجيب معك مطرح (Matte) خاصة.",
       },
     ],
   },

@@ -253,7 +253,7 @@ export default function StartClient() {
           <>
             <section className="mt-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4">
               <p className="mt-2 text-sm leading-7 text-slate-700">
-                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معاك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقائق، وبعده كتابة قصيرة.
+                أنا <bdi dir="ltr">{LEIL_DE}</bdi>. أهلاً بيك. سأبدأ معك بامتحان مستوى قصير: ٢٠ سؤال من A2 لـB2 في حدود ١٠ دقائق، وبعده كتابة قصيرة.
                 من إجاباتك سأصعد مستواك وأضعف ٣ نقاط، وأجهزلك خطتي على أساسهم.
               </p>
             </section>

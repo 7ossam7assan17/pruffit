@@ -921,7 +921,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Für die Gepäckkontrolle"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الاحتفاظ بإيصال البنزين تحسبًا لسؤال الموظف.",
+        "explanation_ar": "الاحتفاظ بإيصال الوقود تحسبًا لسؤال الموظف.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {

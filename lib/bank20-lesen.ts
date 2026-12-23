@@ -116,7 +116,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ليلى قالت إنها ستخبز تورتة تفاح صباحًا للقهوة.",
+        "explanation_ar": "ليلى قالت إنها ستخبز كعكة تفاح صباحًا للقهوة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       },
       {
@@ -990,7 +990,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "يُباع المسحوق في الآلة على اليمين بيورو واحد.",
+        "explanation_ar": "يُباع المسحوق في الآلة على اليمين يورو واحد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -2165,7 +2165,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Ob Handtücher dort sind"
         ],
         "correctIndex": 2,
-        "explanation_ar": "اسأل عن توفر المناشف ومفارش السرير لتخفيف الشنط.",
+        "explanation_ar": "اسأل عن توفر المناشف ومفارش السرير لتخفيف الحقائب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {

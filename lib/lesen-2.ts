@@ -252,7 +252,7 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
         text: "23. Jonas findet ein Verbot praktisch.",
         options: ["Ja", "Nein"], optionsAr: ["رأيه مطابق للجملة", "رأيه مخالف للجملة"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (Nein) — يوناس يقول إن الطلبة سيبقون يحضرونه سرًا، فليس حلًا.",
+        explanation_ar: "الإجابة (Nein) — يوناس يقول إن الطلاب سيبقون يحضرونه سرًا، فليس حلًا.",
       },
       {
         id: "m2-b1t4-q5",
@@ -266,7 +266,7 @@ d) Jonas (15): Wir brauchen das Handy für den Bus und für Nachrichten von zu H
         text: "25. Jonas meint, ein Verbot würde nichts ändern.",
         options: ["Ja", "Nein"], optionsAr: ["رأيه مطابق للجملة", "رأيه مخالف للجملة"],
         correctIndex: 0,
-        explanation_ar: "الإجابة (Ja) — يوناس يقول إن الطلبة سيكملون إحضار الهاتف سرًا.",
+        explanation_ar: "الإجابة (Ja) — يوناس يقول إن الطلاب سيكملون إحضار الهاتف سرًا.",
       },
       {
         id: "m2-b1t4-q7",

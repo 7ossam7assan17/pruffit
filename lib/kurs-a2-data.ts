@@ -63,7 +63,7 @@ export const KURS_A2: KursLektion[] = [
       { q: "Er ___ sich bei einem großen Reisebüro um einen Job.", options: ["bewirbt", "bewerbt", "bewerbe", "bewirbst"], optionsAr: ["يقدم (هو)", "تصريف أنتم", "تصريف أنا", "تصريف أنت"], correct: 0, whyWrong: ["", "هذا تصريف ihr لا er", "هذا تصريف ich", "هذا تصريف du"], typ: "regel" },
       { q: "Wir haben zwei Jahre in dieser Firma ___.", options: ["arbeiteten", "arbeitet", "gearbeitet", "arbeiten"], optionsAr: ["اشتغلوا (ماضي بسيط)", "يشتغل (مضارع)", "اشتغلنا (التصريف الثالث)", "يشتغل (مصدر)"], correct: 2, whyWrong: ["هذا ماضٍ بسيط لا تام", "المضارع التام يحتاج تصريفًا ثالثًا", "", "هذا مصدر الفعل"], typ: "regel" },
       { q: "Sie freut sich, ___ sie einen guten Vertrag hat.", options: ["oder", "aber", "und", "weil"], optionsAr: ["أو", "لكن", "و", "لأن"], correct: 3, whyWrong: ["oder للاختيار", "aber للاستدراك لا السبب", "und للربط العادي", ""], typ: "regel" },
-      { q: "Wo arbeitet Nora in ihrer neuen Stelle?", options: ["In einer Schule", "Auf einer Baustelle", "In einem Reisebüro", "In einem Café"], optionsAr: ["في مدرسة", "في موقع بناء", "في شركة سياحة", "في كافيه"], correct: 2, whyWrong: ["لم يأتِ ذكر المدرسة", "لم يأتِ ذكر موقع البناء في الحوار", "", "لم يأتِ ذكر الكافيه"], typ: "dialog" },
+      { q: "Wo arbeitet Nora in ihrer neuen Stelle?", options: ["In einer Schule", "Auf einer Baustelle", "In einem Reisebüro", "In einem Café"], optionsAr: ["في مدرسة", "في موقع بناء", "في شركة سياحة", "في كافيه"], correct: 2, whyWrong: ["لم يأتِ ذكر المدرسة", "لم يأتِ ذكر موقع البناء في الحوار", "", "لم يأتِ ذكر المقهى"], typ: "dialog" },
       { q: "Was hat Nora gestern gemacht?", options: ["Urlaub gebucht", "Gekündigt", "Ein Büro gekauft", "Den Vertrag unterschrieben"], optionsAr: ["حجزت إجازة", "استقالت", "اشترت مكتب", "مضت العقد"], correct: 3, whyWrong: ["لم يأتِ ذكر الإجازة", "هي ما زالت معيّنة لا مستقيلة", "لم يأتِ ذكر شراء المكتب", ""], typ: "dialog" },
       { q: "Wie lautet die 'du'-Form von 'bewerben'?", options: ["bewirbt", "bewerbst", "bewirbst", "bewerben"], optionsAr: ["يقدم (هو)", "صيغة غلط", "تقدم (أنت)", "نقدم (نحن)"], correct: 2, whyWrong: ["هذا تصريف er/sie", "الفعل يأخذ تغییر حرف علة لـ i مع du", "", "هذا تصريف wir/sie"], typ: "verb" },
     ],
@@ -303,7 +303,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "المصطلحات الأساسية للمصالح الحكومية: der Ausweis، das Formular، die Unterschrift، der Empfänger.", beispiele: [{ de: "Ohne Ausweis geht im Amt nichts.", ar: "دون البطاقة لا شيء يسير في المصلحة." }, { de: "Das Formular liegt schon auf dem Drucker.", ar: "الاستمارة موضوعة على الطابعة بالفعل." }] },
       { punktAr: "الكلمات المركبة للأماكن داخل المبنى: das Erdgeschoss (الدور الأرضي).", beispiele: [{ de: "Unser Büro ist direkt im Erdgeschoss.", ar: "مكتبنا في الطابق الأرضي مباشرة." }, { de: "Die Cafeteria liegt neben dem Eingang.", ar: "الكافتيريا جنب المدخل." }] },
-      { punktAr: "المثنى والزوجين: der Ehemann (الزوج) و die Ehefrau (الزوجة).", beispiele: [{ de: "Ihr Ehemann wartet an der Ecke.", ar: "جوزها مستني على الناصية." }, { de: "Seine Ehefrau kauft frische Butter.", ar: "زوجته تشتري زبدة طازجة." }] },
+      { punktAr: "المثنى والزوجين: der Ehemann (الزوج) و die Ehefrau (الزوجة).", beispiele: [{ de: "Ihr Ehemann wartet an der Ecke.", ar: "جوزها أنتظر على الناصية." }, { de: "Seine Ehefrau kauft frische Butter.", ar: "زوجته تشتري زبدة طازجة." }] },
       { punktAr: "جمع الأسماء الشائعة: Buch → Bücher، Buchstabe → Buchstaben، Datei → Dateien.", beispiele: [{ de: "Jede Datei braucht einen klaren Namen.", ar: "كل ملف يحتاج اسمًا واضحًا." }, { de: "Ich lese abends gern mein E-Book.", ar: "أحب أن أقرا كتابي الإلكتروني ليلًا." }] },
     ],
     konjugation: [
@@ -345,7 +345,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "A", de: "Sie haben gesagt, morgen. Bekommt man als Student eine Ermäßigung?", ar: "قالوا غدًا. الواحد كطالب يأخذ خصم؟" },
         { speaker: "B", de: "Ja, fast jedes Geschäft bietet hier eine kleine Ermäßigung an.", ar: "نعم، كل متجر تقريبًا يقدم هنا خصمًا بسيطًا." },
         { speaker: "A", de: "Wie bezahlt man an der Kasse?", ar: "بدفع كيف عند الكاشير؟" },
-        { speaker: "B", de: "Mit Karte oder bar.", ar: "بالكارت أو نقدًا." },
+        { speaker: "B", de: "Mit Karte oder bar.", ar: "بالبطاقة أو نقدًا." },
       ],
       },
       {
@@ -443,11 +443,11 @@ export const KURS_A2: KursLektion[] = [
     fragen: [
       { q: "Ein Buch mit Tipps für Touristen heißt ___.", options: ["Reiseführer", "Fernseher", "Flughafen", "Bahnsteig"], optionsAr: ["دليل سياحي", "تلفزيون", "مطار", "رصيف قطر"], correct: 0, whyWrong: ["", "هذا التلفزيون", "هذا المطار", "هذا الرصيف"], typ: "wort" },
       { q: "Ein kurzer Trip am Wochenende ist ein ___.", options: ["Farbe", "Fehler", "Flasche", "Ausflug"], optionsAr: ["لون", "غلطة", "زجاجة", "رحلة قصيرة"], correct: 3, whyWrong: ["هذا لون", "هذا خطأ", "هذه زجاجة", ""], typ: "wort" },
-      { q: "Wenn man auf einer Autobahn schnell fährt, ist man nicht im ___.", options: ["Bus", "Flugzeug", "Auto", "Taxi"], optionsAr: ["الحافلة", "الطيارة", "العربية", "التاكسي"], correct: 1, whyWrong: ["هؤلاء كلهم يسيرون على الطريق السريع", "", "هؤلاء كلهم يسيرون على الطريق السريع", "هؤلاء كلهم يسيرون على الطريق السريع"], typ: "wort" },
+      { q: "Wenn man auf einer Autobahn schnell fährt, ist man nicht im ___.", options: ["Bus", "Flugzeug", "Auto", "Taxi"], optionsAr: ["الحافلة", "الطائرة", "العربية", "التاكسي"], correct: 1, whyWrong: ["هؤلاء كلهم يسيرون على الطريق السريع", "", "هؤلاء كلهم يسيرون على الطريق السريع", "هؤلاء كلهم يسيرون على الطريق السريع"], typ: "wort" },
       { q: "Alle Koffer auf der Reise sind das ___.", options: ["Urlaub", "Fisch", "Fan", "Gepäck"], optionsAr: ["الإجازة", "السمك", "المشجع", "العفش"], correct: 3, whyWrong: ["هذه الإجازة", "هذا السمك", "هذا المشجع", ""], typ: "wort" },
       { q: "Mein Vater hat ein Doppelzimmer online ___.", options: ["reservierte", "reserviert", "gereserviert", "reservieren"], optionsAr: ["ماضي بسيط", "حجز (التصريف الثالث)", "صيغة غلط", "مصدر"], correct: 1, whyWrong: ["الأفعال المنتهية بـ -ieren لا تأخذ ge", "", "الأفعال المنتهية بـ -ieren لا تأخذ ge", "الأفعال المنتهية بـ -ieren لا تأخذ ge"], typ: "regel" },
       { q: "In den ___ reisen wir gern in die Berge.", options: ["Ferien", "Koffer", "Urlaub", "Flug"], optionsAr: ["الإجازة المدرسية (جمع)", "حقيبة", "إجازة شغل", "رحلة طيران"], correct: 0, whyWrong: ["", "in den يأتي معها الجمع Ferien", "in den يأتي معها الجمع Ferien", "in den يأتي معها الجمع Ferien"], typ: "regel" },
-      { q: "Das Flugzeug startet um acht Uhr am ___.", options: ["Bahnsteig", "Bahnhof", "Hotel", "Flughafen"], optionsAr: ["رصيف القطار", "محطة القطار", "الفندق", "المطار"], correct: 3, whyWrong: ["الطيارة تقلع من المطار", "الطيارة تقلع من المطار", "الطيارة تقلع من المطار", ""], typ: "regel" },
+      { q: "Das Flugzeug startet um acht Uhr am ___.", options: ["Bahnsteig", "Bahnhof", "Hotel", "Flughafen"], optionsAr: ["رصيف القطار", "محطة القطار", "الفندق", "المطار"], correct: 3, whyWrong: ["الطائرة تقلع من المطار", "الطائرة تقلع من المطار", "الطائرة تقلع من المطار", ""], typ: "regel" },
       { q: "Wohin möchte Tarek in den Ferien verreisen?", options: ["Nach Rom", "Nach Berlin", "Nach Wien", "Nach Kairo"], optionsAr: ["لروما", "لبرلين", "لفيينا", "للقاهرة"], correct: 2, whyWrong: ["الحوار يقول nach Wien", "الحوار يقول nach Wien", "", "الحوار يقول nach Wien"], typ: "dialog" },
       { q: "Wie reist Tareks Familie?", options: ["Mit der Bahn", "Mit dem Auto", "Mit dem Flugzeug", "Mit dem Bus"], optionsAr: ["بالقطر", "بالعربيةة", "بالطيارة", "بالأتوبيس"], correct: 2, whyWrong: ["الحوار يقول اشتروا تذاكر طيران", "الحوار يقول اشتروا تذاكر طيران", "", "الحوار يقول اشتروا تذاكر طيران"], typ: "dialog" },
       { q: "Wie lautet die 'er'-Form von 'verreisen'?", options: ["verreisen", "verreisst", "verreist", "verreise"], optionsAr: ["نسافر (نحن)", "صيغة غلط", "يسافر إجازة (هو)", "أسافر (أنا)"], correct: 2, whyWrong: ["بعد s لا تُضاف s أخرى", "بعد s لا تُضاف s أخرى", "", "بعد s لا تُضاف s أخرى"], typ: "verb" },
@@ -495,9 +495,9 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "كلمات المواصلات والشارع: der Verkehr، der Unfall، der Fahrplan، der Automat.", beispiele: [{ de: "Der Verkehr am Morgen ist sehr stark.", ar: "المرور الصباح زحمة جداً." }, { de: "Wegen des Unfalls kommt der Bus spät.", ar: "بسبب الحادث تأتي الحافلة متأخرة." }] },
-      { punktAr: "الظرف automatisch معناه أوتوماتيكي/تلقائي، والاسم منه Automat.", beispiele: [{ de: "Die Tür öffnet hier ganz automatisch.", ar: "الباب يفتح هنا تلقائي تماماً." }, { de: "Das Ticket kommt aus dem Automat.", ar: "التذكرة تطلع من الماكينة." }] },
+      { punktAr: "الظرف automatisch معناه أوتوماتيكي/تلقائي، والاسم منه Automat.", beispiele: [{ de: "Die Tür öffnet hier ganz automatisch.", ar: "الباب يفتح هنا تلقائي تمامًاً." }, { de: "Das Ticket kommt aus dem Automat.", ar: "التذكرة تطلع من الماكينة." }] },
       { punktAr: "لما توصف اتجاه المشي نقول zu Fuß (مشي على الرجلين).", beispiele: [{ de: "Ich gehe jeden Tag zu Fuß zur Arbeit.", ar: "أذهب كل يوم إلى العمل سيرًا على الأقدام." }, { de: "Das Restaurant ist fünf Minuten zu Fuß.", ar: "المطعم على خمس دقائق سيرًا على الأقدام." }] },
-      { punktAr: "مقارنة: das Foto (الصورة)، der Fotoapparat (الكاميرا)، die Frage (السؤال)، die Geldbörse (المحفظة).", beispiele: [{ de: "Meine Geldbörse liegt in der Garage.", ar: "محفظتي في الجراج." }, { de: "Er macht gern Fotos am Fluss.", ar: "هو يحب أن يتصور على النهر." }] },
+      { punktAr: "مقارنة: das Foto (الصورة)، der Fotoapparat (الكاميرا)، die Frage (السؤال)، die Geldbörse (المحفظة).", beispiele: [{ de: "Meine Geldbörse liegt in der Garage.", ar: "محفظتي في المرآب." }, { de: "Er macht gern Fotos am Fluss.", ar: "هو يحب أن يتصور على النهر." }] },
     ],
     konjugation: [
       { verb: "fahren", ich: "fahre", du: "fährst", er: "fährt", wir: "fahren", ihr: "fahrt", sie: "fahren" },
@@ -505,7 +505,7 @@ export const KURS_A2: KursLektion[] = [
       { verb: "fragen", ich: "frage", du: "fragst", er: "fragt", wir: "fragen", ihr: "fragt", sie: "fragen" },
     ],
     fragen: [
-      { q: "Wo stehen die Abfahrtszeiten von Bus und Zug?", options: ["In der Geldbörse", "Im Garten", "Auf dem Fahrplan", "In der Garage"], optionsAr: ["في المحفظة", "في الجنينة", "في جدول المواعيد", "في الجراج"], correct: 2, whyWrong: ["هذه المحفظة", "هذه الحديقة", "", "هذا المرآب"], typ: "wort" },
+      { q: "Wo stehen die Abfahrtszeiten von Bus und Zug?", options: ["In der Geldbörse", "Im Garten", "Auf dem Fahrplan", "In der Garage"], optionsAr: ["في المحفظة", "في الحديقة", "في جدول المواعيد", "في المرآب"], correct: 2, whyWrong: ["هذه المحفظة", "هذه الحديقة", "", "هذا المرآب"], typ: "wort" },
       { q: "Ein Markt, auf dem man alte Sachen kauft, ist ein ___.", options: ["Unfall", "Flohmarkt", "Fluss", "Gegenteil"], optionsAr: ["حادثة", "سوق المستعمل", "نهر", "العكس"], correct: 1, whyWrong: ["هذه حادثة", "", "هذا نهر", "هذا العكس"], typ: "wort" },
       { q: "Wo trägt man sein Bargeld und seine Karten?", options: ["Auf der Straße", "Im Fotoapparat", "An der Gabel", "In der Geldbörse"], optionsAr: ["في الشارع", "في الكاميرا", "على الشوكة", "في المحفظة"], correct: 3, whyWrong: ["هذا الشارع", "هذه الكاميرا", "هذه الشوكة", ""], typ: "wort" },
       { q: "Ein großes Problem zwischen zwei Autos im Verkehr ist ein ___.", options: ["Unfall", "Gerät", "Automat", "Gast"], optionsAr: ["حادثة", "جهاز", "ماكينة", "ضيف"], correct: 0, whyWrong: ["", "هذا جهاز", "هذه ماكينة", "هذا ضيف"], typ: "wort" },
@@ -559,7 +559,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأفعال غير المنفصلة vereinbaren (يتفق) و überweisen (يحوّل مالًا) لا تأخذ ge.", beispiele: [{ de: "Ich habe einen Termin vereinbart.", ar: "اتفقت على موعد." }, { de: "Er hat die Miete online überwiesen.", ar: "هو حوّل الإيجار عبر الإنترنت." }] },
-      { punktAr: "الفرق بين بار (bar - نقدًا) و mit Karte (بالكارت) و Kredit (قرض).", beispiele: [{ de: "Sie möchte einen kleinen Kredit nehmen.", ar: "هي تريد أن تأخذ قرضًا صغيرًا." }, { de: "Kann ich hier bar bezahlen?", ar: "ممكن أدفع نقدًا هنا؟" }] },
+      { punktAr: "الفرق بين بار (bar - نقدًا) و mit Karte (بالبطاقة) و Kredit (قرض).", beispiele: [{ de: "Sie möchte einen kleinen Kredit nehmen.", ar: "هي تريد أن تأخذ قرضًا صغيرًا." }, { de: "Kann ich hier bar bezahlen?", ar: "ممكن أدفع نقدًا هنا؟" }] },
       { punktAr: "الصفات القوية للرأي: wunderbar (رائع جداً) و furchtbar (فظيع جداً).", beispiele: [{ de: "Das Konzert war wirklich wunderbar!", ar: "الحفلة كانت فعلاً رائعة!" }, { de: "Das Wetter gestern war leider furchtbar.", ar: "الجو أمس كان فظيع للأسف." }] },
       { punktAr: "مقارنة كلمات البطاقة: die Karte، die Fahrkarte، die Postkarte، die Speisekarte.", beispiele: [{ de: "Ich schreibe eine Postkarte aus Ägypten.", ar: "أكتب بطاقة بريدية من مصر." }, { de: "Die Speisekarte liegt auf dem Tisch.", ar: "المنيو على الطاولة." }] },
     ],
@@ -753,7 +753,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعل المنفصل kennenlernen في المضارع: lernt kennen، وفي الماضي التام: hat kennengelernt.", beispiele: [{ de: "Ich lerne hier viele nette Leute kennen.", ar: "تتعرف هنا على أناس لطفاء كثيرين." }, { de: "Wir haben uns im Kurs kennengelernt.", ar: "تعرفنا على بعض في الدورة." }] },
       { punktAr: "الفرق بين kennen (يعرف شخص/مكان) و kennenlernen (يتعرف لأول مرة).", beispiele: [{ de: "Ich kenne diesen netten Freund schon lange.", ar: "أعرف هذا الصاحب اللطيف منذ زمن." }, { de: "Er möchte seine Nachbarin kennenlernen.", ar: "هو يريد أن يتعرف على جارته." }] },
-      { punktAr: "في الماضي التام لفعل heiraten نستخدم haben مع ge- في الآخر.", beispiele: [{ de: "Mein Bruder hat seine Partnerin geheiratet.", ar: "أخويا اتجوز شريكته." }, { de: "Sie haben im letzten Mai geheiratet.", ar: "هما تزوجا في مايو الماضي." }] },
+      { punktAr: "في الماضي التام لفعل heiraten نستخدم haben مع ge- في الآخر.", beispiele: [{ de: "Mein Bruder hat seine Partnerin geheiratet.", ar: "أخي اتجوز شريكته." }, { de: "Sie haben im letzten Mai geheiratet.", ar: "هما تزوجا في مايو الماضي." }] },
       { punktAr: "جمع أسماء العلاقات والملابس: Freunde، Freundinnen، Familien، Kleider.", beispiele: [{ de: "Die Kinder spielen im Kindergarten gern.", ar: "الأطفال يحبوا يلعبوا في الحضانة." }, { de: "Sie interessiert sich für Kultur und Kunst.", ar: "هي مهتمة بالثقافة والفن." }] },
     ],
     konjugation: [
@@ -815,7 +815,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "الفعل dauern يأخذ معاه وقت (eine Stunde، zwei Tage) ومعناه يستغرق.", beispiele: [{ de: "Die Fahrt dauert genau eine Stunde.", ar: "الرحلة تأخذ ساعة بالضبط." }, { de: "Wie lange dauert die Hochzeit?", ar: "ما الفرح يأخذ وقت قد؟" }] },
+      { punktAr: "الفعل dauern يأخذ معه وقت (eine Stunde، zwei Tage) ومعناه يستغرق.", beispiele: [{ de: "Die Fahrt dauert genau eine Stunde.", ar: "الرحلة تأخذ ساعة بالضبط." }, { de: "Wie lange dauert die Hochzeit?", ar: "ما الفرح يأخذ وقت قد؟" }] },
       { punktAr: "الفرق بين die Verspätung (التأخير) و pünktlich (في الموعد بالضبط).", beispiele: [{ de: "Der Zug hat zehn Minuten Verspätung.", ar: "القطار متأخر عشر دقائق." }, { de: "Wir kommen immer pünktlich zum Termin.", ar: "نصل دائمًا للميعاد في وقتنا." }] },
       { punktAr: "للسؤال عن التاريخ نقول Welches Datum...؟ أو Der Wievielte...؟", beispiele: [{ de: "Welches Datum ist heute eigentlich?", ar: "ما تاريخ اليوم أصلًا؟" }, { de: "Wir haben den zwölften März.", ar: "اليوم اثنا عشر مارس." }] },
       { punktAr: "كلمة Lust تأتي مع haben + auf + Akkusativ (لديك رغبة في...).", beispiele: [{ de: "Hast du Lust auf einen Kaffee?", ar: "هل لديك رغبة في قهوة؟" }, { de: "Ich habe große Lust auf Urlaub.", ar: "لديّ رغبة كبيرة في إجازة." }] },
@@ -828,7 +828,7 @@ export const KURS_A2: KursLektion[] = [
     fragen: [
       { q: "Wenn ein Bus zu spät kommt, hat er eine ___.", options: ["Verspätung", "Landschaft", "Hochzeit", "Freizeit"], optionsAr: ["تأخير", "منظر طبيعي", "فرح", "وقت فراغ"], correct: 0, whyWrong: ["", "هذا منظر طبيعي", "هذا الفرح", "هذا وقت الفراغ"], typ: "wort" },
       { q: "Das Gegenteil von 'spät kommen' ist ___ sein.", options: ["lustig", "krank", "müde", "pünktlich"], optionsAr: ["مضحك", "عيان", "تعبان", "في الموعد"], correct: 3, whyWrong: ["هذا مضحك", "هذا مريض", "هذه معناها متعب", ""], typ: "wort" },
-      { q: "Das Gegenteil von 'Wahrheit' ist eine ___.", options: ["Lampe", "Lüge", "Mail", "Löffel"], optionsAr: ["لمبة", "كدبة", "بريد إلكتروني", "معلقة"], correct: 1, whyWrong: ["هذه اللمبة", "", "هذا البريد الإلكتروني", "هذه الملعقة"], typ: "wort" },
+      { q: "Das Gegenteil von 'Wahrheit' ist eine ___.", options: ["Lampe", "Lüge", "Mail", "Löffel"], optionsAr: ["مصباح", "كدبة", "بريد إلكتروني", "معلقة"], correct: 1, whyWrong: ["هذه اللمبة", "", "هذا البريد الإلكتروني", "هذه الملعقة"], typ: "wort" },
       { q: "Eine große Party, wenn zwei Menschen heiraten, ist eine ___.", options: ["Termin", "Zeitschrift", "Zeitung", "Hochzeit"], optionsAr: ["موعد", "مجلة", "جريدة", "فرح/زفاف"], correct: 3, whyWrong: ["هذا الموعد", "هذه المجلة", "هذه الجريدة", ""], typ: "wort" },
       { q: "Der Kurs ___ von neun bis elf Uhr.", options: ["dauert", "dauern", "daure", "dauerst"], optionsAr: ["يستغرق (مفرد)", "مصدر/جمع", "تصريف أنا", "تصريف أنت"], correct: 0, whyWrong: ["", "Kurs مفرد فتأخذ dauert", "Kurs مفرد فتأخذ dauert", "Kurs مفرد فتأخذ dauert"], typ: "regel" },
       { q: "Ich habe heute große Lust ___ ein Eis.", options: ["mit", "bei", "auf", "in"], optionsAr: ["مع", "عند", "في (مع Lust)", "في (مكان)"], correct: 2, whyWrong: ["تعبير Lust haben يأخذ auf + Akkusativ", "تعبير Lust haben يأخذ auf + Akkusativ", "", "تعبير Lust haben يأخذ auf + Akkusativ"], typ: "regel" },
@@ -920,7 +920,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Sehr gerne! Wir feiern ein großes Fest mit guter Musik im Park.", ar: "بكل سرور! سنقيم حفلًا كبيرًا بموسيقى جميلة في الحديقة." },
         { speaker: "A", de: "Toll! Ist das wie ein kleines Festival?", ar: "رائع! هذا مثل مهرجان صغير؟" },
         { speaker: "B", de: "Genau! Mein Hobby ist Sport, also gehen wir auch zum Sportplatz.", ar: "بالضبط! هوايتي الرياضة، لذلك سنذهب إلى الملعب أيضًا." },
-        { speaker: "A", de: "Mein Bruder ist sehr sportlich. Er schwimmt jede Woche im Schwimmbad.", ar: "أخويا رياضي جداً. يعوم كل أسبوع في حمام السباحة." },
+        { speaker: "A", de: "Mein Bruder ist sehr sportlich. Er schwimmt jede Woche im Schwimmbad.", ar: "أخي رياضي جداً. يعوم كل أسبوع في حمام السباحة." },
         { speaker: "B", de: "Super! Er ist sogar in einem Verein und hat oft Training.", ar: "ممتاز! هو حتى في نادٍ وعنده تمرين كثير." },
         { speaker: "A", de: "Habt ihr am Sonntag Lust auf Kino, Theater oder ein Museum?", ar: "عندكم مزاج يوم الأحد لسينما أو مسرح أو متحف؟" },
         { speaker: "B", de: "Super Idee! Vergiss bitte deinen Müll nach dem Fest nicht!", ar: "فكرة ممتازة! متنساش تلم زبالتك بعد الحفلة!" },
@@ -956,7 +956,7 @@ export const KURS_A2: KursLektion[] = [
     fragen: [
       { q: "Ein Ort, an dem man alte Bilder und Geschichte sieht, ist ein ___.", options: ["Motorroller", "Sportplatz", "Müll", "Museum"], optionsAr: ["اسكوتر", "ملعب رياضي", "زبالة", "متحف"], correct: 3, whyWrong: ["هذا سكوتر", "هذا ملعب", "هذه القمامة", ""], typ: "wort" },
       { q: "Eine Gruppe von Menschen mit demselben Hobby oder Sport ist ein ___.", options: ["Verein", "Festival", "Kino", "Mode"], optionsAr: ["نادي/جمعية", "مهرجان", "سينما", "موضة"], correct: 0, whyWrong: ["", "هذا مهرجان", "هذه سينما", "هذه موضة"], typ: "wort" },
-      { q: "Das Papier, das man nach einer Party wegwirft, ist der ___.", options: ["Mütze", "Müll", "Moment", "Natur"], optionsAr: ["طاقية", "الزبالة", "لحظة", "طبيعة"], correct: 1, whyWrong: ["هذه قبعة", "", "هذه لحظة", "هذه طبيعة"], typ: "wort" },
+      { q: "Das Papier, das man nach einer Party wegwirft, ist der ___.", options: ["Mütze", "Müll", "Moment", "Natur"], optionsAr: ["طاقية", "القمامة", "لحظة", "طبيعة"], correct: 1, whyWrong: ["هذه قبعة", "", "هذه لحظة", "هذه طبيعة"], typ: "wort" },
       { q: "Eine Veranstaltung mit viel Live-Musik ist ein ___.", options: ["Konzert", "Mädchen", "Fußball", "Training"], optionsAr: ["حفلة موسيقية", "بنت", "كورة قدم", "تمرين"], correct: 0, whyWrong: ["", "هذه بنت", "هذه كرة قدم", "هذا تمرين"], typ: "wort" },
       { q: "Mein Bruder ___ heute im Schwimmbad geschwommen.", options: ["sind", "war", "hat", "ist"], optionsAr: ["جمع", "ماضي بسيط", "يمتلك", "يكون (مع الحركة)"], correct: 3, whyWrong: ["schwimmen يأخذ sein في الماضي التام", "schwimmen يأخذ sein في الماضي التام", "schwimmen يأخذ sein في الماضي التام", ""], typ: "regel" },
       { q: "Wir haben das Fest zusammen im Park ___.", options: ["feiert", "feierte", "gefeiert", "feiern"], optionsAr: ["مضارع", "ماضي بسيط", "احتفلنا (التصريف الثالث)", "مصدر"], correct: 2, whyWrong: ["المضارع التام يحتاج Partizip II", "المضارع التام يحتاج Partizip II", "", "المضارع التام يحتاج Partizip II"], typ: "regel" },
@@ -1008,7 +1008,7 @@ export const KURS_A2: KursLektion[] = [
     ],
     abschnitte: [
       { punktAr: "الأماكن العامة في المدينة: das Rathaus (البلدية)، die Bibliothek (المكتبة)، die Kirche (الكنيسة).", beispiele: [{ de: "Die Bibliothek hat bis acht Uhr offen.", ar: "المكتبة مفتوحة حتى الساعة الثامنة." }, { de: "Der große Platz liegt vor dem Rathaus.", ar: "الميدان الكبير قدام البلدية." }] },
-      { punktAr: "فعل parken يأخذ haben في الماضي التام: hat geparkt.", beispiele: [{ de: "Wir haben das Auto im Parkhaus geparkt.", ar: "ركنا العربية في الجراج." }, { de: "Wo hast du deinen Wagen geparkt?", ar: "ركنت عربيتك أين؟" }] },
+      { punktAr: "فعل parken يأخذ haben في الماضي التام: hat geparkt.", beispiele: [{ de: "Wir haben das Auto im Parkhaus geparkt.", ar: "ركنا العربية في المرآب." }, { de: "Wo hast du deinen Wagen geparkt?", ar: "ركنت عربيتك أين؟" }] },
       { punktAr: "الفرق بين der Eingang (المدخل) و der Ausgang (المخرج).", beispiele: [{ de: "Der Eingang ist hier ganz vorne.", ar: "المدخل هنا في الأمام تمامًا." }, { de: "Bitte benutzen Sie den Ausgang links.", ar: "من فضلك استخدم المخرج الذي على اليسار." }] },
       { punktAr: "في الأوراق الرسمية والبريد نحتاج: das Paket، die Postleitzahl، der Pass، das Papier.", beispiele: [{ de: "Das Paket liegt schon bei der Post.", ar: "الطرد موجود في مكتب البريد بالفعل." }, { de: "Hast du eine Notiz mit dem Ort?", ar: "هل معك ملاحظة فيها المكان؟" }] },
     ],
@@ -1138,7 +1138,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "للتعبير عن الخوف نستخدم Angst haben vor + Dativ.", beispiele: [{ de: "Er hat Angst vor der schweren Prüfung.", ar: "هو خايف من الامتحان الصعب." }, { de: "Ich habe keine Angst vor Problemen.", ar: "معنديش خوف من المشاكل." }] },
       { punktAr: "الفعل المنعكس sich ärgern يأخذ über + Akkusativ (يضايق من...).", beispiele: [{ de: "Sie ärgert sich über die Verspätung.", ar: "هي متضايقة من التأخير." }, { de: "Der Fehler hat ihn sehr geärgert.", ar: "الغلطة ضايقته جداً." }] },
       { punktAr: "الصفات المتضادة للمشاعر: glücklich (سعيد) عكس traurig (حزين)، و ruhig (هادئ) عكس nervös (متوتر).", beispiele: [{ de: "Nach der Reparatur bin ich glücklich.", ar: "بعد التصليح أنا مسرور." }, { de: "Diese Aufgabe ist leider sehr schwierig.", ar: "هذا التمرين للأسف صعب جدًا." }] },
-      { punktAr: "الصفات المنتهية بـ -ig: traurig، ruhig، schwierig، wichtig.", beispiele: [{ de: "Deine Meinung ist hier sehr wichtig.", ar: "رأيك مهم جداً هنا." }, { de: "Das Kind sitzt ruhig im Raum.", ar: "الطفل قاعد هادئ في الأوضة." }] },
+      { punktAr: "الصفات المنتهية بـ -ig: traurig، ruhig، schwierig، wichtig.", beispiele: [{ de: "Deine Meinung ist hier sehr wichtig.", ar: "رأيك مهم جداً هنا." }, { de: "Das Kind sitzt ruhig im Raum.", ar: "الطفل قاعد هادئ في الغرفة." }] },
     ],
     konjugation: [
       { verb: "ärgern", ich: "ärgere", du: "ärgerst", er: "ärgert", wir: "ärgern", ihr: "ärgert", sie: "ärgern" },
@@ -1173,7 +1173,7 @@ export const KURS_A2: KursLektion[] = [
         bild: "/szenen/a2-19a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo Mona! Wann bist du gestern Abend in Berlin angekommen?", ar: "أهلاً يا منى! وصلتي برلين متى أمس ليلًا؟" },
-        { speaker: "B", de: "Ich bin um acht Uhr gekommen. Mein Bruder hat mich vom Bahnhof abgeholt.", ar: "وصلت الساعة ثمانية. أخويا جابني من المحطة." },
+        { speaker: "B", de: "Ich bin um acht Uhr gekommen. Mein Bruder hat mich vom Bahnhof abgeholt.", ar: "وصلت الساعة ثمانية. أخي جابني من المحطة." },
         { speaker: "A", de: "Super! Hast du deine alten Papiere schon beim Amt abgegeben?", ar: "ممتاز! هل سلمتِ أوراقك القديمة في المصلحة بالفعل؟" },
         { speaker: "B", de: "Ja, ich habe alles abgegeben. Der Beamte hat mir alles gut erklärt.", ar: "نعم، سلمت كل شيء. الموظف شرح لي كل شيء جيدًا." },
         { speaker: "A", de: "Hast du viel Geld für die neue Wohnung ausgegeben?", ar: "هل صرفتِ مالًا كثيرًا على الشقة الجديدة؟" },
@@ -1249,7 +1249,7 @@ export const KURS_A2: KursLektion[] = [
       },
       {
         titelDe: "Aufräumen",
-        titelAr: "الحوار ٢ — ترتيب الأوضة",
+        titelAr: "الحوار ٢ — ترتيب الغرفة",
         bild: "/szenen/a2-20b.webp",
         zeilen: [
         { speaker: "A", de: "Wo hast du meine Brille gelegt?", ar: "حطيت نضارتي أين؟" },
