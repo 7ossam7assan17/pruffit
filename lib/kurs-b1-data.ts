@@ -4863,7 +4863,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ich muss aber noch mein Zimmer aufräumen und eine wichtige Aufgabe für den Kurs machen.",
-          "ar": "لكن ما زال عليّ أن أرتّب غرفتي وأنجز مهمة مهمة للدورة."
+          "ar": "لكن ما زال عليّ أن أرتّب غرفتي وأنجز مهمة أخرى للدورة."
         },
         {
           "speaker": "B",
