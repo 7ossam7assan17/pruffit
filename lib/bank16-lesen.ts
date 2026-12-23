@@ -3095,7 +3095,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Nur im Büro gegenüber an der Kasse"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يتم الدفع فقط بالبطاقة أو الهاتف على الشاشة، دون نقد.",
+        "explanation_ar": "يتم الدفع فقط بدون نقد بالبطاقة أو الهاتف على الشاشة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

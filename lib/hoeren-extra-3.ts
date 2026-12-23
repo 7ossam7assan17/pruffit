@@ -93,7 +93,7 @@ export const TEXTS_EXTRA_3: HoerenText[] = [
         question: "Die Besichtigung findet früher statt als geplant.",
         options: ["Richtig", "Falsch"], optionsAr: ["صح", "خطأ"],
         correctIndex: 0,
-        explanation_ar: "صح — المهتم يأتي الساعة 10 بدل 14.",
+        explanation_ar: "صح — الشخص المهتم يأتي الساعة 10 بدل 14.",
       },
       {
         id: "x4-b1-4-b",
