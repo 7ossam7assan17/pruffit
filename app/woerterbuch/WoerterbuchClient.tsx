@@ -34,7 +34,7 @@ const SUGGESTIONS = ["Termin", "Wohnung", "Bewerbung", "Verspätung", "Behörde"
 // platform's own dictionary.
 const TOPICS: { title: string; words: string[] }[] = [
   { title: "العمل", words: ["Bewerbung", "Ausbildung", "Vertrag", "Termin"] },
-  { title: "السكن والفلوس", words: ["Miete", "Rechnung", "Konto", "Versicherung"] },
+  { title: "السكن والنقود", words: ["Miete", "Rechnung", "Konto", "Versicherung"] },
   { title: "المدينة والبيئة", words: ["Umwelt", "Verkehr", "Nachbar", "Krankmeldung"] },
 ];
 

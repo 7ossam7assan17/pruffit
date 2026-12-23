@@ -521,7 +521,7 @@ export const KURS_A2: KursLektion[] = [
     id: "a2-09",
     slug: "a2-09-geld-und-bank",
     nummer: 9,
-    titelAr: "البنك والفلوس",
+    titelAr: "البنك والنقود",
     titelDe: "Geld und Bank",
     kern: ["Bank", "Fahrkarte", "Karte", "Konto", "Kredit", "Postkarte", "Speisekarte", "bar", "furchtbar", "sparen", "vereinbaren", "sparen", "vereinbaren", "vereinbaren", "wunderbar", "überweisen", "überweisen", "Geschenk", "Geschirr", "Gesicht"],
     extra: ["Gespräch", "Gesundheit", "Getränk", "Gewitter", "Gitarre", "Glas", "Gleis", "Grippe", "Gruppe", "Gruß"],
