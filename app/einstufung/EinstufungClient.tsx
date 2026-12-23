@@ -252,12 +252,12 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 </p>
                 <ul className="text-xs text-slate-500 space-y-2 mb-4">
                   <li>• خمسة عشر سؤالًا بالضبط، أو عشر دقائق، أيهما أقرب.</li>
-                  <li>• لا يوجد شرح أثناء الأسئلة، وفي الآخر ترى كل سؤال وإجابته الصحيحة.</li>
+                  <li>• لا يوجد شرح أثناء الأسئلة، وفي النهاية ترى كل سؤال وإجابته الصحيحة.</li>
                   <li>• الحكم على أساس إجاباتك نفسها، لا على تخمين.</li>
                 </ul>
                 {stored && (
                   <p className="text-xs bg-slate-50 border border-slate-200 rounded-lg p-2 mb-4">
-                    آخر مرة عملته: مستواك كان{" "}
+                    آخر مرة أجريته: مستواك كان{" "}
                     <span dir="ltr" className="font-bold">{stored.level}</span> ({stored.correct}/{stored.total}).
                   </p>
                 )}
@@ -358,11 +358,11 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                   ))}
                 </ul>
               ) : (
-                <p className="text-sm text-slate-600">لا أخطاء في الأسئلة التي جاءتك — جرّب الاختبار مرة أخرى لنرى أعمق.</p>
+                <p className="text-sm text-slate-600">لا أخطاء في الأسئلة التي وردت عليك — جرّب الاختبار مرة أخرى لـرى أعمق.</p>
               )}
               <p className="text-xs text-slate-400 mt-2">
-                هذه النقط جاءت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
-                {verdict.weakTopics.length > 5 && ` ومعه ${verdict.weakTopics.length - 5} نقط أخرى بعد هذه الخمسة.`}
+                هذه النقاط وردت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
+                {verdict.weakTopics.length > 5 && ` ومعه ${verdict.weakTopics.length - 5} نقاط أخرى بعد هذه الخمسة.`}
               </p>
             </div>
 
@@ -398,7 +398,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
             </div>
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-              <h2 className="font-bold mb-4">الأسئلة التي جاءتك</h2>
+              <h2 className="font-bold mb-4">الأسئلة التي وردت عليك</h2>
               <ul className="space-y-2">
                 {answers.map((answer, index) => {
                   const question = bank.find((item) => item.id === answer.id);

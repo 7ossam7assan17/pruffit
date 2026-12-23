@@ -453,7 +453,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man kann die Größe messen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تقدر تقيس ضغط الدم مجانًا.",
+        "explanation_ar": "يمكنك قياس ضغط الدم مجانًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -2659,7 +2659,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es gibt nur Texte auf Französisch"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في مساعدة موجودة تقدر ترد وتساعد باللغة العربية.",
+        "explanation_ar": "هناك مساعدة متاحة تستطيع الرد والمساعدة باللغة العربية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -2939,7 +2939,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man kann sie telefonisch reservieren"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تقدر تطلب يحجزولك عيش للبيت بالهاتف.",
+        "explanation_ar": "يمكنك أن تطلب توصيل الخبز إلى المنزل بالهاتف.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]

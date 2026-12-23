@@ -605,7 +605,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         key: "sprechen",
         points: null,
         detail: "المحادثة مؤجلة",
-        note: "تقدر ترجعها في أي وقت من صفحة الامتحان من غير ما تخسر باقي الأقسام",
+        note: "يمكنك الرجوع إليها في أي وقت من صفحة الامتحان دون أن تخسر باقي الأقسام",
       },
     ]);
     setStage("report");
@@ -874,7 +874,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           <p className="mt-2 text-xs text-slate-500">{plan.source}</p>
           {access && access.plan === "free" && (
             <p className="mt-4 rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
-              الامتحان الكامل للمشتركين. من غير اشتراك تقدر تتدرب على كل جزء لوحده من صفحات القراءة والاستماع
+              الامتحان الكامل للمشتركين. بدون اشتراك يمكنك التدرب على كل جزء بمفرده من صفحات القراءة والاستماع
               والكتابة.
             </p>
           )}

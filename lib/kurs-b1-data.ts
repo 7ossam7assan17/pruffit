@@ -2929,7 +2929,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kannst du dir die Zimmer heute Abend ansehen?",
-          "ar": "تقدر تشوف الأوض اليوم ليلًا؟"
+          "ar": "هل يمكنك معاينة الغرفة اليوم مساءً؟"
         },
         {
           "speaker": "B",
@@ -4372,7 +4372,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Manchmal muss man zuerst das alte Gerät neu starten, bevor man die Daten speichern kann.",
-          "ar": "أحيانًا يجب أولًا إعادة تشغيل الجهاز القديم قبل أن تقدر تحفظ البيانات."
+          "ar": "أحيانًا يجب أولًا إعادة تشغيل الجهاز القديم قبل أن تتمكن من حفظ البيانات."
         },
         {
           "speaker": "A",

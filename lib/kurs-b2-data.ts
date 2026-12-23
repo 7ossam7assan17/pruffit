@@ -3466,7 +3466,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kannst du das verbinden?",
-          "ar": "تقدر تربطهم؟"
+          "ar": "هل يمكنك ربطهم؟"
         },
         {
           "speaker": "B",

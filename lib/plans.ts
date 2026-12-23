@@ -21,7 +21,7 @@ export const PLANS: Plan[] = [
     nameDe: "Monatlich",
     priceEGP: 199,
     days: 30,
-    noteAr: "أقل التزام، وتقدر توقف في أي وقت.",
+    noteAr: "أقل التزام، ويمكنك الإيقاف في أي وقت.",
   },
   {
     id: "quarterly",

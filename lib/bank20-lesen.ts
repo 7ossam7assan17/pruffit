@@ -467,7 +467,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "An Frau Roth"
         ],
         "correctIndex": 2,
-        "explanation_ar": "النص يقول تقدر تكتب للسيدة روت.",
+        "explanation_ar": "النص يقول إنه يمكنك أن تكتب إلى السيدة روت.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -1357,7 +1357,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Rund um die Uhr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في الخارج تقدر تشتري طوابع طول اليوم (٢٤ ساعة).",
+        "explanation_ar": "في الخارج يمكنك شراء الطوابع طوال اليوم (٢٤ ساعة).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]

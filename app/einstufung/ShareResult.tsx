@@ -65,11 +65,11 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
 
     ctx.font = "bold 70px Cairo, system-ui, sans-serif";
     ctx.fillStyle = "#ffffff";
-    ctx.fillText(`${correct} من ${total} صح`, 540, 930);
+    ctx.fillText(`${correct} من ${total} صحيحة`, 540, 930);
 
     ctx.font = "44px Cairo, system-ui, sans-serif";
     ctx.fillStyle = "rgba(255,255,255,0.75)";
-    ctx.fillText("جرّبه مجانًا من غير تسجيل", 540, 1080);
+    ctx.fillText("جرّبه مجانًا دون تسجيل", 540, 1080);
 
     ctx.fillStyle = "#ffffff";
     ctx.font = "bold 56px Cairo, system-ui, sans-serif";
@@ -105,7 +105,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     link.download = `pruffit-${level}.png`;
     link.click();
     URL.revokeObjectURL(url);
-    setNote("الصورة اتحملت — تقدر تبعتها في واتساب أو تليجرام.");
+    setNote("تم تنزيل الصورة — يمكنك إرسالها في واتساب أو تليجرام.");
   }, [draw, level]);
 
   const copyLink = useCallback(async () => {

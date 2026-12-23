@@ -314,7 +314,7 @@ export default function FortschrittClient() {
 
             <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
               <h2 className="font-bold mb-2">جاهزيتك لكل مستوى</h2>
-              <p className="text-xs text-slate-500 mb-4">نفس الحساب، لكن على نتايج كل مستوى لوحده.</p>
+              <p className="text-xs text-slate-500 mb-4">نفس الحساب، لكن على نتائج كل مستوى على حدة.</p>
               <div className="space-y-2">
                 {(["B1", "B2"] as const).map((level) => {
                   const stat = levelStats[level];

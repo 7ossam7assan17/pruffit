@@ -8,7 +8,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0002", wort: "ihr", arabisch: "أنتم (لجمع المخاطبين)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0002", beispiel: "Woher kommt ihr?", beispielAr: "من أين أنتم؟" },
   { id: "gb9-w-a1-0004", wort: "sie", arabisch: "هي / هم", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0004", beispiel: "Sie kommt aus Kairo.", beispielAr: "هي من القاهرة." },
   { id: "gb9-w-a1-0005", wort: "mich", arabisch: "ـني / إياي (مفعول به للمتكلم)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0005", beispiel: "Kennst du mich?", beispielAr: "تعرفني؟" },
-  { id: "gb9-w-a1-0006", wort: "mir", arabisch: "لي / ـلي (مفعول غير مباشر)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0006", beispiel: "Kannst du mir helfen?", beispielAr: "تقدر تساعدني؟" },
+  { id: "gb9-w-a1-0006", wort: "mir", arabisch: "لي / ـلي (مفعول غير مباشر)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0006", beispiel: "Kannst du mir helfen?", beispielAr: "هل يمكنك مساعدتي؟" },
   { id: "gb9-w-a1-0007", wort: "uns", arabisch: "نا / إيانا (مفعول به للجمع)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0007", beispiel: "Hilf uns bitte!", beispielAr: "ساعدنا من فضلك!" },
   { id: "gb9-w-a1-0008", wort: "euch", arabisch: "إياكم (مفعول به لجمع المخاطب)", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0008", beispiel: "Ich sehe euch morgen.", beispielAr: "سأراكم غدًا." },
   { id: "gb9-w-a1-0009", wort: "null", arabisch: "صفر", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0009", beispiel: "Null Grad sind kalt.", beispielAr: "صفر درجة برودة." },

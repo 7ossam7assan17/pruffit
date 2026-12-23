@@ -3195,7 +3195,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Einen Monat später kommen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تقدر تدي مكانك لشخص آخر من غير أي مصاريف زيادة.",
+        "explanation_ar": "يمكنك أن تمنح مكانك لشخص آخر دون أي مصاريف إضافية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

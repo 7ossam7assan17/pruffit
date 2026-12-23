@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       <ul className="mt-2 list-disc pr-6">
         <li>لو عملت حساب: البريد إلكتروني وكلمة السر (كلمة السر محفوظة مشفّرة عند مزوّد الحسابات، ولا نراها).</li>
         <li>ما تكتبه في التصحيح، والتصحيح نفسه، والدرجة.</li>
-        <li>بطاقات المراجعة، ونتايج التمارين، وتقدّمك في الخطة.</li>
+        <li>بطاقات المراجعة، ونتائج التمارين، وتقدّمك في الخطة.</li>
         <li>عدد الزيارات لكل صفحة، من غير أي بيانات شخصية (لا نسجل الاسم ولا الجهاز ولا الموقع).</li>
       </ul>
       <p className="mt-4">
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
         <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-sky-700 hover:underline">
           hossam.h.abdullah@gmail.com
         </a>{" "}
-        وسنمسح الحساب والنتائج المرتبطة به. وتقدر في أي وقت تمسح بيانات المتصفح بنفسك.
+        وسنمسح الحساب والنتائج المرتبطة به. ويمكنك في أي وقت مسح بيانات المتصفح بنفسك.
       </p>
 
       <h2 className="mt-8 text-lg font-semibold text-slate-900">ملفات تعريف الارتباط</h2>

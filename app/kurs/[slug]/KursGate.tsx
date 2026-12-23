@@ -36,7 +36,7 @@ export default function KursGate({
         <p className="text-sm font-bold text-slate-900">مستوى {level} مغلق</p>
         <p className="mt-2 text-sm leading-7 text-slate-600">
           المستوى يُفتح حين تجتاز امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}. كل دروس المستوى الذي اجتزته
-          مفتوحة، فتقدر ترجع لأي درس فيهم.
+          مفتوحة، فيمكنك الرجوع إلى أي درس منها.
         </p>
         <Link
           href={`/kurs/pruefung/${(vorheriges ?? "a1").toLowerCase()}`}
