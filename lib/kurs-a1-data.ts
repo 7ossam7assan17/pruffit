@@ -903,7 +903,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Guten Tag. Ich brauche einen Termin.", ar: "طاب نهارك. أحتاج موعدًا." },
         { speaker: "A", de: "Wann passt es Ihnen?", ar: "متى يناسب حضرتك؟" },
         { speaker: "B", de: "Am Dienstag um zehn.", ar: "الثلاث الساعة عشرة." },
-        { speaker: "A", de: "Der ist leider voll. Um elf?", ar: "للأسف مليان. إحداشر؟" },
+        { speaker: "A", de: "Der ist leider voll. Um elf?", ar: "للأسف مليان. أحد عشر؟" },
         { speaker: "B", de: "Ja, elf ist gut.", ar: "نعم، الحادية عشرة مناسبة." },
         { speaker: "A", de: "Wie ist Ihr Name?", ar: "ما اسم حضرتك؟" },
         { speaker: "B", de: "Hassan. Bis Dienstag!", ar: "حسن. أشوفكم الثلاث!" },

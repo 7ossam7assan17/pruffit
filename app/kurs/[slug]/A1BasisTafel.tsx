@@ -39,7 +39,7 @@ const ZAHLEN: { de: string; ar: string }[] = [
   { de: "acht", ar: "ثمانية" },
   { de: "neun", ar: "تسعة" },
   { de: "zehn", ar: "عشرة" },
-  { de: "elf", ar: "إحداشر" },
+  { de: "elf", ar: "أحد عشر" },
   { de: "zwölf", ar: "اثنا عشر" },
   { de: "dreizehn", ar: "ثلاثة عشر" },
   { de: "vierzehn", ar: "أربعة عشر" },
