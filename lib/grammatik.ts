@@ -500,7 +500,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1/B2",
     kurz_ar: "als لحاجة حصلت مرة واحدة في الماضي، wenn للتكرار أو المستقبل أو الشرط.",
     beispiele: [
-      { de: "Als ich klein war, wohnten wir in Kairo.", ar: "لما كنت صغير كنا ساكنين في القاهرة." },
+      { de: "Als ich klein war, wohnten wir in Kairo.", ar: "حين كنت صغيرًا كنا نسكن في القاهرة." },
       { de: "Wenn es regnet, bleibe ich zu Hause.", ar: "لو تمطر بقعد في البيت." },
     ],
     uebungen: [

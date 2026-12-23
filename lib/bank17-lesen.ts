@@ -3858,7 +3858,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كاتيا تسمح بتلاتين دقيقة كحد أقصى أيام الأسبوع بعد الواجب.",
+        "explanation_ar": "تسمح كاتيا بثلاثين دقيقة كحد أقصى أيام الأسبوع بعد الواجب.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -2038,7 +2038,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Und was kostet der Beitrag?",
-          "ar": "والقسط بكام؟"
+          "ar": "والقسط بكم؟"
         },
         {
           "speaker": "B",
@@ -9106,7 +9106,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Durch die gestörte Lieferkette und die allgemeine Preissteigerung hat sich unser Konsumverhalten spürbar verändert.",
-          "ar": "بسبب تعطل سلسلة التوريد وارتفاع الأسعار العام، سلوكنا الاستهلاكي اتغير بشكل ملحوظ."
+          "ar": "بسبب تعطل سلسلة التوريد وارتفاع الأسعار العام، تغيّر سلوكنا الاستهلاكي بشكل ملحوظ."
         },
         {
           "speaker": "B",

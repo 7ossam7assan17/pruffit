@@ -40,7 +40,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "b1-03", level: "B1", nummer: 3, titelDe: "Veränderungen", titelAr: "تغييرات" },
   { id: "b1-04", level: "B1", nummer: 4, titelDe: "Arbeitswelt", titelAr: "عالم العمل" },
   { id: "b1-05", level: "B1", nummer: 5, titelDe: "Umweltfreundlich?", titelAr: "صديق للبيئة؟" },
-  { id: "b1-06", level: "B1", nummer: 6, titelDe: "Blick nach vorn", titelAr: "نظرة لقدام" },
+  { id: "b1-06", level: "B1", nummer: 6, titelDe: "Blick nach vorn", titelAr: "نظرة إلى الأمام" },
   { id: "b1-07", level: "B1", nummer: 7, titelDe: "Zwischenmenschliches", titelAr: "العلاقات بين الناس" },
   { id: "b1-08", level: "B1", nummer: 8, titelDe: "Rund um Körper und Geist", titelAr: "حول الجسم والعقل" },
   { id: "b1-09", level: "B1", nummer: 9, titelDe: "Kunststücke", titelAr: "أشياء فنية" },

@@ -2801,7 +2801,7 @@ export const KURS_B1: KursLektion[] = [
           "لا تريد أن تنتظر عند الإشارة",
           "ترى أيضًا أن التدريب الإضافي جيد",
           "نسيت الدرجة",
-          "معندهاش مدرّس"
+          "ليس لديها مدرّس"
         ],
         "correct": 1,
         "whyWrong": [
@@ -4905,7 +4905,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was kosten sie?",
-          "ar": "بكام؟"
+          "ar": "بكم؟"
         },
         {
           "speaker": "B",
