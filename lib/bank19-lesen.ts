@@ -2307,7 +2307,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Gar nichts dazu sagen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تكتب العطل على الورقة الحمرا المتعلقة على الباب.",
+        "explanation_ar": "تكتب العطل على الورقة الحمراء المعلقة على الباب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

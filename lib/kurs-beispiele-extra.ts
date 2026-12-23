@@ -44,7 +44,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Ich arbeite als Ingenieur bei einer großen Firma.", ar: "أنا أعمل مهندسًا في شركة كبيرة." }],
     1: [{ de: "Er lernt Deutsch bei einer Privatlehrerin.", ar: "هو يتعلم الألمانية عند مدرسة خصوصية." }],
     2: [{ de: "Darf ich Ihnen meine Chefin vorstellen?", ar: "ممكن أعرّف حضرتك بمديرتي؟" }],
-    3: [{ de: "Kannst du mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }],
+    3: [{ de: "Kannst du mir bitte helfen?", ar: "هل يمكنك مساعدتي لو سمحت؟" }],
   },
   "a1-07": {
     0: [{ de: "Der Deutschkurs fängt nächste Woche an.", ar: "دورة الألمانية يبدأ الأسبوع القادم." }],
@@ -98,7 +98,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Gehen Sie hier rechts.", ar: "اتجه يمينًا من هنا." }],
     1: [{ de: "Die Toilette ist oben im ersten Stock.", ar: "الحمام فوق في الدور الأول." }],
     2: [{ de: "Das Café liegt zwischen dem Kino und der Schule.", ar: "المقهى بين السينما والمدرسة." }],
-    3: [{ de: "Kannst du das bitte wiederholen?", ar: "ممكن تعيدها لو سمحت؟" }],
+    3: [{ de: "Kannst du das bitte wiederholen?", ar: "هل يمكنك إعادتها لو سمحت؟" }],
   },
   "a1-16": {
     0: [{ de: "Bitte füllen Sie das Formular aus.", ar: "لو سمحت املأ الاستمارة." }],

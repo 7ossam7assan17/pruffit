@@ -1178,7 +1178,7 @@ export const KURS_A2: KursLektion[] = [
         { speaker: "B", de: "Ja, ich habe alles abgegeben. Der Beamte hat mir alles gut erklärt.", ar: "نعم، سلمت كل شيء. الموظف شرح لي كل شيء جيدًا." },
         { speaker: "A", de: "Hast du viel Geld für die neue Wohnung ausgegeben?", ar: "هل صرفتِ مالًا كثيرًا على الشقة الجديدة؟" },
         { speaker: "B", de: "Leider ja! Ich habe aber auch Hilfe von Freunden bekommen.", ar: "للأسف نعم! أخذت مساعدة من أصحابي أيضًا." },
-        { speaker: "A", de: "Kannst du bitte das Fenster aufmachen und das Licht anmachen?", ar: "ممكن تفتحي الشباك وتولّعي النور لو سمحتي؟" },
+        { speaker: "A", de: "Kannst du bitte das Fenster aufmachen und das Licht anmachen?", ar: "هل يمكنك فتح الشباك وتولّعي النور لو سمحتي؟" },
         { speaker: "B", de: "Gut! Ich habe versucht, eine gute Lösung zu finden.", ar: "تمام! حاولت أن أجد حلًا جيدًا." },
       ],
       },

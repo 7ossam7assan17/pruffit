@@ -50,7 +50,7 @@ export const WORTBILDER_UMWELT = makeWortbilder("umwelt", [
   ["abholzung", "Abholzung", "die", "Abholzungen", "قطع الأشجار", "B2", "Die Abholzung zerstört ganze Wälder.", "قطع الأشجار يدمّر غابات كاملة."],
   ["duerre", "Dürre", "die", "Dürren", "جفاف", "B2", "Die Dürre hat die Ernte verdorben.", "الجفاف بوّظ المحصول."],
   ["ueberschwemmung", "Überschwemmung", "die", "Überschwemmungen", "فيضان", "B2", "Nach dem Regen gab es eine Überschwemmung.", "بعد المطر حصل فيضان."],
-  ["verpackung", "Verpackung", "die", "Verpackungen", "تغليف", "B1", "Die Verpackung kann man wiederverwerten.", "التغليف ممكن يتعاد استخدامه."],
+  ["verpackung", "Verpackung", "die", "Verpackungen", "تغليف", "B1", "Die Verpackung kann man wiederverwerten.", "التغليف يمكن إعادة استخدامه."],
   ["mehrweg", "Mehrweg", "das", "-", "عبوة تُعاد استخدامها", "B1", "Mehrweg ist besser als Einweg.", "العبوة التي تُعاد أفضل من التي تُرمى."],
   ["emission", "Emission", "die", "Emissionen", "انبعاثات", "B2", "Die Emissionen sind seit 2020 gesunken.", "الانبعاثات قلت من ٢٠٢٠."],
   ["tierschutz", "Tierschutz", "der", "-", "الرفق بالحيوان", "B1", "Tierschutz beginnt beim Einkauf.", "الرفق بالحيوان يبدأ من وقت الشراء."],

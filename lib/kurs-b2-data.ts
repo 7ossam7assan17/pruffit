@@ -1505,7 +1505,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Stimmt, die Behörde hat ja eine Auskunftspflicht, aber ohne vollständige Unterlagen droht die Einspruchsfrist.",
-          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، لكن من غير ورق كامل ممكن تحتاج تتابع مهلة الاعتراض."
+          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، لكن من غير ورق كامل قد تحتاج إلى متابعة مهلة الاعتراض."
         },
         {
           "speaker": "A",
@@ -7829,7 +7829,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Wegen Lärm oder Schimmel ist eine Mietminderung möglich.",
-            "ar": "بسبب الدوشة أو العفن ممكن يحصل تخفيض للإيجار."
+            "ar": "بسبب الدوشة أو العفن قد يحدث تخفيض للإيجار."
           }
         ]
       }

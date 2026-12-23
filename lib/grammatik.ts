@@ -382,7 +382,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "للأمنيات والافتراضات والأدب: hätte, wäre, würde + مصدر.",
     beispiele: [
       { de: "Wenn ich Zeit hätte, würde ich mehr lesen.", ar: "لو كان عندي وقت لكنت قرأت أكثر." },
-      { de: "Könnten Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" },
+      { de: "Könnten Sie mir bitte helfen?", ar: "هل يمكنك مساعدتي لو سمحت؟" },
     ],
     uebungen: [
       u("konj2-1", "Wenn ich Zeit ___, würde ich mehr lesen.", ["habe", "hätte", "haben"], 1, "شرط غير حقيقي: hätte."),
@@ -654,7 +654,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "müssen وkönnen وdürfen وsollen + مصدر تعبر عن افتراض لا قدرة: Er muss krank sein = غالبًا مريض.",
     beispiele: [
       { de: "Er muss den Zug verpasst haben.", ar: "غالبًا القطار فاته." },
-      { de: "Sie könnte im Stau stehen.", ar: "ممكن تكون في الازدحام." },
+      { de: "Sie könnte im Stau stehen.", ar: "قد تكون في الازدحام." },
     ],
     uebungen: [
       u("modal-subjektiv-1", "Das Licht ist an, er ___ zu Hause sein.", ["muss", "kann", "darf"], 0, "افتراض قوي: muss."),
@@ -736,7 +736,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "بدائل المبني للمجهول",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "بدل werden + Partizip II ممكن نستخدم sein + zu، أو sich lassen، أو صفة بـ-bar: das ist machbar.",
+    kurz_ar: "بدل werden + Partizip II يمكن أن نستخدم sein + zu، أو sich lassen، أو صفة بـ-bar: das ist machbar.",
     beispiele: [
       { de: "Die Aufgabe ist bis morgen zu erledigen.", ar: "المهمة يجب أن تنتهي غدًا." },
       { de: "Der Text ist gut lesbar.", ar: "النص مقروء جيدًا." },
@@ -1543,7 +1543,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     beispiele: [
       { de: "Ich hätte gern einen ruhigen Urlaub am Meer.", ar: "نفسي في إجازة هادئة على البحر." },
       { de: "An deiner Stelle würde ich sofort anrufen.", ar: "لو كنت مكانك لتكلمت فورًا." },
-      { de: "Wäre es möglich, den Termin zu verschieben?", ar: "هل ممكن نأجل الموعد؟" },
+      { de: "Wäre es möglich, den Termin zu verschieben?", ar: "هل يمكن تأجيل الموعد؟" },
       { de: "Könnten Sie mir bitte den Weg zeigen?", ar: "ممكن حضرتك توريني الطريق من فضلك؟" },
     ],
     uebungen: [],

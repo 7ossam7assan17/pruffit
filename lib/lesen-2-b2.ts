@@ -9,7 +9,7 @@ export const READING_TESTS_2_B2: ReadingPart[] = [
     part: 1,
     title: "B2 · Teil 1 — نص 1 من 1 — منتدى: الحياة بدون هاتف ذكي",
     instruction_ar:
-      "اقرأ آراء الأشخاص a إلى d، وحدد الشخص الذي تنطبق عليه كل جملة. الشخص ممكن يتكرر. النص تدريب على نمط الامتحان.",
+      "اقرأ آراء الأشخاص a إلى d، وحدد الشخص الذي تنطبق عليه كل جملة. قد يتكرر الشخص. النص تدريب على نمط الامتحان.",
     passage: `a) Miriam: Ich habe mein Smartphone vor einem Jahr abgeschafft, und ich bereue es nicht. Am Anfang war es seltsam, ohne Karten-App durch eine fremde Stadt zu laufen. Aber ich habe gelernt, Leute zu fragen, und das ist oft netter als jede App. Was mir fehlt, ist die Musik auf dem Weg zur Arbeit. Dafür schlafe ich besser, weil ich abends nicht mehr durch Nachrichten scrolle.
 
 b) Tobias: Ohne Smartphone könnte ich meinen Job nicht machen. Ich bin Krankenpfleger, und der Dienstplan ändert sich ständig. Wer da nicht erreichbar ist, macht das Leben für alle anderen schwerer. Ich verstehe die Leute, die weniger Zeit am Bildschirm wollen, aber ich glaube, das Problem ist nicht das Gerät, sondern die Erwartung, dass man immer antwortet.

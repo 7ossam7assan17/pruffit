@@ -221,7 +221,7 @@ export default async function GoetheTerminePage() {
         <span dir="ltr"> {b1.length ? fmtPrice(b1[0].price) : "—"} </span> جنيه، و
         <strong>رسوم امتحان <span dir="ltr" lang="de">B2</span> جوته:</strong>
         <span dir="ltr"> {b2.length ? fmtPrice(b2[0].price) : "—"} </span> جنيه (كما هو منشور في بيانات
-        المعهد، والرسوم ممكن تتغير).
+        المعهد، والرسوم قد تتغير).
         <div className="mt-2 text-xs text-amber-800">
           المواعيد والرسوم تأتي من المعهد وتتغير. تأكد من صفحة المعهد الرسمية قبل أن تحوّل مالًا أو
           تحجز.

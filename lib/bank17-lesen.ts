@@ -1827,7 +1827,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Ja, alle Speisen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "كل الأكلات ممكن تاخدها معك تيك أواي.",
+        "explanation_ar": "كل الأطباق يمكنك أخذها معك (تيك أواي).",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]
@@ -3988,7 +3988,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "هي ترى البرامج ممكن تساعد في التحضير وتوفر وقت للطلاب.",
+        "explanation_ar": "ترى أن البرامج قد تساعد في التحضير وتوفر وقتًا للطلاب.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

@@ -3178,7 +3178,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nur bei der Stadtverwaltung"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ممكن ترجعهم في أي مطعم أو مخبز مشترك في النظام.",
+        "explanation_ar": "يمكن إرجاعها في أي مطعم أو مخبز مشترك في النظام.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 2"
       },
       {
@@ -3388,7 +3388,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Alle Pakete werden gratis"
         ],
         "correctIndex": 0,
-        "explanation_ar": "عطل صغير في السوفت وير ممكن يعطل الشحن كله لساعات.",
+        "explanation_ar": "عطل صغير في البرمجيات قد يعطل الشحن كله لساعات.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

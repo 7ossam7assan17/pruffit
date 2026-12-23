@@ -1611,7 +1611,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "التعبير keine Ahnung haben معناه معنديش فكرة، وممكن يأتي بعده سؤال غير مباشر.",
+        "punktAr": "التعبير keine Ahnung haben معناه معنديش فكرة، ويمكن أن يأتي بعده سؤال غير مباشر.",
         "beispiele": [
           {
             "de": "Ich habe keine Ahnung, wer abstimmt.",
@@ -4971,7 +4971,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Können Sie Ihren Namen bitte buchstabieren?",
-            "ar": "ممكن تتهجّى اسمك من فضلك؟"
+            "ar": "هل يمكنك تهجئة اسمك من فضلك؟"
           }
         ]
       },
@@ -8190,7 +8190,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Kannst du mir ein Beispiel nennen? Ich bin bereit, neue Tipps auszuprobieren.",
-          "ar": "ممكن تديني مثال؟ أنا مستعد أجرب نصايح جديدة."
+          "ar": "هل يمكنك أن تعطيني مثالًا؟ أنا مستعد أجرب نصايح جديدة."
         },
         {
           "speaker": "B",

@@ -279,7 +279,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nur mit kleinen Münzen zahlen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الدفع ممكن نقدًا أو بالبطاقة عند الخزينة.",
+        "explanation_ar": "يمكن الدفع نقدًا أو بالبطاقة عند الخزينة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       }
     ]
@@ -3959,7 +3959,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Eine kostenpflichtige Grundreinigung"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الإدارة ممكن تطلب تنظيف شامل على حساب السكان في حالة التكرار.",
+        "explanation_ar": "قد تطلب الإدارة تنظيفًا شامل على حساب السكان في حالة التكرار.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]

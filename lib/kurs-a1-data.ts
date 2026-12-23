@@ -259,7 +259,7 @@ export const KURS_A1: KursLektion[] = [
       {
         punktAr: "لو لم تفهم شيئًا، هذه الجمل التي تقولها: Wie bitte? / Entschuldigung, noch einmal bitte. / Das verstehe ich nicht. / Bitte ein bisschen langsamer.",
         beispiele: [
-          { de: "Wie bitte? Können Sie das wiederholen?", ar: "لا بأس؟ ممكن تعيد مرة أخرى؟" },
+          { de: "Wie bitte? Können Sie das wiederholen?", ar: "عفوًا، هل يمكنك الإعادة مرة أخرى؟" },
           { de: "Entschuldigung, noch einmal bitte.", ar: "لا بأس، مرة أخرى من فضلك." },
           { de: "Das verstehe ich nicht.", ar: "هذا ما لا أفهمه." },
           { de: "Bitte ein bisschen langsamer.", ar: "بالراحة قليلًا لو سمحت." },
@@ -1020,7 +1020,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Oh, sie ist leider etwas klein. Ich ziehe sie wieder aus.", ar: "أوه، للأسف صغير قليلًا. سقلعه مرة أخرى." },
         { speaker: "A", de: "Schau mal, dieser Schuh hier passt super zu deiner Tasche.", ar: "انظري، هذا الحذاء هنا يناسب حقيبتك جدًا." },
         { speaker: "B", de: "Stimmt! Aber für den Sommer suche ich etwas sehr Leichtes.", ar: "صحيح! للصيف فقط أبحث عن شيء خفيف جدًا." },
-        { speaker: "A", de: "Wir können morgen in die Stadt gehen und dort weiter suchen.", ar: "ممكن نروح المدينة غدًا ونكمّل تدوير هناك." },
+        { speaker: "A", de: "Wir können morgen in die Stadt gehen und dort weiter suchen.", ar: "يمكن أن نذهب إلى المدينة غدًا ونواصل البحث هناك." },
         { speaker: "B", de: "Gute Idee! Soll ich Geld und meinen Pass mitbringen?", ar: "فكرة جميلة! هل أحضر نقودي وجواز سفري معي؟" },
       ],
       },
@@ -1144,7 +1144,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ١ — الطريق للبوستة",
         bild: "/szenen/a1-15a.webp",
         zeilen: [
-        { speaker: "A", de: "Entschuldigung, können Sie mir helfen?", ar: "لو سمحت، ممكن تساعدني؟" },
+        { speaker: "A", de: "Entschuldigung, können Sie mir helfen?", ar: "من فضلك، هل يمكنك مساعدتي؟" },
         { speaker: "B", de: "Ja, gern.", ar: "نعم بكل سرور." },
         { speaker: "A", de: "Wo ist die Post?", ar: "أين مكتب البريد؟" },
         { speaker: "B", de: "Gehen Sie hier immer geradeaus bis zur Kreuzung.", ar: "امشِ هنا مباشرة حتى التقاطع." },
@@ -1174,7 +1174,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "لوصف الاتجاهات نستخدم: geradeaus (طوالي)، links (شمال)، rechts (يمين).", beispiele: [{ de: "Gehen Sie einfach geradeaus weiter.", ar: "امشِ إلى الأمام مباشرة." }, { de: "Die Bank ist dort links.", ar: "البنك هناك على الشمال." }] },
       { punktAr: "كلمات المكان أعلى/أسفل/أمام/خلف: oben، unten، vorn، hinten.", beispiele: [{ de: "Die Rezeption ist ganz unten.", ar: "الاستقبال في الأسفل تمامًا." }, { de: "Unser Zimmer liegt hinten.", ar: "غرفتنا في الخلف." }] },
       { punktAr: "حرف الجر zwischen يأخذ Dativ لما المكان يكون ثابت.", beispiele: [{ de: "Die Post liegt zwischen Bank und Café.", ar: "مكتب البريد بين البنك والمقهى." }, { de: "Das Auto steht zwischen den Häusern.", ar: "العربية واقفة بين البيوت." }] },
-      { punktAr: "الفعل المساعد können يأتي في الموضع الثاني من الجملة، والفعل الثاني في آخرها في صيغة المصدر.", beispiele: [{ de: "Können Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }, { de: "Wir können hier gut essen.", ar: "نستطيع أن نأكل جيدًا هنا." }] },
+      { punktAr: "الفعل المساعد können يأتي في الموضع الثاني من الجملة، والفعل الثاني في آخرها في صيغة المصدر.", beispiele: [{ de: "Können Sie mir bitte helfen?", ar: "هل يمكنك مساعدتي لو سمحت؟" }, { de: "Wir können hier gut essen.", ar: "نستطيع أن نأكل جيدًا هنا." }] },
     ],
     konjugation: [
       { verb: "können", ich: "kann", du: "kannst", er: "kann", wir: "können", ihr: "könnt", sie: "können" },
