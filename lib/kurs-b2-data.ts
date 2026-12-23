@@ -1480,7 +1480,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Mein Behördengang zur Ausländerbehörde hat gestern fast den ganzen Vormittag gedauert.",
-          "ar": "مشواري لمصلحة الأجانب أمس أخد الصباح كله تقريبًا."
+          "ar": "استغرق مشواري إلى مكتب الأجانب أمس الصباح كله تقريبًا."
         },
         {
           "speaker": "B",

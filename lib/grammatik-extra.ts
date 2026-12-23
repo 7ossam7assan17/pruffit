@@ -61,7 +61,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("temporal-x2", "Der Kurs beginnt ___ 18 Uhr.", ["um", "am", "in"], 0, "الساعة تأخذ um: um 18 Uhr."),
   ],
   hauptsatz: [
-    d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، الفعل يأتي تاني: Heute gehe ich."),
+    d("hauptsatz-x1", "___ gehe ich heute ins Kino.", ["Heute", "Heute ich", "Ich heute"], 0, "لو بدأت بالزمن، يأتي الفعل ثانيًا: Heute gehe ich."),
     d("hauptsatz-x2", "Morgen ___ wir sehr früh aufstehen.", ["müssen", "müssen wir", "wir müssen"], 0, "بعد Morgen الفعل في المكان الثاني: Morgen müssen wir."),
   ],
   nebensatz: [

@@ -3877,7 +3877,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Die reine Müllabfuhr"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الحرفيين والورش المحلية سيستفيدوا كمان.",
+        "explanation_ar": "الحرفيون والورش المحلية سيستفيدون أيضًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       }
     ]

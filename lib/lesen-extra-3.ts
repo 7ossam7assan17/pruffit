@@ -285,7 +285,7 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
         text: "4. Diese Person sagt, dass ein solches Angebot bei ihnen gut funktioniert.",
         options: ["Ja", "Nein"],
         correctIndex: 1,
-        explanation_ar: "Nein — السيد كيرش جرّبوه ولغوه: الأكل كان مكرر ونصف الوجبات راح في القمامة.",
+        explanation_ar: "Nein — السيد كيرش جرّبوه ولغوه: الطعام كان مكررًا وانتهى نصف الوجبات في سلة المهملات.",
       },
       {
         id: "x3-b1-t4-q5",
