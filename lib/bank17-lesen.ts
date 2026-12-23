@@ -1675,7 +1675,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Achtzehn Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سعر البرنامج الثالث ١٦ يورو وينقص اثنين يورو يوم الأربعاء فيصبح ١٤.",
+        "explanation_ar": "سعر البرنامج الثالث ١٦ يورو وينقص يوروين يوم الأربعاء فيصبح ١٤.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1791,7 +1791,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Zwei Euro achtzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "سعر الساندويتش بالجبنة خمسة يورو وثمانون سنتًا.",
+        "explanation_ar": "سعر الساندويتش بالجبنة يوروان وثمانون سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -3241,7 +3241,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Drei Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "بعد ذلك الساعة اثنين يورو.",
+        "explanation_ar": "بعد ذلك الساعة يوروين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3615,7 +3615,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Fünf Euro"
         ],
         "correctIndex": 0,
-        "explanation_ar": "يُخصم خمسة يورو عن كل يوم تأخير من التأمين.",
+        "explanation_ar": "يُخصم يوروان عن كل يوم تأخير من التأمين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

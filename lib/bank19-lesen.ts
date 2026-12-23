@@ -1012,7 +1012,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Drei Euro genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "رسوم الدراجة في القطار خمسة يورو.",
+        "explanation_ar": "رسوم الدراجة في القطار يوروان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       }
     ]

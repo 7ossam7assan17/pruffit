@@ -1077,7 +1077,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kosten vier Euro achtzig"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كيس البطاطس (كيلوغرامان) اثنين يورو وثمانين سنتًا.",
+        "explanation_ar": "كيس البطاطس (كيلوغرامان) يوروين وثمانين سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1591,7 +1591,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Es kostet genau drei Euro fünfzig"
         ],
         "correctIndex": 1,
-        "explanation_ar": "كوب عصير البرتقال اثنين يورو ونصف.",
+        "explanation_ar": "كوب عصير البرتقال يوروين ونصف.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -3049,7 +3049,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kostet genau zwei Euro extra"
         ],
         "correctIndex": 0,
-        "explanation_ar": "استخدام الساونا مشمول في الاشتراك العادي، لكن المنشفة تجلبها أو تستأجرها مقابل اثنين يورو.",
+        "explanation_ar": "استخدام الساونا مشمول في الاشتراك العادي، لكن المنشفة تجلبها أو تستأجرها مقابل يوروين.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

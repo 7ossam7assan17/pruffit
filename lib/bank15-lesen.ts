@@ -2234,7 +2234,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie zahlen genau zwei Euro Gebühr"
         ],
         "correctIndex": 2,
-        "explanation_ar": "بقية العملاء يدفعون اثنين يورو فقط رسم توصيل.",
+        "explanation_ar": "بقية العملاء يدفعون يوروين فقط رسم توصيل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       }
     ]
@@ -2794,7 +2794,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Fünf Euro für jeden Tag Verspätung"
         ],
         "correctIndex": 0,
-        "explanation_ar": "غرامة التأخير خمسة يورو عن كل يوم.",
+        "explanation_ar": "غرامة التأخير يوروان عن كل يوم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]

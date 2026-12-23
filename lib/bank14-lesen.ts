@@ -45,7 +45,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie ist völlig kostenlos hier"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يكلفان اثنين يورو.",
+        "explanation_ar": "المشاركة في الحوار مجانية تمامًا، لكن الشاي والبسكوت يكلفان يوروين.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -57,7 +57,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Man zahlt sechs Euro zusammen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ثمن الشاي والبسكوت معًا خمسة يورو.",
+        "explanation_ar": "ثمن الشاي والبسكوت معًا يوروان.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -757,7 +757,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Es kostet zwei Euro achtzig"
         ],
         "correctIndex": 2,
-        "explanation_ar": "سعر التذكرة خمسة يورو وثمانون سنتًا.",
+        "explanation_ar": "سعر التذكرة يوروان وثمانون سنتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -2227,7 +2227,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Zwei Euro fünfzig zusätzlich"
         ],
         "correctIndex": 2,
-        "explanation_ar": "هناك رسم قانوني خمسة يورو ونصف للخدمة الليلية.",
+        "explanation_ar": "هناك رسم قانوني يوروان ونصف للخدمة الليلية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2273,7 +2273,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten einen oder zwei Euro"
         ],
         "correctIndex": 2,
-        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو اثنين يورو فقط.",
+        "explanation_ar": "معظم الكتب الورقية بسعر يورو أو يوروين فقط.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2437,7 +2437,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten neun Euro zusammen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الدخول بسبعة يورو + اثنين يورو للجولة = تسعة يورو.",
+        "explanation_ar": "الدخول بسبعة يورو + يوروين للجولة = تسعة يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3655,7 +3655,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kostet genau fünf Euro extra"
         ],
         "correctIndex": 1,
-        "explanation_ar": "بدءًا من السحبة الخامسة هناك رسم خمسة يورو لكل عملية.",
+        "explanation_ar": "بدءًا من السحبة الخامسة هناك رسم يوروان لكل عملية.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {
