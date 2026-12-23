@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { heroSlideAt } from "@/lib/hero-rotation";
 
 import ErrorsLine from "@/app/components/home/ErrorsLine";
 import MenuIcon, { ChevronLeft, SearchIcon } from "@/app/components/home/MenuIcon";
@@ -39,7 +40,10 @@ function Zeile({ link }: { link: NavLink }) {
   );
 }
 
+export const revalidate = 300;
+
 export default function HomePage() {
+  const hero = heroSlideAt(Date.now());
   return (
     <main dir="rtl" className="app-home">
       <div className="app-shell">
@@ -62,7 +66,7 @@ export default function HomePage() {
 
         <figure className="app-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero-pokal.webp" alt="كأس ذهبي وعليه علم ألمانيا وجنبه شهادة" width={1200} height={700} loading="eager" />
+          <img src={hero.src} alt={hero.alt} width={1200} height={700} loading="eager" />
           <figcaption>هدفك في الآخر: شهادة نجاح</figcaption>
         </figure>
 

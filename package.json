@@ -10,7 +10,7 @@
     "cf:build": "CF_BUILD=1 opennextjs-cloudflare build",
     "cf:preview": "CF_BUILD=1 opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf:deploy": "CF_BUILD=1 opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "check": "node scripts/check-content.mjs && node scripts/check-cards.mjs && node scripts/check-cards-text.mjs && node scripts/check-consistency.mjs && node scripts/check-hoeren.mjs && node scripts/check-lesen.mjs && node scripts/check-schreiben.mjs && node scripts/check-kurs.mjs && node scripts/test-rotation.mjs",
+    "check": "node scripts/check-content.mjs && node scripts/check-cards.mjs && node scripts/check-cards-text.mjs && node scripts/check-consistency.mjs && node scripts/check-hoeren.mjs && node scripts/check-lesen.mjs && node scripts/check-schreiben.mjs && node scripts/check-kurs.mjs && node scripts/test-rotation.mjs && node scripts/test-hero-rotation.mjs",
     "prebuild": "node scripts/check-content.mjs && node scripts/check-cards.mjs && node scripts/check-cards-text.mjs && node scripts/check-hoeren.mjs",
     "test:rotation": "node scripts/test-rotation.mjs"
   },
