@@ -1508,7 +1508,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "gehen", ich: "gehe", du: "gehst", er: "geht", wir: "gehen", ihr: "geht", sie: "gehen" },
     ],
     fragen: [
-      { q: "Wer den Brief bekommt, ist der ___.", options: ["Doktor", "Absender", "Empfänger", "Fehler"], optionsAr: ["الدكتور", "المُرسِل", "المُستقبِل", "الغلط"], correct: 2, whyWrong: ["هذا الدكتور", "هذا الراسل", "", "هذا الخطأ"], typ: "wort" },
+      { q: "Wer den Brief bekommt, ist der ___.", options: ["Doktor", "Absender", "Empfänger", "Fehler"], optionsAr: ["الدكتور", "المُرسِل", "المُستقبِل", "الخطأ"], correct: 2, whyWrong: ["هذا الدكتور", "هذا الراسل", "", "هذا الخطأ"], typ: "wort" },
       { q: "Auf einen Brief klebt man eine ___.", options: ["Blume", "Birne", "Briefmarke", "Dusche"], optionsAr: ["وردة", "كمثرى", "طابع بريد", "الدش"], correct: 2, whyWrong: ["هذه الوردة", "هذه الكمثرى", "", "هذا الدش"], typ: "wort" },
       { q: "Morgens isst man in Deutschland oft ein frisches ___.", options: ["Feuer", "Bild", "Brötchen", "Fax"], optionsAr: ["نار", "الصورة", "عيش صغير", "الفاكس"], correct: 2, whyWrong: ["هذه النار", "هذه الصورة", "", "هذا الفاكس"], typ: "wort" },
       { q: "Eine kurze Information über Lautsprecher am Bahnhof ist eine ___.", options: ["CD", "Durchsage", "Anrede", "Disco"], optionsAr: ["تسجيلات صوتية", "الإعلان الصوتي", "صيغة المخاطبة", "الديسكو"], correct: 1, whyWrong: ["هذه الأسطوانة المدمجة", "", "هذه التحية في الجواب", "هذا الديسكو"], typ: "wort" },
