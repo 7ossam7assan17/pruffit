@@ -432,7 +432,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "الأفعال التي تنتهي بـ -ieren (reservieren) لا تأخذ ge في التصريف الثالث.", beispiele: [{ de: "Ich habe ein Zimmer im Hotel reserviert.", ar: "حجزت غرفة في الفندق." }, { de: "Er hat die Karten sofort reserviert.", ar: "حجز التذاكر في الحال." }] },
       { punktAr: "الفرق بين reisen (يسافر عموماً) و verreisen (يسافر إجازة)، الاثنان يأخذان sein في الماضي.", beispiele: [{ de: "Wir sind im Sommer nach Spanien gereist.", ar: "سافرنا إسبانيا في الصيف." }, { de: "Meine Tante ist für eine Woche verreist.", ar: "خالتي سافرت إجازة أسبوع." }] },
-      { punktAr: "كلمات المطار والقطر: der Flughafen، der Bahnhof، der Bahnsteig، das Gepäck.", beispiele: [{ de: "Der Zug hält heute auf Bahnsteig drei.", ar: "القطار بيقف اليوم على رصيف ثلاثة." }, { de: "Das Gepäck steht schon neben dem Fenster.", ar: "الأمتعة موضوعة بجانب الشباك بالفعل." }] },
+      { punktAr: "كلمات المطار والقطر: der Flughafen، der Bahnhof، der Bahnsteig، das Gepäck.", beispiele: [{ de: "Der Zug hält heute auf Bahnsteig drei.", ar: "القطار يقف اليوم على رصيف ثلاثة." }, { de: "Das Gepäck steht schon neben dem Fenster.", ar: "الأمتعة موضوعة بجانب الشباك بالفعل." }] },
       { punktAr: "كلمة Ferien دائمًا جمع (die Ferien) وتيجي مع حرف الجر in den Ferien.", beispiele: [{ de: "In den Ferien fahren wir ans Meer.", ar: "في الإجازة نذهب البحر." }, { de: "Die Kinder haben bald lange Ferien.", ar: "سيأخذ الأطفال إجازة طويلة قريبًا." }] },
     ],
     konjugation: [
@@ -928,11 +928,11 @@ export const KURS_A2: KursLektion[] = [
       },
       {
         titelDe: "Im Fitnessstudio",
-        titelAr: "الحوار ٢ — الجيم والسينما",
+        titelAr: "الحوار ٢ — الصالة الرياضية والسينما",
         bild: "/szenen/a2-15b.webp",
         zeilen: [
         { speaker: "A", de: "Was machst du heute Nachmittag?", ar: "ماذا ستعمل اليوم بعد الظهر؟" },
-        { speaker: "B", de: "Ich gehe ins Fitnessstudio.", ar: "سأذهب الجيم." },
+        { speaker: "B", de: "Ich gehe ins Fitnessstudio.", ar: "سأذهب إلى الصالة الرياضية." },
         { speaker: "A", de: "Wie oft trainierst du?", ar: "تتمرن كم مرة؟" },
         { speaker: "B", de: "Dreimal pro Woche.", ar: "ثلاث مرات في الأسبوع." },
         { speaker: "A", de: "Kommst du danach mit ins Kino?", ar: "هل ستأتي معي إلى السينما بعد ذلك؟" },

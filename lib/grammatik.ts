@@ -821,7 +821,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذان أهم فعلين في الألمانية وهما لا يسيران على القاعدة المعتادة، فيجب حفظ تصريفهما من البداية. فعل الكينونة نستخدمه للاسم والجنسية والوظيفة والمكان والصفة، وفعل الملكية للمقتنيات والأعراض والعائلة. الخطأ المشهورة أن يخلط المتعلم بين التصريفين مع الغائب المفرد أو مع ضمير أنتم.",
     beispiele: [
-      { de: "Ich bin Arzt und arbeite in Alexandria.", ar: "أنا دكتور وبشتغل في إسكندرية." },
+      { de: "Ich bin Arzt und arbeite in Alexandria.", ar: "أنا طبيب وأعمل في الإسكندرية." },
       { de: "Hast du morgen Nachmittag ein bisschen Zeit?", ar: "هل لديك وقت قليل غدًا بعد الظهر؟" },
       { de: "Meine Eltern sind heute in Luxor.", ar: "والدي ووالدتي اليوم في الأقصر." },
       { de: "Wir haben zwei Kinder und einen Hund.", ar: "نحن عندنا طفلين وكلب." },
@@ -1077,7 +1077,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     kurz_ar: "هذه الحروف التسعة تعمل مع حالتين إعرابيتين حسب معنى الجملة. إن كنت تسأل عن مكان ثابت دون حركة انتقال تستخدم حالة المفعول غير المباشر، وإن كنت تسأل عن اتجاه وحركة إلى مكان تستخدم حالة المفعول به المباشر. أكبر فخ أن تعتمد على حفظ الكلمة فقط ولا تسأل نفسك السؤال الصحيح.",
     beispiele: [
       { de: "Das Buch liegt auf dem Tisch.", ar: "الكتاب موجود على الطاولة." },
-      { de: "Ich lege das Buch auf den Tisch.", ar: "أنا بحط الكتاب على الطاولة." },
+      { de: "Ich lege das Buch auf den Tisch.", ar: "أنا أضع الكتاب على الطاولة." },
       { de: "Die Kinder sitzen in der Küche.", ar: "الأولاد قاعدين في المطبخ." },
       { de: "Wir gehen jetzt in den Park.", ar: "نحن ذاهبون الآن إلى الحديقة." },
     ],
@@ -1421,7 +1421,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "هناك أزواج أفعال تفرق بين حركة الوضع والمكان الثابت: فعل الوضع نفسه يأخذ حالة المفعول به المباشر وحرف الجر معه الحالة نفسها، أما فعل الثبات فيأخذ حالة المفعول غير المباشر. وكذلك في الماضي التام أفعال الوضع منتظمة وتأخذ فعل الملكية، أما أفعال الثبات فلها تصريف ثالث مختلف. ركز دائمًا على المعنى: هل أنت تضع الشيء أم هو موضوع بالفعل؟",
     beispiele: [
-      { de: "Ich stelle die Vase auf den Balkon.", ar: "أنا بحط الفازة على الشرفة." },
+      { de: "Ich stelle die Vase auf den Balkon.", ar: "أنا أضع المزهرية على الشرفة." },
       { de: "Die Vase steht schon auf dem Balkon.", ar: "الفازة موضوعة بالفعل على الشرفة." },
       { de: "Er legt sein Handy neben das Buch.", ar: "هو يضع هاتفه جنب الكتاب." },
       { de: "Das Handy liegt neben dem Buch.", ar: "الهاتف موجود جنب الكتاب." },

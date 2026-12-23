@@ -9,7 +9,7 @@ export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
   ["schrank", "Schrank", "der", "Schränke", "دولاب", "A1", "Die Jacken sind im Schrank.", "الجاكيتات في الخزانة."],
   ["tuer", "Tür", "die", "Türen", "باب", "A1", "Bitte mach die Tür zu.", "اقفل الباب لو سمحت."],
   ["fenster", "Fenster", "das", "Fenster", "شباك", "A1", "Das Fenster ist offen.", "الشباك مفتوح."],
-  ["staubsauger", "Staubsauger", "der", "Staubsauger", "مكنسة كهربا", "A2", "Der Staubsauger steht im Flur.", "المكنسة الكهربا في الطرقة."],
+  ["staubsauger", "Staubsauger", "der", "Staubsauger", "مكنسة كهربا", "A2", "Der Staubsauger steht im Flur.", "المكنسة الكهربائية في الممر."],
   ["buegeleisen", "Bügeleisen", "das", "Bügeleisen", "مكوة", "A2", "Das Bügeleisen ist noch heiß.", "المكواة ما زالت ساخنة."],
   ["eimer", "Eimer", "der", "Eimer", "جردل", "A2", "Füll den Eimer mit Wasser.", "املأ الجردل ميّه."],
   ["besen", "Besen", "der", "Besen", "مقشّة", "A2", "Mit dem Besen fege ich den Boden.", "بكنس الأرض بالمقشّة."],

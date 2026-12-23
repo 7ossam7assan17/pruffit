@@ -161,7 +161,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im großen Rathaus am Marktplatz"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سيُقام معرض السكن في الكانتين الجنوبي.",
+        "explanation_ar": "سيُقام معرض السكن في المقصف الجنوبي.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -2507,7 +2507,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die Buslinie acht am Hauptbahnhof"
         ],
         "correctIndex": 1,
-        "explanation_ar": "باص رقم أربعة بيقف مباشرة قدّام الباب عند محطة المدرسة.",
+        "explanation_ar": "الحافلة رقم أربعة تقف مباشرة أمام الباب عند محطة المدرسة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

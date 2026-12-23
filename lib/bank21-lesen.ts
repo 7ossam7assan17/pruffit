@@ -1581,7 +1581,7 @@ export const BANK21_LESEN: ReadingPart[] = [
     "id": "gb21-l-b1-018",
     "level": "B1",
     "part": 4,
-    "title": "منتدى: هل يجب تقليل السكر في مشروبات الكانتين المدرسي؟ (صح/خطأ)",
+    "title": "منتدى: هل يجب تقليل السكر في مشروبات المقصف المدرسي؟ (صح/خطأ)",
     "instruction_ar": "اقرأ النص ثم اختر صح (Richtig) أو خطأ (Falsch) لكل جملة.",
     "passage": "Meinungen zum Schulalltag: Weniger Zucker in der Schulcafeteria? Sabine, einundvierzig: Unbedingt! Viele Getränke enthalten überraschend viel Zucker, was nicht nur den Zähnen schadet, sondern nach kurzer Zeit auch müde macht. Ein kostenloser Trinkwasserbrunnen im Flur und ungesüßte Tees sollten in jeder Schule selbstverständlich sein. Markus, neunzehn: Ich finde, ein komplettes Verbot bringt wenig. Wer unbedingt eine süße Limonade will, kauft sie sich einfach in der großen Pause beim Supermarkt um die Ecke. Sinnvoller wäre es, gesunde Getränke deutlich günstiger zu verkaufen und die Auswahl attraktiv zu gestalten. Wenn leckere Fruchtschorlen weniger kosten als Cola, greifen viele Schülerinnen und Schüler ganz freiwillig zur besseren Alternative. Ein regelmäßiger Austausch mit den Schülerinnen und Schülern hilft zusätzlich dabei, neue Vorschläge für den Kiosk zu sammeln.",
     "questions": [

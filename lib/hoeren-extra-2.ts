@@ -237,7 +237,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
           "c) Die Miete für den Raum ist zu hoch.",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الناس ترجّع الحاجات مكسورة من غير ما تقول.",
+        explanation_ar: "الإجابة (b) — الناس يرجّعون الأشياء مكسورة دون أن يقولوا.",
       },
     ],
   },

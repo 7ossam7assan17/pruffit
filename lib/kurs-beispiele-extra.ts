@@ -41,7 +41,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Ich habe heute leider kein Geld dabei.", ar: "للأسف، ليس معي مال اليوم." }],
   },
   "a1-06": {
-    0: [{ de: "Ich arbeite als Ingenieur bei einer großen Firma.", ar: "أنا بشتغل مهندس في شركة كبيرة." }],
+    0: [{ de: "Ich arbeite als Ingenieur bei einer großen Firma.", ar: "أنا أعمل مهندسًا في شركة كبيرة." }],
     1: [{ de: "Er lernt Deutsch bei einer Privatlehrerin.", ar: "هو يتعلم الألمانية عند مدرسة خصوصية." }],
     2: [{ de: "Darf ich Ihnen meine Chefin vorstellen?", ar: "ممكن أعرّف حضرتك بمديرتي؟" }],
     3: [{ de: "Kannst du mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }],
@@ -156,7 +156,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-05": {
     0: [{ de: "Bitte unterschreiben Sie das Formular.", ar: "لو سمحت امضي الاستمارة." }],
-    1: [{ de: "Die Kantine ist im Erdgeschoss.", ar: "الكانتين في الدور الأرضي." }],
+    1: [{ de: "Die Kantine ist im Erdgeschoss.", ar: "المقصف في الطابق الأرضي." }],
     2: [{ de: "Seine Ehefrau arbeitet bei einer Bank.", ar: "زوجته تعمل في بنك." }],
     3: [{ de: "Die Bücher stehen im Regal.", ar: "الكتب واقفة على الرف." }],
   },
@@ -223,7 +223,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   "a2-16": {
     0: [{ de: "Die Kirche steht im Zentrum der Stadt.", ar: "الكنيسة واقفة في وسط المدينة." }],
     1: [{ de: "Ich habe vor dem Haus geparkt.", ar: "أنا وقفت العربية قدام البيت." }],
-    2: [{ de: "Der Ausgang ist am Ende des Gangs.", ar: "المخرج في آخر الطرقة." }],
+    2: [{ de: "Der Ausgang ist am Ende des Gangs.", ar: "المخرج في آخر الممر." }],
     3: [{ de: "Ich schicke das Paket morgen.", ar: "سأرسل الطرد غدًا." }],
   },
   "a2-17": {

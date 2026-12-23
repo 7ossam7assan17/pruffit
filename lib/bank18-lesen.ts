@@ -192,7 +192,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المترو بيقف قدام الباب مباشرة.",
+        "explanation_ar": "المترو يقف أمام الباب مباشرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -3364,7 +3364,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Höhere Fehlerquote beim Packen"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الروبوتات تشيل الحاجات التقيلة وتقلل العبء الجسدي على العمال.",
+        "explanation_ar": "تحمل الروبوتات الأشياء الثقيلة وتقلل العبء الجسدي على العمال.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

@@ -330,7 +330,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "أداة الملكية mein تأخذ e مع المؤنث والجمع: meine Mutter، meine Eltern.", beispiele: [{ de: "Mein Bruder ist sehr nett.", ar: "أخي لطيف جداً." }, { de: "Meine Schwester wohnt in Kairo.", ar: "أختي ساكنة في القاهرة." }] },
       { punktAr: "الجمع في اللغة الألمانية يأخذ أداة التعريف die دائمًا.", beispiele: [{ de: "Die Großeltern kommen heute zu Besuch.", ar: "الجد والجدة قادمان في زيارة اليوم." }, { de: "Viele Leute warten am Automaten.", ar: "ناس كثيرون ينتظرون عند الماكينة." }] },
       { punktAr: "للسؤال عن الأشخاص نستخدم Wer لا Was.", beispiele: [{ de: "Wer ist dieser nette Mann?", ar: "من هذا الرجل اللطيف؟" }, { de: "Wer kommt morgen als Gast?", ar: "من يأتي غدًا كضيف؟" }] },
-      { punktAr: "الفعل المنفصل aussteigen يتقسم والمقطع aus بيقف في آخر الجملة.", beispiele: [{ de: "Ich steige an der nächsten Station aus.", ar: "أنزل في المحطة القادمة." }, { de: "Die Frau steigt schnell aus.", ar: "الست تنزل بسرعة." }] },
+      { punktAr: "الفعل المنفصل aussteigen يتقسم والمقطع aus يقف في آخر الجملة.", beispiele: [{ de: "Ich steige an der nächsten Station aus.", ar: "أنزل في المحطة القادمة." }, { de: "Die Frau steigt schnell aus.", ar: "الست تنزل بسرعة." }] },
       { punktAr: "كلمة Mensch وكلمة Mann مذكر، لكن Mann معناها راجل أو زوج.", beispiele: [{ de: "Dieser Mensch hilft allen gern.", ar: "هذا الإنسان يحب مساعدة الجميع." }, { de: "Ihr Mann arbeitet im Büro.", ar: "جوزها يشتغل في مكتب." }] },
     ],
     konjugation: [
@@ -339,7 +339,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "haben", ich: "habe", du: "hast", er: "hat", wir: "haben", ihr: "habt", sie: "haben" },
     ],
     fragen: [
-      { q: "Die Mutter von meinem Vater ist meine ___.", options: ["Oma", "Ehefrau", "Tochter", "Schwester"], optionsAr: ["تيتة (الجدة)", "الزوجة", "البنت", "الأخت"], correct: 0, whyWrong: ["", "هذه الزوجة", "هذه البنت", "هذه الأخت لا الجدة"], typ: "wort" },
+      { q: "Die Mutter von meinem Vater ist meine ___.", options: ["Oma", "Ehefrau", "Tochter", "Schwester"], optionsAr: ["الجدة", "الزوجة", "البنت", "الأخت"], correct: 0, whyWrong: ["", "هذه الزوجة", "هذه البنت", "هذه الأخت لا الجدة"], typ: "wort" },
       { q: "Ein kleines Kind geht am Morgen in den ___.", options: ["Schild", "Automat", "Plan", "Kindergarten"], optionsAr: ["اللافتة", "الماكينة", "الخريطة", "الحضانة"], correct: 3, whyWrong: ["هذه لافتة", "هذه ماكينة لا مكان للأطفال", "هذه خطة", ""], typ: "wort" },
       { q: "Bitte ___ Sie Ihren Familiennamen langsam!", options: ["wohnen", "buchstabieren", "aussteigen", "heißen"], optionsAr: ["يسكنون (هم)", "يتهجّى", "ينزل من المواصلات", "يتسمى"], correct: 1, whyWrong: ["هذا فعل السكن", "", "هذا فعل النزول من وسيلة مواصلات", "هذا فعل التسمية"], typ: "wort" },
       { q: "Der Bruder von meiner Mutter ist mein ___.", options: ["Onkel", "Tante", "Cousin", "Opa"], optionsAr: ["خالي", "خالتي", "ابن خالتي", "جدي"], correct: 0, whyWrong: ["", "هذه أخت الأم أو الأب", "هذا ابن عم/خال لا الأخ المباشر", "هذا جدك"], typ: "wort" },
@@ -563,7 +563,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "A", de: "Hallo Tarek! Hast du schon einen neuen Job gefunden?", ar: "أهلًا يا طارق! هل وجدت عملًا جديدًا بالفعل؟" },
         { speaker: "B", de: "Ja! Ich mache seit Montag ein Praktikum bei einer großen Firma.", ar: "نعم! أتدرب تدريبًا عمليًا في شركة كبيرة منذ يوم الاثنين." },
         { speaker: "A", de: "Super! Was ist dein Beruf und wie ist dein neuer Chef?", ar: "ممتاز! ما مهنتك وما أخبار مديرك الجديد؟" },
-        { speaker: "B", de: "Ich arbeite als Informatiker. Mein Chef und mein Kollege sind sehr nett.", ar: "بشتغل مبرمج. مديري وزميلي لطاف جداً." },
+        { speaker: "B", de: "Ich arbeite als Informatiker. Mein Chef und mein Kollege sind sehr nett.", ar: "أعمل مبرمجًا. مديري وزميلي لطيفان جداً." },
         { speaker: "A", de: "Wie lange dauert deine Arbeit jeden Tag?", ar: "عملك يأخذ وقت كم كل يوم؟" },
         { speaker: "B", de: "Von neun bis fünf. Heute habe ich noch einen wichtigen Termin.", ar: "من التاسعة إلى الخامسة. اليوم ما زال لديّ موعد مهم." },
         { speaker: "A", de: "Wohin fährst du denn?", ar: "إلى أين تذهب؟" },

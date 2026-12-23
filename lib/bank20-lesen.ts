@@ -1400,7 +1400,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الوجبة الساخنة في الكانتين تمنها ٥ يورو.",
+        "explanation_ar": "الوجبة الساخنة في المقصف ثمنها ٥ يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {

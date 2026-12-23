@@ -111,7 +111,7 @@ Neu bei uns: das Kurzmitglied. Wer wenig Zeit hat, zahlt nur 15 Euro im Monat un
           "c) das Schwimmbad",
         ],
         correctIndex: 0,
-        explanation_ar: "الإجابة (a) — العضوية المختصرة فيها الجيم يوم الثلاثاء والخميس فقط، من غير ساونا ولا حمام سباحة.",
+        explanation_ar: "الإجابة (a) — العضوية المختصرة فيها الصالة الرياضية يوم الثلاثاء والخميس فقط، من غير ساونا ولا حمام سباحة.",
       },
       {
         id: "m2-b1t2-q5",

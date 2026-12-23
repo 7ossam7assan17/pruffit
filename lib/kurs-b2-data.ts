@@ -2252,7 +2252,7 @@ export const KURS_B2: KursLektion[] = [
           "aber"
         ],
         "optionsAr": [
-          "خصوصاً وأنّ",
+          "خصوصًا وأنّ",
           "لهذا",
           "مع ذلك",
           "لكن"

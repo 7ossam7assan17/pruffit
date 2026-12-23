@@ -16,7 +16,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0011", wort: "zwei", arabisch: "اثنان", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0011", beispiel: "Ich habe zwei Brüder.", beispielAr: "لديّ أخوان." },
   { id: "gb9-w-a1-0012", wort: "drei", arabisch: "ثلاثة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0012", beispiel: "Wir sind drei Personen.", beispielAr: "نحن ثلاثة أفراد." },
   { id: "gb9-w-a1-0013", wort: "vier", arabisch: "أربعة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0013", beispiel: "Der Kurs dauert vier Wochen.", beispielAr: "تستغرق الدورة أربعة أسابيع." },
-  { id: "gb9-w-a1-0014", wort: "fünf", arabisch: "خمسة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0014", beispiel: "Ich arbeite fünf Tage pro Woche.", beispielAr: "بشتغل خمس أيام في الأسبوع." },
+  { id: "gb9-w-a1-0014", wort: "fünf", arabisch: "خمسة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0014", beispiel: "Ich arbeite fünf Tage pro Woche.", beispielAr: "أعمل خمسة أيام في الأسبوع." },
   { id: "gb9-w-a1-0015", wort: "sechs", arabisch: "ستة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0015", beispiel: "Der Zug fährt um sechs Uhr.", beispielAr: "القطار يقوم الساعة ستة." },
   { id: "gb9-w-a1-0016", wort: "sieben", arabisch: "سبعة", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0016", beispiel: "Die Woche hat sieben Tage.", beispielAr: "الأسبوع له سبعة أيام." },
   { id: "gb9-w-a1-0017", wort: "acht", arabisch: "ثمانية", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0017", beispiel: "Ich stehe um acht Uhr auf.", beispielAr: "أستيقظ الساعة الثامنة." },

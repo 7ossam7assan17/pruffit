@@ -7258,7 +7258,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Am besten frisches Wasser oder Apfelsaft. Unser Kellner hat uns gestern sehr freundlich bedient.",
-          "ar": "أفضل شيء ماء طازج أو عصير تفاح. الجرسون خدمنا أمس بلطف شديد."
+          "ar": "أفضل شيء ماء طازج أو عصير تفاح. النادل خدمنا أمس بلطف شديد."
         },
         {
           "speaker": "B",
@@ -7365,7 +7365,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Kellner hat die Gäste schnell bedient.",
-            "ar": "الجرسون خدم الضيوف بسرعة."
+            "ar": "النادل خدم الضيوف بسرعة."
           },
           {
             "de": "Wir haben das Abendessen spät beendet.",
@@ -7469,7 +7469,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "في الوصفة",
-          "عند الجرسون",
+          "عند النادل",
           "في علم الأحياء",
           "عند الجزار"
         ],
@@ -7613,7 +7613,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 3,
         "whyWrong": [
-          "الجرسون هو الذي يخدم الضيوف",
+          "النادل هو الذي يخدم الضيوف",
           "الجزار فقط اتذكر كمكان شراء",
           "لا يوجد هذا الكلام عن السكر",
           ""

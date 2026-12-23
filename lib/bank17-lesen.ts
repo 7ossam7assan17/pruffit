@@ -667,7 +667,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "العربية البيضا تشيل الحاجات الساعة عشرة.",
+        "explanation_ar": "السيارة البيضاء تحمل الأشياء الساعة العاشرة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       }
     ]
