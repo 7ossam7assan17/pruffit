@@ -58,7 +58,7 @@ function artikelErklaerung(wort: KursWortQuelle, falsche: string[]): { regel: st
   const treffer = ENDUNG_REGELN.find((regel) => regel.genus === artikel && regel.endungen.some((endung) => klein.endsWith(endung)));
   const genus = GENUS_AR[artikel] ?? "مؤنث";
   const regel = treffer
-    ? `${wort.wort} ${genus} لأن ${treffer.grund}، مثل ${treffer.beispiele[0]} و${treffer.beispiele[1]}.`
+    ? `${wort.wort} ${genus} لأن ${treffer.grund}، مثل ${treffer.beispiele[0]} و ${treffer.beispiele[1]}.`
     : `${wort.wort} ${genus}، ولا نهاية في الكلمة تدل عليه، فيُحفظ مع أداة التعريف.`;
   return {
     regel,

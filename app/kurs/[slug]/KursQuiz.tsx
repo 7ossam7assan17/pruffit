@@ -7,6 +7,7 @@ import { markiereFertig } from "@/lib/kurs-progress";
 import { mischen, zieheAus } from "@/lib/rotation";
 import type { KursFrage, KursFrageMitKey } from "@/lib/kurs";
 import { KURS_TYP_LABEL as TYP_LABEL } from "@/lib/kurs-typ-label";
+import { arMitDeutsch } from "@/lib/bidi";
 
 
 export default function KursQuiz({
@@ -218,23 +219,27 @@ export default function KursQuiz({
       </button>
 
       {gewaehlt !== null ? (
-        <div className="mt-3 rounded-xl bg-slate-50 p-3" onPointerDown={() => setAutoPause(true)}>
+        <div className="mt-3 rounded-xl bg-slate-50 p-3">
           <p className="text-sm font-bold text-slate-900">
             {gewaehlt === frage.correct ? "صح" : "خطأ — الصحيح: " + frage.options[frage.correct]}
           </p>
           {frage.erklaerung ? (
-            <div className="mt-1 space-y-0.5 text-xs leading-6 text-slate-600">
-              <p>{frage.erklaerung.regel}</p>
-              {frage.erklaerung.beispiel ? (
-                <p>
-                  <span dir="ltr" className="font-semibold text-slate-700">
-                    {frage.erklaerung.beispiel}
-                  </span>
-                  {frage.erklaerung.beispielAr ? <span> — {frage.erklaerung.beispielAr}</span> : null}
-                </p>
-              ) : null}
-              <p>{frage.erklaerung.falsch}</p>
-            </div>
+            <details
+              className="mt-1 w-fit"
+              onToggle={(event) => setAutoPause((event.currentTarget as HTMLDetailsElement).open)}
+            >
+              <summary className="cursor-pointer text-xs font-semibold text-[var(--green)]">ليه؟</summary>
+              <div className="mt-1 space-y-0.5 text-xs leading-6 text-slate-600">
+                <p>{arMitDeutsch(frage.erklaerung.regel)}</p>
+                {frage.erklaerung.beispiel ? (
+                  <p>
+                    <bdi className="font-semibold text-slate-700">{frage.erklaerung.beispiel}</bdi>
+                    {frage.erklaerung.beispielAr ? <span> — {arMitDeutsch(frage.erklaerung.beispielAr)}</span> : null}
+                  </p>
+                ) : null}
+                <p>{arMitDeutsch(frage.erklaerung.falsch)}</p>
+              </div>
+            </details>
           ) : null}
           {!frage.erklaerung
             ? frage.whyWrong.map((warum, i) =>
