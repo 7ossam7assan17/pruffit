@@ -2769,7 +2769,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Weil die Cloud immer schneller ist"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الجهاز يتعمله ضبط مصنع كامل بعد أن يرجع.",
+        "explanation_ar": "يُضبط الجهاز ضبط مصنع كاملًا بعد أن يعود.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

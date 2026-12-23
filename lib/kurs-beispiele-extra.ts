@@ -89,9 +89,9 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Wo ist meine Jacke?", ar: "أين سترتي؟" }],
   },
   "a1-14": {
-    0: [{ de: "Es regnet heute den ganzen Tag.", ar: "تمطر الدنيا اليوم طوال اليوم." }],
+    0: [{ de: "Es regnet heute den ganzen Tag.", ar: "تمطر اليوم طوال اليوم." }],
     1: [{ de: "Wir laufen durch den Wald.", ar: "نحن نمشي في الغابة." }],
-    2: [{ de: "Es schneit und die Kinder spielen draußen.", ar: "تُثلج الدنيا والأطفال يلعبون خارجًا." }],
+    2: [{ de: "Es schneit und die Kinder spielen draußen.", ar: "تتساقط الثلوج والأطفال يلعبون خارجًا." }],
     3: [{ de: "Wie wird das Wetter morgen?", ar: "كيف سيكون الجو غدًا؟" }],
   },
   "a1-15": {

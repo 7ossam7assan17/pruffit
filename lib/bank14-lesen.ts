@@ -3382,7 +3382,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ماركوس قال لو كل أرض فاضية اتحولت حديقة، الإيجارات غالبًا ستزيد.",
+        "explanation_ar": "ماركوس قال لو تحولت كل أرض فارغة إلى حديقة، الإيجارات غالبًا ستزيد.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {

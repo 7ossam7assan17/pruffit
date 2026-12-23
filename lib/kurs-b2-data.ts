@@ -77,7 +77,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
-          "ar": "فقط المفروض يأخذ باله من فترة الإخطار في العقد ويستنى الأول الاتفاق الجديد."
+          "ar": "عليه فقط أن ينتبه إلى فترة الإخطار في العقد، وينتظر الاتفاق الجديد أولًا."
         },
         {
           "speaker": "A",
@@ -2553,7 +2553,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "Die Bonitätsprüfung muss sorgfältig durchgeführt werden.",
-            "ar": "فحص الجدارة الائتمانية لازم يتعمل بعناية."
+            "ar": "يجب أن يُجرى فحص الجدارة الائتمانية بعناية."
           },
           {
             "de": "Die Kartensperrung sollte sofort veranlasst werden.",
@@ -8279,7 +8279,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Weder Spaten noch Rechen liegen im Haus.",
-            "ar": "لا الجاروف ولا المشط موجودين في البيت."
+            "ar": "لا المجرفة ولا المشط موجودان في البيت."
           }
         ]
       },
@@ -8665,7 +8665,7 @@ export const KURS_B2: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Sehr gut! Mit dem neuen Parkleitsystem findet man wenigstens schneller einen Platz im Haltestellenbereich.",
-          "ar": "جيد جدًا! مع نظام توجيه الركن الجديد سيجد المرء على الأقل أسرع مكان في منطقة المواقف."
+          "ar": "جيد جدًا! مع نظام توجيه الركن الجديد سيجد الشخص على الأقل أسرع مكان في منطقة المواقف."
         },
         {
           "speaker": "A",
@@ -8755,7 +8755,7 @@ export const KURS_B2: KursLektion[] = [
           },
           {
             "de": "Die Lärmschutzwand soll im Mai gebaut werden.",
-            "ar": "الجدار العازل للصوت المفروض يتبني في مايو."
+            "ar": "يُفترض أن يُبنى الجدار العازل للصوت في مايو."
           }
         ]
       },

@@ -228,8 +228,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "تسعة حروف جر تأخذ الحالتين: in, an, auf, über, unter, vor, hinter, neben, zwischen. مع الحركة (Wohin?) نأخذ Akkusativ، ومع المكان الثابت (Wo?) نأخذ Dativ.",
     beispiele: [
-      { de: "Ich hänge das Bild an die Wand.", ar: "أنا بعلّق الصورة على الحيطة (حركة)." },
-      { de: "Das Bild hängt an der Wand.", ar: "الصورة معلّقة على الحيطة (مكان)." },
+      { de: "Ich hänge das Bild an die Wand.", ar: "أنا أعلّق الصورة على الحائط (حركة)." },
+      { de: "Das Bild hängt an der Wand.", ar: "الصورة معلقة على الحائط (مكان)." },
     ],
     uebungen: [
       u("wechsel-1", "Ich hänge das Bild ___ Wand.", ["an die", "an der", "auf dem"], 0, "هناك حركة (Wohin؟) فنأخذ Akkusativ: an die Wand."),
@@ -568,7 +568,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "روابط تأتي على جزئين: entweder ... oder، weder ... noch، sowohl ... als auch، je ... desto.",
     beispiele: [
-      { de: "Entweder wir fahren mit dem Zug oder wir bleiben zu Hause.", ar: "يا إما نسافر بالقطر يا إما نقعد في البيت." },
+      { de: "Entweder wir fahren mit dem Zug oder wir bleiben zu Hause.", ar: "إما أن نسافر بالقطار وإما أن نبقى في البيت." },
       { de: "Je mehr ich übe, desto sicherer werde ich.", ar: "كلما تدربت أكثر أصبحت واثقًا أكثر." },
     ],
     uebungen: [
@@ -742,9 +742,9 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Der Text ist gut lesbar.", ar: "النص مقروء جيدًا." },
     ],
     uebungen: [
-      u("passiv-ersatz-1", "Das Formular ist bis Freitag ___.", ["auszufüllen", "ausfüllen", "ausgefüllt"], 0, "sein + zu + مصدر = لازم يتعمل."),
+      u("passiv-ersatz-1", "Das Formular ist bis Freitag ___.", ["auszufüllen", "ausfüllen", "ausgefüllt"], 0, "sein + zu + مصدر = يجب أن يُفعل."),
       u("passiv-ersatz-2", "Diese Aufgabe ___ sich leicht erklären.", ["lässt", "lasst", "lassen"], 0, "lässt sich = ممكن."),
-      u("passiv-ersatz-3", "Der Text ist gut ___.", ["lesbar", "gelesen", "lesen"], 0, "-bar صفة معناها ممكن يتعمل."),
+      u("passiv-ersatz-3", "Der Text ist gut ___.", ["lesbar", "gelesen", "lesen"], 0, "-bar صفة معناها ممكن أن يُفعل."),
     ],
   },
   {
@@ -819,7 +819,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "فعل sein و haben في المضارع",
     gruppe: "zeiten",
     level: "A1",
-    kurz_ar: "هذان أهم فعلين في الألمانية وهما لا يسيران على القاعدة المعتادة، فيجب حفظ تصريفهما من البداية. فعل الكينونة نستخدمه للاسم والجنسية والوظيفة والمكان والصفة، وفعل الملكية للمقتنيات والأعراض والعائلة. الغلطة المشهورة أن يخلط المتعلم بين التصريفين مع الغائب المفرد أو مع ضمير أنتم.",
+    kurz_ar: "هذان أهم فعلين في الألمانية وهما لا يسيران على القاعدة المعتادة، فيجب حفظ تصريفهما من البداية. فعل الكينونة نستخدمه للاسم والجنسية والوظيفة والمكان والصفة، وفعل الملكية للمقتنيات والأعراض والعائلة. الخطأ المشهورة أن يخلط المتعلم بين التصريفين مع الغائب المفرد أو مع ضمير أنتم.",
     beispiele: [
       { de: "Ich bin Arzt und arbeite in Alexandria.", ar: "أنا دكتور وبشتغل في إسكندرية." },
       { de: "Hast du morgen Nachmittag ein bisschen Zeit?", ar: "هل لديك وقت قليل غدًا بعد الظهر؟" },
@@ -909,7 +909,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة الفاعل: أدوات التعريف والتنكير",
     gruppe: "faelle",
     level: "A1",
-    kurz_ar: "حالة الفاعل هي أبسط حالة في الألمانية ونستخدمها للشخص أو الشيء الذي يفعل الفعل، وكذلك بعد فعل الكينونة. يجب أن تعرف نوع كل اسم لتختار أداة التعريف أو التنكير أو النفي الصحيحة للمذكر والمؤنث والمحايد والجمع. الغلطة الشائعة أن تظن أن للجمع أداة تنكير، والصحيح أن الجمع دون أداة تنكير.",
+    kurz_ar: "حالة الفاعل هي أبسط حالة في الألمانية ونستخدمها للشخص أو الشيء الذي يفعل الفعل، وكذلك بعد فعل الكينونة. يجب أن تعرف نوع كل اسم لتختار أداة التعريف أو التنكير أو النفي الصحيحة للمذكر والمؤنث والمحايد والجمع. الخطأ الشائعة أن تظن أن للجمع أداة تنكير، والصحيح أن الجمع دون أداة تنكير.",
     beispiele: [
       { de: "Der Tisch in der Küche ist neu.", ar: "الطاولة التي في المطبخ جديدة." },
       { de: "Das ist eine gute Idee für morgen.", ar: "هذه فكرة جيدة للغد." },
@@ -939,7 +939,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "حالة المفعول غير المباشر",
     gruppe: "faelle",
     level: "A1",
-    kurz_ar: "هذه الحالة تظهر مع الشخص الذي نفعل له شيئًا أو بعد أفعال مشهورة مثل المساعدة والشكر والرد والتصديق والذوق. هنا تتغير كل الأدوات: المذكر والمحايد يصبحان بالشكل نفسه، والمؤنث يتحول، والجمع يأخذ أداة خاصة وكذلك حرف نون في آخر الاسم غالبًا. الغلطة المشهورة أن ينسى المتعلم إضافة حرف النون لاسم الجمع.",
+    kurz_ar: "هذه الحالة تظهر مع الشخص الذي نفعل له شيئًا أو بعد أفعال مشهورة مثل المساعدة والشكر والرد والتصديق والذوق. هنا تتغير كل الأدوات: المذكر والمحايد يصبحان بالشكل نفسه، والمؤنث يتحول، والجمع يأخذ أداة خاصة وكذلك حرف نون في آخر الاسم غالبًا. الخطأ المشهورة أن ينسى المتعلم إضافة حرف النون لاسم الجمع.",
     beispiele: [
       { de: "Ich helfe dem Mann mit den Taschen.", ar: "أنا بساعد الراجل في الحقائب." },
       { de: "Die Suppe schmeckt den Kindern sehr gut.", ar: "الشوربة عاجبة الأولاد جدا." },
@@ -959,7 +959,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "In der Klasse sind heute zwölf Studenten.", ar: "في الفصل اليوم اثنا عشر طالبًا." },
       { de: "Die Häuser in dieser Straße sind alt.", ar: "البيوت في هذا الشارع قديمة." },
       { de: "Ich brauche zwei Äpfel und drei Bananen.", ar: "أحتاج تفاحتين وثلاث موزات." },
-      { de: "Die Zeitung liegt auf dem kleinen Sofa.", ar: "الجريدة محطوطة على الكنبة الصغيرة." },
+      { de: "Die Zeitung liegt auf dem kleinen Sofa.", ar: "الجريدة موضوعة على الكنبة الصغيرة." },
     ],
     uebungen: [],
   },
@@ -1254,7 +1254,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الماضي الأسبق",
     gruppe: "zeiten",
     level: "A2",
-    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل الثاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف الثالث في آخر الجملة. الغلطة المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
+    kurz_ar: "نستخدم الماضي الأسبق لما نحكي عن حدثين في الماضي ونريد أن نوضح أن أحدًا حصل قبل الثاني. يتكون من الفعل المساعد في الماضي البسيط مع التصريف الثالث في آخر الجملة. الخطأ المشهورة إن المتعلم يسيب الفعل المساعد في المضارع بدل ما يحوله للماضي البسيط.",
     beispiele: [
       { de: "Nachdem ich gegessen hatte, ging ich spazieren.", ar: "بعد أن أكلت، خرجت أتمشى." },
       { de: "Der Zug war schon abgefahren, als ich ankam.", ar: "كان القطار قد تحرك بالفعل حين وصلت." },
@@ -1629,7 +1629,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "ترتيب التفاصيل في الجملة",
     gruppe: "wortstellung",
     level: "A2",
-    kurz_ar: "حين يكون في الجملة أكثر من تفصيلة إضافية، تسير الألمانية ترتيب ثابت وسهل: الزمان أولًا، ثم السبب، ثم الطريقة، وأخيرًا المكان. لا يجب أن تحتوي الجملة على الأربعة كلهم، لكن إن وجد اثنان أو ثلاثة نحافظ على الترتيب نفسه. الغلطة الشائعة أن تضع المكان قبل الزمان أو الطريقة في وسط الجملة.",
+    kurz_ar: "حين يكون في الجملة أكثر من تفصيلة إضافية، تسير الألمانية ترتيب ثابت وسهل: الزمان أولًا، ثم السبب، ثم الطريقة، وأخيرًا المكان. لا يجب أن تحتوي الجملة على الأربعة كلهم، لكن إن وجد اثنان أو ثلاثة نحافظ على الترتيب نفسه. الخطأ الشائعة أن تضع المكان قبل الزمان أو الطريقة في وسط الجملة.",
     beispiele: [
       { de: "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.", ar: "أنا مسافر غدًا من أجل العمل بالقطار إلى برلين." },
       { de: "Wir gehen heute aus Spaß zusammen ins Kino.", ar: "نحن ذاهبون اليوم للترفيه معًا إلى السينما." },

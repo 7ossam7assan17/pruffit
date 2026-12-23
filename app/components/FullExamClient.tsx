@@ -465,7 +465,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
       for (const [index, task] of schreibenTasks.entries()) {
         const text = (essays[task.id] ?? "").trim();
         if (text.split(/\s+/).filter(Boolean).length < 20) {
-          notes.push(`المهمة ${index + 1} فاضية أو أقل من 20 كلمة`);
+          notes.push(`المهمة ${index + 1} فارغة أو أقل من 20 كلمة`);
           continue;
         }
         try {
@@ -770,7 +770,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
         <div className="mb-4 rounded-2xl border-2 border-rose-300 bg-rose-50 p-4" role="alert">
           <p className="text-sm font-bold text-rose-900">خرجت من وضع الشاشة الكاملة</p>
           <p className="mt-1 text-xs leading-6 text-rose-800">
-            الامتحان في جوته يتعمل في قاعة واحدة قدام مراقب. الخروج من الشاشة الكاملة يتسجل في تقرير
+            يُجرى امتحان جوته في قاعة واحدة أمام مراقب. الخروج من الشاشة الكاملة يتسجل في تقرير
             هذه المحاولة.
             {EXIT_LIMIT > 0 && (
               <>

@@ -21,7 +21,7 @@ export const SCHREIBEN_TASKS: SchreibenTask[] = [
     title: "Aufgabe 1 — E-Mail an eine Freundin",
     task_de:
       "Ihre Freundin Julia hat Ihnen geschrieben, dass sie im Sommer in eine andere Stadt ziehen will. Antworten Sie ihr. Bedanken Sie sich für die Nachricht, erklären Sie, wie Sie sich fühlen, und schlagen Sie vor, sich vor dem Umzug noch einmal zu treffen.",
-    points_ar: ["رد على الرسالة واشكرها", "اذكر إحساسك من الخبر", "اقترح موعدًا ومكانًا قبل النقل"],
+    points_ar: ["رد على الرسالة وأشكرها", "اذكر إحساسك من الخبر", "اقترح موعدًا ومكانًا قبل النقل"],
     minWords: 80,
     model_de:
       "Liebe Julia,\n\nvielen Dank für deine Nachricht. Ich freue mich, dass du mir geschrieben hast, aber ich bin auch ein bisschen traurig. Du wohnst seit drei Jahren hier, und wir haben so viel zusammen gemacht. Natürlich verstehe ich, dass die neue Stadt dir mehr Chancen gibt, und das wünsche ich dir von ganzem Herzen.\n\nBevor du umziehst, möchte ich dich gern noch einmal sehen. Hast du am Samstag Zeit? Wir könnten ins Café am Markt gehen oder zusammen kochen.\n\nLiebe Grüße\nHossam",

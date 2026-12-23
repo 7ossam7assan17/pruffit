@@ -10,7 +10,7 @@ export const SCHREIBEN_TASKS_2: SchreibenTask[] = [
     title: "Aufgabe 1 — E-Mail an einen Freund",
     task_de:
       "Ihr Freund Daniel hat Ihnen geschrieben, dass er am Wochenende heiratet und Sie einladen möchte. Antworten Sie ihm. Bedanken Sie sich für die Einladung, sagen Sie, ob Sie kommen können, und fragen Sie nach dem Ort und der Uhrzeit.",
-    points_ar: ["اشكره على الدعوة", "اذكر هل ستأتي أم لا ولماذا", "اسأل عن المكان والموعد"],
+    points_ar: ["أشكره على الدعوة", "اذكر هل ستأتي أم لا ولماذا", "اسأل عن المكان والموعد"],
     minWords: 80,
     model_de:
       "Lieber Daniel,\n\nvielen Dank für deine Nachricht! Ich freue mich sehr über die Einladung, und ich gratuliere dir und Sara von ganzem Herzen. Das ist eine wunderbare Nachricht.\n\nNatürlich möchte ich an eurem Fest dabei sein. Am Wochenende habe ich keine Prüfung, und mein Chef hat mir schon freigegeben. Ich komme gern.\n\nEine Frage habe ich noch: Wo genau findet die Feier statt, und um wie viel Uhr sollen wir da sein? Gibt es auch einen Plan für die Kirche?\n\nLiebe Grüße\nHossam",

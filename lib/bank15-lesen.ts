@@ -432,7 +432,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في أماكن فاضية في الفناء الخلفي مؤقتًا.",
+        "explanation_ar": "هناك أماكن فارغة في الفناء الخلفي مؤقتًا.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -3972,7 +3972,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Wenn es im Sommer draußen verkauft wird"
         ],
         "correctIndex": 0,
-        "explanation_ar": "السيارات النص فاضية أو الصوب الزراعية المدفأة في الشتاء تستهلك طاقة كبيرة.",
+        "explanation_ar": "السيارات نصف الفارغة أو الصوب الزراعية المدفأة في الشتاء تستهلك طاقة كبيرة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 3"
       },
       {

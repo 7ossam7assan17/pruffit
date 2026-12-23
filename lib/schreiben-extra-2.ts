@@ -11,7 +11,7 @@ export const SCHREIBEN_EXTRA_2: SchreibenTask[] = [
     task_de:
       "Ihre Freundin Sara hat Ihnen Fotos von ihrer neuen Wohnung geschickt und schreibt, dass sie am Wochenende einzieht. Antworten Sie ihr: Bedanken Sie sich für die Fotos, sagen Sie, was Ihnen besonders gefällt, und schlagen Sie vor, wann Sie beim Umzug helfen können.",
     points_ar: [
-      "اشكرها على الصور ورد على الرسالة",
+      "أشكرها على الصور ورد على الرسالة",
       "اذكر ما أعجبك في الشقة",
       "اعرض المساعدة في النقل وحدد يوم",
     ],

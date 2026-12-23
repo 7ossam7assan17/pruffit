@@ -13,7 +13,7 @@ export const SCHREIBEN_EXTRA: SchreibenTask[] = [
     task_de:
       "Ihre Freundin Nadia hat Ihnen geschrieben: Sie fährt im August für drei Wochen zu ihrer Familie und sucht jemanden, der in dieser Zeit auf ihre Wohnung und ihre Katze aufpasst. Antworten Sie ihr: Bedanken Sie sich für das Vertrauen, sagen Sie, ob Sie es machen können, und fragen Sie nach den wichtigsten Einzelheiten.",
     points_ar: [
-      "اشكرها على ثقتها ورد على الرسالة",
+      "أشكرها على ثقتها ورد على الرسالة",
       "قل هل أنت موافق أم لا ولماذا",
       "اسأل عن التفاصيل المهمة (الأكل، المفتاح، الجيران)",
     ],

@@ -2203,7 +2203,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Eine eigene Luftpumpe"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب تجيب عجلتك فقط، والعدة والجوانتيات موجودين.",
+        "explanation_ar": "المطلوب أن تجلب دراجتك فقط، والعدة والقفازات موجودة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3323,7 +3323,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Ob der Karton neu aussieht"
         ],
         "correctIndex": 0,
-        "explanation_ar": "المفروض تتأكد مع الموظف إن كل النرد والكروت موجودين.",
+        "explanation_ar": "ينبغي أن تتأكد مع الموظف من وجود كل النرد والبطاقات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -3557,7 +3557,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Den Raum sofort verlassen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "المفروض تطلع فورًا وتبلغ منقذ المسبح.",
+        "explanation_ar": "ينبغي أن تخرج فورًا وتُبلغ منقذ المسبح.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -3789,7 +3789,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Für Spiele"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الممرات لازم تفضل فاضية تحسبًا لأي طوارئ.",
+        "explanation_ar": "يجب أن تبقى الممرات فارغة تحسبًا لأي طوارئ.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

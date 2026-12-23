@@ -574,7 +574,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "B",
           "de": "Früher mit dem Lkw, aber jetzt möchten wir sie umweltfreundlich per Bahn präsentieren und liefern.",
-          "ar": "زمان بالعربية النقل، لكننا الآن نريد عرضها وإيصالها بالقطر بطريقة صديقة للبيئة."
+          "ar": "في السابق كان النقل بالسيارة، لكننا الآن نريد عرضه وإيصاله بالقطار بطريقة صديقة للبيئة."
         },
         {
           "speaker": "A",
@@ -4002,7 +4002,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Ich entschuldige mich für den Fehler.",
-            "ar": "أنا بعتذر عن الغلطة."
+            "ar": "أنا أعتذر عن الخطأ."
           },
           {
             "de": "Er hat sich beim Chef entschuldigt.",
@@ -4434,7 +4434,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Ist der Akku leer?",
-          "ar": "البطارية فاضية؟"
+          "ar": "هل البطارية فارغة؟"
         },
         {
           "speaker": "B",
@@ -6413,7 +6413,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Außer dem Chef sind alle Beamten da.",
-            "ar": "الكل من الموظفين موجودين ما عدا المدير."
+            "ar": "كل الموظفين موجودون ما عدا المدير."
           },
           {
             "de": "Ich habe alles dabei, außer meinem Ausweis.",

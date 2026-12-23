@@ -1398,7 +1398,7 @@ export const BANK21_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "كاترين ترى إنه مكان آمن ومفيد للشباب خصوصًا لو الدنيا تمطر يوم الأحد.",
+        "explanation_ar": "كاترين ترى إنه مكان آمن ومفيد للشباب خصوصًا إذا أمطرت يوم الأحد.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
