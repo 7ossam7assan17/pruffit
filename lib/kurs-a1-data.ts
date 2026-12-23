@@ -923,7 +923,7 @@ export const KURS_A1: KursLektion[] = [
       { verb: "übernachten", ich: "übernachte", du: "übernachtest", er: "übernachtet", wir: "übernachten", ihr: "übernachtet", sie: "übernachten" },
     ],
     fragen: [
-      { q: "Der Tag vor heute heißt ___.", options: ["dann", "morgen", "gestern", "bald"], optionsAr: ["بعد ذلك", "غدًا", "إمبارح", "قريب"], correct: 2, whyWrong: ["هذه بعد ذلك", "هذا غدًا", "", "هذه قريب"], typ: "wort" },
+      { q: "Der Tag vor heute heißt ___.", options: ["dann", "morgen", "gestern", "bald"], optionsAr: ["بعد ذلك", "غدًا", "أمس", "قريب"], correct: 2, whyWrong: ["هذه بعد ذلك", "هذا غدًا", "", "هذه قريب"], typ: "wort" },
       { q: "Das Gegenteil von 'immer' ist ___.", options: ["spät", "jetzt", "nie", "oft"], optionsAr: ["متأخر", "الآن", "أبداً", "كثيرًا"], correct: 2, whyWrong: ["هذه متأخر", "هذه الآن", "", "هذه كثيرًا"], typ: "wort" },
       { q: "Eine Stunde hat sechzig Minuten, aber das ___ zeigt Tag und Monat.", options: ["Raum", "Datum", "Taxi", "Zoll"], optionsAr: ["الأوضة", "التاريخ", "التاكسي", "الجمارك"], correct: 1, whyWrong: ["هذه الأوضة", "", "هذا التاكسي", "هذا الجمرك"], typ: "wort" },
       { q: "Wir schlafen im Hotel und ___ dort eine Nacht.", options: ["kochen", "übernachten", "erklären", "besichtigen"], optionsAr: ["يطبخ", "يبيت", "يشرح", "يزورها/يتفرج على معالمها"], correct: 1, whyWrong: ["هذا يطبخ", "", "هذا يشرح", "هذا يزور معالم"], typ: "wort" },

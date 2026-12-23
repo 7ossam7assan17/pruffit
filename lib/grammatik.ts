@@ -881,7 +881,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذا زمن الماضي الأساسي في الكلام اليومي، يتكون من فعل مساعد في المكان الثاني وتصريف ثالث في آخر الجملة. أفعال الحركة التي تغيّر مكانك أو تغيّر الحالة تأخذ فعل الكينونة، وبقية الأفعال تأخذ فعل الملكية. الفخ المتكرر أن ينسى المتعلم الفعل المساعد المناسب أو يصرّف الفعل الأساسي بدل أن يضعه في التصريف الثالث.",
     beispiele: [
-      { de: "Ich habe gestern meine Mutter angerufen.", ar: "أنا كلمت ماما إمبارح." },
+      { de: "Ich habe gestern meine Mutter angerufen.", ar: "تحدثت مع أمي أمس." },
       { de: "Wir sind am Wochenende nach Alexandria gefahren.", ar: "نحن سافرنا إسكندرية في عطلة نهاية الأسبوع." },
       { de: "Hast du die neue Wohnung schon gesehen?", ar: "هل رأيت الشقة الجديدة بالفعل؟" },
       { de: "Mein Kollege ist sehr lange geblieben.", ar: "زميلي قعد فترة طويلة جدا." },
@@ -1196,7 +1196,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "في الكلام اليومي في الماضي، حتى الألمان يستخدمون الماضي البسيط مع فعل الكينونة وفعل الملكية والأفعال المساعدة بدل الماضي التام. هذه الصيغ أقصر وأسهل في النطق والكلام، ونهاية المتكلم والغائب المفرد تكون واحدة فيها كلها. انتبه إلى أن الإمالة الموجودة في المضارع تُحذف في الماضي البسيط للأفعال المساعدة.",
     beispiele: [
-      { de: "Gestern war ich den ganzen Tag müde.", ar: "إمبارح كنت تعبان طول اليوم." },
+      { de: "Gestern war ich den ganzen Tag müde.", ar: "كنت متعبًا طوال اليوم أمس." },
       { de: "Letzte Woche hatten wir viel Arbeit im Büro.", ar: "الأسبوع الماضي كان عندنا عمل كثير في المكتب." },
       { de: "Ich musste leider früher nach Hause gehen.", ar: "للأسف اضطررت إلى العودة إلى البيت مبكرًا." },
       { de: "Als Kind konnte er schon sehr gut schwimmen.", ar: "وهو طفل كان يعرف السباحة جيدًا جدًا." },
@@ -1226,7 +1226,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A2",
     kurz_ar: "في الماضي التام مع الأفعال المنفصلة، تبقى بادئة التصريف الثالث في الوسط بين الجزء الأول وجذر الفعل. أي أنها لا تأتي في البداية مثل الأفعال العادية. كذلك انتبه إلى أن اختيار الفعل المساعد يعتمد على معنى الفعل الأساسي نفسه، لا على الجزء المنفصل.",
     beispiele: [
-      { de: "Ich habe das Fenster gestern Abend zugemacht.", ar: "أنا قفلت الشباك إمبارح ليلًا." },
+      { de: "Ich habe das Fenster gestern Abend zugemacht.", ar: "أغلقت النافذة مساء أمس." },
       { de: "Wann seid ihr heute Morgen aufgestanden?", ar: "متى استيقظتم اليوم صباحًا؟" },
       { de: "Mein Freund hat uns zum Essen eingeladen.", ar: "صاحبي عزمنا على الأكل." },
       { de: "Der Bus ist leider sehr spät abgefahren.", ar: "الحافلة تحركت متأخرة جدًا للأسف." },

@@ -930,7 +930,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لقوهم إمبارح ليلًا على المقعد جنب صناديق البريد.",
+        "explanation_ar": "وجدوهم مساء أمس على المقعد بجوار صناديق البريد.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

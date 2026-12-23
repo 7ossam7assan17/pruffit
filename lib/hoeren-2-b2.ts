@@ -211,7 +211,7 @@ export const HOEREN_B2_2: HoerenText[] = [
           "c) ein drittes Zimmer",
         ],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — قال إن القرب من الـS-Bahn أهم حاجة عشان مضايعش ٤٠ دقيقة.",
+        explanation_ar: "الإجابة (b) — قال إن القرب من الـS-Bahn أهم شيء حتى لا يضيع ٤٠ دقيقة.",
       },
       {
         id: "m2-b2h7-c",
