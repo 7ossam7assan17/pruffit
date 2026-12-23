@@ -1299,7 +1299,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Sie kosten zusammen vierzig Euro"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الكتابين مع بعض بتلاتين يورو.",
+        "explanation_ar": "الكتابان معًا بثلاثين يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {

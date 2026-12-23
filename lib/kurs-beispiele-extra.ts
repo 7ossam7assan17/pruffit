@@ -16,7 +16,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     4: [{ de: "Ich komme später mit.", ar: "سآتي معكم بعد ذلك." }],
   },
   "a1-02": {
-    0: [{ de: "Meine Eltern wohnen in Banha.", ar: "أهلي ساكنين في بنها." }],
+    0: [{ de: "Meine Eltern wohnen in Banha.", ar: "أهلي يسكنون في بنها." }],
     1: [{ de: "Die Kinder spielen im Hof.", ar: "الأطفال يلعبون في الفناء." }],
     2: [{ de: "Wer ist die Frau am Fenster?", ar: "من هي السيدة التي عند الشباك؟" }],
     3: [{ de: "Wir steigen am Bahnhof aus.", ar: "نحن ننزل في المحطة." }],
@@ -35,7 +35,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     3: [{ de: "Die Kinder haben großen Durst.", ar: "الأطفال عطشانين جداً." }],
   },
   "a1-05": {
-    0: [{ de: "Was kostet das Kilo Tomaten?", ar: "كيلو الطماطم بكام؟" }],
+    0: [{ de: "Was kostet das Kilo Tomaten?", ar: "كيلو الطماطم بكم؟" }],
     1: [{ de: "Der Supermarkt hier ist ziemlich günstig.", ar: "السوبرماركت ماركت الذي هنا رخيص قليلًا." }],
     2: [{ de: "Du musst die Rechnung morgen bezahlen.", ar: "لازم تدفع الفاتورة غدًا." }],
     3: [{ de: "Ich habe heute leider kein Geld dabei.", ar: "للأسف، ليس معي مال اليوم." }],
@@ -200,7 +200,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Ich möchte deine Familie kennenlernen.", ar: "أريد أن أتعرف على عائلتك." }],
     1: [{ de: "Ich kenne den Weg nicht.", ar: "أنا لا أعرف الطريق." }],
     2: [{ de: "Sie hat im Sommer geheiratet.", ar: "هي اتجوزت في الصيف." }],
-    3: [{ de: "Seine Freunde wohnen in der Nähe.", ar: "أصحابه ساكنين قريب." }],
+    3: [{ de: "Seine Freunde wohnen in der Nähe.", ar: "أصحابه يسكنون قريبًا." }],
   },
   "a2-13": {
     0: [{ de: "Der Kurs dauert drei Monate.", ar: "الدورة تستغرق ثلاثة أشهر." }],

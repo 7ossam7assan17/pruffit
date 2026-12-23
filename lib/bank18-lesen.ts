@@ -1152,7 +1152,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "ذكّرتها متنساش تبص فوق كتفها وقت الدوران.",
+        "explanation_ar": "ذكّرتها ألا تنسى النظر فوق كتفها عند الدوران.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       }
     ]
@@ -1782,7 +1782,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Eine teure Profikamera"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل متوفر، والمطلوب تجيب لابتوب أو تابلت فقط.",
+        "explanation_ar": "الأكل متوفر، والمطلوب أن تجلب حاسوبًا محمولًا أو حاسوبًا لوحيًا فقط.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       }
     ]
@@ -1886,7 +1886,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Mit zwei bis drei Kindern"
         ],
         "correctIndex": 2,
-        "explanation_ar": "القراءة مع مجموعة صغيرة من طفلين لتلات أطفال.",
+        "explanation_ar": "القراءة مع مجموعة صغيرة من طفلين إلى ثلاثة أطفال.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       },
       {

@@ -194,7 +194,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B1",
     kurz_ar: "المفعول غير المباشر: dem/der/dem/den. وبعد حروف جر مثل mit, nach, bei, seit, von, zu, aus, gegenüber.",
     beispiele: [
-      { de: "Ich helfe der Frau.", ar: "أنا بساعد الست." },
+      { de: "Ich helfe der Frau.", ar: "أنا أساعد السيدة." },
       { de: "Er fährt mit dem Bus.", ar: "هو يذهب بالحافلة." },
     ],
     uebungen: [
@@ -1214,7 +1214,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
       { de: "Er machte die Tür leise hinter sich zu.", ar: "أغلق الباب بهدوء خلفه." },
       { de: "Wir gingen nach dem Kurs ins Café.", ar: "نحن رحنا المقهى بعد الدورة." },
       { de: "Meine Schwester schrieb mir eine lange Nachricht.", ar: "أختي كتبتلي رسالة طويلة." },
-      { de: "Früher wohnten unsere Großeltern in Tanta.", ar: "زمان جدودي كانوا ساكنين في طنطا." },
+      { de: "Früher wohnten unsere Großeltern in Tanta.", ar: "في الماضي كان أجدادي يسكنون في طنطا." },
     ],
     uebungen: [],
   },

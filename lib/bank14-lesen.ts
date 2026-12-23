@@ -1177,7 +1177,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im Umschlag vor der Wohnungstür"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الوصفة الطبية وعشرة يورو تتحط في ظرف قدّام باب شقتها.",
+        "explanation_ar": "تُوضع الوصفة الطبية وعشرة يورو في ظرف أمام باب شقتها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1737,7 +1737,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Gar nicht, erst eine Woche später"
         ],
         "correctIndex": 0,
-        "explanation_ar": "أي ضرر باين يتكتب فورًا على إيصال الاستلام.",
+        "explanation_ar": "أي ضرر واضح يُكتب فورًا على إيصال الاستلام.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2145,7 +2145,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Nein, Laptops stehen im Raum"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في أجهزة لابتوب موجودة جاهزة في القاعة.",
+        "explanation_ar": "في القاعة أجهزة حاسوب محمول جاهزة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2717,7 +2717,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie kosten genau dreißig Euro dann"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أول حصتين للتجربة مجانًا وبعدها الموسم كله بتلاتين يورو.",
+        "explanation_ar": "أول حصتين للتجربة مجانًا وبعدها الموسم كله بثلاثين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -3923,7 +3923,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Unmittelbar nach dem eigenen Essen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الأطباق والحلل لازم تتغسل وتتشال فورًا بعد الأكل.",
+        "explanation_ar": "الأطباق والحلل يجب أن تُغسل وتُرفع فورًا بعد الأكل.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       },
       {

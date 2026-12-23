@@ -670,7 +670,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zehn Euro genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو معندهاش جراب تقدر تشتري واحد بتمانية يورو.",
+        "explanation_ar": "إذا لم يكن لديها جراب فيمكنها شراء واحد بثمانية يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -988,7 +988,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Neun Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تذكرة الذهاب والعودة بتمانية يورو.",
+        "explanation_ar": "تذكرة الذهاب والعودة بثمانية يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1198,7 +1198,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Zehn Euro genau"
         ],
         "correctIndex": 1,
-        "explanation_ar": "التذكرة اليومية للمواصلات بتمانية يورو.",
+        "explanation_ar": "التذكرة اليومية للمواصلات بثمانية يورو.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1673,7 +1673,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Vierzig Euro genau"
         ],
         "correctIndex": 0,
-        "explanation_ar": "تذكرة العائلة بتلاتين يورو.",
+        "explanation_ar": "تذكرة العائلة بثلاثين يورو.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 2"
       },
       {
@@ -3173,7 +3173,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Über den normalen Text"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الملاحظات على ورق خارجي أو ستيكي نوتس تتشال بسهولة.",
+        "explanation_ar": "الملاحظات على ورق خارجي أو ملاحظات لاصقة تُزال بسهولة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

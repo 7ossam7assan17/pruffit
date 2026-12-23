@@ -2065,7 +2065,7 @@ export const KURS_B1: KursLektion[] = [
         "beispiele": [
           {
             "de": "Der Arzt hat meinen Rücken untersucht.",
-            "ar": "الدكتور فحص ضهري."
+            "ar": "الطبيب فحص ظهري."
           },
           {
             "de": "Sie hat viele Lösungen versucht.",
@@ -3467,7 +3467,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Was kostet das Zimmer?",
-          "ar": "الغرفة بكام؟"
+          "ar": "الغرفة بكم؟"
         },
         {
           "speaker": "B",
