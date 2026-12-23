@@ -486,7 +486,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "نسيت مفتاح الشقة على ترابيزة الصالة.",
+        "explanation_ar": "نسيت مفتاح الشقة على طاولة الصالة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -3202,7 +3202,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Ruhig unten unter dem eigenen Tisch"
         ],
         "correctIndex": 2,
-        "explanation_ar": "في الكافيه الكلاب تقعد تحت الترابيزة.",
+        "explanation_ar": "في الكافيه الكلاب تقعد تحت الطاولة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

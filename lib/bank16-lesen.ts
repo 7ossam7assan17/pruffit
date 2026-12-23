@@ -388,7 +388,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "فيليكس سيحجز ترابيزة لشخصين فقط.",
+        "explanation_ar": "سيحجز فيليكس طاولة لشخصين فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 1"
       }
     ]
@@ -962,7 +962,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "المطلوب عملات يورو واحد فقط.",
+        "explanation_ar": "المطلوب يورو واحد فقط.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

@@ -1378,7 +1378,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 3,
         "whyWrong": [
           "لم تقل إنه لا توجد جرائد مطبوعة",
-          "الإنترنت يعمل عاديًا لديها",
+          "الإنترنت يعمل بشكل طبيعي لديها",
           "لا يوجد كلام عن راديو معطل",
           ""
         ],
@@ -7023,7 +7023,7 @@ export const KURS_B1: KursLektion[] = [
         "correct": 2,
         "whyWrong": [
           "beachten معناها تنتبه إلى قاعدة أو موعد",
-          "bauen لبناء بيت أو ترابيزة",
+          "bauen لبناء بيت أو طاولة",
           "",
           "dauern للوقت"
         ],
@@ -8781,7 +8781,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Sie beschwerte sich über den kaputten Tisch.",
-            "ar": "هي اشتكت من الترابيزة البايظة."
+            "ar": "هي اشتكت من الطاولة البايظة."
           }
         ]
       },
@@ -9028,7 +9028,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "correct": 1,
         "whyWrong": [
-          "سألوا عند الشباك إن كان قد انكسر أم لا",
+          "سألوا عند الشباك عما إذا كان قد انكسر",
           "",
           "نجح في الامتحان بالفعل",
           "الجبل اتذكر فقط في المقال"
@@ -9255,7 +9255,7 @@ export const KURS_B1: KursLektion[] = [
           },
           {
             "de": "Der Betrieb bietet viele billige Kurse an.",
-            "ar": "المؤسسة بتقدّم دورات كتيرة رخيصة."
+            "ar": "تقدم المؤسسة دورات كثيرة رخيصة."
           }
         ]
       },

@@ -1076,8 +1076,8 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "A1",
     kurz_ar: "هذه الحروف التسعة تعمل مع حالتين إعرابيتين حسب معنى الجملة. إن كنت تسأل عن مكان ثابت دون حركة انتقال تستخدم حالة المفعول غير المباشر، وإن كنت تسأل عن اتجاه وحركة إلى مكان تستخدم حالة المفعول به المباشر. أكبر فخ أن تعتمد على حفظ الكلمة فقط ولا تسأل نفسك السؤال الصحيح.",
     beispiele: [
-      { de: "Das Buch liegt auf dem Tisch.", ar: "الكتاب موجود على الترابيزة." },
-      { de: "Ich lege das Buch auf den Tisch.", ar: "أنا بحط الكتاب على الترابيزة." },
+      { de: "Das Buch liegt auf dem Tisch.", ar: "الكتاب موجود على الطاولة." },
+      { de: "Ich lege das Buch auf den Tisch.", ar: "أنا بحط الكتاب على الطاولة." },
       { de: "Die Kinder sitzen in der Küche.", ar: "الأولاد قاعدين في المطبخ." },
       { de: "Wir gehen jetzt in den Park.", ar: "نحن ذاهبون الآن إلى الحديقة." },
     ],

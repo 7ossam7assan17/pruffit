@@ -1,7 +1,7 @@
 import { makeWortbilder } from "./wortbilder-builder";
 
 export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
-  ["tisch", "Tisch", "der", "Tische", "ترابيزة", "A1", "Das Buch liegt auf dem Tisch.", "الكتاب على الترابيزة."],
+  ["tisch", "Tisch", "der", "Tische", "طاولة", "A1", "Das Buch liegt auf dem Tisch.", "الكتاب على الطاولة."],
   ["stuhl", "Stuhl", "der", "Stühle", "كرسي", "A1", "Hier ist noch ein Stuhl frei.", "ما زال هناك كرسي فارغ هنا."],
   ["bett", "Bett", "das", "Betten", "سرير", "A1", "Das Bett steht am Fenster.", "السرير جنب الشباك."],
   ["lampe", "Lampe", "die", "Lampen", "لمبة / أباجورة", "A1", "Mach bitte die Lampe an.", "ولّع اللمبة لو سمحت."],
@@ -38,7 +38,7 @@ export const WORTBILDER_KOERPER = makeWortbilder("koerper", [
   ["zahn", "Zahn", "der", "Zähne", "سنّة / ضرس (في الفم)", "A1", "Ich putze mir morgens die Zähne.", "بغسل سناني الصباح."],
   ["haar", "Haar", "das", "Haare", "شَعرة", "A1", "Auf dem Hemd liegt ein Haar.", "في شعرة على القميص."],
   ["hals", "Hals", "der", "Hälse", "رقبة / زور", "A2", "Bei diesem Wind brauche ich etwas um den Hals.", "مع هذا الهواء أحتاج شيئًا حول رقبتي."],
-  ["ellenbogen", "Ellenbogen", "der", "Ellenbogen", "كوع", "A2", "Ich habe mir am Tisch den Ellenbogen gestoßen.", "خبطت كوعي في الترابيزة."],
+  ["ellenbogen", "Ellenbogen", "der", "Ellenbogen", "كوع", "A2", "Ich habe mir am Tisch den Ellenbogen gestoßen.", "خبطت كوعي في الطاولة."],
   ["finger", "Finger", "der", "Finger", "صباع إيد", "A2", "Ich habe fünf Finger an jeder Hand.", "في كل يد لديّ خمسة أصابع."],
   ["schulter", "Schulter", "die", "Schultern", "كتف", "A2", "Die Tasche hängt an seiner Schulter.", "الحقيبة معلقة على كتفه."],
   ["knie", "Knie", "das", "Knie", "ركبة", "A2", "Beim Laufen tut das Knie weh.", "وأنا أجري ركبتي توجعني."],

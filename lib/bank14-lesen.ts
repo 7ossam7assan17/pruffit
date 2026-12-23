@@ -1247,7 +1247,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Ein großer Teller mit frischem Obst"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الأكل في البريك فقط، لكن زجاجة المية على الترابيزة مسموحة.",
+        "explanation_ar": "الأكل في البريك فقط، لكن زجاجة المية على الطاولة مسموحة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1889,7 +1889,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Die Tafel sauber wischen und aufräumen"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم تمسح السبورة وترجع الكراسي مكانها عند الترابيزة.",
+        "explanation_ar": "لازم تمسح السبورة وترجع الكراسي مكانها عند الطاولة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       }
     ]

@@ -394,7 +394,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "لوصف ما هو موجود في مكان نستخدم es gibt + Akkusativ (المذكر يأخذ einen).", beispiele: [{ de: "Hier gibt es einen Aufzug.", ar: "يوجد مصعد هنا." }, { de: "Die Wohnung hat keinen Balkon.", ar: "الشقة ليس فيها شرفة." }] },
       { punktAr: "الفرق بين mieten و vermieten: mieten تعني يستأجر، وvermieten تعني يؤجر لشخص آخر.", beispiele: [{ de: "Ich möchte ein Einzelzimmer mieten.", ar: "أريد استئجار غرفة فردية." }, { de: "Herr Klein vermietet ein großes Haus.", ar: "أستاذ كلاين يأجر بيت كبير." }] },
-      { punktAr: "الفعلين stehen و liegen نستخدمها للمكان الثابت (رأسي أو أفقي).", beispiele: [{ de: "Der Tisch steht in der Küche.", ar: "الترابيزة في المطبخ." }, { de: "Der Schlüssel liegt auf dem Sofa.", ar: "المفتاح على الكنبة." }] },
+      { punktAr: "الفعلين stehen و liegen نستخدمها للمكان الثابت (رأسي أو أفقي).", beispiele: [{ de: "Der Tisch steht in der Küche.", ar: "الطاولة في المطبخ." }, { de: "Der Schlüssel liegt auf dem Sofa.", ar: "المفتاح على الكنبة." }] },
       { punktAr: "لنفي الأسماء التي معها أداة نكرة نستخدم kein / keine / keinen.", beispiele: [{ de: "Ich habe keinen Schrank im Zimmer.", ar: "معنديش دولاب في الأوضة." }, { de: "In der Küche gibt es keine Treppe.", ar: "لا توجد سلالم في المطبخ." }] },
     ],
     konjugation: [
@@ -1126,7 +1126,7 @@ export const KURS_A1: KursLektion[] = [
       { q: "Heute ___ es in München zwanzig Grad.", options: ["geben", "gibst", "gebe", "gibt"], optionsAr: ["يدّي", "تصرف (أنت)", "أصرف (أنا)", "يوجد (موجود)"], correct: 3, whyWrong: ["هذا تصريف wir/sie", "هذا تصريف du", "هذا تصريف ich", ""], typ: "regel" },
       { q: "Der Weg führt ___ den kleinen Park.", options: ["durch", "bis", "in", "wie"], optionsAr: ["من خلال / عبر", "حتى", "في", "مثل (تساوي)"], correct: 0, whyWrong: ["", "durch معناها من خلال وتأخذ Akkusativ", "هذه حتى", "هذه في"], typ: "regel" },
       { q: "Wie viele Grad sind es in Hamburg?", options: ["Fünfundzwanzig Grad", "Null Grad", "Acht Grad", "Zehn Grad"], optionsAr: ["خمسة وعشرين درجة", "صفر درجة", "تمان درجات", "عشر درجات"], correct: 2, whyWrong: ["25 درجة هذه عند الشخص A", "هذا الاختيار يخص شيئًا آخر غير السؤال", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
-      { q: "Was möchte Person B vor dem Besuch reparieren?", options: ["Den Tisch", "Sein Auto", "Sein Fahrrad", "Sein Handy"], optionsAr: ["الترابيزة (منصوب)", "عربيته", "عجّلته", "هاتفه"], correct: 2, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول عجلته", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
+      { q: "Was möchte Person B vor dem Besuch reparieren?", options: ["Den Tisch", "Sein Auto", "Sein Fahrrad", "Sein Handy"], optionsAr: ["الطاولة (منصوب)", "عربيته", "عجّلته", "هاتفه"], correct: 2, whyWrong: ["هذا الاختيار يخص شيئًا آخر غير السؤال", "الحوار يقول عجلته", "", "هذا عكس ما قيل في الحوار"], typ: "dialog" },
       { q: "Wie lautet die 'du'-Form von 'geben'?", options: ["geben", "gibst", "gibt", "gebst"], optionsAr: ["يدّي", "تعطي (أنت)", "يصرف (هو)", "صيغة غير موجودة"], correct: 1, whyWrong: ["هذا تصريف wir/sie", "", "هذا تصريف er/es", "تغيير حرف العلة لـ i مع du"], typ: "verb" },
     ],
   },
@@ -1289,7 +1289,7 @@ export const KURS_A1: KursLektion[] = [
         titelAr: "الحوار ٢ — عند الماكينة",
         bild: "/szenen/a1-17b.webp",
         zeilen: [
-        { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحت، ماكينة الفلوس أين؟" },
+        { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحتَ، أين ماكينة الصراف الآلي؟" },
         { speaker: "A", de: "Direkt neben dem Eingang.", ar: "على طول جنب المدخل." },
         { speaker: "B", de: "Nimmt er auch ausländische Karten?", ar: "هل تقبل بطاقات أجنبية أيضًا؟" },
         { speaker: "A", de: "Ja, aber nur mit PIN.", ar: "نعم، لكن بالرقم السري." },
@@ -1336,7 +1336,7 @@ export const KURS_A1: KursLektion[] = [
     dialoge: [
       {
         titelDe: "Im Restaurant",
-        titelAr: "الحوار ١ — دور على ترابيزة",
+        titelAr: "الحوار ١ — دور على طاولة",
         bild: "/szenen/a1-18a.webp",
         zeilen: [
         { speaker: "A", de: "Hallo! Haben Sie noch einen Tisch für zwei Personen frei?", ar: "أهلًا! هل ما زالت عندكم طاولة فارغة لشخصين؟" },

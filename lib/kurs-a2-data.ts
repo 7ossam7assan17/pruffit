@@ -546,7 +546,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ٢ — عند الماكينة",
         bild: "/szenen/a2-09b.webp",
         zeilen: [
-        { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحت، ماكينة الفلوس أين؟" },
+        { speaker: "B", de: "Entschuldigung, wo ist der Geldautomat?", ar: "لو سمحتَ، أين ماكينة الصراف الآلي؟" },
         { speaker: "A", de: "Direkt neben dem Eingang.", ar: "على طول جنب المدخل." },
         { speaker: "B", de: "Nimmt er auch ausländische Karten?", ar: "هل تقبل بطاقات أجنبية أيضًا؟" },
         { speaker: "A", de: "Ja, aber nur mit PIN.", ar: "نعم، لكن بالرقم السري." },
@@ -561,7 +561,7 @@ export const KURS_A2: KursLektion[] = [
       { punktAr: "الأفعال غير المنفصلة vereinbaren (يتفق) و überweisen (يحوّل مالًا) لا تأخذ ge.", beispiele: [{ de: "Ich habe einen Termin vereinbart.", ar: "اتفقت على موعد." }, { de: "Er hat die Miete online überwiesen.", ar: "هو حوّل الإيجار عبر الإنترنت." }] },
       { punktAr: "الفرق بين بار (bar - كاش) و mit Karte (بالكارت) و Kredit (قرض).", beispiele: [{ de: "Sie möchte einen kleinen Kredit nehmen.", ar: "هي تريد أن تأخذ قرضًا صغيرًا." }, { de: "Kann ich hier bar bezahlen?", ar: "ممكن أدفع كاش هنا؟" }] },
       { punktAr: "الصفات القوية للرأي: wunderbar (رائع جداً) و furchtbar (فظيع جداً).", beispiele: [{ de: "Das Konzert war wirklich wunderbar!", ar: "الحفلة كانت فعلاً رائعة!" }, { de: "Das Wetter gestern war leider furchtbar.", ar: "الجو أمس كان فظيع للأسف." }] },
-      { punktAr: "مقارنة كلمات البطاقة: die Karte، die Fahrkarte، die Postkarte، die Speisekarte.", beispiele: [{ de: "Ich schreibe eine Postkarte aus Ägypten.", ar: "أكتب بطاقة بريدية من مصر." }, { de: "Die Speisekarte liegt auf dem Tisch.", ar: "المنيو على الترابيزة." }] },
+      { punktAr: "مقارنة كلمات البطاقة: die Karte، die Fahrkarte، die Postkarte، die Speisekarte.", beispiele: [{ de: "Ich schreibe eine Postkarte aus Ägypten.", ar: "أكتب بطاقة بريدية من مصر." }, { de: "Die Speisekarte liegt auf dem Tisch.", ar: "المنيو على الطاولة." }] },
     ],
     konjugation: [
       { verb: "sparen", ich: "spare", du: "sparst", er: "spart", wir: "sparen", ihr: "spart", sie: "sparen" },
@@ -674,7 +674,7 @@ export const KURS_A2: KursLektion[] = [
         titelAr: "الحوار ٢ — في المطعم",
         bild: "/szenen/a2-11b.webp",
         zeilen: [
-        { speaker: "B", de: "Guten Abend! Haben Sie einen Tisch für zwei?", ar: "مساء الخير! في ترابيزة لاتنين؟" },
+        { speaker: "B", de: "Guten Abend! Haben Sie einen Tisch für zwei?", ar: "مساء الخير! في طاولة لاتنين؟" },
         { speaker: "A", de: "Ja, am Fenster.", ar: "نعم، عند الشباك." },
         { speaker: "B", de: "Danke. Was empfehlen Sie heute?", ar: "شكراً. تنصح بإيه اليوم؟" },
         { speaker: "A", de: "Die Suppe ist sehr gut.", ar: "الشوربة حلوة جداً." },
@@ -1253,7 +1253,7 @@ export const KURS_A2: KursLektion[] = [
         bild: "/szenen/a2-20b.webp",
         zeilen: [
         { speaker: "A", de: "Wo hast du meine Brille gelegt?", ar: "حطيت نضارتي أين؟" },
-        { speaker: "B", de: "Auf dem Tisch neben dem Bett.", ar: "على الترابيزة جنب السرير." },
+        { speaker: "B", de: "Auf dem Tisch neben dem Bett.", ar: "على الطاولة جنب السرير." },
         { speaker: "A", de: "Da liegt sie nicht.", ar: "غير موجودة هناك." },
         { speaker: "B", de: "Vielleicht unter dem Buch.", ar: "يمكن تحت الكتاب." },
         { speaker: "A", de: "Ja, gefunden! Und der Schlüssel?", ar: "نعم، وجدتها! والمفتاح؟" },
@@ -1264,7 +1264,7 @@ export const KURS_A2: KursLektion[] = [
       },
     ],
     abschnitte: [
-      { punktAr: "أدوات التعريف المهمة في الدرس: der Rucksack، der Ring، der Rock، der Schlüssel، der Schirm.", beispiele: [{ de: "Der Schlüssel liegt auf dem Tisch.", ar: "المفتاح موجود على الترابيزة." }, { de: "Er trägt einen schönen goldenen Ring.", ar: "هو لابس خاتم دهب حلو." }] },
+      { punktAr: "أدوات التعريف المهمة في الدرس: der Rucksack، der Ring، der Rock، der Schlüssel، der Schirm.", beispiele: [{ de: "Der Schlüssel liegt auf dem Tisch.", ar: "المفتاح موجود على الطاولة." }, { de: "Er trägt einen schönen goldenen Ring.", ar: "هو لابس خاتم دهب حلو." }] },
       { punktAr: "الأسماء المحايدة الشائعة: das Schiff، das Schild، das Schloss، das Rätsel، das Salz.", beispiele: [{ de: "Das große Schiff fährt über den See.", ar: "السفينة الكبيرة تمشي في البحيرة." }, { de: "Auf dem Schild steht ein kurzer Satz.", ar: "على اليافطة مكتوب جملة قصيرة." }] },
       { punktAr: "الأسماء المؤنثة الشائعة: die Ruhe، die Rose، die Sache، die Schere، die Seife.", beispiele: [{ de: "Nach der Arbeit brauche ich viel Ruhe.", ar: "بعد العمل أحتاج راحة كثيرة." }, { de: "Er wäscht seine Hände mit Seife.", ar: "هو يغسل إيديه بالصابون." }] },
       { punktAr: "جمع الكلمات المهمة: Ringe، Röcke، Schirme، Schlösser، Schlüssel، Schüler.", beispiele: [{ de: "Die Schüler suchen die richtige Lösung.", ar: "الطلاب يبحثون عن الحل الصحيح." }, { de: "In Bayern gibt es alte Schlösser.", ar: "في بافاريا قلاع قديمة." }] },

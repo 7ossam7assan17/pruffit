@@ -6837,7 +6837,7 @@ export const KURS_B2: KursLektion[] = [
         "beispiele": [
           {
             "de": "In jedem Fachbereich wird ein Weiterbildungskurs angeboten.",
-            "ar": "في كل قسم يُقدَّم دورة تطوير."
+            "ar": "في كل قسم تُقدَّم دورة تطوير."
           },
           {
             "de": "Während sie als Notarin arbeitet, studiert er weiter.",
