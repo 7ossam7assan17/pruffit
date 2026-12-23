@@ -21,12 +21,40 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
 ];
 
-// Three hours, counted from the Unix epoch, so the switch happens at the same
-// moment for everyone regardless of the visitor's time zone.
+// Three hours on the Cairo clock: the picture changes at 12, 3, 6 and 9, morning
+// and night, whatever the visitor's own time zone is. Everyone sees the same one.
 export const HERO_ROTATION_MS = 3 * 60 * 60 * 1000;
 
+const CAIRO = "Africa/Cairo";
+
+// How far Cairo is ahead of UTC at that moment. Egypt moves to summer time in
+// April and back in October, so the offset is read from the calendar rather than
+// assumed to be two hours.
+export function cairoOffsetMs(now: number): number {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: CAIRO,
+    hourCycle: "h23",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+  }).formatToParts(new Date(now));
+  const field = (type: string) => Number(parts.find((part) => part.type === type)?.value);
+  const wallClock = Date.UTC(
+    field("year"),
+    field("month") - 1,
+    field("day"),
+    field("hour"),
+    field("minute"),
+    field("second"),
+  );
+  return wallClock - Math.floor(now / 1000) * 1000;
+}
+
 export function heroSlideIndex(now: number): number {
-  const slot = Math.floor(now / HERO_ROTATION_MS);
+  const slot = Math.floor((now + cairoOffsetMs(now)) / HERO_ROTATION_MS);
   return ((slot % HERO_SLIDES.length) + HERO_SLIDES.length) % HERO_SLIDES.length;
 }
 
