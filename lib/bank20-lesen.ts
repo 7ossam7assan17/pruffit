@@ -2836,7 +2836,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "محدش في خدمة العملاء قدر يحدد مكان الجهاز.",
+        "explanation_ar": "لم يستطع أحد في خدمة العملاء تحديد مكان الجهاز.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {

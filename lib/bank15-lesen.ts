@@ -302,7 +302,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "اللافتة تطلب محدش يحط جزم أو شنط قدّام بابه.",
+        "explanation_ar": "اللافتة تطلب ألا يضع أحد أحذية أو حقائب أمام بابه.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {
@@ -2420,7 +2420,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Sie kostet genau zwei Euro extra"
         ],
         "correctIndex": 0,
-        "explanation_ar": "التمديد مرة واحدة مجاني لو محدش حاجز الكتاب.",
+        "explanation_ar": "التمديد مرة واحدة مجاني إذا لم يحجز أحد الكتاب.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {

@@ -92,7 +92,7 @@ export const TEXTS_B2_FULL: HoerenText[] = [
         question: "Bei uns muss niemand ins Büro kommen.",
         options: ["Moderator", "Frau Klein", "Herr Roth"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (Frau Klein) — قالت إن محدش ملزم يجي المكتب.",
+        explanation_ar: "الإجابة (Frau Klein) — قالت إن لا أحد ملزم بالحضور إلى المكتب.",
       },
       {
         id: "b2-9-b",

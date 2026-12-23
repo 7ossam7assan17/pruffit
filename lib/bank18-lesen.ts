@@ -2508,7 +2508,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nach dreißig Minuten Warten"
         ],
         "correctIndex": 1,
-        "explanation_ar": "لو محدش حضر في أول ربع ساعة الحجز يتلغي تلقائيًا.",
+        "explanation_ar": "إذا لم يحضر أحد في أول ربع ساعة يُلغى الحجز تلقائيًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

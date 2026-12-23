@@ -605,7 +605,7 @@ f) Tarek, Teamleiter: Unser Team hat einen Tag in der Tafel ausgeholfen. Seitdem
         text: "12. Diese Person sagt, dass die eigene Arbeit danach liegen bleibt.",
         options: ["a) Frau Seidel", "b) Jonas", "c) Ayla", "d) Herr Peters", "e) Mira", "f) Tarek"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — يوناس اتأخر شغل يومين ليلًا لأن محدش خد مهامه.",
+        explanation_ar: "الإجابة (b) — يوناس اتأخر شغل يومين ليلًا لأن لا أحد تولى مهامه.",
       },
       {
         id: "x-b2-t2-q4",
