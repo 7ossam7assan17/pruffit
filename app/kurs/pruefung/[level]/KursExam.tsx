@@ -113,7 +113,7 @@ export default function KursExam({
             <p className="text-sm font-bold text-amber-900">ما زلت تحتاج {BESTEHEN}% لتفتح الذي بعده</p>
             <p className="mt-1 text-sm leading-7 text-amber-900">
               أضعف جزء عندك: {TYP_LABEL[schwach.typ] ?? schwach.typ} ({Math.round(schwach.quote * 100)}%).
-              راجع دروس المستوى تاني، وبعدها عيد الامتحان.
+              راجع دروس المستوى آخر، وبعدها عيد الامتحان.
             </p>
             <Link
               href="/kurs"

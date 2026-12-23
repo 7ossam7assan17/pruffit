@@ -314,7 +314,7 @@ g) Frau Beck (48, Buchhaltung): Bei uns kocht der Chef freitags selbst und alle 
     id: "x3-b2-teil2-nachtzug",
     level: "B2",
     part: 2,
-    title: "مقال: القطارات الليلية ترجع تاني في أوروبا",
+    title: "مقال: القطارات الليلية تعود مرة أخرى في أوروبا",
     instruction_ar:
       "اقرأ المقال ثم اختر الإجابة الصحيحة (a أو b أو c) لكل سؤال. النص تدريب مكتوب على نمط الامتحان، لا نص جوته الرسمي.",
     passage: `Die Rückkehr der Nachtzüge

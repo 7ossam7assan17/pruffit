@@ -122,7 +122,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
           onClick={() => draw(item.id)}
           className="min-h-11 rounded-xl border border-slate-300 px-4 text-sm font-semibold text-slate-700 hover:bg-slate-50"
         >
-          سؤال تاني
+          سؤال آخر
         </button>
       </div>
     </div>

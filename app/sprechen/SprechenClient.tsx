@@ -287,7 +287,7 @@ export default function SprechenClient() {
                     disabled={status === "submitting"}
                     className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
                   >
-                    سجّل تاني
+                    سجّل مرة أخرى
                   </button>
                 </div>
               </div>

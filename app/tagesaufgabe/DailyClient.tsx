@@ -148,7 +148,7 @@ export default function DailyClient() {
                   خطتي
                 </Link>
                 <Link href="/lesen" className="min-h-11 flex-1 text-center bg-white border border-slate-300 hover:bg-slate-50 font-semibold py-2 rounded-xl transition">
-                  نص تاني من Lesen
+                  نص آخر من Lesen
                 </Link>
               </div>
             </div>

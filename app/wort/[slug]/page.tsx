@@ -168,7 +168,7 @@ export default async function WortPage({ params }: PageProps) {
       </nav>
 
       <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
-        <h2 className="text-sm font-semibold text-slate-700">كلمات تانية في نفس الموضوع</h2>
+        <h2 className="text-sm font-semibold text-slate-700">كلمات أخرى في الموضوع نفسه</h2>
         <ul className="mt-2 flex flex-wrap gap-2 text-sm">
           {topicWords.filter((item) => item.id !== wort.id).slice(0, 12).map((item) => (
             <li key={item.id}>

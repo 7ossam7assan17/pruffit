@@ -111,7 +111,7 @@ export const KURS_A2: KursLektion[] = [
     abschnitte: [
       { punktAr: "الفعل mieten (يستأجر) عكس vermieten (يؤجر لشخص آخر)، وكلاهما يأخذ haben في الماضي.", beispiele: [{ de: "Ich habe ein kleines Zimmer gemietet.", ar: "أجرت غرفة صغيرة." }, { de: "Herr Bauer hat sein Haus vermietet.", ar: "أستاذ باور أجّر بيته." }] },
       { punktAr: "أداة الملكية و الأدوات مع Akkusativ: المذكر فقط يتغير لـ den / einen.", beispiele: [{ de: "Die Wohnung hat einen großen Balkon.", ar: "الشقة فيها شرفة كبيرة." }, { de: "Wir suchen ein schönes Wohnzimmer.", ar: "نبحث على غرفة معيشة حلوة." }] },
-      { punktAr: "كلمة Ahnung تأتي غالباً مع النفي: keine Ahnung (معنديش فكرة).", beispiele: [{ de: "Ich habe keine Ahnung von der Miete.", ar: "معنديش فكرة عن الإيجار." }, { de: "Hast du eine Ahnung wegen dem Umzug?", ar: "هل لديك فكرة عن الانتقال؟" }] },
+      { punktAr: "كلمة Ahnung تأتي غالباً مع النفي: keine Ahnung (لا أعرف).", beispiele: [{ de: "Ich habe keine Ahnung von der Miete.", ar: "معنديش فكرة عن الإيجار." }, { de: "Hast du eine Ahnung wegen dem Umzug?", ar: "هل لديك فكرة عن الانتقال؟" }] },
       { punktAr: "الأسماء المركبة تأخذ أداة آخر جزء: das Schlafzimmer، das Wohnzimmer، das Doppelzimmer.", beispiele: [{ de: "Das Schlafzimmer ist ruhig und hell.", ar: "غرفة النوم هادية ومنورة." }, { de: "Im Doppelzimmer stehen zwei Betten.", ar: "في الغرفة المزدوجة سريران." }] },
     ],
     konjugation: [

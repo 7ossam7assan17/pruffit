@@ -21,7 +21,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
             onClick={reset}
             className="min-h-11 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold px-6 py-2 rounded-xl transition"
           >
-            جرّب تاني
+            حاول مرة أخرى
           </button>
           <Link href="/" className="min-h-11 bg-white border border-slate-300 hover:bg-slate-50 font-semibold px-6 py-2 rounded-xl transition">
             الرئيسية

@@ -31,7 +31,7 @@ export default function RouteError({
           onClick={reset}
           className="flex min-h-11 items-center rounded-lg bg-[var(--green-deep)] px-6 py-2 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
-          جرّب تاني
+          حاول مرة أخرى
         </button>
         <Link
           href="/"

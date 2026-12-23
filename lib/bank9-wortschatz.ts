@@ -103,7 +103,7 @@ export const BANK9_WORTSCHATZ: Wortbild[] = [
   { id: "gb9-w-a1-0110", wort: "ein bisschen", arabisch: "قليل", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0110", beispiel: "Ich spreche ein bisschen Deutsch.", beispielAr: "أتحدث الألمانية قليلًا." },
   { id: "gb9-w-a1-0111", wort: "langsam", arabisch: "بالراحة / بطيء", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0111", beispiel: "Bitte sprechen Sie langsam.", beispielAr: "اتكلم بالراحة لو سمحت." },
   { id: "gb9-w-a1-0112", wort: "nicht", arabisch: "لا / ليس", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0112", beispiel: "Das verstehe ich nicht.", beispielAr: "هذا لا أفهمه." },
-  { id: "gb9-w-a1-0113", wort: "noch einmal", arabisch: "مرة أخرى", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0113", beispiel: "Bitte noch einmal!", beispielAr: "تاني لو سمحت!" },
+  { id: "gb9-w-a1-0113", wort: "noch einmal", arabisch: "مرة أخرى", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0113", beispiel: "Bitte noch einmal!", beispielAr: "مرة أخرى من فضلك!" },
   { id: "gb9-w-a1-0114", wort: "formell", arabisch: "رسمي", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0114", beispiel: "„Sie“ ist die formelle Form.", beispielAr: "«Sie» هي الصيغة الرسمية." },
   { id: "gb9-w-a1-0115", wort: "informell", arabisch: "غير رسمي / ودي", niveau: "A1", thema: "schule", icon: "gb9-w-a1-0115", beispiel: "„du“ ist informell.", beispielAr: "«du» صيغة ودية." },
   { id: "gb9-w-a1-0116", wort: "grüßen", arabisch: "يسلّم على / يحيّي", niveau: "A1", thema: "alltag", icon: "gb9-w-a1-0116", beispiel: "Wir grüßen die Lehrerin.", beispielAr: "بنسلّم على المدرسة." },

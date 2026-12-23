@@ -3347,7 +3347,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Wenn niemand es reserviert hat"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التمديد بالتليفون مسموح لو محدش تاني حاجز اللعبة.",
+        "explanation_ar": "التمديد بالهاتف مسموح إذا لم يحجز شخص آخر اللعبة.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -4032,7 +4032,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "طالبت بحق الطلاب في مراجعة بشرية تانية في أي وقت.",
+        "explanation_ar": "طالبت بحق الطلاب في مراجعة بشرية أخرى في أي وقت.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       }
     ]

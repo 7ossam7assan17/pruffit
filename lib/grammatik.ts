@@ -600,7 +600,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     labelAr: "الكلام غير المباشر",
     gruppe: "verben",
     level: "B2",
-    kurz_ar: "نستخدمه في نقل كلام حد تاني من غير ما نأكد إنه صح، خصوصًا في الأخبار: er sagt, er sei krank.",
+    kurz_ar: "نستخدمه في نقل كلام شخص آخر دون أن نؤكد صحته، خصوصًا في الأخبار: er sagt, er sei krank.",
     beispiele: [
       { de: "Der Minister erklärte, die Lage sei schwierig.", ar: "الوزير قال إن الوضع صعب." },
       { de: "Sie sagt, sie habe keine Zeit.", ar: "تقول إنه ليس لديها وقت." },

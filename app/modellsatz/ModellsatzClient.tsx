@@ -626,7 +626,7 @@ export default function ModellsatzClient({
               onClick={start}
               className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
             >
-              تدريب تاني
+              تدريب آخر
             </button>
             <Link
               href="/karten"

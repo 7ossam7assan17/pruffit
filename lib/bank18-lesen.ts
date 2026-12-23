@@ -1130,7 +1130,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "نصحيتها تتدرب تاني على التقاطعات الصعبة في وسط البلد.",
+        "explanation_ar": "نصحتها بأن تتدرب مرة أخرى على التقاطعات الصعبة في وسط البلد.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 1"
       },
       {

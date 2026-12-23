@@ -122,7 +122,7 @@ export default function HomeQuestion({ items }: { items: HomeItem[] }) {
             }}
             className="text-sm font-normal text-slate-600 underline hover:text-[var(--green)]"
           >
-            جرّب تاني
+            حاول مرة أخرى
           </button>
         </div>
       </div>

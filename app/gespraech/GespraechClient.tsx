@@ -304,7 +304,7 @@ export default function GespraechClient() {
                   <p dir="ltr" className="text-xs text-slate-500 text-left">{scenario.titleDe}</p>
                 </div>
                 <button type="button" onClick={leaveScene} className="text-xs text-slate-500 hover:text-[var(--green)] shrink-0">
-                  مشهد تاني
+                  مشهد آخر
                 </button>
               </div>
               <p dir="ltr" className="text-xs text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-4 text-left leading-relaxed">
@@ -487,14 +487,14 @@ export default function GespraechClient() {
                 onClick={() => startScene(scenario)}
                 className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
               >
-                نفس المشهد تاني
+                نفس المشهد آخر
               </button>
               <button
                 type="button"
                 onClick={leaveScene}
                 className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
-                مشهد تاني
+                مشهد آخر
               </button>
               <Link
                 href="/karten"

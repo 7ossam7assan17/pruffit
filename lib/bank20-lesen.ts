@@ -3063,7 +3063,7 @@ export const BANK20_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الفعالية لم تُلغَ، بل نُقلت لقاعة تانية في الدور الأول.",
+        "explanation_ar": "الفعالية لم تُلغَ، بل نُقلت إلى قاعة أخرى في الطابق الأول.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 1"
       },
       {

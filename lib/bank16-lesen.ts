@@ -734,7 +734,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "صندوق الورق الأزرق اتملى تاني بسرعة.",
+        "explanation_ar": "امتلأ صندوق الورق الأزرق مرة أخرى بسرعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

@@ -2587,7 +2587,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Jeden zweiten Samstag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "اللقاء كل سبت تاني الساعة عشرة صباحًا.",
+        "explanation_ar": "اللقاء كل سبت ثانٍ الساعة العاشرة صباحًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 2"
       }
     ]
@@ -3149,7 +3149,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Am zweiten Schultag"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الكتب لازم تتغلف في خلال تاني يوم دراسة بعد الإجازة.",
+        "explanation_ar": "يجب أن تُغلَّف الكتب خلال يوم الدراسة الثاني بعد الإجازة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 5"
       },
       {

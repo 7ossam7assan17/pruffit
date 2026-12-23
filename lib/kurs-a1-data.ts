@@ -214,7 +214,7 @@ export const KURS_A1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "الجملة العادية (Aussagesatz): الفاعل أول، والفعل تاني دايماً، وبعدها باقي الجملة.",
+        punktAr: "الجملة العادية (Aussagesatz): الفاعل أولًا، والفعل في الموضع الثاني دائمًا، ثم بقية الجملة.",
         beispiele: [
           { de: "Ich komme aus Ägypten.", ar: "أنا من مصر." },
           { de: "Meine Adresse ist Parkstraße 12.", ar: "عنواني شارع بارك ١٢." },
@@ -260,7 +260,7 @@ export const KURS_A1: KursLektion[] = [
         punktAr: "لو لم تفهم شيئًا، هذه الجمل التي تقولها: Wie bitte? / Entschuldigung, noch einmal bitte. / Das verstehe ich nicht. / Bitte ein bisschen langsamer.",
         beispiele: [
           { de: "Wie bitte? Können Sie das wiederholen?", ar: "لا بأس؟ ممكن تعيد مرة أخرى؟" },
-          { de: "Entschuldigung, noch einmal bitte.", ar: "لا بأس، تاني لو سمحت." },
+          { de: "Entschuldigung, noch einmal bitte.", ar: "لا بأس، مرة أخرى من فضلك." },
           { de: "Das verstehe ich nicht.", ar: "هذا ما لا أفهمه." },
           { de: "Bitte ein bisschen langsamer.", ar: "بالراحة قليلًا لو سمحت." },
         ],
@@ -395,7 +395,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "لوصف ما هو موجود في مكان نستخدم es gibt + Akkusativ (المذكر يأخذ einen).", beispiele: [{ de: "Hier gibt es einen Aufzug.", ar: "يوجد مصعد هنا." }, { de: "Die Wohnung hat keinen Balkon.", ar: "الشقة ليس فيها شرفة." }] },
       { punktAr: "الفرق بين mieten و vermieten: mieten تعني يستأجر، وvermieten تعني يؤجر لشخص آخر.", beispiele: [{ de: "Ich möchte ein Einzelzimmer mieten.", ar: "أريد استئجار غرفة فردية." }, { de: "Herr Klein vermietet ein großes Haus.", ar: "أستاذ كلاين يأجر بيت كبير." }] },
       { punktAr: "الفعلين stehen و liegen نستخدمها للمكان الثابت (رأسي أو أفقي).", beispiele: [{ de: "Der Tisch steht in der Küche.", ar: "الطاولة في المطبخ." }, { de: "Der Schlüssel liegt auf dem Sofa.", ar: "المفتاح على الكنبة." }] },
-      { punktAr: "لنفي الأسماء التي معها أداة نكرة نستخدم kein / keine / keinen.", beispiele: [{ de: "Ich habe keinen Schrank im Zimmer.", ar: "معنديش دولاب في الأوضة." }, { de: "In der Küche gibt es keine Treppe.", ar: "لا توجد سلالم في المطبخ." }] },
+      { punktAr: "لنفي الأسماء التي معها أداة نكرة نستخدم kein / keine / keinen.", beispiele: [{ de: "Ich habe keinen Schrank im Zimmer.", ar: "ليس عندي خزانة في الغرفة." }, { de: "In der Küche gibt es keine Treppe.", ar: "لا توجد سلالم في المطبخ." }] },
     ],
     konjugation: [
       { verb: "mieten", ich: "miete", du: "mietest", er: "mietet", wir: "mieten", ihr: "mietet", sie: "mieten" },
@@ -524,7 +524,7 @@ export const KURS_A1: KursLektion[] = [
     abschnitte: [
       { punktAr: "للسؤال عن السعر نستخدم Wie viel kostet/kosten أو Was kostet.", beispiele: [{ de: "Wie viel kostet diese Flasche?", ar: "كم سعر هذه الزجاجة؟" }, { de: "Was kosten die neuen Schuhe?", ar: "كم سعر الحذاء الجديد؟" }] },
       { punktAr: "مقابل كلمة teuer (غالي) هو billig أو günstig (رخيص / سعره جيد).", beispiele: [{ de: "Dieses kleine Geschäft ist sehr billig.", ar: "هذا المحل الصغير رخيص جدًا." }, { de: "Die Jacke ist mir zu teuer.", ar: "الجاكيت غالي عليا جدًا." }] },
-      { punktAr: "الفعل المساعد müssen يأتي تاني في الجملة، والفعل الأساسي يروح آخر الجملة في المصدر.", beispiele: [{ de: "Ich muss heute die Rechnung bezahlen.", ar: "لازم أدفع الفاتورة اليوم." }, { de: "Wir müssen jetzt leider gehen.", ar: "لازم نمشي الآن للأسف." }] },
+      { punktAr: "الفعل المساعد müssen يأتي في الموضع الثاني من الجملة، والفعل الأساسي يذهب إلى آخرها في صيغة المصدر.", beispiele: [{ de: "Ich muss heute die Rechnung bezahlen.", ar: "لازم أدفع الفاتورة اليوم." }, { de: "Wir müssen jetzt leider gehen.", ar: "لازم نمشي الآن للأسف." }] },
       { punktAr: "كلمة kein تأتي قبل الاسم المنفي، وبمعنى لا يوجد مال نقول kein Geld.", beispiele: [{ de: "Der Kunde hat heute kein Geld.", ar: "الزبون معاهوش مال اليوم." }, { de: "Hier verkaufen sie kein Obst.", ar: "هنا لا يبيعون فاكهة." }] },
     ],
     konjugation: [
@@ -694,7 +694,7 @@ export const KURS_A1: KursLektion[] = [
         { speaker: "B", de: "Gerne! Haben Sie Ihren Pass und das Formular dabei?", ar: "بكل سرور! مع حضرتك الباسبور والاستمارة؟" },
         { speaker: "A", de: "Ja, hier sind mein Pass und die Anmeldung. Gibt es ein Problem?", ar: "نعم، تفضل جواز السفر والاستمارة. هل هناك أي مشكلة؟" },
         { speaker: "B", de: "Nein, alles ist klar. Bitte kreuzen Sie hier noch 'ledig' an.", ar: "لا، كله واضح. لو سمحت علّم هنا أيضًا على 'أعزب'." },
-        { speaker: "A", de: "Gut, ich habe keine andere Zeit heute. Wo fehlt die Unterschrift?", ar: "تمام، معنديش وقت تاني اليوم. الإمضاء ناقصة أين؟" },
+        { speaker: "A", de: "Gut, ich habe keine andere Zeit heute. Wo fehlt die Unterschrift?", ar: "حسنًا، ليس لدي وقت آخر اليوم. أين الإمضاء الناقص؟" },
         { speaker: "B", de: "Ganz unten auf der Seite. Sie müssen auch leserlich Ihren Namen schreiben.", ar: "في أسفل الصفحة تمامًا. يجب أن تكتب اسمك أيضًا بخط واضح." },
         { speaker: "A", de: "Darf ich hier im Büro ein Foto machen?", ar: "مسموح أصوّر صورة هنا في المكتب؟" },
         { speaker: "B", de: "Nein, tut mir leid, das Fotografieren ist hier streng verboten.", ar: "لا، للأسف التصوير ممنوع هنا تمامًا." },
@@ -1174,7 +1174,7 @@ export const KURS_A1: KursLektion[] = [
       { punktAr: "لوصف الاتجاهات نستخدم: geradeaus (طوالي)، links (شمال)، rechts (يمين).", beispiele: [{ de: "Gehen Sie einfach geradeaus weiter.", ar: "امشي طوالي على طول." }, { de: "Die Bank ist dort links.", ar: "البنك هناك على الشمال." }] },
       { punktAr: "كلمات المكان أعلى/أسفل/أمام/خلف: oben، unten، vorn، hinten.", beispiele: [{ de: "Die Rezeption ist ganz unten.", ar: "الاستقبال في الأسفل تمامًا." }, { de: "Unser Zimmer liegt hinten.", ar: "غرفتنا في الخلف." }] },
       { punktAr: "حرف الجر zwischen يأخذ Dativ لما المكان يكون ثابت.", beispiele: [{ de: "Die Post liegt zwischen Bank und Café.", ar: "البوستة بين البنك والكافيه." }, { de: "Das Auto steht zwischen den Häusern.", ar: "العربية واقفة بين البيوت." }] },
-      { punktAr: "الفعل المساعد können يأتي تاني في الجملة، والفعل الثاني في الآخر مصدر.", beispiele: [{ de: "Können Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }, { de: "Wir können hier gut essen.", ar: "نستطيع أن نأكل جيدًا هنا." }] },
+      { punktAr: "الفعل المساعد können يأتي في الموضع الثاني من الجملة، والفعل الثاني في آخرها في صيغة المصدر.", beispiele: [{ de: "Können Sie mir bitte helfen?", ar: "ممكن تساعدني لو سمحت؟" }, { de: "Wir können hier gut essen.", ar: "نستطيع أن نأكل جيدًا هنا." }] },
     ],
     konjugation: [
       { verb: "können", ich: "kann", du: "kannst", er: "kann", wir: "können", ihr: "könnt", sie: "können" },

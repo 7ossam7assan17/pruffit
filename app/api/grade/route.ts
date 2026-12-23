@@ -495,7 +495,7 @@ List every real mistake in corrections, with the exact original phrase, the corr
       } catch (error) {
         lastError =
           error instanceof Error && error.name === "TimeoutError"
-            ? "التصحيح اتأخر. جرّب تاني."
+            ? "التصحيح اتأخر. حاول مرة أخرى."
             : "لا يوجد اتصال بالتصحيح. حاول مرة أخرى.";
         continue;
       }
@@ -529,6 +529,6 @@ List every real mistake in corrections, with the exact original phrase, the corr
     return NextResponse.json({ error: lastError }, { status: 502 });
   } catch (error) {
     console.error("Grading error:", error);
-    return NextResponse.json({ error: "حصلت مشكلة. جرّب تاني." }, { status: 500 });
+    return NextResponse.json({ error: "حصلت مشكلة. حاول مرة أخرى." }, { status: 500 });
   }
 }

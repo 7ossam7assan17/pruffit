@@ -334,7 +334,7 @@ export default function PrueferClient() {
                   <option value="">الموضوع الأساسي</option>
                   {phase.altTopicsDe.map((topic, index) => (
                     <option key={topic} value={topic}>
-                      موضوع تاني {index + 1}
+                      موضوع آخر {index + 1}
                     </option>
                   ))}
                 </select>
@@ -521,14 +521,14 @@ export default function PrueferClient() {
                 onClick={() => beginLevel(level)}
                 className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
               >
-                جرّب تاني
+                حاول مرة أخرى
               </button>
               <button
                 type="button"
                 onClick={reset}
                 className="flex-1 bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold py-4 rounded-xl transition"
               >
-                مستوى تاني
+                مستوى آخر
               </button>
               <Link
                 href="/karten"

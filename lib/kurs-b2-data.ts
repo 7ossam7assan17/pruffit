@@ -946,7 +946,7 @@ export const KURS_B2: KursLektion[] = [
         ],
         "correct": 2,
         "whyWrong": [
-          "مع er لازم إمالة a إلى ä بدون إضافة t تانية",
+          "مع er لازم إمالة a إلى ä بدون إضافة t ثانية",
           "هذا تصريف ich",
           "",
           "هذا تصريف du"

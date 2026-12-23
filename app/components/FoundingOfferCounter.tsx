@@ -43,7 +43,7 @@ export default function FoundingOfferCounter() {
         setMessage("مقدرناش نسجّل السعر للحساب. راجع إنك داخل بحساب مؤلف وجرّب مرة أخرى.");
       }
     } catch {
-      setMessage("مقدرناش نسجّل السعر للحساب. جرّب تاني قبل أن تبعت تأكيد السعر.");
+      setMessage("مقدرناش نسجّل السعر للحساب. حاول مرة أخرى قبل أن تبعت تأكيد السعر.");
     } finally {
       setBusy(false);
     }
