@@ -1981,7 +1981,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Er kostet fünfzehn Euro mit Material"
         ],
         "correctIndex": 2,
-        "explanation_ar": "تغيير الكاوتش الداخلي بخمستاشر يورو شامل الخامات.",
+        "explanation_ar": "تغيير الإطار الداخلي بخمسة عشر يورو شامل الخامات.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

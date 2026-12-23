@@ -2179,7 +2179,7 @@ export const BANK17_LESEN: ReadingPart[] = [
           "Platte Reifen wechseln"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الورشة تعلّم كيف تغير الكاوتش وتزيت الجنزير وتفحص الفرامل.",
+        "explanation_ar": "الورشة تعلّم كيف تغيّر الإطار وتزيّت السلسلة وتفحص الفرامل.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
