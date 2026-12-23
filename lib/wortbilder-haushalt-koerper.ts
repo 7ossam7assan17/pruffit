@@ -21,7 +21,7 @@ export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
   ["wasserkocher", "Wasserkocher", "der", "Wasserkocher", "كاتل / غلّاية", "B1", "Ich erhitze das Wasser im Wasserkocher.", "بسخّن الميّه في الغلّاية."],
   ["sicherung", "Sicherung", "die", "Sicherungen", "فيوز / قاطع كهربا", "B1", "In der Küche ist die Sicherung rausgeflogen.", "قاطع الكهرباء الخاص بالمطبخ فصل."],
   ["duschkopf", "Duschkopf", "der", "Duschköpfe", "راس الدش", "B1", "Aus dem Duschkopf kommt kaum Wasser.", "الماء الخارج من رأس الدش قليل جدًا."],
-  ["abzugshaube", "Abzugshaube", "die", "Abzugshauben", "شفّاط البوتاجاز", "B1", "Beim Braten schalte ich die Abzugshaube ein.", "حين يقول لي شيئًا، أشغّل الشفاط."],
+  ["abzugshaube", "Abzugshaube", "die", "Abzugshauben", "شفّاط الموقد", "B1", "Beim Braten schalte ich die Abzugshaube ein.", "حين يقول لي شيئًا، أشغّل الشفاط."],
   ["rauchmelder", "Rauchmelder", "der", "Rauchmelder", "حسّاس دخان", "B2", "Der Rauchmelder löste aus, als der Toast verbrannte.", "حسّاس الدخان اشتغل لما التوست اتحرق."],
   ["wasserzaehler", "Wasserzähler", "der", "Wasserzähler", "عداد الميّه", "B2", "Der Vermieter liest einmal im Jahr den Wasserzähler ab.", "صاحب الشقة يأخذ قراءة عداد الماء مرة في السنة."],
   ["dichtung", "Dichtung", "die", "Dichtungen", "جلدة مانعة للتسريب", "B2", "Der Wasserhahn tropft, weil die Dichtung undicht ist.", "الحنفية تقطر لأن الجلدة تسرّب."],

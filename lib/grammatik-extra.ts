@@ -93,7 +93,7 @@ export const EXTRA_UEBUNGEN: Record<string, GrammatikUebung[]> = {
     d("reflexiv-x2", "Wir treffen ___ um acht Uhr am Eingang.", ["uns", "sich", "mich"], 0, "مع wir الضمير الانعكاسي: uns."),
   ],
   verbenmitpraeposition: [
-    d("verbpraep-x1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "über"], 0, "sich freuen auf + Akkusativ لحاجة جاية في المستقبل."),
+    d("verbpraep-x1", "Ich freue mich ___ das Wochenende.", ["auf", "für", "über"], 0, "sich freuen auf + Akkusativ لحاجة قادمة في المستقبل."),
     d("verbpraep-x2", "Sie interessiert sich ___ Musik und Filme.", ["für", "an", "auf"], 0, "sich interessieren für + Akkusativ."),
   ],
   "weil-deshalb": [

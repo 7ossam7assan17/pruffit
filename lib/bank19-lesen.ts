@@ -2015,7 +2015,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "الدرس يتلغي أحيانًا لو الباص اتأخر أو المسبح مغلق.",
+        "explanation_ar": "الدرس يُلغى أحيانًا لو الحافلة اتأخر أو المسبح مغلق.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {
@@ -2189,7 +2189,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Eine Sonnenbrille"
         ],
         "correctIndex": 0,
-        "explanation_ar": "سترة النجاة إجبارية طول الرحلة في الميه.",
+        "explanation_ar": "سترة النجاة إجبارية طول الرحلة في الماء.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       },
       {
@@ -2377,7 +2377,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Herd und Kaffeemaschine"
         ],
         "correctIndex": 2,
-        "explanation_ar": "لازم تتأكد إن البوتاجاز وماكينة القهوة مغلقين.",
+        "explanation_ar": "لازم تتأكد إن الموقد وماكينة القهوة مغلقين.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 5"
       }
     ]
@@ -2749,7 +2749,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Das große Hof-Fenster"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أول خطوة تقفل محبس الميه وتفصل الفيشة.",
+        "explanation_ar": "أول خطوة تقفل محبس الماء وتفصل الفيشة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 3"
       },
       {
@@ -2921,7 +2921,7 @@ export const BANK19_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "شايفة يوم واحد مجاني في الشهر، وهذا يكفي جدًا.",
+        "explanation_ar": "ترى يوم واحد مجاني في الشهر، وهذا يكفي جدًا.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {

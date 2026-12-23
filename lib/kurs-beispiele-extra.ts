@@ -188,10 +188,10 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     0: [{ de: "Ich habe meine Mutter angerufen.", ar: "أنا كلمت أمي." }],
     1: [{ de: "Er telefoniert jeden Tag mit seinem Vater.", ar: "هو يكلم أباه كل يوم." }],
     2: [{ de: "Ich habe mein Passwort vergessen.", ar: "أنا نسيت كلمة المرور الخاصة بي." }],
-    3: [{ de: "Der Herd in der Küche ist neu.", ar: "البوتاجاز في المطبخ جديد." }],
+    3: [{ de: "Der Herd in der Küche ist neu.", ar: "الموقد في المطبخ جديد." }],
   },
   "a2-11": {
-    0: [{ de: "Ich habe das Rezept vergessen.", ar: "أنا نسيت الروشتة." }],
+    0: [{ de: "Ich habe das Rezept vergessen.", ar: "أنا نسيت الوصفة الطبية." }],
     1: [{ de: "Die Suppe schmeckt mir zu salzig.", ar: "الشوربة مالحة زيادة عليّا." }],
     2: [{ de: "Wir essen jeden Tag frisches Obst.", ar: "نحن نأكل فاكهة طازجة كل يوم." }],
     3: [{ de: "Wir haben heute Tee getrunken.", ar: "شربنا الشاي اليوم." }],
@@ -246,7 +246,7 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
   },
   "a2-20": {
     0: [{ de: "Mein Rucksack ist sehr schwer.", ar: "حقيبة ظهري ثقيلة جدًا." }],
-    1: [{ de: "Das Salz steht neben dem Herd.", ar: "الملح جنب البوتاجاز." }],
+    1: [{ de: "Das Salz steht neben dem Herd.", ar: "الملح جنب الموقد." }],
     2: [{ de: "Die Schere liegt in der Schublade.", ar: "المقص في الدرج." }],
     3: [{ de: "Die Schüler machen ihre Aufgaben.", ar: "الطلاب يعملون واجباتهم." }],
   },

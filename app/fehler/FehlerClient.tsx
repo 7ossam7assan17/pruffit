@@ -264,7 +264,7 @@ export default function FehlerClient() {
 
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-white border border-slate-200 rounded-2xl p-6 card-soft">
-                <h2 className="font-bold mb-4">الأخطاء جاية من أين</h2>
+                <h2 className="font-bold mb-4">الأخطاء قادمة من أين</h2>
                 <div className="space-y-2">
                   {bySource.map(([source, count]) => (
                     <div key={source} className="flex items-center justify-between bg-slate-50 rounded-xl px-4 py-2">

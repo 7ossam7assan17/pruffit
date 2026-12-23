@@ -415,7 +415,7 @@ const RAW_KNOTEN: GrammatikKnoten[] = [
     level: "B2",
     kurz_ar: "أفعال تأتي بحرف جر ثابت وحالة محددة: warten auf + Akk، sich freuen über + Akk، teilnehmen an + Dat.",
     beispiele: [
-      { de: "Ich warte auf den Bus.", ar: "أنا أنتظر الباص." },
+      { de: "Ich warte auf den Bus.", ar: "أنا أنتظر الحافلة." },
       { de: "Sie nimmt an dem Kurs teil.", ar: "هي تشارك في الدورة." },
     ],
     uebungen: [

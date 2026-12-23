@@ -371,7 +371,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Sie fährt alle sechzig Minuten"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الباص يتحرك كل نصف ساعة.",
+        "explanation_ar": "الحافلة يتحرك كل نصف ساعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 2"
       },
       {
@@ -1177,7 +1177,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Im Umschlag vor der Wohnungstür"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الروشتة وعشرة يورو تتحط في ظرف قدّام باب شقتها.",
+        "explanation_ar": "الوصفة الطبية وعشرة يورو تتحط في ظرف قدّام باب شقتها.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 3"
       },
       {
@@ -1631,7 +1631,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Weil er eine starke Grippe hat"
         ],
         "correctIndex": 1,
-        "explanation_ar": "سامي اعتذر لأن أخوه راجع من السفر يوم الجمعة ولازم يستقبله في المطار.",
+        "explanation_ar": "اعتذر سامي لأن أخاه عائد من السفر يوم الجمعة ويجب أن يستقبله في المطار.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -1865,7 +1865,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Erst nach einer ganzen Stunde"
         ],
         "correctIndex": 0,
-        "explanation_ar": "لو موصلتش خلال عشر دقائق من البداية، الحجز يتلغي تلقائيًا.",
+        "explanation_ar": "لو موصلتش خلال عشر دقائق من البداية، الحجز يُلغى تلقائيًا.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2729,7 +2729,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Bei Gewitter im großen Stadtpark"
         ],
         "correctIndex": 2,
-        "explanation_ar": "التمرين يتلغي فقط لو في عاصفة رعدية.",
+        "explanation_ar": "التمرين يُلغى فقط لو في عاصفة رعدية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       }
     ]
@@ -4029,7 +4029,7 @@ export const BANK14_LESEN: ReadingPart[] = [
           "Mit einem kleinen Zettel am Ausgang"
         ],
         "correctIndex": 1,
-        "explanation_ar": "أي جهاز عطلان يتحط عليه ملصق أحمر ويتبلغ عنه فورًا.",
+        "explanation_ar": "أي جهاز عطلان يُوضع عليه ملصق أحمر ويتبلغ عنه فورًا.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 5"
       }
     ]

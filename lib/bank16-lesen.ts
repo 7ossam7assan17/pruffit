@@ -1205,7 +1205,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Alle sechzig Minuten am Morgen"
         ],
         "correctIndex": 0,
-        "explanation_ar": "في الأيام العادية الباص يطلع كل نصف ساعة.",
+        "explanation_ar": "في الأيام العادية الحافلة يطلع كل نصف ساعة.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 5"
       },
       {
@@ -1905,7 +1905,7 @@ export const BANK16_LESEN: ReadingPart[] = [
           "Er fährt alle vierzig Minuten ab"
         ],
         "correctIndex": 2,
-        "explanation_ar": "الباص يتحرك كل أربعين دقيقة من المحطة الرئيسية.",
+        "explanation_ar": "الحافلة يتحرك كل أربعين دقيقة من المحطة الرئيسية.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 4"
       },
       {

@@ -154,7 +154,7 @@ export const TEXTS_EXTRA_2: HoerenText[] = [
         question: "Was wird Reisenden mit Anschlussflug empfohlen?",
         options: ["a) ein Taxi zu nehmen", "b) die S-Bahn zu nehmen", "c) den Ersatzbus zu nehmen"],
         correctIndex: 1,
-        explanation_ar: "الإجابة (b) — الأتوبيسات البديلة لا تذهب إلى المطار، فالأنسب الـS-Bahn.",
+        explanation_ar: "الإجابة (b) — الحافلات البديلة لا تذهب إلى المطار، فالأنسب الـS-Bahn.",
       },
     ],
   },

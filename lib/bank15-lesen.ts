@@ -475,7 +475,7 @@ export const BANK15_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "نينا ركبت الباص للشغل.",
+        "explanation_ar": "نينا ركبت الحافلة للشغل.",
         "reference": "Goethe-Zertifikat A1, Lesen Teil 4"
       },
       {

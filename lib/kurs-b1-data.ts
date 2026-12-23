@@ -3405,7 +3405,7 @@ export const KURS_B1: KursLektion[] = [
         {
           "speaker": "A",
           "de": "Das stimmt, aber mein Gepäck ist schwer und wir müssen am Bahnhof zweimal umsteigen.",
-          "ar": "صح، لكن شنطتي تقيلة ولازم نغيّر القطار مرتين في المحطة."
+          "ar": "صحيح، لكن حقيبتي ثقيلة ويجب أن نغيّر القطار مرتين في المحطة."
         },
         {
           "speaker": "B",
@@ -5452,7 +5452,7 @@ export const KURS_B1: KursLektion[] = [
         ]
       },
       {
-        "punktAr": "الفعل ausfallen معناه يتلغي أو يفشل في الانعقاد، وهو فعل منفصل يأخذ sein في الماضي.",
+        "punktAr": "الفعل ausfallen معناه يُلغى أو يفشل في الانعقاد، وهو فعل منفصل يأخذ sein في الماضي.",
         "beispiele": [
           {
             "de": "Der Ausflug fällt wegen Regen aus.",
@@ -5513,7 +5513,7 @@ export const KURS_B1: KursLektion[] = [
           "die Ausfahrt"
         ],
         "optionsAr": [
-          "الأسانسير",
+          "المصعد",
           "الحالة الاجتماعية",
           "اللحظة",
           "المخرج"
@@ -5583,7 +5583,7 @@ export const KURS_B1: KursLektion[] = [
         ],
         "optionsAr": [
           "الشريك",
-          "الأسانسير/المصعد",
+          "المصعد/المصعد",
           "اللحظة",
           "العين"
         ],

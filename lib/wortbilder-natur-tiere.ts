@@ -29,7 +29,7 @@ export const WORTBILDER_NATUR = makeWortbilder("natur", [
 ]);
 
 export const WORTBILDER_TIERE = makeWortbilder("tiere", [
-  ["hund", "Hund", "der", "Hunde", "كلب", "A1", "Mein Hund schläft vor der Tür.", "كلبي نايم قدّام الباب."],
+  ["hund", "Hund", "der", "Hunde", "كلب", "A1", "Mein Hund schläft vor der Tür.", "كلبي نائم قدّام الباب."],
   ["katze", "Katze", "die", "Katzen", "قطة", "A1", "Die Katze sitzt auf dem Sofa.", "القطة قاعدة على الكنبة."],
   ["vogel", "Vogel", "der", "Vögel", "طائر", "A1", "Ein Vogel fliegt über den Garten.", "هناك طائر يطير فوق الحديقة."],
   ["fisch", "Fisch", "der", "Fische", "سمكة", "A1", "Im Teich schwimmen kleine Fische.", "هناك سمك صغير يسبح في البركة."],

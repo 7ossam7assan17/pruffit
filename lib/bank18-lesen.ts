@@ -1490,7 +1490,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Nur mit einem Stempel vom Chef"
         ],
         "correctIndex": 1,
-        "explanation_ar": "تطبعها أو تحفظها على الهاتف وتوريها ليهم.",
+        "explanation_ar": "تطبعها أو تحفظها على الهاتف وتوريها لديهم.",
         "reference": "Goethe-Zertifikat A2, Lesen Teil 3"
       },
       {
@@ -2223,7 +2223,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "جانين شايفة الإعلانات تقفل بعد عشرة ليلًا لتوفير الكهرباء وحماية الطبيعة.",
+        "explanation_ar": "جانين ترى الإعلانات تقفل بعد عشرة ليلًا لتوفير الكهرباء وحماية الطبيعة.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -2418,7 +2418,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "كارينا شايفة تكون فرصة لو المدينة عندها ملاعب جاهزة من غير مباني غالية.",
+        "explanation_ar": "كارينا ترى تكون فرصة لو المدينة عندها ملاعب جاهزة من غير مباني غالية.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -2451,7 +2451,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "فرح شايفة الألعاب تشجع الأطفال على الرياضة والنوادي.",
+        "explanation_ar": "فرح ترى الألعاب تشجع الأطفال على الرياضة والنوادي.",
         "reference": "Goethe-Zertifikat B1, Lesen Teil 4"
       },
       {
@@ -2704,7 +2704,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 1,
-        "explanation_ar": "الشريحة بايظة ولازم تتطلب من الشركة المصنعة.",
+        "explanation_ar": "الشريحة تالفة ويجب أن تطلبها من الشركة المصنعة.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 1"
       },
       {
@@ -3725,7 +3725,7 @@ export const BANK18_LESEN: ReadingPart[] = [
           "Falsch (خطأ)"
         ],
         "correctIndex": 0,
-        "explanation_ar": "قلقان الجذور تكسر كابلات الكهرباء ومواسير الميه.",
+        "explanation_ar": "قلقان الجذور تكسر كابلات الكهرباء ومواسير الماء.",
         "reference": "Goethe-Zertifikat B2, Lesen Teil 4"
       },
       {
