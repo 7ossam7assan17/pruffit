@@ -31,7 +31,7 @@ export default function CertificateCard({ unlocked = false }: { unlocked?: boole
         <span>الاسم</span>
         <span className="text-left text-[var(--ink)]">—</span>
         <span>التاريخ</span>
-        <span className="text-left text-[var(--ink)]">يوم ما تعدّي</span>
+        <span className="text-left text-[var(--ink)]">يوم اجتيازك</span>
         <span>درجة PrüFit</span>
         <span className="text-left text-[var(--ink)]">60 من 100 أو أكثر</span>
       </div>
