@@ -104,7 +104,7 @@ export default function KursQuiz({
     return (
       <div className="rounded-xl border border-[var(--line)] bg-[var(--icon-bg)] p-4">
         <p className="text-sm font-bold text-[var(--green)]">
-          خلصت التمرين — {richtig} من {fragen.length} صح.
+          أنهيت التمرين — {richtig} من {fragen.length} صح.
         </p>
         {naechsterSlug ? (
           <Link

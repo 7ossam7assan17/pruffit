@@ -38,7 +38,7 @@ export default function FoundingOffer({ plan }: { plan: Plan }) {
           </span>
           <span className="text-sm opacity-70">جنيه</span>
         </p>
-        <p className="mt-2 text-xs opacity-60">العرض التأسيسي خلص.</p>
+        <p className="mt-2 text-xs opacity-60">انتهى العرض التأسيسي.</p>
       </div>
     );
   }

@@ -447,7 +447,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                       onClick={() => void finish()}
                       className="min-h-12 flex-1 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
                     >
-                      خلصت — اعرض النتيجة
+                      أنهيت — اعرض النتيجة
                     </button>
                   )}
                 </div>

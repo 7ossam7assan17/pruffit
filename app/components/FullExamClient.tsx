@@ -882,7 +882,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             <p className="mt-4 rounded-xl bg-rose-50 p-4 text-sm text-rose-900">
               {locked}{" "}
               <Link href="/preise" className="underline">
-                شوف الباقات
+                اطّلع على الباقات
               </Link>
             </p>
           )}
@@ -904,7 +904,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               href="/preise"
               className="mt-6 block w-full rounded-xl bg-[var(--green-deep)] py-4 text-center font-semibold text-white hover:bg-[var(--green-lift)]"
             >
-              الامتحان الكامل مع الاشتراك — شوف الباقات
+              الامتحان الكامل مع الاشتراك — اطّلع على الباقات
             </Link>
           ) : (
             <button
@@ -1005,7 +1005,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           >
             {lesenIdx < lesenGroups.length - 1
               ? `خلصت الجزء ${lesenGroup.part} — روح للجزء ${lesenGroup.part + 1}`
-              : "خلصت القراءة — روح للاستماع"}
+              : "أنهيت القراءة — انتقل إلى الاستماع"}
           </button>
         </section>
       )}
@@ -1129,7 +1129,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           >
             {hoerenIdx < hoerenGroups.length - 1
               ? `خلصت الجزء ${hoerenGroup.part} — روح للجزء ${hoerenGroup.part + 1}`
-              : "خلصت الاستماع — روح للكتابة"}
+              : "أنهيت الاستماع — انتقل إلى الكتابة"}
           </button>
         </section>
       )}
@@ -1199,7 +1199,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             {busy ||
               (schreibenIdx < schreibenTasks.length - 1
                 ? `خلصت المهمة ${schreibenIdx + 1} — روح للمهمة ${schreibenIdx + 2}`
-                : "خلصت الكتابة — روح للمحادثة")}
+                : "أنهيت الكتابة — انتقل إلى المحادثة")}
           </button>
         </section>
       )}
@@ -1324,7 +1324,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           >
             {sprechenIdx < sprechenParts.length - 1
               ? `خلصت الجزء ${sprechenIdx + 1} — روح للجزء ${sprechenIdx + 2}`
-              : "خلصت المحادثة — شوف التقرير"}
+              : "أنهيت المحادثة — اعرض التقرير"}
           </button>
         </section>
       )}
@@ -1472,7 +1472,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
               امتحان جديد
             </button>
             <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-slate-700">
-              شوف تقدمك
+              اطّلع على تقدمك
             </Link>
           </div>
         </section>

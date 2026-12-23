@@ -578,7 +578,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                         className="w-full min-h-12 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-semibold text-white transition hover:bg-[var(--green-lift)] disabled:opacity-60"
                       >
                         {sendingPart === text.id
-                          ? "نصحح هذا النص…"
+                          ? "جارٍ تصحيح هذا النص…"
                           : `صحّح إجاباتك (${answeredInPart(text)}/${text.items.length})`}
                       </button>
                     )}

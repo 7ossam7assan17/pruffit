@@ -122,7 +122,7 @@ export default function KartenClient() {
               href="/preise"
               className="min-h-11 mt-4 inline-block rounded-xl border border-[var(--green)] px-4 py-2 text-sm font-semibold text-[var(--green)] hover:bg-[var(--icon-bg)]"
             >
-              شوف الباقات
+              اطّلع على الباقات
             </Link>
           </div>
         )}
@@ -175,7 +175,7 @@ export default function KartenClient() {
                   onClick={reveal}
                   className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] text-white font-semibold py-4 rounded-xl transition"
                 >
-                  شوف الإجابة
+                  اعرض الإجابة
                 </button>
               </>
             )}

@@ -524,7 +524,7 @@ export default function GrammatikClient() {
                       )}
                       {answered && shown === total - 1 && (
                         <span className="min-h-12 flex-1 rounded-xl bg-[var(--icon-bg)] px-4 py-3 text-center text-sm font-bold text-[var(--green)]">
-                          خلصت تدريبات القاعدة ✓
+                          أنهيت تدريبات القاعدة ✓
                         </span>
                       )}
                     </div>

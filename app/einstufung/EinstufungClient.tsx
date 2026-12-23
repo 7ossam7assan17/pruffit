@@ -320,7 +320,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
                 <span className="text-sm font-semibold text-slate-700 mb-2">{LEVEL_AR[verdict.level]}</span>
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
-                جاوبت صح <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
+                أجبت صحيحًا <span dir="ltr" className="font-bold">{verdict.correct}</span> من{" "}
                 <span dir="ltr" className="font-bold">{verdict.total}</span>. المستوى هو أعلى درجة جاوبت فيها
                 <span dir="ltr" className="font-bold"> 3 </span> أسئلة على الأقل بنسبة
                 <span dir="ltr" className="font-bold"> 70٪ </span> أو أكثر، وكل درجة تحتها نصفها صحيح على الأقل.

@@ -225,7 +225,7 @@ export default function GraderClient() {
                     onClick={() => setShowModel((value) => !value)}
                     className="mt-2 text-sm text-sky-700 hover:underline"
                   >
-                    {showModel ? "اقفل النموذج" : "شوف نموذج إجابة"}
+                    {showModel ? "اقفل النموذج" : "اعرض نموذج إجابة"}
                   </button>
                   {showModel && (
                     <p dir="ltr" className="mt-2 whitespace-pre-line text-right leading-7 text-slate-700">
@@ -303,7 +303,7 @@ export default function GraderClient() {
                   href="/preise"
                   className="min-h-11 mt-2 inline-block rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white hover:bg-[var(--green-lift)]"
                 >
-                  شوف الباقات
+                  اطّلع على الباقات
                 </Link>
               )}
             </div>
@@ -314,7 +314,7 @@ export default function GraderClient() {
             disabled={loading}
             className="w-full bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
           >
-            {loading ? "نصحح..." : "صحّح موضوعي"}
+            {loading ? "جارٍ التصحيح..." : "صحّح موضوعي"}
           </button>
         </form>
 

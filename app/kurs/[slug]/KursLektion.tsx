@@ -33,7 +33,7 @@ const WEITER_TEXT: Record<string, string> = {
   worte: "روح للشرح",
   regeln: "روح للتمرين",
   uebung: "روح للحوار",
-  dialog: "خلصت الدرس",
+  dialog: "أنهيت الدرس",
 };
 
 const SCHRITTE: { id: string; titel: string; sektionen: string[] }[] = [

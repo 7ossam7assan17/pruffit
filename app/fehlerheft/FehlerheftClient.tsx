@@ -226,7 +226,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   disabled={picked === null}
                   className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
                 >
-                  {index + 1 >= queue.length ? "خلصت المراجعة" : "السؤال التالي"}
+                  {index + 1 >= queue.length ? "أنهيت المراجعة" : "السؤال التالي"}
                 </button>
                 <button
                   type="button"

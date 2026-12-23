@@ -279,7 +279,7 @@ export default function SprechenClient() {
                     disabled={status === "submitting"}
                     className="flex-1 bg-[var(--green-deep)] hover:bg-[var(--green-lift)] disabled:bg-[var(--line)] text-white font-semibold py-4 rounded-xl transition"
                   >
-                    {status === "submitting" ? "نصحح..." : "قيّم إجابتي"}
+                    {status === "submitting" ? "جارٍ التصحيح..." : "قيّم إجابتي"}
                   </button>
                   <button
                     type="button"

@@ -333,7 +333,7 @@ export default function StartClient() {
                 </div>
                 <div className="text-left text-xs text-slate-500">
                   <p>
-                    جاوبت صح <span dir="ltr" className="font-bold text-slate-800">{verdict?.correct ?? stored.correct ?? 0}</span> من{" "}
+                    أجبت صحيحًا <span dir="ltr" className="font-bold text-slate-800">{verdict?.correct ?? stored.correct ?? 0}</span> من{" "}
                     <span dir="ltr">{verdict?.total ?? stored.total ?? LEVEL_QUESTIONS.length}</span>
                   </p>
                   <p className="mt-2">الامتحان حُسب من إجاباتك المسجلة، ولا يوجد رقم متألّف.</p>
