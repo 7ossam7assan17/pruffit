@@ -113,7 +113,7 @@ def main():
     quiet = "--quiet" in sys.argv
     findings = []
     paths = (
-        sorted(glob.glob("lib/*.ts"))
+        sorted(glob.glob("lib/**/*.ts", recursive=True))
         + sorted(glob.glob("app/**/*.tsx", recursive=True))
         + sorted(glob.glob("app/**/*.ts", recursive=True))
     )
