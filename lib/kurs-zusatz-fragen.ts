@@ -9,6 +9,10 @@ export interface KursWortQuelle {
   wort: string;
   artikel?: string;
   plural?: string;
+  /** The card the word comes from: its Arabic meaning and its own example. */
+  arabisch?: string;
+  beispiel?: string;
+  beispielAr?: string;
 }
 
 const PERSONEN = ["ich", "du", "er", "wir", "ihr", "sie"] as const;
@@ -19,6 +23,50 @@ const ARTIKEL_AR: Record<string, string> = {
   das: "محايد",
   den: "مفعول به",
 };
+
+const GENUS_AR: Record<string, string> = { der: "مذكر", die: "مؤنث", das: "محايد" };
+
+// One ending, one reason. A rule is only used when it agrees with the word in
+// front of it, so the line never explains the wrong gender.
+const ENDUNG_REGELN: { endungen: string[]; genus: "der" | "die" | "das"; grund: string; beispiele: string[] }[] = [
+  { endungen: ["ung"], genus: "die", grund: "الكلمات المنتهية بـ-ung مؤنثة دائمًا", beispiele: ["die Wohnung", "die Zeitung"] },
+  { endungen: ["heit"], genus: "die", grund: "الكلمات المنتهية بـ-heit مؤنثة دائمًا", beispiele: ["die Freiheit", "die Gesundheit"] },
+  { endungen: ["keit"], genus: "die", grund: "الكلمات المنتهية بـ-keit مؤنثة دائمًا", beispiele: ["die Möglichkeit", "die Schwierigkeit"] },
+  { endungen: ["schaft"], genus: "die", grund: "الكلمات المنتهية بـ-schaft مؤنثة دائمًا", beispiele: ["die Mannschaft", "die Freundschaft"] },
+  { endungen: ["tion"], genus: "die", grund: "الكلمات المنتهية بـ-tion مؤنثة دائمًا", beispiele: ["die Information", "die Station"] },
+  { endungen: ["tät"], genus: "die", grund: "الكلمات المنتهية بـ-tät مؤنثة دائمًا", beispiele: ["die Universität", "die Qualität"] },
+  { endungen: ["ik"], genus: "die", grund: "الكلمات المنتهية بـ-ik مؤنثة غالبًا", beispiele: ["die Musik", "die Politik"] },
+  { endungen: ["ie"], genus: "die", grund: "الكلمات المنتهية بـ-ie مؤنثة", beispiele: ["die Energie", "die Familie"] },
+  { endungen: ["ei"], genus: "die", grund: "الكلمات المنتهية بـ-ei مؤنثة", beispiele: ["die Bäckerei", "die Polizei"] },
+  { endungen: ["e"], genus: "die", grund: "الكلمات المنتهية بـ-e مؤنثة غالبًا", beispiele: ["die Tasche", "die Lampe"] },
+  { endungen: ["chen", "lein"], genus: "das", grund: "الكلمات المنتهية بـ-chen أو -lein محايدة دائمًا", beispiele: ["das Mädchen", "das Brötchen"] },
+  { endungen: ["ment"], genus: "das", grund: "الكلمات المنتهية بـ-ment محايدة غالبًا", beispiele: ["das Dokument", "das Medikament"] },
+  { endungen: ["um"], genus: "das", grund: "الكلمات المنتهية بـ-um محايدة", beispiele: ["das Museum", "das Zentrum"] },
+  { endungen: ["nis"], genus: "das", grund: "الكلمات المنتهية بـ-nis محايدة غالبًا", beispiele: ["das Ergebnis", "das Zeugnis"] },
+  { endungen: ["ling"], genus: "der", grund: "الكلمات المنتهية بـ-ling مذكرة", beispiele: ["der Lehrling", "der Frühling"] },
+  { endungen: ["ismus"], genus: "der", grund: "الكلمات المنتهية بـ-ismus مذكرة", beispiele: ["der Tourismus", "der Journalismus"] },
+  { endungen: ["ist"], genus: "der", grund: "الكلمات المنتهية بـ-ist مذكرة", beispiele: ["der Tourist", "der Polizist"] },
+  { endungen: ["ant"], genus: "der", grund: "الكلمات المنتهية بـ-ant مذكرة غالبًا", beispiele: ["der Praktikant", "der Elefant"] },
+  { endungen: ["ent"], genus: "der", grund: "الكلمات المنتهية بـ-ent مذكرة غالبًا", beispiele: ["der Student", "der Patient"] },
+  { endungen: ["or"], genus: "der", grund: "الكلمات المنتهية بـ-or مذكرة غالبًا", beispiele: ["der Motor", "der Doktor"] },
+  { endungen: ["er"], genus: "der", grund: "أسماء المهن والأدوات المنتهية بـ-er مذكرة غالبًا", beispiele: ["der Lehrer", "der Computer"] },
+];
+
+function artikelErklaerung(wort: KursWortQuelle, falsche: string[]): { regel: string; beispiel?: string; beispielAr?: string; falsch: string } {
+  const artikel = wort.artikel ?? "die";
+  const klein = wort.wort.toLowerCase();
+  const treffer = ENDUNG_REGELN.find((regel) => regel.genus === artikel && regel.endungen.some((endung) => klein.endsWith(endung)));
+  const genus = GENUS_AR[artikel] ?? "مؤنث";
+  const regel = treffer
+    ? `${wort.wort} ${genus} لأن ${treffer.grund}، مثل ${treffer.beispiele[0]} و${treffer.beispiele[1]}.`
+    : `${wort.wort} ${genus}، ولا نهاية في الكلمة تدل عليه، فيُحفظ مع أداة التعريف.`;
+  return {
+    regel,
+    beispiel: wort.beispiel,
+    beispielAr: wort.beispielAr,
+    falsch: `${falsche.join(" و ")} لا تصلح مع كلمة ${genus}.`,
+  };
+}
 
 function mischen<T>(items: T[], seed: string): T[] {
   let h = 2166136261;
@@ -42,14 +90,12 @@ function artikelFrage(wort: KursWortQuelle): KursFrage | null {
   if (correct < 0) return null;
   return {
     q: `Welcher Artikel? — «${wort.wort}»`,
+    qAr: `أي أداة تعريف تناسب «${wort.wort}»؟`,
     options,
     optionsAr: options.map((option) => ARTIKEL_AR[option]),
     correct,
-    whyWrong: options.map((option) =>
-      option === wort.artikel
-        ? ""
-        : `«${option}» غير صحيح مع «${wort.wort}»: الصحيح ${wort.artikel}.`,
-    ),
+    whyWrong: options.map(() => ""),
+    erklaerung: artikelErklaerung(wort, options.filter((option) => option !== wort.artikel)),
     typ: "wort",
   };
 }
@@ -70,33 +116,63 @@ function konjugationFrage(lektion: KursLektion, index: number): KursFrage | null
     PERSONEN.filter((p) => verb[p] === form)
       .map((p) => personenAr[p] ?? p)
       .join(" / ");
+  // Why this person takes this form: the ending alone, plus the stem change
+  // when the verb has one (du nimmst, du fährst).
+  const endung: Record<string, string> = { ich: "-e", du: "-st", er: "-t", wir: "-en", ihr: "-t", sie: "-en" };
+  const stamm = verb.verb.replace(/^sich\s+/, "").replace(/en$/, "");
+  const wechsel = stamm + (endung[person] ?? "") !== richtig;
+  const regel =
+    person === "wir" || person === "sie"
+      ? `مع «${person}» يبقى الفعل على صيغة المصدر ${richtig}.`
+      : `مع «${person}» يأخذ الفعل النهاية ${endung[person]}${wechsel ? "، ويتغيّر حرف العلة في الجذر" : ""}.`;
   return {
-    q: `«${verb.verb}» مع «${person}» → ___`,
+    q: `«${verb.verb}» mit «${person}» → ___`,
+    qAr: `صيغة الفعل «${verb.verb}» مع الضمير «${person}».`,
     options,
     optionsAr: options.map((option) => `صيغة ${wer(option)}`),
     correct: options.indexOf(richtig),
-    whyWrong: options.map((option) => (option === richtig ? "" : `الصحيح مع «${person}»: ${richtig}.`)),
+    whyWrong: options.map(() => ""),
+    erklaerung: {
+      regel,
+      falsch: `بقية الصيغ تخص أشخاصًا آخرين، فلا تصلح مع «${person}».`,
+    },
     typ: "verb",
   };
 }
+
+// The article or pronoun that opens a German sentence keeps its capital only
+// there; inside the sentence it is lower case, the way the word really appears.
+const SATZ_START = new Set(["Die", "Der", "Das", "Den", "Dem", "Ein", "Eine", "Einen", "Ich", "Du", "Er", "Sie", "Es", "Wir", "Ihr", "Man", "Heute", "Gestern", "Morgen", "Aber", "Und", "Wenn", "Weil", "Dann", "Doch"]);
 
 function satzFrage(satz: string, index: number, arabisch: string): KursFrage | null {
   const teile = satz.split(" ");
   if (teile.length < 4) return null;
   const richtig = satz;
   const falsch: string[] = [];
+  // A scrambled sentence still reads as a sentence: the word that opens it takes
+  // a capital, and the article or pronoun that only started the original line
+  // goes back to lower case inside it.
+  const ordnen = (worte: string[]) =>
+    worte
+      .map((wort, position) => (position > 0 && SATZ_START.has(wort) ? wort.toLowerCase() : wort))
+      .map((wort, position) => (position === 0 && wort ? wort[0].toUpperCase() + wort.slice(1) : wort))
+      .join(" ");
   for (let i = 1; i <= 6 && falsch.length < 3; i += 1) {
-    const kandidat = mischen(teile, `${satz}-${index}-${i}`).join(" ");
+    const kandidat = ordnen(mischen(teile, `${satz}-${index}-${i}`));
     if (kandidat !== richtig && !falsch.includes(kandidat)) falsch.push(kandidat);
   }
   if (falsch.length < 3) return null;
   const options = mischen([richtig, ...falsch], `${satz}-${index}`);
   return {
-    q: `أنهي ترتيب صح؟`,
+    q: "Welche Reihenfolge ist richtig?",
+    qAr: "أي ترتيب للكلمات صحيح؟",
     options,
-    optionsAr: options.map(() => arabisch),
     correct: options.indexOf(richtig),
-    whyWrong: options.map((option) => (option === richtig ? "" : `الترتيب الصحيح: ${richtig}`)),
+    whyWrong: options.map(() => ""),
+    erklaerung: {
+      regel: "الفعل في الجملة الألمانية يأتي في المكان الثاني دائمًا.",
+      falsch: "أي ترتيب آخر يخرج بالفعل من مكانه الثاني، فتصير الجملة خطأ.",
+    },
     typ: "regel",
   };
 }

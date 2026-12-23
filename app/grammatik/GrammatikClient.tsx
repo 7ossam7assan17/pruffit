@@ -221,6 +221,22 @@ export default function GrammatikClient() {
     }
   }
 
+  // Two seconds after a drill is answered the next one opens by itself, the way
+  // the lesson quiz moves; the التالي button stays for anyone who wants it now.
+  useEffect(() => {
+    if (!openId) return;
+    const node = KNOTEN.find((item) => item.id === openId);
+    if (!node || node.uebungen.length < 2) return;
+    const shown = Math.min(exIndex, node.uebungen.length - 1);
+    const exercise = node.uebungen[shown];
+    if (answers[exercise.id] === undefined || shown >= node.uebungen.length - 1) return;
+    const uhr = window.setTimeout(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      setExIndex((value) => Math.min(node.uebungen.length - 1, value + 1));
+    }, 2000);
+    return () => window.clearTimeout(uhr);
+  }, [openId, exIndex, answers]);
+
   function openNodePanel(node: GrammatikKnoten) {
     setOpenId(node.id);
     setAnswers({});

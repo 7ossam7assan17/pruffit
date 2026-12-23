@@ -29,6 +29,8 @@ export default function KursQuiz({
   const [gewaehlt, setGewaehlt] = useState<number | null>(null);
   const [richtig, setRichtig] = useState(0);
   const [fertig, setFertig] = useState(false);
+  // A tap on the feedback stops the count, so a reader keeps the explanation.
+  const [autoPause, setAutoPause] = useState(false);
 
   // a different ten on every attempt, never the ten from the attempt before,
   // and the four options come in a new order each time as well
@@ -58,6 +60,24 @@ export default function KursQuiz({
     setGewaehlt(option);
     if (option === frage.correct) setRichtig((value) => value + 1);
   }
+
+  // Two seconds after the answer is on screen the next question comes by itself.
+  // A hidden tab or a tap on the feedback stops the count.
+  useEffect(() => {
+    if (gewaehlt === null || autoPause || !fragen) return;
+    const uhr = window.setTimeout(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      if (index + 1 >= fragen.length) {
+        markiereFertig(lektionId);
+        setFertig(true);
+        return;
+      }
+      setIndex((value) => value + 1);
+      setGewaehlt(null);
+      setAutoPause(false);
+    }, 2000);
+    return () => window.clearTimeout(uhr);
+  }, [gewaehlt, autoPause, index, fragen, lektionId]);
 
   function weiter() {
     if (!fragen) return;
@@ -121,22 +141,28 @@ export default function KursQuiz({
   return (
     <div>
       <div className="flex items-baseline justify-between gap-3">
-        <span className="text-xs font-semibold text-slate-500">{TYP_LABEL[frage.typ]}</span>
+        <span className="text-xs font-semibold text-slate-500">{frage.typ === "regel" ? "" : TYP_LABEL[frage.typ]}</span>
         <span className="text-xs text-slate-500">
           سؤال {index + 1} من {fragen.length}
         </span>
       </div>
 
-      <div className="mt-2 h-1 overflow-hidden rounded-full bg-slate-100">
+      <div dir="ltr" className="mt-2 h-1 overflow-hidden rounded-full bg-slate-200">
         <div
           className="h-full rounded-full bg-slate-900 transition-all"
-          style={{ width: `${((index + (gewaehlt !== null ? 1 : 0)) / fragen.length) * 100}%` }}
+          style={{ width: `${((index + 1) / fragen.length) * 100}%` }}
         />
       </div>
 
       <p dir="ltr" className="mt-4 text-right text-[17px] font-semibold leading-8 text-slate-900">
         {frage.q}
       </p>
+      {frage.qAr ? (
+        <details className="mt-1 w-fit">
+          <summary className="cursor-pointer text-xs font-semibold text-[var(--green)]">المعنى بالعربي</summary>
+          <p className="mt-1 text-xs leading-6 text-slate-500">{frage.qAr}</p>
+        </details>
+      ) : null}
 
       <div className="mt-3 grid gap-2">
         {frage.options.map((option, optionIndex) => {
@@ -192,21 +218,37 @@ export default function KursQuiz({
       </button>
 
       {gewaehlt !== null ? (
-        <div className="mt-3 rounded-xl bg-slate-50 p-3">
+        <div className="mt-3 rounded-xl bg-slate-50 p-3" onPointerDown={() => setAutoPause(true)}>
           <p className="text-sm font-bold text-slate-900">
             {gewaehlt === frage.correct ? "صح" : "خطأ — الصحيح: " + frage.options[frage.correct]}
           </p>
-          {frage.whyWrong.map((warum, i) =>
-            i !== frage.correct && warum ? (
-              <p key={i} className="mt-1 text-xs leading-6 text-slate-600">
-                <span dir="ltr" className="font-semibold">
-                  {frage.options[i]}
-                </span>
-                : {warum}
-              </p>
-            ) : null,
-          )}
-          {frage.whyWrong[frage.correct] ? (
+          {frage.erklaerung ? (
+            <div className="mt-1 space-y-0.5 text-xs leading-6 text-slate-600">
+              <p>{frage.erklaerung.regel}</p>
+              {frage.erklaerung.beispiel ? (
+                <p>
+                  <span dir="ltr" className="font-semibold text-slate-700">
+                    {frage.erklaerung.beispiel}
+                  </span>
+                  {frage.erklaerung.beispielAr ? <span> — {frage.erklaerung.beispielAr}</span> : null}
+                </p>
+              ) : null}
+              <p>{frage.erklaerung.falsch}</p>
+            </div>
+          ) : null}
+          {!frage.erklaerung
+            ? frage.whyWrong.map((warum, i) =>
+                i !== frage.correct && warum ? (
+                  <p key={i} className="mt-1 text-xs leading-6 text-slate-600">
+                    <span dir="ltr" className="font-semibold">
+                      {frage.options[i]}
+                    </span>
+                    : {warum}
+                  </p>
+                ) : null,
+              )
+            : null}
+          {!frage.erklaerung && frage.whyWrong[frage.correct] ? (
             <details className="mt-2 rounded-lg border border-[var(--line)] bg-white px-3 py-2 text-start">
               <summary className="cursor-pointer text-start text-xs font-semibold text-[var(--green)]">لماذا هذه الإجابة صحيحة؟</summary>
               <p className="mt-1 text-xs leading-6 text-slate-600">{frage.whyWrong[frage.correct]}</p>

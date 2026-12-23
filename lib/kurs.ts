@@ -31,6 +31,16 @@ export interface KursFrage {
   optionsAr?: string[];
   correct: number;
   whyWrong: string[];
+  /** The question title is German; its Arabic meaning sits behind a toggle. */
+  qAr?: string;
+  /** The short block shown after an answer: the rule, one example, one line for
+   *  the wrong choices. Questions without it fall back to whyWrong. */
+  erklaerung?: {
+    regel: string;
+    beispiel?: string;
+    beispielAr?: string;
+    falsch: string;
+  };
   /** Four kinds came with the first course, four more with the new batch. */
   typ: "wort" | "regel" | "dialog" | "verb" | "luecke" | "mc" | "ordnung" | "konjugation";
 }
