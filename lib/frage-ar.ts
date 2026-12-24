@@ -11,6 +11,7 @@ export const FRAGE_AR: Record<string, string> = {
   "Was passt in die Lücke?": "ماذا يناسب الفراغ؟",
   "Der, die oder das?": "أي أداة تعريف تناسب الكلمة؟",
   "Wie heißt der Plural?": "ما صيغة الجمع؟",
+  "Welche Verbform passt?": "أي صيغة فعل تناسب الضمير؟",
   "Ergänzen Sie die Lücke.": "أكمل الفراغ.",
   "Wählen Sie die richtige Antwort.": "اختر الإجابة الصحيحة.",
   "Wo steht das im Text?": "أين ورد هذا في النص؟",
