@@ -6,6 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 import { dateKey } from "@/lib/examplan";
 import { minDaysFor } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
+import { autoDoneToday } from "@/lib/plan-auto";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
 
@@ -54,6 +55,7 @@ export default function TagesplanClient() {
   const [settings, setSettings] = useState<PlanSettings | null>(null);
   const [today, setToday] = useState<Today | null>(null);
   const [done, setDone] = useState<string[]>([]);
+  const [auto, setAuto] = useState<string[]>([]);
   const [week, setWeek] = useState<WeekCell[]>([]);
   const [streak, setStreak] = useState(0);
   const [ready, setReady] = useState(false);
@@ -82,6 +84,7 @@ export default function TagesplanClient() {
     const response = await fetch(`/api/plan/today?${params.toString()}`);
     const data = response.ok ? await response.json() : null;
     if (data?.ok) {
+      const items: PlanItem[] = data.items ?? [];
       setToday({
         lessons: data.lessons,
         exercises: data.exercises,
@@ -89,8 +92,9 @@ export default function TagesplanClient() {
         total: data.total,
         dayIndex: data.dayIndex,
         days: data.days,
-        items: data.items ?? [],
+        items,
       });
+      setAuto(autoDoneToday(items));
     }
     setReady(true);
   }, []);
@@ -140,8 +144,43 @@ export default function TagesplanClient() {
     });
   }
 
+  // What the work itself finished is written down as a tick, so the percentage
+  // and the streak move the moment an exercise ends and the state is still there
+  // when the learner comes back to the page.
+  useEffect(() => {
+    const fehlend = auto.filter((key) => !done.includes(key));
+    if (fehlend.length === 0) return;
+    let next = done;
+    for (const key of fehlend) next = setDoneToday(key, true);
+    setDone(next);
+    void readActiveDays().then((days) => {
+      setWeek(currentWeek(days));
+      setStreak(streakCount(days));
+    });
+  }, [auto, done]);
+
+  // Coming back from a lesson or a reading in the same tab does not reload the
+  // page, so the plan looks again when the tab wakes up or an exercise reports.
+  useEffect(() => {
+    function nachsehen() {
+      if (!today) return;
+      setAuto(autoDoneToday(today.items));
+      setDone(doneTodayKeys());
+    }
+    const events = ["pruffit:plan-activity", "pruffit:kurs", "focus", "visibilitychange"];
+    for (const name of events) window.addEventListener(name, nachsehen);
+    return () => {
+      for (const name of events) window.removeEventListener(name, nachsehen);
+    };
+  }, [today]);
+
   const minDays = minDaysFor(level);
-  const finished = today ? today.items.filter((item) => done.includes(item.key)).length : 0;
+  // A tick is the stored one or the one the work itself produced.
+  const marked = useCallback(
+    (key: string) => done.includes(key) || auto.includes(key),
+    [done, auto],
+  );
+  const finished = today ? today.items.filter((item) => marked(item.key)).length : 0;
   const percent = today && today.total > 0 ? Math.round((finished / today.total) * 100) : 0;
 
   if (!ready) {
@@ -276,7 +315,7 @@ export default function TagesplanClient() {
 
       <section className="app-card">
         {(today?.items ?? []).map((item) => {
-          const checked = done.includes(item.key);
+          const checked = marked(item.key);
           return (
             <div key={item.key} className="app-row">
               <button
