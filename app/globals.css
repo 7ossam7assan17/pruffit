@@ -1664,16 +1664,17 @@ main,
 .kurs-step-ok { margin: 6px 0 10px; font-size: 12px; font-weight: 800; color: var(--green); }
 /* The two ways on sit at the bottom of the screen, not at the end of a long
    page: on a phone the next step has to be under the thumb. */
-.kurs-schritte { padding-bottom: 92px; }
+.kurs-schritte { padding-bottom: 150px; }
 .kurs-nav {
   position: fixed;
   inset-inline: 0;
-  bottom: 0;
-  z-index: 20;
+  /* Above the app's own tab bar, which keeps the bottom edge. */
+  bottom: calc(58px + env(safe-area-inset-bottom, 0px));
+  z-index: 30;
   display: flex;
   gap: 8px;
   margin: 0;
-  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  padding: 10px 16px;
   background: color-mix(in srgb, var(--paper) 94%, transparent);
   border-top: 1px solid var(--line);
   backdrop-filter: blur(8px);

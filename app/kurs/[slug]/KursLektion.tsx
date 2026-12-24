@@ -176,6 +176,11 @@ export default function KursLektion({
           away the answers already given in the exercise. */}
       {vorhanden.map((s, i) => (
         <div key={s.id} hidden={i !== schritt}>
+          {s.id === "worte" && uebungIndex > 0 && (
+            <button type="button" className="kurs-schnell" onClick={() => gehe(uebungIndex)}>
+              روح للتمرين مباشرة ←
+            </button>
+          )}
           {s.teile.map((teil) => (
             <section key={teil.id} id={teil.id} className="kurs-step">
               <h2 className="kurs-step-titel">
@@ -190,12 +195,6 @@ export default function KursLektion({
               {gemeldet.includes(teil.id) && <p className="kurs-step-ok">أنجزت هذا الجزء ✓</p>}
             </section>
           ))}
-
-          {s.id === "worte" && uebungIndex > 0 && (
-            <button type="button" className="kurs-schnell" onClick={() => gehe(uebungIndex)}>
-              روح للتمرين مباشرة ←
-            </button>
-          )}
 
           {mini && (s.id === "worte" || s.id === "regeln") && (
             <section className="kurs-mini">
