@@ -53,7 +53,9 @@ function text(payload: Record<string, unknown>, key: string): string {
 
 function Exercise({ row }: { row: Row }) {
   const [picked, setPicked] = useState<Record<number, number>>({});
-  const quiz = items(row.payload);
+  const [geprueft, setGeprueft] = useState(false);
+  // A card stays one exercise: five items at most, then a single check.
+  const quiz = items(row.payload).slice(0, 5);
   const passage = text(row.payload, "transcript_de") || text(row.payload, "passage_de");
   const task = text(row.payload, "task_de");
   const model = text(row.payload, "model_de");
@@ -101,45 +103,85 @@ function Exercise({ row }: { row: Row }) {
       )}
 
       {quiz.length > 0 && (
-        <ol className="mt-4 space-y-4">
+        <ol className="mt-4 divide-y divide-slate-100">
           {quiz.map((item, index) => {
             const chosen = picked[index];
             const answered = chosen !== undefined;
             const correct = answered && chosen === item.correctIndex;
             return (
-              <li key={index}>
-                <FrageTitel text={item.question ?? ""} />
-                <div className="mt-2 space-y-2">
-                  {(item.options ?? []).map((option, optionIndex) => {
-                    const isChosen = chosen === optionIndex;
-                    const isRight = optionIndex === item.correctIndex;
-                    const style = !answered
-                      ? "border-slate-200 hover:bg-slate-50"
-                      : isRight
-                        ? "border-emerald-300 bg-[var(--icon-bg)]"
-                        : isChosen
-                          ? "border-rose-300 bg-rose-50"
-                          : "border-slate-200";
-                    return (
-                      <button
-                        key={optionIndex}
-                        onClick={() => setPicked((prev) => ({ ...prev, [index]: optionIndex }))}
-                        className={`block w-full rounded-lg border px-4 py-2 text-right text-sm ${style}`}
-                      >
-                        <span dir="ltr">{option}</span>
-                      </button>
-                    );
-                  })}
+              <li key={index} className="py-3">
+                <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                  <div className="min-w-0 flex-1">
+                    <FrageTitel text={item.question ?? ""} />
+                  </div>
+                  <div className="flex shrink-0 flex-wrap gap-2">
+                    {(item.options ?? []).map((option, optionIndex) => {
+                      const isChosen = chosen === optionIndex;
+                      const isRight = optionIndex === item.correctIndex;
+                      const style = !geprueft
+                        ? isChosen
+                          ? "border-slate-900 bg-slate-900 text-white"
+                          : "border-slate-200 hover:bg-slate-50"
+                        : isRight
+                          ? "border-emerald-300 bg-[var(--icon-bg)] text-emerald-800"
+                          : isChosen
+                            ? "border-rose-300 bg-rose-50 text-rose-700"
+                            : "border-slate-200 text-slate-400";
+                      return (
+                        <button
+                          key={optionIndex}
+                          onClick={() => {
+                            if (geprueft) return;
+                            setPicked((prev) => ({ ...prev, [index]: optionIndex }));
+                          }}
+                          className={`rounded-lg border px-3 py-1.5 text-sm ${style}`}
+                        >
+                          <span dir="ltr">{option}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
-                {answered && (
-                  <p className={`mt-2 text-sm ${correct ? "text-emerald-700" : "text-rose-700"}`}>
-                    {arMitDeutsch(item.explanation_ar || (correct ? "إجابة صحيحة." : "إجابة خاطئة."))}
+                {geprueft && (
+                  <p className={`mt-2 text-xs ${correct ? "text-emerald-700" : "text-rose-700"}`}>
+                    {arMitDeutsch(
+                      item.explanation_ar || (correct ? "إجابة صحيحة." : "إجابة خاطئة."),
+                    )}
                   </p>
                 )}
               </li>
             );
           })}
         </ol>
+      )}
+
+      {quiz.length > 0 && (
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          {!geprueft ? (
+            <button
+              onClick={() => setGeprueft(true)}
+              disabled={Object.keys(picked).length === 0}
+              className="min-h-10 rounded-xl bg-slate-900 px-5 text-sm font-semibold text-white disabled:bg-slate-300"
+            >
+              تحقق
+            </button>
+          ) : (
+            <>
+              <span className="text-sm font-semibold text-slate-800">
+                {quiz.filter((item, index) => picked[index] === item.correctIndex).length} من {quiz.length} صح
+              </span>
+              <button
+                onClick={() => {
+                  setPicked({});
+                  setGeprueft(false);
+                }}
+                className="min-h-10 rounded-xl border border-slate-200 px-4 text-sm text-slate-700"
+              >
+                إعادة
+              </button>
+            </>
+          )}
+        </div>
       )}
 
       {model && (
