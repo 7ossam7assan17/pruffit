@@ -7,6 +7,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
 import { fertigeLektionen, markiereFertig, markiereSektion, geleseneSektionen } from "@/lib/kurs-progress";
+import { rememberPlace } from "@/lib/resume";
 
 // Sections report their own end (the dialogue when the audio finishes, the words
 // when every card was opened), so the step can be ticked honestly.
@@ -66,10 +67,12 @@ function merkeSchritt(lektionId: string, schritt: number) {
 
 export default function KursLektion({
   lektionId,
+  titelAr,
   sektionen,
   mini,
 }: {
   lektionId: string;
+  titelAr?: string;
   sektionen: KursSektion[];
   /** A three-question check that closes the two rule steps. */
   mini?: React.ReactNode;
@@ -96,6 +99,15 @@ export default function KursLektion({
   }, [lektionId]);
 
   const aktuell = vorhanden[schritt];
+
+  // The place the learner is at, so the home screen can offer it back.
+  useEffect(() => {
+    rememberPlace({
+      href: typeof window === "undefined" ? "/kurs" : window.location.pathname,
+      label: `درس: ${titelAr ?? lektionId}`,
+      sub: `${aktuell?.titel ?? ""} · ${schritt + 1} من ${vorhanden.length}`,
+    });
+  }, [lektionId, titelAr, aktuell?.titel, schritt, vorhanden.length]);
 
   // Any step opens from the bar, finished or not: the order is a suggestion,
   // not a lock. A learner who wants the words again after the exercise gets

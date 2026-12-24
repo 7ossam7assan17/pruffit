@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import { rememberPlace } from "@/lib/resume";
 import PageHeader from "@/app/components/PageHeader";
 import { cheerFor } from "@/lib/encourage";
 import { saveResult } from "@/lib/results";
@@ -76,6 +77,15 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
   const [index, setIndex] = useState(0);
 
   const currentTest = tests.find((t) => t.id === selectedTestId) || tests[0];
+
+  useEffect(() => {
+    if (!currentTest) return;
+    rememberPlace({
+      href: "/lesen",
+      label: `قراءة: ${currentTest.title}`,
+      sub: `مستوى ${currentTest.level} · الجزء ${currentTest.part}`,
+    });
+  }, [currentTest]);
   const ALL_TESTS = tests;
   const EXTRA_IDS = new Set(tests.filter((test) => test.id.startsWith("extra") || test.title.includes("إضافي")).map((test) => test.id));
 

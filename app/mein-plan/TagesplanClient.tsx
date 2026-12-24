@@ -7,6 +7,7 @@ import { dateKey } from "@/lib/examplan";
 import { minDaysFor } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
 import { autoDoneToday } from "@/lib/plan-auto";
+import ContinueCard from "@/app/components/ContinueCard";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
 
@@ -300,6 +301,7 @@ export default function TagesplanClient() {
 
   return (
     <div className="mt-4 space-y-4">
+      <ContinueCard />
       <section className="app-card app-pad">
         <div className="flex items-center justify-between gap-3">
           <div>

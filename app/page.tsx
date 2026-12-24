@@ -6,6 +6,7 @@ import { heroSlideAt } from "@/lib/hero-rotation";
 import ErrorsLine from "@/app/components/home/ErrorsLine";
 import MenuIcon, { ChevronLeft, SearchIcon } from "@/app/components/home/MenuIcon";
 import PlanCard from "@/app/components/home/PlanCard";
+import ContinueCard from "@/app/components/ContinueCard";
 import { NAV_GROUPS, type NavLink } from "@/lib/nav";
 import { KNOTEN } from "@/lib/grammatik";
 import { PLAN_WORDS } from "@/lib/plan-index";
@@ -77,6 +78,7 @@ export default async function HomePage() {
           <figcaption>{hero.caption}</figcaption>
         </figure>
 
+        <ContinueCard className="mb-3" />
         <PlanCard />
 
         {NAV_GROUPS.map((group) => (

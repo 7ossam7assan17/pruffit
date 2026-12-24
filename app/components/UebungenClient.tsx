@@ -7,6 +7,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import FrageTitel from "@/app/components/FrageTitel";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
+import { rememberPlace } from "@/lib/resume";
 
 // Published exercises straight from the database. The panel writes them; this
 // page reads them with the public key, and row level security decides what it
@@ -245,6 +246,7 @@ export default function UebungenClient() {
 
   useEffect(() => {
     void lade(0);
+    rememberPlace({ href: "/uebungen", label: "تمارين إضافية", sub: "من حيث وقفت" });
   }, [lade]);
 
   useEffect(() => {

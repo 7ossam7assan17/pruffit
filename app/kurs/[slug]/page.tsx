@@ -193,6 +193,7 @@ export default async function LektionPage({ params }: PageProps) {
 
         <KursLektion
           lektionId={lektion.id}
+          titelAr={lektion.titelAr}
           sektionen={[
             {
               id: "dialog",
