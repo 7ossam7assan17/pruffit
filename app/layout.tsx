@@ -5,6 +5,7 @@ import SiteFooter from "./components/SiteFooter";
 import PageviewBeacon from "./components/PageviewBeacon";
 import ThemeScript from "./components/ThemeScript";
 import AppChrome from "./components/AppChrome";
+import ScrollToTop from "@/app/components/ScrollToTop";
 
 // Latin text only. Not preloaded: the Arabic hero text is what paints first,
 // so the Cairo file gets the bandwidth and this one arrives right after.
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <ThemeScript />
         <AppChrome />
+        <ScrollToTop />
         {children}
         <SiteFooter />
         <PageviewBeacon />
