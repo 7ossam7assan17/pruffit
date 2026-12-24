@@ -37,11 +37,13 @@ const WEITER_TEXT: Record<string, string> = {
   dialog: "أنهيت الدرس",
 };
 
+// The order the learner walks: the words, then the dialogue that uses them, then
+// the rule behind them, then the exercise that tests the same three.
 const SCHRITTE: { id: string; titel: string; sektionen: string[] }[] = [
   { id: "worte", titel: "المفردات", sektionen: ["worte"] },
-  { id: "regeln", titel: "الشرح والقواعد", sektionen: ["erklaerung", "konjugation"] },
+  { id: "dialog", titel: "الحوار", sektionen: ["dialog"] },
+  { id: "regeln", titel: "القواعد", sektionen: ["erklaerung", "konjugation"] },
   { id: "uebung", titel: "التمرين", sektionen: ["uebung"] },
-  { id: "dialog", titel: "الحوار كامل", sektionen: ["dialog"] },
 ];
 
 function geleseneSchritte(): Record<string, number> {
