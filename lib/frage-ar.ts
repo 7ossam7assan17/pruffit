@@ -9,6 +9,8 @@ export const FRAGE_AR: Record<string, string> = {
   "Welche Aussage ist richtig?": "أي عبارة صحيحة؟",
   "Welche Antwort passt?": "أي إجابة مناسبة؟",
   "Was passt in die Lücke?": "ماذا يناسب الفراغ؟",
+  "Der, die oder das?": "أي أداة تعريف تناسب الكلمة؟",
+  "Wie heißt der Plural?": "ما صيغة الجمع؟",
   "Ergänzen Sie die Lücke.": "أكمل الفراغ.",
   "Wählen Sie die richtige Antwort.": "اختر الإجابة الصحيحة.",
   "Wo steht das im Text?": "أين ورد هذا في النص؟",

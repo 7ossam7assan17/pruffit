@@ -36,6 +36,8 @@ const SECTION_AR: Record<string, string> = {
   hoeren: "استماع",
   schreiben: "كتابة",
   sprechen: "محادثة",
+  grammatik: "قواعد",
+  wortschatz: "مفردات",
 };
 
 function items(payload: Record<string, unknown>): Item[] {
