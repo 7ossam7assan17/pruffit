@@ -74,9 +74,10 @@ function Exercise({ row }: { row: Row }) {
           </span>
         )}
       </div>
-      <h2 dir="ltr" className="mt-4 text-right text-lg font-semibold text-slate-900">
-        {row.title}
-      </h2>
+      <FrageTitel
+        text={row.title}
+        className="mt-4 [&>p]:text-lg [&>p]:font-semibold [&>p]:text-slate-900"
+      />
 
       {audio && (
         <audio controls src={audio} className="mt-4 w-full">
