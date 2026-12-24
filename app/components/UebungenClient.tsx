@@ -3,6 +3,8 @@
 import PageIntro from "@/app/components/PageIntro";
 import { arMitDeutsch } from "@/lib/bidi";
 import { useEffect, useState } from "react";
+
+import FrageTitel from "@/app/components/FrageTitel";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 
@@ -103,9 +105,7 @@ function Exercise({ row }: { row: Row }) {
             const correct = answered && chosen === item.correctIndex;
             return (
               <li key={index}>
-                <p dir="ltr" className="text-right font-medium text-slate-800">
-                  {item.question}
-                </p>
+                <FrageTitel text={item.question ?? ""} />
                 <div className="mt-2 space-y-2">
                   {(item.options ?? []).map((option, optionIndex) => {
                     const isChosen = chosen === optionIndex;
