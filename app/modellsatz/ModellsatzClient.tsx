@@ -532,7 +532,7 @@ export default function ModellsatzClient({
                 >
                   <span className="block text-lg">{option}</span>
                   <span className="block text-xs font-normal text-slate-500 mt-2">
-                    {option === "B1" ? "الأقسام الأربعة كاملة" : "الأقسام الأربعة كاملة (Hören: ٣ نصوص تدريب)"}
+                    الأقسام الأربعة كاملة (Hören: {hoerenTextsByLevel[option].length} نصوص تدريب)
                   </span>
                 </button>
               ))}
@@ -541,11 +541,7 @@ export default function ModellsatzClient({
               <p className="font-bold text-slate-700 mb-2">التوقيت: تدريب ↔ رسمي</p>
               <ul className="space-y-2">
                 <li>• Lesen: <span dir="ltr" className="font-bold">{LESEN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].lesen} د</span> رسمي</li>
-                {level === "B1" ? (
-                  <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
-                ) : (
-                  <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب (٣ نصوص) ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
-                )}
+                <li>• Hören: <span dir="ltr" className="font-bold">{HOEREN_MINUTES} د</span> تدريب ({hoerenTexts.length} نصوص) ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].hoeren} د</span> رسمي</li>
                 <li>• Schreiben: <span dir="ltr" className="font-bold">{SCHREIBEN_TASKS[level].minutes} د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].schreiben} د</span> رسمي</li>
                 <li>• Sprechen: <span dir="ltr" className="font-bold">2 د</span> تدريب ↔ <span dir="ltr" className="font-bold">{OFFICIAL_MINUTES[level].sprechen} د</span> رسمي</li>
               </ul>
