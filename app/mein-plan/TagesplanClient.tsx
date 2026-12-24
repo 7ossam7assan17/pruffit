@@ -306,32 +306,24 @@ export default function TagesplanClient() {
     <div className="mt-4 space-y-4">
       <ContinueCard />
 
-      {smart.length > 0 && (
-        <section className="app-card app-pad">
-          <h2 className="text-base font-bold text-[var(--ink)]">اللي محتاج تتمرن عليه النهاردة</h2>
-          <p className="mt-1 text-xs text-[var(--muted)]">
-            مختار من نموذج مستواك، وكل عنصر مكتوب جنبه سببه. لو أداءك اتغيّر، الصف ده بيتغيّر معاه.
-          </p>
-          <ul className="mt-3 space-y-3">
-            {smart.map((item) => (
-              <li key={item.key} className="border-t border-[var(--line)] pt-3 first:border-0 first:pt-0">
-                <Link href={item.href} className="block">
-                  <span className="block text-sm font-semibold text-[var(--ink)]">{item.title}</span>
-                  <span className="mt-1 block text-xs leading-6 text-[var(--muted)]">{item.why}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
       <section className="app-card app-pad">
         <div className="flex items-center justify-between gap-3">
           <div>
             <h2 className="text-base font-bold text-[var(--ink)]">خطتك اليوم</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">
-              يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · {zahlWort(today?.lessons ?? 0, "درس واحد", "درسان", "دروس")} ·{" "}
-              {zahlWort(today?.exercises ?? 0, "تمرين واحد", "تمرينان", "تمارين")} · {today?.minutes ?? 0} دقيقة
+              {smart.length > 0 ? (
+                <>
+                  يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} · مختار من نموذجك ·{" "}
+                  {zahlWort(smart.length, "عنصر واحد", "عنصران", "عناصر")} ·{" "}
+                  {smart.reduce((sum, item) => sum + item.minutes, 0)} دقيقة
+                </>
+              ) : (
+                <>
+                  يوم {today ? today.dayIndex + 1 : 1} من {today?.days ?? "—"} ·{" "}
+                  {zahlWort(today?.lessons ?? 0, "درس واحد", "درسان", "دروس")} ·{" "}
+                  {zahlWort(today?.exercises ?? 0, "تمرين واحد", "تمرينان", "تمارين")} · {today?.minutes ?? 0} دقيقة
+                </>
+              )}
             </p>
           </div>
           <span className="plan-score">{percent}%</span>
@@ -348,7 +340,18 @@ export default function TagesplanClient() {
       </section>
 
       <section className="app-card">
-        {(today?.items ?? []).map((item) => {
+        {smart.length > 0
+          ? smart.map((item) => (
+              <Link key={item.key} href={item.href} className="app-row">
+                <span className="app-row-icon" aria-hidden="true">◆</span>
+                <span className="app-row-text">
+                  <span className="app-row-label">{item.title}</span>
+                  <span className="app-row-sub">{item.why}</span>
+                </span>
+              </Link>
+            ))
+          : null}
+        {smart.length === 0 && (today?.items ?? []).map((item) => {
           const checked = marked(item.key);
           return (
             <div key={item.key} className="app-row">
