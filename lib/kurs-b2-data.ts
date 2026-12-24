@@ -937,477 +937,447 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-03",
-    "slug": "b2-03-behoerden-und-dokumente-1",
+    "slug": "b2-03-sprich-mit-mir-1",
     "nummer": 3,
-    "titelAr": "الجهات الرسمية والأوراق (1)",
-    "titelDe": "Behörden und Dokumente (1)",
+    "titelAr": "تحدّث معي (١)",
+    "titelDe": "Sprich mit mir! (1)",
     "kern": [
-      "Frist",
-      "Genehmigung",
-      "Bescheid",
-      "Meldebescheinigung",
-      "Bürokratie",
-      "Verfahrensdauer",
-      "Voraussetzung",
-      "Berechtigung",
-      "Einspruch",
-      "Zuständigkeit",
-      "Begründung",
-      "Ausnahme",
-      "Verwaltungsaufwand",
-      "Rechtsgrundlage",
-      "Nachweispflicht",
-      "Bewilligungsbescheid",
-      "Widerspruchsfrist",
-      "Verfahrensgerechtigkeit",
-      "Förderprogramm",
-      "Verhältnismäßigkeit"
+      "Körpersprache",
+      "Mimik",
+      "Körpersignal",
+      "Signal",
+      "Emotion",
+      "wahrnehmen",
+      "deuten",
+      "eindeutig",
+      "angemessen",
+      "instinktiv",
+      "Gebärdensprache",
+      "Piktogramm",
+      "Anlass",
+      "kommunizieren",
+      "ausstrecken",
+      "Auszeit",
+      "wesentlich",
+      "bestimmen",
+      "verraten",
+      "Stopp"
     ],
     "extra": [
-      "Wohnsitz",
-      "Aufenthaltsgenehmigung",
-      "Dienstsiegel",
-      "Einwohnermeldeamt",
-      "Baugenehmigung",
-      "Steuerbescheid",
-      "Handzeichen",
-      "Bearbeitungsgebühr",
-      "Kfz-Zulassung",
-      "Aktenzeichen"
+      "Schranke",
+      "vorgeben",
+      "allzu",
+      "feststellen",
+      "anlegen",
+      "geduldig",
+      "Großraumbüro",
+      "betroffen",
+      "herumschlagen",
+      "deutlich"
     ],
     "dialoge": [
       {
-        "titelDe": "Behörden und Dokumente (1)",
-        "titelAr": "الحوار ١ — المصلحة",
+        "titelDe": "Ein Seminar zur Körpersprache",
+        "titelAr": "الحوار ١ — دورة عن لغة الجسد",
         "bild": "/szenen/b2-03a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du deinen Bewilligungsbescheid vom Amt schon erhalten?",
-          "ar": "هل استلمت قرار الموافقة الخاص بك من المصلحة بالفعل؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, obwohl die Verfahrensdauer wegen der Bürokratie deutlich länger war als angekündigt.",
-          "ar": "نعم، رغم أن مدة الإجراءات بسبب البيروقراطية كانت أطول بوضوح مما أُعلن."
-        },
-        {
-          "speaker": "A",
-          "de": "Wenigstens wurde die Genehmigung ohne weitere Nachweispflicht erteilt.",
-          "ar": "على الأقل التصريح اتمنح من غير إلزام بإثباتات إضافية."
-        },
-        {
-          "speaker": "B",
-          "de": "Trotzdem habe ich auf die Widerspruchsfrist geachtet, falls ich doch noch Einspruch einlegen müsste.",
-          "ar": "مع ذلك خدت بالي من مهلة الاعتراض، لو اضطريت فعلاً أقدم طعن/اعتراض."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf welcher Rechtsgrundlage wurde die Entscheidung eigentlich getroffen?",
-          "ar": "على أي أساس قانوني اتُّخذ هذا القرار أصلًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Das steht genau in der Begründung unter dem Aktenzeichen oben rechts.",
-          "ar": "هذا مكتوب بالضبط في التعليل تحت رقم الملف أعلى على اليمين."
-        },
-        {
-          "speaker": "A",
-          "de": "Musstest du auch eine aktuelle Meldebescheinigung vom Einwohnermeldeamt vorlegen?",
-          "ar": "هل اضطررت أيضًا إلى تقديم شهادة قيد سكن حديثة من مكتب تسجيل السكان؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, zusammen mit meiner Aufenthaltsgenehmigung und dem Beleg über die Bearbeitungsgebühr.",
-          "ar": "نعم، مع تصريح الإقامة وإيصال رسوم المعالجة."
-        },
-        {
-          "speaker": "A",
-          "de": "Das klingt nach großem Verwaltungsaufwand! Aber ein Förderprogramm lohnt sich meistens.",
-          "ar": "هذا يبدو عبئًا إداريًا كبيرًا! لكن برامج الدعم غالبًا تستحق."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau, sofern die Verhältnismäßigkeit gewahrt bleibt und alle Voraussetzungen erfüllt sind.",
-          "ar": "بالضبط، بشرط إن التناسب يتراعى وكل الشروط تكون متوفرة."
-        },
-        {
-          "speaker": "A",
-          "de": "Vergiss nicht, das Dokument auf das Dienstsiegel zu prüfen, bevor du den Steuerbescheid ablegst!",
-          "ar": "ما تنساش تتأكد إن المستند عليه الختم الرسمي قبل أن تحفظ القرار الضريبي!"
-        },
+          {
+            "speaker": "A",
+            "de": "Im Seminar haben wir gelernt, dass Körpersprache oft mehr verrät als Worte.",
+            "ar": "في الدورة تعلمنا أن لغة الجسد كثيرًا ما تكشف أكثر من الكلمات."
+          },
+          {
+            "speaker": "B",
+            "de": "Das glaube ich sofort. Man nimmt die Mimik eines Menschen wahr, noch bevor er den ersten Satz beendet.",
+            "ar": "أصدّق ذلك فورًا. فالمرء يلاحظ تعبيرات وجه الشخص قبل أن يُكمل جملته الأولى."
+          },
+          {
+            "speaker": "A",
+            "de": "Und man deutet diese Signale meist instinktiv, ohne lange darüber nachzudenken.",
+            "ar": "والمرء يفسّر هذه الإشارات غالبًا بشكل غريزي، من دون تفكير طويل."
+          },
+          {
+            "speaker": "B",
+            "de": "Aber ist ein Körpersignal wirklich eindeutig? Verschiedene Kulturen können dasselbe Signal unterschiedlich deuten.",
+            "ar": "لكن هل إشارة الجسد واضحة الدلالة فعلًا؟ ثقافات مختلفة قد تفسّر الإشارة نفسها تفسيرًا مختلفًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Genau deshalb muss eine Reaktion zur Situation passen, also angemessen sein.",
+            "ar": "ولهذا بالضبط يجب أن تناسب ردة الفعل الموقف، أي أن تكون مناسبة."
+          },
+          {
+            "speaker": "B",
+            "de": "Im Großraumbüro ist das besonders schwierig: Man sieht ständig Emotionen, die man nicht kommentieren darf.",
+            "ar": "في المكتب المفتوح الأمر صعب بشكل خاص: ترى مشاعر باستمرار وليس مسموحًا لك بالتعليق عليها."
+          },
+          {
+            "speaker": "A",
+            "de": "Dann hilft nur eines: kurz eine Auszeit nehmen und tief durchatmen.",
+            "ar": "حينها لا يساعد إلا شيء واحد: أن تأخذ استراحة قصيرة وتتنفس بعمق."
+          }
         ]
       },
       {
-        "titelDe": "Der fehlende Nachweis",
-        "titelAr": "الحوار ٢ — الورقة الناقصة",
+        "titelDe": "Ohne Worte verstanden",
+        "titelAr": "الحوار ٢ — فُهم من دون كلام",
         "bild": "/szenen/b2-03b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Ihr Antrag ist unvollständig.",
-          "ar": "طلبك ناقص."
-        },
-        {
-          "speaker": "B",
-          "de": "Welche Unterlage fehlt denn?",
-          "ar": "أنهي ورقة ناقصة؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Die aktuelle Meldebescheinigung.",
-          "ar": "شهادة السكن الحالية."
-        },
-        {
-          "speaker": "B",
-          "de": "Kann ich sie nachreichen?",
-          "ar": "هل يمكنني إحضارها بعد ذلك؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Bis Freitag ja, sonst wird der Antrag geschlossen.",
-          "ar": "إلى الجمعة نعم، وإلا يُغلق الطلب."
-        },
-        {
-          "speaker": "B",
-          "de": "Reicht eine Kopie?",
-          "ar": "نسخة تكفي؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Nein, im Original.",
-          "ar": "لا، الأصل."
-        },
-        {
-          "speaker": "B",
-          "de": "Dann bringe ich sie morgen vorbei.",
-          "ar": "إذن سأحضرها لك غدًا."
-        },
+          {
+            "speaker": "A",
+            "de": "Am Bahnhof hing ein Piktogramm, das ich nicht deuten konnte.",
+            "ar": "في المحطة كان هناك رمز تصويري لم أستطع تفسيره."
+          },
+          {
+            "speaker": "B",
+            "de": "War das der Anlass, warum du so lange vor der Schranke gestanden hast?",
+            "ar": "هل كان هذا سبب وقوفك طويلًا أمام الحاجز؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ja. Zum Glück hat mir eine Frau in Gebärdensprache gezeigt, wo ich durchgehen soll.",
+            "ar": "نعم. لحسن الحظ أشارت لي امرأة بلغة الإشارة إلى المكان الذي أمرّ منه."
+          },
+          {
+            "speaker": "B",
+            "de": "Also haben Sie ohne ein einziges Wort miteinander kommuniziert.",
+            "ar": "إذن تواصلتما من دون كلمة واحدة."
+          },
+          {
+            "speaker": "A",
+            "de": "Sie hat die Hand ausgestreckt, auf den Aufzug gezeigt und mir ein eindeutiges Stopp gegeben, als ich weitergehen wollte.",
+            "ar": "مدّت يدها، وأشارت إلى المصعد، وأعطتني إشارة توقف واضحة حين أردت المتابعة."
+          },
+          {
+            "speaker": "B",
+            "de": "Das Wesentliche an Kommunikation ist eben nicht immer die Sprache.",
+            "ar": "فالجوهر في التواصل ليس دائمًا هو اللغة."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل المبني للمجهول في الماضي (Passiv Präteritum) يتكون من wurde / wurden + Partizip II.",
+        "punktAr": "indem يوضّح الطريقة أو الوسيلة (بأن / عن طريق أن)، وينقل الفعل المتصرف إلى نهاية الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Die Genehmigung wurde gestern erteilt.",
-            "ar": "التصريح اتمنح أمس."
+            "de": "Man zeigt Anteilnahme, indem man dem anderen geduldig zuhört.",
+            "ar": "يُظهر المرء مشاركته الوجدانية بأن يستمع للآخر بصبر."
           },
           {
-            "de": "Alle Voraussetzungen wurden sorgfältig geprüft.",
-            "ar": "كل الشروط اتفحصت بعناية."
+            "de": "Sie erklärt den Weg, indem sie auf die Piktogramme deutet.",
+            "ar": "تشرح الطريق بأن تشير إلى الرموز التصويرية."
           }
         ]
       },
       {
-        "punktAr": "في الأسلوب الرسمي B2 نربط بين الاسم والفعل بتراكيب ثابتة (Nomen-Verb-Verbindungen) مثل Einspruch einlegen.",
+        "punktAr": "sich lassen + مصدر تعبير بديل عن المبني للمجهول بمعنى «يمكن أن يُـ»، وهي شائعة في اللغة الرسمية.",
         "beispiele": [
           {
-            "de": "Er legt innerhalb der Frist Einspruch ein.",
-            "ar": "هو يقدم اعتراضًا خلال المهلة."
+            "de": "Die Mimik lässt sich nicht immer eindeutig deuten.",
+            "ar": "لا يمكن دائمًا تفسير تعبيرات الوجه تفسيرًا واضحًا."
           },
           {
-            "de": "Sie muss die Meldebescheinigung beim Amt vorlegen.",
-            "ar": "هي لازم تقدم شهادة السكن للمصلحة."
+            "de": "Diese Emotion lässt sich schwer in Worte fassen.",
+            "ar": "يصعب التعبير عن هذه المشاعر بالكلمات."
           }
         ]
       },
       {
-        "punktAr": "التركيب auf + Dativ أو Akkusativ مع Rechtsgrundlage وVerhältnismäßigkeit مهم جداً في لغة المكاتب.",
+        "punktAr": "الروابط المزدوجة: sowohl … als auch (كلاهما)، entweder … oder (إما… أو)، zwar … aber (صحيح أن… لكن)، je … desto (كلما… كلما).",
         "beispiele": [
           {
-            "de": "Auf welcher Rechtsgrundlage gilt diese Ausnahme?",
-            "ar": "على أي أساس قانوني يسري هذا الاستثناء؟"
+            "de": "Körpersprache wirkt sowohl im Beruf als auch im Privatleben.",
+            "ar": "لغة الجسد تؤثر في العمل وفي الحياة الخاصة على حد سواء."
           },
           {
-            "de": "Die Behörde achtet auf die Verhältnismäßigkeit.",
-            "ar": "المصلحة تراعي مبدأ التناسب."
+            "de": "Je genauer man hinsieht, desto mehr Signale nimmt man wahr.",
+            "ar": "كلما نظر المرء بدقة أكبر، لاحظ إشارات أكثر."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Frist (الموعد النهائي/المهلة)، وWiderspruchsfrist (مهلة الاعتراض)، وVerfahrensdauer (مدة الإجراءات).",
+        "punktAr": "الجملة الثانوية مع obwohl (رغم أن) وwährend (بينما) تنقل الفعل المتصرف إلى النهاية، وتُستخدم للتضاد أو التزامن.",
         "beispiele": [
           {
-            "de": "Bitte halten Sie die kurze Widerspruchsfrist ein.",
-            "ar": "من فضلك التزم بمهلة الاعتراض القصيرة."
+            "de": "Obwohl er nichts sagte, war sein Unbehagen deutlich wahrnehmbar.",
+            "ar": "رغم أنه لم يقل شيئًا، كان انزعاجه ملحوظًا بوضوح."
           },
           {
-            "de": "Die lange Verfahrensdauer sorgt für Kritik.",
-            "ar": "مدة الإجراءات الطويلة تسبب انتقادًا."
+            "de": "Während sie sprach, beobachtete er ihre Gesten ganz genau.",
+            "ar": "بينما كانت تتحدث، كان يراقب حركاتها بدقة شديدة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "vorlegen",
-        "ich": "lege vor",
-        "du": "legst vor",
-        "er": "legt vor",
-        "wir": "legen vor",
-        "ihr": "legt vor",
-        "sie": "legen vor"
+        "verb": "wahrnehmen",
+        "ich": "nehme wahr",
+        "du": "nimmst wahr",
+        "er": "nimmt wahr",
+        "wir": "nehmen wahr",
+        "ihr": "nehmt wahr",
+        "sie": "nehmen wahr"
       },
       {
-        "verb": "einlegen",
-        "ich": "lege ein",
-        "du": "legst ein",
-        "er": "legt ein",
-        "wir": "legen ein",
-        "ihr": "legt ein",
-        "sie": "legen ein"
+        "verb": "deuten",
+        "ich": "deute",
+        "du": "deutest",
+        "er": "deutet",
+        "wir": "deuten",
+        "ihr": "deutet",
+        "sie": "deuten"
       },
       {
-        "verb": "erteilen",
-        "ich": "erteile",
-        "du": "erteilst",
-        "er": "erteilt",
-        "wir": "erteilen",
-        "ihr": "erteilt",
-        "sie": "erteilen"
+        "verb": "bestimmen",
+        "ich": "bestimme",
+        "du": "bestimmst",
+        "er": "bestimmt",
+        "wir": "bestimmen",
+        "ihr": "bestimmt",
+        "sie": "bestimmen"
       },
       {
-        "verb": "erfüllen",
-        "ich": "erfülle",
-        "du": "erfüllst",
-        "er": "erfüllt",
-        "wir": "erfüllen",
-        "ihr": "erfüllt",
-        "sie": "erfüllen"
+        "verb": "ausstrecken",
+        "ich": "strecke aus",
+        "du": "streckst aus",
+        "er": "streckt aus",
+        "wir": "strecken aus",
+        "ihr": "streckt aus",
+        "sie": "strecken aus"
       }
     ],
     "fragen": [
       {
-        "q": "Das offizielle Schreiben einer Behörde mit einer Entscheidung heißt der ___.",
+        "q": "Was man mit Gesten, Haltung und Gesicht ausdrückt, nennt man ___.",
         "options": [
-          "Bescheid",
-          "Wohnsitz",
-          "Förderprogramm",
-          "Handzeichen"
+          "Körpersprache",
+          "Gebärdensprache",
+          "Aussprache",
+          "Mitschrift"
         ],
         "optionsAr": [
-          "القرار الرسمي",
-          "محل السكن",
-          "برنامج الدعم",
-          "التوقيع المختصر"
+          "لغة الجسد",
+          "لغة الإشارة",
+          "النطق",
+          "تدوين المحاضرة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Wohnsitz معناها محل الإقامة",
-          "Förderprogramm برنامج دعم مالي",
-          "Handzeichen تعني تأشيرة/توقيع مختصر"
+          "Gebärdensprache هي لغة الإشارة التي يستخدمها الصم",
+          "Aussprache تخص النطق",
+          "Mitschrift هي تدوين الملاحظات"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wenn man mit einem Bescheid nicht einverstanden ist, legt man ___ ein.",
+        "q": "Die Bewegungen des Gesichts, die Gefühle zeigen, heißen ___.",
         "options": [
-          "Dienstsiegel",
-          "Einspruch",
-          "Aktenzeichen",
-          "Bürokratie"
+          "Signale",
+          "Mimik",
+          "Schranken",
+          "Anlässe"
         ],
         "optionsAr": [
-          "ختم رسمي",
-          "اعتراض/طعن",
-          "رقم ملف",
-          "بيروقراطية"
+          "إشارات",
+          "تعبيرات الوجه",
+          "حواجز",
+          "مناسبات/أسباب"
         ],
         "correct": 1,
         "whyWrong": [
-          "Dienstsiegel هذا ختم المصلحة",
+          "Signale أعم من تعبيرات الوجه",
           "",
-          "Aktenzeichen هذا رقم مرجعي للملف",
-          "Bürokratie معناها روتين إداري"
+          "Schranke حاجز مادي",
+          "Anlass هو سبب أو مناسبة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wo lässt man in Deutschland seinen Wohnsitz offiziell registrieren?",
+        "q": "Wenn etwas nur eine einzige Deutung zulässt, ist es ___.",
         "options": [
-          "im Förderprogramm",
-          "bei der Kfz-Zulassung",
-          "im Einwohnermeldeamt",
-          "in der Ausnahme"
+          "angemessen",
+          "instinktiv",
+          "eindeutig",
+          "wesentlich"
         ],
         "optionsAr": [
-          "في برنامج الدعم",
-          "في ترخيص السيارات",
-          "في مكتب تسجيل السكان",
-          "في الاستثناء"
+          "مناسب",
+          "غريزي",
+          "واضح الدلالة",
+          "جوهري"
         ],
         "correct": 2,
         "whyWrong": [
-          "الاثنان الآخران ليسا جهات حكومية لتسجيل السكن",
-          "Kfz-Zulassung لترخيص السيارات فقط",
+          "angemessen تعني ملائمًا للموقف",
+          "instinktiv تعني غريزيًا",
           "",
-          "Kfz-Zulassung لترخيص السيارات فقط"
+          "wesentlich تعني جوهريًا"
         ],
         "typ": "wort"
       },
       {
-        "q": "Die schriftliche Erlaubnis, ein Haus zu bauen, nennt man ___.",
+        "q": "Etwas, das zu einer Situation passt, ist ___.",
         "options": [
-          "Bearbeitungsgebühr",
-          "Baugenehmigung",
-          "Meldebescheinigung",
-          "Steuerbescheid"
+          "angemessen",
+          "allzu",
+          "hektisch",
+          "platt"
         ],
         "optionsAr": [
-          "رسوم معالجة",
-          "رخصة بناء",
-          "شهادة سكن",
-          "قرار ضريبي"
+          "مناسب",
+          "أكثر من اللازم",
+          "محموم/متعجل",
+          "سطحي"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "allzu تعني مفرطًا",
+          "hektisch تصف السرعة والتوتر",
+          "platt تعني سطحيًا"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "«Ein Signal deuten» bedeutet: ___",
+        "options": [
+          "ein Signal geben",
+          "ein Signal verstehen und erklären",
+          "ein Signal löschen",
+          "ein Signal wiederholen"
+        ],
+        "optionsAr": [
+          "أن تعطي إشارة",
+          "أن تفهم الإشارة وتفسّرها",
+          "أن تحذف إشارة",
+          "أن تكرر إشارة"
         ],
         "correct": 1,
         "whyWrong": [
-          "Bearbeitungsgebühr هي النقود المدفوعة",
+          "هذا معنى geben لا deuten",
           "",
-          "Meldebescheinigung لإثبات السكن",
-          "Steuerbescheid خاص بالضرائب"
+          "الحذف ليس في المعنى",
+          "التكرار ليس في المعنى"
         ],
         "typ": "wort"
       },
       {
-        "q": "Die Baugenehmigung ___ bereits letzte Woche erteilt.",
+        "q": "Eine kurze Pause, in der man sich erholt, ist eine ___.",
         "options": [
-          "wird",
-          "hat",
-          "wurde",
-          "ist"
+          "Auszeit",
+          "Auslandserfahrung",
+          "Aussprache",
+          "Aufgabenteilung"
         ],
         "optionsAr": [
-          "مضارع",
-          "فعل haben",
-          "مُنحت (Passiv ماضي)",
-          "فعل sein"
+          "استراحة",
+          "خبرة في الخارج",
+          "النطق",
+          "توزيع المهام"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "مع letzte Woche نحتاج Passiv Präteritum: wurde + Partizip II",
-          "hat لا تصنع Passiv",
           "",
-          "مع letzte Woche نحتاج Passiv Präteritum: wurde + Partizip II"
+          "الكلمة تخص الهجرة لا الراحة",
+          "النطق لا علاقة له",
+          "توزيع المهام لا يعني راحة"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Der Bürger muss den Nachweis innerhalb ___ Frist einreichen.",
+        "q": "Im ersten Dialog: Warum ist ein Körpersignal nicht immer eindeutig?",
         "options": [
-          "die",
-          "den",
-          "der",
-          "dem"
+          "weil es keine Bedeutung hat",
+          "weil verschiedene Kulturen dasselbe Signal unterschiedlich deuten",
+          "weil es nur im Büro vorkommt",
+          "weil es verboten ist"
         ],
         "optionsAr": [
-          "فاعل/مفعول",
-          "مفعول مذكر/جمع",
-          "الـ (Genitiv مؤنث)",
-          "Dativ مذكر/محايد"
+          "لأنه لا معنى له",
+          "لأن ثقافات مختلفة تفسّر الإشارة نفسها بشكل مختلف",
+          "لأنه يحدث في المكتب فقط",
+          "لأنه ممنوع"
         ],
-        "correct": 2,
+        "correct": 1,
         "whyWrong": [
-          "innerhalb يأخذ Genitiv وFrist مؤنثة فتأخذ der",
-          "den وdem ليستا Genitiv مفرد مؤنث",
+          "الحوار يقول إن لها معنى",
           "",
-          "innerhalb يأخذ Genitiv وFrist مؤنثة فتأخذ der"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Obwohl die Verfahrensdauer lang ___, hat er nicht aufgegeben.",
-        "options": [
-          "ist gewesen",
-          "seid",
-          "war",
-          "waren"
-        ],
-        "optionsAr": [
-          "صيغة غير معتادة مع obwohl في هذا النص",
-          "أنتم",
-          "كانت (ماضي مفرد)",
-          "جمع"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Verfahrensdauer مفرد مؤنث والزمن ماضي، فالصيغة الأدق war",
-          "waren للجمع لا المفرد",
-          "",
-          "Verfahrensdauer مفرد مؤنث والزمن ماضي، فالصيغة الأدق war"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Wo steht die Rechtsgrundlage der Entscheidung?",
-        "options": [
-          "Auf dem Dienstsiegel",
-          "Beim Einwohnermeldeamt",
-          "In der Begründung unter dem Aktenzeichen",
-          "Auf dem Beleg der Gebühr"
-        ],
-        "optionsAr": [
-          "على الختم الرسمي",
-          "في مكتب تسجيل السكان",
-          "في التعليل تحت رقم الملف",
-          "على إيصال الرسوم"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الختم الرسمي للتأكد من صحة الورقة فقط",
-          "الختم الرسمي للتأكد من صحة الورقة فقط",
-          "",
-          "الإيصال للرسوم لا الأساس القانوني"
+          "الإشارات عامة في كل مكان",
+          "لم يُذكر أي منع"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was musste Person B zusammen mit der Meldebescheinigung vorlegen?",
+        "q": "Im ersten Dialog: Was hilft laut A. im Großraumbüro?",
         "options": [
-          "Nur den Steuerbescheid",
-          "Aufenthaltsgenehmigung und Gebührenbeleg",
-          "Die Kfz-Zulassung",
-          "Das Handzeichen"
+          "eine kurze Auszeit nehmen und durchatmen",
+          "die Kollegen ignorieren",
+          "laute Musik hören",
+          "sofort kündigen"
         ],
         "optionsAr": [
-          "القرار الضريبي فقط",
-          "تصريح الإقامة وإيصال الرسوم",
-          "رخصة العربية",
-          "التوقيع المختصر"
+          "أخذ استراحة قصيرة والتنفس بعمق",
+          "تجاهل الزملاء",
+          "سماع موسيقى عالية",
+          "الاستقالة فورًا"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "الحوار ذكر Aufenthaltsgenehmigung وBearbeitungsgebühr بوضوح",
           "",
-          "الثلاثة الآخرون غير صحيحين حسب الحوار",
-          "الحوار ذكر Aufenthaltsgenehmigung وBearbeitungsgebühr بوضوح"
+          "التجاهل لم يُذكر",
+          "لم تُذكر الموسيقى",
+          "الاستقالة لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'vorlegen' im Präsens?",
+        "q": "Im zweiten Dialog: Wie hat die Frau geholfen?",
         "options": [
-          "lege vor",
-          "legt vor",
-          "legen vor",
-          "legst vor"
+          "sie hat laut gerufen",
+          "sie hat in Gebärdensprache gezeigt, wo es weitergeht",
+          "sie hat einen Flyer gegeben",
+          "sie hat den Zug aufgehalten"
         ],
         "optionsAr": [
-          "أقدّم (أنا)",
-          "يقدّم (هو)",
-          "نقدّم (نحن)",
-          "تقدّم (أنت)"
+          "صرخت بصوت عالٍ",
+          "أشارت بلغة الإشارة إلى الطريق",
+          "أعطته منشورًا",
+          "أوقفت القطار"
         ],
         "correct": 1,
         "whyWrong": [
-          "هذا تصريف ich لا er",
+          "لم يُذكر الصراخ",
           "",
-          "هذا تصريف wir/sie لا er",
-          "هذا تصريف du لا er"
+          "المنشور لم يُذكر هنا",
+          "لم يُذكر إيقاف القطار"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was ist laut B. das Wesentliche an Kommunikation?",
+        "options": [
+          "immer die gesprochene Sprache",
+          "nicht immer die Sprache",
+          "nur die Schrift",
+          "die Grammatik"
+        ],
+        "optionsAr": [
+          "اللغة المنطوقة دائمًا",
+          "ليس دائمًا اللغة",
+          "الكتابة فقط",
+          "القواعد"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "B. يقول العكس",
+          "",
+          "الكتابة لم تُذكر",
+          "القواعد لم تُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
