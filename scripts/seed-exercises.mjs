@@ -11,8 +11,11 @@ import fs from "node:fs";
 
 const args = process.argv.slice(2);
 const dry = args.includes("--dry-run");
+const sqlMode = args.includes("--sql");
 const limitArg = args.indexOf("--limit");
 const limit = limitArg >= 0 ? Number(args[limitArg + 1]) : 0;
+const skipArg = args.indexOf("--skip");
+const skip = skipArg >= 0 ? Number(args[skipArg + 1]) : 0;
 
 const URL_BASE = "https://wbaiiuzizeoqputlfpqz.supabase.co";
 const KEY = process.env.SUPABASE_SERVICE_KEY ?? "";
@@ -27,7 +30,26 @@ if (!fs.existsSync("/tmp/bank.cjs")) {
 const { rows } = await import("/tmp/bank.cjs?" + Date.now());
 console.log(JSON.stringify({ available: rows.length }));
 
-const take = limit > 0 ? rows.slice(0, limit) : rows;
+const rest = rows.slice(skip);
+const take = limit > 0 ? rest.slice(0, limit) : rest;
+
+// The SQL path exists for the case where the only way into the database is the
+// dashboard's SQL editor: no key leaves the browser.
+if (sqlMode) {
+  const quote = (value) => `'${String(value).replace(/'/g, "''")}'`;
+  const werte = take.map((row) =>
+    `(${quote(row.level)},${quote(row.section)},${row.part},${quote(row.title)},${quote(JSON.stringify(row.payload))}::jsonb,true,${row.position},${quote(row.created_by)})`,
+  );
+  const sql = [
+    "insert into public.exercises (level, section, part, title, payload, published, position, created_by) values",
+    werte.join(",\n"),
+    "on conflict do nothing;",
+  ].join("\n");
+  fs.writeFileSync("/tmp/seed-exercises.sql", sql);
+  console.log(JSON.stringify({ sqlRows: take.length, file: "/tmp/seed-exercises.sql", bytes: sql.length }));
+  process.exit(0);
+}
+
 if (dry) {
   console.log(JSON.stringify({ wouldPublish: take.length, first: take.slice(0, 3).map((r) => ({ level: r.level, section: r.section, title: r.title })) }, null, 1));
   process.exit(0);
