@@ -7,951 +7,931 @@ export const KURS_B2: KursLektion[] = [
     "id": "b2-01",
     "slug": "b2-01-arbeit-und-beruf-1",
     "nummer": 1,
-    "titelAr": "العمل والتوظيف (1)",
-    "titelDe": "Arbeit und Beruf (1)",
+    "titelAr": "الوطن هو… (١)",
+    "titelDe": "Heimat ist … (1)",
     "kern": [
-      "Kündigung",
-      "Beförderung",
-      "Einarbeitung",
-      "Arbeitsbelastung",
-      "Flexibilität",
-      "Kündigungsfrist",
-      "Auswertung",
-      "Zusammenwirken",
-      "Zielgruppe",
-      "Einigung",
-      "Vermittlung",
-      "Vorgehensweise",
-      "Erreichungsgrad",
-      "Verbindlichkeit",
-      "Rücksprache",
-      "Arbeitsproduktivität",
-      "Führungsstil",
-      "Personalmangel",
-      "Entscheidungsfreiheit",
-      "Verantwortungsbereich"
+      "Fernweh",
+      "Vorstellung",
+      "Position",
+      "auflösen",
+      "beantragen",
+      "eröffnen",
+      "Horizont",
+      "erweitern",
+      "Auslandserfahrung",
+      "auswandern",
+      "einleben",
+      "Erfahrung",
+      "Wohnungssuche",
+      "Mietvertrag",
+      "Arbeitserlaubnis",
+      "abenteuerlich",
+      "spontan",
+      "aufgeregt",
+      "bereuen",
+      "wagen"
     ],
     "extra": [
-      "Koordinationsaufwand",
-      "Konfliktlösung",
-      "Wettbewerbsfähigkeit",
-      "Arbeitsentlastung",
-      "Anschreiben",
-      "Referenz",
-      "Arbeitszeugnis",
-      "Stellenanzeige",
-      "Personalabteilung",
-      "Gehaltsvorstellung"
+      "riskieren",
+      "gestresst",
+      "Kontakt",
+      "knüpfen",
+      "mittlerweile",
+      "leichtfallen",
+      "netterweise",
+      "zwischendurch",
+      "sehnsüchtig",
+      "ständig"
     ],
     "dialoge": [
       {
-        "titelDe": "Arbeit und Beruf (1)",
-        "titelAr": "الحوار ١ — العمل",
+        "titelDe": "Fernweh",
+        "titelAr": "الحوار ١ — حنين إلى بلد آخر",
         "bild": "/szenen/b2-01a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Obwohl ich nach meiner Beförderung mehr Entscheidungsfreiheit habe, ist die Arbeitsbelastung deutlich gestiegen.",
-          "ar": "رغم أنني بعد ترقيتي أصبح لديّ حرية قرار أكبر، فإن ضغط العمل زاد بوضوح."
-        },
-        {
-          "speaker": "B",
-          "de": "Das überrascht mich nicht, denn durch den akuten Personalmangel wird kaum noch Rücksprache gehalten.",
-          "ar": "هذا ليس مفاجئًا بالنسبة لي، لأنه بسبب النقص الحاد في الموظفين أصبح التشاور نادرًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Genau! Wäre die Einarbeitung besser strukturiert worden, hätten wir jetzt deutlich weniger Koordinationsaufwand.",
-          "ar": "بالضبط! لو كان التدريب الأولي قد نُظّم أفضل، لكان لدينا جهد تنسيق أقل بكثير."
-        },
-        {
-          "speaker": "B",
-          "de": "Deshalb sollte die Personalabteilung unsere Vorgehensweise überprüfen, sodass eine echte Arbeitsentlastung entsteht.",
-          "ar": "لهذا السبب يفترض أن يراجع قسم الموارد البشرية أسلوب عملنا، بحيث يحدث تخفيف حقيقي لأعباء العمل."
-        },
-        {
-          "speaker": "A",
-          "de": "Mein Kollege denkt bereits über eine Kündigung nach, sofern sich der Führungsstil nicht bald ändert.",
-          "ar": "زميلي يفكر بالفعل في الاستقالة لو لم يتغير أسلوب الإدارة قريبًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Aber er sollte die Kündigungsfrist im Vertrag beachten und erst auf die neue Einigung warten.",
-          "ar": "عليه فقط أن ينتبه إلى فترة الإخطار في العقد، وينتظر الاتفاق الجديد أولًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Stimmt, während er noch auf sein Arbeitszeugnis wartet, prüft er parallel eine interessante Stellenanzeige.",
-          "ar": "صحيح، وفي الوقت نفسه الذي ما زال ينتظر خلاله شهادة الخبرة، يراجع إعلان وظيفة مثيرًا للاهتمام."
-        },
-        {
-          "speaker": "B",
-          "de": "Hat er seine Gehaltsvorstellung schon im Anschreiben genannt?",
-          "ar": "هل ذكر توقعاته للراتب بالفعل في خطاب التقديم؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, und eine gute Referenz aus dem letzten Verantwortungsbereich hat er auch beigelegt.",
-          "ar": "نعم، وأرفق أيضًا توصية جيدة من آخر مجال مسؤولية كان يتولاه."
-        },
-        {
-          "speaker": "B",
-          "de": "Wenn das Zusammenwirken im Team verbessert wird, steigt am Ende auch die Wettbewerbsfähigkeit der Firma.",
-          "ar": "لو تحسّن التعاون بين أعضاء الفريق، فستزيد في النهاية القدرة التنافسية للشركة أيضًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Ich hoffe es! Eine klare Auswertung des Erreichungsgrades wird morgen in der Sitzung vorgestellt.",
-          "ar": "أتمنى ذلك! التقييم الواضح لمستوى تحقيق الأهداف سيُعرض غدًا في الاجتماع."
-        },
+          {
+            "speaker": "B",
+            "de": "Du hast mir gar nicht erzählt, dass du wirklich auswandern willst. Wie ist es dazu gekommen?",
+            "ar": "لم تخبرني أبدًا أنك تريد الهجرة فعلًا. كيف وصلت إلى هذا القرار؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ehrlich gesagt hatte ich schon lange Fernweh. Meine Vorstellung von Heimat war nie an einen einzigen Ort gebunden.",
+            "ar": "بصراحة، كان لديّ حنين قديم إلى بلد آخر. فكرتي عن الوطن لم تكن يومًا مرتبطة بمكان واحد."
+          },
+          {
+            "speaker": "B",
+            "de": "Und du hast es einfach gewagt? Das klingt ziemlich spontan.",
+            "ar": "وخضت التجربة ببساطة؟ هذا يبدو قرارًا عفويًا تمامًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Ja, ich habe alles riskiert: Job gekündigt, Wohnung aufgelöst, Arbeitserlaubnis beantragt.",
+            "ar": "نعم، خاطرت بكل شيء: تركت العمل، وأنهيت إجراءات الشقة، وقدّمت طلب تصريح العمل."
+          },
+          {
+            "speaker": "B",
+            "de": "Und deine Familie? Wie ist ihre Position zu dem Plan?",
+            "ar": "وعائلتك؟ ما موقفها من هذه الخطة؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Meine Eltern finden es mutig, und meine Schwester überlegt jetzt selbst, ob sie es wagen soll.",
+            "ar": "والداي يريان أن الأمر شجاع، وأختي تفكر الآن هي نفسها في أن تخوض التجربة."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wie fühlst du dich jetzt, kurz vor dem Flug?",
+            "ar": "وكيف تشعر الآن، قبل الرحلة بأيام؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Aufgeregt, und ein bisschen abenteuerlich ist es auch. Vor allem will ich meinen Horizont erweitern.",
+            "ar": "متوتر ومتحمس، والأمر فيه شيء من المغامرة أيضًا. قبل كل شيء أريد أن أوسّع أفقي."
+          },
+          {
+            "speaker": "B",
+            "de": "Was erhoffst du dir von der Auslandserfahrung?",
+            "ar": "وماذا تنتظر من تجربة الحياة في الخارج؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ich hoffe, dass ich mich schnell einlebe und viele neue Erfahrungen sammle. Bereuen werde ich es bestimmt nicht.",
+            "ar": "أتمنى أن أتأقلم بسرعة وأن أجمع تجارب جديدة كثيرة. ولن أندم على ذلك بالتأكيد."
+          }
         ]
       },
       {
-        "titelDe": "Das Bewerbungsgespräch",
-        "titelAr": "الحوار ٢ — مقابلة التقديم",
+        "titelDe": "Ankommen in der neuen Stadt",
+        "titelAr": "الحوار ٢ — الوصول إلى المدينة الجديدة",
         "bild": "/szenen/b2-01b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Was hat Sie an unserer Ausschreibung angesprochen?",
-          "ar": "ما الذي جذبك في إعلاننا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Verantwortung und das internationale Team.",
-          "ar": "المسؤولية والفريق الدولي."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie gehen Sie mit Termindruck um?",
-          "ar": "كيف تتعامل مع ضغط المواعيد؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ich plane früh und priorisiere klar.",
-          "ar": "بخطط مبكرًا وبرتب الأولويات بوضوح."
-        },
-        {
-          "speaker": "A",
-          "de": "Welche Gehaltsvorstellung haben Sie?",
-          "ar": "ما توقعك للمرتب؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ich orientiere mich am üblichen Rahmen.",
-          "ar": "بمشي على المتوسط المعتاد."
-        },
-        {
-          "speaker": "A",
-          "de": "Wir melden uns in zwei Wochen.",
-          "ar": "سنتصل بك بعد أسبوعين."
-        },
-        {
-          "speaker": "B",
-          "de": "Vielen Dank für Ihre Zeit.",
-          "ar": "شكرًا على وقتك."
-        },
+          {
+            "speaker": "B",
+            "de": "Wie läuft die Wohnungssuche in der neuen Stadt?",
+            "ar": "كيف تسير عملية البحث عن شقة في المدينة الجديدة؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Mittlerweile habe ich einen Mietvertrag unterschrieben, aber die Wochen davor waren wirklich stressig.",
+            "ar": "في الوقت الحالي وقّعت عقد إيجار، لكن الأسابيع التي سبقت ذلك كانت مرهقة فعلًا."
+          },
+          {
+            "speaker": "B",
+            "de": "Und das Konto? Ohne Konto wird hier fast alles kompliziert.",
+            "ar": "وماذا عن الحساب البنكي؟ من دون حساب يصبح كل شيء هنا معقدًا تقريبًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich habe letzte Woche ein Konto eröffnet. Netterweise hat mir eine Kollegin dabei geholfen.",
+            "ar": "فتحت حسابًا الأسبوع الماضي. ولطفًا منها ساعدتني إحدى الزميلات في ذلك."
+          },
+          {
+            "speaker": "B",
+            "de": "Wie empfindest du die Stadt bis jetzt?",
+            "ar": "كيف ترى المدينة حتى الآن؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Zwischendurch bin ich sehnsüchtig nach meiner alten Straße, aber das Einleben fällt mir leichter als gedacht.",
+            "ar": "أحيانًا أشتاق إلى شارعي القديم، لكن التأقلم يمرّ عليّ أسهل مما تخيلت."
+          },
+          {
+            "speaker": "B",
+            "de": "Hast du schon Kontakte geknüpft?",
+            "ar": "هل كوّنت معارف بالفعل؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ein paar. Im Kurs ist es einfach, weil man ständig ins Gespräch kommt.",
+            "ar": "بعضها. في الدورة الأمر سهل، لأن المرء يدخل في حديث باستمرار."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann wünsche ich dir, dass du dich bald wirklich zu Hause fühlst.",
+            "ar": "إذن أتمنى لك أن تشعر قريبًا أنك في وطنك فعلًا."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "في مستوى B2 نستخدم Konjunktiv II للماضي (wäre ... worden / hätten) لنعبّر عن افتراضات غير حقيقية.",
+        "punktAr": "Konjunktiv II للماضي (hätte … gemacht / wäre … gewesen) يعبّر عن شرط لم يتحقق في الماضي، ويأتي غالبًا في جملة شرطية بلا if.",
         "beispiele": [
           {
-            "de": "Wäre die Einarbeitung klarer gewesen, gäbe es weniger Fehler.",
-            "ar": "لو كان التدريب الأولي أوضح، لكانت هناك أخطاء أقل."
+            "de": "Hätte ich früher mit dem Sprachkurs angefangen, wäre das Einleben leichter gewesen.",
+            "ar": "لو بدأت دورة اللغة مبكرًا، لكان التأقلم أسهل."
           },
           {
-            "de": "Hätten wir mehr Flexibilität, stiege die Arbeitsproduktivität.",
-            "ar": "لو كانت لدينا مرونة أكبر، لزادت إنتاجية العمل."
+            "de": "Wäre die Arbeitserlaubnis schneller erteilt worden, hätte ich früher anfangen können.",
+            "ar": "لو صدر تصريح العمل أسرع، لكان بإمكاني البدء أبكر."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط sofern تعبّر عن الشرط (بشرط أن / لو) وتؤدي بالفعل المتصرف إلى آخر الجملة الفرعية.",
+        "punktAr": "sofern تعني «بشرط أن»، وتنقل الفعل المتصرف إلى آخر الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Er bleibt, sofern die Arbeitsbelastung sinkt.",
-            "ar": "هو سيبقى بشرط أن يقل ضغط العمل."
+            "de": "Ich bleibe in dieser Stadt, sofern ich eine bezahlbare Wohnung finde.",
+            "ar": "سأبقى في هذه المدينة بشرط أن أجد شقة بسعر معقول."
           },
           {
-            "de": "Die Einigung gilt, sofern beide Seiten zustimmen.",
-            "ar": "الاتفاق ساري لو الطرفين وافقوا."
+            "de": "Sofern die Behörde zustimmt, darf ich sofort arbeiten.",
+            "ar": "بشرط أن توافق الجهة المختصة، يجوز لي أن أعمل فورًا."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول (Passiv) نبنيه بـ werden + Partizip II لنركز على الحدث لا الفاعل.",
+        "punktAr": "المبني للمجهول (Passiv) يُبنى بـ werden + Partizip II، ويُستخدم حين يكون الحدث أهم من الفاعل، وهو شائع جدًا في لغة الإجراءات.",
         "beispiele": [
           {
-            "de": "Die Auswertung wird morgen präsentiert.",
-            "ar": "التقييم سيُعرض غدًا."
+            "de": "Die Arbeitserlaubnis wird bei der Ausländerbehörde beantragt.",
+            "ar": "يُقدَّم طلب تصريح العمل في مكتب شؤون الأجانب."
           },
           {
-            "de": "Durch den Personalmangel wird kaum Rücksprache gehalten.",
-            "ar": "بسبب نقص الموظفين نادرًا ما يحدث تشاور."
+            "de": "Der Mietvertrag wurde gestern unterschrieben.",
+            "ar": "وُقِّع عقد الإيجار أمس."
           }
         ]
       },
       {
-        "punktAr": "الربط بـ sodass بيوضّح النتيجة، وبـ während للتزامن بين حدثين، وبـ trotzdem للاستدراك.",
+        "punktAr": "sodass تعبّر عن النتيجة، وwährend عن التزامن، وtrotzdem عن الاستدراك؛ الثلاثة تربط جملتين وتنقل الفعل في الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Das Team arbeitet effizient, sodass die Einigung gelingt.",
-            "ar": "الفريق يعمل بكفاءة لدرجة أن الاتفاق ينجح."
+            "de": "Sie hat zwei Jahre gespart, sodass sie die Reise wagen konnte.",
+            "ar": "ادّخرت عامين، حتى استطاعت أن تخوض الرحلة."
           },
           {
-            "de": "Während sie das Anschreiben schreibt, prüft er die Referenz.",
-            "ar": "وهي تكتب خطاب التقديم، هو يراجع التوصية."
+            "de": "Während er die alte Wohnung auflöste, suchte sie schon eine neue.",
+            "ar": "بينما كان ينهي إجراءات الشقة القديمة، كانت هي تبحث عن أخرى جديدة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "sich bewerben",
-        "ich": "bewerbe mich",
-        "du": "bewirbst dich",
-        "er": "bewirbt sich",
-        "wir": "bewerben uns",
-        "ihr": "bewirbt euch",
-        "sie": "bewerben sich"
+        "verb": "auswandern",
+        "ich": "wandere aus",
+        "du": "wanderst aus",
+        "er": "wandert aus",
+        "wir": "wandern aus",
+        "ihr": "wandert aus",
+        "sie": "wandern aus"
       },
       {
-        "verb": "überprüfen",
-        "ich": "überprüfe",
-        "du": "überprüfst",
-        "er": "überprüft",
-        "wir": "überprüfen",
-        "ihr": "überprüft",
-        "sie": "überprüfen"
+        "verb": "beantragen",
+        "ich": "beantrage",
+        "du": "beantragst",
+        "er": "beantragt",
+        "wir": "beantragen",
+        "ihr": "beantragt",
+        "sie": "beantragen"
       },
       {
-        "verb": "beachten",
-        "ich": "beachte",
-        "du": "beachtest",
-        "er": "beachtet",
-        "wir": "beachten",
-        "ihr": "beachtet",
-        "sie": "beachten"
+        "verb": "eröffnen",
+        "ich": "eröffne",
+        "du": "eröffnest",
+        "er": "eröffnet",
+        "wir": "eröffnen",
+        "ihr": "eröffnet",
+        "sie": "eröffnen"
       },
       {
-        "verb": "steigen",
-        "ich": "steige",
-        "du": "steigst",
-        "er": "steigt",
-        "wir": "steigen",
-        "ihr": "steigt",
-        "sie": "steigen"
+        "verb": "erweitern",
+        "ich": "erweitere",
+        "du": "erweiterst",
+        "er": "erweitert",
+        "wir": "erweitern",
+        "ihr": "erweitert",
+        "sie": "erweitern"
       }
     ],
     "fragen": [
       {
-        "q": "Welche Zeitspanne muss man zwischen Kündigung und letztem Arbeitstag einhalten?",
+        "q": "Wer immer wieder an ein fernes Land denkt und dort leben möchte, hat ___.",
         "options": [
-          "die Zielgruppe",
-          "die Einarbeitung",
-          "die Kündigungsfrist",
-          "die Beförderung"
+          "Fernweh",
+          "Mietvertrag",
+          "Arbeitserlaubnis",
+          "Vorstellung"
         ],
         "optionsAr": [
-          "الفئة المستهدفة",
-          "التدريب الأولي",
-          "فترة الإخطار",
-          "الترقية"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Zielgruppe هي الفئة المستهدفة تسويقيًا",
-          "Einarbeitung هي فترة التأهيل في بداية العمل",
-          "",
-          "Beförderung معناها ترقية لمنصب أعلى"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Ein Dokument, das am Ende eines Arbeitsverhältnisses die Leistung bewertet, heißt ___.",
-        "options": [
-          "Arbeitszeugnis",
-          "Stellenanzeige",
-          "Anschreiben",
-          "Personalmangel"
-        ],
-        "optionsAr": [
-          "شهادة الخبرة/العمل",
-          "إعلان الوظيفة",
-          "خطاب التقديم",
-          "نقص الموظفين"
+          "حنين إلى بلد بعيد",
+          "عقد إيجار",
+          "تصريح عمل",
+          "فكرة/تصوّر"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Stellenanzeige هذا الإعلان عن وظيفة شاغرة",
-          "Anschreiben هذا الخطاب الذي ترسله مع الـ CV",
-          "Personalmangel تعني قلة عدد الموظفين"
+          "Mietvertrag هو عقد إيجار الشقة",
+          "Arbeitserlaubnis هي وثيقة تصريح العمل",
+          "Vorstellung هي الفكرة أو التصور الذهني"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wie nennt man es, wenn eine Firma im Vergleich zu anderen erfolgreich bleibt?",
+        "q": "Bevor man in einem neuen Land arbeiten darf, muss man meist eine ___ beantragen.",
         "options": [
-          "Entscheidungsfreiheit",
-          "Verbindlichkeit",
-          "Rücksprache",
-          "Wettbewerbsfähigkeit"
+          "Auslandserfahrung",
+          "Arbeitserlaubnis",
+          "Wohnungssuche",
+          "Erfahrung"
         ],
         "optionsAr": [
-          "حرية القرار",
-          "الالتزام",
-          "التشاور",
-          "القدرة التنافسية"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Entscheidungsfreiheit تعني استقلالية اتخاذ القرار",
-          "Verbindlichkeit تعني الجدية والالتزام",
-          "Rücksprache تعني مراجعة أو استشارة زميل/مدير",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Der Begriff für die Menge an Aufgaben und Druck im Beruf ist die ___.",
-        "options": [
-          "Arbeitsentlastung",
-          "Einigung",
-          "Vermittlung",
-          "Arbeitsbelastung"
-        ],
-        "optionsAr": [
-          "تخفيف عبء العمل",
-          "الاتفاق",
-          "الوساطة/التوظيف",
-          "ضغط/عبء العمل"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Arbeitsentlastung عكس المعنى تمامًاً (تخفيف)",
-          "Einigung تعني الوصول إلى حل مشترك",
-          "Vermittlung تعني توفيق أو وساطة",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "___ die Firma den Personalmangel nicht löst, wird die Arbeitsbelastung weiter steigen.",
-        "options": [
-          "Trotzdem",
-          "Sofern",
-          "Sodass",
-          "Deshalb"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "إذا/بشرط أن",
-          "بحيث أن",
-          "لهذا السبب"
+          "خبرة في الخارج",
+          "تصريح عمل",
+          "البحث عن شقة",
+          "خبرة"
         ],
         "correct": 1,
         "whyWrong": [
-          "trotzdem وdeshalb يأتيان في جملة رئيسية والفعل بعدهما",
+          "Auslandserfahrung هي الخبرة التي تكتسبها في الخارج",
           "",
-          "trotzdem وdeshalb يأتيان في جملة رئيسية والفعل بعدهما",
-          "sodass للنتيجة لا للشرط"
+          "Wohnungssuche هي البحث عن شقة",
+          "Erfahrung هي الخبرة عمومًا"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Wäre die Vorgehensweise klarer ___, hätten wir weniger Konflikte.",
+        "q": "Ein Vertrag, den man für eine Wohnung unterschreibt, heißt ___.",
         "options": [
-          "gewesen",
-          "waren",
-          "sein",
-          "ist"
+          "Zitat",
+          "Horizont",
+          "Mietvertrag",
+          "Kontakt"
         ],
         "optionsAr": [
-          "كانت (التصريف الثالث)",
-          "ماضي بسيط جمع",
-          "مصدر",
-          "مضارع"
+          "اقتباس",
+          "أفق",
+          "عقد إيجار",
+          "معرفة/اتصال"
+        ],
+        "correct": 2,
+        "whyWrong": [
+          "Zitat هو الاقتباس من نص",
+          "Horizont هو الأفق، ويُستعمل مجازًا عن سعة المعرفة",
+          "",
+          "Kontakt هو الاتصال أو المعرفة بشخص"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wer etwas Ungewisses tut, obwohl es schiefgehen kann, ___ es.",
+        "options": [
+          "bereut",
+          "empfindet",
+          "wagt",
+          "erweitert"
+        ],
+        "optionsAr": [
+          "يندم عليه",
+          "يشعر به",
+          "يخوضه/يجازف به",
+          "يوسّعه"
+        ],
+        "correct": 2,
+        "whyWrong": [
+          "bereuen يعني الندم، وهو نتيجة متأخرة لا قرار",
+          "empfinden يعني الشعور بشيء",
+          "",
+          "erweitern يعني التوسيع، ويُستعمل مع الأفق أو المعرفة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «den Horizont erweitern»?",
+        "options": [
+          "mehr Geld verdienen",
+          "neue Erfahrungen sammeln und offener werden",
+          "die Wohnung aufräumen",
+          "einen Antrag ausfüllen"
+        ],
+        "optionsAr": [
+          "أن يكسب مالًا أكثر",
+          "أن يجمع تجارب جديدة ويصبح أوسع أفقًا",
+          "أن يرتّب الشقة",
+          "أن يملأ طلبًا رسميًا"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "المعنى هنا مادي وليس المقصود",
+          "",
+          "هذا معنى حرفي لكلمة أخرى",
+          "هذا إجراء إداري لا علاقة له بالأفق"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn jemand sich schnell an eine neue Umgebung gewöhnt, fällt ihm das Einleben ___.",
+        "options": [
+          "leicht",
+          "ständig",
+          "aufgeregt",
+          "abenteuerlich"
+        ],
+        "optionsAr": [
+          "سهلًا",
+          "باستمرار",
+          "متوترًا",
+          "مغامرًا"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "التركيب الصحيح wäre ... gewesen",
-          "في Konjunktiv II للماضي مع wäre نحتاج Partizip II (gewesen)",
-          "في Konjunktiv II للماضي مع wäre نحتاج Partizip II (gewesen)"
+          "ständig ظرف معناه باستمرار ولا يصلح هنا",
+          "aufgeregt تصف المشاعر لا سهولة التأقلم",
+          "abenteuerlich تصف التجربة لا السهولة"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Die neue Auswertung ___ morgen von der Personalabteilung vorgestellt.",
+        "q": "Im ersten Dialog: Warum hat A. den Job gekündigt?",
         "options": [
-          "hat",
-          "ist",
-          "wird",
-          "werdet"
+          "weil A. mehr Geld wollte",
+          "weil A. auswandern wollte",
+          "weil A. krank war",
+          "weil die Firma geschlossen wurde"
         ],
         "optionsAr": [
-          "فعل haben",
-          "فعل sein",
-          "سوف/تُعرض (Passiv)",
-          "أنتم (werden)"
+          "لأن A. أراد مالًا أكثر",
+          "لأن A. أراد الهجرة إلى الخارج",
+          "لأن A. كان مريضًا",
+          "لأن الشركة أُغلقت"
         ],
-        "correct": 2,
+        "correct": 1,
         "whyWrong": [
-          "Passiv المضارع يتكون من werden + Partizip II",
-          "Auswertung مفرد غائب فيأخذ wird لا werdet",
+          "لم يُذكر المال في الحوار",
           "",
-          "Passiv المضارع يتكون من werden + Partizip II"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Warum denkt der Kollege über eine Kündigung nach?",
-        "options": [
-          "Weil er eine Beförderung bekommen hat",
-          "Weil das Team zu groß ist",
-          "Sofern sich der Führungsstil nicht ändert",
-          "Weil die Einarbeitung zu kurz war"
-        ],
-        "optionsAr": [
-          "لأنه نال ترقية",
-          "لأن الفريق كبير جدًا",
-          "لو أسلوب الإدارة ما اتغيرش",
-          "لأن التدريب الأولي قصير"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "A هو الذي نال الترقية لا الزميل",
-          "A هو الذي نال الترقية لا الزميل",
-          "",
-          "بالعكس هناك نقص حاد في الموظفين"
+          "لم يُذكر المرض",
+          "لم يُذكر إغلاق الشركة"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was wird morgen in der Sitzung vorgestellt?",
+        "q": "Im ersten Dialog: Was erhofft sich A. von der Zeit im Ausland?",
         "options": [
-          "Ein neues Anschreiben",
-          "Eine Auswertung des Erreichungsgrades",
-          "Die Kündigung des Kollegen",
-          "Ein alter Vertrag"
+          "einen höheren Lohn",
+          "neue Erfahrungen und einen weiteren Horizont",
+          "eine Wohnung im Zentrum",
+          "eine schnellere Staatsangehörigkeit"
         ],
         "optionsAr": [
-          "خطاب تقديم جديد",
-          "تقييم مستوى تحقيق الأهداف",
-          "استقالة الزميل",
-          "عقد قديم"
+          "أجرًا أعلى",
+          "تجارب جديدة وأفقًا أوسع",
+          "شقة في المركز",
+          "جنسية أسرع"
         ],
         "correct": 1,
         "whyWrong": [
-          "الحوار قال إن die Auswertung ستُعرض غدًا",
+          "الأجر لم يُذكر",
           "",
-          "الحوار قال إن die Auswertung ستُعرض غدًا",
-          "الزميل ما زال يفكر ولم يقدم استقالة"
+          "الشقة لم تُذكر في هذا الحوار",
+          "الجنسية لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'überprüfen'?",
+        "q": "Im zweiten Dialog: Was hat A. schon erledigt?",
         "options": [
-          "überprüfe",
-          "überprüft",
-          "überprüfst",
-          "überprüfen"
+          "einen Mietvertrag unterschrieben und ein Konto eröffnet",
+          "nur die Wohnung gesucht",
+          "die Arbeitserlaubnis verloren",
+          "die Stadt wieder verlassen"
         ],
         "optionsAr": [
-          "أراجع (أنا)",
-          "يراجع (هو)",
-          "تراجع (أنت)",
-          "نراجع (نحن)"
+          "وقّع عقد إيجار وفتح حسابًا",
+          "بحث عن شقة فقط",
+          "فقد تصريح العمل",
+          "ترك المدينة مرة أخرى"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف ich لا er",
           "",
-          "هذا تصريف du لا er",
-          "هذا تصريف wir/sie لا er"
+          "الحوار يذكر أيضًا فتح الحساب",
+          "لم يُذكر فقدان التصريح",
+          "لم يُذكر أنه ترك المدينة"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wie geht es A. mit dem Einleben?",
+        "options": [
+          "es fällt A. leichter als gedacht",
+          "A. möchte sofort zurück",
+          "A. hat keine Kontakte",
+          "A. findet die Stadt unfreundlich"
+        ],
+        "optionsAr": [
+          "التأقلم أسهل مما تخيل",
+          "يريد العودة فورًا",
+          "ليس لديه أي معارف",
+          "يرى المدينة غير ودودة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "هو يشتاق أحيانًا لكنه لا يريد العودة",
+          "كوّن بعض المعارف",
+          "لم يقل ذلك"
+        ],
+        "typ": "dialog"
       }
     ]
   },
   {
     "id": "b2-02",
-    "slug": "b2-02-arbeit-und-beruf-2",
+    "slug": "b2-02-sprich-mit-mir-1",
     "nummer": 2,
-    "titelAr": "العمل والتوظيف (2)",
-    "titelDe": "Arbeit und Beruf (2)",
+    "titelAr": "الوطن هو… (٢)",
+    "titelDe": "Heimat ist … (2)",
     "kern": [
-      "Einstellungsgespräch",
-      "Quereinsteiger",
-      "Bewerbungsmappe",
-      "Initiativbewerbung",
-      "Einarbeitungszeit",
-      "Besprechungsraum",
-      "Tagesordnung",
-      "Protokoll",
-      "Aktenschrank",
-      "Aktenvernichter",
-      "Büroklammer",
-      "Locher",
-      "Tacker",
-      "Flipchart",
-      "Schreibtischlampe",
-      "Gleitarbeitszeit",
-      "Überstundenkonto",
-      "Zwischenzeugnis",
-      "Teilzeitstelle",
-      "Arbeitsschutz"
+      "Landessprache",
+      "Amtssprache",
+      "Mehrsprachigkeit",
+      "Sprachenvielfalt",
+      "Sprachregion",
+      "anerkennen",
+      "beherrschen",
+      "vielsprachig",
+      "multikulturell",
+      "Identität",
+      "Vielfalt",
+      "voraussetzen",
+      "Auffassung",
+      "entscheidend",
+      "hilfreich",
+      "nützlich",
+      "betreffen",
+      "veröffentlichen",
+      "Wandel",
+      "komplex"
     ],
     "extra": [
-      "Gehaltsabrechnung",
-      "Aufgabengebiet",
-      "Arbeitsplatzwechsel",
-      "Lohnsteuer",
-      "Arbeitsplatzbeschreibung",
-      "Ausbildungsvertrag",
-      "Abteilungsziel",
-      "Arbeitsgeräte",
-      "Arbeitsmoral",
-      "Arbeitspaket"
+      "Alltagsprodukt",
+      "amtlich",
+      "Bekanntmachung",
+      "beschriften",
+      "einheitlich",
+      "fälschlicherweise",
+      "Flyer",
+      "Verkehrsschild",
+      "Verpackung",
+      "Sicht"
     ],
     "dialoge": [
       {
-        "titelDe": "Arbeit und Beruf (2)",
-        "titelAr": "الحوار ١ — الفريق",
+        "titelDe": "Mehrsprachig im Betrieb",
+        "titelAr": "الحوار ١ — تعدد اللغات في العمل",
         "bild": "/szenen/b2-02a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du das Protokoll der letzten Sitzung schon im Aktenschrank abgelegt?",
-          "ar": "هل وضعت محضر الاجتماع الماضي في خزانة الملفات بالفعل؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, nachdem ich die überflüssigen Entwürfe durch den Aktenvernichter gejagt hatte.",
-          "ar": "نعم، بعد أن فرمت المسودات الزائدة في مفرمة الورق."
-        },
-        {
-          "speaker": "A",
-          "de": "Gut! Die Tagesordnung für das nächste Einstellungsgespräch liegt schon im Besprechungsraum auf dem Flipchart.",
-          "ar": "جيد! جدول أعمال مقابلة التوظيف القادمة موجود بالفعل في قاعة الاجتماعات على لوح قلاب."
-        },
-        {
-          "speaker": "B",
-          "de": "Übrigens bewirbt sich heute ein Quereinsteiger mit einer sehr überzeugenden Bewerbungsmappe.",
-          "ar": "بالمناسبة اليوم يتقدم شخص من تخصص آخر (Quereinsteiger) بملف تقديم مقنع جدًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Wirklich? Ich dachte, er hätte eine Initiativbewerbung für die Teilzeitstelle geschickt.",
-          "ar": "حقًا؟ كنت أظن أنه أرسل تقديمًا تلقائيًا (دون إعلان) للوظيفة بدوام جزئي."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau, und trotzdem würde ich ihn einstellen, sofern die Einarbeitungszeit realistisch geplant wird.",
-          "ar": "بالضبط، ومع ذلك سأعيّنه بشرط أن تُخطط فترة التدريب الأولي بشكل واقعي."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf meinem Tisch fehlen noch Büroklammer, Locher und Tacker — hast du sie vielleicht gesehen?",
-          "ar": "على مكتبي ما زالت ناقصة دبابيس ورق وخرامة ودباسة، هل رأيتها ربما؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die liegen neben der Schreibtischlampe. Achte auch darauf, dass der Arbeitsschutz in jedem Aufgabengebiet eingehalten wird.",
-          "ar": "هذه بجوار مصباح المكتب. وانتبه أيضًا إلى أن السلامة المهنية تُنفَّذ في كل مجال عمل."
-        },
-        {
-          "speaker": "A",
-          "de": "Kein Problem! Durch die Gleitarbeitszeit kann ich mein Überstundenkonto bald endlich abbauen.",
-          "ar": "لا مشكلة! بفضل الدوام المرن سأتمكن أخيرًا من تصفية رصيد ساعاتي الإضافية قريبًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Sobald deine Gehaltsabrechnung erstellt wird, kannst du auch die Lohnsteuer genau prüfen.",
-          "ar": "أول ما يُعدّ كشف راتبك، ستتمكن أيضًا من مراجعة ضريبة الدخل بدقة."
-        },
-        {
-          "speaker": "A",
-          "de": "Perfekt! Ein Zwischenzeugnis brauche ich erst, falls ich über einen Arbeitsplatzwechsel nachdenke.",
-          "ar": "مثالي! سأحتاج شهادة خبرة مرحلية فقط لو فكرت في تغيير مكان العمل."
-        },
+          {
+            "speaker": "A",
+            "de": "Hast du die neue Bekanntmachung gesehen? Sie wird jetzt in drei Sprachen veröffentlicht.",
+            "ar": "هل رأيت الإعلان الرسمي الجديد؟ صار يُنشر الآن بثلاث لغات."
+          },
+          {
+            "speaker": "B",
+            "de": "Ja, und für unsere Sprachregion ist das entscheidend, weil viele Kunden die Landessprache nicht sicher beherrschen.",
+            "ar": "نعم، وهذا أمر حاسم في منطقتنا اللغوية، لأن كثيرًا من العملاء لا يتقنون اللغة الوطنية إتقانًا كاملًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Die Amtssprache bleibt Deutsch, aber die Übersetzung ist im Alltag sehr hilfreich.",
+            "ar": "تبقى اللغة الرسمية هي الألمانية، لكن الترجمة مفيدة جدًا في الحياة اليومية."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich halte die Mehrsprachigkeit für einen echten Vorteil, auch wenn sie unsere Abläufe komplexer macht.",
+            "ar": "أنا أرى تعدد اللغات ميزة حقيقية، حتى لو جعل إجراءاتنا أكثر تعقيدًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Manche Kollegen haben eine andere Auffassung: Sie finden eine einheitliche Sprache nützlicher.",
+            "ar": "بعض الزملاء لهم رأي آخر: يرون أن لغة واحدة موحّدة أنفع."
+          },
+          {
+            "speaker": "B",
+            "de": "Das betrifft vor allem die Verpackungen und die Flyer. Die müssen wir dann auch mehrsprachig beschriften.",
+            "ar": "وهذا يخص أساسًا التغليف والمنشورات. علينا حينها أن نكتب عليها بثلاث لغات أيضًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Also machen wir es amtlich und trotzdem vielsprachig. Aus meiner Sicht ist die Vielfalt kein Problem.",
+            "ar": "إذن نجعله رسميًا ومع ذلك متعدد اللغات. من وجهة نظري، التنوع ليس مشكلة."
+          }
         ]
       },
       {
-        "titelDe": "Die Gehaltsverhandlung",
-        "titelAr": "الحوار ٢ — التفاوض على المرتب",
+        "titelDe": "Zwei Sprachen zu Hause",
+        "titelAr": "الحوار ٢ — لغتان في البيت",
         "bild": "/szenen/b2-02b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Sie möchten über das Gehalt sprechen?",
-          "ar": "حضرتك تريد أن تتكلم عن المرتب؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja. Die Aufgabe ist größer geworden.",
-          "ar": "نعم. أصبحت المهام أكبر."
-        },
-        {
-          "speaker": "A",
-          "de": "Was stellen Sie sich konkret vor?",
-          "ar": "متوقع رقم كم بالتحديد؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Zehn Prozent mehr, verteilt auf zwei Jahre.",
-          "ar": "عشرة في المائة زيادة على سنتين."
-        },
-        {
-          "speaker": "A",
-          "de": "Das ist viel. Fünf Prozent wären möglich.",
-          "ar": "هذا كثير. خمسة في المئة ممكن."
-        },
-        {
-          "speaker": "B",
-          "de": "Können wir das mit Weiterbildung verbinden?",
-          "ar": "هل يمكننا ربطها بتدريب؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, das lässt sich besprechen.",
-          "ar": "نعم، هذا يمكن أن نناقشه."
-        },
-        {
-          "speaker": "B",
-          "de": "Gut, dann warten wir die Personalrunde ab.",
-          "ar": "تمام، إذن ننتظر جلسة الموارد البشرية."
-        },
+          {
+            "speaker": "A",
+            "de": "Wie macht ihr das mit den Kindern? Zu Hause Arabisch, in der Schule Deutsch?",
+            "ar": "كيف تتعاملون مع الأطفال؟ العربية في البيت والألمانية في المدرسة؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Genau, und ich möchte, dass sie beide Sprachen wirklich beherrschen.",
+            "ar": "بالضبط، وأريد أن يتقنوا اللغتين فعلًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Das setzt aber voraus, dass ihr zu Hause konsequent bleibt.",
+            "ar": "لكن هذا يفترض أن تلتزموا في البيت بانتظام."
+          },
+          {
+            "speaker": "B",
+            "de": "Stimmt. Die Sprachenvielfalt gehört für mich einfach zu ihrer Identität.",
+            "ar": "صحيح. تنوع اللغات بالنسبة لي جزء من هويتهم."
+          },
+          {
+            "speaker": "A",
+            "de": "Man hört oft, zwei Sprachen würden die Kinder überfordern. Das wird fälschlicherweise immer wieder behauptet.",
+            "ar": "يُسمع كثيرًا أن لغتين تُرهقان الأطفال. هذا يُقال خطأً مرة بعد مرة."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich sehe das anders: Die Vielfalt ist ein Geschenk, auch wenn der Alltag dadurch komplexer wird.",
+            "ar": "أنا أرى الأمر غير ذلك: التنوع هدية، حتى لو صار اليومي أكثر تعقيدًا بسببه."
+          },
+          {
+            "speaker": "A",
+            "de": "Und wie ist der Wandel in der Gesellschaft? Wird Mehrsprachigkeit heute anders anerkannt?",
+            "ar": "وكيف هو التغيّر في المجتمع؟ هل صار تعدد اللغات يُعترف به اليوم بشكل مختلف؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Ja, deutlich mehr als früher. In vielen Städten ist die Gesellschaft längst multikulturell.",
+            "ar": "نعم، أكثر بكثير من قبل. في مدن كثيرة صار المجتمع متعدد الثقافات منذ زمن."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط nachdem تطلب فرقًا زمنيًا: لو الجملة الرئيسية ماضٍ بسيط أو مضارع تام، تكون جملة nachdem Plusquamperfekt (hatte/war + Partizip II).",
+        "punktAr": "المبني للمجهول مع الأفعال الناقصة: muss/soll/kann + Partizip II + werden. الفعل الناقص يتصرف، وwerden يبقى في المصدر في آخر الجملة.",
         "beispiele": [
           {
-            "de": "Nachdem ich das Protokoll geschrieben hatte, ging ich.",
-            "ar": "بعد ما كتبت المحضر، مشيت."
+            "de": "Die Bekanntmachung muss in allen Amtssprachen veröffentlicht werden.",
+            "ar": "يجب أن يُنشر الإعلان الرسمي بجميع اللغات الرسمية."
           },
           {
-            "de": "Nachdem er das Zwischenzeugnis bekommen hatte, wechselte er.",
-            "ar": "بعد أن أخذ الشهادة المرحلية، غيّر عمله."
+            "de": "Die Verpackungen sollen künftig mehrsprachig beschriftet werden.",
+            "ar": "ينبغي أن تُكتب على التغليف عدة لغات في المستقبل."
           }
         ]
       },
       {
-        "punktAr": "صيغة sobald معناها أول ما/بمجرد أن وتؤدي بالفعل المتصرف إلى آخر الجملة الفرعية.",
+        "punktAr": "تحويل الفعل إلى اسم (Nominalisierung): anerkennen ← die Anerkennung، beherrschen ← das Beherrschen. الأسلوب الاسمي شائع في لغة التقارير والصحافة في B2.",
         "beispiele": [
           {
-            "de": "Sobald die Tagesordnung steht, beginnt das Meeting.",
-            "ar": "أول ما يجهز جدول الأعمال، يبدأ الاجتماع."
+            "de": "Die Anerkennung der Mehrsprachigkeit ist ein entscheidender Schritt.",
+            "ar": "الاعتراف بتعدد اللغات خطوة حاسمة."
           },
           {
-            "de": "Sobald die Gehaltsabrechnung da ist, prüfe ich sie.",
-            "ar": "أول ما يصل كشف الراتب، سأراجعه."
+            "de": "Das Beherrschen zweier Sprachen öffnet viele Türen.",
+            "ar": "إتقان لغتين يفتح أبوابًا كثيرة."
           }
         ]
       },
       {
-        "punktAr": "في المبني للمجهول (Passiv) نعبّر عن القواعد أو الخطوات العامة مثل: Der Arbeitsschutz wird eingehalten.",
+        "punktAr": "روابط الاستدراك والشرط: zwar … aber، auch wenn، vorausgesetzt, dass. كلها تنقل الفعل المتصرف إلى نهاية الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Die Lohnsteuer wird automatisch abgezogen.",
-            "ar": "ضريبة الدخل تُخصم أوتوماتيكيًا."
+            "de": "Die Vielfalt ist zwar anstrengend, aber sie bereichert den Alltag.",
+            "ar": "التنوع مرهق بالفعل، لكنه يُثري الحياة اليومية."
           },
           {
-            "de": "Das Abteilungsziel wurde im Protokoll festgehalten.",
-            "ar": "هدف القسم اتسجّل في المحضر."
+            "de": "Das Projekt gelingt, vorausgesetzt, dass alle Abteilungen mitmachen.",
+            "ar": "المشروع سينجح بشرط أن تشارك كل الأقسام."
           }
         ]
       },
       {
-        "punktAr": "كلمة falls تعبّر عن شرط محتمل (في حال/لو) مثل wenn لكن أكثر رسمية في B2.",
+        "punktAr": "حروف الجر مع المجرور (Genitiv): wegen، aufgrund، trotz، während. في B2 تُستخدم بكثرة في النصوص الرسمية.",
         "beispiele": [
           {
-            "de": "Falls Sie ein Flipchart brauchen, sagen Sie Bescheid.",
-            "ar": "إذا كنت تحتاج لوحًا ورقيًا، فقل لي."
+            "de": "Aufgrund des Wandels in der Gesellschaft lernen immer mehr Kinder zwei Sprachen.",
+            "ar": "بسبب التغيّر في المجتمع، يتعلم عدد متزايد من الأطفال لغتين."
           },
           {
-            "de": "Er beantragt ein Zwischenzeugnis, falls er wechselt.",
-            "ar": "هو سيطلب شهادة مرحلية لو غيّر العمل."
+            "de": "Trotz der komplexen Regeln ist die Mehrsprachigkeit im Alltag nützlich.",
+            "ar": "رغم القواعد المعقدة، تعدد اللغات نافع في الحياة اليومية."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "ablegen",
-        "ich": "lege ab",
-        "du": "legst ab",
-        "er": "legt ab",
-        "wir": "legen ab",
-        "ihr": "legt ab",
-        "sie": "legen ab"
+        "verb": "anerkennen",
+        "ich": "erkenne an",
+        "du": "erkennst an",
+        "er": "erkennt an",
+        "wir": "erkennen an",
+        "ihr": "erkennt an",
+        "sie": "erkennen an"
       },
       {
-        "verb": "einhalten",
-        "ich": "halte ein",
-        "du": "hältst ein",
-        "er": "hält ein",
-        "wir": "halten ein",
-        "ihr": "haltet ein",
-        "sie": "halten ein"
+        "verb": "beherrschen",
+        "ich": "beherrsche",
+        "du": "beherrschst",
+        "er": "beherrscht",
+        "wir": "beherrschen",
+        "ihr": "beherrscht",
+        "sie": "beherrschen"
       },
       {
-        "verb": "abbauen",
-        "ich": "baue ab",
-        "du": "baust ab",
-        "er": "baut ab",
-        "wir": "bauen ab",
-        "ihr": "baut ab",
-        "sie": "bauen ab"
+        "verb": "voraussetzen",
+        "ich": "setze voraus",
+        "du": "setzt voraus",
+        "er": "setzt voraus",
+        "wir": "setzen voraus",
+        "ihr": "setzt voraus",
+        "sie": "setzen voraus"
       },
       {
-        "verb": "prüfen",
-        "ich": "prüfe",
-        "du": "prüfst",
-        "er": "prüft",
-        "wir": "prüfen",
-        "ihr": "prüft",
-        "sie": "prüfen"
+        "verb": "betreffen",
+        "ich": "betreffe",
+        "du": "betriffst",
+        "er": "betrifft",
+        "wir": "betreffen",
+        "ihr": "betrefft",
+        "sie": "betreffen"
       }
     ],
     "fragen": [
       {
-        "q": "Jemand, der aus einem ganz anderen Berufsfeld in eine neue Stelle wechselt, ist ein ___.",
+        "q": "Die Sprache, die in einem Staat offiziell in Ämtern und Gesetzen gilt, ist die ___.",
         "options": [
-          "Aktenschrank",
-          "Locher",
-          "Aktenvernichter",
-          "Quereinsteiger"
+          "Landessprache",
+          "Amtssprache",
+          "Sprachregion",
+          "Auffassung"
         ],
         "optionsAr": [
-          "دولاب الملفات",
-          "الخرامة",
-          "مفرمة الورق",
-          "المنتقل من تخصص آخر"
+          "اللغة الوطنية",
+          "اللغة الرسمية",
+          "منطقة لغوية",
+          "رأي/موقف"
         ],
-        "correct": 3,
+        "correct": 1,
         "whyWrong": [
-          "Aktenschrank هذا دولاب لحفظ الأوراق",
-          "Locher أداة لتخريم الورق",
-          "Aktenvernichter هذا جهاز لتقطيع الورق",
-          ""
+          "Landessprache هي لغة البلد المتداولة، وليست بالضرورة لغة الإدارة",
+          "",
+          "Sprachregion هي المنطقة اللغوية",
+          "Auffassung هي الرأي أو الموقف"
         ],
         "typ": "wort"
       },
       {
-        "q": "Welches Bürogerät verbindet mehrere Blätter Papier mit kleinen Metallklammern?",
+        "q": "Wer eine Sprache sehr gut spricht, ___ sie.",
         "options": [
-          "das Flipchart",
-          "die Schreibtischlampe",
-          "der Besprechungsraum",
-          "der Tacker"
+          "beherrscht",
+          "betrifft",
+          "veröffentlicht",
+          "anerkennt"
         ],
         "optionsAr": [
-          "الفليب شارت/لوحة العرض",
-          "مصباح المكتب",
-          "قاعة الاجتماعات",
-          "الدباسة"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Flipchart هي سبورة ورقية للاجتماعات",
-          "Schreibtischlampe هي مصباح مكتب",
-          "Besprechungsraum هي غرفة الاجتماع",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Eine Bewerbung, die man ohne konkrete Stellenanzeige verschickt, nennt man ___.",
-        "options": [
-          "Lohnsteuer",
-          "Gehaltsabrechnung",
-          "Tagesordnung",
-          "Initiativbewerbung"
-        ],
-        "optionsAr": [
-          "ضريبة الأجور",
-          "كشف الراتب",
-          "جدول الأعمال",
-          "تقديم تلقائي"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Lohnsteuer هي الضريبة على الراتب",
-          "Gehaltsabrechnung هي قسيمة المرتب",
-          "Tagesordnung هي خطة بنود الاجتماع",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Flexible Regelung, bei der Mitarbeiter Beginn und Ende selbst bestimmen können:",
-        "options": [
-          "Gleitarbeitszeit",
-          "Teilzeitstelle",
-          "Ausbildungsvertrag",
-          "Arbeitsschutz"
-        ],
-        "optionsAr": [
-          "الدوام المرن",
-          "وظيفة بدوام جزئي",
-          "عقد تدريب",
-          "السلامة المهنية"
+          "يتقنها",
+          "يخصها",
+          "ينشرها",
+          "يعترف بها"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Teilzeitstelle معناها ساعات عمل أقل من الكامل",
-          "Ausbildungsvertrag عقد تدريب مهني",
-          "Arbeitsschutz قواعد الأمان"
+          "betreffen يعني أن يتعلق بشيء أو يخصه",
+          "veröffentlichen يعني النشر",
+          "anerkennen يعني الاعتراف"
         ],
         "typ": "wort"
       },
       {
-        "q": "Nachdem ich die Akten geprüft ___, schloss ich den Schrank ab.",
+        "q": "Wenn eine Gesellschaft aus vielen Kulturen besteht, nennt man sie ___.",
         "options": [
-          "habe",
-          "war",
-          "bin",
-          "hatte"
+          "einheitlich",
+          "multikulturell",
+          "amtlich",
+          "vielsprachig"
         ],
         "optionsAr": [
-          "مضارع تام",
-          "ماضي sein",
-          "فعل sein",
-          "كنتُ قد (Plusquamperfekt)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "بعد nachdem مع جملة رئيسية ماضية نستخدم Plusquamperfekt",
-          "بعد nachdem مع جملة رئيسية ماضية نستخدم Plusquamperfekt",
-          "prüfen يأخذ haben لا sein",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "___ die Einarbeitungszeit zu kurz ist, können Fehler passieren.",
-        "options": [
-          "Trotzdem",
-          "Falls",
-          "Deshalb",
-          "Jedoch"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "في حال/لو",
-          "لذلك",
-          "لكن"
+          "موحّدة",
+          "متعددة الثقافات",
+          "رسمية",
+          "متعددة اللغات"
         ],
         "correct": 1,
         "whyWrong": [
-          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls",
+          "einheitlich تعني موحّدًا لا متنوعًا",
           "",
-          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls",
-          "deshalb وtrotzdem وjedoch لا تؤدي بالفعل إلى آخر الجملة الفرعية مثل falls"
+          "amtlich تعني رسميًا",
+          "vielsprachig تخص اللغات لا الثقافات"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Sobald die Gehaltsabrechnung erstellt ___, schickt sie die Abteilung ab.",
+        "q": "«Das setzt voraus, dass …» bedeutet: ___",
         "options": [
-          "wird",
-          "haben",
-          "wurden",
-          "werde"
+          "das schließt aus, dass",
+          "das hat zur Bedingung, dass",
+          "das widerspricht, dass",
+          "das bezweifelt, dass"
         ],
         "optionsAr": [
-          "تُجهَّز (Passiv مفرد)",
-          "فعل haben",
-          "جمع ماضي",
-          "أنا (werden)"
+          "هذا يستبعد أن",
+          "هذا يشترط أن",
+          "هذا يناقض أن",
+          "هذا يشك في أن"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "المعنى عكس ذلك",
+          "",
+          "لا معنى للنقيض هنا",
+          "الشك ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Ein Text, der für alle sichtbar ins Netz gestellt wird, wird ___.",
+        "options": [
+          "beschriftet",
+          "veröffentlicht",
+          "anerkannt",
+          "vorausgesetzt"
+        ],
+        "optionsAr": [
+          "يُكتب عليه",
+          "يُنشر",
+          "يُعترف به",
+          "يُشترط"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "beschriften تخص الكتابة على شيء مادي",
+          "",
+          "anerkennen تخص الاعتراف بشيء",
+          "voraussetzen تخص الاشتراط"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «Vielfalt» im Text?",
+        "options": [
+          "die große Menge an einer Sache",
+          "die Verschiedenheit vieler Sprachen und Kulturen",
+          "die Einheitlichkeit einer Regel",
+          "die Übersetzung eines Flyers"
+        ],
+        "optionsAr": [
+          "كمية كبيرة من شيء واحد",
+          "تنوع لغات وثقافات كثيرة",
+          "توحّد قاعدة واحدة",
+          "ترجمة منشور"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "Vielfalt تعني التنوع لا الكثرة من نوع واحد",
+          "",
+          "هذا عكس المعنى",
+          "الترجمة جزء من الحوار لا معنى الكلمة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Warum wird die Bekanntmachung mehrsprachig veröffentlicht?",
+        "options": [
+          "weil die Kunden die Landessprache oft nicht sicher beherrschen",
+          "weil das Gesetz es verbietet",
+          "weil niemand Deutsch spricht",
+          "weil die Flyer zu teuer sind"
+        ],
+        "optionsAr": [
+          "لأن العملاء لا يتقنون اللغة الوطنية دائمًا",
+          "لأن القانون يمنع ذلك",
+          "لأن لا أحد يتحدث الألمانية",
+          "لأن المنشورات غالية جدًا"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Passiv مفرد مضارع مع Gehaltsabrechnung يأخذ wird",
-          "wurden للجمع لا المفرد",
-          "Passiv مفرد مضارع مع Gehaltsabrechnung يأخذ wird"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Wo liegen Büroklammer, Locher und Tacker?",
-        "options": [
-          "Im Aktenschrank",
-          "Auf dem Flipchart",
-          "Im Besprechungsraum",
-          "Neben der Schreibtischlampe"
-        ],
-        "optionsAr": [
-          "في دولاب الملفات",
-          "على الفليب شارت",
-          "في قاعة الاجتماعات",
-          "جنب أباجورة المكتب"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "دولاب الملفات يحتوي على المحضر",
-          "دولاب الملفات يحتوي على المحضر",
-          "قاعة الاجتماعات فيها الفليب شارت وجدول الأعمال",
-          ""
+          "القانون لم يُذكر",
+          "مبالغة غير مذكورة",
+          "التكلفة لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wann braucht Person A ein Zwischenzeugnis?",
+        "q": "Im ersten Dialog: Was sagen die Kollegen mit der anderen Auffassung?",
         "options": [
-          "Vor dem Einstellungsgespräch",
-          "Falls sie über einen Arbeitsplatzwechsel nachdenkt",
-          "Nach dem Urlaub",
-          "Für die Lohnsteuer"
+          "eine einheitliche Sprache sei nützlicher",
+          "Mehrsprachigkeit sei verboten",
+          "die Übersetzung sei falsch",
+          "die Amtssprache müsse geändert werden"
         ],
         "optionsAr": [
-          "قبل مقابلة التوظيف",
-          "لو فكرت تغيّر مكان العمل",
-          "بعد الإجازة",
-          "من أجل ضريبة الدخل"
+          "أن لغة واحدة موحّدة أنفع",
+          "أن تعدد اللغات ممنوع",
+          "أن الترجمة خاطئة",
+          "أن اللغة الرسمية يجب تغييرها"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "لم يُقل إنه ممنوع",
+          "لم يُقل إنها خاطئة",
+          "لم يُطلب تغيير اللغة الرسمية"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was setzt das Projekt mit zwei Sprachen voraus?",
+        "options": [
+          "dass die Eltern konsequent bleiben",
+          "dass die Kinder kein Deutsch lernen",
+          "dass die Schule die Sprache wechselt",
+          "dass die Familie umzieht"
+        ],
+        "optionsAr": [
+          "أن يلتزم الوالدان بانتظام",
+          "ألا يتعلم الأطفال الألمانية",
+          "أن تغيّر المدرسة لغتها",
+          "أن تنتقل الأسرة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يقول العكس",
+          "لم يُذكر تغيير المدرسة",
+          "الانتقال لم يُذكر"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wie sieht B. die Behauptung, zwei Sprachen überfordern Kinder?",
+        "options": [
+          "als richtig",
+          "als falsch",
+          "als unklar",
+          "als gesetzlich geregelt"
+        ],
+        "optionsAr": [
+          "على أنها صحيحة",
+          "على أنها خاطئة",
+          "على أنها غير واضحة",
+          "على أنها منظمة قانونًا"
         ],
         "correct": 1,
         "whyWrong": [
-          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
+          "B. يرفضها",
           "",
-          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke",
-          "الحوار يقول صراحةً falls ich über einen Arbeitsplatzwechsel nachdenke"
+          "B. حاسم في رفضها",
+          "لا ذكر للقانون"
         ],
         "typ": "dialog"
-      },
-      {
-        "q": "Wie lautet die 'er'-Form von 'einhalten' im Präsens?",
-        "options": [
-          "halt ein",
-          "halte ein",
-          "hält ein",
-          "hältst ein"
-        ],
-        "optionsAr": [
-          "صيغة خاطئة",
-          "ألتزم (أنا)",
-          "يلتزم بـ (هو)",
-          "تلتزم (أنت)"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "مع er لازم إمالة a إلى ä بدون إضافة t ثانية",
-          "هذا تصريف ich",
-          "",
-          "هذا تصريف du"
-        ],
-        "typ": "verb"
       }
     ]
   },
