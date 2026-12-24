@@ -1037,6 +1037,7 @@ export const FRAGE_AR: Record<string, string> = {
   "Während der Reparatur wird auch in der Wohnung der Strom abgeschaltet.": "أثناء الإصلاح يُقطع الكهرباء في الشقة أيضًا.",
   "Während der Sanierung bleiben die Kunstwerke grundsätzlich im dunklen Keller.": "أثناء الترميم تبقى الأعمال الفنية أساسًا في القبو المظلم.",
   "Wörterbücher sind während der schriftlichen Prüfung erlaubt.": "القواميس مسموح بها أثناء الامتحان الكتابي.",
+  "Zwischen welchen beiden Richtungen schwankt Person B?": "بين أي اتجاهين يتردد الشخص ب؟",
 };
 
 /** The meaning of a title, also for a title that carries a hint in brackets. */
