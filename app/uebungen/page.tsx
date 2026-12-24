@@ -5,7 +5,7 @@ import SubTabs from "@/app/components/SubTabs";
 export const metadata: Metadata = {
   title: "تمارين إضافية",
   description:
-    "تمارين منشورة من قاعدة البيانات: قراءة واستماع وكتابة ومحادثة، بمستويات B1 وB2، مع الإجابة الصحيحة وشرحها بالعربية.",
+    "تمارين منشورة من قاعدة البيانات: قراءة واستماع وكتابة ومحادثة، بمستويات A1 وA2 وB1 وB2، مع الإجابة الصحيحة وشرحها بالعربية.",
 };
 
 export default function UebungenPage() {

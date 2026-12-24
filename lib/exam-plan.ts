@@ -3,13 +3,23 @@
 // them without dragging the reading and listening data (and its key) along.
 import { SCHREIBEN_TASKS, type SchreibenTask } from "./schreiben-data";
 import { SCHREIBEN_TASKS_2 } from "./schreiben-2";
+import { SPEAKING_A1_1, SPEAKING_A1_2, SPEAKING_A2_1, SPEAKING_A2_2 } from "./sprechen-a1-a2";
 
 export type PaperModel = "1" | "2";
-export type PaperLevel = "B1" | "B2";
-const HOEREN_TOTAL_MINUTES = 40;
-const SCHREIBEN_MINUTES: Record<PaperLevel, number> = { B1: 60, B2: 75 };
+export type PaperLevel = "A1" | "A2" | "B1" | "B2";
+// Official module clocks (Goethe Modellsatz / Durchführungsbestimmungen):
+// A1 Lesen 25, Hören 20, Schreiben 20, Sprechen 15 — A2 Lesen 30, Hören 30,
+// Schreiben 30, Sprechen 15 — B1 65/40/60/15 — B2 65/40/75/15.
+const HOEREN_MINUTES: Record<PaperLevel, number> = { A1: 20, A2: 30, B1: 40, B2: 40 };
+const LESEN_MINUTES: Record<PaperLevel, number> = { A1: 25, A2: 30, B1: 65, B2: 65 };
+const SCHREIBEN_MINUTES: Record<PaperLevel, number> = { A1: 20, A2: 30, B1: 60, B2: 75 };
 const SPRECHEN_MINUTES = 15;
+// Goethe publishes the total per module, not a clock per part. For A1 and A2
+// these are our division of the official total; the B1/B2 rows are the official
+// per-task figures.
 export const SCHREIBEN_PART_MINUTES: Record<PaperLevel, number[]> = {
+  A1: [10, 10],
+  A2: [10, 20],
   B1: [20, 20, 20],
   B2: [50, 25],
 };
@@ -17,6 +27,8 @@ export const SCHREIBEN_PART_MINUTES: Record<PaperLevel, number[]> = {
 // minutes, bfu.goethe.de Modellsatz pages), so these are the official figures,
 // not our own division.
 export const SPRECHEN_PART_MINUTES: Record<PaperLevel, number[]> = {
+  A1: [5, 5, 5],
+  A2: [5, 5, 5],
   B1: [3, 3, 2],
   B2: [4, 5],
 };
@@ -39,6 +51,8 @@ export function writingTasksAll(level: PaperLevel, model: PaperModel): Schreiben
 }
 
 export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
+  A1: SPEAKING_A1_1,
+  A2: SPEAKING_A2_1,
   B1: [
     {
       key: "b1-s1",
@@ -106,12 +120,23 @@ export const SPEAKING_PARTS: Record<PaperLevel, SpeakingPart[]> = {
   ],
 };
 
-export const MODULE_MINUTES = {
-  lesen: 65,
-  hoeren: HOEREN_TOTAL_MINUTES,
-  schreiben: SCHREIBEN_MINUTES,
-  sprechen: SPRECHEN_MINUTES,
-} as const;
+export const MODULE_MINUTES: Record<
+  PaperLevel,
+  { lesen: number; hoeren: number; schreiben: number; sprechen: number }
+> = {
+  A1: { lesen: LESEN_MINUTES.A1, hoeren: HOEREN_MINUTES.A1, schreiben: SCHREIBEN_MINUTES.A1, sprechen: SPRECHEN_MINUTES },
+  A2: { lesen: LESEN_MINUTES.A2, hoeren: HOEREN_MINUTES.A2, schreiben: SCHREIBEN_MINUTES.A2, sprechen: SPRECHEN_MINUTES },
+  B1: { lesen: LESEN_MINUTES.B1, hoeren: HOEREN_MINUTES.B1, schreiben: SCHREIBEN_MINUTES.B1, sprechen: SPRECHEN_MINUTES },
+  B2: { lesen: LESEN_MINUTES.B2, hoeren: HOEREN_MINUTES.B2, schreiben: SCHREIBEN_MINUTES.B2, sprechen: SPRECHEN_MINUTES },
+};
+
+// A1 and A2 carry a second set of speaking tasks so the two papers do not ask
+// the same topics; B1 and B2 run the same speaking parts in both models.
+export function speakingParts(level: PaperLevel, model: PaperModel): SpeakingPart[] {
+  if (level === "A1") return model === "1" ? SPEAKING_A1_1 : SPEAKING_A1_2;
+  if (level === "A2") return model === "1" ? SPEAKING_A2_1 : SPEAKING_A2_2;
+  return SPEAKING_PARTS[level];
+}
 export const MODEL_LABEL_AR: Record<PaperModel, string> = {
   "1": "نموذج 1",
   "2": "نموذج 2",

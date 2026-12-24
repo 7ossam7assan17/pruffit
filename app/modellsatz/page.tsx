@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { READING_TESTS } from "@/lib/lesen-data";
 import { textsForLevel } from "@/lib/hoeren-data";
+import { hoerenPool, lesenPool } from "@/lib/exam-pools-a1-a2";
 
 import ModellsatzClient, { type PublicTest, type PublicText } from "./ModellsatzClient";
 
@@ -13,8 +14,10 @@ export const metadata: Metadata = {
 
 // The answer key stays on the server: the browser gets the texts, the questions
 // and the options, and asks for the key when the attempt is handed in.
+// A1 and A2 take their reading and listening texts from the bank; B1 and B2 keep
+// the exam texts they already had.
 function publicTests(): PublicTest[] {
-  return READING_TESTS.map((test) => ({
+  return [...lesenPool("A1", "1"), ...lesenPool("A2", "1"), ...READING_TESTS].map((test) => ({
     id: test.id,
     level: test.level,
     part: test.part,
@@ -29,8 +32,28 @@ function publicTests(): PublicTest[] {
   }));
 }
 
-function publicTexts(): Record<"B1" | "B2", PublicText[]> {
+function publicTexts(): Record<"A1" | "A2" | "B1" | "B2", PublicText[]> {
   return {
+    A1: hoerenPool("A1", "1").map((text) => ({
+      id: text.id,
+      level: text.level,
+      part: text.part,
+      title: text.title,
+      audioSrc: text.audioSrc,
+      audioPending: text.audioPending,
+      transcript_de: text.transcript_de,
+      items: text.items.map((item) => ({ id: item.id, question: item.question, options: item.options })),
+    })),
+    A2: hoerenPool("A2", "1").map((text) => ({
+      id: text.id,
+      level: text.level,
+      part: text.part,
+      title: text.title,
+      audioSrc: text.audioSrc,
+      audioPending: text.audioPending,
+      transcript_de: text.transcript_de,
+      items: text.items.map((item) => ({ id: item.id, question: item.question, options: item.options })),
+    })),
     B1: textsForLevel("B1").map((text) => ({
       id: text.id,
       level: text.level,

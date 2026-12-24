@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import FullExamClient, { type ExamPapers } from "@/app/components/FullExamClient";
-import { listeningGroups, readingGroups } from "@/lib/exam-paper";
+import { listeningGroups, readingGroups, writingTasks } from "@/lib/exam-paper";
 import type { ExamLevel } from "@/lib/full-exam";
 import type { ModelId } from "@/lib/exam-papers";
 import SubTabs from "@/app/components/SubTabs";
@@ -30,7 +30,7 @@ function stripAnswers<T>(value: T): T {
 
 function buildPapers(): ExamPapers {
   const papers: ExamPapers = {};
-  for (const level of ["B1", "B2"] as ExamLevel[]) {
+  for (const level of ["A1", "A2", "B1", "B2"] as ExamLevel[]) {
     for (const model of ["1", "2"] as ModelId[]) {
       papers[`${level}-${model}`] = stripAnswers({
         lesen: readingGroups(level, model),
@@ -41,13 +41,25 @@ function buildPapers(): ExamPapers {
   return papers;
 }
 
+// The writing section travels with the paper so the two A1 and A2 models get
+// different tasks from the bank, and the browser never imports the bank itself.
+function buildSchreiben(): Record<string, ReturnType<typeof writingTasks>> {
+  const out: Record<string, ReturnType<typeof writingTasks>> = {};
+  for (const level of ["A1", "A2", "B1", "B2"] as ExamLevel[]) {
+    for (const model of ["1", "2"] as ModelId[]) {
+      out[`${level}-${model}`] = writingTasks(level, model);
+    }
+  }
+  return out;
+}
+
 export default function PruefungPage() {
   return (
     <>
       <div className="mx-auto w-full max-w-5xl px-4 pt-4">
         <SubTabs tabs={[{ href: "/pruefung", label: "امتحان كامل" }, { href: "/modellsatz", label: "تدريب بالوقت" }]} />
       </div>
-      <FullExamClient papers={buildPapers()} />
+      <FullExamClient papers={buildPapers()} schreiben={buildSchreiben()} />
     </>
   );
 }

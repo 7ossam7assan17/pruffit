@@ -10,7 +10,7 @@ import { PcmRecorder } from "@/lib/recorder";
 import { saveResult } from "@/lib/results";
 import TapWords from "@/app/components/TapWords";
 
-type Level = "B1" | "B2";
+type Level = "A1" | "A2" | "B1" | "B2";
 type Stage = "intro" | "lesen" | "hoeren" | "schreiben" | "sprechen" | "done";
 
 interface SectionScore {
@@ -58,6 +58,18 @@ interface Correction {
 }
 
 const SCHREIBEN_TASKS: Record<Level, { title: string; prompt: string; minutes: number }> = {
+  A1: {
+    title: "Schreiben – رسالة قصيرة (A1)",
+    prompt:
+      "Ihre Freundin Nadia heiratet am Samstag. Schreiben Sie ihr eine kurze Nachricht: Gratulieren Sie, sagen Sie, ob Sie kommen können, und fragen Sie nach der Uhrzeit. Schreiben Sie etwa 30 Wörter. (Im echten A1 füllen Sie außerdem ein Formular mit persönlichen Angaben aus.)",
+    minutes: 20,
+  },
+  A2: {
+    title: "Schreiben – SMS und E-Mail (A2)",
+    prompt:
+      "Sie sind am Freitag bei einer Kollegin eingeladen und können nicht kommen. Schreiben Sie ihr eine SMS (ca. 30 Wörter): Entschuldigen Sie sich, nennen Sie einen Grund und schlagen Sie einen neuen Termin vor.",
+    minutes: 30,
+  },
   B1: {
     title: "Schreiben – رسالة رسمية (B1)",
     prompt:
@@ -77,6 +89,8 @@ const SCHREIBEN_TASKS: Record<Level, { title: string; prompt: string; minutes: n
 // Schreiben 75, Sprechen ca. 15). The practice timings below are compressed on
 // purpose, so both numbers are always shown together.
 const OFFICIAL_MINUTES: Record<Level, { lesen: string; hoeren: string; schreiben: string; sprechen: string }> = {
+  A1: { lesen: "25", hoeren: "~20", schreiben: "20", sprechen: "~15" },
+  A2: { lesen: "30", hoeren: "30", schreiben: "30", sprechen: "~15" },
   B1: { lesen: "65", hoeren: "~40", schreiben: "60", sprechen: "~15" },
   B2: { lesen: "65", hoeren: "~40", schreiben: "75", sprechen: "~15" },
 };
@@ -89,6 +103,8 @@ const MAX_PLAYS = 2;
 // Teil 1 of the official paper, per level: B1 plans something together with the
 // partner, B2 holds a short talk. "Sich vorstellen" is not a B1 part.
 const SPRECHEN_TASK: Record<Level, string> = {
+  A1: "Teil 1: Sich vorstellen. Erzählen Sie in etwa einer Minute: Wie heißen Sie? Wie alt sind Sie? Woher kommen Sie? Wo wohnen Sie? Welche Sprachen sprechen Sie? Was machen Sie beruflich? Was ist Ihr Hobby?",
+  A2: "Teil 1: Fragen zur Person. Stellen Sie Ihrem Partner vier Fragen zu den Themen Freizeit, Wohnen, Arbeit und Familie, und antworten Sie danach auf seine vier Fragen.",
   B1: "Teil 1: Etwas gemeinsam planen. Sie möchten mit Ihrem Partner für die Klasse ein Abschiedsfest organisieren. Machen Sie Vorschläge zu Ort, Termin und Essen, und reagieren Sie auf die Vorschläge Ihres Partners.",
   B2: "Teil 1: Kurzvortrag. Halten Sie einen kurzen Vortrag zum Thema „Arbeiten im Homeoffice — Chance oder Risiko?“: Einleitung, Situation, Argumente mit Beispielen, eigene Meinung und Schluss.",
 };
@@ -104,7 +120,7 @@ export default function ModellsatzClient({
   hoerenTexts: hoerenTextsByLevel,
 }: {
   lesenTests: PublicTest[];
-  hoerenTexts: Record<"B1" | "B2", PublicText[]>;
+  hoerenTexts: Record<Level, PublicText[]>;
 }) {
   const [level, setLevel] = useState<Level>("B1");
   const [stage, setStage] = useState<Stage>("intro");
@@ -503,7 +519,7 @@ export default function ModellsatzClient({
               الدرجة في الآخر تدريب، ليست درجة جوته ولا تنبؤًا بنتيجتك.
             </p>
             <div className="grid sm:grid-cols-2 gap-4 mb-4">
-              {(["B1", "B2"] as Level[]).map((option) => (
+              {(["A1", "A2", "B1", "B2"] as Level[]).map((option) => (
                 <button
                   key={option}
                   type="button"

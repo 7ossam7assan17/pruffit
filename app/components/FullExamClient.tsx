@@ -13,9 +13,8 @@ import {
   MODEL_LABEL_AR,
   MODULE_MINUTES,
   SCHREIBEN_PART_MINUTES,
-  SPEAKING_PARTS,
+  speakingParts,
   SPRECHEN_PART_MINUTES,
-  writingTasksAll,
 } from "@/lib/exam-plan";
 import { EXAM_PLANS, PASS_MARK, type ExamLevel, type ExamModule } from "@/lib/full-exam";
 import { saveResult } from "@/lib/results";
@@ -63,6 +62,15 @@ function fmt(seconds: number): string {
   return `${m}:${String(s).padStart(2, "0")}`;
 }
 
+// What the official paper carries, per level: writing tasks and speaking parts
+// (Goethe Modellsatz A1, A2, B1, B2 — Kandidatenblätter).
+const OFFIZIELL: Record<ExamLevel, { schreiben: number; sprechen: number }> = {
+  A1: { schreiben: 2, sprechen: 3 },
+  A2: { schreiben: 2, sprechen: 3 },
+  B1: { schreiben: 3, sprechen: 3 },
+  B2: { schreiben: 2, sprechen: 2 },
+};
+
 // A student who closes the tab or loses signal must not lose the exam: the
 // answers, the current part and the moment the clock runs out are kept in the
 // browser, and coming back resumes the same sitting.
@@ -96,7 +104,13 @@ export type ExamPapers = Partial<
 
 type KeyEntry = { correctIndex: number; why: string };
 
-export default function FullExamClient({ papers }: { papers: ExamPapers }) {
+export default function FullExamClient({
+  papers,
+  schreiben,
+}: {
+  papers: ExamPapers;
+  schreiben: Record<string, SchreibenTask[]>;
+}) {
   const [level, setLevel] = useState<ExamLevel>("B1");
   const [model, setModel] = useState<ModelId>("1");
   const [stage, setStage] = useState<Stage>("intro");
@@ -120,13 +134,13 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
   );
 
   const schreibenTasks = useMemo<SchreibenTask[]>(
-    () => writingTasksAll(level, model),
-    [level, model],
+    () => schreiben[`${level}-${model}`] ?? [],
+    [schreiben, level, model],
   );
   const [schreibenIdx, setSchreibenIdx] = useState(0);
   const schreibenTask = schreibenTasks[schreibenIdx];
 
-  const sprechenParts = SPEAKING_PARTS[level];
+  const sprechenParts = useMemo(() => speakingParts(level, model), [level, model]);
   const [sprechenIdx, setSprechenIdx] = useState(0);
   const sprechenPart = sprechenParts[sprechenIdx];
   const [sprechenScores, setSprechenScores] = useState<Record<string, number | null>>({});
@@ -223,7 +237,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
 
   const partSeconds = useMemo(() => {
     if (stage === "lesen") return (lesenGroups[lesenIdx]?.minutes ?? 0) * 60;
-    if (stage === "hoeren") return MODULE_MINUTES.hoeren * 60;
+    if (stage === "hoeren") return MODULE_MINUTES[level].hoeren * 60;
     if (stage === "schreiben") return (SCHREIBEN_PART_MINUTES[level][schreibenIdx] ?? 0) * 60;
     if (stage === "sprechen") return (SPRECHEN_PART_MINUTES[level][sprechenIdx] ?? 0) * 60;
     return 0;
@@ -843,7 +857,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             ))}
           </div>
           <div className="mt-2 flex gap-2">
-            {(["B1", "B2"] as const).map((option) => (
+            {(["A1", "A2", "B1", "B2"] as const).map((option) => (
               <button
                 key={option}
                 onClick={() => setLevel(option)}
@@ -866,9 +880,9 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             ))}
           </ol>
           <p className="mt-4 text-sm text-slate-600">
-            أوقات هذه الأجزاء هي أوقات جوته الرسمية: القراءة 5 أجزاء، كل جزء بوقته، والاستماع{" "}
-            {MODULE_MINUTES.hoeren} دقيقة على بعض، والكتابة {MODULE_MINUTES.schreiben[level]} دقيقة، والمحادثة{" "}
-            {MODULE_MINUTES.sprechen} دقيقة. تقسيم الدقائق داخل الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
+            أوقات هذه الأجزاء هي أوقات جوته الرسمية: القراءة {plan.modules[0].minutes} دقيقة موزعة على الأجزاء، والاستماع{" "}
+            {MODULE_MINUTES[level].hoeren} دقيقة على بعض، والكتابة {MODULE_MINUTES[level].schreiben} دقيقة، والمحادثة{" "}
+            {MODULE_MINUTES[level].sprechen} دقيقة. تقسيم الدقائق داخل الكتابة والمحادثة على الأجزاء من عندنا، مجموعه نفس الوقت
             الرسمي، وغير منشور في مصدر جوته. القراءة والاستماع يُصححان وحدهما، والكتابة والمحادثة يصححهما Frau Leil على
             معايير جوته. النجاح في كل جزء وحده من 60 من 100 — وهذه علامة جوته الرسمية.
           </p>
@@ -1016,14 +1030,14 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-lg font-semibold text-slate-900">2. الاستماع — Hören</h2>
             <span className="text-xs text-slate-500">
-              الجزء {hoerenGroup.part} من 4 · {hoerenGroup.texts.length} ملف صوت · {hoerenGroup.itemCount} سؤال
+              الجزء {hoerenGroup.part} من {hoerenGroups.length} · {hoerenGroup.texts.length} ملف صوت · {hoerenGroup.itemCount} سؤال
             </span>
           </div>
           <p className="text-sm text-slate-600">
-            كل نص يشتغل مرتين كحد أقصى، مثل الامتحان. وقت الاستماع كله {MODULE_MINUTES.hoeren} دقيقة.
+            كل نص يشتغل مرتين كحد أقصى، مثل الامتحان. وقت الاستماع كله {MODULE_MINUTES[level].hoeren} دقيقة.
           </p>
           <p className="text-xs text-slate-500">
-            إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على 4 أجزاء.
+            إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على {hoerenGroups.length} أجزاء.
             {hoerenVoiceTotal > 0
               ? ` ومعه ${hoerenVoiceTotal} سؤال لم يُرفع تسجيلها بعد، فنقرأها بصوت الجهاز وتُحسب في الدرجة مثل الباقي.`
               : " الورقة الرسمية 30 سؤال."}
@@ -1143,7 +1157,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            الكتابة في هذا الامتحان {schreibenTasks.length} مهام. الرسمي: {level === "B1" ? "3 مهام" : "مهمتين"}.
+            الكتابة في هذا الامتحان {schreibenTasks.length} مهام. الرسمي: {OFFIZIELL[level].schreiben} مهام.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
@@ -1213,7 +1227,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            المحادثة في هذا الامتحان {sprechenParts.length} أجزاء. الرسمي: {level === "B1" ? "3 أجزاء" : "جزئين"}.
+            المحادثة في هذا الامتحان {sprechenParts.length} أجزاء. الرسمي: {OFFIZIELL[level].sprechen} أجزاء.
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
