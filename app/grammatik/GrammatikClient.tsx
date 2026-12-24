@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { arMitDeutsch } from "@/lib/bidi";
 import Link from "next/link";
 
 import { GRUPPEN, KNOTEN, type GrammatikKnoten } from "@/lib/grammatik";
@@ -514,9 +515,11 @@ export default function GrammatikClient() {
 
                     {answered && (
                       <p className="mt-3 rounded-lg bg-slate-50 p-3 text-sm leading-7 text-slate-700">
-                        {picked !== exercise.correctIndex && exercise.whyWrong?.[picked]
-                          ? exercise.whyWrong[picked]
-                          : exercise.erklaerung_ar}
+                        {arMitDeutsch(
+                          picked !== exercise.correctIndex && exercise.whyWrong?.[picked]
+                            ? exercise.whyWrong[picked]
+                            : exercise.erklaerung_ar,
+                        )}
                       </p>
                     )}
 

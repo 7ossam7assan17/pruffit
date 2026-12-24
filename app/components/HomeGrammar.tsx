@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { arMitDeutsch } from "@/lib/bidi";
 import { useCallback, useEffect, useState } from "react";
 
 import { cheerFor } from "@/lib/encourage";
@@ -100,7 +101,7 @@ export default function HomeGrammar({ items }: { items: GrammarItem[] }) {
           <p className={`mb-1 font-bold ${picked === item.correctIndex ? "text-emerald-700" : "text-rose-700"}`}>
             {picked === item.correctIndex ? "إجابة صحيحة ✓" : "إجابة خاطئة ✗"}
           </p>
-          {item.erklaerung_ar}
+          {arMitDeutsch(item.erklaerung_ar)}
           {picked === item.correctIndex && (
             <p dir="ltr" lang="de" className="mt-2 text-xs font-semibold text-[var(--green)]">
               {cheerFor(item.id.length).de} —{" "}

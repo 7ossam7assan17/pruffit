@@ -268,7 +268,7 @@ export default function KursQuiz({
                     <span dir="ltr" className="font-semibold">
                       {frage.options[i]}
                     </span>
-                    : {warum}
+                    : {arMitDeutsch(warum)}
                   </p>
                 ) : null,
               )

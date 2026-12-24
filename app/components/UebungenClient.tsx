@@ -1,6 +1,7 @@
 "use client";
 
 import PageIntro from "@/app/components/PageIntro";
+import { arMitDeutsch } from "@/lib/bidi";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
@@ -129,7 +130,7 @@ function Exercise({ row }: { row: Row }) {
                 </div>
                 {answered && (
                   <p className={`mt-2 text-sm ${correct ? "text-emerald-700" : "text-rose-700"}`}>
-                    {item.explanation_ar || (correct ? "إجابة صحيحة." : "إجابة خاطئة.")}
+                    {arMitDeutsch(item.explanation_ar || (correct ? "إجابة صحيحة." : "إجابة خاطئة."))}
                   </p>
                 )}
               </li>
