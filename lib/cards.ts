@@ -9,9 +9,19 @@ export interface CorrectionCard {
   dueAt: number;
   intervalIndex: number;
   reviews: number;
+  /** How often the card was missed again after being learned. */
+  lapses?: number;
+  /** How easily this card comes back: 2.5 is neutral, lower means sooner. */
+  ease?: number;
 }
 
-export const CARD_INTERVALS_DAYS = [1, 3, 7, 21];
+// The ladder a card climbs while it is remembered, in days. It goes past three
+// weeks because a word learned for an exam has to survive months, and it stops
+// at seventy-five so nothing disappears for good.
+export const CARD_INTERVALS_DAYS = [1, 3, 7, 16, 35, 75];
+const NEUTRAL_EASE = 2.5;
+const MIN_EASE = 1.3;
+const MAX_EASE = 3.0;
 const STORAGE_KEY = "pruffit.cards.v1";
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -90,6 +100,8 @@ export function addCorrections(corrections: IncomingCorrection[] | undefined, so
       dueAt: Date.now(),
       intervalIndex: 0,
       reviews: 0,
+      lapses: 0,
+      ease: NEUTRAL_EASE,
     });
     added += 1;
   }
@@ -113,14 +125,28 @@ export function reviewCard(id: string, rating: "easy" | "hard"): void {
   const card = cards.find((item) => item.id === id);
   if (!card) return;
 
-  const nextIndex =
-    rating === "easy" ? card.intervalIndex + 1 : card.intervalIndex;
-  const delayDays =
-    rating === "easy"
-      ? CARD_INTERVALS_DAYS[Math.min(card.intervalIndex, CARD_INTERVALS_DAYS.length - 1)]
-      : 1;
+  const ease = card.ease ?? NEUTRAL_EASE;
+  const lapses = card.lapses ?? 0;
 
-  card.intervalIndex = Math.min(nextIndex, CARD_INTERVALS_DAYS.length);
+  if (rating === "easy") {
+    // Remembered: climb one step, and one more once the card is already old
+    // enough to trust. A card that keeps coming back climbs slower.
+    const step = card.intervalIndex >= 3 && lapses === 0 ? 2 : 1;
+    card.intervalIndex = Math.min(card.intervalIndex + step, CARD_INTERVALS_DAYS.length - 1);
+    card.ease = Math.min(MAX_EASE, ease + 0.1);
+  } else {
+    // Missed: back a step and due tomorrow. A card missed twice in a row starts
+    // the ladder again, because the last interval clearly was too long.
+    card.intervalIndex = lapses >= 1 ? 0 : Math.max(0, card.intervalIndex - 1);
+    card.lapses = lapses + 1;
+    card.ease = Math.max(MIN_EASE, ease - 0.2);
+  }
+
+  const base = CARD_INTERVALS_DAYS[Math.min(card.intervalIndex, CARD_INTERVALS_DAYS.length - 1)];
+  const delayDays = rating === "easy"
+    ? Math.max(1, Math.round(base * ((card.ease ?? NEUTRAL_EASE) / NEUTRAL_EASE)))
+    : 1;
+
   card.reviews += 1;
   card.dueAt = Date.now() + delayDays * DAY_MS;
   write(cards);
