@@ -52,19 +52,29 @@ const ENDUNG_REGELN: { endungen: string[]; genus: "der" | "die" | "das"; grund: 
   { endungen: ["er"], genus: "der", grund: "أسماء المهن والأدوات المنتهية بـ-er مذكرة غالبًا", beispiele: ["der Lehrer", "der Computer"] },
 ];
 
-function artikelErklaerung(wort: KursWortQuelle, falsche: string[]): { regel: string; beispiel?: string; beispielAr?: string; falsch: string } {
+function artikelErklaerung(wort: KursWortQuelle, falsche: string[]): {
+  regel: string;
+  regelListe?: string[];
+  beispiel?: string;
+  beispielAr?: string;
+  falsch: string;
+  falschListe?: string[];
+} {
   const artikel = wort.artikel ?? "die";
   const klein = wort.wort.toLowerCase();
   const treffer = ENDUNG_REGELN.find((regel) => regel.genus === artikel && regel.endungen.some((endung) => klein.endsWith(endung)));
   const genus = GENUS_AR[artikel] ?? "مؤنث";
-  const regel = treffer
-    ? `${wort.wort} ${genus} لأن ${treffer.grund}، مثل ${treffer.beispiele[0]} و ${treffer.beispiele[1]}.`
-    : `${wort.wort} ${genus}، ولا نهاية في الكلمة تدل عليه، فيُحفظ مع أداة التعريف.`;
+  // The German words go into their own element with dir=ltr on screen, so the
+  // browser never reverses a list into «das و der و den».
   return {
-    regel,
+    regel: treffer
+      ? `${wort.wort} ${genus} لأن ${treffer.grund}، مثل`
+      : `${wort.wort} ${genus}، ولا نهاية في الكلمة تدل عليه، فيُحفظ مع أداة التعريف.`,
+    regelListe: treffer ? treffer.beispiele : undefined,
     beispiel: wort.beispiel,
     beispielAr: wort.beispielAr,
-    falsch: `${falsche.join(" و ")} لا تصلح مع كلمة ${genus}.`,
+    falsch: `لا تصلح مع كلمة ${genus}:`,
+    falschListe: falsche,
   };
 }
 

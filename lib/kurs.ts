@@ -37,9 +37,12 @@ export interface KursFrage {
    *  the wrong choices. Questions without it fall back to whyWrong. */
   erklaerung?: {
     regel: string;
+    /** German examples, drawn left to right in their own element. */
+    regelListe?: string[];
     beispiel?: string;
     beispielAr?: string;
     falsch: string;
+    falschListe?: string[];
   };
   /** Four kinds came with the first course, four more with the new batch. */
   typ: "wort" | "regel" | "dialog" | "verb" | "luecke" | "mc" | "ordnung" | "konjugation";

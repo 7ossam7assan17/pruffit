@@ -230,14 +230,34 @@ export default function KursQuiz({
             >
               <summary className="cursor-pointer text-xs font-semibold text-[var(--green)]">ليه؟</summary>
               <div className="mt-1 space-y-0.5 text-xs leading-6 text-slate-600">
-                <p>{arMitDeutsch(frage.erklaerung.regel)}</p>
+                <p>
+                  {arMitDeutsch(frage.erklaerung.regel)}
+                  {frage.erklaerung.regelListe?.length ? (
+                    <>
+                      {" "}
+                      <bdi dir="ltr" className="font-semibold text-slate-700">
+                        {frage.erklaerung.regelListe.join(" · ")}
+                      </bdi>
+                    </>
+                  ) : null}
+                </p>
                 {frage.erklaerung.beispiel ? (
                   <p>
                     <bdi className="font-semibold text-slate-700">{frage.erklaerung.beispiel}</bdi>
                     {frage.erklaerung.beispielAr ? <span> — {arMitDeutsch(frage.erklaerung.beispielAr)}</span> : null}
                   </p>
                 ) : null}
-                <p>{arMitDeutsch(frage.erklaerung.falsch)}</p>
+                <p>
+                  {arMitDeutsch(frage.erklaerung.falsch)}
+                  {frage.erklaerung.falschListe?.length ? (
+                    <>
+                      {" "}
+                      <bdi dir="ltr" className="font-semibold text-slate-700">
+                        {frage.erklaerung.falschListe.join(" · ")}
+                      </bdi>
+                    </>
+                  ) : null}
+                </p>
               </div>
             </details>
           ) : null}
