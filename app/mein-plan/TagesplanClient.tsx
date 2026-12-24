@@ -40,6 +40,15 @@ const LEVELS: { value: PlanLevel; label: string }[] = [
   { value: "B2", label: "B2" },
 ];
 
+// What each kind of plan task is called on the row.
+const KIND_AR: Record<string, string> = {
+  lektion: "درس",
+  hoeren: "حوار",
+  lesen: "قراءة",
+  schreiben: "كتابة",
+  grammatik: "قواعد",
+};
+
 const LENGTHS = [30, 45, 60, 90];
 const LOADS = [0.5, 1, 2];
 
@@ -330,7 +339,7 @@ export default function TagesplanClient() {
               <Link href={item.href} className="app-row-text">
                 <span className="app-row-label">{item.title}</span>
                 <span className="app-row-sub">
-                  {item.kind === "lektion" ? "درس" : item.kind === "hoeren" ? "حوار" : "قراءة"} · {item.sub} · {item.minutes} دقيقة
+                  {KIND_AR[item.kind] ?? "تمرين"} · {item.sub} · {item.minutes} دقيقة
                 </span>
               </Link>
             </div>
