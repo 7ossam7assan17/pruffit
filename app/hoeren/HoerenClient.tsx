@@ -5,6 +5,7 @@ import FrageTitel from "@/app/components/FrageTitel";
 import LimitNote from "@/app/components/LimitNote";
 import { consumeLimit } from "@/lib/limits";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import { recordAnswer } from "@/lib/mastery";
 import { gradeFor, pointsFromItems } from "@/lib/goethe";
 
 import { useEffect, useRef, useState } from "react";
@@ -124,10 +125,18 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
       setKey((prev) => ({ ...prev, ...received }));
       setSubmittedParts((prev) => ({ ...prev, [text.id]: true }));
       setSendingPart(null);
+      // Every corrected item also feeds the listening skill in the model.
       text.items.forEach((item) => {
         const chosen = answers[item.id];
         const found = received[item.id];
-        if (chosen === undefined || !found || chosen === found.correctIndex) return;
+        if (chosen === undefined || !found) return;
+        recordAnswer({
+          skill: "hoeren",
+          topic: `استماع ${level}`,
+          correct: chosen === found.correctIndex,
+          errorType: chosen === found.correctIndex ? undefined : "bedeutung",
+        });
+        if (chosen === found.correctIndex) return;
         recordWrong({
           skill: "hoeren",
           level,

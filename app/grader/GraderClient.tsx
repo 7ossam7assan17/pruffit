@@ -10,6 +10,7 @@ import PhotoGrader from "./PhotoGrader";
 import AuthStatus from "@/app/components/AuthStatus";
 import { saveResult } from "@/lib/results";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import { recordAnswer } from "@/lib/mastery";
 import { consumeDeviceLimit } from "@/lib/limits";
 import LimitNote from "@/app/components/LimitNote";
 import { SectionChip } from "@/app/components/Section";
@@ -111,8 +112,14 @@ export default function GraderClient() {
         throw new Error(data.error || "حدثت مشكلة أثناء التصحيح. حاول مرة أخرى.");
       }
       setResult(data);
-      // A graded text is the plan's writing task actually done.
+      // A graded text is the plan's writing task actually done, and a writing
+      // attempt in the model: the score decides whether it counts as known.
       reportPlanActivity(`schreiben:${taskId}`);
+      recordAnswer({
+        skill: "schreiben",
+        topic: `كتابة ${level}`,
+        correct: (Number(data.total_score) || 0) >= 60,
+      });
       saveResult({
         kind: "schreiben",
         section: "schreiben",

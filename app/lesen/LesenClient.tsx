@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import { recordAnswer } from "@/lib/mastery";
 import { rememberPlace } from "@/lib/resume";
 import PageHeader from "@/app/components/PageHeader";
 import { cheerFor } from "@/lib/encourage";
@@ -145,7 +146,17 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
       });
       const data = await response.json().catch(() => null);
       const entry = data?.key?.[qid] as KeyEntry | undefined;
-      if (entry) setKey((prev) => ({ ...prev, [qid]: entry }));
+      if (entry) {
+        setKey((prev) => ({ ...prev, [qid]: entry }));
+        // Reading is its own skill in the model, and its topic is the level the
+        // text belongs to, so a weak B2 reading shows up as a weak B2 reading.
+        recordAnswer({
+          skill: "lesen",
+          topic: `قراءة ${currentTest.level}`,
+          correct: choice === entry.correctIndex,
+          errorType: choice === entry.correctIndex ? undefined : "bedeutung",
+        });
+      }
     } catch {
       // the final submit retries the whole set, so a failed reveal is not lost
     }
