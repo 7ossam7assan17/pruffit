@@ -8,6 +8,7 @@ import FrageTitel from "@/app/components/FrageTitel";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { rememberPlace } from "@/lib/resume";
+import { recordAnswer, type ErrorType, type Skill } from "@/lib/mastery";
 
 // Published exercises straight from the database. The panel writes them; this
 // page reads them with the public key, and row level security decides what it
@@ -50,6 +51,24 @@ function items(payload: Record<string, unknown>): Item[] {
 function text(payload: Record<string, unknown>, key: string): string {
   const value = payload[key];
   return typeof value === "string" ? value : "";
+}
+
+const SKILL_OF: Record<string, Skill> = {
+  lesen: "lesen",
+  hoeren: "hoeren",
+  schreiben: "schreiben",
+  grammatik: "grammatik",
+  wortschatz: "wortschatz",
+  sprechen: "schreiben",
+};
+
+// Which kind of mistake a card can produce. The title says what the card
+// drills, so the diagnosis comes from the exercise itself.
+function errorTypeOf(row: Row): ErrorType {
+  if (row.title === "Der, die oder das?") return "artikel";
+  if (row.title === "Wie heißt der Plural?") return "Genus";
+  if (row.title === "Welche Verbform passt?") return "konjugation";
+  return "sonstiges";
 }
 
 function Exercise({ row }: { row: Row }) {
@@ -160,7 +179,17 @@ function Exercise({ row }: { row: Row }) {
         <div className="mt-4 flex flex-wrap items-center gap-3">
           {!geprueft ? (
             <button
-              onClick={() => setGeprueft(true)}
+              onClick={() => {
+                setGeprueft(true);
+                // Every item feeds the mastery model: the skill, the topic of
+                // the card, and the kind of mistake when it was wrong.
+                const skill = SKILL_OF[row.section] ?? "grammatik";
+                const topic = String((row.payload as Record<string, unknown>).thema ?? row.title);
+                quiz.forEach((item, index) => {
+                  const correct = picked[index] === item.correctIndex;
+                  recordAnswer({ skill, topic, correct, errorType: correct ? undefined : errorTypeOf(row) });
+                });
+              }}
               disabled={Object.keys(picked).length === 0}
               className="min-h-10 rounded-xl bg-slate-900 px-5 text-sm font-semibold text-white disabled:bg-slate-300"
             >

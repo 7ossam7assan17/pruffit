@@ -9,6 +9,7 @@ import { allCards, dueCards } from "@/lib/cards";
 import { allStudy, syncStudy, type StudyEntry } from "@/lib/study-log";
 import { SECTIONS, SectionIcon, type SectionKey } from "@/app/components/Section";
 import Mark from "@/app/components/Mark";
+import MasteryCard from "@/app/components/MasteryCard";
 
 const WEIGHTS: Record<SectionKey, number> = { lesen: 25, hoeren: 25, schreiben: 25, sprechen: 25 };
 const MIN_ATTEMPTS = 3;
@@ -159,6 +160,7 @@ export default function FortschrittClient() {
       />
 
       <div className="max-w-4xl mx-auto px-4 mt-8 space-y-4">
+        <MasteryCard />
         <Link
           href="/start"
           className="flex items-center justify-between gap-4 rounded-2xl border border-[var(--line)] bg-gradient-to-l from-blue-50 to-white p-4"
