@@ -398,7 +398,10 @@ export async function speakGerman(
   let blob: Blob;
   try {
     const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), 1800);
+    // A cold serverless function plus a long line can pass two seconds; cutting
+    // the request there left the tap with the device voice, which the iPhone's
+    // ring switch mutes. Six seconds is still short enough to feel like a wait.
+    const timer = window.setTimeout(() => controller.abort(), 6000);
     let response: Response;
     try {
       response = await fetch("/api/tts", {

@@ -10,8 +10,10 @@
 import { ALL_WORTBILDER } from "../lib/wortbilder-data";
 import { KURS_LEKTIONEN } from "../lib/kurs";
 import { KNOTEN } from "../lib/grammatik";
+import { SCENARIOS } from "../lib/gespraech-data";
 
 const out: Record<string, string[]> = {};
+out.gespraech_opening = SCENARIOS.map((s) => s.openingDe);
 out.cards_word = ALL_WORTBILDER.map((w) => `${w.artikel ? `${w.artikel} ` : ""}${w.wort}`);
 out.cards_example = ALL_WORTBILDER.map((w) => w.beispiel);
 const PERSONEN = ["ich", "du", "er", "wir", "ihr", "sie"];
