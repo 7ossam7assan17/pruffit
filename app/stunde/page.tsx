@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import StundeClient from "@/app/components/StundeClient";
 import { KURS_LEKTIONEN } from "@/lib/kurs";
 
@@ -17,8 +15,7 @@ export default function StundePage() {
     titel: lektion.titelAr,
     erklaerung: {
       text:
-        regel?.punktAr ??
-        "في الدرس ده هنتكلم عن الشراء والأسعار: إزاي تسأل عن السعر، وإزاي تدفع في المحل.",
+        "النهاردة هنتعلم إزاي نسأل عن السعر في المحل وإزاي ندفع. الجملة اللي تحت هي اللي هتستخدمها، وهتلاقي كلمات الحصة تحتها مباشرة.",
       beispielDe: regel?.beispiele?.[0]?.de,
       beispielAr: regel?.beispiele?.[0]?.ar,
     },
@@ -39,9 +36,8 @@ export default function StundePage() {
   return (
     <main className="mx-auto max-w-md px-4 pb-28 pt-4">
       <div className="flex items-center justify-between">
-        <Link href="/" className="rounded-full border border-[var(--line)] px-3 py-1.5 text-xs font-bold text-[var(--ink)]">رجوع</Link>
-        <p className="text-sm font-bold text-[var(--ink)]">حصة النهاردة</p>
-        <span className="rounded-full bg-[var(--icon-bg)] px-3 py-1.5 text-xs font-bold text-[var(--green)]">A1</span>
+        <p className="text-base font-extrabold text-[var(--ink)]">حصة النهاردة</p>
+        <span className="rounded-full bg-[var(--icon-bg)] px-3 py-1.5 text-xs font-bold text-[var(--green)]">A1 · فراو ليل</span>
       </div>
       <div className="mt-4">
         <StundeClient stunde={stunde} />
