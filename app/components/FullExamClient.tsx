@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import FrageTitel from "@/app/components/FrageTitel";
 import Link from "next/link";
 
 import type { ReadingPart } from "@/lib/lesen-data";
@@ -1092,9 +1093,7 @@ export default function FullExamClient({ papers }: { papers: ExamPapers }) {
                 </div>
                 {text.items.map((item) => (
                   <div key={item.id} className="mt-4">
-                    <p dir="ltr" className="text-right text-sm font-medium text-slate-800">
-                      {item.question}
-                    </p>
+                    <FrageTitel text={item.question} className="text-sm" />
                     <div className="mt-2 space-y-2">
                       {item.options.map((option, index) => (
                         <button

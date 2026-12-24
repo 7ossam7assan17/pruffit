@@ -1,6 +1,7 @@
 "use client";
 
 import MobileMenu from "@/app/components/MobileMenu";
+import FrageTitel from "@/app/components/FrageTitel";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -595,7 +596,7 @@ export default function ModellsatzClient({
               <div className="space-y-4">
                 {wrongItems.map((item, index) => (
                   <div key={index} className="bg-slate-50 rounded-xl p-4 text-sm">
-                    <p className="font-semibold mb-2">{item.question}</p>
+                    <FrageTitel text={item.question} className="mb-2 font-semibold" />
                     <p className="text-red-600 text-xs">إجابتك: {item.chosen}</p>
                     <p className="text-emerald-700 text-xs">الصحيح: {item.correct}</p>
                     <p className="text-slate-600 text-xs mt-2 leading-relaxed">{item.why}</p>
@@ -726,7 +727,7 @@ export default function ModellsatzClient({
                   <div className="space-y-4 mt-4">
                     {text.items.map((item) => (
                       <div key={item.id}>
-                        <p className="text-sm mb-2">{item.question}</p>
+                        <FrageTitel text={item.question} className="mb-2 text-sm" />
                         <div className="flex flex-wrap gap-2">
                           {item.options.map((option, index) => (
                             <button

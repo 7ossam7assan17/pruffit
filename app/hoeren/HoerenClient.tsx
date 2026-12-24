@@ -1,6 +1,7 @@
 "use client";
 
 import PageHeader from "@/app/components/PageHeader";
+import FrageTitel from "@/app/components/FrageTitel";
 import LimitNote from "@/app/components/LimitNote";
 import { consumeLimit } from "@/lib/limits";
 import { reportPlanActivity } from "@/lib/plan-activity";
@@ -503,9 +504,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
                             }}
                           />
                         </div>
-                        <p dir="ltr" className="mb-3 text-[18px] font-semibold leading-8 text-slate-900">
-                          {item.question}
-                        </p>
+                        <FrageTitel text={item.question} className="mb-3" />
                         <div className="space-y-2">
                           {item.options.map((option, index) => {
                             const isSelected = selected === index;
