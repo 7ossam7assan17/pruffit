@@ -7,6 +7,7 @@ import { dateKey } from "@/lib/examplan";
 import { minDaysFor } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
 import { autoDoneToday } from "@/lib/plan-auto";
+import { planFromModel, type SmartItem } from "@/lib/plan-smart";
 import ContinueCard from "@/app/components/ContinueCard";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
@@ -66,6 +67,7 @@ export default function TagesplanClient() {
   const [today, setToday] = useState<Today | null>(null);
   const [done, setDone] = useState<string[]>([]);
   const [auto, setAuto] = useState<string[]>([]);
+  const [smart, setSmart] = useState<SmartItem[]>([]);
   const [week, setWeek] = useState<WeekCell[]>([]);
   const [streak, setStreak] = useState(0);
   const [ready, setReady] = useState(false);
@@ -105,6 +107,7 @@ export default function TagesplanClient() {
         items,
       });
       setAuto(autoDoneToday(items));
+      setSmart(planFromModel());
     }
     setReady(true);
   }, []);
@@ -302,6 +305,26 @@ export default function TagesplanClient() {
   return (
     <div className="mt-4 space-y-4">
       <ContinueCard />
+
+      {smart.length > 0 && (
+        <section className="app-card app-pad">
+          <h2 className="text-base font-bold text-[var(--ink)]">اللي محتاج تتمرن عليه النهاردة</h2>
+          <p className="mt-1 text-xs text-[var(--muted)]">
+            مختار من نموذج مستواك، وكل عنصر مكتوب جنبه سببه. لو أداءك اتغيّر، الصف ده بيتغيّر معاه.
+          </p>
+          <ul className="mt-3 space-y-3">
+            {smart.map((item) => (
+              <li key={item.key} className="border-t border-[var(--line)] pt-3 first:border-0 first:pt-0">
+                <Link href={item.href} className="block">
+                  <span className="block text-sm font-semibold text-[var(--ink)]">{item.title}</span>
+                  <span className="mt-1 block text-xs leading-6 text-[var(--muted)]">{item.why}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="app-card app-pad">
         <div className="flex items-center justify-between gap-3">
           <div>

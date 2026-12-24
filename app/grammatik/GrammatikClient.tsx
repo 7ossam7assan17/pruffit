@@ -9,6 +9,7 @@ import { saveResult } from "@/lib/results";
 import { LEIL_DE } from "@/lib/persona";
 import { logStudy } from "@/lib/study-log";
 import { reportPlanActivity } from "@/lib/plan-activity";
+import { errorTypeFor, recordAnswer } from "@/lib/mastery";
 import AudioButton from "@/app/components/AudioButton";
 
 const STORE_KEY = "pruffit.grammatik.v1";
@@ -193,6 +194,15 @@ export default function GrammatikClient() {
     // Any drill answered on the map counts as the day's grammar work; the plan
     // links here generally, so the rule node is what it can honestly record.
     reportPlanActivity(`grammatik:${node.id}`);
+    // The mastery model learns from the same answer: the skill is grammar, the
+    // topic is this rule, and a wrong pick is filed under the rule's mistake
+    // type, so the review can go after that type by name.
+    recordAnswer({
+      skill: "grammatik",
+      topic: node.labelAr ?? node.labelDe,
+      correct: optionIndex === correctIndex,
+      errorType: optionIndex === correctIndex ? undefined : errorTypeFor(node.id),
+    });
     const next = { ...scores };
     const current = next[node.id] ?? { correct: 0, total: 0 };
     next[node.id] = {
