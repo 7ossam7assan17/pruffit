@@ -1662,7 +1662,23 @@ main,
 .kurs-step-titel { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--ink); }
 .kurs-step-zaehler { font-weight: 600; color: var(--ink-soft); font-size: 12px; }
 .kurs-step-ok { margin: 6px 0 10px; font-size: 12px; font-weight: 800; color: var(--green); }
-.kurs-nav { display: flex; gap: 8px; margin: 14px 0 6px; }
+/* The two ways on sit at the bottom of the screen, not at the end of a long
+   page: on a phone the next step has to be under the thumb. */
+.kurs-schritte { padding-bottom: 92px; }
+.kurs-nav {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: color-mix(in srgb, var(--paper) 94%, transparent);
+  border-top: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+.kurs-schnell { display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 2px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--green); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
 .kurs-nav-weiter { flex: 1; min-height: 46px; border: 0; border-radius: 14px; background: var(--green); color: #fff; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
 .kurs-nav-zurueck { min-height: 46px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
 .kurs-nav-zurueck:disabled { opacity: 0.45; cursor: default; }

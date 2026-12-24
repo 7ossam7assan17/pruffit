@@ -138,6 +138,9 @@ export default function KursLektion({
 
   if (!aktuell) return null;
 
+  const naechster = vorhanden[schritt + 1];
+  const uebungIndex = vorhanden.findIndex((s) => s.id === "uebung");
+
   return (
     <div className="kurs-schritte">
       <div className="kurs-bar">
@@ -188,6 +191,12 @@ export default function KursLektion({
             </section>
           ))}
 
+          {s.id === "worte" && uebungIndex > 0 && (
+            <button type="button" className="kurs-schnell" onClick={() => gehe(uebungIndex)}>
+              روح للتمرين مباشرة ←
+            </button>
+          )}
+
           {mini && (s.id === "worte" || s.id === "regeln") && (
             <section className="kurs-mini">
               <h3 className="kurs-mini-titel">تمرين سريع · ٣ أسئلة</h3>
@@ -202,7 +211,7 @@ export default function KursLektion({
           السابق
         </button>
         <button type="button" className="kurs-nav-weiter" onClick={weiter}>
-          {WEITER_TEXT[vorhanden[schritt].id] ?? "الخطوة التالية"}
+          {naechster ? `التالي: ${naechster.titel}` : "أنهيت الدرس"}
         </button>
       </div>
     </div>
