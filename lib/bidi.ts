@@ -5,5 +5,11 @@ const LATIN = /[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9'’.-]*(?:[ \t]+[A
 
 export function arMitDeutsch(text: string): string {
   if (!text) return text;
-  return text.replace(LATIN, (treffer) => `\u2068${treffer}\u2069`);
+  return text.replace(LATIN, (treffer) => {
+    // A full stop that ends the Arabic sentence stays outside the isolate, so it
+    // sits at the end of the line and not against the German word.
+    const punkt = treffer.endsWith(".") ? "." : "";
+    const kern = punkt ? treffer.slice(0, -1) : treffer;
+    return `\u2068${kern}\u2069${punkt}`;
+  });
 }
