@@ -2,7 +2,7 @@
 
 import PageIntro from "@/app/components/PageIntro";
 import { arMitDeutsch } from "@/lib/bidi";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import FrageTitel from "@/app/components/FrageTitel";
 import Link from "next/link";
@@ -151,36 +151,71 @@ function Exercise({ row }: { row: Row }) {
   );
 }
 
+// The bank is close to a thousand rows now, so the page takes them a screenful
+// at a time instead of all at once. The order is the same as before and the
+// cards look the same: only how many of them are fetched and drawn up front has
+// changed. A sentinel below the last card asks for the next page as the reader
+// comes down to it.
+const SEITE = 40;
+
 export default function UebungenClient() {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [error, setError] = useState("");
+  const [fertig, setFertig] = useState(false);
+  const [laedt, setLaedt] = useState(false);
+  const sentinel = useRef<HTMLDivElement | null>(null);
+  const laeuft = useRef(false);
 
-  useEffect(() => {
+  const lade = useCallback(async (ab: number) => {
     const sb = supabase();
     if (!sb) {
       setRows([]);
+      setFertig(true);
       return;
     }
-    let active = true;
-    sb.from("exercises")
+    if (laeuft.current) return;
+    laeuft.current = true;
+    setLaedt(true);
+    const { data, error: loadError } = await sb
+      .from("exercises")
       .select("id,level,section,part,title,payload")
       .order("level")
       .order("section")
       .order("part")
       .order("position")
-      .then(({ data, error: loadError }) => {
-        if (!active) return;
-        if (loadError) {
-          setError(loadError.message);
-          setRows([]);
-          return;
-        }
-        setRows((data ?? []) as Row[]);
-      });
-    return () => {
-      active = false;
-    };
+      .order("id")
+      .range(ab, ab + SEITE - 1);
+    if (loadError) {
+      setError(loadError.message);
+      setRows((prev) => prev ?? []);
+      setFertig(true);
+    } else {
+      const seite = (data ?? []) as Row[];
+      setRows((prev) => [...(prev ?? []), ...seite]);
+      if (seite.length < SEITE) setFertig(true);
+    }
+    laeuft.current = false;
+    setLaedt(false);
   }, []);
+
+  useEffect(() => {
+    void lade(0);
+  }, [lade]);
+
+  useEffect(() => {
+    const knoten = sentinel.current;
+    if (!knoten || fertig || !rows) return;
+    const beobachter = new IntersectionObserver(
+      (eintraege) => {
+        if (eintraege.some((eintrag) => eintrag.isIntersecting)) {
+          void lade(rows.length);
+        }
+      },
+      { rootMargin: "800px 0px" },
+    );
+    beobachter.observe(knoten);
+    return () => beobachter.disconnect();
+  }, [rows, fertig, lade]);
 
   return (
     <main dir="rtl" className="mx-auto max-w-3xl px-4 py-10">
@@ -203,6 +238,11 @@ export default function UebungenClient() {
           <Exercise key={row.id} row={row} />
         ))}
       </div>
+
+      {rows && rows.length > 0 && !fertig && (
+        <div ref={sentinel} className="mt-6 h-1" aria-hidden="true" />
+      )}
+      {laedt && <p className="mt-4 text-center text-sm text-slate-500">نحمّل…</p>}
 
       <p className="mt-10 text-sm text-slate-500">
         <Link href="/hoeren" className="text-sky-700 hover:underline">
