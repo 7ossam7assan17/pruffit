@@ -72,7 +72,11 @@ export function hissePool(): HissePool {
   const pool: HissePool = {};
   for (const stufe of STUFEN) {
     const lektionen: HisseLektion[] = [];
-    for (const lektion of KURS_LEKTIONEN.filter((l) => l.id.startsWith(stufe.toLowerCase()))) {
+    // The alphabet lesson opens the level but teaches no words, so a session
+    // starts from the first lesson that carries a rule and words of its own.
+    for (const lektion of KURS_LEKTIONEN.filter(
+      (l) => l.id.startsWith(stufe.toLowerCase()) && !l.id.endsWith("-00") && (l.kern ?? []).length >= 5,
+    )) {
       const regel = (lektion.abschnitte ?? [])[0];
       const fragen = (lektion.fragen ?? []).slice(0, 4).map((frage) => ({
         q: frage.q,
