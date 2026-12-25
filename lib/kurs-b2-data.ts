@@ -1839,477 +1839,447 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-05",
-    "slug": "b2-05-bank-und-versicherung-1",
+    "slug": "b2-05-arbeit-ist-das-halbe-leben-1",
     "nummer": 5,
-    "titelAr": "البنك والتأمين (1)",
-    "titelDe": "Bank und Versicherung (1)",
+    "titelAr": "العمل نص الحياة؟ (١)",
+    "titelDe": "Arbeit ist das halbe Leben? (1)",
     "kern": [
-      "Kontoführungsgebühr",
-      "Dauerauftrag",
-      "Altersvorsorge",
-      "Rücklage",
-      "Zahlungsziel",
-      "Zinssatz",
-      "Einsparung",
-      "Zuschuss",
-      "Finanzierungsmodell",
-      "Kostensteigerung",
-      "Kaufkraft",
-      "Liquidität",
-      "Rentenbeitrag",
-      "Zinsentwicklung",
-      "Banknote",
-      "Lastschrift",
-      "Buchungszeile",
-      "Eilüberweisung",
-      "Sparplan",
-      "Tagesgeldkonto"
+      "Stellenanzeige",
+      "Bewerbungsschreiben",
+      "Berufserfahrung",
+      "Herausforderung",
+      "Nebenjob",
+      "Absage",
+      "Praktikumszeit",
+      "Praktikumsbörse",
+      "Erwartung",
+      "erfüllen",
+      "anspruchsvoll",
+      "Arbeitsumfeld",
+      "Karriereplanung",
+      "angestellt",
+      "verlässlich",
+      "kooperativ",
+      "überlastet",
+      "Misserfolg",
+      "Ausweg",
+      "Firmenkultur"
     ],
     "extra": [
-      "Guthabenzins",
-      "Bankgeheimnis",
-      "Kreditvertrag",
-      "Kontovollmacht",
-      "Lastschriftverfahren",
-      "Online-Banking-Zugang",
-      "Überweisungsbeleg",
-      "Abhebung",
-      "Anlageberater",
-      "Bargeldabhebung"
+      "Aufzählung",
+      "Einschränkung",
+      "genügend",
+      "lästig",
+      "Vergnügen",
+      "Ansehen",
+      "lukrativ",
+      "demotivieren",
+      "eingestehen",
+      "fachlich"
     ],
     "dialoge": [
       {
-        "titelDe": "Bank und Versicherung (1)",
-        "titelAr": "الحوار ١ — البنك",
+        "titelDe": "Die Bewerbung",
+        "titelAr": "الحوار ١ — طلب التوظيف",
         "bild": "/szenen/b2-05a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Mein Anlageberater hat mir empfohlen, wegen der Kostensteigerung mehr für die Altersvorsorge zu sparen.",
-          "ar": "مستشار الاستثمار الخاص بي نصحني بأن أوفّر أكثر لمعاش التقاعد بسبب ارتفاع التكاليف."
-        },
-        {
-          "speaker": "B",
-          "de": "Das halte ich für sinnvoll, zumal der Zinssatz beim Tagesgeldkonto wieder etwas gestiegen ist.",
-          "ar": "أرى هذا منطقيًا، خصوصًا أن سعر الفائدة على حساب التوفير اليومي زاد قليلًا مرة أخرى."
-        },
-        {
-          "speaker": "A",
-          "de": "Allerdings ärgert mich die neue Kontoführungsgebühr. Wird sie bald durch eine Einsparung ausgeglichen?",
-          "ar": "لكن رسوم إدارة الحساب الجديدة تضايقني. هل ستُعوَّض قريبًا بأي توفير؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Sofern du einen festen Sparplan per Dauerauftrag einrichtest, entfallen bei meiner Bank viele Gebühren.",
-          "ar": "بشرط أن تضع خطة ادخار ثابتة بأمر دفع مستمر، ففي بنكي تُلغى رسوم كثيرة."
-        },
-        {
-          "speaker": "A",
-          "de": "Klingt gut! Wie funktioniert das genau mit dem Lastschriftverfahren?",
-          "ar": "هذا كلام جيد! كيف يعمل نظام الخصم المباشر بالضبط؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Du erteilst eine Erlaubnis, sodass die Miete oder der Rentenbeitrag automatisch abgebucht wird.",
-          "ar": "أنت تعطي إذنًا، بحيث يُخصم الإيجار أو اشتراك التقاعد أوتوماتيكيًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Praktisch! Wenn die Liquidität mal knapp ist, kann man ja immer noch auf eine Rücklage zurückgreifen.",
-          "ar": "عملي جدًا! لو ضاقت السيولة قليلًا، يستطيع الشخص أيضًا أن يرجع إلى احتياطي مالي."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Für den Notfall habe ich meinen Online-Banking-Zugang aktiviert, damit ich sogar eine Eilüberweisung senden kann.",
-          "ar": "بالضبط! للطوارئ فعّلت الدخول إلى الخدمة المصرفية عبر الإنترنت حتى أستطيع حتى إرسال تحويل عاجل."
-        },
-        {
-          "speaker": "A",
-          "de": "Bewahrst du jeden Überweisungsbeleg auf oder prüfst du nur die Buchungszeile?",
-          "ar": "هل تحتفظ بكل إيصال تحويل أم تراجع سطر القيد فقط؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ich archiviere alles digital. Durch das Bankgeheimnis sind meine Daten ja gut geschützt.",
-          "ar": "أؤرشف كل شيء رقميًا. بفضل السرية المصرفية معلوماتي محمية جيدًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Das beruhigt! Und für größere Projekte vergleiche ich vorher jedes Finanzierungsmodell genau.",
-          "ar": "هذا مطمئن! وللمشاريع الكبيرة أقارن قبلها كل نموذج تمويل بدقة."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich habe die Stellenanzeige gelesen und möchte mich bewerben. Ist das Bewerbungsschreiben schon fertig?",
+            "ar": "قرأت إعلان الوظيفة وأريد أن أتقدم لها. هل خطاب التقديم جاهز؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Fast. Du musst noch deine Berufserfahrung genauer beschreiben, sonst erfüllst du die Erwartungen der Firma nicht.",
+            "ar": "تقريبًا. لازم تصف خبرتك المهنية بدقة أكثر، وإلا لن تلبي توقعات الشركة."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich habe zwei Jahre Praktikumszeit und einen Nebenjob im Einzelhandel. Zählt das als Erfahrung?",
+            "ar": "لديّ عامان من التدريب العملي وعمل جزئي في التجارة. هل يُحسب هذا خبرة؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Ja, wenn du es als Herausforderung beschreibst und nicht als Lückenfüller. Die Stelle ist anspruchsvoll.",
+            "ar": "نعم، إن وصفتها كتحدٍّ لا كملء وقت. الوظيفة تتطلب كفاءة عالية."
+          },
+          {
+            "speaker": "A",
+            "de": "Und wenn ich eine Absage bekomme? Das wäre ein Misserfolg, den ich nicht gern eingestehe.",
+            "ar": "وإذا جاءني رفض؟ سيكون فشلًا لا أحب الاعتراف به."
+          },
+          {
+            "speaker": "B",
+            "de": "Eine Absage ist kein Misserfolg, sondern ein Hinweis. Es gibt immer einen Ausweg: ein anderes Arbeitsumfeld suchen.",
+            "ar": "الرفض ليس فشلًا، بل إشارة. وهناك دائمًا مخرج: أن تبحث عن بيئة عمل أخرى."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich möchte in einer Firma arbeiten, deren Kultur kooperativ ist und die verlässliche Kollegen hat.",
+            "ar": "أريد أن أعمل في شركة ثقافتها تعاونية ولها زملاء يُعتمد عليهم."
+          }
         ]
       },
       {
-        "titelDe": "Die Versicherung",
-        "titelAr": "الحوار ٢ — التأمين",
+        "titelDe": "Was Arbeit wert ist",
+        "titelAr": "الحوار ٢ — قيمة العمل",
         "bild": "/szenen/b2-05b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Welche Versicherung empfehlen Sie mir?",
-          "ar": "تنصحني بأنهي تأمين؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Für Sie wäre eine private Haftpflicht sinnvoll.",
-          "ar": "بالنسبة لك تأمين المسؤولية الخاصة مناسب."
-        },
-        {
-          "speaker": "A",
-          "de": "Was deckt sie ab?",
-          "ar": "ماذا يغطي؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Schäden, die Sie anderen zufügen.",
-          "ar": "الأضرار التي تسببها للغير."
-        },
-        {
-          "speaker": "A",
-          "de": "Und was kostet der Beitrag?",
-          "ar": "والقسط بكم؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Etwa sechzig Euro im Jahr.",
-          "ar": "حوالي ستين يورو في السنة."
-        },
-        {
-          "speaker": "A",
-          "de": "Gibt es eine Selbstbeteiligung?",
-          "ar": "في نسبة يتحملها العميل؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, dreihundert Euro.",
-          "ar": "نعم، ثلاثمئة يورو."
-        },
+          {
+            "speaker": "A",
+            "de": "Bist du inzwischen fest angestellt oder noch über die Praktikumsbörse?",
+            "ar": "هل صرت موظفًا ثابتًا الآن أم لا تزال عبر بورصة التدريب؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Seit März bin ich angestellt. Die Karriereplanung war allerdings schwierig, weil die Stelle mich anfangs überlastet hat.",
+            "ar": "منذ مارس أنا موظف. لكن التخطيط المهني كان صعبًا، لأن الوظيفة أرهقتني في البداية."
+          },
+          {
+            "speaker": "A",
+            "de": "Und was ist dir heute wichtiger: das Ansehen oder ein lukratives Gehalt?",
+            "ar": "وما الأهم عندك اليوم: المكانة أم راتب مجزٍ؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Weder noch. Ein gutes Arbeitsumfeld ist mir lieber, auch wenn es fachlich anspruchsvoll bleibt.",
+            "ar": "لا هذا ولا ذاك. بيئة العمل الجيدة أحب إليّ، حتى لو بقيت متطلبة مهنيًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Aber manche Aufgaben sind doch wirklich lästig, oder?",
+            "ar": "لكن بعض المهام مرهقة فعلًا، أليس كذلك؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Lästig ja, aber nicht sinnlos. Was mich demotiviert, ist eine Einschränkung ohne Erklärung.",
+            "ar": "مرهقة نعم، لكنها ليست بلا معنى. الذي يحبطني هو تقييد بلا تفسير."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط zumal معناها خصوصًا وأنّ وتُستخدم في B2 لتقديم سبب إضافي قوي (والفعل يذهب إلى آخر الجملة).",
+        "punktAr": "الجملة الوصفية (Relativsatz) مع حرف جر: في المذكر والمحايد يبقى der/das ثم الحرف، وفي المؤنث والجمع تصبح die ثم الحرف.",
         "beispiele": [
           {
-            "de": "Ich spare jetzt, zumal die Kaufkraft sinkt.",
-            "ar": "أنا أوفّر الآن، خصوصًا أن القوة الشرائية تقل."
+            "de": "Ich suche eine Firma, deren Kultur kooperativ ist.",
+            "ar": "أبحث عن شركة تكون ثقافتها تعاونية."
           },
           {
-            "de": "Er prüft den Kreditvertrag, zumal der Zinssatz steigt.",
-            "ar": "هو يراجع عقد القرض، خصوصًا أن الفائدة ترتفع."
+            "de": "Das ist die Stelle, auf die ich mich beworben habe.",
+            "ar": "هذه هي الوظيفة التي تقدّمت إليها."
           }
         ]
       },
       {
-        "punktAr": "التركيب halten für + Akkusativ معناه يعتبر/يرى أن شيئًا كذا.",
+        "punktAr": "stattdessen (بدلًا من ذلك) وdennoch (ومع ذلك) روابط حالية تُستخدم في اللغة المكتوبة الرسمية.",
         "beispiele": [
           {
-            "de": "Ich halte diesen Sparplan für sehr sinnvoll.",
-            "ar": "أنا أرى خطة الادخار هذه منطقية جدًا."
+            "de": "Die Stelle war zu weit weg, stattdessen habe ich mich intern beworben.",
+            "ar": "كانت الوظيفة بعيدة جدًا، فتقدّمت بدلًا من ذلك داخليًا."
           },
           {
-            "de": "Sie hält eine Rücklage für unverzichtbar.",
-            "ar": "هي تعتبر الاحتياطي المالي شيئًا لا غنى عنه."
+            "de": "Die Arbeit ist anstrengend, dennoch bleibe ich gern im Team.",
+            "ar": "العمل مُتعب، ومع ذلك أحب البقاء في الفريق."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Dauerauftrag (أمر تحويل دائم يحدده العميل) وLastschrift (خصم مباشر تسحبه الجهة بإذنك).",
+        "punktAr": "Konjunktiv II للتأدب في الطلبات والرسائل الرسمية: ich würde mich freuen، könnten Sie … — ألطف من صيغة الأمر.",
         "beispiele": [
           {
-            "de": "Die Miete läuft über einen festen Dauerauftrag.",
-            "ar": "الإيجار يجري بأمر تحويل ثابت."
+            "de": "Ich würde mich freuen, wenn Sie mir einen Termin anbieten könnten.",
+            "ar": "سأكون ممتنًا لو استطعتم أن تعرضوا عليّ موعدًا."
           },
           {
-            "de": "Der Strom wird per Lastschrift abgebucht.",
-            "ar": "الكهرباء تُخصم عن طريق الخصم المباشر."
+            "de": "Könnten Sie mir bitte die Erwartungen genauer beschreiben?",
+            "ar": "هل يمكنكم أن تصفوا لي التوقعات بدقة أكثر من فضلكم؟"
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Kontoführungsgebühr (رسوم إدارة الحساب)، وZinsentwicklung (تطور أسعار الفائدة)، وGuthabenzins (فائدة الرصيد).",
+        "punktAr": "تحويل الفعل إلى اسم مع حرف جر ثابت: sich bewerben um ← die Bewerbung um، sich freuen auf ← die Freude auf. الاسم يأخذ حرف الجر نفسه.",
         "beispiele": [
           {
-            "de": "Der Guthabenzins hängt von der Zinsentwicklung ab.",
-            "ar": "فائدة الرصيد تعتمد على تطور أسعار الفائدة."
+            "de": "Die Bewerbung um die Stelle war erfolgreich.",
+            "ar": "التقدّم على الوظيفة كان ناجحًا."
           },
           {
-            "de": "Diese Bank verzichtet auf eine Kontoführungsgebühr.",
-            "ar": "هذا البنك يتنازل عن رسوم إدارة الحساب."
+            "de": "Die Freude auf die neue Aufgabe war groß.",
+            "ar": "كان الفرح بالمهمة الجديدة كبيرًا."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "einrichten",
-        "ich": "richte ein",
-        "du": "richtest ein",
-        "er": "richtet ein",
-        "wir": "richten ein",
-        "ihr": "richtet ein",
-        "sie": "richten ein"
+        "verb": "erfüllen",
+        "ich": "erfülle",
+        "du": "erfüllst",
+        "er": "erfüllt",
+        "wir": "erfüllen",
+        "ihr": "erfüllt",
+        "sie": "erfüllen"
       },
       {
-        "verb": "abbuchen",
-        "ich": "buche ab",
-        "du": "buchst ab",
-        "er": "bucht ab",
-        "wir": "buchen ab",
-        "ihr": "bucht ab",
-        "sie": "buchen ab"
+        "verb": "ausüben",
+        "ich": "übe aus",
+        "du": "übst aus",
+        "er": "übt aus",
+        "wir": "üben aus",
+        "ihr": "übt aus",
+        "sie": "üben aus"
       },
       {
-        "verb": "aufbewahren",
-        "ich": "bewahre auf",
-        "du": "bewahrst auf",
-        "er": "bewahrt auf",
-        "wir": "bewahren auf",
-        "ihr": "bewahrt auf",
-        "sie": "bewahren auf"
+        "verb": "beschäftigen",
+        "ich": "beschäftige",
+        "du": "beschäftigst",
+        "er": "beschäftigt",
+        "wir": "beschäftigen",
+        "ihr": "beschäftigt",
+        "sie": "beschäftigen"
       },
       {
-        "verb": "entfallen",
-        "ich": "entfalle",
-        "du": "entfällst",
-        "er": "entfällt",
-        "wir": "entfallen",
-        "ihr": "entfallt",
-        "sie": "entfallen"
+        "verb": "eingestehen",
+        "ich": "gestehe ein",
+        "du": "gestehst ein",
+        "er": "gesteht ein",
+        "wir": "gestehen ein",
+        "ihr": "gesteht ein",
+        "sie": "gestehen ein"
       }
     ],
     "fragen": [
       {
-        "q": "Eine regelmäßige, automatische Überweisung, die der Kunde selbst einrichtet, ist ein ___.",
+        "q": "Eine Anzeige, mit der eine Firma eine offene Stelle bekannt macht, ist eine ___.",
         "options": [
-          "Finanzierungsmodell",
-          "Dauerauftrag",
-          "Bankgeheimnis",
-          "Überweisungsbeleg"
+          "Stellenanzeige",
+          "Absage",
+          "Aufzählung",
+          "Einschränkung"
         ],
         "optionsAr": [
-          "نموذج تمويل",
-          "أمر دفع دائم",
-          "السرية المصرفية",
-          "إيصال تحويل"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Finanzierungsmodell هي خطة تمويل",
-          "",
-          "Bankgeheimnis هذا التزام البنك بحماية البيانات",
-          "Überweisungsbeleg هذا الإثبات الورقي"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Geld, das man für schlechte Zeiten oder Notfälle beiseitelegt, nennt man ___.",
-        "options": [
-          "Kontovollmacht",
-          "Kostensteigerung",
-          "Rücklage",
-          "Abhebung"
-        ],
-        "optionsAr": [
-          "توكيل بنكي",
-          "زيادة التكاليف",
-          "احتياطي مالي",
-          "سحب مالي"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Kontovollmacht تعني تفويضًا لشخص يستخدم الحساب",
-          "Kostensteigerung تعني ارتفاع الأسعار",
-          "",
-          "Abhebung تعني سحب مال من الحساب"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Pflicht der Bank, Daten der Kunden vertraulich zu behandeln, heißt ___.",
-        "options": [
-          "Bankgeheimnis",
-          "Rentenbeitrag",
-          "Sparplan",
-          "Zahlungsziel"
-        ],
-        "optionsAr": [
-          "السرية المصرفية",
-          "اشتراك التقاعد",
-          "خطة ادخار",
-          "موعد السداد"
+          "إعلان وظيفة",
+          "رفض",
+          "تعداد/سرد",
+          "تقييد"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Rentenbeitrag مال يُدفع للمعاش",
-          "Sparplan خطة للتحويش",
-          "Zahlungsziel آخر موعد للدفع"
+          "Absage هي الرفض بعد التقديم",
+          "Aufzählung هي السرد أو التعداد",
+          "Einschränkung هي التقييد"
         ],
         "typ": "wort"
       },
       {
-        "q": "Eine besonders schnelle Überweisung von einem Konto auf ein anderes heißt ___.",
+        "q": "Wer schon mehrere Jahre in seinem Beruf gearbeitet hat, bringt ___ mit.",
         "options": [
-          "Lastschrift",
-          "Eilüberweisung",
-          "Banknote",
-          "Kaufkraft"
+          "Berufserfahrung",
+          "Firmenkultur",
+          "Karriereplanung",
+          "Praktikumsbörse"
         ],
         "optionsAr": [
-          "خصم مباشر",
-          "تحويل عاجل",
-          "ورقة نقدية",
-          "القوة الشرائية"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Lastschrift تسحبه الجهة الدائنة",
-          "",
-          "Banknote هي النقود الورقية (نقدًا)",
-          "Kaufkraft قدرة النقود على الشراء"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Er legt Geld zurück, ___ der Zinssatz wieder gestiegen ist.",
-        "options": [
-          "zumal",
-          "deshalb",
-          "trotzdem",
-          "aber"
-        ],
-        "optionsAr": [
-          "خصوصًا وأنّ",
-          "لهذا",
-          "مع ذلك",
-          "لكن"
+          "خبرة مهنية",
+          "ثقافة الشركة",
+          "تخطيط مهني",
+          "بورصة التدريب"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الثلاثة الآخرون لا يفعلون ذلك",
-          "zumal تؤدي بالفعل إلى آخر الجملة الفرعية لتأكيد السبب",
-          "zumal تؤدي بالفعل إلى آخر الجملة الفرعية لتأكيد السبب"
+          "Firmenkultur تخص ثقافة الشركة لا خبرتك",
+          "Karriereplanung هي التخطيط",
+          "Praktikumsbörse سوق التدريب"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Ich halte eine gute Altersvorsorge ___ besonders wichtig.",
+        "q": "Wenn eine Bewerbung nicht angenommen wird, bekommt man eine ___.",
         "options": [
-          "als",
-          "über",
-          "für",
-          "von"
+          "Herausforderung",
+          "Absage",
+          "Erwartung",
+          "Ausweg"
         ],
         "optionsAr": [
-          "من/كـ",
-          "عن",
-          "لـ/باعتبارها",
-          "من"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "التعبير الثابت هو etwas für + Adjektiv halten",
-          "als لا تأتي مع halten هنا",
-          "",
-          "التعبير الثابت هو etwas für + Adjektiv halten"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die Gebühr entfällt, ___ man einen Sparplan abschließt.",
-        "options": [
-          "sondern",
-          "sodass",
-          "sofern",
-          "denn"
-        ],
-        "optionsAr": [
-          "بل",
-          "بحيث أن",
-          "بشرط أن",
-          "لأن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "sofern تعبّر عن الشرط وتؤدي بالفعل إلى آخر الجملة",
-          "sofern تعبّر عن الشرط وتؤدي بالفعل إلى آخر الجملة",
-          "",
-          "denn وsondern لا يغيران مكان الفعل"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Wie können laut Person B viele Gebühren bei ihrer Bank entfallen?",
-        "options": [
-          "Durch das Abheben von Bargeld",
-          "Durch einen festen Sparplan per Dauerauftrag",
-          "Durch einen neuen Kreditvertrag",
-          "Durch ein höheres Zahlungsziel"
-        ],
-        "optionsAr": [
-          "بسحب النقد",
-          "بإنشاء خطة ادخار ثابتة بأمر دفع دائم",
-          "بعقد قرض جديد",
-          "بمهلة سداد أطول"
+          "تحدٍّ",
+          "رفض",
+          "توقع",
+          "مخرج"
         ],
         "correct": 1,
         "whyWrong": [
-          "الحوار قال صراحةً Sofern du einen festen Sparplan per Dauerauftrag einrichtest",
+          "Herausforderung هي التحدي وليست نتيجة",
           "",
-          "الحوار قال صراحةً Sofern du einen festen Sparplan per Dauerauftrag einrichtest",
-          "الحوار قال صراحةً Sofern du einen festen Sparplan per Dauerauftrag einrichtest"
+          "Erwartung هي التوقع",
+          "Ausweg هو المخرج أو الحل البديل"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Eine Aufgabe, die viel Können verlangt, ist ___.",
+        "options": [
+          "lästig",
+          "anspruchsvoll",
+          "genügend",
+          "fachlich"
+        ],
+        "optionsAr": [
+          "مرهقة/مزعجة",
+          "متطلبة",
+          "كافٍ",
+          "مهني"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "lästig تصف الإزعاج لا مستوى الطلب",
+          "",
+          "genügend تعني كافيًا",
+          "fachlich تعني مهنيًا وليست مستوى الصعوبة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «verlässlich»?",
+        "options": [
+          "man kann sich auf die Person verlassen",
+          "die Person ist oft krank",
+          "die Person arbeitet sehr schnell",
+          "die Person ist neu im Team"
+        ],
+        "optionsAr": [
+          "يمكن الاعتماد على الشخص",
+          "الشخص كثير المرض",
+          "الشخص يعمل بسرعة كبيرة",
+          "الشخص جديد في الفريق"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "المرض لا علاقة له بالمعنى",
+          "السرعة ليست في المعنى",
+          "الجدة ليست في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn jemand zu viele Aufgaben hat und nicht mehr kann, ist er ___.",
+        "options": [
+          "kooperativ",
+          "überlastet",
+          "angestellt",
+          "verlässlich"
+        ],
+        "optionsAr": [
+          "تعاوني",
+          "مُرهَق فوق طاقته",
+          "موظف",
+          "موثوق"
+        ],
+        "correct": 1,
+        "whyWrong": [
+          "kooperativ تعني متعاونًا",
+          "",
+          "angestellt تعني موظفًا لا مرهقًا",
+          "verlässlich تعني موثوقًا"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was fehlt im Bewerbungsschreiben noch?",
+        "options": [
+          "eine genauere Beschreibung der Berufserfahrung",
+          "ein Foto",
+          "die Unterschrift des Chefs",
+          "ein Zeugnis der Schule"
+        ],
+        "optionsAr": [
+          "وصف أدق للخبرة المهنية",
+          "صورة شخصية",
+          "توقيع المدير",
+          "شهادة مدرسية"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الصورة لم تُذكر",
+          "توقيع المدير مستحيل في هذه المرحلة",
+          "الشهادة المدرسية لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wozu hat Person B den Online-Banking-Zugang aktiviert?",
+        "q": "Im ersten Dialog: Wie sieht B. eine Absage?",
         "options": [
-          "Um eine Kontovollmacht zu löschen",
-          "Um im Notfall eine Eilüberweisung zu senden",
-          "Um die Zinsentwicklung zu stoppen",
-          "Um Banknoten zu drucken"
+          "als Misserfolg ohne Ausweg",
+          "als Hinweis, der einen anderen Weg zeigt",
+          "als Grund aufzugeben",
+          "als Zeichen mangelnder Erfahrung"
         ],
         "optionsAr": [
-          "لمسح التوكيل",
-          "لإرسال تحويل عاجل في الطوارئ",
-          "لإيقاف الفائدة",
-          "لطباعة نقود ورقية"
+          "فشلًا بلا مخرج",
+          "إشارة تدل على طريق آخر",
+          "سببًا للاستسلام",
+          "دليلًا على نقص الخبرة"
         ],
         "correct": 1,
         "whyWrong": [
-          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار",
+          "B. يقول صراحة إنها ليست فشلًا",
           "",
-          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار",
-          "الثلاثة الآخرون غير منطقيين وغير موجودين في الحوار"
+          "لم يُطلب الاستسلام",
+          "لم تُذكر الخبرة هنا"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'entfallen' im Präsens?",
+        "q": "Im zweiten Dialog: Was ist B. heute am wichtigsten?",
         "options": [
-          "entfällt",
-          "entfällst",
-          "entfalle",
-          "entfallt"
+          "das Ansehen",
+          "ein lukratives Gehalt",
+          "ein gutes Arbeitsumfeld",
+          "eine schnelle Beförderung"
         ],
         "optionsAr": [
-          "يُلغى/يسقط (هو)",
-          "تُلغى (أنت)",
-          "ألغى (أنا)",
-          "تُلغَون (أنتم)"
+          "المكانة",
+          "راتب مجزٍ",
+          "بيئة عمل جيدة",
+          "ترقية سريعة"
+        ],
+        "correct": 2,
+        "whyWrong": [
+          "B. يقول «لا هذا ولا ذاك» عن المكانة والراتب",
+          "B. يستبعد الراتب أيضًا",
+          "",
+          "الترقية لم تُذكر"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was demotiviert B.?",
+        "options": [
+          "eine Einschränkung ohne Erklärung",
+          "ein langer Arbeitsweg",
+          "ein niedriges Gehalt",
+          "ein neues Team"
+        ],
+        "optionsAr": [
+          "تقييد بلا تفسير",
+          "طريق عمل طويل",
+          "راتب منخفض",
+          "فريق جديد"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "هذا تصريف du",
-          "هذا تصريف ich",
-          "مع er لازم إمالة a إلى ä"
+          "الطريق لم يُذكر",
+          "الراتب استُبعد سابقًا",
+          "الفريق الجديد لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
       }
     ]
   },
