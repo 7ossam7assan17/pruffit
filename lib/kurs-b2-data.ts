@@ -2736,477 +2736,447 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-07",
-    "slug": "b2-07-alltag-und-organisation-1",
+    "slug": "b2-07-zusammen-leben-2",
     "nummer": 7,
-    "titelAr": "الحياة اليومية والتنظيم (1)",
-    "titelDe": "Alltag und Organisation (1)",
+    "titelAr": "نعيش مع بعض (٢)",
+    "titelDe": "Zusammen leben (2)",
     "kern": [
-      "Gewohnheit",
+      "Flüchtling",
+      "Ausgrenzung",
+      "bedürftig",
       "Auswirkung",
-      "Wechselwirkung",
-      "Haltung",
-      "Überzeugung",
-      "Abwägung",
-      "Aufmerksamkeit",
-      "Erreichung",
-      "Einschränkung",
-      "Verteilung",
-      "Bereitschaft",
-      "Planungssicherheit",
-      "Alltagstauglichkeit",
-      "Anpassungsfähigkeit",
-      "Entscheidungsgrundlage",
-      "Lösungsraum",
-      "Zeitfenster",
-      "Zielsetzung",
-      "Handlungsbedarf",
-      "Umbruchphase"
+      "Grundlage",
+      "gesundheitlich",
+      "Fördermaßnahme",
+      "Hausrat",
+      "Bettzeug",
+      "Kleiderausgabe",
+      "Kleiderladen",
+      "Aufruf",
+      "Gebühr",
+      "ausreichen",
+      "erwerben",
+      "existieren",
+      "anbringen",
+      "aufbereiten",
+      "erschreckend",
+      "Gewaltübergriff"
     ],
     "extra": [
-      "Fristverlängerung",
-      "Terminverschiebung",
-      "Terminslot",
-      "Vorlaufzeit",
-      "Ersatzliste",
-      "Dringlichkeit",
-      "Absage",
-      "Zusage",
-      "Wiedervorlage",
-      "Pünktlichkeit"
+      "Gelände",
+      "Wahl",
+      "Bestellung",
+      "Kleidungsstück",
+      "gebraucht",
+      "akut",
+      "ausmachen",
+      "gedacht",
+      "erstrebenswert",
+      "Kosten"
     ],
     "dialoge": [
       {
-        "titelDe": "Alltag und Organisation (1)",
-        "titelAr": "الحوار ١ — تنظيم اليوم",
+        "titelDe": "Die Kleiderausgabe",
+        "titelAr": "الحوار ١ — توزيع الملابس",
         "bild": "/szenen/b2-07a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Durch die ständige Umbruchphase im Team ist unsere Planungssicherheit deutlich gesunken.",
-          "ar": "بسبب مرحلة التحول المستمرة في الفريق، ثبات التخطيط عندنا قلّ بوضوح."
-        },
-        {
-          "speaker": "B",
-          "de": "Da hast du recht! Ohne ein klares Zeitfenster besteht akuter Handlungsbedarf bei der Verteilung der Aufgaben.",
-          "ar": "أنت محق! من غير فترة زمنية واضحة هناك حاجة ملحة للتصرف في توزيع المهام."
-        },
-        {
-          "speaker": "A",
-          "de": "Ich habe deshalb eine kurze Terminverschiebung vorgeschlagen, obwohl die Dringlichkeit eigentlich hoch ist.",
-          "ar": "لهذا السبب اقترحت تأجيلًا قصيرًا للموعد، رغم أن الاستعجال عالٍ فعلًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Eine Fristverlängerung würde uns auch helfen, sofern die Kunden ihre Zusage heute noch schicken.",
-          "ar": "تمديد المهلة سيساعدنا أيضًا، بشرط أن يرسل العملاء موافقتهم اليوم."
-        },
-        {
-          "speaker": "A",
-          "de": "Und falls eine unerwartete Absage kommt, greifen wir einfach auf unsere Ersatzliste zurück.",
-          "ar": "ولو جاء إلغاء غير متوقع، سنرجع ببساطة إلى قائمة البدائل لدينا."
-        },
-        {
-          "speaker": "B",
-          "de": "Das beweist echte Anpassungsfähigkeit! Welche Zielsetzung verfolgen wir eigentlich im nächsten Monat?",
-          "ar": "هذا يثبت قدرة حقيقية على التكيف! ما الهدف الذي نسعى إليه أصلًا الشهر القادم؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Eine sorgfältige Abwägung zeigt, dass Qualität und Pünktlichkeit die beste Entscheidungsgrundlage sind.",
-          "ar": "الموازنة الدقيقة تبيّن أن الجودة والالتزام بالمواعيد هما أفضل أساس للقرار."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt, diese Haltung hat auch eine positive Auswirkung auf die Aufmerksamkeit der ganzen Gruppe.",
-          "ar": "صحيح، هذا الموقف له أيضًا تأثير إيجابي على انتباه المجموعة كلها."
-        },
-        {
-          "speaker": "A",
-          "de": "Wichtig ist nur, dass wir die Vorlaufzeit bei jedem neuen Terminslot nicht unterschätzen.",
-          "ar": "المهم فقط إننا ما نستهينش بفترة التحضير المسبقة في كل موعد متاح جديد."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Ich lege das Projekt direkt auf Wiedervorlage für Montag, sodass wir den Lösungsraum gemeinsam prüfen.",
-          "ar": "بالضبط! سأضع المشروع فورًا في قائمة المتابعة ليوم الاثنين لنفحص مساحة الحلول معًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Super, die Wechselwirkung zwischen guter Gewohnheit und klarer Struktur ist wirklich nicht zu übersehen.",
-          "ar": "ممتاز، التفاعل المتبادل بين العادة الكويسة والتنظيم الواضح فعلاً ما يتنكرش."
-        },
+          {
+            "speaker": "A",
+            "de": "Wir haben einen Aufruf gestartet: Jeder kann gebrauchte Kleidung abgeben, die noch in Ordnung ist.",
+            "ar": "أطلقنا نداءً: كل واحد يقدر يسلّم ملابس مستعملة لسه حالتها كويسة."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wer bekommt die Sachen? Nur Flüchtlinge oder auch andere bedürftige Menschen?",
+            "ar": "ومين اللي بياخد الحاجات؟ اللاجئين بس ولا كمان ناس محتاجة تانية؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Alle, die wenig haben. Die Ausgrenzung beginnt oft schon bei der Kleidung: Wer anders aussieht, wird anders behandelt.",
+            "ar": "كل اللي معاهم قليل. الإقصاء بيبدأ غالبًا من الملابس: اللي شكله مختلف بيتعامل بشكل مختلف."
+          },
+          {
+            "speaker": "B",
+            "de": "Was ist mit Möbeln und Hausrat? Nehmen Sie auch Bettzeug an?",
+            "ar": "وإيه عن الأثاث وأدوات البيت؟ بتقبلوا فرش وأغطية كمان؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ja, aber nur, was man aufbereiten kann. Kaputte Sachen auszusortieren ist Teil der Arbeit.",
+            "ar": "أيوه، بس اللي يمكن تجهيزه وإصلاحه. فرز الحاجات التالفة جزء من الشغل."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wie finanziert ihr das? Reicht die Gebühr für die Bestellung?",
+            "ar": "وإزاي بتموّلوا ده؟ هل الرسوم على الطلبات كافية؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Nein, sie reicht nicht aus. Wir leben von Spenden, und die gesundheitliche Versorgung ist das Schwierigste.",
+            "ar": "لا، مش كافية. إحنا بنعيش على التبرعات، والرعاية الصحية هي أصعب حاجة."
+          }
         ]
       },
       {
-        "titelDe": "Der Tagesplan",
-        "titelAr": "الحوار ٢ — خطة اليوم",
+        "titelDe": "Was ein Projekt ändern kann",
+        "titelAr": "الحوار ٢ — إيه اللي يقدر مشروع يغيّره",
         "bild": "/szenen/b2-07b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Wie organisierst du deinen Tag?",
-          "ar": "كيف تنظّم يومك؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Morgens die wichtigen Aufgaben, nachmittags Termine.",
-          "ar": "الصباح المهام المهمة، وبعد الظهر المواعيد."
-        },
-        {
-          "speaker": "A",
-          "de": "Und wenn etwas dazwischenkommt?",
-          "ar": "ولو حدث شيء في النص؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Dann verschiebe ich das Unwichtige.",
-          "ar": "إذن أؤجل ما ليس مهمًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Schaffst du alles?",
-          "ar": "هل تنجز كل شيء؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nicht immer, aber ich plane Puffer ein.",
-          "ar": "ليس دائمًا، لكنني أترك وقتًا احتياطيًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Das sollte ich auch versuchen.",
-          "ar": "يجب أن أجرب هذا أنا أيضًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Fang mit einer Liste an.",
-          "ar": "ابدأ بقائمة."
-        },
+          {
+            "speaker": "A",
+            "de": "Der Bericht zeigt die Auswirkung des Projekts: mehr Kontakte, weniger Angst, bessere Sprache.",
+            "ar": "التقرير بيبيّن أثر المشروع: تواصل أكتر، خوف أقل، ولغة أفضل."
+          },
+          {
+            "speaker": "B",
+            "de": "Das klingt erstrebenswert. Aber was ist die Grundlage für solche Zahlen?",
+            "ar": "ده يبان هدفًا مرغوبًا. لكن إيه أساس الأرقام دي؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Befragungen und Gespräche. Die Fördermaßnahme läuft seit zwei Jahren und wird wissenschaftlich begleitet.",
+            "ar": "استبيانات ومقابلات. برنامج الدعم شغال من سنتين وبيتابعه فريق علمي."
+          },
+          {
+            "speaker": "B",
+            "de": "Und die Probleme? Man hört von Diebstahl und Gewaltübergriffen auf dem Gelände.",
+            "ar": "والمشاكل؟ بنسمع عن سرقات واعتداءات في المكان."
+          },
+          {
+            "speaker": "A",
+            "de": "Das ist erschreckend, ja. Aber ohne das Projekt würden diese Menschen ganz allein existieren.",
+            "ar": "ده مرعب فعلًا. لكن من غير المشروع، الناس دي كانت هتعيش لوحدها خالص."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann muss man die Sicherheit verbessern, nicht das Projekt beenden.",
+            "ar": "يبقى لازم نحسّن الأمان، مش نوقف المشروع."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب sein + zu + Infinitiv في B2 يعطي معنى المبني للمجهول (ممكن/لازم يُعمل).",
+        "punktAr": "الجملة الوصفية بعد «alles/nichts/etwas» تأخذ was، وبعد «der/die/das» تأخذ الأداة المطابقة.",
         "beispiele": [
           {
-            "de": "Die Wechselwirkung ist nicht zu übersehen.",
-            "ar": "التفاعل المتبادل لا يمكن تجاهله."
+            "de": "Alles, was man noch tragen kann, wird angenommen.",
+            "ar": "كل ما يمكن لبسه بعد يُقبل."
           },
           {
-            "de": "Die Dringlichkeit dieser Aufgabe ist sofort zu erkennen.",
-            "ar": "استعجال هذه المهمة ظاهر فورًا."
+            "de": "Die Menschen, die hier Hilfe bekommen, kommen aus vielen Ländern.",
+            "ar": "الناس الذين يحصلون على مساعدة هنا يأتون من بلاد كثيرة."
           }
         ]
       },
       {
-        "punktAr": "الفعل zurückgreifen على حرف الجر auf + Akkusativ معناه يرجع يستعين بحاجة أو خطة بديلة.",
+        "punktAr": "um … zu + مصدر للتعبير عن الهدف، وتُستخدم حين يكون الفاعل واحدًا في الجملتين.",
         "beispiele": [
           {
-            "de": "Bei einer Absage greifen wir auf die Ersatzliste zurück.",
-            "ar": "عند الإلغاء نلجأ إلى قائمة البدائل."
+            "de": "Viele helfen mit, um die Ausgrenzung zu verringern.",
+            "ar": "كثيرون يساعدون لتقليل الإقصاء."
           },
           {
-            "de": "Er greift oft auf alte Gewohnheiten zurück.",
-            "ar": "هو يرجع كثيرًا إلى عاداته القديمة."
+            "de": "Man sortiert die Kleidung, um sie besser aufbereiten zu können.",
+            "ar": "يفرز المرء الملابس ليكون قادرًا على تجهيزها أفضل."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Auswirkung (تأثير نتيجة شيء)، وWechselwirkung (تفاعل متبادل بين شيئين).",
+        "punktAr": "الأسماء المركبة تحمل جنس آخر جزء فيها: die Kleiderausgabe، der Hausrat، das Bettzeug.",
         "beispiele": [
           {
-            "de": "Die Änderung hat eine direkte Auswirkung auf uns.",
-            "ar": "للتغيير تأثير مباشر علينا."
+            "de": "Die Kleiderausgabe öffnet jeden Dienstag.",
+            "ar": "توزيع الملابس يفتح كل ثلاثاء."
           },
           {
-            "de": "Es gibt eine enge Wechselwirkung zwischen Zeit und Qualität.",
-            "ar": "هناك تفاعل وثيق بين الوقت والجودة."
+            "de": "Der Hausrat wird in Regalen sortiert.",
+            "ar": "أدوات البيت تُرتّب على الرفوف."
           }
         ]
       },
       {
-        "punktAr": "كلمات التنظيم مثل Fristverlängerung (تمديد مهلة)، وVorlaufzeit (مدة التحضير المسبق)، وWiedervorlage (المتابعة اللاحقة) أساسية في رسائل B2.",
+        "punktAr": "würde + مصدر للتعبير عن نتيجة افتراضية، مع wenn في الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Ich bitte um eine kurze Fristverlängerung.",
-            "ar": "أطلب تمديد قصير للمهلة."
+            "de": "Ohne das Projekt würden diese Menschen ganz allein existieren.",
+            "ar": "من دون المشروع، كان هؤلاء الناس سيعيشون وحدهم تمامًا."
           },
           {
-            "de": "Das Dokument liegt auf Wiedervorlage für Freitag.",
-            "ar": "المستند في قائمة المتابعة ليوم الجمعة."
+            "de": "Wenn die Spenden ausblieben, würde die Ausgabe schließen.",
+            "ar": "لو توقفت التبرعات، لأُغلق التوزيع."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "vorschlagen",
-        "ich": "schlage vor",
-        "du": "schlägst vor",
-        "er": "schlägt vor",
-        "wir": "schlagen vor",
-        "ihr": "schlagt vor",
-        "sie": "schlagen vor"
+        "verb": "erwerben",
+        "ich": "erwerbe",
+        "du": "erwirbst",
+        "er": "erwirbt",
+        "wir": "erwerben",
+        "ihr": "erwerbt",
+        "sie": "erwerben"
       },
       {
-        "verb": "zurückgreifen",
-        "ich": "greife zurück",
-        "du": "greifst zurück",
-        "er": "greift zurück",
-        "wir": "greifen zurück",
-        "ihr": "greift zurück",
-        "sie": "greifen zurück"
+        "verb": "ausreichen",
+        "ich": "reiche aus",
+        "du": "reichst aus",
+        "er": "reicht aus",
+        "wir": "reichen aus",
+        "ihr": "reicht aus",
+        "sie": "reichen aus"
       },
       {
-        "verb": "unterschätzen",
-        "ich": "unterschätze",
-        "du": "unterschätzt",
-        "er": "unterschätzt",
-        "wir": "unterschätzen",
-        "ihr": "unterschätzt",
-        "sie": "unterschätzen"
+        "verb": "anbringen",
+        "ich": "bringe an",
+        "du": "bringst an",
+        "er": "bringt an",
+        "wir": "bringen an",
+        "ihr": "bringt an",
+        "sie": "bringen an"
       },
       {
-        "verb": "verfolgen",
-        "ich": "verfolge",
-        "du": "verfolgst",
-        "er": "verfolgt",
-        "wir": "verfolgen",
-        "ihr": "verfolgt",
-        "sie": "verfolgen"
+        "verb": "aufbereiten",
+        "ich": "bereite auf",
+        "du": "bereitest auf",
+        "er": "bereitet auf",
+        "wir": "bereiten auf",
+        "ihr": "bereitet auf",
+        "sie": "bereiten auf"
       }
     ],
     "fragen": [
       {
-        "q": "Die Zeitspanne, die man zur Vorbereitung vor einem Ereignis braucht, heißt ___.",
+        "q": "Wer sein Land aus Angst vor Krieg verlassen musste, ist ein ___.",
         "options": [
-          "Haltung",
-          "Vorlaufzeit",
-          "Gewohnheit",
-          "Zielsetzung"
+          "Flüchtling",
+          "Aufruf",
+          "Gebühr",
+          "Hausrat"
         ],
         "optionsAr": [
-          "موقف/اتجاه",
-          "مدة التحضير المسبق",
-          "عادة",
-          "تحديد الأهداف"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Haltung تعني موقفًا أو طريقة تفكير",
-          "",
-          "Gewohnheit تعني عادة متكررة",
-          "Zielsetzung تعني رسم الهدف"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn man mehr Zeit für eine Aufgabe braucht, bittet man um eine ___.",
-        "options": [
-          "Einschränkung",
-          "Absage",
-          "Fristverlängerung",
-          "Umbruchphase"
-        ],
-        "optionsAr": [
-          "تقييد/تحديد",
-          "إلغاء/اعتذار",
-          "تمديد المهلة",
-          "مرحلة تحول"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Einschränkung تعني وضع قيود",
-          "Absage تعني رفضًا أو إلغاء",
-          "",
-          "Umbruchphase تعني فترة تغيرات كبيرة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Fähigkeit, sich schnell auf neue Situationen einzustellen, nennt man ___.",
-        "options": [
-          "Anpassungsfähigkeit",
-          "Aufmerksamkeit",
-          "Pünktlichkeit",
-          "Dringlichkeit"
-        ],
-        "optionsAr": [
-          "القدرة على التكيف",
-          "الانتباه",
-          "الالتزام بالمواعيد",
-          "الاستعجال/الأهمية القصوى"
+          "لاجئ",
+          "نداء",
+          "رسم",
+          "أدوات منزلية"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Aufmerksamkeit تعني التركيز",
-          "Pünktlichkeit تعني أن تصل في موعدك",
-          "Dringlichkeit تعني شيئًا عاجلًا"
+          "Aufruf هو النداء أو الدعوة",
+          "Gebühr هو الرسم المالي",
+          "Hausrat هي الأدوات المنزلية"
         ],
         "typ": "wort"
       },
       {
-        "q": "Der gegenseitige Einfluss zwischen zwei Faktoren heißt ___.",
+        "q": "Wenn eine Gruppe von der Gesellschaft ausgeschlossen wird, spricht man von ___.",
         "options": [
-          "Bereitschaft",
-          "Überzeugung",
-          "Verteilung",
-          "Wechselwirkung"
+          "Ausgrenzung",
+          "Grundlage",
+          "Auswirkung",
+          "Bestellung"
         ],
         "optionsAr": [
-          "استعداد",
-          "قناعة",
-          "توزيع",
-          "تفاعل متبادل"
+          "إقصاء",
+          "أساس",
+          "أثر",
+          "طلب"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Bereitschaft تعني قبولًا أو استعدادًا",
-          "Überzeugung تعني إيمانًا بفكرة",
-          "Verteilung تعني تقسيم المهام أو الأشياء",
-          ""
+          "",
+          "Grundlage هي الأساس",
+          "Auswirkung هي النتيجة أو الأثر",
+          "Bestellung هي الطلب"
         ],
         "typ": "wort"
       },
       {
-        "q": "Dieser wichtige Fehler ist auf keinen Fall ___.",
+        "q": "Wer wenig Geld hat und Hilfe braucht, ist ___.",
         "options": [
-          "übergesehen",
-          "übersehen zu",
-          "überseht",
-          "zu übersehen"
+          "bedürftig",
+          "erschreckend",
+          "akut",
+          "gebraucht"
         ],
         "optionsAr": [
-          "التصريف الثالث",
-          "ترتيب خاطئ",
-          "مضارع",
-          "يمكن تجاهله (sein + zu + Inf.)"
+          "محتاج",
+          "مرعب",
+          "عاجل",
+          "مستعمل"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
-          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
-          "في تركيب sein + zu + Infinitiv تأتي zu قبل المصدر مباشرة",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Bei einer Absage greifen wir sofort ___ die Ersatzliste zurück.",
-        "options": [
-          "von",
-          "bei",
-          "mit",
-          "auf"
-        ],
-        "optionsAr": [
-          "من",
-          "عند",
-          "مع",
-          "إلى/على (مع zurückgreifen)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
-          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
-          "الفعل zurückgreifen يأخذ دائمًا auf + Akkusativ",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Er schlug eine Terminverschiebung vor, ___ die Dringlichkeit sehr hoch war.",
-        "options": [
-          "trotzdem",
-          "obwohl",
-          "deshalb",
-          "damit"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "رغم أن",
-          "لهذا",
-          "لكي"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "المعنى تناقض والفعل في الآخر فالمناسب obwohl",
           "",
-          "المعنى تناقض والفعل في الآخر فالمناسب obwohl",
-          "المعنى تناقض والفعل في الآخر فالمناسب obwohl"
+          "erschreckend تصف شيئًا مخيفًا",
+          "akut تعني عاجلًا أو حادًا",
+          "gebraucht تعني مستعملًا"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Was passiert laut Person A, falls eine unerwartete Absage kommt?",
+        "q": "Was bedeutet «etwas aufbereiten»?",
         "options": [
-          "Sie verlängern die Pause",
-          "Sie stoppen das ganze Projekt",
-          "Sie greifen auf die Ersatzliste zurück",
-          "Sie streichen die Zielsetzung"
+          "etwas reinigen und wieder benutzbar machen",
+          "etwas wegwerfen",
+          "etwas teuer verkaufen",
+          "etwas verstecken"
         ],
         "optionsAr": [
-          "يطيلون الراحة",
-          "يوقفون المشروع كله",
-          "يرجعون إلى قائمة البدائل",
-          "يلغون الهدف"
+          "تنظيفه وإعادة تجهيزه للاستخدام",
+          "رميه",
+          "بيعه بغالي",
+          "إخفاؤه"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً greifen wir einfach auf unsere Ersatzliste zurück",
-          "الحوار قال صراحةً greifen wir einfach auf unsere Ersatzliste zurück",
           "",
-          "الحوار قال صراحةً greifen wir einfach auf unsere Ersatzliste zurück"
+          "الرمي عكس المعنى",
+          "البيع ليس في المعنى",
+          "الإخفاء ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn Geld oder Vorräte genug sind, ___ sie.",
+        "options": [
+          "reichen aus",
+          "bringen an",
+          "erwerben",
+          "existieren"
+        ],
+        "optionsAr": [
+          "تكفي",
+          "تُعلّق",
+          "يكتسب",
+          "توجد"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "anbringen تعني التعليق أو التركيب",
+          "erwerben تعني الاكتساب",
+          "existieren تعني الوجود"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Eine Summe, die man für eine Leistung bezahlt, ist eine ___.",
+        "options": [
+          "Gebühr",
+          "Grundlage",
+          "Wahl",
+          "Auswirkung"
+        ],
+        "optionsAr": [
+          "رسم",
+          "أساس",
+          "اختيار",
+          "أثر"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Grundlage هي الأساس",
+          "Wahl هي الاختيار",
+          "Auswirkung هي الأثر"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Wer bekommt die Kleidung?",
+        "options": [
+          "alle, die wenig haben",
+          "nur die Mitarbeiter",
+          "nur Familien mit Kindern",
+          "nur Studierende"
+        ],
+        "optionsAr": [
+          "كل من معه قليل",
+          "الموظفون فقط",
+          "الأسر التي لديها أطفال فقط",
+          "الطلاب فقط"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الموظفون لم يُذكروا",
+          "الأسر لم تُذكر",
+          "الطلاب لم يُذكرون"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wofür legt Person B das Projekt auf Wiedervorlage?",
+        "q": "Im ersten Dialog: Was ist laut A. das Schwierigste?",
         "options": [
-          "Für den Urlaub",
-          "Für Montag",
-          "Für gestern",
-          "Für nächsten Monat"
+          "die gesundheitliche Versorgung",
+          "die Kleiderausgabe",
+          "der Aufruf",
+          "die Bestellung"
         ],
         "optionsAr": [
-          "للإجازة",
-          "ليوم الاثنان",
-          "لامبارح",
-          "للشهر القادم"
+          "الرعاية الصحية",
+          "توزيع الملابس",
+          "النداء",
+          "الطلب"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال على Wiedervorlage für Montag",
           "",
-          "الحوار قال على Wiedervorlage für Montag",
-          "الحوار قال على Wiedervorlage für Montag"
+          "التوزيع جزء من العمل وليس الأصعب",
+          "النداء بدأ بالفعل",
+          "الطلب ليس الأصعب"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'vorschlagen' im Präsens?",
+        "q": "Im zweiten Dialog: Worauf beruhen die Zahlen im Bericht?",
         "options": [
-          "schlagt vor",
-          "schlage vor",
-          "schlägst vor",
-          "schlägt vor"
+          "auf Befragungen und Gesprächen",
+          "auf Schätzungen",
+          "auf Zeitungsartikeln",
+          "auf Angaben der Stadt"
         ],
         "optionsAr": [
-          "تقترحون (أنتم)",
-          "أقترح (أنا)",
-          "تقترح (أنت)",
-          "يقترح (هو)"
+          "على استبيانات ومقابلات",
+          "على تقديرات",
+          "على مقالات صحفية",
+          "على بيانات البلدية"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "مع er لازم إمالة a إلى ä",
-          "هذا تصريف ich",
-          "هذا تصريف du",
-          ""
+          "",
+          "التقديرات لم تُذكر",
+          "المقالات لم تُذكر",
+          "البلدية لم تُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was fordert B. am Ende?",
+        "options": [
+          "die Sicherheit zu verbessern",
+          "das Projekt zu beenden",
+          "mehr Spenden zu sammeln",
+          "das Gelände zu schließen"
+        ],
+        "optionsAr": [
+          "تحسين الأمان",
+          "إنهاء المشروع",
+          "جمع تبرعات أكثر",
+          "إغلاق المكان"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "B. يقول صراحة إن المشروع لا يجب أن يُنهى",
+          "التبرعات لم تُذكر هنا",
+          "الإغلاق عكس ما يطلبه"
+        ],
+        "typ": "dialog"
       }
     ]
   },
