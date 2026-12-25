@@ -5382,477 +5382,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-13",
-    "slug": "b2-13-haushalt-und-reparatur-1",
+    "slug": "b2-13-kulturwelten-2",
     "nummer": 13,
-    "titelAr": "البيت والصيانة (1)",
-    "titelDe": "Haushalt und Reparatur (1)",
+    "titelAr": "عوالم الثقافة (٢)",
+    "titelDe": "Kulturwelten (2)",
     "kern": [
-      "Rauchmelder",
-      "Wasserzähler",
-      "Dichtung",
-      "Durchlauferhitzer",
-      "Ausstattung",
-      "Wartung",
-      "Instandhaltung",
-      "Energieeffizienz",
-      "Ersatzteil",
-      "Haushaltsbudget",
-      "Reparaturfreundlichkeit",
-      "Energieeffizienzklasse",
-      "Wohnkomfort",
-      "Schraubenzieher",
-      "Zange",
-      "Bohrmaschine",
-      "Wasserwaage",
-      "Maßband",
-      "Säge",
-      "Schraubenschlüssel"
+      "Gemälde",
+      "Kunstraub",
+      "Lösegeld",
+      "Bande",
+      "Einbruch",
+      "gestehen",
+      "erpressen",
+      "Erpressung",
+      "ausrauben",
+      "entführen",
+      "glaubhaft",
+      "aufsehenerregend",
+      "verdächtigen",
+      "Hinweis",
+      "Aufklärung",
+      "Gericht",
+      "zittern",
+      "aushalten",
+      "Banktresor",
+      "filmreif"
     ],
     "extra": [
-      "Inbusschlüssel",
-      "Klebeband",
-      "Dübelloch",
-      "Werkzeugkoffer",
-      "Reinigungsmittel",
-      "Schwamm",
-      "Mikrofasertuch",
-      "Wischmopp",
-      "Staubwedel",
-      "Spülmittel"
+      "Notizblock",
+      "Goldbarren",
+      "Juweliergeschäft",
+      "Gänsehaut",
+      "Vorwarnung",
+      "schlagartig",
+      "schwitzen",
+      "knurren",
+      "heiter",
+      "hinsehen"
     ],
     "dialoge": [
       {
-        "titelDe": "Haushalt und Reparatur (1)",
-        "titelAr": "الحوار ١ — تصليح",
+        "titelDe": "Nach dem Einbruch im Museum",
+        "titelAr": "الحوار ١ — بعد السرقة في المتحف",
         "bild": "/szenen/b2-13a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du bemerkt, dass der Durchlauferhitzer im Bad nicht mehr richtig heizt?",
-          "ar": "هل لاحظت أن السخان الفوري في الحمام لم يعد يسخّن جيدًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, wahrscheinlich muss nur eine alte Dichtung ersetzt werden, obwohl die letzte Wartung noch nicht lange her ist.",
-          "ar": "نعم، غالبًا مجرد جلدة/عازل قديم يحتاج إلى تبديل، رغم أن آخر صيانة ليست من زمن بعيد."
-        },
-        {
-          "speaker": "A",
-          "de": "Gut, dass wir einen gut sortierten Werkzeugkoffer mit Schraubenzieher, Zange und Schraubenschlüssel haben!",
-          "ar": "جيد أن لدينا صندوق عدة مرتب يحتوي على مفك وزرجينة ومفتاح ربط!"
-        },
-        {
-          "speaker": "B",
-          "de": "Für die neue Lampe brauchen wir außerdem die Bohrmaschine, eine Wasserwaage und das Maßband.",
-          "ar": "للمبة الجديدة سنحتاج أيضًا المثقاب وميزان الماء وشريط القياس."
-        },
-        {
-          "speaker": "A",
-          "de": "Pass beim Bohren auf, damit das Dübelloch nicht zu groß wird und kein Kabel getroffen wird!",
-          "ar": "احرص وأنت تثقب ألا يكبر ثقب المثقاب كثيرًا وألا تضرب أي سلك!"
-        },
-        {
-          "speaker": "B",
-          "de": "Natürlich! Ich nutze danach das Klebeband und prüfe auch gleich den Wasserzähler und den Rauchmelder.",
-          "ar": "طبعًا! سأستخدم بعدها اللاصق وأراجع في المناسبة عداد الماء وكاشف الدخان."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf die regelmäßige Instandhaltung und Energieeffizienz sollte man wirklich achten, um das Haushaltsbudget zu schonen.",
-          "ar": "يجب حقًا أن يهتم الشخص بالصيانة الدورية وكفاءة الطاقة ليحافظ على ميزانية البيت."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt! Beim Kauf neuer Geräte schaue ich inzwischen zuerst auf die Energieeffizienzklasse und die Reparaturfreundlichkeit.",
-          "ar": "صح! وقت شراء الأجهزة الجديدة بقيت أبص الأول على فئة كفاءة الطاقة وسهولة التصليح."
-        },
-        {
-          "speaker": "A",
-          "de": "Hast du für den Schrank noch einen passenden Inbusschlüssel oder eine kleine Säge?",
-          "ar": "هل معك للخزانة ما زال مفتاح ألن مناسب أم منشار صغير؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, beides liegt unten. Und nach dem Arbeiten machen wir mit Schwamm, Mikrofasertuch und Wischmopp sauber.",
-          "ar": "نعم، الاثنان في الأسفل. وبعد العمل سننظف بإسفنجة وفوطة ميكروفايبر وممسحة."
-        },
-        {
-          "speaker": "A",
-          "de": "Perfekt! Ein bisschen Spülmittel und ein mildes Reinigungsmittel reichen dann völlig aus.",
-          "ar": "مثالي! قليل من صابون الأطباق ومنظف خفيف سيكفيان عند ذلك تمامًا."
-        },
+          {
+            "speaker": "A",
+            "de": "Der Einbruch war aufsehenerregend: Zwei Gemälde fehlen, und niemand hat etwas gehört.",
+            "ar": "السرقة كانت لافتة: لوحتين ناقصين، ومحدش سمع حاجة."
+          },
+          {
+            "speaker": "B",
+            "de": "Wir haben einen Hinweis auf dem Notizblock gefunden. Der Wachmann ist verdächtig.",
+            "ar": "لقينا دليل على المفكرة. حارس الأمن مشكوك فيه."
+          },
+          {
+            "speaker": "A",
+            "de": "Ist seine Aussage glaubhaft? Er zittert am ganzen Körper.",
+            "ar": "كلامه موثوق؟ هو بيرتجف في جسمه كله."
+          },
+          {
+            "speaker": "B",
+            "de": "Das kann Angst sein. Er muss die Befragung noch aushalten, dann sehen wir mehr.",
+            "ar": "ده ممكن يكون خوف. لازم يستحمل التحقيق لآخره، وبعدها هنشوف."
+          },
+          {
+            "speaker": "A",
+            "de": "Und wenn er den Kunstraub gesteht?",
+            "ar": "ولو اعترف بسرقة الأعمال الفنية؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Dann übernimmt das Gericht den Fall. Die Aufklärung dauert trotzdem Wochen.",
+            "ar": "يبقى المحكمة تاخد القضية. وكشف الحقيقة بياخد أسابيع برضه."
+          }
         ]
       },
       {
-        "titelDe": "Der tropfende Wasserhahn",
-        "titelAr": "الحوار ٢، الحنفية تقطر",
+        "titelDe": "Eine Erpressung mit Lösegeld",
+        "titelAr": "الحوار ٢ — ابتزاز بفدية",
         "bild": "/szenen/b2-13b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Der Wasserhahn tropft schon wieder.",
-          "ar": "الحنفية تقطر مرة أخرى."
-        },
-        {
-          "speaker": "B",
-          "de": "Hast du den Handwerker angerufen?",
-          "ar": "كلمت الفني؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, er kommt am Donnerstag.",
-          "ar": "نعم، سيأتي الخميس."
-        },
-        {
-          "speaker": "B",
-          "de": "Kostet das viel?",
-          "ar": "هل سيكلف هذا كثيرًا؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Etwa achtzig Euro plus Material.",
-          "ar": "حوالي ثمانين يورو زائد الخامات."
-        },
-        {
-          "speaker": "B",
-          "de": "Vielleicht ist nur die Dichtung alt.",
-          "ar": "يمكن الجوان فقط قديم."
-        },
-        {
-          "speaker": "A",
-          "de": "Das hoffe ich auch.",
-          "ar": "هذا ما أتمناه."
-        },
-        {
-          "speaker": "B",
-          "de": "Sonst lohnt sich ein neuer Hahn.",
-          "ar": "وإلا فحنفية جديدة أوفر."
-        },
+          {
+            "speaker": "A",
+            "de": "Die Bande hat den Sohn eines Juweliers entführt und fordert Lösegeld.",
+            "ar": "العصابة خطفت ابن صائغ مجوهرات وبتطلب فدية."
+          },
+          {
+            "speaker": "B",
+            "de": "Sie erpressen die Familie seit drei Tagen. Das ist keine gewöhnliche Erpressung.",
+            "ar": "بيبتزّوا العيلة من تلات أيام. ده مش ابتزاز عادي."
+          },
+          {
+            "speaker": "A",
+            "de": "Warum sagt die Familie nichts? Sie könnten die Polizei rufen.",
+            "ar": "العيلة ساكتة ليه؟ كانوا يقدروا يكلّموا الشرطة."
+          },
+          {
+            "speaker": "B",
+            "de": "Weil die Täter gedroht haben. Die Angst ist filmreif, aber sie lähmt jede Entscheidung.",
+            "ar": "لأن الجناة هدّدوا. الخوف زي فيلم، بس بيشلّ أي قرار."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Banktresore? Wurden sie auch ausgeraubt?",
+            "ar": "وخزائن البنك؟ اتسرقت هي كمان؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Nein, nur das Juweliergeschäft. Die Täter haben Goldbarren mitgenommen.",
+            "ar": "لأ، محل المجوهرات بس. الجناة خدوا سبائك دهب."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة damit توضح الغرض، ومع المبني للمجهول (kein Kabel getroffen wird) تدل على هدف وقائي.",
+        "punktAr": "المبني للمجهول في التام: ist/sind + Partizip II + worden — للتأكيد على النتيجة.",
         "beispiele": [
           {
-            "de": "Ich messe mit dem Maßband, damit es genau passt.",
-            "ar": "أقيس بشريط القياس لتكون مضبوطة بالضبط."
+            "de": "Zwei Gemälde sind in der Nacht gestohlen worden.",
+            "ar": "لوحتين اتسرقوا في الليل."
           },
           {
-            "de": "Achte beim Bohren auf, damit keine Leitung beschädigt wird.",
-            "ar": "احرص وأنت تثقب ألا يتضرر أي سلك."
+            "de": "Der Fall ist inzwischen aufgeklärt worden.",
+            "ar": "القضية اتكشفت في الآخر."
           }
         ]
       },
       {
-        "punktAr": "التركيب achten auf + Akkusativ معناه يهتم بـ/يأخذ باله من، ومهم جداً في نصايح الصيانة.",
+        "punktAr": "الماضي البسيط للأفعال القوية في الحكاية: gestand, entführte, brach ein.",
         "beispiele": [
           {
-            "de": "Man sollte auf eine gute Ausstattung achten.",
-            "ar": "من المفترض أن يهتم الشخص بتجهيز جيد."
+            "de": "Der Täter gestand nach zwei Stunden.",
+            "ar": "الجاني اعترف بعد ساعتين."
           },
           {
-            "de": "Wir achten beim Kauf auf die Reparaturfreundlichkeit.",
-            "ar": "نراعي وقت الشراء سهولة الإصلاح."
+            "de": "Die Bande brach am Sonntag in das Museum ein.",
+            "ar": "العصابة دخلت المتحف بالكسر يوم الحد."
           }
         ]
       },
       {
-        "punktAr": "الفرق بين Wartung (صيانة دورية وقائية) وInstandhaltung (الحفاظ على الحالة وإصلاح الأعطال) وErsatzteil (قطعة غيار).",
+        "punktAr": "الاسم مقابل الفعل: verdächtigen → der Verdacht، gestehen → das Geständnis، erpressen → die Erpressung.",
         "beispiele": [
           {
-            "de": "Die Wartung des Geräts erfolgt einmal jährlich.",
-            "ar": "صيانة الجهاز تُجرى مرة في السنة."
+            "de": "Die Polizei verdächtigt den Wachmann, aber es gibt keinen Beweis.",
+            "ar": "الشرطة بتشتبه في حارس الأمن، بس مفيش دليل."
           },
           {
-            "de": "Das fehlende Ersatzteil wurde sofort bestellt.",
-            "ar": "قطعة الغيار الناقصة طُلبت فورًا."
+            "de": "Sein Geständnis hat den Fall verändert.",
+            "ar": "اعترافه غيّر القضية."
           }
         ]
       },
       {
-        "punktAr": "المفعلات والأدوات: der Schraubenzieher (مفك)، die Zange (زرجينة)، die Wasserwaage (ميزان ماء)، die Säge (منشار).",
+        "punktAr": "obwohl + جملة ثانوية، وtrotzdem في الجملة الرئيسية: ربط التناقض.",
         "beispiele": [
           {
-            "de": "Ohne Wasserwaage hängt das Bild oft schief.",
-            "ar": "من غير ميزان ماء غالبًا تعلق الصورة مائلة."
+            "de": "Obwohl es viele Hinweise gab, fehlte der entscheidende Beweis.",
+            "ar": "رغم إن كان فيه أدلة كتير، الدليل الحاسم كان ناقص."
           },
           {
-            "de": "Mit der Zange löst er die feste Mutter.",
-            "ar": "بالزرجينة يفك الصامولة المشدودة."
+            "de": "Die Polizei hatte eine Vorwarnung, trotzdem kam sie zu spät.",
+            "ar": "الشرطة كان عندها تحذير مسبق، وبرضه وصلت متأخر."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "heizen",
-        "ich": "heize",
-        "du": "heizt",
-        "er": "heizt",
-        "wir": "heizen",
-        "ihr": "heizt",
-        "sie": "heizen"
+        "verb": "gestehen",
+        "ich": "gestehe",
+        "du": "gestehst",
+        "er": "gesteht",
+        "wir": "gestehen",
+        "ihr": "gesteht",
+        "sie": "gestehen"
       },
       {
-        "verb": "ersetzen",
-        "ich": "ersetze",
-        "du": "ersetzt",
-        "er": "ersetzt",
-        "wir": "ersetzen",
-        "ihr": "ersetzt",
-        "sie": "ersetzen"
+        "verb": "erpressen",
+        "ich": "erpresse",
+        "du": "erpresst",
+        "er": "erpresst",
+        "wir": "erpressen",
+        "ihr": "erpresst",
+        "sie": "erpressen"
       },
       {
-        "verb": "schonen",
-        "ich": "schone",
-        "du": "schonst",
-        "er": "schont",
-        "wir": "schonen",
-        "ihr": "schont",
-        "sie": "schonen"
+        "verb": "verdächtigen",
+        "ich": "verdächtige",
+        "du": "verdächtigst",
+        "er": "verdächtigt",
+        "wir": "verdächtigen",
+        "ihr": "verdächtigt",
+        "sie": "verdächtigen"
       },
       {
-        "verb": "bohren",
-        "ich": "bohre",
-        "du": "bohrst",
-        "er": "bohrt",
-        "wir": "bohren",
-        "ihr": "bohrt",
-        "sie": "bohren"
+        "verb": "ausrauben",
+        "ich": "raube aus",
+        "du": "raubst aus",
+        "er": "raubt aus",
+        "wir": "rauben aus",
+        "ihr": "raubt aus",
+        "sie": "rauben aus"
       }
     ],
     "fragen": [
       {
-        "q": "Welches Gerät warnt laut, wenn es in der Wohnung brennt?",
+        "q": "Wenn jemand in ein Haus eindringt und etwas stiehlt, ist das ein ___.",
         "options": [
-          "der Durchlauferhitzer",
-          "der Staubwedel",
-          "der Wasserzähler",
-          "der Rauchmelder"
+          "Einbruch",
+          "Hinweis",
+          "Gericht",
+          "Lösegeld"
         ],
         "optionsAr": [
-          "السخان الفوري",
-          "منفضة التراب",
-          "عداد الماء",
-          "كاشف الدخان"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Durchlauferhitzer يسخّن الماء",
-          "Staubwedel لتنفيض التراب",
-          "Wasserzähler يقيس استهلاك الماء",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Mit welchem Werkzeug prüft man, ob ein Regal gerade hängt?",
-        "options": [
-          "mit dem Wischmopp",
-          "mit der Wasserwaage",
-          "mit dem Schwamm",
-          "mit der Säge"
-        ],
-        "optionsAr": [
-          "بالممسحة",
-          "بميزان الماء",
-          "بالسفنجة",
-          "بالمنشار"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Wischmopp لمسح الأرض",
-          "",
-          "Schwamm للتنضيف",
-          "Säge لقطع الخشب"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Ein Teil, das man kauft, um ein kaputtes Stück im Gerät zu tauschen, heißt ___.",
-        "options": [
-          "Haushaltsbudget",
-          "Ersatzteil",
-          "Dübelloch",
-          "Wohnkomfort"
-        ],
-        "optionsAr": [
-          "ميزانية البيت",
-          "قطعة غيار",
-          "ثقب الخابور",
-          "راحة السكن"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Haushaltsbudget مصاريف البيت",
-          "",
-          "Dübelloch هذا الثقب في الحائط",
-          "Wohnkomfort مستوى الراحة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn ein Gerät leicht zu reparieren ist, hat es eine hohe ___.",
-        "options": [
-          "Ausstattung",
-          "Wartung",
-          "Energieeffizienz",
-          "Reparaturfreundlichkeit"
-        ],
-        "optionsAr": [
-          "تجهيزات",
-          "صيانة",
-          "كفاءة طاقة",
-          "سهولة التصليح"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Ausstattung هي الإمكانيات",
-          "Wartung هي الصيانة الدورية",
-          "Energieeffizienz استهلاك كهرباء أقل",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Man prüft die Kabel, ___ beim Bohren kein Fehler passiert.",
-        "options": [
-          "trotzdem",
-          "damit",
-          "obwohl",
-          "deshalb"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "لكي/حتى",
-          "رغم أن",
-          "لهذا"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "المعنى غرضي والفاعلان مختلفان فالمناسب damit",
-          "",
-          "المعنى غرضي والفاعلان مختلفان فالمناسب damit",
-          "المعنى غرضي والفاعلان مختلفان فالمناسب damit"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die alte Dichtung muss sofort ___ werden.",
-        "options": [
-          "ersetzt",
-          "geersetzt",
-          "ersetzte",
-          "ersetzen"
-        ],
-        "optionsAr": [
-          "تُستبدل (Passiv)",
-          "صيغة خاطئة",
-          "ماضي بسيط",
-          "مصدر"
+          "دخول بالكسر",
+          "دليل",
+          "محكمة",
+          "فدية"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-",
-          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-",
-          "مع muss + ... werden نحتاج Partizip II ومن غير ge مع er-"
+          "Hinweis هو الدليل",
+          "Gericht هي المحكمة",
+          "Lösegeld هي الفدية"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Wir achten beim Kauf neuer Geräte besonders ___ die Energieeffizienzklasse.",
+        "q": "Geld, das man für die Freilassung einer Person verlangt, ist ___.",
         "options": [
-          "vor",
-          "auf",
-          "mit",
-          "aus"
+          "Lösegeld",
+          "Rechnungsbetrag",
+          "Honorar",
+          "Kaution"
         ],
         "optionsAr": [
-          "من",
-          "على (مع achten)",
-          "مع",
-          "من (مصدر)"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الفعل achten يأخذ دائمًا auf + Akkusativ",
-          "",
-          "الفعل achten يأخذ دائمًا auf + Akkusativ",
-          "الفعل achten يأخذ دائمًا auf + Akkusativ"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Welches Gerät im Bad heizt nicht mehr richtig?",
-        "options": [
-          "Der Durchlauferhitzer",
-          "Der Wasserzähler",
-          "Der Rauchmelder",
-          "Die Bohrmaschine"
-        ],
-        "optionsAr": [
-          "السخان الفوري",
-          "عداد الماء",
-          "كاشف الدخان",
-          "الشنيور"
+          "فدية",
+          "مبلغ الفاتورة",
+          "أجر",
+          "تأمين"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً dass der Durchlauferhitzer im Bad nicht mehr richtig heizt",
-          "الحوار قال صراحةً dass der Durchlauferhitzer im Bad nicht mehr richtig heizt",
-          "الحوار قال صراحةً dass der Durchlauferhitzer im Bad nicht mehr richtig heizt"
+          "Rechnungsbetrag هو مبلغ الفاتورة",
+          "Honorar هو الأجر",
+          "Kaution هو التأمين"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «erpressen»?",
+        "options": [
+          "jemanden mit Drohungen zu etwas zwingen",
+          "jemanden um Hilfe bitten",
+          "jemanden anlügen",
+          "jemanden beleidigen"
+        ],
+        "optionsAr": [
+          "إجبار شخص بالتهديد",
+          "طلب المساعدة من شخص",
+          "الكذب على شخص",
+          "إهانة شخص"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "طلب المساعدة ليس في المعنى",
+          "الكذب ليس في المعنى",
+          "الإهانة ليست في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn die Polizei einen Fall löst, spricht sie von ___.",
+        "options": [
+          "Aufklärung",
+          "Vorwarnung",
+          "Übertragung",
+          "Anlage"
+        ],
+        "optionsAr": [
+          "كشف الحقيقة",
+          "تحذير مسبق",
+          "نقل",
+          "مكان"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Vorwarnung هو التحذير المسبق",
+          "Übertragung هو النقل",
+          "Anlage هو المكان"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wer vor Gericht die Tat zugibt, ___ sie.",
+        "options": [
+          "gesteht",
+          "leugnet",
+          "verdirbt",
+          "verliert"
+        ],
+        "optionsAr": [
+          "يعترف بها",
+          "ينكرها",
+          "يفسدها",
+          "يخسرها"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "leugnen هو الإنكار",
+          "verderben هو الإفساد",
+          "verlieren هو الخسارة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Eine Nachricht, die bei der Suche hilft, ist ein ___.",
+        "options": [
+          "Hinweis",
+          "Gemälde",
+          "Tresor",
+          "Geständnis"
+        ],
+        "optionsAr": [
+          "دليل",
+          "لوحة",
+          "خزنة",
+          "اعتراف"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Gemälde هي اللوحة",
+          "Tresor هي الخزنة",
+          "Geständnis هو الاعتراف"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was fehlt im Museum?",
+        "options": [
+          "zwei Gemälde",
+          "ein Banktresor",
+          "Goldbarren",
+          "ein Notizblock"
+        ],
+        "optionsAr": [
+          "لوحتين",
+          "خزنة بنك",
+          "سبائك دهب",
+          "مفكرة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الخزنة ذُكرت في الحوار التاني",
+          "السبائك في محل المجوهرات",
+          "المفكرة اتلقت مش اتسرقت"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Womit wollen sie nach dem Arbeiten sauber machen?",
+        "q": "Im ersten Dialog: Warum ist der Wachmann verdächtig?",
         "options": [
-          "Schwamm, Mikrofasertuch und Wischmopp",
-          "Inbusschlüssel und Maßband",
-          "Klebeband und Wasserwaage",
-          "Zange und Säge"
+          "wegen eines Hinweises auf dem Notizblock",
+          "weil er zu spät kam",
+          "weil er das Museum verkaufen wollte",
+          "weil er kein Deutsch spricht"
         ],
         "optionsAr": [
-          "سفنجة وفوطة ميكروفايبر وممسحة",
-          "مفتاح ألن وشريط قياس",
-          "لاصق وميزان ماء",
-          "زرجينة ومنشار"
+          "بسبب دليل على المفكرة",
+          "لأنه وصل متأخر",
+          "لأنه عايز يبيع المتحف",
+          "لأنه مش بيتكلم ألماني"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف",
-          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف",
-          "الحوار ذكر الثلاثة الآخرين كأدوات عمل لا تنظيف"
+          "التأخير لم يُذكر",
+          "البيع لم يُذكر",
+          "اللغة لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'heizen'?",
+        "q": "Im zweiten Dialog: Wen hat die Bande entführt?",
         "options": [
-          "heizt",
-          "heizen",
-          "heize",
-          "heizst"
+          "den Sohn eines Juweliers",
+          "den Wachmann",
+          "einen Polizisten",
+          "den Museumsdirektor"
         ],
         "optionsAr": [
-          "يسخّن (هو)",
-          "نسخّن (نحن)",
-          "أسخّن (أنا)",
-          "صيغة خاطئة"
+          "ابن صائغ المجوهرات",
+          "حارس الأمن",
+          "شرطي",
+          "مدير المتحف"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "هذا تصريف wir/sie",
-          "هذا تصريف ich",
-          "بعد z لا تُضاف s زيادة"
+          "الحارس في الحوار الأول",
+          "الشرطي لم يُذكر",
+          "المدير لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was haben die Täter aus dem Geschäft mitgenommen?",
+        "options": [
+          "Goldbarren",
+          "Gemälde",
+          "einen Tresor",
+          "Lösegeld"
+        ],
+        "optionsAr": [
+          "سبائك دهب",
+          "لوحات",
+          "خزنة",
+          "فدية"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "اللوحات في المتحف",
+          "الخزنة لم تُسرق",
+          "الفدية مطلوبة لا مسروقة"
+        ],
+        "typ": "dialog"
       }
     ]
   },
