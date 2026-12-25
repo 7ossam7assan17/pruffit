@@ -7557,477 +7557,432 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-18",
-    "slug": "b2-18-natur-und-klima-1",
+    "slug": "b2-18-ein-blick-in-die-zukunft-1",
     "nummer": 18,
-    "titelAr": "الطبيعة والمناخ (1)",
-    "titelDe": "Natur und Klima (1)",
+    "titelAr": "نظرة للمستقبل (١)",
+    "titelDe": "Ein Blick in die Zukunft (1)",
     "kern": [
-      "Flussdelta",
-      "Gletscher",
-      "Gebirgspass",
-      "Gezeiten",
-      "Artenvielfalt",
-      "Ökosystem",
-      "Bodenfruchtbarkeit",
-      "Ausgleichsmaßnahme",
-      "Wiederaufforstung",
-      "Artengemeinschaft",
-      "Landschaftsbild",
-      "Wasserqualität",
-      "Ökobilanz",
-      "Kulturlandschaft",
-      "Gießkanne",
-      "Rasenmäher",
-      "Blumentopf",
-      "Gartenschere",
-      "Rechen",
-      "Spaten"
+      "Technologie",
+      "Diagnose",
+      "diagnostizieren",
+      "Gesundheitsgerät",
+      "Körpertemperatur",
+      "Körperdaten",
+      "Krankenakte",
+      "Telemedizin",
+      "Ärztemangel",
+      "Messgerät",
+      "vermessen",
+      "auswerten",
+      "Fieberthermometer",
+      "Puls",
+      "App",
+      "erreichbar",
+      "lindern",
+      "optimieren",
+      "umstritten",
+      "Verfahren"
     ],
     "extra": [
-      "Schubkarre",
-      "Saatgut",
-      "Pflanzenerde",
-      "Gewächshaus",
-      "Gartenschlauch",
-      "Moorlandschaft",
-      "Feuchtgebiet",
-      "Gletscherspalte",
-      "Vulkankrater",
-      "Biotop"
+      "Digitalisierung",
+      "Krankenkasse",
+      "Wartezimmer",
+      "Hausarzt",
+      "simpel",
+      "rasant",
+      "Nachfrage",
+      "Zugang",
+      "erkennbar",
+      "Bedürfnis"
     ],
     "dialoge": [
       {
-        "titelDe": "Natur und Klima (1)",
-        "titelAr": "الحوار ١ — المناخ",
+        "titelDe": "Die App misst alles",
+        "titelAr": "الحوار ١ — التطبيق بيقيس كل حاجة",
         "bild": "/szenen/b2-18a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Im Urlaub haben wir nicht nur einen großen Gletscher und eine tiefe Gletscherspalte gesehen, sondern auch ein weites Flussdelta.",
-          "ar": "في الإجازة لم نرَ فقط نهرًا جليديًا كبيرًا وشقًا جليديًا عميقًا، بل رأينا أيضًا دلتا نهر واسعة."
-        },
-        {
-          "speaker": "B",
-          "de": "Faszinierend! Gerade so ein empfindliches Ökosystem braucht gezielte Wiederaufforstung und jede sinnvolle Ausgleichsmaßnahme.",
-          "ar": "مذهل! خصوصًا أن نظامًا بيئيًا حساسًا كهذا يحتاج إلى إعادة تشجير موجهة، وكل إجراء تعويضي مفيد."
-        },
-        {
-          "speaker": "A",
-          "de": "Genau! Weder die Artenvielfalt noch die Bodenfruchtbarkeit dürfen unter dem menschlichen Eingriff leiden.",
-          "ar": "بالضبط! لا التنوع البيولوجي ولا خصوبة التربة يمكن أن يتضررا من تدخل الإنسان."
-        },
-        {
-          "speaker": "B",
-          "de": "Selbst eine kleine Moorlandschaft oder ein geschütztes Feuchtgebiet verbessert unsere gesamte Ökobilanz.",
-          "ar": "حتى منطقة مستنقعات صغيرة أو أرض رطبة محمية تحسّن بصمتنا البيئية كلها."
-        },
-        {
-          "speaker": "A",
-          "de": "Wir sind gestern über einen hohen Gebirgspass gefahren und haben am Meer sogar die Gezeiten beobachtet.",
-          "ar": "عبرنا أمس من ممر جبلي عالٍ وراقبنا أيضًا عند البحر المد والجزر."
-        },
-        {
-          "speaker": "B",
-          "de": "Kümmerst du dich am Wochenende um deinen Garten?",
-          "ar": "هل تهتم في عطلة نهاية الأسبوع بحديقتك؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja! Ich habe im Gewächshaus neues Saatgut in frische Pflanzenerde gesät und mit der Gießkanne gegossen.",
-          "ar": "نعم! زرعت في الدفيئة بذورًا جديدة في تربة زراعية طازجة وسقيت بالكَنكة."
-        },
-        {
-          "speaker": "B",
-          "de": "Hast du schon den Rasenmäher und den langen Gartenschlauch herausgeholt?",
-          "ar": "هل أخرجت بالفعل ماكينة قص النجيل وخرطوم الحديقة الطويل؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Klar! Dazu liegen Spaten, Rechen, Gartenschere und die Schubkarre neben dem Blumentopf bereit.",
-          "ar": "طبعًا! وكذلك المجرفة والمشط ومقص الحديقة وعربة اليد جاهزة بجوار الأصيص."
-        },
-        {
-          "speaker": "B",
-          "de": "Vorbildlich! So entsteht eine wunderschöne Kulturlandschaft, selbst wenn sie nur im eigenen Garten beginnt.",
-          "ar": "مثالي! بهذا تتكون بيئة طبيعية جميلة، حتى لو كانت تبدأ فقط في حديقتك الخاصة."
-        },
-        {
-          "speaker": "A",
-          "de": "Stimmt! Ein kleines Biotop im Garten zieht sofort Vögel und Insekten an.",
-          "ar": "صحيح! موطن حيوي صغير في الحديقة يجذب فورًا الطيور والحشرات."
-        },
+          {
+            "speaker": "A",
+            "de": "Meine App misst den Puls und die Körpertemperatur, jeden Morgen.",
+            "ar": "تطبيقي بيقيس النبض وحرارة الجسم كل صباح."
+          },
+          {
+            "speaker": "B",
+            "de": "Und was passiert mit den Körperdaten? Sie landen in der Krankenakte?",
+            "ar": "وبيجرى إيه في بيانات الجسم؟ بتروح في الملف الطبي؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Nur wenn ich es erlaube. Das Verfahren ist umstritten, aber die Werte sind erreichbar für meinen Arzt.",
+            "ar": "بس لو سمحت. الطريقة عليها خلاف، بس القيم متاحة لدكتوري."
+          },
+          {
+            "speaker": "B",
+            "de": "Ein Gesundheitsgerät für die Hosentasche kann eine Diagnose vorbereiten, aber nicht ersetzen.",
+            "ar": "جهاز صحي في الجيب يقدر يجهّز تشخيص، بس مش يحل محل الدكتور."
+          },
+          {
+            "speaker": "A",
+            "de": "Es hilft mir, Beschwerden zu lindern, weil ich früher reagiere.",
+            "ar": "بيساعدني أخفف الشكوى، لأني بتصرف أبدر."
+          }
         ]
       },
       {
-        "titelDe": "Der Klimawandel",
-        "titelAr": "الحوار ٢ — تغير المناخ",
+        "titelDe": "Telemedizin auf dem Land",
+        "titelAr": "الحوار ٢ — الطب عن بعد في الريف",
         "bild": "/szenen/b2-18b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Merkst du den Klimawandel hier?",
-          "ar": "هل تلاحظ تغير المناخ هنا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, die Sommer sind trockener.",
-          "ar": "نعم، أصبح الصيف أكثر جفافًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Und der Regen?",
-          "ar": "والمطر؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Er kommt seltener, aber heftiger.",
-          "ar": "أصبح أقل، لكن أغزر."
-        },
-        {
-          "speaker": "A",
-          "de": "Was bedeutet das für die Landwirtschaft?",
-          "ar": "ما معنى هذا للزراعة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Bauern brauchen Bewässerung.",
-          "ar": "المزارعين بحاجة ري."
-        },
-        {
-          "speaker": "A",
-          "de": "Gibt es Pläne dagegen?",
-          "ar": "في خطط لده؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, mehr Bäume und weniger Versiegelung.",
-          "ar": "نعم، أشجار أكثر وأرض مكشوفة أكثر."
-        },
+          {
+            "speaker": "A",
+            "de": "Wegen des Ärztemangels ist Telemedizin hier keine Mode, sondern eine Notwendigkeit.",
+            "ar": "بسبب نقص الدكاترة، الطب عن بعد هنا مش موضة، ده ضرورة."
+          },
+          {
+            "speaker": "B",
+            "de": "Aber kann man ohne Messgerät überhaupt etwas diagnostizieren?",
+            "ar": "بس من غير جهاز قياس ينفع نشخّص حاجة أصلًا؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ein Fieberthermometer und ein Blutdruckgerät reichen oft. Danach wertet der Arzt die Daten aus.",
+            "ar": "ترمومتر وجهاز ضغط بيكفوا كتير. وبعدها الدكتور بيحلّل البيانات."
+          },
+          {
+            "speaker": "B",
+            "de": "Und die Wartezeit im Wartezimmer fällt weg.",
+            "ar": "والانتظار في غرفة الانتظار بيختفي."
+          },
+          {
+            "speaker": "A",
+            "de": "Genau. Aber wir müssen die Technologie optimieren, sonst bleibt der Zugang ungleich.",
+            "ar": "بالظبط. بس لازم نحسّن التكنولوجيا، وإلا الوصول هيفضل غير متساوي."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الربط المزدوج nicht nur ..., sondern auch (ليس فقط ... بل أيضًا) يرفع مستوى الأسلوب في B2 بشكل واضح.",
+        "punktAr": "الفعل lassen بمعنى «يدع شيئًا يُفعل»: sich messen lassen / prüfen lassen.",
         "beispiele": [
           {
-            "de": "Er kauft nicht nur Saatgut, sondern auch Pflanzenerde.",
-            "ar": "هو لا يشتري بذورًا فقط، بل تربة زراعية أيضًا."
+            "de": "Der Puls lässt sich mit dem Handy messen.",
+            "ar": "النبض ينفع يتقاس بالموبايل."
           },
           {
-            "de": "Wir schützen nicht nur das Biotop, sondern auch das Flussdelta.",
-            "ar": "نحن لا نحمي الموطن الحيوي فقط، بل دلتا النهر أيضًا."
+            "de": "Ich lasse die Werte einmal im Jahr prüfen.",
+            "ar": "بخلّي القيم تتفحص مرة في السنة."
           }
         ]
       },
       {
-        "punktAr": "الربط المزدوج weder ... noch (لا ... ولا) مع فعل جمع لو كان هناك فاعلان أو أحدهما جمع.",
+        "punktAr": "روابط الشرط والبديل: sofern (بشرط أن) وandernfalls (وإلا).",
         "beispiele": [
           {
-            "de": "Weder der Gletscher noch der Wald sollen verschwinden.",
-            "ar": "من المفترض ألا يختفي النهر الجليدي ولا الغابة."
+            "de": "Sofern die Verbindung stabil ist, funktioniert die Sprechstunde online.",
+            "ar": "بشرط إن الاتصال ثابت، العيادة الأونلاين بتشتغل."
           },
           {
-            "de": "Weder Spaten noch Rechen liegen im Haus.",
-            "ar": "لا المجرفة ولا المشط موجودان في البيت."
+            "de": "Die Daten müssen geschützt sein, andernfalls darf die App nicht starten.",
+            "ar": "البيانات لازم تكون محمية، وإلا التطبيق مش هيشتغل."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط selbst wenn معناها حتى لو، والفعل المتصرف يذهب إلى آخر الجملة.",
+        "punktAr": "الأسماء المركّبة: Gesundheitsgerät, Körperdaten, Krankenakte — المكوّن الأخير يحدد الجنس.",
         "beispiele": [
           {
-            "de": "Das Biotop hilft, selbst wenn es sehr klein ist.",
-            "ar": "الموطن الحيوي يساعد حتى لو كان صغيرًا جدًا."
+            "de": "Das Gesundheitsgerät gehört in die Hosentasche.",
+            "ar": "الجهاز الصحي مكانه في جيب البنطلون."
           },
           {
-            "de": "Er arbeitet im Garten, selbst wenn es leicht regnet.",
-            "ar": "هو يعمل في الحديقة حتى لو أمطرت قليلًا."
+            "de": "Die Körperdaten bleiben in der Krankenakte.",
+            "ar": "بيانات الجسم بتفضل في الملف الطبي."
           }
         ]
       },
       {
-        "punktAr": "أدوات الحديقة الأساسية: die Gießkanne (رشاشة ماء)، der Rasenmäher (ماكينة قص النجيل)، die Schubkarre (سيارة يد)، der Spaten (جاروف)، der Rechen (مشط).",
+        "punktAr": "Konjunktiv II للادعاء الحذر: Das könnte helfen / Man sollte prüfen — بدون مبالغة.",
         "beispiele": [
           {
-            "de": "Mit der Schubkarre transportiert er die Pflanzenerde.",
-            "ar": "بعربة اليد ينقل تربة الزراعة."
+            "de": "Die App könnte helfen, ersetzt aber keinen Arzt.",
+            "ar": "التطبيق ممكن يساعد، بس مش بديل عن الدكتور."
           },
           {
-            "de": "Mit der Gartenschere schneidet sie alte Zweige.",
-            "ar": "بمقص الحديقة تقص الأغصان القديمة."
+            "de": "Man sollte die Ergebnisse von einem Facharzt prüfen lassen.",
+            "ar": "الأفضل إن النتائج تراجع عند دكتور متخصص."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "säen",
-        "ich": "säe",
-        "du": "säst",
-        "er": "sät",
-        "wir": "säen",
-        "ihr": "sät",
-        "sie": "säen"
+        "verb": "vermessen",
+        "ich": "vermesse",
+        "du": "vermisst",
+        "er": "vermisst",
+        "wir": "vermessen",
+        "ihr": "vermesst",
+        "sie": "vermessen"
       },
       {
-        "verb": "gießen",
-        "ich": "gieße",
-        "du": "gießt",
-        "er": "gießt",
-        "wir": "gießen",
-        "ihr": "gießt",
-        "sie": "gießen"
+        "verb": "auswerten",
+        "ich": "werte aus",
+        "du": "wertest aus",
+        "er": "wertet aus",
+        "wir": "werten aus",
+        "ihr": "wertet aus",
+        "sie": "werten aus"
       },
       {
-        "verb": "beobachten",
-        "ich": "beobachte",
-        "du": "beobachtest",
-        "er": "beobachtet",
-        "wir": "beobachten",
-        "ihr": "beobachtet",
-        "sie": "beobachten"
+        "verb": "lindern",
+        "ich": "lindere",
+        "du": "linderst",
+        "er": "lindert",
+        "wir": "lindern",
+        "ihr": "lindert",
+        "sie": "lindern"
       },
       {
-        "verb": "anziehen",
-        "ich": "ziehe an",
-        "du": "ziehst an",
-        "er": "zieht an",
-        "wir": "ziehen an",
-        "ihr": "zieht an",
-        "sie": "ziehen an"
+        "verb": "optimieren",
+        "ich": "optimierte",
+        "du": "optimierst",
+        "er": "optimiert",
+        "wir": "optimieren",
+        "ihr": "optimiert",
+        "sie": "optimieren"
       }
     ],
     "fragen": [
       {
-        "q": "Das regelmäßige Steigen und Fallen des Meeresspiegels heißt ___.",
+        "q": "Ein Gerät, das den Körper untersucht, ist ein ___.",
         "options": [
-          "die Gezeiten",
-          "die Wiederaufforstung",
-          "die Bodenfruchtbarkeit",
-          "die Ökobilanz"
+          "Messgerät",
+          "Wartezimmer",
+          "Verfahren",
+          "Bedürfnis"
         ],
         "optionsAr": [
-          "المد والجزر",
-          "إعادة التشجير",
-          "خصوبة التربة",
-          "البصمة/الموازنة البيئية"
+          "جهاز قياس",
+          "غرفة انتظار",
+          "طريقة إجراء",
+          "حاجة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Wiederaufforstung زراعة أشجار جديدة",
-          "Bodenfruchtbarkeit قدرة التربة على الزراعة",
-          "Ökobilanz تقييم الأثر البيئي"
+          "Wartezimmer هي الغرفة",
+          "Verfahren هو الإجراء",
+          "Bedürfnis هو الحاجة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Welches Gartenwerkzeug hat ein Rad und dient zum Transport von Erde?",
+        "q": "Wenn zu wenige Ärzte da sind, spricht man von ___.",
         "options": [
-          "die Schubkarre",
-          "die Gartenschere",
-          "die Gießkanne",
-          "der Rechen"
+          "Ärztemangel",
+          "Krankenkasse",
+          "Digitalisierung",
+          "Nachfrage"
         ],
         "optionsAr": [
-          "سيارة اليد",
-          "مقص الحديقة",
-          "كنكة السقي",
-          "المشط الزراعي"
+          "نقص الدكاترة",
+          "تأمين صحي",
+          "رقمنة",
+          "طلب"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Gartenschere لقص الفروع",
-          "Gießkanne لسقي النبات",
-          "Rechen لتجميع الورق"
+          "Krankenkasse هي شركة التأمين",
+          "Digitalisierung هي الرقمنة",
+          "Nachfrage هو الطلب"
         ],
         "typ": "wort"
       },
       {
-        "q": "Ein kleines geschütztes Lebensraum-Gebiet für Tiere und Pflanzen nennt man ___.",
+        "q": "Was bedeutet «auswerten»?",
         "options": [
-          "Biotop",
-          "Vulkankrater",
-          "Gletscherspalte",
-          "Gebirgspass"
+          "Daten prüfen und einordnen",
+          "Daten löschen",
+          "Daten kaufen",
+          "Daten verstecken"
         ],
         "optionsAr": [
-          "موطن حيوي",
-          "فوهة بركان",
-          "شق جليدي",
-          "ممر جبلي"
+          "تحليل البيانات",
+          "حذف البيانات",
+          "شراء البيانات",
+          "إخفاء البيانات"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Vulkankrater فتحة البركان",
-          "Gletscherspalte شق في الجليد",
-          "Gebirgspass طريق بين الجبال"
+          "الحذف ليس في المعنى",
+          "الشراء ليس في المعنى",
+          "الإخفاء ليس في المعنى"
         ],
         "typ": "wort"
       },
       {
-        "q": "Ein Gebäude aus Glas, in dem Pflanzen geschützt wachsen können, heißt ___.",
+        "q": "Wenn eine Methode viele Gegner hat, ist sie ___.",
         "options": [
-          "Rasenmäher",
-          "Moorlandschaft",
-          "Flussdelta",
-          "Gewächshaus"
+          "umstritten",
+          "simpel",
+          "erreichbar",
+          "erkennbar"
         ],
         "optionsAr": [
-          "ماكينة قص النجيل",
-          "أرض مستنقعات",
-          "دلتا نهر",
-          "صوبة زراعية"
+          "عليها خلاف",
+          "بسيطة",
+          "متاحة",
+          "قابلة للمعرفة"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Rasenmäher ماكينة قص",
-          "Moorlandschaft أرض طبيعية رطبة",
-          "Flussdelta مصب النهر",
-          ""
+          "",
+          "simpel تعني بسيطة",
+          "erreichbar تعني متاحة",
+          "erkennbar تعني قابلة للمعرفة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wir sahen nicht nur einen Gletscher, ___ auch ein weites Flussdelta.",
+        "q": "Die Behandlung, die den Schmerz kleiner macht, ___ ihn.",
         "options": [
-          "oder",
-          "sondern",
-          "denn",
-          "aber"
+          "lindert",
+          "vergrößert",
+          "vermehrt",
+          "verliert"
         ],
         "optionsAr": [
-          "أو",
-          "بل/وأيضًا (مع nicht nur)",
-          "لأن",
-          "لكن"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الزوج الثابت هو nicht nur ..., sondern auch",
-          "",
-          "الزوج الثابت هو nicht nur ..., sondern auch",
-          "الزوج الثابت هو nicht nur ..., sondern auch"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Das Biotop schützt Insekten, ___ es nur sehr klein ist.",
-        "options": [
-          "selbst wenn",
-          "deshalb",
-          "trotzdem",
-          "sodass"
-        ],
-        "optionsAr": [
-          "حتى لو",
-          "لهذا",
-          "مع ذلك",
-          "بحيث"
+          "تخففه",
+          "تكبره",
+          "تزيده",
+          "تخسره"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "المعنى شرط تنازلي والفعل في آخر الجملة فالمناسب selbst wenn",
-          "المعنى شرط تنازلي والفعل في آخر الجملة فالمناسب selbst wenn",
-          "المعنى شرط تنازلي والفعل في آخر الجملة فالمناسب selbst wenn"
+          "vergrößern عكس المعنى",
+          "vermehren عكس المعنى",
+          "verlieren ليس المعنى"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Weder die Artenvielfalt ___ die Wasserqualität dürfen leiden.",
+        "q": "Was bedeutet «optimieren»?",
         "options": [
-          "und",
-          "oder",
-          "noch",
-          "aber"
+          "verbessern",
+          "verschlechtern",
+          "verkaufen",
+          "verbieten"
         ],
         "optionsAr": [
-          "و",
-          "أو",
-          "ولا (مع weder)",
-          "لكن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الزوج الثابت للنفي المزدوج هو weder ... noch",
-          "الزوج الثابت للنفي المزدوج هو weder ... noch",
-          "",
-          "الزوج الثابت للنفي المزدوج هو weder ... noch"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was hat Person A im Gewächshaus gemacht?",
-        "options": [
-          "Neues Saatgut in Pflanzenerde gesät",
-          "Den Rasenmäher repariert",
-          "Einen Vulkankrater besucht",
-          "Eine Schubkarre gebaut"
-        ],
-        "optionsAr": [
-          "زرعت بذور جديدة في تربة زراعة",
-          "صلحت ماكينة قص النجيل",
-          "زارت فوهة بركان",
-          "بنت سيارة يد"
+          "يحسّن",
+          "يسوّئ",
+          "يبيع",
+          "يمنع"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً Ich habe im Gewächshaus neues Saatgut in frische Pflanzenerde gesät",
-          "الحوار قال صراحةً Ich habe im Gewächshaus neues Saatgut in frische Pflanzenerde gesät",
-          "الحوار قال صراحةً Ich habe im Gewächshaus neues Saatgut in frische Pflanzenerde gesät"
+          "verschlechtern عكس المعنى",
+          "البيع ليس في المعنى",
+          "المنع ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was misst die App jeden Morgen?",
+        "options": [
+          "den Puls und die Körpertemperatur",
+          "das Gewicht und die Größe",
+          "den Blutdruck und den Zucker",
+          "die Sehstärke"
+        ],
+        "optionsAr": [
+          "النبض وحرارة الجسم",
+          "الوزن والطول",
+          "الضغط والسكر",
+          "قوة النظر"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الوزن لم يُذكر",
+          "السكر لم يُذكر",
+          "النظر لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was zieht laut Person A sofort Vögel und Insekten an?",
+        "q": "Im ersten Dialog: Wann landen die Körperdaten in der Krankenakte?",
         "options": [
-          "Ein tiefer Gebirgspass",
-          "Die Gießkanne",
-          "Eine große Gletscherspalte",
-          "Ein kleines Biotop im Garten"
+          "nur wenn A. es erlaubt",
+          "immer automatisch",
+          "nie",
+          "jeden Monat"
         ],
         "optionsAr": [
-          "ممر جبلي عميق",
-          "كنكة السقي",
-          "شق جليدي كبير",
-          "موطن حيوي صغير في الحديقة"
+          "بس لما A. يسمح",
+          "دايمًا تلقائيًا",
+          "ولا مرة",
+          "كل شهر"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً Ein kleines Biotop im Garten zieht sofort Vögel und Insekten an",
-          "الحوار قال صراحةً Ein kleines Biotop im Garten zieht sofort Vögel und Insekten an",
-          "الحوار قال صراحةً Ein kleines Biotop im Garten zieht sofort Vögel und Insekten an",
-          ""
+          "",
+          "الحوار ينفي التلقائي",
+          "الحوار يقول بتروح بإذنه",
+          "الشهرية لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'gießen' im Präsens?",
+        "q": "Im zweiten Dialog: Warum ist Telemedizin dort nötig?",
         "options": [
-          "gießst",
-          "gießen",
-          "gieße",
-          "gießt"
+          "wegen des Ärztemangels",
+          "weil es billiger ist",
+          "weil die Patienten es mögen",
+          "weil es ein Gesetz gibt"
         ],
         "optionsAr": [
-          "صيغة خاطئة",
-          "نسقي (نحن)",
-          "أسقي (أنا)",
-          "يسقي (هو)"
+          "بسبب نقص الدكاترة",
+          "لأنه أرخص",
+          "لأن المرضى بيحبوه",
+          "لأن فيه قانون"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "بعد ß لا تُضاف s زيادة",
-          "هذا تصريف wir/sie",
-          "هذا تصريف ich",
-          ""
+          "",
+          "الرخص لم يُذكر",
+          "المحبة لم تُذكر",
+          "القانون لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was muss laut A. verbessert werden?",
+        "options": [
+          "die Technologie",
+          "das Wartezimmer",
+          "der Zugang zum Internet",
+          "die Krankenkasse"
+        ],
+        "optionsAr": [
+          "التكنولوجيا",
+          "غرفة الانتظار",
+          "الوصول للإنترنت",
+          "التأمين الصحي"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "غرفة الانتظار بتختفي",
+          "الإنترنت ليس الجواب",
+          "التأمين لم يُذكر هنا"
+        ],
+        "typ": "dialog"
       }
     ]
   },
