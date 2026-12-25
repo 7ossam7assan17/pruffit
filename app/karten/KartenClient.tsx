@@ -93,7 +93,7 @@ export default function KartenClient() {
       <div className="max-w-3xl mx-auto px-4 mt-8 space-y-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200">
           <p className="text-sm text-slate-600 leading-relaxed">
-            كل خطأ يتصحح في أي مصحح على الموقع يتحفظ هنا لوحده. راجع البطاقات المستحقة، اكتب الجملة الصحيحة، وبعدها قيّم نفسك: سهلة ولا صعبة.
+            كل غلطة في أي مصحح بتتحول لبطاقة مراجعة هنا.
           </p>
           <div className="flex flex-wrap gap-4 mt-4">
             <span className="text-sm bg-slate-100 rounded-xl px-4 py-2">
