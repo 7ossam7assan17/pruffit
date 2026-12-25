@@ -5823,477 +5823,432 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-14",
-    "slug": "b2-14-essen-und-ernaehrung-1",
+    "slug": "b2-14-das-macht-geschichte-1",
     "nummer": 14,
-    "titelAr": "الأكل والتغذية (1)",
-    "titelDe": "Essen und Ernährung (1)",
+    "titelAr": "اللي صنع التاريخ (١)",
+    "titelDe": "Das macht(e) Geschichte (1)",
     "kern": [
-      "Versorgungssicherheit",
-      "Lebensmittelverschwendung",
-      "Haltbarkeit",
-      "Ernährungsgewohnheit",
-      "Nährstoffdichte",
-      "Regionalität",
-      "Ernährungsbewusstsein",
-      "Erzeugung",
-      "Johannisbeere",
-      "Granatapfel",
-      "Feige",
-      "Nektarine",
-      "Brombeere",
-      "Mandarine",
-      "Pflaume",
-      "Stachelbeere",
-      "Quitte",
-      "Aubergine",
-      "Zucchini",
-      "Blumenkohl"
+      "Weltgeschichte",
+      "Antike",
+      "Zeitreise",
+      "schlüpfen",
+      "Ritter",
+      "Turnier",
+      "Rüstung",
+      "Unfreiheit",
+      "Knecht",
+      "Magd",
+      "unzählig",
+      "staunen",
+      "Rollentausch",
+      "Faszination",
+      "Buchdruck",
+      "Schriftzeichen",
+      "Holzplatte",
+      "Buchseite",
+      "durchsetzen",
+      "schnitzen"
     ],
     "extra": [
-      "Brokkoli",
-      "Fenchel",
-      "Spargel",
-      "Kohlrabi",
-      "Kürbis",
-      "Lauch",
-      "Rettich",
-      "Sellerie",
-      "Rindfleisch",
-      "Lammfleisch"
+      "Themen-Tour",
+      "Gemeinschaft",
+      "Reiz",
+      "Neutralität",
+      "arbeitsfrei",
+      "Maß",
+      "Drucktafel",
+      "taufen",
+      "irren",
+      "fehlen"
     ],
     "dialoge": [
       {
-        "titelDe": "Essen und Ernährung (1)",
-        "titelAr": "الحوار ١ — الأكل",
+        "titelDe": "Eine Zeitreise ins Mittelalter",
+        "titelAr": "الحوار ١ — رحلة في الزمن للعصور الوسطى",
         "bild": "/szenen/b2-14a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Durch steigendes Ernährungsbewusstsein achten heute viel mehr Menschen auf Regionalität und hohe Nährstoffdichte.",
-          "ar": "بفضل زيادة الوعي الغذائي، يهتم كثير من الناس اليوم بالمنتجات المحلية والقيمة الغذائية العالية."
-        },
-        {
-          "speaker": "B",
-          "de": "Das stimmt! Wenn wir Lebensmittelverschwendung vermeiden, stärken wir langfristig auch die Versorgungssicherheit.",
-          "ar": "هذا صحيح! لو تجنبنا إهدار الطعام، نقوّي على المدى الطويل أيضًا الأمن الغذائي."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf dem Wochenmarkt habe ich vorhin frische Beeren gekauft: Johannisbeere, Brombeere und sogar Stachelbeere!",
-          "ar": "في السوق الأسبوعي اشتريت من قليلًا توت طازج: كشمش وعليق وحتى عنب الثعلب!"
-        },
-        {
-          "speaker": "B",
-          "de": "Klingt köstlich! Ich bevorzuge Obst mit langer Haltbarkeit wie Granatapfel, Quitte oder Mandarine.",
-          "ar": "يبدو لذيذًا جدًا! أنا أفضل الفاكهة التي عمرها طويل مثل الرمان والسفرجل واليوسفي."
-        },
-        {
-          "speaker": "A",
-          "de": "Vergiss im Sommer auch Feige, Pflaume und Nektarine nicht — die schmecken regional am besten.",
-          "ar": "ولا تنسَ في الصيف التين والبرقوق والنكتارين: طعمها المحلي يصبح أطيب شيء."
-        },
-        {
-          "speaker": "B",
-          "de": "Kochst du heute mit Aubergine, Zucchini und Blumenkohl?",
-          "ar": "هل ستطبخ اليوم بالباذنجان والكوسة والقرنبيط؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, außerdem gebe ich Brokkoli, Fenchel und etwas Spargel dazu. Kohlrabi und Kürbis sind auch schon geschnitten.",
-          "ar": "نعم، وسأضيف أيضًا بروكلي وشمرًا وقليلًا من الهليون. الكرنب الساقي واليقطين قُطعا بالفعل أيضًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Wofür brauchst du denn Lauch, Rettich und Sellerie?",
-          "ar": "إذن لماذا تحتاج الكرات والفجل والكرفس؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Für eine kräftige Brühe! Sie wird ohne künstliche Zusätze gekocht, obwohl das etwas länger dauert.",
-          "ar": "لشوربة غنية! تُطبخ من غير إضافات صناعية، رغم أن هذا يأخذ وقتًا أطول قليلًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Isst du dazu lieber Rindfleisch oder Lammfleisch?",
-          "ar": "هل تحب أن تأكل معها لحم بقري أم لحم ضأن؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Heute gar keins — wir wollen unsere Ernährungsgewohnheit hin zu mehr pflanzlicher Erzeugung umstellen.",
-          "ar": "اليوم ولا واحد: نريد أن نغيّر عادتنا الغذائية نحو إنتاج نباتي أكثر."
-        },
+          {
+            "speaker": "A",
+            "de": "Bei der Themen-Tour kann man in eine andere Rolle schlüpfen: heute als Magd, morgen als Ritter.",
+            "ar": "في الجولة الموضوعية تقدر تدخل في دور تاني: النهارده خدّامة، بكرة فارس."
+          },
+          {
+            "speaker": "B",
+            "de": "Ein Rollentausch ist spannend. Aber die Rüstung wiegt über zwanzig Kilo.",
+            "ar": "تبديل الأدوار مشوّق. بس الدرع وزنها أكتر من عشرين كيلو."
+          },
+          {
+            "speaker": "A",
+            "de": "Und beim Turnier hat der Ritter kaum etwas gesehen. Viele staunen, wie eng das war.",
+            "ar": "وفي المبارزة الفارس كان بالعافية بيشوف. كتير بيتفاجئوا إزاي كان المكان ضيّق."
+          },
+          {
+            "speaker": "B",
+            "de": "Die Führung erklärt auch die Unfreiheit: Knechte und Mägde hatten keine Wahl.",
+            "ar": "الجولة بتشرح كمان فقدان الحرية: الخدّام والخدّامات ماكانش عندهم اختيار."
+          },
+          {
+            "speaker": "A",
+            "de": "Deshalb ist die Faszination bis heute groß. Die Antike und das Mittelalter ziehen unzählige Besucher an.",
+            "ar": "عشان كده الانبهار لسه كبير لحد اليوم. العصور القديمة والوسطى بتجذب زوار مايتعدّوش."
+          }
         ]
       },
       {
-        "titelDe": "Gesunde Ernährung",
-        "titelAr": "الحوار ٢ — أكل صحي",
+        "titelDe": "Der Buchdruck verändert die Welt",
+        "titelAr": "الحوار ٢ — الطباعة بتغيّر العالم",
         "bild": "/szenen/b2-14b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Wie ernährst du dich im Moment?",
-          "ar": "كيف تأكل الآن؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Mehr Gemüse, weniger Fleisch.",
-          "ar": "خضار أكثر، لحم أقل."
-        },
-        {
-          "speaker": "A",
-          "de": "Fehlt dir nichts?",
-          "ar": "مابتحسش بنقص؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Manchmal, aber ich koche selbst.",
-          "ar": "أحيانًا، لكنني أطبخ وحدي."
-        },
-        {
-          "speaker": "A",
-          "de": "Und das Frühstück?",
-          "ar": "وماذا عن الفطور؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Joghurt mit Obst und Nüssen.",
-          "ar": "زبادي مع فاكهة ومكسرات."
-        },
-        {
-          "speaker": "A",
-          "de": "Klingt machbar.",
-          "ar": "هذا ممكن."
-        },
-        {
-          "speaker": "B",
-          "de": "Wichtig ist die Routine.",
-          "ar": "المهم الانتظام."
-        },
+          {
+            "speaker": "A",
+            "de": "Vor dem Buchdruck wurden Bücher von Hand geschrieben. Eine Seite kostete Monate.",
+            "ar": "قبل الطباعة، الكتب كانت بتتكتب بالإيد. الصفحة كانت تاخد شهور."
+          },
+          {
+            "speaker": "B",
+            "de": "Mit einer Holzplatte und beweglichen Schriftzeichen ging es plötzlich schnell.",
+            "ar": "بلوح خشب وحروف متحركة، بقى الموضوع سريع فجأة."
+          },
+          {
+            "speaker": "A",
+            "de": "Der Druck hat sich in wenigen Jahrzehnten durchgesetzt.",
+            "ar": "الطباعة فرضت نفسها في كام عشرية."
+          },
+          {
+            "speaker": "B",
+            "de": "Wer die Zeichen schnitzen konnte, hatte Arbeit für Jahre.",
+            "ar": "اللي كان يعرف ينحت الحروف كان عنده شغل لسنين."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Weltgeschichte? Sie wurde danach anders geschrieben.",
+            "ar": "وتاريخ العالم؟ اتكتب بعدها بطريقة تانية."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة indem أو جملة الشرط بـ wenn توضّح علاقة السبب والنتيجة في مواضيع التغذية والزراعة.",
+        "punktAr": "الماضي البسيط في النصوص التاريخية: lebten, herrschten, wurde, entstand — الأفعال الشائعة تُحفظ كما هي.",
         "beispiele": [
           {
-            "de": "Wenn wir regional einkaufen, sinkt der Transportweg.",
-            "ar": "لو اشترينا محليًا، تقل مسافة النقل."
+            "de": "Im Mittelalter lebten die meisten Menschen auf dem Land.",
+            "ar": "في العصور الوسطى كان معظم الناس عايشين في الريف."
           },
           {
-            "de": "Wir verbessern unsere Gesundheit durch mehr Nährstoffdichte.",
-            "ar": "نحسّن صحتنا بزيادة القيمة الغذائية."
+            "de": "Der Buchdruck entstand im fünfzehnten Jahrhundert.",
+            "ar": "الطباعة ظهرت في القرن الخمستاشر."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول البسيط (wird gekocht / sind geschnitten) يُستخدم لوصف وصفات وتجهيزات الطعام.",
+        "punktAr": "المبني للمجهول في الماضي مع الفاعل: wurde von + Dativ — يوضّح من فعل الفعل.",
         "beispiele": [
           {
-            "de": "Der Kürbis wird in kleine Würfel geschnitten.",
-            "ar": "اليقطين يُقطَّع مكعبات صغيرة."
+            "de": "Die Bücher wurden von Mönchen geschrieben.",
+            "ar": "الكتب كانت بتتكتب على إيد الرهبان."
           },
           {
-            "de": "Die Suppe wird ohne künstliche Zusätze gekocht.",
-            "ar": "الشوربة تُطبخ من غير إضافات صناعية."
+            "de": "Die Burg wurde von Rittern verteidigt.",
+            "ar": "القلعة كان بيدافع عنها الفرسان."
           }
         ]
       },
       {
-        "punktAr": "كثير من أسماء الفواكه تنتهي بـ -e وتكون مؤنثة (die): die Feige, die Pflaume, die Quitte, die Nektarine, die Mandarine, die Aubergine.",
+        "punktAr": "الزمن في التاريخ: im 15. Jahrhundert، seit dem Mittelalter، vor fünfhundert Jahren.",
         "beispiele": [
           {
-            "de": "Die frische Feige schmeckt sehr süß.",
-            "ar": "التين الطازج طعمه مسكّر جداً."
+            "de": "Seit dem Mittelalter hat sich die Schrift kaum verändert.",
+            "ar": "من العصور الوسطى الكتابة ما اتغيرتش كتير."
           },
           {
-            "de": "Die reife Pflaume hat eine dunkle Farbe.",
-            "ar": "البرقوق الناضج لونه غامق."
+            "de": "Vor fünfhundert Jahren gab es noch keine Zeitungen.",
+            "ar": "قبل خمسمية سنة ماكانش فيه جرانين."
           }
         ]
       },
       {
-        "punktAr": "معظم أسماء الخضار التي لا تنتهي بـ -e مذكرة (der): der Blumenkohl, der Brokkoli, der Fenchel, der Spargel, der Kohlrabi, der Kürbis, der Lauch, der Rettich, der Sellerie.",
+        "punktAr": "تحويل الفعل لاسم: drucken → der Druck، schreiben → die Schrift، drucken → das Drucken.",
         "beispiele": [
           {
-            "de": "Der frische Brokkoli enthält viele Vitamine.",
-            "ar": "البروكلي الطازج يحتوي على فيتامينات كثيرة."
+            "de": "Der Druck machte Bücher billiger.",
+            "ar": "الطباعة خلّت الكتب أرخص."
           },
           {
-            "de": "Der weiße Spargel ist im Frühling sehr beliebt.",
-            "ar": "الهليون الأبيض محبوب جداً في الربيع."
+            "de": "Die Schrift der Handschriften war schwer zu lesen.",
+            "ar": "خط المخطوطات كان صعب يتقرأ."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "bevorzugen",
-        "ich": "bevorzuge",
-        "du": "bevorzugst",
-        "er": "bevorzugt",
-        "wir": "bevorzugen",
-        "ihr": "bevorzugt",
-        "sie": "bevorzugen"
+        "verb": "schlüpfen",
+        "ich": "schlüpfe",
+        "du": "schlüpfst",
+        "er": "schlüpft",
+        "wir": "schlüpfen",
+        "ihr": "schlüpft",
+        "sie": "schlüpfen"
       },
       {
-        "verb": "vermeiden",
-        "ich": "vermeide",
-        "du": "vermeidest",
-        "er": "vermeidet",
-        "wir": "vermeiden",
-        "ihr": "vermeidet",
-        "sie": "vermeiden"
+        "verb": "staunen",
+        "ich": "staune",
+        "du": "staunst",
+        "er": "staunt",
+        "wir": "staunen",
+        "ihr": "staunt",
+        "sie": "staunen"
       },
       {
-        "verb": "umstellen",
-        "ich": "stelle um",
-        "du": "stellst um",
-        "er": "stellt um",
-        "wir": "stellen um",
-        "ihr": "stellt um",
-        "sie": "stellen um"
+        "verb": "durchsetzen",
+        "ich": "setze durch",
+        "du": "setzt durch",
+        "er": "setzt durch",
+        "wir": "setzen durch",
+        "ihr": "setzt durch",
+        "sie": "setzen durch"
       },
       {
-        "verb": "schneiden",
-        "ich": "schneide",
-        "du": "schneidest",
-        "er": "schneidet",
-        "wir": "schneiden",
-        "ihr": "schneidet",
-        "sie": "schneiden"
+        "verb": "schnitzen",
+        "ich": "schnitze",
+        "du": "schnitzt",
+        "er": "schnitzt",
+        "wir": "schnitzen",
+        "ihr": "schnitzt",
+        "sie": "schnitzen"
       }
     ],
     "fragen": [
       {
-        "q": "Das Wegwerfen von gutem Essen bezeichnet man als ___.",
+        "q": "Ein Mann, der im Mittelalter für einen Herrn arbeitete, war ein ___.",
         "options": [
-          "Versorgungssicherheit",
-          "Nährstoffdichte",
-          "Ernährungsbewusstsein",
-          "Lebensmittelverschwendung"
+          "Knecht",
+          "Ritter",
+          "Magd",
+          "Buchdrucker"
         ],
         "optionsAr": [
-          "الأمن الغذائي",
-          "القيمة/الكثافة الغذائية",
-          "الوعي الغذائي",
-          "إهدار الطعام"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Versorgungssicherheit معناها توفر الغذاء للناس",
-          "Nährstoffdichte تعني كمية العناصر المفيدة في الطعام",
-          "Ernährungsbewusstsein تعني معرفة وفهم الطعام الصحي",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wie lange man ein Lebensmittel essen kann, ohne dass es schlecht wird, ist die ___.",
-        "options": [
-          "Erzeugung",
-          "Regionalität",
-          "Haltbarkeit",
-          "Ernährungsgewohnheit"
-        ],
-        "optionsAr": [
-          "الإنتاج",
-          "المحلية",
-          "مدة الصلاحية",
-          "العادة الغذائية"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Erzeugung تعني الزراعة والإنتاج",
-          "Regionalität معناها من نفس المنطقة",
-          "",
-          "Ernährungsgewohnheit روتين الأكل"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Welches dieser Wörter ist eine Frucht?",
-        "options": [
-          "der Sellerie",
-          "der Rettich",
-          "der Fenchel",
-          "die Quitte"
-        ],
-        "optionsAr": [
-          "الكرفس",
-          "الفجل",
-          "الشمر",
-          "السفرجل"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
-          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
-          "الشمر والفجل والكرفس كلها خضار لا فاكهة",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Welches Fleisch stammt vom Schaf oder Lamm?",
-        "options": [
-          "Lammfleisch",
-          "Rindfleisch",
-          "Kohlrabi",
-          "Blumenkohl"
-        ],
-        "optionsAr": [
-          "لحم الضاني",
-          "لحم البقري",
-          "الكرنب الساقي",
-          "القرنبيط"
+          "خدّام",
+          "فارس",
+          "خدّامة",
+          "طابع كتب"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Rindfleisch من البقر",
-          "Rindfleisch من البقر",
-          "Blumenkohl وKohlrabi خضار"
+          "Ritter هو الفارس",
+          "Magd هي الخدّامة",
+          "Buchdrucker هو الطابع"
         ],
         "typ": "wort"
       },
       {
-        "q": "Die kräftige Brühe ___ ganz ohne künstliche Zusätze gekocht.",
+        "q": "Die Kleidung aus Metall, die ein Ritter trug, heißt ___.",
         "options": [
-          "hat",
-          "wird",
-          "werdet",
-          "ist"
+          "Rüstung",
+          "Uniform",
+          "Anzug",
+          "Mantel"
         ],
         "optionsAr": [
-          "فعل haben",
-          "تُطبخ (Passiv مفرد)",
-          "أنتم (werden)",
-          "فعل sein"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II",
-          "",
-          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II",
-          "Passiv المضارع مع مفرد (Brühe) يأخذ wird + Partizip II"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Er vermeidet Lebensmittelverschwendung, ___ er genau plant.",
-        "options": [
-          "trotzdem",
-          "aber",
-          "deshalb",
-          "indem"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "لكن",
-          "لذلك",
-          "من خلال أن"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Welcher Artikel passt zu Brokkoli, Fenchel und Spargel?",
-        "options": [
-          "den",
-          "das",
-          "der",
-          "die"
-        ],
-        "optionsAr": [
-          "مفعول مذكر",
-          "محايد",
-          "مذكر",
-          "مؤنث"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الثلاثة أسماء خضار مذكرة: der Brokkoli, der Fenchel, der Spargel",
-          "الثلاثة أسماء خضار مذكرة: der Brokkoli, der Fenchel, der Spargel",
-          "",
-          "الثلاثة أسماء خضار مذكرة: der Brokkoli, der Fenchel, der Spargel"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Warum kocht Person A heute weder Rindfleisch noch Lammfleisch?",
-        "options": [
-          "Sie wollen mehr pflanzliche Erzeugung essen",
-          "Sie haben es vergessen",
-          "Fleisch hat keine Haltbarkeit",
-          "Es gab kein Fleisch auf dem Markt"
-        ],
-        "optionsAr": [
-          "نريد أن يتجهوا إلى طعام نباتي أكثر",
-          "نسوها",
-          "اللحم ليس صالحًا",
-          "لم يكن هناك لحم في السوق"
+          "درع",
+          "زي رسمي",
+          "بدلة",
+          "بالطو"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً hin zu mehr pflanzlicher Erzeugung umstellen",
-          "الحوار قال صراحةً hin zu mehr pflanzlicher Erzeugung umstellen",
-          "الحوار قال صراحةً hin zu mehr pflanzlicher Erzeugung umstellen"
+          "Uniform زي رسمي حديث",
+          "Anzug بدلة عادية",
+          "Mantel بالطو"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «unzählig»?",
+        "options": [
+          "sehr viele",
+          "sehr wenige",
+          "genau zehn",
+          "keine"
+        ],
+        "optionsAr": [
+          "كثير جدًا",
+          "قليل جدًا",
+          "عشرة بالظبط",
+          "ولا واحد"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "sehr wenige عكس المعنى",
+          "genau zehn ليس المعنى",
+          "keine عكس المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn man in eine andere Rolle geht, macht man einen ___.",
+        "options": [
+          "Rollentausch",
+          "Rüstungstausch",
+          "Turnier",
+          "Abschied"
+        ],
+        "optionsAr": [
+          "تبديل أدوار",
+          "تبديل دروع",
+          "مبارزة",
+          "وداع"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Rüstungstausch هو تبديل الدروع",
+          "Turnier هي المبارزة",
+          "Abschied هو الوداع"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Mit welchem Verfahren wurden Bücher zum ersten Mal schnell gedruckt?",
+        "options": [
+          "mit dem Buchdruck",
+          "mit dem Computer",
+          "mit der Schreibmaschine",
+          "mit dem Fax"
+        ],
+        "optionsAr": [
+          "بالطباعة",
+          "بالكمبيوتر",
+          "بالآلة الكاتبة",
+          "بالفاكس"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الكمبيوتر جه بعدين",
+          "الآلة الكاتبة أحدث",
+          "الفاكس أحدث"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «sich durchsetzen»?",
+        "options": [
+          "sich am Ende behaupten",
+          "aufgeben",
+          "etwas verlieren",
+          "etwas verstecken"
+        ],
+        "optionsAr": [
+          "يفرض نفسه في الآخر",
+          "يستسلم",
+          "يخسر شيئًا",
+          "يخبّي شيئًا"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "aufgeben عكس المعنى",
+          "الخسارة عكس المعنى",
+          "الإخفاء ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was wiegt über zwanzig Kilo?",
+        "options": [
+          "die Rüstung",
+          "die Laute",
+          "der Buchdruck",
+          "die Holzplatte"
+        ],
+        "optionsAr": [
+          "الدرع",
+          "العود",
+          "الطباعة",
+          "لوح الخشب"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "العود في فصل تاني",
+          "الطباعة ليست وزنًا",
+          "اللوح في الحوار التاني"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wofür braucht Person A Lauch, Rettich und Sellerie?",
+        "q": "Im ersten Dialog: Worüber staunen viele Besucher?",
         "options": [
-          "Für eine kräftige Brühe",
-          "Für eine Soße",
-          "Für einen Obstsalat",
-          "Für ein Sandwich"
+          "wie eng es beim Turnier war",
+          "wie teuer der Eintritt ist",
+          "wie alt das Museum ist",
+          "wie viele Ritter es heute gibt"
         ],
         "optionsAr": [
-          "لشوربة غنية",
-          "لصلصة",
-          "لسلطة فاكهة",
-          "لساندوتش"
+          "إزاي كان المكان ضيّق في المبارزة",
+          "غلاء التذكرة",
+          "قدم المتحف",
+          "عدد الفرسان النهارده"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً Für eine kräftige Brühe!",
-          "الحوار قال صراحةً Für eine kräftige Brühe!",
-          "الحوار قال صراحةً Für eine kräftige Brühe!"
+          "السعر لم يُذكر",
+          "عمر المتحف لم يُذكر",
+          "الفرسان اليوم لم يُذكروا"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'du'-Form von 'schneiden' im Präsens?",
+        "q": "Im zweiten Dialog: Womit wurden die Bücher vor dem Buchdruck geschrieben?",
         "options": [
-          "schneidet",
-          "schneidst",
-          "schneide",
-          "schneidest"
+          "von Hand",
+          "mit dem Computer",
+          "mit einer Maschine",
+          "mit dem Drucker"
         ],
         "optionsAr": [
-          "يقطع (هو)",
-          "صيغة خاطئة",
-          "أقطع (أنا)",
-          "تقطع (أنت)"
+          "بالإيد",
+          "بالكمبيوتر",
+          "بآلة",
+          "بالطابعة"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "مع -d في آخر الجذر لازم e زيادة قبل -st",
-          "مع -d في آخر الجذر لازم e زيادة قبل -st",
-          "مع -d في آخر الجذر لازم e زيادة قبل -st",
-          ""
+          "",
+          "الكمبيوتر لم يكن موجودًا",
+          "الآلة حديثة",
+          "الطابعة حديثة"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was brauchte man außer Schriftzeichen noch?",
+        "options": [
+          "eine Holzplatte",
+          "einen Computer",
+          "eine Zeitung",
+          "ein Flugzeug"
+        ],
+        "optionsAr": [
+          "لوح خشب",
+          "كمبيوتر",
+          "جريدة",
+          "طيارة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الكمبيوتر لم يكن موجودًا",
+          "الجرانين جه بعدين",
+          "الطيارة لا علاقة لها"
+        ],
+        "typ": "dialog"
       }
     ]
   },
