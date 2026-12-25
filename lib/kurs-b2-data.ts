@@ -3623,477 +3623,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-09",
-    "slug": "b2-09-umwelt-und-nachhaltigkeit-1",
+    "slug": "b2-09-wer-wissen-schafft-2",
     "nummer": 9,
-    "titelAr": "البيئة والاستدامة (1)",
-    "titelDe": "Umwelt und Nachhaltigkeit (1)",
+    "titelAr": "من يصنع المعرفة (٢)",
+    "titelDe": "Wer Wissen schafft … (2)",
     "kern": [
-      "Klimawandel",
-      "Treibhausgas",
-      "Luftverschmutzung",
-      "Wasserverbrauch",
-      "Nachhaltigkeit",
-      "Artenschutz",
-      "Abholzung",
-      "Dürre",
-      "Überschwemmung",
-      "Emission",
-      "Klimaschutz",
-      "Ressourcenverbrauch",
-      "Kreislaufwirtschaft",
-      "Wärmewende",
-      "Klimaneutralität",
-      "Energiegewinnung",
-      "Ressourcenschonung",
-      "Bodenschutz",
-      "Wasserkreislauf",
-      "Emissionsgrenzwert"
+      "glaubwürdig",
+      "Täuschung",
+      "Notlüge",
+      "Kompliment",
+      "Versuchsperson",
+      "Versuchsreihe",
+      "ignorieren",
+      "intellektuell",
+      "Schätzung",
+      "sichtbar",
+      "übereinstimmen",
+      "dauerhaft",
+      "Durchschnitt",
+      "ausreichend",
+      "Leistungsfähigkeit",
+      "hemmen",
+      "abwägen",
+      "betonen",
+      "Fazit",
+      "Prognose"
     ],
     "extra": [
-      "Umweltverträglichkeit",
-      "Landschaftsschutz",
-      "Bodenerosion",
-      "Treibhauseffekt",
-      "Mikroplastik",
-      "Umweltfreundlichkeit",
-      "Müllvermeidung",
-      "LED-Strahler",
-      "Umweltinitiative",
-      "Mülltrennungssystem"
+      "Warnsignal",
+      "Bescheid",
+      "kurzfristig",
+      "längerfristig",
+      "dramatisch",
+      "Überblick",
+      "Charakter",
+      "Eifer",
+      "Lebenskunst",
+      "ausgeschlafen"
     ],
     "dialoge": [
       {
-        "titelDe": "Umwelt und Nachhaltigkeit (1)",
-        "titelAr": "الحوار ١ — الطاقة",
+        "titelDe": "Eine Studie über Lügen",
+        "titelAr": "الحوار ١ — دراسة عن الكذب",
         "bild": "/szenen/b2-09a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Angesichts des fortschreitenden Klimawandels fragen sich viele, wie die Wärmewende gelingen kann.",
-          "ar": "في ظل التغير المناخي المتسارع، يسأل كثير من الناس كيف يمكن أن ينجح التحول الحراري."
-        },
-        {
-          "speaker": "B",
-          "de": "Entscheidend ist, dass jedes Treibhausgas und jede unnötige Emission deutlich reduziert werden.",
-          "ar": "الحاسم أن كل غاز من غازات الدفيئة وكل انبعاث لا لزوم له يقلّون بوضوح."
-        },
-        {
-          "speaker": "A",
-          "de": "Leider führen Abholzung und hoher Ressourcenverbrauch gleichzeitig zu Dürre und Überschwemmung.",
-          "ar": "للأسف إزالة الغابات والاستهلاك العالي للموارد يؤديان في الوقت نفسه إلى جفاف وفيضانات."
-        },
-        {
-          "speaker": "B",
-          "de": "Deshalb spielt die Kreislaufwirtschaft bei der Ressourcenschonung und Müllvermeidung eine zentrale Rolle.",
-          "ar": "لهذا السبب يلعب الاقتصاد الدائري دورًا محوريًا في الحفاظ على الموارد وتقليل القمامة."
-        },
-        {
-          "speaker": "A",
-          "de": "Wusstest du, dass sogar Mikroplastik unseren Wasserkreislauf und den Bodenschutz stark belastet?",
-          "ar": "هل كنت تعرف أن حتى الميكروبلاستيك يؤثر بشدة على دورة المياه وحماية التربة عندنا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, und während die Städte ihren Wasserverbrauch senken, muss auch der Artenschutz gestärkt werden.",
-          "ar": "نعم، وفيما تقلّل المدن استهلاك الماء، يجب أيضًا أن تتقوى حماية الأنواع."
-        },
-        {
-          "speaker": "A",
-          "de": "Bei uns im Viertel wurde gerade eine neue Umweltinitiative mit einem strengen Mülltrennungssystem gestartet.",
-          "ar": "في حيّنا بدأت للتو مبادرة بيئية جديدة بنظام صارم لفصل القمامة."
-        },
-        {
-          "speaker": "B",
-          "de": "Großartig! Wenn wir zusätzlich LED-Strahler nutzen, fördern wir Energiegewinnung und Klimaneutralität.",
-          "ar": "رائع! لو استخدمنا أيضًا كشافات LED، فندعم إنتاج الطاقة والحياد المناخي."
-        },
-        {
-          "speaker": "A",
-          "de": "Hältst du den aktuellen Emissionsgrenzwert für die Industrie für streng genug?",
-          "ar": "هل ترى أن الحد الأقصى الحالي للانبعاثات في الصناعة صارم بما يكفي؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nein, er sollte weiter verschärft werden, sofern die Umweltverträglichkeit langfristig gesichert bleiben soll.",
-          "ar": "لا، يفترض أن يُشدَّد أكثر، لو أردنا أن يبقى التوافق البيئي مضمونًا على المدى الطويل."
-        },
-        {
-          "speaker": "A",
-          "de": "Da bin ich ganz deiner Meinung — echte Nachhaltigkeit verlangt heute konsequentes Handeln.",
-          "ar": "أوافقك تمامًا في الرأي: الاستدامة الحقيقية تحتاج اليوم إلى تصرف حازم."
-        },
+          {
+            "speaker": "A",
+            "de": "In der Studie wurde jede Versuchsperson gefragt, ob sie eine Notlüge für akzeptabel hält.",
+            "ar": "في الدراسة اتسأل كل مشارك إذا كان يعتبر الكذبة البيضاء مقبولة."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wie glaubwürdig waren die Antworten? Bei Selbstauskünften ist eine Täuschung nie ausgeschlossen.",
+            "ar": "وقد إيه كانت الإجابات موثوقة؟ في الإفصاح عن الذات، الخداع وارد دائمًا."
+          },
+          {
+            "speaker": "A",
+            "de": "Deshalb wurde die ganze Versuchsreihe doppelt durchgeführt. Die Schätzung der Forscher stimmt mit den Daten überein.",
+            "ar": "عشان كده السلسلة كلها اتعملت مرتين. تقدير الباحثين متوافق مع البيانات."
+          },
+          {
+            "speaker": "B",
+            "de": "Interessant. Ein Kompliment gilt als harmlos, eine Lüge über Geld nicht. Das ist ein Unterschied im Charakter der Aussage.",
+            "ar": "مثير للاهتمام. المجاملة تُعد غير مؤذية، أما الكذب في المال فلا. ده فرق في طبيعة العبارة."
+          },
+          {
+            "speaker": "A",
+            "de": "Man darf aber nicht ignorieren, dass die meisten Menschen sich selbst überschätzen.",
+            "ar": "بس مينفعش نتجاهل إن معظم الناس بيبالغوا في تقدير أنفسهم."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann ist das Fazit der Studie wichtiger als jede einzelne Antwort.",
+            "ar": "يبقى خلاصة الدراسة أهم من أي إجابة منفردة."
+          }
         ]
       },
       {
-        "titelDe": "Ökostrom",
-        "titelAr": "الحوار ٢ — كهربا نظيفة",
+        "titelDe": "Was ein Mittagsschlaf bringt",
+        "titelAr": "الحوار ٢ — فايدة قيلولة النهار",
         "bild": "/szenen/b2-09b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du den Stromanbieter gewechselt?",
-          "ar": "غيّرت شركة الكهربا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, zu einem Anbieter mit Ökostrom.",
-          "ar": "نعم، لشركة كهرباء نظيفة."
-        },
-        {
-          "speaker": "A",
-          "de": "Ist das teurer?",
-          "ar": "هل هذا أغلى؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nur wenig, etwa fünf Euro im Monat.",
-          "ar": "قليلًا فقط، حوالي خمسة يورو في الشهر."
-        },
-        {
-          "speaker": "A",
-          "de": "Und der Verbrauch?",
-          "ar": "والاستهلاك؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Wir sparen jetzt mit LED und Zeitschaltuhr.",
-          "ar": "نوفّر الآن بـLED ومؤقت."
-        },
-        {
-          "speaker": "A",
-          "de": "Klingt sinnvoll.",
-          "ar": "هذا منطقي."
-        },
-        {
-          "speaker": "B",
-          "de": "Kleinigkeiten summieren sich.",
-          "ar": "الأشياء الصغيرة تتجمع."
-        },
+          {
+            "speaker": "A",
+            "de": "Die Prognose der Forscher war eindeutig: Ein kurzer Mittagsschlaf hebt die Leistungsfähigkeit.",
+            "ar": "توقع الباحثين كان واضحًا: قيلولة قصيرة بترفع القدرة على الأداء."
+          },
+          {
+            "speaker": "B",
+            "de": "Aber nur kurzfristig, oder? Ein langer Schlaf am Tag kann den Nachtschlaf hemmen.",
+            "ar": "بس على المدى القصير، صح؟ النوم الطويل في النهار ممكن يعطّل نوم الليل."
+          },
+          {
+            "speaker": "A",
+            "de": "Genau. Im Durchschnitt reichen zwanzig Minuten. Wer länger schläft, ist danach oft nicht ausgeschlafen.",
+            "ar": "بالضبط. في المتوسط عشرين دقيقة كافية. واللي بينام أكتر بيكون بعدها مش مرتاح."
+          },
+          {
+            "speaker": "B",
+            "de": "Also muss man abwägen: kurzfristige Erholung gegen dauerhafte Wirkung.",
+            "ar": "يبقى لازم نوازن: راحة قصيرة المدى مقابل تأثير طويل المدى."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich möchte betonen, dass das keine Mode ist. Die Wirkung ist sichtbar und mehrfach belegt.",
+            "ar": "عايز أأكد إن ده مش موضة. التأثير واضح ومُثبت أكثر من مرة."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann ist die Lebenskunst, den richtigen Moment zu finden, nicht die Dauer.",
+            "ar": "يبقى فن العيش هو إنك تلاقي اللحظة المناسبة، مش المدة."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "حرف الجر angesichts + Genitiv (في ظل/إزاء كذا) من أهم تعبيرات مقالات B2 البيئية والاقتصادية.",
+        "punktAr": "المبني للمجهول في الماضي: wurde/wurden + Partizip II، شائع في وصف الدراسات والإجراءات.",
         "beispiele": [
           {
-            "de": "Angesichts der Dürre sparen wir mehr Wasser.",
-            "ar": "في ظل الجفاف نوفّر ماءً أكثر."
+            "de": "Die Studie wurde an zwei Universitäten durchgeführt.",
+            "ar": "الدراسة أُجريت في جامعتين."
           },
           {
-            "de": "Angesichts des Klimawandels wächst der Klimaschutz.",
-            "ar": "في ظل التغير المناخي تكبر حماية المناخ."
+            "de": "Die Daten wurden doppelt geprüft.",
+            "ar": "البيانات رُوجعت مرتين."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط während تعبّر عن التزامن أو التباين بين فكرتين، والفعل المتصرف يذهب إلى آخر جملة während.",
+        "punktAr": "Partizip II كصفة: die untersuchte Gruppe، die erhobenen Daten — يتصرف كالصفة ويأخذ نهاية الإعراب.",
         "beispiele": [
           {
-            "de": "Während der Wasserverbrauch sinkt, steigt die Luftverschmutzung.",
-            "ar": "بينما يقل استهلاك الماء، يزيد تلوث الهواء."
+            "de": "Die befragten Personen waren zwischen zwanzig und vierzig Jahre alt.",
+            "ar": "الأشخاص الذين شملهم السؤال كانت أعمارهم بين العشرين والأربعين."
           },
           {
-            "de": "Während wir über Klimaneutralität reden, wächst der Müll.",
-            "ar": "وفيما نتكلم عن الحياد المناخي، تزيد القمامة."
+            "de": "Die gesammelten Daten bestätigen die Prognose.",
+            "ar": "البيانات المجمّعة تؤكد التوقع."
           }
         ]
       },
       {
-        "punktAr": "التركيب eine zentrale Rolle spielen bei + Dativ معناه يلعب دوراً محورياً في كذا.",
+        "punktAr": "laut + Dativ (حسب) وje … desto (كلما … كلما) من تراكيب الأسلوب العلمي.",
         "beispiele": [
           {
-            "de": "Nachhaltigkeit spielt beim Landschaftsschutz eine zentrale Rolle.",
-            "ar": "الاستدامة تلعب دورًا محوريًا في حماية الطبيعة."
+            "de": "Laut den Forschern reichen zwanzig Minuten Schlaf.",
+            "ar": "حسب الباحثين، عشرون دقيقة نوم كافية."
           },
           {
-            "de": "Bodenerosion spielt in der Landwirtschaft eine große Rolle.",
-            "ar": "تآكل التربة يلعب دورًا كبيرًا في الزراعة."
+            "de": "Je kürzer der Schlaf, desto geringer die Wirkung.",
+            "ar": "كلما كان النوم أقصر، كان التأثير أقل."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Dürre (جفاف/قحط)، وÜberschwemmung (فيضان)، وAbholzung (إزالة الغابات/قطع الأشجار).",
+        "punktAr": "الجملة الثانوية مع «dass» بعد أفكار مثل ich möchte betonen / es ist wichtig، لصياغة موقف بأسلوب مؤدب.",
         "beispiele": [
           {
-            "de": "Die lange Dürre schadet dem Boden.",
-            "ar": "الجفاف الطويل يضر التربة."
+            "de": "Ich möchte betonen, dass die Ergebnisse mehrfach belegt sind.",
+            "ar": "أريد أن أؤكد أن النتائج مثبتة عدة مرات."
           },
           {
-            "de": "Nach dem Regen kam eine starke Überschwemmung.",
-            "ar": "بعد المطر حدث فيضان قوي."
+            "de": "Es ist wichtig, dass man kurzfristige und dauerhafte Wirkung abwägt.",
+            "ar": "من المهم أن يوازن المرء بين التأثير القصير والطويل المدى."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "reduzieren",
-        "ich": "reduziere",
-        "du": "reduzierst",
-        "er": "reduziert",
-        "wir": "reduzieren",
-        "ihr": "reduziert",
-        "sie": "reduzieren"
+        "verb": "betonen",
+        "ich": "betone",
+        "du": "betonst",
+        "er": "betont",
+        "wir": "betonen",
+        "ihr": "betont",
+        "sie": "betonen"
       },
       {
-        "verb": "senken",
-        "ich": "senke",
-        "du": "senkst",
-        "er": "senkt",
-        "wir": "senken",
-        "ihr": "senkt",
-        "sie": "senken"
+        "verb": "abwägen",
+        "ich": "wäge ab",
+        "du": "wägst ab",
+        "er": "wägt ab",
+        "wir": "wägen ab",
+        "ihr": "wägt ab",
+        "sie": "wägen ab"
       },
       {
-        "verb": "belasten",
-        "ich": "belaste",
-        "du": "belastest",
-        "er": "belastet",
-        "wir": "belasten",
-        "ihr": "belastet",
-        "sie": "belasten"
+        "verb": "hemmen",
+        "ich": "hemme",
+        "du": "hemmst",
+        "er": "hemmt",
+        "wir": "hemmen",
+        "ihr": "hemmt",
+        "sie": "hemmen"
       },
       {
-        "verb": "verschärfen",
-        "ich": "verschärfe",
-        "du": "verschärfst",
-        "er": "verschärft",
-        "wir": "verschärfen",
-        "ihr": "verschärft",
-        "sie": "verschärfen"
+        "verb": "übereinstimmen",
+        "ich": "stimme überein",
+        "du": "stimmst überein",
+        "er": "stimmt überein",
+        "wir": "stimmen überein",
+        "ihr": "stimmt überein",
+        "sie": "stimmen überein"
       }
     ],
     "fragen": [
       {
-        "q": "Das Abholzen großer Wälder nennt man ___.",
+        "q": "Wenn man einer Aussage glauben kann, ist sie ___.",
         "options": [
-          "Artenschutz",
-          "Abholzung",
-          "Kreislaufwirtschaft",
-          "Wärmewende"
+          "glaubwürdig",
+          "sichtbar",
+          "dauerhaft",
+          "ausreichend"
         ],
         "optionsAr": [
-          "حماية الأنواع",
-          "إزالة الغابات",
-          "الاقتصاد الدائري",
-          "التحول الحراري"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Artenschutz حماية الحيوانات والنباتات",
-          "",
-          "Kreislaufwirtschaft إعادة التدوير والاستخدام",
-          "Wärmewende التحول في أنظمة التدفئة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn es sehr lange nicht regnet und der Boden austrocknet, herrscht eine ___.",
-        "options": [
-          "Emission",
-          "Dürre",
-          "Umweltfreundlichkeit",
-          "Überschwemmung"
-        ],
-        "optionsAr": [
-          "انبعاث",
-          "جفاف/قحط",
-          "صداقة للبيئة",
-          "فيضان"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Emission تعني غازات خارجة",
-          "",
-          "Umweltfreundlichkeit معناها صديق للبيئة",
-          "Überschwemmung عكس الجفاف (ماء زائد)"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Das Prinzip, Abfälle möglichst gar nicht erst entstehen zu lassen, heißt ___.",
-        "options": [
-          "Bodenerosion",
-          "Müllvermeidung",
-          "Treibhauseffekt",
-          "Luftverschmutzung"
-        ],
-        "optionsAr": [
-          "تآكل التربة",
-          "تجنب/تقليل النفايات",
-          "الاحتباس الحراري",
-          "تلوث الهواء"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Bodenerosion انجراف التربة",
-          "",
-          "Treibhauseffekt ظاهرة الاحتباس",
-          "Luftverschmutzung تلوث الهواء"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Der Zustand, bei dem keine schädlichen Klimagase mehr insgesamt entstehen, ist die ___.",
-        "options": [
-          "Ressourcenschonung",
-          "Energiegewinnung",
-          "Umweltverträglichkeit",
-          "Klimaneutralität"
-        ],
-        "optionsAr": [
-          "الحفاظ على الموارد",
-          "إنتاج الطاقة",
-          "التوافق البيئي",
-          "الحياد المناخي"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Ressourcenschonung ترشيد الاستهلاك",
-          "Energiegewinnung توليد الطاقة",
-          "Umweltverträglichkeit ملاءمة الشيء للبيئة",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "___ des Klimawandels müssen viele Staaten sofort handeln.",
-        "options": [
-          "Trotzdem",
-          "Deshalb",
-          "Angesichts",
-          "Sodass"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "لذلك",
-          "في ظل/إزاء (+ Genitiv)",
-          "بحيث"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts",
-          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts",
-          "",
-          "des Klimawandels هذا Genitiv وهو الذي يأتي مع angesichts"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Der Emissionsgrenzwert sollte weiter verschärft ___.",
-        "options": [
-          "worden",
-          "werden",
-          "wird",
-          "haben"
-        ],
-        "optionsAr": [
-          "التصريف الثالث",
-          "يُشدَّد (Passiv + مصدر)",
-          "مضارع",
-          "فعل haben"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden",
-          "",
-          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden",
-          "بعد Modalverb (sollte) في المبني للمجهول نضع مصدر werden"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Mikroplastik ___ unseren Wasserkreislauf immer stärker.",
-        "options": [
-          "belasten",
-          "belast",
-          "belastet",
-          "belastest"
-        ],
-        "optionsAr": [
-          "جمع",
-          "صيغة خاطئة",
-          "يرهق/يلوّث (مفرد)",
-          "تصريف du"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "مع -t في آخر الجذر لازم e زيادة مع المفرد الغائب",
-          "مع -t في آخر الجذر لازم e زيادة مع المفرد الغائب",
-          "",
-          "مع -t في آخر الجذر لازم e زيادة مع المفرد الغائب"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was wurde im Viertel von Person A gerade gestartet?",
-        "options": [
-          "Eine Umweltinitiative mit Mülltrennungssystem",
-          "Eine neue Industrieanlage",
-          "Ein Kraftwerk",
-          "Ein Straßenprojekt"
-        ],
-        "optionsAr": [
-          "مبادرة بيئية بنظام فصل قمامة",
-          "منشأة صناعية جديدة",
-          "محطة كهرباء",
-          "مشروع طرق"
+          "موثوقة",
+          "مرئية",
+          "دائمة",
+          "كافية"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً eine neue Umweltinitiative mit einem strengen Mülltrennungssystem",
-          "الحوار قال صراحةً eine neue Umweltinitiative mit einem strengen Mülltrennungssystem",
-          "الحوار قال صراحةً eine neue Umweltinitiative mit einem strengen Mülltrennungssystem"
+          "sichtbar تعني مرئيًا",
+          "dauerhaft تعني دائمًا",
+          "ausreichend تعني كافيًا"
         ],
-        "typ": "dialog"
+        "typ": "wort"
       },
       {
-        "q": "Was verlangt echte Nachhaltigkeit laut Person A?",
+        "q": "Eine kleine Lüge, die jemanden nicht verletzen soll, ist eine ___.",
         "options": [
-          "Mehr Wasserverbrauch",
-          "Konsequentes Handeln",
-          "Mehr Abholzung",
-          "Höhere Grenzwerte"
+          "Notlüge",
+          "Prognose",
+          "Schätzung",
+          "Versuchsreihe"
         ],
         "optionsAr": [
-          "استهلاك ماء أكثر",
-          "تصرف حازم ومستمر",
-          "إزالة غابات أكثر",
-          "حدود انبعاثات أعلى"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الحوار قال echte Nachhaltigkeit verlangt heute konsequentes Handeln",
-          "",
-          "الحوار قال echte Nachhaltigkeit verlangt heute konsequentes Handeln",
-          "الحوار قال echte Nachhaltigkeit verlangt heute konsequentes Handeln"
-        ],
-        "typ": "dialog"
-      },
-      {
-        "q": "Wie lautet die 'wir'-Form von 'reduzieren'?",
-        "options": [
-          "reduzieren",
-          "reduzierst",
-          "reduziere",
-          "reduziert"
-        ],
-        "optionsAr": [
-          "نقلّل (نحن)",
-          "تقلّل (أنت)",
-          "أقلّل (أنا)",
-          "يقلّل/تقلّلوا"
+          "كذبة بيضاء",
+          "توقع",
+          "تقدير",
+          "سلسلة تجارب"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "هذا تصريف du",
-          "هذا تصريف ich",
-          "هذا تصريف er أو ihr"
+          "Prognose هي التوقع",
+          "Schätzung هي التقدير",
+          "Versuchsreihe هي سلسلة التجارب"
         ],
-        "typ": "verb"
+        "typ": "wort"
+      },
+      {
+        "q": "Wer an einer Studie teilnimmt, ist eine ___.",
+        "options": [
+          "Versuchsperson",
+          "Prognose",
+          "Leistungsfähigkeit",
+          "Lebenskunst"
+        ],
+        "optionsAr": [
+          "مشارك في التجربة",
+          "توقع",
+          "قدرة على الأداء",
+          "فن العيش"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Prognose هي التوقع",
+          "Leistungsfähigkeit هي القدرة",
+          "Lebenskunst هي فن العيش"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «abwägen»?",
+        "options": [
+          "Vor- und Nachteile gegeneinander prüfen",
+          "schnell entscheiden",
+          "etwas wegwerfen",
+          "laut sprechen"
+        ],
+        "optionsAr": [
+          "الموازنة بين المزايا والعيوب",
+          "أن يقرر بسرعة",
+          "أن يرمي شيئًا",
+          "أن يتكلم بصوت عالٍ"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "السرعة ليست في المعنى",
+          "الرمي ليس في المعنى",
+          "الصوت ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn zwei Ergebnisse gleich sind, ___ sie ___.",
+        "options": [
+          "stimmen … überein",
+          "hemmen …",
+          "betonen …",
+          "ignorieren …"
+        ],
+        "optionsAr": [
+          "تتوافق",
+          "تعطّل",
+          "تؤكد",
+          "تتجاهل"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "hemmen تعني التعطيل أو الكبح",
+          "betonen تعني التأكيد",
+          "ignorieren تعني التجاهل"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was ist ein «Fazit»?",
+        "options": [
+          "die Zusammenfassung am Ende",
+          "der Anfang eines Textes",
+          "eine Tabelle mit Zahlen",
+          "eine mündliche Prüfung"
+        ],
+        "optionsAr": [
+          "الخلاصة في النهاية",
+          "بداية النص",
+          "جدول أرقام",
+          "امتحان شفهي"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "البداية عكس المعنى",
+          "الجدول ليس في المعنى",
+          "الامتحان ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Warum wurde die Versuchsreihe doppelt durchgeführt?",
+        "options": [
+          "weil Selbstauskünfte nie ganz sicher sind",
+          "weil das Labor zu klein war",
+          "weil die Studenten es wollten",
+          "weil Geld übrig war"
+        ],
+        "optionsAr": [
+          "لأن الإفصاح عن الذات ليس مؤكدًا تمامًا",
+          "لأن المعمل كان صغيرًا",
+          "لأن الطلاب أرادوا ذلك",
+          "لأن هناك مالًا زائدًا"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "حجم المعمل لم يُذكر",
+          "رغبة الطلاب لم تُذكر",
+          "المال لم يُذكر"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im ersten Dialog: Was gilt laut B. als harmlos?",
+        "options": [
+          "ein Kompliment",
+          "eine Lüge über Geld",
+          "eine falsche Schätzung",
+          "eine ganze Studie"
+        ],
+        "optionsAr": [
+          "المجاملة",
+          "الكذب في المال",
+          "تقدير خاطئ",
+          "دراسة كاملة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "B. يقول إنها ليست كذلك",
+          "التقدير الخاطئ لم يُذكر بهذا المعنى",
+          "الدراسة ليست الفعل نفسه"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wie lange sollte ein Mittagsschlaf laut A. dauern?",
+        "options": [
+          "etwa zwanzig Minuten",
+          "zwei Stunden",
+          "mindestens eine Stunde",
+          "gar nicht"
+        ],
+        "optionsAr": [
+          "حوالي عشرين دقيقة",
+          "ساعتين",
+          "ساعة على الأقل",
+          "لا نوم إطلاقًا"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "ساعتان طويل جدًا حسب الحوار",
+          "الساعة أطول من المطلوب",
+          "الحوار يوصي بالنوم القصير"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was kann ein langer Mittagsschlaf hemmen?",
+        "options": [
+          "den Nachtschlaf",
+          "die Leistungsfähigkeit am Morgen",
+          "die Prognose",
+          "die Studie"
+        ],
+        "optionsAr": [
+          "نوم الليل",
+          "الأداء في الصباح",
+          "التوقع",
+          "الدراسة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يتحدث عن نوم الليل",
+          "التوقع ليس موضوع النوم",
+          "الدراسة ليست ما يُعطّل"
+        ],
+        "typ": "dialog"
       }
     ]
   },
