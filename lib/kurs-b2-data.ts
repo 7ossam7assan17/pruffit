@@ -4500,477 +4500,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-11",
-    "slug": "b2-11-medien-und-meinung-1",
+    "slug": "b2-11-fit-fuer-2",
     "nummer": 11,
-    "titelAr": "الإعلام والرأي العام (1)",
-    "titelDe": "Medien und Meinung (1)",
+    "titelAr": "جاهز لـ… (٢)",
+    "titelDe": "Fit für … (2)",
     "kern": [
-      "Abonnement",
-      "Datenschutz",
-      "Urheberrecht",
-      "Verlag",
-      "Presse",
-      "Streamingdienst",
-      "Glaubwürdigkeit",
-      "Berichterstattung",
-      "Informationsflut",
-      "Transparenz",
-      "Medienkompetenz",
-      "Quellenkritik",
-      "Informationszugang",
-      "Öffentlichkeitsarbeit",
-      "Datensicherheit",
-      "Netzneutralität",
-      "Wissenschaftsjournalismus",
-      "Missverständnis",
-      "Tonfall",
-      "Körpersprache"
+      "Wertschätzung",
+      "anerkennend",
+      "Arbeitsatmosphäre",
+      "Arbeitsklima",
+      "Umgangston",
+      "unangemessen",
+      "Kommunikationsfähigkeit",
+      "Kritikfähigkeit",
+      "Teamfähigkeit",
+      "Hilfsbereitschaft",
+      "Offenheit",
+      "Höflichkeit",
+      "Benehmen",
+      "mitbestimmen",
+      "Teambesprechung",
+      "Stellungnahme",
+      "Feedback",
+      "gleichberechtigt",
+      "Konfliktpotential",
+      "würdigen"
     ],
     "extra": [
-      "Zwischenton",
-      "Gesprächskultur",
-      "Rückfrage",
-      "Verhandlungsgeschick",
-      "Einschätzung",
-      "Austausch",
-      "Formulierung",
-      "Wortwahl",
-      "Pressesprecher",
-      "Pressefreiheit"
+      "wohlwollend",
+      "entgegenbringen",
+      "Bereitschaft",
+      "Diskussionsbedarf",
+      "vielmehr",
+      "Veränderung",
+      "klären",
+      "gestalten",
+      "anfühlen",
+      "Vorzug"
     ],
     "dialoge": [
       {
-        "titelDe": "Medien und Meinung (1)",
-        "titelAr": "الحوار ١ — الأخبار",
+        "titelDe": "In der Teambesprechung",
+        "titelAr": "الحوار ١ — في اجتماع الفريق",
         "bild": "/szenen/b2-11a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Angesichts der täglichen Informationsflut wird Medienkompetenz immer wichtiger, damit wir Fakten richtig einordnen.",
-          "ar": "في ظل سيل المعلومات اليومي، تصبح الثقافة الإعلامية أكثر أهمية لنرتب الحقائق صحيحًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Da hast du vollkommen recht! Ohne konsequente Quellenkritik verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit.",
-          "ar": "أنت محق تمامًا! من غير نقد منهجي للمصادر حتى الصحافة الجادة تفقد مصداقيتها بسرعة."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie siehst du das Verhältnis zwischen Pressefreiheit und strengem Datenschutz?",
-          "ar": "كيف ترى العلاقة بين حرية الصحافة وحماية البيانات الصارمة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Beides muss gewahrt werden, sodass weder der Informationszugang noch die Datensicherheit darunter leiden.",
-          "ar": "يجب الحفاظ عليهما، بحيث لا يتضرر الوصول إلى المعلومات ولا أمان البيانات."
-        },
-        {
-          "speaker": "A",
-          "de": "Übrigens hat der Pressesprecher unseres Verlags gestern eine klare Stellungnahme zur Netzneutralität veröffentlicht.",
-          "ar": "على فكرة المتحدث الإعلامي لدار النشر عندنا نشر أمس بيان واضح عن حيادية الشبكة."
-        },
-        {
-          "speaker": "B",
-          "de": "Wurde dabei auch auf das Urheberrecht beim Streamingdienst eingegangen?",
-          "ar": "هل تطرّق أيضًا إلى حقوق الملكية الفكرية على منصة البث؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, und in der anschließenden Berichterstattung wurde der ruhige Tonfall besonders gelobt.",
-          "ar": "نعم، وفي التغطية الإعلامية التالية اُمدح جدًا أسلوب الكلام الهادئ."
-        },
-        {
-          "speaker": "B",
-          "de": "Das überrascht mich nicht, denn Körpersprache und feine Zwischentöne verhindern oft ein unnötiges Missverständnis.",
-          "ar": "هذا ليس مفاجئًا بالنسبة لي، لأن لغة الجسد والنبرات الخفية غالبًا تمنع سوء فهم لا لزوم له."
-        },
-        {
-          "speaker": "A",
-          "de": "Im Wissenschaftsjournalismus achten gute Autoren deshalb auf präzise Formulierung und passende Wortwahl.",
-          "ar": "في الصحافة العلمية يهتم الكتاب الجيدون لهذا السبب بالصياغة الدقيقة واختيار الكلمات المناسب."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt! Eine offene Gesprächskultur fördert den Austausch, insbesondere wenn es um Verhandlungsgeschick geht.",
-          "ar": "صحيح! ثقافة الحوار المنفتحة تدعم التبادل، خصوصًا حين يتعلق الموضوع بمهارة التفاوض."
-        },
-        {
-          "speaker": "A",
-          "de": "Und bevor ich mein altes Abonnement kündige, schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz.",
-          "ar": "وقبل أن ألغي اشتراكي القديم، سأرسل أولًا إلى دار النشر استفسارًا قصيرًا عن الشفافية."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich möchte eine Stellungnahme abgeben: Der Umgangston im Team war letzte Woche unangemessen.",
+            "ar": "عايز أقول رأيي بصراحة: أسلوب الكلام في الفريق الأسبوع اللي فات كان غير لائق."
+          },
+          {
+            "speaker": "B",
+            "de": "Danke für das offene Feedback. Niemand soll sich hier angegriffen anfühlen.",
+            "ar": "شكرًا على الملاحظة الصريحة. محدش المفروض يحس إنه اتهاجم هنا."
+          },
+          {
+            "speaker": "A",
+            "de": "Es geht nicht um Schuld. Vielmehr brauchen wir eine klare Regel für Kritik.",
+            "ar": "الموضوع مش لوم حد. بالعكس، إحنا محتاجين قاعدة واضحة للنقد."
+          },
+          {
+            "speaker": "B",
+            "de": "Einverstanden. Kritikfähigkeit gehört genauso dazu wie Teamfähigkeit und Hilfsbereitschaft.",
+            "ar": "موافق. القدرة على تقبّل النقد جزء زي القدرة على العمل الجماعي والمساعدة."
+          },
+          {
+            "speaker": "A",
+            "de": "Und wir sollten alle gleichberechtigt mitbestimmen, wie wir in Zukunft miteinander reden.",
+            "ar": "ولازم كلنا نشارك في القرار على قدم المساواة في طريقة كلامنا بعد كده."
+          },
+          {
+            "speaker": "B",
+            "de": "Gut. Ich würdige den Vorschlag und setze das Thema auf die nächste Besprechung.",
+            "ar": "تمام. أنا أقدّر الاقتراح وهحط الموضوع في الاجتماع الجاي."
+          }
         ]
       },
       {
-        "titelDe": "Falschnachrichten",
-        "titelAr": "الحوار ٢ — الأخبار الكاذبة",
+        "titelDe": "Ein Gespräch über das Arbeitsklima",
+        "titelAr": "الحوار ٢ — حديث عن مناخ العمل",
         "bild": "/szenen/b2-11b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Glaubst du alles, was im Netz steht?",
-          "ar": "هل تصدق كل شيء على الإنترنت؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nein, ich prüfe die Quelle zuerst.",
-          "ar": "لا، أراجع المصدر الأول."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie erkennst du Falschnachrichten?",
-          "ar": "كيف تعرف الأخبار الكاذبة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "An reißerischen Überschriften und fehlenden Belegen.",
-          "ar": "من العناوين المثيرة وغياب المصادر."
-        },
-        {
-          "speaker": "A",
-          "de": "Und wenn du unsicher bist?",
-          "ar": "ولو لم تكن متأكدًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Dann suche ich eine zweite Quelle.",
-          "ar": "يبقى أدور على مصدر مرة أخرى."
-        },
-        {
-          "speaker": "A",
-          "de": "Das sollte Schule machen.",
-          "ar": "يجب أن يتعلم الناس هذا."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau, kritisches Lesen hilft.",
-          "ar": "بالضبط، القراءة النقدية تساعد."
-        },
+          {
+            "speaker": "A",
+            "de": "Wie würden Sie die Arbeitsatmosphäre in Ihrem alten Betrieb beschreiben?",
+            "ar": "هتوصف جو العمل في شغلك القديم إزاي؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Die Kollegen haben einander viel Wertschätzung entgegengebracht, auch wenn es Stress gab.",
+            "ar": "الزملاء كانوا بيقدّموا لبعض تقدير كبير، حتى لو كان فيه ضغط."
+          },
+          {
+            "speaker": "A",
+            "de": "Und was war Ihnen im Umgang besonders wichtig?",
+            "ar": "وإيه كان أهم حاجة عندك في التعامل؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Höflichkeit und ein anerkennender Ton. Das Benehmen sagt viel über ein Team.",
+            "ar": "الأدب ونبرة فيها تقدير. السلوك بيقول كتير عن الفريق."
+          },
+          {
+            "speaker": "A",
+            "de": "Gibt es aus Ihrer Sicht Konfliktpotential in dieser Stelle?",
+            "ar": "من وجهة نظرك فيه احتمال خلافات في الوظيفة دي؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Wenig. Aber ich habe eine Frage: Wie viel können die Mitarbeiter hier mitbestimmen?",
+            "ar": "قليل. بس عندي سؤال: الموظفين هنا بيشاركوا في القرارات قد إيه؟"
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الربط المزدوج weder ... noch معناه لا ... ولا، ونستخدمه للنفي المزدوج الراقي في B2.",
+        "punktAr": "أسماء القدرات تنتهي بـ -fähigkeit أو -keit أو -heit، ومؤنث دائمًا: die Teamfähigkeit, die Offenheit.",
         "beispiele": [
           {
-            "de": "Weder die Presse noch der Verlag wollten sich äußern.",
-            "ar": "لا الصحافة ولا دار النشر حبّوا يعلّقوا."
+            "de": "Kommunikationsfähigkeit und Kritikfähigkeit sind im Beruf zentral.",
+            "ar": "القدرة على التواصل وتقبّل النقد أساسية في العمل."
           },
           {
-            "de": "Weder der Tonfall noch die Wortwahl waren angemessen.",
-            "ar": "لا النبرة ولا اختيار الكلمات كانوا مناسبين."
+            "de": "Höflichkeit kostet nichts und hilft viel.",
+            "ar": "الأدب مش بيكلّف حاجة وبيساعد كتير."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول غير الشخصي بـ auf + Akkusativ: Es wurde auf das Urheberrecht eingegangen (أو ohne es).",
+        "punktAr": "الفعل entgegenbringen يأخذ مفعولين: شخص في Dativ + شيء في Akkusativ.",
         "beispiele": [
           {
-            "de": "Auf diese Rückfrage wurde schnell eingegangen.",
-            "ar": "تمت الإجابة عن هذا الاستفسار/التطرق إليه بسرعة."
+            "de": "Die Kollegin bringt den neuen Mitarbeitern viel Geduld entgegen.",
+            "ar": "الزميلة بتقدّم للموظفين الجدد صبر كبير."
           },
           {
-            "de": "In der Sitzung wurde über Transparenz gesprochen.",
-            "ar": "في الاجتماع اتكلموا عن الشفافية."
+            "de": "Man sollte jedem Respekt entgegenbringen.",
+            "ar": "لازم كل واحد يقدّم الاحترام للآخر."
           }
         ]
       },
       {
-        "punktAr": "الفعل leiden يأخذ unter + Dativ حين نتكلم عن معاناة أو تضرر بسبب شيء.",
+        "punktAr": "vielmehr تصحّح الفكرة السابقة: «ليس … بل بالأحرى»، وتأتي غالبًا بعد جملة منفية.",
         "beispiele": [
           {
-            "de": "Die Glaubwürdigkeit leidet unter Fehlern.",
-            "ar": "المصداقية تتضرر بسبب الأخطاء."
+            "de": "Es ist kein persönliches Problem, vielmehr eine Frage der Organisation.",
+            "ar": "دي مش مشكلة شخصية، بل مسألة تنظيم."
           },
           {
-            "de": "Der Austausch leidet unter Missverständnissen.",
-            "ar": "التبادل يتضرر بسبب سوء الفهم."
+            "de": "Wir brauchen keine längeren Sitzungen, vielmehr klarere Ziele.",
+            "ar": "إحنا مش محتاجين اجتماعات أطول، بل أهداف أوضح."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Datenschutz (حماية الخصوصية والبيانات الشخصية)، وDatensicherheit (الأمان التقني للبيانات من الاختراق).",
+        "punktAr": "Konjunktiv II للاقتراح في الاجتماعات: es wäre gut, wenn … / man sollte …",
         "beispiele": [
           {
-            "de": "Der Datenschutz regelt, wer Daten nutzen darf.",
-            "ar": "حماية البيانات تنظّم من يحق له استخدام البيانات."
+            "de": "Es wäre gut, wenn wir den Umgangston offen ansprechen würden.",
+            "ar": "كان هيبقى كويس لو اتكلمنا في أسلوب الكلام بصراحة."
           },
           {
-            "de": "Datensicherheit schützt Server vor Angriffen.",
-            "ar": "أمان البيانات يحمي السيرفرات من الهجمات."
+            "de": "Man sollte jede Meinung würdigen, auch wenn sie unbequem ist.",
+            "ar": "لازم نقدّر كل رأي، حتى لو كان مش مريح."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "einordnen",
-        "ich": "ordne ein",
-        "du": "ordnest ein",
-        "er": "ordnet ein",
-        "wir": "ordnen ein",
-        "ihr": "ordnet ein",
-        "sie": "ordnen ein"
+        "verb": "würdigen",
+        "ich": "würdige",
+        "du": "würdigst",
+        "er": "würdigt",
+        "wir": "würdigen",
+        "ihr": "würdigt",
+        "sie": "würdigen"
       },
       {
-        "verb": "veröffentlichen",
-        "ich": "veröffentliche",
-        "du": "veröffentlichst",
-        "er": "veröffentlicht",
-        "wir": "veröffentlichen",
-        "ihr": "veröffentlicht",
-        "sie": "veröffentlichen"
+        "verb": "mitbestimmen",
+        "ich": "bestimme mit",
+        "du": "bestimmst mit",
+        "er": "bestimmt mit",
+        "wir": "bestimmen mit",
+        "ihr": "bestimmt mit",
+        "sie": "bestimmen mit"
       },
       {
-        "verb": "fördern",
-        "ich": "fördere",
-        "du": "förderst",
-        "er": "fördert",
-        "wir": "fördern",
-        "ihr": "fördert",
-        "sie": "fördern"
+        "verb": "klären",
+        "ich": "kläre",
+        "du": "klärst",
+        "er": "klärt",
+        "wir": "klären",
+        "ihr": "klärt",
+        "sie": "klären"
       },
       {
-        "verb": "eingehen",
-        "ich": "gehe ein",
-        "du": "gehst ein",
-        "er": "geht ein",
-        "wir": "gehen ein",
-        "ihr": "geht ein",
-        "sie": "gehen ein"
+        "verb": "entgegenbringen",
+        "ich": "bringe entgegen",
+        "du": "bringst entgegen",
+        "er": "bringt entgegen",
+        "wir": "bringen entgegen",
+        "ihr": "bringt entgegen",
+        "sie": "bringen entgegen"
       }
     ],
     "fragen": [
       {
-        "q": "Die Fähigkeit, Informationen aus Medien kritisch zu prüfen und zu bewerten, heißt ___.",
+        "q": "Wenn man die Leistung eines Kollegen ausdrücklich gut findet, zeigt man ___.",
         "options": [
-          "Medienkompetenz",
-          "Netzneutralität",
-          "Öffentlichkeitsarbeit",
-          "Körpersprache"
+          "Wertschätzung",
+          "Konfliktpotential",
+          "Bereitschaft",
+          "Veränderung"
         ],
         "optionsAr": [
-          "الكفاءة/الثقافة الإعلامية",
-          "حيادية الإنترنت",
-          "العلاقات العامة",
-          "لغة الجسد"
+          "تقديرًا",
+          "احتمال خلاف",
+          "استعدادًا",
+          "تغييرًا"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Netzneutralität مبدأ تقني للإنترنت",
-          "Öffentlichkeitsarbeit هذا عمل العلاقات العامة والتسويق",
-          "Körpersprache لغة الحركة والإيماءات"
+          "Konfliktpotential هو احتمال الخلاف",
+          "Bereitschaft هو الاستعداد",
+          "Veränderung هو التغيير"
         ],
         "typ": "wort"
       },
       {
-        "q": "Das gesetzliche Recht eines Autors oder Künstlers an seinem eigenen Werk ist das ___.",
+        "q": "Wie man im Team miteinander spricht, nennt man ___.",
         "options": [
-          "Missverständnis",
-          "Abonnement",
-          "Urheberrecht",
-          "Verhandlungsgeschick"
+          "Umgangston",
+          "Umgangssprache",
+          "Stellungnahme",
+          "Teambesprechung"
         ],
         "optionsAr": [
-          "سوء الفهم",
-          "الاشتراك",
-          "حقوق الملكية الفكرية",
-          "مهارة التفاوض"
+          "أسلوب التعامل",
+          "اللغة العامية",
+          "بيان رأي",
+          "اجتماع الفريق"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "Missverständnis تعني فهمًا خاطئًا",
-          "Abonnement تعني اشتراكًا دوريًا",
           "",
-          "Verhandlungsgeschick تعني مهارة في التفاوض"
+          "Umgangssprache هي اللغة العامية",
+          "Stellungnahme هو بيان الرأي",
+          "Teambesprechung هو الاجتماع"
         ],
         "typ": "wort"
       },
       {
-        "q": "Ein Unternehmen, das Bücher, Zeitungen oder Zeitschriften herausgibt, ist ein ___.",
+        "q": "Ein Verhalten, das nicht passt, ist ___.",
         "options": [
-          "Zwischenton",
-          "Pressesprecher",
-          "Streamingdienst",
-          "Verlag"
+          "unangemessen",
+          "anerkennend",
+          "gleichberechtigt",
+          "vollständig"
         ],
         "optionsAr": [
-          "نبرة خفية",
-          "متحدث إعلامي",
-          "خدمة بث",
-          "دار نشر"
+          "غير لائق",
+          "تقديري",
+          "على قدم المساواة",
+          "كامل"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Zwischenton معنى مبطّن",
-          "Pressesprecher هذا الشخص المسؤول عن الإعلام",
-          "Streamingdienst لبث الفيديو أو الصوت",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn man zu viele Informationen auf einmal bekommt, spricht man von einer ___.",
-        "options": [
-          "Gesprächskultur",
-          "Einschätzung",
-          "Informationsflut",
-          "Quellenkritik"
-        ],
-        "optionsAr": [
-          "ثقافة الحوار",
-          "التقييم/التقدير",
-          "سيل المعلومات",
-          "نقد المصادر"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Gesprächskultur أسلوب النقاش",
-          "Einschätzung رأي أو تقدير شخصي",
           "",
-          "Quellenkritik فحص مصداقية المصدر"
+          "anerkennend تعني تقديري",
+          "gleichberechtigt تعني متساوٍ",
+          "vollständig تعني كامل"
         ],
         "typ": "wort"
       },
       {
-        "q": "___ der Datenschutz noch die Pressefreiheit sollten eingeschränkt werden.",
+        "q": "Was bedeutet «mitbestimmen»?",
         "options": [
-          "Zwar",
-          "Entweder",
-          "Sowohl",
-          "Weder"
+          "bei einer Entscheidung mitreden",
+          "eine Entscheidung allein treffen",
+          "eine Entscheidung ablehnen",
+          "eine Entscheidung verschieben"
         ],
         "optionsAr": [
-          "صحيح أن (مع aber)",
-          "إما (مع oder)",
-          "كلٌّ من (مع als auch)",
-          "لا (مع noch)"
+          "المشاركة في القرار",
+          "اتخاذ القرار لوحده",
+          "رفض القرار",
+          "تأجيل القرار"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "وجود noch في النص الثاني يفرض weder",
-          "وجود noch في النص الثاني يفرض weder",
-          "وجود noch في النص الثاني يفرض weder",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die Glaubwürdigkeit leidet stark ___ falschen Meldungen.",
-        "options": [
-          "vor",
-          "auf",
-          "bei",
-          "unter"
-        ],
-        "optionsAr": [
-          "من (خوف)",
-          "على",
-          "عند",
-          "من/تحت وطأة (مع leiden)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
-          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
-          "الفعل leiden يأخذ دائمًا unter + Dativ للمتسبب في الضرر",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "In dem Beitrag wurde auch ___ die Rolle der Datensicherheit eingegangen.",
-        "options": [
-          "von",
-          "mit",
-          "auf",
-          "über"
-        ],
-        "optionsAr": [
-          "من",
-          "مع",
-          "إلى/على (مع eingehen)",
-          "عن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ",
-          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ",
           "",
-          "الفعل eingehen بمعنى يتطرق لنقطة يأخذ دائمًا auf + Akkusativ"
+          "اتخاذ القرار منفردًا عكس المعنى",
+          "الرفض ليس في المعنى",
+          "التأجيل ليس في المعنى"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Was verliert laut Person B ohne Quellenkritik schnell an Glaubwürdigkeit?",
+        "q": "Wenn alle dieselben Rechte haben, sind sie ___.",
         "options": [
-          "Der Streamingdienst",
-          "Die Körpersprache",
-          "Das alte Abonnement",
-          "Selbst eine seriöse Presse"
+          "gleichberechtigt",
+          "wohlwollend",
+          "unangemessen",
+          "anerkennend"
         ],
         "optionsAr": [
-          "خدمة البث",
-          "لغة الجسد",
-          "الاشتراك القديم",
-          "حتى الصحافة الجادة"
+          "على قدم المساواة",
+          "طيّب النية",
+          "غير لائق",
+          "تقديري"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit",
-          "الحوار قال صراحةً verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit",
-          "الحوار قال صراحةً verliert selbst eine seriöse Presse schnell an Glaubwürdigkeit",
-          ""
+          "",
+          "wohlwollend تعني متسامحًا",
+          "unangemessen تعني غير لائق",
+          "anerkennend تعني تقديري"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Ein anderer Ausdruck für «Arbeitsklima» ist ___.",
+        "options": [
+          "Arbeitsatmosphäre",
+          "Arbeitssituation",
+          "Arbeitszeit",
+          "Arbeitsplatz"
+        ],
+        "optionsAr": [
+          "جو العمل",
+          "وضع العمل",
+          "وقت العمل",
+          "مكان العمل"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Arbeitssituation هي الوضع",
+          "Arbeitszeit هي الوقت",
+          "Arbeitsplatz هو المكان"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was war laut A. letzte Woche unangemessen?",
+        "options": [
+          "der Umgangston im Team",
+          "die Bezahlung",
+          "die Arbeitszeit",
+          "die Zahl der Sitzungen"
+        ],
+        "optionsAr": [
+          "أسلوب الكلام في الفريق",
+          "الأجر",
+          "وقت العمل",
+          "عدد الاجتماعات"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الأجر لم يُذكر",
+          "وقت العمل لم يُذكر",
+          "عدد الاجتماعات لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was will Person A tun, bevor sie ihr altes Abonnement kündigt?",
+        "q": "Im ersten Dialog: Was braucht das Team laut A.?",
         "options": [
-          "Das Handy ausschalten",
-          "Den Verlag wechseln",
-          "Eine kurze Rückfrage zur Transparenz schicken",
-          "Eine Rede halten"
+          "eine klare Regel für Kritik",
+          "einen neuen Chef",
+          "mehr Pausen",
+          "längere Besprechungen"
         ],
         "optionsAr": [
-          "تقفل الهاتف",
-          "تغير دار النشر",
-          "تبعت استفسار قصير عن الشفافية",
-          "تلقي كلمة"
+          "قاعدة واضحة للنقد",
+          "مدير جديد",
+          "فترات راحة أكثر",
+          "اجتماعات أطول"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz",
-          "الحوار قال schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz",
           "",
-          "الحوار قال schicke ich dem Verlag erst eine kurze Rückfrage zur Transparenz"
+          "مدير جديد لم يُذكر",
+          "الراحة لم تُذكر",
+          "الاجتماعات الأطول لم تُطلب"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'veröffentlichen'?",
+        "q": "Im zweiten Dialog: Was war B. im Umgang besonders wichtig?",
         "options": [
-          "veröffentlichen",
-          "veröffentlichst",
-          "veröffentlicht",
-          "veröffentliche"
+          "Höflichkeit und ein anerkennender Ton",
+          "ein großes Büro",
+          "kurze Arbeitswege",
+          "viel Freizeit"
         ],
         "optionsAr": [
-          "ننشر (نحن)",
-          "تنشر (أنت)",
-          "ينشر (هو)",
-          "أنشر (أنا)"
+          "الأدب ونبرة تقدير",
+          "مكتب كبير",
+          "مسافة قصيرة للعمل",
+          "وقت فراغ كثير"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف wir/sie",
-          "هذا تصريف du",
           "",
-          "هذا تصريف ich"
+          "المكتب لم يُذكر",
+          "المسافة لم تُذكر",
+          "وقت الفراغ لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was möchte B. am Ende wissen?",
+        "options": [
+          "wie viel die Mitarbeiter mitbestimmen können",
+          "wie hoch das Gehalt ist",
+          "wann die Arbeit beginnt",
+          "wie viele Kollegen es gibt"
+        ],
+        "optionsAr": [
+          "قد إيه الموظفين بيشاركوا في القرار",
+          "الراتب كام",
+          "الشغل بيبدأ إمتى",
+          "عدد الزملاء"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الراتب لم يُسأل عنه",
+          "موعد البداية لم يُسأل عنه",
+          "عدد الزملاء لم يُسأل عنه"
+        ],
+        "typ": "dialog"
       }
     ]
   },
