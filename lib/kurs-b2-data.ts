@@ -7121,477 +7121,437 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-17",
-    "slug": "b2-17-wohnen-und-immobilien-1",
+    "slug": "b2-17-mit-viel-gefuehl-2",
     "nummer": 17,
-    "titelAr": "السكن والعقار (1)",
-    "titelDe": "Wohnen und Immobilien (1)",
+    "titelAr": "بإحساس كبير (٢)",
+    "titelDe": "Mit viel Gefühl … (2)",
     "kern": [
-      "Mietpreisbremse",
-      "Modernisierung",
-      "Wohnraum",
-      "Eigentümer",
-      "Wärmedämmung",
-      "Wohnraummangel",
-      "Mietbelastung",
-      "Sanierungsbedarf",
-      "Energieausweis",
-      "Bausubstanz",
-      "Nutzungsänderung",
-      "Wohnungsbaugesellschaft",
-      "Wohnungsübergabe",
-      "Nebenkostenabrechnung",
-      "Mietminderung",
-      "Untermietvertrag",
-      "Staffelmiete",
-      "Nachmieter",
-      "Einzugsermächtigung",
-      "Mietersprechstunde"
+      "bang",
+      "Zweifel",
+      "sehnen",
+      "Trauer",
+      "Verzweiflung",
+      "Empörung",
+      "Reue",
+      "Treue",
+      "Angstreaktion",
+      "Selbstbewusstsein",
+      "selbstsicher",
+      "Urteilsvermögen",
+      "Eigeninitiative",
+      "Dilemma",
+      "Fehlentscheidung",
+      "Gedankenschritt",
+      "Bauch",
+      "Refrain",
+      "Schmetterling",
+      "versprechen"
     ],
     "extra": [
-      "Mietvertragslaufzeit",
-      "Heizkostenabrechnung",
-      "Abflussrohr",
-      "Bauabnahme",
-      "Doppelverglasung",
-      "Estrich",
-      "Heizungsventil",
-      "Mietbescheinigung",
-      "Mietdauer",
-      "Mietpartei"
+      "vorausdenken",
+      "Gefahr",
+      "Investition",
+      "Routine",
+      "strukturiert",
+      "neulich",
+      "Gewissen",
+      "Magen",
+      "abschwächen",
+      "ärgern"
     ],
     "dialoge": [
       {
-        "titelDe": "Wohnen und Immobilien (1)",
-        "titelAr": "الحوار ١ — الشقة",
+        "titelDe": "Eine Entscheidung aus dem Bauch",
+        "titelAr": "الحوار ١ — قرار من الإحساس",
         "bild": "/szenen/b2-17a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Angesichts des Wohnraummangels fragen sich viele, ob die Mietpreisbremse die Mietbelastung wirklich senkt.",
-          "ar": "في ظل نقص المساكن يسأل كثير من الناس إن كان قانون كبح الإيجارات فعلًا يقلل عبء الإيجار."
-        },
-        {
-          "speaker": "B",
-          "de": "Teilweise ja, obwohl einige Eigentümer nach einer Modernisierung oder neuen Wärmedämmung die Miete erhöhen.",
-          "ar": "جزئيًا نعم، رغم أن بعض الملاك يرفعون الإيجار بعد التجديد أو العزل الحراري الجديد."
-        },
-        {
-          "speaker": "A",
-          "de": "Deshalb sollte man vor der Unterschrift unbedingt den Energieausweis und die Bausubstanz prüfen lassen.",
-          "ar": "لهذا السبب قبل التوقيع يجب أن يجعل الشخص شهادة الطاقة وحالة المبنى تُراجَع بالضرورة."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt! Bei meiner letzten Wohnung gab es erheblichen Sanierungsbedarf und sogar ein defektes Abflussrohr.",
-          "ar": "صحيح! في شقتي الماضية كان هناك احتياج كبير للترميم وحتى ماسورة صرف معطلة."
-        },
-        {
-          "speaker": "A",
-          "de": "Hast du damals eine Mietminderung beantragt oder dich in der Mietersprechstunde beraten lassen?",
-          "ar": "طلبت ساعتها تخفيض إيجار ولا استشرت في موعد استشارة المستأجرين؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Beides! Außerdem wurde meine Nebenkostenabrechnung genau geprüft, weil die Heizkostenabrechnung viel zu hoch war.",
-          "ar": "الاثنان! وكذلك روجع كشف المصاريف الجانبية بدقة لأن فاتورة التدفئة كانت عالية أكثر من اللازم."
-        },
-        {
-          "speaker": "A",
-          "de": "Wenn man auszieht, ist ein guter Nachmieter Gold wert, besonders bei fester Mietvertragslaufzeit.",
-          "ar": "حين ينتقل الشخص، يكون المستأجر البديل الجيد كنزًا، خصوصًا حين تكون هناك مدة عقد محددة."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Und ein sauberer Untermietvertrag hilft, sofern der Eigentümer schriftlich zustimmt.",
-          "ar": "بالضبط! وعقد الإيجار من الباطن المنظم يساعد بشرط أن يوافق المالك كتابيًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Bei unserer Wohnungsübergabe wurden sogar Doppelverglasung, Estrich und jedes Heizungsventil protokolliert.",
-          "ar": "وُثّق وقت تسليم شقتنا حتى الزجاج المزدوج والأرضية الخرسانية وكل محبس مدفأة."
-        },
-        {
-          "speaker": "B",
-          "de": "Sehr professionell! Hat die Wohnungsbaugesellschaft eine Einzugsermächtigung verlangt?",
-          "ar": "احترافي جداً! شركة الإسكان طلبت تفويض خصم مباشر؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, und ich habe gleich eine aktuelle Mietbescheinigung für die neue Mietpartei mitgenommen.",
-          "ar": "نعم، وأخذت معي فورًا شهادة إيجار حديثة للطرف الجديد."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich habe ein Angebot für einen Jobwechsel. Aber ich habe Zweifel.",
+            "ar": "عندي عرض لتغيير الشغل. بس عندي شكوك."
+          },
+          {
+            "speaker": "B",
+            "de": "Was sagt dein Bauch? Manchmal ist das Urteilsvermögen schneller als der Verstand.",
+            "ar": "إحساسك بيقول إيه؟ ساعات الحكم بيسبق العقل."
+          },
+          {
+            "speaker": "A",
+            "de": "Mein Bauch sagt ja, mein Kopf sagt nein. Das ist ein echtes Dilemma.",
+            "ar": "إحساسي يقول أيوه، وعقلي يقول لأ. ده مأزق حقيقي."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann mach einen Gedankenschritt mehr: Was kostet dich eine Fehlentscheidung?",
+            "ar": "يبقى خد خطوة تفكير زيادة: القرار الغلط هيكلّفك إيه؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ich habe Angst vor der Gefahr, am Ende ohne Stelle dazustehen.",
+            "ar": "خايف من الخطر إني في الآخر ألاقي نفسي من غير شغل."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann brauchst du Eigeninitiative: frag nach einer Probezeit, bevor du unterschreibst.",
+            "ar": "يبقى محتاج مبادرة: اطلب فترة تجربة قبل ما تمضي."
+          }
         ]
       },
       {
-        "titelDe": "Der Kauf",
-        "titelAr": "الحوار ٢ — شراء شقة",
+        "titelDe": "Ein Lied und seine Gefühle",
+        "titelAr": "الحوار ٢ — أغنية وإحساسها",
         "bild": "/szenen/b2-17b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Was hältst du von der Wohnung?",
-          "ar": "رأيك في الشقة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Lage ist gut, aber der Preis hoch.",
-          "ar": "المكان جميل، لكن السعر عالي."
-        },
-        {
-          "speaker": "A",
-          "de": "Gibt es Nebenkosten?",
-          "ar": "في مصاريف إضافية؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, Hausgeld und Heizung.",
-          "ar": "نعم، مصاريف العمارة والتدفئة."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie alt ist das Gebäude?",
-          "ar": "ما المبنى عمره قد؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Baujahr neunzehnhundertachtzig.",
-          "ar": "اتبنى سنة ألف وتسعمائة وثمانين."
-        },
-        {
-          "speaker": "A",
-          "de": "Dann kommt eine Sanierung.",
-          "ar": "إذن هناك تجديد قادم."
-        },
-        {
-          "speaker": "B",
-          "de": "Vielleicht, das muss man prüfen.",
-          "ar": "يمكن، لازم نتأكد."
-        },
+          {
+            "speaker": "A",
+            "de": "Der Refrain bleibt im Kopf. Ich habe beim Hören Schmetterlinge im Bauch.",
+            "ar": "اللازمة بتفضل في دماغي. وأنا بسمعها بحس برفرفة في معدتي."
+          },
+          {
+            "speaker": "B",
+            "de": "Bei mir ist es eher Trauer. Die zweite Strophe klingt nach Verzweiflung.",
+            "ar": "بالنسبة لي أقرب للحزن. المقطع التاني بيحسّس باليأس."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Zeile über die Treue? Sie klingt wie ein Versprechen.",
+            "ar": "والسطر عن الوفاء؟ بيحسّس بوعد."
+          },
+          {
+            "speaker": "B",
+            "de": "Ja. Und die Empörung im Text ist gewollt, nicht zufällig.",
+            "ar": "أيوه. والغضب في الكلام مقصود، مش صدفة."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich höre das Lied, wenn mir bang ist. Es beruhigt mich.",
+            "ar": "بسمع الأغنية لما أكون خايف. بتهدّيني."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "نستخدم التركيب lassen + Infinitiv (prüfen lassen / beraten lassen) حين تقوم جهة متخصصة بالفحص أو الاستشارة.",
+        "punktAr": "حروف جر مع الإحساس: Angst vor + Dativ، sich sehnen nach + Dativ، Zweifel an + Dativ.",
         "beispiele": [
           {
-            "de": "Er lässt die Bausubstanz von einem Experten prüfen.",
-            "ar": "هو يجعل خبيرًا يفحص حالة المبنى."
+            "de": "Ich habe Angst vor der Entscheidung.",
+            "ar": "خايف من القرار."
           },
           {
-            "de": "Wir lassen die Heizkostenabrechnung kontrollieren.",
-            "ar": "نجعل فاتورة التدفئة تُراجَع."
+            "de": "Sie sehnt sich nach Ruhe.",
+            "ar": "هي مشتاقة للهدوء."
           }
         ]
       },
       {
-        "punktAr": "أداة الربط sofern (بشرط أن/لو) تأتي في جمل الشروط الرسمية وتؤدي بالفعل إلى آخر الجملة.",
+        "punktAr": "Konjunktiv II للاحتمال: Wenn ich …, würde ich … — للتفكير في البدائل.",
         "beispiele": [
           {
-            "de": "Ein Untermietvertrag gilt, sofern der Eigentümer zustimmt.",
-            "ar": "عقد الباطن ساري بشرط إن المالك يوافق."
+            "de": "Wenn ich mehr Zeit hätte, würde ich erst eine Woche warten.",
+            "ar": "لو كان عندي وقت أكتر، كنت استنيت أسبوع الأول."
           },
           {
-            "de": "Die Mietminderung bleibt, sofern der Mangel besteht.",
-            "ar": "تخفيض الإيجار مستمر طالما العيب موجود."
+            "de": "Ich würde die Stelle annehmen, aber nur mit Probezeit.",
+            "ar": "كنت هاخد الوظيفة، بس بفترة تجربة."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول في الماضي البسيط (wurde geprüft / wurden protokolliert) يُستخدم كثيرًا في وصف إجراءات تسليم الشقق.",
+        "punktAr": "تراكيب اسمية مع الفعل: eine Entscheidung treffen/fällen، Zweifel haben، Angst bekommen.",
         "beispiele": [
           {
-            "de": "Jedes Heizungsventil wurde genau geprüft.",
-            "ar": "فُحص كل محبس مدفأة بدقة."
+            "de": "Er hat die Entscheidung allein gefällt.",
+            "ar": "هو خد القرار لوحده."
           },
           {
-            "de": "Alle Schäden wurden bei der Wohnungsübergabe protokolliert.",
-            "ar": "كل الأضرار اتسجّلت وقت التسليم."
+            "de": "Sie hat plötzlich Angst bekommen.",
+            "ar": "هي خافت فجأة."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Mietpreisbremse (قانون كبح الإيجار)، وStaffelmiete (إيجار متدرج يزيد سنوياً)، وMietminderung (تخفيض الإيجار بسبب عيب).",
+        "punktAr": "الصفة وعكسها: selbstsicher ↔ unsicher، angenehm ↔ unangenehm — بادئة un- تعكس المعنى.",
         "beispiele": [
           {
-            "de": "Bei einer Staffelmiete steigt die Miete planmäßig.",
-            "ar": "في الإيجار المتدرج يزيد الإيجار بخطة ثابتة."
+            "de": "Nach dem Gespräch war er selbstsicherer.",
+            "ar": "بعد الحوار بقى واثق أكتر في نفسه."
           },
           {
-            "de": "Wegen Lärm oder Schimmel ist eine Mietminderung möglich.",
-            "ar": "بسبب الدوشة أو العفن قد يحدث تخفيض للإيجار."
+            "de": "Ohne Information fühlt man sich unsicher.",
+            "ar": "من غير معلومة، الواحد بيحس إنه مش واثق."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "erhöhen",
-        "ich": "erhöhe",
-        "du": "erhöhst",
-        "er": "erhöht",
-        "wir": "erhöhen",
-        "ihr": "erhöht",
-        "sie": "erhöhen"
+        "verb": "versprechen",
+        "ich": "verspreche",
+        "du": "versprichst",
+        "er": "verspricht",
+        "wir": "versprechen",
+        "ihr": "versprecht",
+        "sie": "versprechen"
       },
       {
-        "verb": "senken",
-        "ich": "senke",
-        "du": "senkst",
-        "er": "senkt",
-        "wir": "senken",
-        "ihr": "senkt",
-        "sie": "senken"
+        "verb": "abschwächen",
+        "ich": "schwäche ab",
+        "du": "schwächst ab",
+        "er": "schwächt ab",
+        "wir": "schwächen ab",
+        "ihr": "schwächt ab",
+        "sie": "schwächen ab"
       },
       {
-        "verb": "protokollieren",
-        "ich": "protokolliere",
-        "du": "protokollierst",
-        "er": "protokolliert",
-        "wir": "protokollieren",
-        "ihr": "protokolliert",
-        "sie": "protokollieren"
+        "verb": "sehnen",
+        "ich": "sehne",
+        "du": "sehnst",
+        "er": "sehnt",
+        "wir": "sehnen",
+        "ihr": "sehnt",
+        "sie": "sehnen"
       },
       {
-        "verb": "ausziehen",
-        "ich": "ziehe aus",
-        "du": "ziehst aus",
-        "er": "zieht aus",
-        "wir": "ziehen aus",
-        "ihr": "zieht aus",
-        "sie": "ziehen aus"
+        "verb": "fällen",
+        "ich": "fälle",
+        "du": "fällst",
+        "er": "fällt",
+        "wir": "fällen",
+        "ihr": "fällt",
+        "sie": "fällen"
       }
     ],
     "fragen": [
       {
-        "q": "Ein Dokument, das zeigt, wie viel Energie ein Gebäude verbraucht, heißt ___.",
+        "q": "Wenn man unsicher ist, ob etwas richtig ist, hat man ___.",
         "options": [
-          "Estrich",
-          "Mietbescheinigung",
-          "Energieausweis",
-          "Untermietvertrag"
+          "Zweifel",
+          "Reue",
+          "Treue",
+          "Empörung"
         ],
         "optionsAr": [
-          "طبقة أرضية خرسانية",
-          "شهادة إيجار",
-          "شهادة الطاقة",
-          "عقد إيجار من الباطن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Estrich أرضية داخلية للبناء",
-          "Mietbescheinigung إثبات إنك ساكن",
-          "",
-          "Untermietvertrag عقد بين مستأجر ومستأجر"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn ein Mieter selbst einen neuen Mieter für seine Wohnung findet, ist das ein ___.",
-        "options": [
-          "Nachmieter",
-          "Eigentümer",
-          "Mietspiegel",
-          "Abflussrohr"
-        ],
-        "optionsAr": [
-          "مستأجر بديل",
-          "مالك",
-          "مؤشر الإيجار",
-          "ماسورة صرف"
+          "شكوك",
+          "ندم",
+          "وفاء",
+          "غضب"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Eigentümer هذا صاحب العقار",
-          "Mietspiegel متوسط أسعار الإيجارات",
-          "Abflussrohr جزء من السباكة"
+          "Reue هو الندم",
+          "Treue هو الوفاء",
+          "Empörung هو الغضب"
         ],
         "typ": "wort"
       },
       {
-        "q": "Eine Miete, die vertraglich jedes Jahr um einen festen Betrag steigt, ist eine ___.",
+        "q": "Ein Gefühl nach einem eigenen Fehler ist die ___.",
         "options": [
-          "Wohnungsübergabe",
-          "Mietminderung",
-          "Mietpreisbremse",
-          "Staffelmiete"
+          "Reue",
+          "Trauer",
+          "Angst",
+          "Neugier"
         ],
         "optionsAr": [
-          "تسليم شقة",
-          "تخفيض إيجار",
-          "كبح الإيجارات",
-          "إيجار متدرج"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Wohnungsübergabe محضر استلام/تسليم",
-          "Mietminderung تقليل الإيجار بسبب عيب",
-          "Mietpreisbremse قانون يمنع الزيادة المبالغ فيها",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die jährliche Aufstellung über Wasser, Müll und Hausmeisterkosten heißt ___.",
-        "options": [
-          "Nebenkostenabrechnung",
-          "Wärmedämmung",
-          "Bausubstanz",
-          "Mietbelastung"
-        ],
-        "optionsAr": [
-          "تسوية المصاريف الجانبية",
-          "العزل الحراري",
-          "حالة البناء الإنشائية",
-          "عبء الإيجار"
+          "الندم",
+          "الحزن",
+          "الخوف",
+          "الفضول"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Wärmedämmung عزل الحيطان",
-          "Bausubstanz جودة المبنى نفسه",
-          "Mietbelastung نسبة الإيجار من الدخل"
+          "Trauer هو الحزن",
+          "Angst هو الخوف",
+          "Neugier هو الفضول"
         ],
         "typ": "wort"
       },
       {
-        "q": "Bei der Wohnungsübergabe ___ alle Fenster und Ventile genau protokolliert.",
+        "q": "Was bedeutet «selbstsicher»?",
         "options": [
-          "wurden",
-          "haben",
-          "sind",
-          "wurde"
+          "von sich überzeugt",
+          "sehr schüchtern",
+          "sehr müde",
+          "sehr traurig"
         ],
         "optionsAr": [
-          "تم توثيقها (Passiv جمع ماضي)",
-          "فعل haben",
-          "فعل sein",
-          "مفرد ماضي"
+          "واثق من نفسه",
+          "خجول جدًا",
+          "متعب جدًا",
+          "حزين جدًا"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden",
-          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden",
-          "الفاعل جمع (alle Fenster und Ventile) فيأخذ wurden"
+          "schüchtern تعني خجولًا",
+          "müde تعني متعبًا",
+          "traurig تعني حزينًا"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Ein Untermietvertrag ist erlaubt, ___ der Eigentümer schriftlich zustimmt.",
+        "q": "Eine Lage mit zwei schlechten Möglichkeiten ist ein ___.",
         "options": [
-          "trotzdem",
-          "sofern",
-          "obwohl",
-          "deshalb"
+          "Dilemma",
+          "Refrain",
+          "Gedankenschritt",
+          "Urteilsvermögen"
         ],
         "optionsAr": [
-          "مع ذلك",
-          "بشرط أن",
-          "رغم أن",
-          "لذلك"
+          "مأزق",
+          "لازمة",
+          "خطوة تفكير",
+          "قدرة على الحكم"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "الجملة شرطية والفعل في الآخر فالمناسب sofern",
           "",
-          "الجملة شرطية والفعل في الآخر فالمناسب sofern",
-          "الجملة شرطية والفعل في الآخر فالمناسب sofern"
+          "Refrain هو اللازمة",
+          "Gedankenschritt هو الخطوة",
+          "Urteilsvermögen هو الحكم"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Sie sollte sich dringend in der Mietersprechstunde beraten ___.",
+        "q": "Wenn man von selbst etwas tut, zeigt man ___.",
         "options": [
-          "ließt",
-          "lassen",
-          "gelassen",
-          "lasst"
+          "Eigeninitiative",
+          "Angstreaktion",
+          "Fehlentscheidung",
+          "Verzweiflung"
         ],
         "optionsAr": [
-          "ماضي بسيط",
-          "تستشير (تخلّي حد ينصحها)",
-          "التصريف الثالث",
-          "مضارع أنتم"
+          "مبادرة ذاتية",
+          "رد فعل خوف",
+          "قرار خاطئ",
+          "يأس"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen",
           "",
-          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen",
-          "بعد Modalverb (sollte) مع فعل آخر نضع مصدر lassen"
+          "Angstreaktion هو رد فعل الخوف",
+          "Fehlentscheidung هو القرار الغلط",
+          "Verzweiflung هو اليأس"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Welcher Schaden wurde in der letzten Wohnung von Person B erwähnt?",
+        "q": "Der wiederkehrende Teil eines Liedes heißt ___.",
         "options": [
-          "Eine hohe Staffelmiete",
-          "Ein kaputter Estrich",
-          "Ein defektes Abflussrohr",
-          "Eine kaputte Doppelverglasung"
+          "Refrain",
+          "Strophe",
+          "Treue",
+          "Gewissen"
         ],
         "optionsAr": [
-          "إيجار متدرج عالي",
-          "أرضية خرسانية تالفة",
-          "ماسورة صرف تالفة",
-          "زجاج مزدوج مكسور"
+          "اللازمة",
+          "المقطع",
+          "الوفاء",
+          "الضمير"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً und sogar ein defektes Abflussrohr",
-          "الحوار قال صراحةً und sogar ein defektes Abflussrohr",
           "",
-          "الحوار قال صراحةً und sogar ein defektes Abflussrohr"
+          "Strophe هو المقطع",
+          "Treue هو الوفاء",
+          "Gewissen هو الضمير"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was sagt A.s Bauch, und was sagt der Kopf?",
+        "options": [
+          "Der Bauch sagt ja, der Kopf sagt nein",
+          "beide sagen ja",
+          "beide sagen nein",
+          "der Bauch sagt nein, der Kopf sagt ja"
+        ],
+        "optionsAr": [
+          "الإحساس يقول أيوه والعقل يقول لأ",
+          "الاتنين يقولوا أيوه",
+          "الاتنين يقولوا لأ",
+          "الإحساس يقول لأ والعقل يقول أيوه"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يقول مختلفين",
+          "الحوار يقول مختلفين",
+          "الحوار عكس ذلك"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Warum wurde die Nebenkostenabrechnung genau geprüft?",
+        "q": "Im ersten Dialog: Was schlägt B. gegen das Risiko vor?",
         "options": [
-          "Weil die Miete gefallen ist",
-          "Weil der Energieausweis fehlte",
-          "Weil ein Nachmieter fehlte",
-          "Weil die Heizkostenabrechnung viel zu hoch war"
+          "nach einer Probezeit fragen",
+          "sofort unterschreiben",
+          "das Angebot ablehnen",
+          "einen Anwalt fragen"
         ],
         "optionsAr": [
-          "لأن الإيجار قلّ",
-          "لأن شهادة الطاقة ناقصة",
-          "لأنه لا يوجد مستأجر بديل",
-          "لأن فاتورة التدفئة كانت عالية جدًا"
+          "يسأل عن فترة تجربة",
+          "يمضي على طول",
+          "يرفض العرض",
+          "يسأل محامي"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً weil die Heizkostenabrechnung viel zu hoch war",
-          "الحوار قال صراحةً weil die Heizkostenabrechnung viel zu hoch war",
-          "الحوار قال صراحةً weil die Heizkostenabrechnung viel zu hoch war",
-          ""
+          "",
+          "التوقيع الفوري عكس النصيحة",
+          "الرفض ليس النصيحة",
+          "المحامي لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'wir'-Form von 'ausziehen'?",
+        "q": "Im zweiten Dialog: Was empfindet A. beim Hören des Liedes?",
         "options": [
-          "ziehst aus",
-          "ziehe aus",
-          "zieht aus",
-          "ziehen aus"
+          "Schmetterlinge im Bauch",
+          "nur Ärger",
+          "gar nichts",
+          "Müdigkeit"
         ],
         "optionsAr": [
-          "تعزّل (أنت)",
-          "أعزّل (أنا)",
-          "يعزّل (هو)",
-          "نعزّل/ننقل (نحن)"
+          "رفرفة في المعدة",
+          "غضب بس",
+          "ولا حاجة",
+          "تعب"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف du",
-          "هذا تصريف ich",
-          "هذا تصريف er/ihr",
-          ""
+          "",
+          "الغضب في كلام B. عن النص",
+          "الحوار يقول بيحس",
+          "التعب لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wie wirkt die zweite Strophe auf B.?",
+        "options": [
+          "nach Verzweiflung",
+          "nach Freude",
+          "nach Ruhe",
+          "nach Humor"
+        ],
+        "optionsAr": [
+          "بيحسّس باليأس",
+          "بالفرح",
+          "بالهدوء",
+          "بالفكاهة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الفرح عكس ما قال",
+          "الهدوء لم يُذكر",
+          "الفكاهة لم تُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
