@@ -20,7 +20,7 @@ export default function MeinPlanPage() {
         crumbs={[{ href: "/", label: "الرئيسية" }, { label: "خطتي" }]}
       />
       <div className="px-4 py-4">
-        <p className="mb-4 max-w-[46ch] text-sm leading-7 text-slate-600">هدفك ومدة التعلم، والمنصة توزّع الدروس والكلمات على الأيام.</p>
+
       <SubTabs
         tabs={[
           { href: "/mein-plan", label: "خطتي" },

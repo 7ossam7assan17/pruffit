@@ -80,10 +80,9 @@ export default async function HomePage() {
 
         <Link
           href="/stunde"
-          className="mb-3 flex items-center justify-between rounded-2xl bg-[var(--ink)] px-4 py-3 text-white"
+          className="mb-3 block rounded-2xl bg-[var(--ink)] px-4 py-3 text-center text-sm font-bold text-white"
         >
-          <span className="text-sm font-bold">حصة النهاردة مع فراو ليل</span>
-          <span className="text-xs opacity-80">شرح ← سؤال ← تصحيح</span>
+          حصة النهاردة
         </Link>
 
         <ContinueCard className="mb-3" />

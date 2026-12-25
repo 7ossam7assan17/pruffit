@@ -175,9 +175,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
             </div>
           </div>
           <p className="mt-2 rounded-xl bg-[var(--icon-bg)] px-3 py-2 text-[11px] leading-6 text-[var(--green)]">
-            {schwach
-              ? `اخترت الحصة دي لأن أضعف مهارة عندك دلوقتي: ${schwach}.`
-              : "دي أول حصة ليك، فبنبدأ من أول مستوى A1 وبنكبر معاك."}
+            {schwach ? `أضعف مهارة عندك: ${schwach}` : "أول حصة ليك — بدأنا من A1"}
           </p>
           <p className="mt-3 text-sm leading-8 text-[var(--ink)]">
             <Gemischt text={aktuell.lektion.regel.text} />

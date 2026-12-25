@@ -298,7 +298,7 @@ export default function UebungenClient() {
       <PageIntro
         kicker="ÜBUNGEN"
         title="تمارين إضافية"
-        lead="قراءة واستماع وكتابة ومحادثة، مع الإجابة وشرحها بالعربية."
+        lead="قراءة واستماع وكتابة، مع شرح عربي."
       />
 
       {rows === null && <p className="mt-8 text-slate-500">نحمّل…</p>}

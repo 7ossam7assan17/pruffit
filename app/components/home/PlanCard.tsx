@@ -96,7 +96,7 @@ export default function PlanCard() {
             {!ready ? (
               "نجهز خطة اليوم…"
             ) : !settings ? (
-              "لا توجد خطة بعد — حدد هدفك ومستواك في دقيقة"
+              "لسه مفيش خطة — حدد هدفك في دقيقة"
             ) : summary ? (
               <>
                 <span>{summary.lessons} دروس</span>

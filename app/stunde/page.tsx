@@ -12,10 +12,7 @@ export default function StundePage() {
   const pool = hissePool();
   return (
     <main className="mx-auto max-w-md px-4 pb-28 pt-4">
-      <div className="flex items-center justify-between">
-        <p className="text-base font-extrabold text-[var(--ink)]">حصة النهاردة</p>
-        <span className="rounded-full bg-[var(--icon-bg)] px-3 py-1.5 text-xs font-bold text-[var(--green)]">فراو ليل</span>
-      </div>
+      <p className="text-base font-extrabold text-[var(--ink)]">حصة النهاردة</p>
       <div className="mt-4">
         <StundeClient pool={pool} />
       </div>
