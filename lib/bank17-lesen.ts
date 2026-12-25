@@ -3854,8 +3854,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-001-q1",
         "text": "Katja erlaubt ihren Kindern unter der Woche maximal dreißig Minuten Spielzeit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تسمح كاتيا بثلاثين دقيقة كحد أقصى أيام الأسبوع بعد الواجب.",
@@ -3865,8 +3865,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-001-q2",
         "text": "Katja hält alle digitalen Spiele grundsätzlich für schädlich.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تقول إنها ليست ضد كل الألعاب، لأن ألعاب التعليم تنمي التفكير المنطقي.",
@@ -3876,8 +3876,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-001-q3",
         "text": "Marcel rät Eltern, die Spiele ihrer Kinder selbst zu testen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مارسيل يرى أن الأفضل أن يجرب الأهل الألعاب بأنفسهم ويناقشوا أطفالهم.",
@@ -3887,8 +3887,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-001-q4",
         "text": "Sabine fordert strenge gesetzliche Verbote für Computerspiele.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ترى أن القوانين لا تفيد كثيرًا، والأهم الاتفاق بين البيت والمدرسة.",
@@ -3898,8 +3898,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-001-q5",
         "text": "Sabine beobachtet bei spätem Spielen Konzentrationsprobleme am Morgen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "لاحظت في الفصل أن الأطفال الذين يلعبون متأخرًا يقل تركيزهم في اليوم التالي.",
@@ -3919,8 +3919,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-002-q1",
         "text": "Lukas findet den Schnellzug oft genauso schnell wie das Flugzeug.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "لوكاس يرى أنه لو حُسبت إجراءات المطار فالقطار السريع غالبًا بنفس السرعة.",
@@ -3930,8 +3930,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-002-q2",
         "text": "Lukas behauptet, dass die Bahn schon völlig fehlerfrei funktioniert.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "اشترط إن خدمة القطارات تبقى موثوقة فعلًا كشرط أساسي.",
@@ -3941,8 +3941,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-002-q3",
         "text": "Nora befürwortet ein sofortiges Verbot aller kurzen Inlandsflüge.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "هي ضد المنع الشامل لأنه يضر المناطق الريفية التي ليس لها قطار سريع.",
@@ -3952,8 +3952,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-002-q4",
         "text": "Timo möchte die Preise für Flugtickets an die Umweltkosten anpassen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تيمو يرى أن السعر يجب أن يعكس التكلفة البيئية بصدق.",
@@ -3963,8 +3963,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-002-q5",
         "text": "Timo schlägt vor, zusätzliche Einnahmen in bessere Bahnstrecken zu investieren.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "اقترح النقود الإضافية تروح لتطوير خطوط القطارات الحديثة.",
@@ -3984,8 +3984,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-003-q1",
         "text": "Dr. Lindner lehnt jede technische Unterstützung bei der Korrektur ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ترى أن البرامج قد تساعد في التحضير وتوفر وقتًا للطلاب.",
@@ -3995,8 +3995,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-003-q2",
         "text": "Dr. Lindner fordert, dass die finale Note von Menschen entschieden wird.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قالت إن الدرجة النهائية لا يمكن أن تحددها خوارزمية وحدها.",
@@ -4006,8 +4006,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-003-q3",
         "text": "Prof. Berger befürchtet Nachteile für kreative wissenschaftliche Texte.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قلق من أن تفهم النماذج الأفكار الإبداعية خطأً.",
@@ -4017,8 +4017,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-003-q4",
         "text": "Prof. Berger hält die Bewertung der Systeme für besonders transparent.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "على العكس يرى أن المعايير غير واضحة وهذا ضد الشفافية الأكاديمية.",
@@ -4028,8 +4028,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-003-q5",
         "text": "Elena Vogt wünscht sich das Recht auf eine menschliche Zweitprüfung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طالبت بحق الطلاب في مراجعة بشرية أخرى في أي وقت.",
@@ -4049,8 +4049,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-004-q1",
         "text": "Die Studentin zahlt bei Gisela eine hohe Marktmiete.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تدفع فقط المصاريف الجانبية مقابل المساعدة في المشتريات.",
@@ -4060,8 +4060,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-004-q2",
         "text": "Gisela schätzt vor allem den persönlichen Kontakt im Alltag.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الأهم بالنسبة لها أن هناك من تتكلم معه في الشقة في الليل.",
@@ -4071,8 +4071,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-004-q3",
         "text": "David empfiehlt klare Absprachen über den Umfang der Hilfe.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "نصح بتحديد حجم المساعدة بوضوح حتى لا يحدث توتر.",
@@ -4082,8 +4082,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-004-q4",
         "text": "Anja meint, dass dieses Modell professionelle Pflege ersetzt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قالت إنه ممتاز لكن عمره ما يعوض التمريض المتخصص في الأمراض الشديدة.",
@@ -4093,8 +4093,8 @@ export const BANK17_LESEN: ReadingPart[] = [
         "id": "gb17-l-b2-004-q5",
         "text": "Anja wünscht sich finanzierte Beratungsstellen für Konflikte.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طلبت من البلديات تمول مراكز استشارات محايدة للوساطة وحل المشاكل.",

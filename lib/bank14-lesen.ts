@@ -3096,8 +3096,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-001-q1",
         "text": "Dr. Claudia Brandt hält eine Zusatzsteuer für völlig wirkungslos.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "الدكتورة كلاوديا مؤيدة للفكرة وقالت إن تجارب دول أخرى أثبتت أنها تقلل الاستهلاك.",
@@ -3107,8 +3107,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-001-q2",
         "text": "Die Einnahmen sollen laut Brandt in bessere Schulmensen fließen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بالفعل اقترحت توجيه الإيرادات لمطاعم المدارس والتوعية الغذائية المجانية.",
@@ -3118,8 +3118,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-001-q3",
         "text": "Tarek Haddad fürchtet, dass ärmere Haushalte besonders belastet werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طارق يرى أن الضريبة العامة ستضغط أساسًا على الأسر محدودة الدخل.",
@@ -3129,8 +3129,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-001-q4",
         "text": "Miriam Scholz fordert ein sofortiges Verkaufsverbot für Fast Food.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ميريام ضد المنع والضرائب الجديدة، وتطالب بملصقات أوضح على العبوات.",
@@ -3140,8 +3140,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-001-q5",
         "text": "Scholz betont, dass gesunde Alternativen günstig und schnell verfügbar sein müssen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أكدت ميريام أن الأكل الصحي يجب أن يكون بسعر الوجبات الجاهزة وسرعتها نفسها ليكون واقعيًا.",
@@ -3161,8 +3161,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-002-q1",
         "text": "Martin Lorenz glaubt, dass Händler freiwillig auf Einwegkartons verzichten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قال مارتن إنه ما دام الكرتون أرخص وأسهل للتجار فلن يحدث تغيير من تلقاء نفسه.",
@@ -3172,8 +3172,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-002-q2",
         "text": "Lorenz fordert ein landesweites Pfandsystem für Versandtaschen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بالضبط اقترح نظام تأمين موحد للأكياس القابلة لإعادة الاستخدام.",
@@ -3183,8 +3183,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-002-q3",
         "text": "Petra Krüger lehnt jede Unterstützung für kleine Läden ausdrücklich ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بترا بالعكس تطالب بدعم المحلات الصغيرة ماديًا والبدء بالشركات الكبرى.",
@@ -3194,8 +3194,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-002-q4",
         "text": "Laut Steffen Bauer verursachen unnötige Rücksendungen viel Abfall.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "شتيفن أوضح إن طلب كذا مقاس وإرجاع الباقي يزيد المخلفات وانبعاثات النقل.",
@@ -3205,8 +3205,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-002-q5",
         "text": "Die drei Leser sind sich einig, dass allein neue Gesetze ausreichen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "آراؤهم مختلفة: مارتن يريد الإلزام، وبترا تريد التدرج والدعم، وشتيفن يركز على سلوك العميل.",
@@ -3226,8 +3226,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-003-q1",
         "text": "Frank Seidel ist sicher, dass kurze Videos eine Redaktion vollständig ersetzen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "فرانك يرى أن الفيديوهات القصيرة نادرًا ما تعوّض التحقيقات وتدقيق الحقائق.",
@@ -3237,8 +3237,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-003-q2",
         "text": "Seidel weist darauf hin, dass lokale Recherchen Geld kosten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فعلًا قال إن التغطية المحلية المستقلة تحتاج تمويلًا وخبرة.",
@@ -3248,8 +3248,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-003-q3",
         "text": "Sara Demir betont, dass digitale Kanäle auch junge Zielgruppen erreichen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قالت سارة إن القنوات الرقمية تصل إلى الشباب الذين لم يشتركوا في جريدة قط.",
@@ -3259,8 +3259,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-003-q4",
         "text": "Dieter Hoffmann liest seine Lokalzeitung am liebsten über eine Smartphone-App.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ديتر متمسك بالنسخة الورقية صباحًا ويرى أن كبار السن يحتاجونها.",
@@ -3270,8 +3270,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-003-q5",
         "text": "Hoffmann warnt davor, ältere Bürger von regionalen Nachrichten auszuschließen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "حذّر من أن المجتمع لا يستطيع عزل فئة كاملة عن الأخبار الموثوقة.",
@@ -3291,8 +3291,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-004-q1",
         "text": "Lukas Berger meint, dass unerlaubte Werbeanrufe heute nicht mehr stattfinden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قال لوكاس إن المكالمات المزعجة ما زالت تحدث رغم منعها، وتحتاج غرامات أكبر.",
@@ -3302,8 +3302,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-004-q2",
         "text": "Berger fordert einfachere Portale zum Melden von Verstößen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بالفعل اقترح غرامات عالية ومنصات بلاغات أسهل.",
@@ -3313,8 +3313,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-004-q3",
         "text": "Jana Keller hält Direktwerbung für kleine lokale Betriebe für wichtig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أوضحت يانا أن الشركات الصغيرة ليس لديها ميزانية إعلانات تلفزيونية وتعتمد على البريد الإلكتروني والمنشورات.",
@@ -3324,8 +3324,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-004-q4",
         "text": "Keller möchte, dass Kunden eine Abmeldung nur per Einschreiben vornehmen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يانا تطالب بإلغاء الاشتراك بضغطة واحدة بسهولة.",
@@ -3335,8 +3335,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-004-q5",
         "text": "Horst Weber wünscht sich ein Zustimmungsprinzip für gedruckte Werbung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يرى هورست أن المنع التلقائي إلا بموافقة صريحة أعدل بكثير.",
@@ -3356,8 +3356,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-005-q1",
         "text": "Dr. Anne Richter reduziert die Rolle von Parks auf reine Verschönerung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قالت آن إن الحدائق ليست ديكورًا فقط، بل تبرد الأحياء وتخزن ماء المطر.",
@@ -3367,8 +3367,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-005-q2",
         "text": "Richter betont, dass Parks für Menschen ohne Garten wichtig sind.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بالفعل وصفتها كمساحة استجمام مجانية لمن ليس لديهم حديقة.",
@@ -3378,8 +3378,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-005-q3",
         "text": "Markus Lehmann fürchtet höhere Mieten durch den Schutz jeder freien Fläche.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ماركوس قال لو تحولت كل أرض فارغة إلى حديقة، الإيجارات غالبًا ستزيد.",
@@ -3389,8 +3389,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-005-q4",
         "text": "Lehmann schlägt begrünte Dächer und Fassaden als Kompromiss vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فعلاً اقترح الأسطح والواجهات الخضراء في المباني الجديدة.",
@@ -3400,8 +3400,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-005-q5",
         "text": "Dr. Layla Mansour sieht keinen Zusammenhang zwischen Grünflächen und Stress.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "أكدت ليلى أن الحركة في المساحات الخضراء تقلل التوتر وتوفر تكاليف صحية.",
@@ -3421,8 +3421,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-006-q1",
         "text": "Stefan Braun verlangt eine längere gesetzliche Gewährleistung für Großgeräte.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "شتيفن يطالب بحد أدنى خمس سنين للأجهزة المنزلية الكبيرة.",
@@ -3432,8 +3432,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-006-q2",
         "text": "Katrin Vogel hält die Verfügbarkeit von Ersatzteilen für genauso wichtig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أكدت كاترين أن الضمان الطويل لا قيمة له إن لم تكن قطع الغيار متوفرة أو كانت غالية.",
@@ -3443,8 +3443,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-006-q3",
         "text": "Vogel behauptet, Akkus seien auch nach zehn Jahren überall leicht erhältlich.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "على العكس قالت إن بطارية بسيطة أحيانًا لا تُوجد بعد ثلاث سنوات.",
@@ -3454,8 +3454,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-006-q4",
         "text": "Jens Hoffmann erwartet, dass längere Garantien alle Geräte billiger machen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ينس حذّر إن الموديلات الرخيصة ستغلى لو المخاطر على الشركات زادت.",
@@ -3465,8 +3465,8 @@ export const BANK14_LESEN: ReadingPart[] = [
         "id": "gb14-l-b2-006-q5",
         "text": "Hoffmann fürchtet, dass Käufer auf unsichere Gebrauchtware ausweichen könnten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فعلًا نبّه إلى أن محدودي الميزانية قد يضطرون إلى أجهزة مستعملة غير مضمونة.",

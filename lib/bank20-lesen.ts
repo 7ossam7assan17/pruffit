@@ -2734,8 +2734,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-001-q1",
         "text": "Der Autor konnte allein immer sehr lange joggen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "كان يفقد الحماس بعد كيلومترين ويعود إلى البيت حين يجري وحده.",
@@ -2745,8 +2745,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-001-q2",
         "text": "Der Lauftreff im Stadtpark kostet nichts.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مكتوب بوضوح إنه مجاني.",
@@ -2756,8 +2756,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-001-q3",
         "text": "Die Gruppe trifft sich zweimal in der Woche.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يجتمعوا كل ثلاثاء وخميس الساعة ١٩.",
@@ -2767,8 +2767,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-001-q4",
         "text": "Er läuft in der schnellsten Gruppe mit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بدأ في المجموعة الهادئة التي يمكنهم التحدث فيها أثناء الجري.",
@@ -2778,8 +2778,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-001-q5",
         "text": "Am Sonntag will er zehn Kilometer laufen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "السباق الأول يوم الأحد مسافته ٥ كيلومترات، لا ١٠.",
@@ -2799,8 +2799,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-002-q1",
         "text": "Julia Becker hat die Maschine erst bei Lieferung bezahlt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "دفعت المبلغ فورًا بالتحويل البنكي عند الطلب.",
@@ -2810,8 +2810,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-002-q2",
         "text": "Sie hat sich am achtzehnten März Urlaub genommen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أخذت إجازة خصيصًا صباحًا لتستلم الغسالة.",
@@ -2821,8 +2821,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-002-q3",
         "text": "Die Spedition hat sich rechtzeitig gemeldet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "لم تتلق أي رسالة أو اتصال من شركة الشحن.",
@@ -2832,8 +2832,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-002-q4",
         "text": "Der Kundenservice wusste genau, wo das Gerät ist.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "لم يستطع أحد في خدمة العملاء تحديد مكان الجهاز.",
@@ -2843,8 +2843,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-002-q5",
         "text": "Sie wünscht den neuen Termin am späten Nachmittag.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طلبت موعدًا جديدًا مؤكدًا في وقت متأخر بعد الظهر.",
@@ -2864,8 +2864,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-003-q1",
         "text": "Der Autor hat in der Bibliothek Geld verdient.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "كان عمل تطوعي بدون أجر.",
@@ -2875,8 +2875,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-003-q2",
         "text": "Die Arbeit war abwechslungsreicher als erwartet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فوجئ بأن المهام متنوعة وليست مجرد رص كتب.",
@@ -2886,8 +2886,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-003-q3",
         "text": "Morgens hat er neue Bücher im Computer erfasst.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "صباحًا كان يلصق الأغلفة التالفة ويسجل الروايات الجديدة على الكمبيوتر.",
@@ -2897,8 +2897,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-003-q4",
         "text": "Die Vorlesestunde war für Erwachsene gedacht.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "جلسة القراءة كانت لستة أطفال من المرحلة الابتدائية.",
@@ -2908,8 +2908,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-003-q5",
         "text": "Am Ende hat ihm das Vorlesen viel Spaß gemacht.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بعد التوتر في البداية، استمتع جدًا تفاعل الأطفال.",
@@ -2929,8 +2929,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-004-q1",
         "text": "Am Kurs nahmen vierzehn Mitarbeiter teil.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مكتوب بوضوح إن ١٤ زميل وزميلة شاركوا في الدورة.",
@@ -2940,8 +2940,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-004-q2",
         "text": "Der Kurs bestand nur aus Theorie ohne Übungen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "جعلهم المدرب يتدربون عمليًا على كل الخطوات.",
@@ -2951,8 +2951,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-004-q3",
         "text": "Die Mitarbeiter mussten den Kurs selbst bezahlen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "الشركة تتحمل كامل تكاليف الدورة.",
@@ -2962,8 +2962,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-004-q4",
         "text": "Die Bescheinigung ist zwei Jahre gültig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "شهادة المشاركة صالحة لمدة سنتين.",
@@ -2973,8 +2973,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-004-q5",
         "text": "Stefanie fühlt sich nach dem Kurs unsicherer.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بالعكس، حاسة بأمان وثقة أكبر لو حصل طارئ.",
@@ -2994,8 +2994,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-005-q1",
         "text": "Der Schreibtisch wurde weit außerhalb der Stadt gefunden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "كان المكتب على بعد ١٠ دقائق فقط من الشقة.",
@@ -3005,8 +3005,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-005-q2",
         "text": "Auf der Seite gab es zwei kleine Kratzer.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "عند الاستلام اكتشف وجود خدشين صغيرين في الجانب.",
@@ -3016,8 +3016,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-005-q3",
         "text": "Der Verkäufer gab keinen Nachlass auf den Preis.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "البائع خفض السعر فورًا بـ١٥ يورو.",
@@ -3027,8 +3027,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-005-q4",
         "text": "Der Bruder half beim Tragen in die Wohnung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أخوه ساعده في طلوع المكتب للدور الثاني.",
@@ -3038,8 +3038,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-005-q5",
         "text": "Durch den Kauf sparte er über hundert Euro.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ذكر أنه وفّر أكثر من ١٠٠ يورو مقارنة بالجديد.",
@@ -3059,8 +3059,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-006-q1",
         "text": "Der Filmabend wird komplett abgesagt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "الفعالية لم تُلغَ، بل نُقلت إلى قاعة أخرى في الطابق الأول.",
@@ -3070,8 +3070,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-006-q2",
         "text": "Der neue Raum hat weniger Sitzplätze.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الغرفة الجديدة تسع ٣٠ شخصًا بدلًا من ٦٠.",
@@ -3081,8 +3081,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-006-q3",
         "text": "Man muss seinen Platz bis Freitagabend bestätigen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "آخر موعد للتأكيد بالبريد الإلكتروني هو ظهر الخميس.",
@@ -3092,8 +3092,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-006-q4",
         "text": "Das Gespräch mit der Regisseurin findet trotzdem statt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "النقاش مع المخرجة مستمر كما كان مخططًا.",
@@ -3103,8 +3103,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b1-006-q5",
         "text": "Im Flur gibt es kostenloses Wasser.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يوفر المركز مياه مجانية في الممر خارج القاعة.",
@@ -3264,8 +3264,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-001-q1",
         "text": "Umweltverbände wollen bei Obst und Gemüse auf Folien verzichten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يرون أنه يمكن الاستغناء عن الأغلفة الرقيقة في الفاكهة والخضار دون الإضرار بالجودة.",
@@ -3275,8 +3275,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-001-q2",
         "text": "Handelsvertreter sagen, Schutzfolien schaden immer der Haltbarkeit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بالعكس، يقولون إنها قد تطيل صلاحية المنتجات الحساسة وتقلل الهدر.",
@@ -3286,8 +3286,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-001-q3",
         "text": "Papierlösungen können beim Transport teurer sein.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مكتوب إنها قد تكون أغلى وأثقل في النقل واللوجستيات.",
@@ -3297,8 +3297,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-001-q4",
         "text": "Verbraucherinitiativen fordern ein pauschales Verbot aller Verpackungen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يطالبون بقواعد متوازنة ومفصلة بدلاً من الحظر الشامل.",
@@ -3308,8 +3308,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-001-q5",
         "text": "Industrielle Materialien sollten wirklich recycelt werden können.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يطالبون بمواد تدخل فعليًا دورة إعادة التدوير بدلًا من حرقها.",
@@ -3329,8 +3329,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-002-q1",
         "text": "Arbeitsmediziner sehen keine Folgen für den Schlaf.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يحذرون من أن تغير الإيقاع يسبب اضطرابات واضحة في النوم.",
@@ -3340,8 +3340,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-002-q2",
         "text": "Schichtarbeit kann die Teilnahme an Vereinsleben erschweren.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تصعّب المشاركة في الأندية والمناسبات العائلية.",
@@ -3351,8 +3351,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-002-q3",
         "text": "Manche Beschäftigte schätzen die finanziellen Zuschläge.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يقدّرون الأجواء الأهدأ والبدلات المالية الإضافية.",
@@ -3362,8 +3362,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-002-q4",
         "text": "Arzttermine sind tagsüber bei Nachtschicht schwieriger.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "النص يقول إنها تكون أسهل في النهار.",
@@ -3373,8 +3373,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-002-q5",
         "text": "Experten empfehlen besser planbare Dienstpläne.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يطالبون بجدًاول عمل أكثر وضوحًا وفترات راحة موثوقة.",
@@ -3394,8 +3394,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-003-q1",
         "text": "Jüngere Menschen lesen heute vor allem gedruckte Lokalzeitungen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يتابع الشباب الأخبار أساسًا عبر منشورات قصيرة على شبكات التواصل.",
@@ -3405,8 +3405,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-003-q2",
         "text": "Digitale Kanäle können lokale Themen schneller verbreiten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تصل الموضوعات المحلية أسرع لجمهور أوسع وتثير نقاشًا فوريًا.",
@@ -3416,8 +3416,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-003-q3",
         "text": "Ungeprüfte Gerüchte verbreiten sich oft langsamer als Fakten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بالعكس، الشائعات غير المتحقق منها تنتشر أسرع غالبًا.",
@@ -3427,8 +3427,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-003-q4",
         "text": "Kleine Redaktionen haben immer unbegrenzte Ressourcen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "غالبًا لا تملك الموارد الكافية لتدقيق كل ادعاء فورًا.",
@@ -3438,8 +3438,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-003-q5",
         "text": "Transparenz bei Quellen stärkt die Glaubwürdigkeit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "شفافية المصادر والتواصل المباشر مع القراء يعززان الثقة.",
@@ -3459,8 +3459,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-004-q1",
         "text": "Geothermie ist stark vom täglichen Wetter abhängig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "متاحة على مدار الساعة بشكل مستقل عن الطقس والوقت.",
@@ -3470,8 +3470,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-004-q2",
         "text": "Erdwärme kann ganze Wohnviertel lokal versorgen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يمكنها تدفئة أحياء سكنية كاملة بشكل موثوق لعقود.",
@@ -3481,8 +3481,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-004-q3",
         "text": "Die Anfangsinvestitionen für Geothermie sind sehr gering.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "المنتقدون يشيرون إلى ارتفاع التكاليف الأولية ومخاطر الحفر.",
@@ -3492,8 +3492,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-004-q4",
         "text": "Anwohner befürchten manchmal Lärm während der Bauzeit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "السكان يخشون أحيانًا من الضوضاء أو تحركات التربة.",
@@ -3503,8 +3503,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-004-q5",
         "text": "Fachleute raten zu frühzeitiger Bürgerbeteiligung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يوصون بإشراك المواطنين مبكرًا وبشفافية.",
@@ -3524,8 +3524,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-005-q1",
         "text": "Personalberater begrüßen die reine Pflicht zum Hochschulabschluss.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ينتقدون هذا التوجه باعتباره يستبعد أصحاب الخبرة والتدريب المهني.",
@@ -3535,8 +3535,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-005-q2",
         "text": "Berufserfahrene werden durch formale Filter oft ausgeschlossen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "هذا ما يشير إليه النص بوضوح حول خريجي التدريب المهني.",
@@ -3546,8 +3546,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-005-q3",
         "text": "Befürworter nennen analytisches Denken als Vorteil des Studiums.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الدراسة الجامعية تعزز التفكير التحليلي والعمل المستقل.",
@@ -3557,8 +3557,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-005-q4",
         "text": "Viele Personalabteilungen schauen nur noch auf Zeugnisse.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يعتمدون مسارًا وسطًا يقيّم نماذج العمل والدورات والخبرة أيضًا.",
@@ -3568,8 +3568,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-005-q5",
         "text": "Arbeitsproben können neben Zeugnissen bewertet werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تُقيّم عينات العمل والمشاريع السابقة بالتساوي مع الشهادات.",
@@ -3589,8 +3589,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-006-q1",
         "text": "Viele Schulhöfe bestehen derzeit vor allem aus Asphalt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الساحات المدرسية لا تزال في معظمها من الأسفلت الرمادي.",
@@ -3600,8 +3600,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-006-q2",
         "text": "Grüne Schulhöfe erhöhen meist die Streitigkeiten in Pausen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "النص يقول إنها تقلل الخلافات في الفسحة.",
@@ -3611,8 +3611,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-006-q3",
         "text": "Die Pflegekosten sind oft ein Hindernis beim Umbau.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تكاليف التجديد والصيانة تمثل عائقًا متكررًا.",
@@ -3622,8 +3622,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-006-q4",
         "text": "Auf Rettungsfahrzeuge muss keine Rücksicht genommen werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يجب إبقاء مساحة كافية لألعاب الكرة وسيارات الطوارئ.",
@@ -3633,8 +3633,8 @@ export const BANK20_LESEN: ReadingPart[] = [
         "id": "gb20-l-b2-006-q5",
         "text": "Die Einbindung von Elternvereinen hilft bei guten Lösungen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "إشراك جمعيات الآباء وشركات البستنة يؤدي لحلول مستدامة.",

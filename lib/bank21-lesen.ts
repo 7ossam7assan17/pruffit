@@ -1394,8 +1394,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-015-q1",
         "text": "Katrin wünscht sich einen Treffpunkt auch bei Regen am Sonntag.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "كاترين ترى إنه مكان آمن ومفيد للشباب خصوصًا إذا أمطرت يوم الأحد.",
@@ -1405,8 +1405,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-015-q2",
         "text": "Katrin findet, Sonntagsarbeit sollte nur unbezahlt sein.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تطالب بأن يكون العمل مدفوعًا بعدالة وليس على المتطوعين فقط.",
@@ -1416,8 +1416,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-015-q3",
         "text": "Bernd betont den freien Tag für die Mitarbeitenden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بيرند يرى إن الموظفين بحاجة يوم إجازة موثوق مع عائلاتهم.",
@@ -1427,8 +1427,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-015-q4",
         "text": "Bernd schlägt kürzere Zeiten am Samstag vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "اقترح تمديد ساعات المساء يوم السبت لا تقصيرها.",
@@ -1438,8 +1438,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-015-q5",
         "text": "Beide wünschen sich mehr kostenlose Räume für Jugendliche.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الطرفان متفقان على حاجة الشباب إلى مساحات مجانية أكثر.",
@@ -1459,8 +1459,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-016-q1",
         "text": "Leonie findet digitale Tickets sehr praktisch.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تحب ليوني التطبيق لأنه عملي ويوفر الورق ويمنع ضياع التذكرة.",
@@ -1470,8 +1470,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-016-q2",
         "text": "Leonie möchte mehr Papier für Fahrkarten nutzen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "على العكس، تشير إلى أن التطبيق يوفر كميات كبيرة من الورق والحبر.",
@@ -1481,8 +1481,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-016-q3",
         "text": "Walter hat Angst vor einem leeren Akku im Winter.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قلق من أن تفرغ البطارية في البرد فيتعرض لغرامة عند التفتيش.",
@@ -1492,8 +1492,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-016-q4",
         "text": "Walter will alle Automaten sofort abschaffen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يطالب باستمرار الماكينات والتذاكر الورقية.",
@@ -1503,8 +1503,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-016-q5",
         "text": "Walter lehnt digitale Angebote generell komplett ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يرحب تطويرها طالما لا يُستبعد أحد من الخدمة.",
@@ -1524,8 +1524,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-017-q1",
         "text": "Nina sieht Vorteile für Kinder aus weniger reichen Familien.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تساعد الأطفال الذين لا تستطيع عائلاتهم شراء دراجات غالية.",
@@ -1535,8 +1535,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-017-q2",
         "text": "Nina meint, Bewegung macht Kinder im Unterricht müder.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تقول إنها تخليهم أكثر يقظة في الحصص.",
@@ -1546,8 +1546,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-017-q3",
         "text": "Thomas weist auf den Aufwand für Wartung hin.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يشير لأهمية صيانة الفرامل والإطارات وحمايتها من السرقة والمطر.",
@@ -1557,8 +1557,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-017-q4",
         "text": "Thomas findet das Projekt grundsätzlich völlig schlecht.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "مؤيد للفكرة مبدئيًا لكنه ينبه لجوانب التنظيم والصيانة.",
@@ -1568,8 +1568,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-017-q5",
         "text": "Er schlägt eine städtische Unterstützung für Wartung vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يقترح دعمًا سنويًا من البلدية للصيانة وتوفير أماكن آمنة.",
@@ -1589,8 +1589,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-018-q1",
         "text": "Sabine empfiehlt einen kostenlosen Trinkwasserbrunnen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تؤيد وجود مبرد مياه مجاني وشاي بدون سكر في كل مدرسة.",
@@ -1600,8 +1600,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-018-q2",
         "text": "Sabine meint, viel Zucker macht dauerhaft sehr wach.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تقول إنه يضر الأسنان ويسبب الإرهاق بعد وقت قصير.",
@@ -1611,8 +1611,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-018-q3",
         "text": "Markus hält ein totales Verbot für die beste Lösung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يرى أن الحظر التام لا يجدي لأن الطلاب سيشتروها من السوبرماركت.",
@@ -1622,8 +1622,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-018-q4",
         "text": "Markus schlägt günstigere Preise für gesunde Getränke vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "لو البدائل الصحية أرخص وأشهى، الطلاب سيختاروها برضاهم.",
@@ -1633,8 +1633,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-018-q5",
         "text": "Beide wollen den Zuckerkonsum irgendwie verringern.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الاثنان يتفقان على تقليل السكر لكنهما يختلفان في الأسلوب.",
@@ -1654,8 +1654,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-019-q1",
         "text": "Petra betont die hohen Kosten für die Gebäudepflege.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ترى أن صيانة القلاع والقصور القديمة مكلفة جدًا وتحتاج تمويلًا.",
@@ -1665,8 +1665,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-019-q2",
         "text": "Petra ist gegen begrenzte Besucherzahlen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ترى إن تحديد العدد يحمي المباني من الزحام الزائد.",
@@ -1676,8 +1676,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-019-q3",
         "text": "Oliver befürchtet, dass Kultur zu teuer für Familien wird.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يخشى أن تصبح الثقافة رفاهية فوق قدرة الأسر.",
@@ -1687,8 +1687,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-019-q4",
         "text": "Oliver schlägt niedrigere Preise in der Hochsaison vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يقترح أسعارًا أعلى في ذروة الموسم وخصومات للفئات الأقل دخلًا.",
@@ -1698,8 +1698,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-019-q5",
         "text": "Oliver fordert Ermäßigungen für Studierende und Kinder.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يرى ضرورة تخفيضات قوية للأطفال والطلاب وذوي الدخل المحدود.",
@@ -1719,8 +1719,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-020-q1",
         "text": "Miriam hält reine Zahlennoten für wenig aussagekräftig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ترى أن الرقم وحده لا يوضح نقاط القوة أو الضعف الحقيقية.",
@@ -1730,8 +1730,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-020-q2",
         "text": "Miriam findet, schlechte Noten steigern immer die Lesefreude.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تقول إن الدرجات السيئة تفقد الأطفال حب القراءة مبكرًا.",
@@ -1741,8 +1741,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-020-q3",
         "text": "Stefan findet Wortgutachten oft schwer zu verstehen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يرى أن التقارير الطويلة أحيانًا تكون عامة وصعبة الفهم.",
@@ -1752,8 +1752,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-020-q4",
         "text": "Stefan lehnt jede Kombination aus Note und Text ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "هو نفسه يقترح الدمج بين تقييم قصير وتوصية عملية من جملتين.",
@@ -1763,8 +1763,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-020-q5",
         "text": "Beide interessieren sich für klare Rückmeldungen zum Lernen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "هدف الطرفين وصول صورة واضحة ومحفزة لمستوى الطفل.",
@@ -1784,8 +1784,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-021-q1",
         "text": "David vermisst spontane Gespräche im Büro.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يرى أن الأحاديث العفوية تُخرج أفكارًا جميلة وتساعد الموظفين الجدد.",
@@ -1795,8 +1795,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-021-q2",
         "text": "David will fünf feste Bürotage pro Woche.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قال إن يوم أو يومين في المكتب أسبوعيًا يكفي لتحسين روح الفريق.",
@@ -1806,8 +1806,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-021-q3",
         "text": "Claudia spart täglich fast zwei Stunden Fahrtzeit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "العمل من المنزل يوفر لها ساعتين تقريبًا من الزحام يوميًا.",
@@ -1817,8 +1817,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-021-q4",
         "text": "Claudia hält Kontakt zu Kollegen für unnötig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تحافظ على التواصل عبر الاجتماعات المرئية والدردشة المشتركة.",
@@ -1828,8 +1828,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-021-q5",
         "text": "Claudia betont die Bedeutung einer guten Planung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ترى أن التنظيم الجيد هو الأهم لنجاح العمل عن بُعد.",
@@ -1849,8 +1849,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-022-q1",
         "text": "Heike kauft regionale Äpfel und Eier.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "هايكي تدفع أكثر وعيًا للمنتجات المحلية كالتفاح والبيض والبطاطس.",
@@ -1860,8 +1860,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-022-q2",
         "text": "Heike wirft trotz guter Planung mehr Essen weg.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بالعكس، تخطط أفضل وترمي طعام أقل لتعويض فرق السعر.",
@@ -1871,8 +1871,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-022-q3",
         "text": "Kevin hat als Student ein sehr großes Budget.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ميزانيته محدودة كطالب ويضطر يبحث عن الأرخص.",
@@ -1882,8 +1882,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-022-q4",
         "text": "Kevin achtet beim Einkauf auf saisonales Gemüse.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يشتري الخضار الموسمي لأنه محلي وأرخص في الصيف والخريف.",
@@ -1893,8 +1893,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b1-022-q5",
         "text": "Kevin kauft im Dezember besonders gern Erdbeeren.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يتجنب الفراولة في ديسمبر للحفاظ على ميزانيته والبيئة.",
@@ -2474,8 +2474,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-001-q1",
         "text": "Über zwanzigtausend Bauakten wurden bereits digitalisiert.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تم مسح وفهرسة أكثر من ٢٠ ألف ملف في قطاع البناء.",
@@ -2485,8 +2485,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-001-q2",
         "text": "Die Suchzeit verlängerte sich auf zwanzig Minuten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "بالعكس، انخفضت مدة البحث من ٢٠ دقيقة إلى أقل من دقيقتين.",
@@ -2496,8 +2496,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-001-q3",
         "text": "Handschriftliche Notizen bereiteten der Texterkennung Probleme.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الملاحظات المكتوبة بخط اليد سببت أخطاء في التعرف التلقائي.",
@@ -2507,8 +2507,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-001-q4",
         "text": "Der Zeitplan wurde exakt ohne Verzögerung eingehalten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "المراجعة اليدوية أخرت الجدول الزمني ٣ أسابيع.",
@@ -2518,8 +2518,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-001-q5",
         "text": "Die bisherigen Kosten lagen unter dem Budget.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "التكاليف أقل بنسبة ٥٪ من الميزانية المعتمدة.",
@@ -2539,8 +2539,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-002-q1",
         "text": "Die wöchentlichen Abstimmungen dauern höchstens dreißig Minuten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "القاعدة الجديدة تحدد ٣٠ دقيقة كحد أقصى للاجتماعات الأسبوعية.",
@@ -2550,8 +2550,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-002-q2",
         "text": "Die Mehrheit hatte durch die Regel weniger Zeit für Projekte.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "٧٤٪ أكدوا إن لديهم وقتًا أطول متواصلًا لعملهم الأساسي.",
@@ -2561,8 +2561,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-002-q3",
         "text": "Am Donnerstagnachmittag ist eine freiwillige Sprechstunde geplant.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تم اقتراح ساعة استشارة اختيارية كل خميس بعد الظهر.",
@@ -2572,8 +2572,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-002-q4",
         "text": "Alle Nebenpunkte müssen immer im Meeting fertig werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "تُنهى الاجتماعات في موعدها وتُحسم النقاط الجانبية كتابيًا.",
@@ -2583,8 +2583,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-002-q5",
         "text": "Sandra bittet um Rückmeldung bis Mittwoch.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طلبت إرسال الملاحظات قبل يوم الأربعاء لتطبيق المقترح.",
@@ -2604,8 +2604,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-003-q1",
         "text": "Die Verwaltung lehnt die Solaranlage grundsätzlich ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "توافق الشركة مبدئيًا بشرط الالتزام بضوابط فنية معينة.",
@@ -2615,8 +2615,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-003-q2",
         "text": "Die Fassade darf bei der Montage nicht beschädigt werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "التثبيت يجب أن يكون احترافيًا وآمنًا دون إلحاق ضرر بالواجهة.",
@@ -2626,8 +2626,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-003-q3",
         "text": "Ein Nachweis über eine Haftpflichtversicherung ist nötig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مطلوب تقديم إثبات تأمين ضد المسؤولية لتغطية الأضرار المحتملة.",
@@ -2637,8 +2637,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-003-q4",
         "text": "Die Hausverwaltung meldet die Anlage beim Netzbetreiber an.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "المستأجر نفسه مسؤول عن التسجيل خلال شهر من التشغيل.",
@@ -2648,8 +2648,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-003-q5",
         "text": "Nach Erhalt der Unterlagen kommt die Genehmigung schriftlich.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "بمجرد استلام الأوراق تُرسل الموافقة المكتوبة فورًا.",
@@ -2669,8 +2669,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-004-q1",
         "text": "Im Sommer ist die Information bis neunzehn Uhr geöffnet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ساعات العمل الصيفية ممتدة من ٩ صباحًا حتى ١٩ مساءً.",
@@ -2680,8 +2680,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-004-q2",
         "text": "Am Wochenende bleibt nur ein Beratungsplatz offen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "السبت والأحد يظل مكتب الاستشارة الثاني مشغولًا طوال الوقت.",
@@ -2691,8 +2691,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-004-q3",
         "text": "Das Infoterminal bietet Informationen in vier Sprachen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الجهاز الرقمي يعرض الخرائط والمواعيد بأربع لغات.",
@@ -2702,8 +2702,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-004-q4",
         "text": "Bei Rundgängen dürfen dreißig Personen mitgehen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "الحد الأقصى لحجم المجموعة هو ١٥ شخصًا.",
@@ -2713,8 +2713,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-004-q5",
         "text": "Für neue Aushilfen gibt es Ende Mai eine Stadtführung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تُعقد جولة عملية للمساعدين الجدد في آخر جمعة من مايو.",
@@ -2734,8 +2734,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-005-q1",
         "text": "Der Beitrag soll um achtzehn Prozent steigen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الزيادة المعلنة هي ١٨٪ في الاشتراك السنوي للتأمين.",
@@ -2745,8 +2745,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-005-q2",
         "text": "Das Schreiben der Versicherung enthielt genaue Vertragszahlen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "الخطاب ذكر أسبابًا عامة بدون أرقام محددة للعقد.",
@@ -2756,8 +2756,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-005-q3",
         "text": "Tobias Engel hat in sieben Jahren keinen Schaden gemeldet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "لم يبلغ عن أي ضرر خلال السنوات السبع الماضية.",
@@ -2767,8 +2767,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-005-q4",
         "text": "Er schließt eine Kündigung grundsätzlich komplett aus.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "أشار إلى نيته استخدام حق الفسخ الاستثنائي إذا لم يُصحح القرار.",
@@ -2778,8 +2778,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-005-q5",
         "text": "Er erwartet eine Eingangsbestätigung binnen zehn Werktagen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "طلب تأكيد استلام الخطاب خلال ١٠ أيام عمل.",
@@ -2799,8 +2799,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-006-q1",
         "text": "Das Praktikum dauerte insgesamt drei Wochen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مدة التدريب المذكورة هي ثلاثة أسابيع.",
@@ -2810,8 +2810,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-006-q2",
         "text": "Karim durfte nur zuschauen und nichts selbst machen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "سُمح له بسرعة تولي مهام فرعية بشكل مستقل.",
@@ -2821,8 +2821,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-006-q3",
         "text": "Die Wochenrückblicke halfen beim Klären offener Fragen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "المراجعات الأسبوعية القصيرة مع السيدة يرجر كانت مفيدة جدًا.",
@@ -2832,8 +2832,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-006-q4",
         "text": "Er fand die Einführung ins Lagerprogramm völlig perfekt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "اقترح ورقة مختصرة بأهم الاختصارات لتوفير الوقت في البداية.",
@@ -2843,8 +2843,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-006-q5",
         "text": "Er möchte sich nach dem Abschluss vielleicht wieder bewerben.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يتصور التقديم مرة أخرى للشركة بعد التخرج.",
@@ -2864,8 +2864,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-007-q1",
         "text": "Die Ausstellung wird um zwei Monate verschoben.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "التأجيل لمدة أسبوعين فقط من ١٠ إلى ٢٤ أكتوبر.",
@@ -2875,8 +2875,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-007-q2",
         "text": "Einige Leihgaben benötigen Zeit zur Anpassung an die Luft.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "المعارض الحساسة تحتاج عدة أيام للتكيف مع رطوبة القاعة.",
@@ -2886,8 +2886,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-007-q3",
         "text": "Gekaufte Tickets müssen alle umgetauscht werden.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "التذاكر الحالية تظل صالحة تلقائيًا بدون حاجة للاستبدال.",
@@ -2897,8 +2897,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-007-q4",
         "text": "Bei Verhinderung wird der volle Preis erstattet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يمكن استرداد كامل الثمن عند عدم القدرة على الحضور.",
@@ -2908,8 +2908,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-007-q5",
         "text": "Mitglieder bekommen eine kostenlose Sonderführung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تقديرًا لصبرهم تُقدم جولة مجانية داخل ورشة الترميم.",
@@ -2929,8 +2929,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-008-q1",
         "text": "Die Wartungsarbeiten dauern etwa zehn Arbeitstage.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "المدة المقدرة للصيانة هي حوالي ١٠ أيام عمل.",
@@ -2940,8 +2940,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-008-q2",
         "text": "Schutzhelme muss jeder selbst von zu Hause mitbringen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "المعدات متوفرة وجاهزة عند المدخل الرئيسي للقاعة.",
@@ -2951,8 +2951,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-008-q3",
         "text": "Der hintere Durchgang zum Lager bleibt gesperrt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الممر الخلفي مغلق لأسباب أمنية ويُستخدم الممر الغربي.",
@@ -2962,8 +2962,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-008-q4",
         "text": "Lieferungen erfolgen morgens nur an Tor vier.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "التوريدات الصباحية حُصرت في البوابة رقم ٤ لمنع التداخل.",
@@ -2973,8 +2973,8 @@ export const BANK21_LESEN: ReadingPart[] = [
         "id": "gb21-l-b2-008-q5",
         "text": "Mitarbeitende sollen Hindernisse einfach ignorieren.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يجب الإبلاغ فورًا لمسؤولة السلامة عن أي أسلاك أو عوائق غير آمنة.",

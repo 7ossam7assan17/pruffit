@@ -2884,8 +2884,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-007-q1",
         "text": "Sabine hält Museumspreise für große Familien oft für zu hoch.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "سابين تقول إن العائلات تستغلي أسعار المتاحف.",
@@ -2895,8 +2895,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-007-q2",
         "text": "Horst fürchtet bei freiem Eintritt überfüllte Ausstellungsräume.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يخشى أن تزدحم القاعات كثيرًا ولا يستطيع الناس المشاهدة بارتياح.",
@@ -2906,8 +2906,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-007-q3",
         "text": "Horst sagt, Museen brauchen gar kein Geld für Sonderausstellungen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قال إنه إن لم تكن هناك تذاكر ستقل النقود للترميم والمعارض الجديدة.",
@@ -2917,8 +2917,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-007-q4",
         "text": "Mina wünscht sich jeden Sonntag kostenlosen Eintritt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ترى يوم واحد مجاني في الشهر، وهذا يكفي جدًا.",
@@ -2928,8 +2928,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-007-q5",
         "text": "Mina findet längere Öffnungszeiten am Abend wichtig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "اقترحت المتاحف تفضل مفتوحة وقت أطول ليلًا.",
@@ -2949,8 +2949,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-008-q1",
         "text": "Jörg fühlt sich seit Tempo dreißig auf dem Rad sicherer.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قال يورج إن ركوب الدراجات أصبح أكثر أمانًا وهدوءًا بكثير.",
@@ -2960,8 +2960,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-008-q2",
         "text": "Anke lehnt Tempo dreißig auch vor Schulen ab.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "هي مؤيدة جدًا للسرعة البطيئة قدام المدارس والمناطق السكنية.",
@@ -2971,8 +2971,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-008-q3",
         "text": "Anke befürchtet Stau auf großen Hauptstraßen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "قلقانة من الازدحام وتأخير التوصيل على الشوارع الرئيسية.",
@@ -2982,8 +2982,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-008-q4",
         "text": "Deniz meint, der Zeitverlust ist meist sehr gering.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "أكد إن فرق الوقت يكون ثواني بسيطة فقط.",
@@ -2993,8 +2993,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-008-q5",
         "text": "Deniz sagt, der Verkehr läuft dadurch flüssiger.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الفرملة والتسريع يقلان فالحركة تسير بنعومة أكبر.",
@@ -3014,8 +3014,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-009-q1",
         "text": "Laura schätzt, dass man Videos jederzeit pausieren kann.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تفضل التوقف وإعادة الشرح كما يريحها دون إحراج.",
@@ -3025,8 +3025,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-009-q2",
         "text": "Dr. Seitz hält Lernvideos für einen vollen Ersatz für Lehrer.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قال إنها لا تعوّض الحوار الحقيقي والأسئلة المباشرة.",
@@ -3036,8 +3036,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-009-q3",
         "text": "Dr. Seitz sieht die Gefahr einer falschen Sicherheit.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يظن الطلاب أنهم فهموا حتى يجربوا الحل وحدهم.",
@@ -3047,8 +3047,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-009-q4",
         "text": "Omar schaut Videos nur ohne eigene Notizen an.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "يكتب دائمًا ملاحظات على ورق ويحل مثالًا بنفسه.",
@@ -3058,8 +3058,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-009-q5",
         "text": "Alle drei finden die Videos als Ergänzung hilfreich.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الثلاثة يرون أنها مفيدة عندما تُستخدم بشكل صحيح.",
@@ -3079,8 +3079,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-010-q1",
         "text": "Klara liest alle bunten Prospekte immer sehr genau.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "ترميها مباشرة في سلة الورق دون أن تقرأها.",
@@ -3090,8 +3090,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-010-q2",
         "text": "Klara findet Angebote in der App praktischer.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تجد العروض أسرع وأسهل داخل التطبيق.",
@@ -3101,8 +3101,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-010-q3",
         "text": "Werner plant seine Einkäufe gern mit Papierprospekten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يحب تصفح النشرة صباح الأحد.",
@@ -3112,8 +3112,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-010-q4",
         "text": "Sofia möchte Prospekte komplett abschaffen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "اقترحت أن يضعوا كمية صغيرة عند مدخل السوبرماركت لمن يحتاجها.",
@@ -3123,8 +3123,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b1-010-q5",
         "text": "Sofia will Prospekte nicht mehr ungefragt verteilen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ضد رميها في كل صناديق البريد بدون طلب.",
@@ -3354,8 +3354,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-001-q1",
         "text": "Die Küche wird zehn Tage später als geplant geliefert.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "تأخر التسليم عشرة أيام حتى يوم ثمانية عشر مايو.",
@@ -3365,8 +3365,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-001-q2",
         "text": "Die Verzögerung entstand durch einen Fehler bei der Montage.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "السبب أزمة توريد عند مصنع الخشب وصيانة خط الإنتاج.",
@@ -3376,8 +3376,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-001-q3",
         "text": "Der Kunde kann kostenlos eine mobile Kochplatte nutzen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "عرضوا عليه سخان وميكروويف مؤقتين مجانًا.",
@@ -3387,8 +3387,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-001-q4",
         "text": "Als Entschädigung gibt es fünf Prozent Rabatt auf den Gesamtpreis.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "خصم خمسة في المائة تعويض عن الانتظار.",
@@ -3398,8 +3398,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-001-q5",
         "text": "Die Montage dauert nach der Lieferung drei volle Tage.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "سينتهي التركيب في يوم واحد فقط على يد فريقهم.",
@@ -3419,8 +3419,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-002-q1",
         "text": "Bisher haben sich weniger Gäste als erwartet angemeldet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "العدد ٢٢٠ ضيفًا وهذا أعلى بكثير من المتوقع.",
@@ -3430,8 +3430,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-002-q2",
         "text": "Team A beginnt den Dienst am Empfang um sieben Uhr dreißig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فريق استقبال الضيوف يبدأ السابعة والنصف صباحًا.",
@@ -3441,8 +3441,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-002-q3",
         "text": "Team B ist für die Tontechnik im großen Saal zuständig.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "فريق باء مسؤول عن الصوت والعروض.",
@@ -3452,8 +3452,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-002-q4",
         "text": "Es gibt in diesem Jahr eine Live-Übertragung im Internet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "لأول مرة يقدمون بثًا مباشرًا على الإنترنت.",
@@ -3463,8 +3463,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-002-q5",
         "text": "Die Generalprobe findet am Mittwochvormittag statt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "البروفة يوم الثلاثاء الساعة الثالثة بعد الظهر.",
@@ -3484,8 +3484,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-003-q1",
         "text": "Die Anlage arbeitet seit genau einem Jahr auf der Sporthalle.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مر سنة بالضبط من تشغيل الطاقة الشمسية فوق الصالة.",
@@ -3495,8 +3495,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-003-q2",
         "text": "Die Anlage erzeugte weniger Strom als ursprünglich berechnet.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "أنتجت كهرباء أكثر بنحو ١٧ في المئة من المتوقع.",
@@ -3506,8 +3506,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-003-q3",
         "text": "Eine Anzeige im Eingang zeigt die aktuelle Energieproduktion.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "هناك شاشة في المدخل تعرض الإنتاج مباشرة للطلاب.",
@@ -3517,8 +3517,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-003-q4",
         "text": "Die Schule plant die Anschaffung eines Batteriespeichers.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "ينوون شراء بطارية تخزين في الربيع القادم.",
@@ -3528,8 +3528,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-003-q5",
         "text": "Die genauen Messwerte bleiben unter Verschluss.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "كل الأرقام موجودة على موقع المدرسة.",
@@ -3549,8 +3549,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-004-q1",
         "text": "Die neue Regelung gilt dauerhaft ab dem ersten Juli.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "السياسة الجديدة دائمة ومن أول يوليو.",
@@ -3560,8 +3560,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-004-q2",
         "text": "Mitarbeitende dürfen künftig fünf Tage mobil arbeiten.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "المسموح حتى ثلاثة أيام فقط في الأسبوع.",
@@ -3571,8 +3571,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-004-q3",
         "text": "Der Mittwoch wird als gemeinsamer Teamtag im Büro eingeführt.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "يوم الأربع إلزامي للحضور للتنسيق والتدريب.",
@@ -3582,8 +3582,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-004-q4",
         "text": "Ausnahmen vom Teamtag sind grundsätzlich ausgeschlossen.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "هناك استثناءات للمرض أو رعاية الأطفال بالاتفاق.",
@@ -3593,8 +3593,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-004-q5",
         "text": "Anträge auf Homeoffice-Zubehör gehen an die Personalabteilung.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الطلبات تتقدم لقسم الموارد البشرية قبل آخر يونيو.",
@@ -4034,8 +4034,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-011-q1",
         "text": "Dr. Sommer unterstützt ein Werbeverbot für süße Produkte an Kinder.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "الطبيبة موافقة جدًا لأن الأطفال لا يستطيعون الحكم على الإعلانات.",
@@ -4045,8 +4045,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-011-q2",
         "text": "Martin Wolf sieht die Hauptverantwortung bei den Eltern.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "مارتن يرى أن التربية في البيت والتعليم هما المسؤولية الأساسية.",
@@ -4056,8 +4056,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-011-q3",
         "text": "Martin Wolf fordert strenge gesetzliche Werbeverbote.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "هو ضد المنع الشامل ويفضل ملصقات واضحة وتوعية.",
@@ -4067,8 +4067,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-011-q4",
         "text": "Lea Hartmann lobt die freiwilligen Zusagen der Industrie.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 1,
         "explanation_ar": "قالت التعهدات الطوعية مجابتش نتيجة تذكر في الماضي.",
@@ -4078,8 +4078,8 @@ export const BANK19_LESEN: ReadingPart[] = [
         "id": "gb19-l-b2-011-q5",
         "text": "Lea schlägt zeitliche Grenzen für solche Werbung vor.",
         "options": [
-          "Richtig (صح)",
-          "Falsch (خطأ)"
+          "Richtig",
+          "Falsch"
         ],
         "correctIndex": 0,
         "explanation_ar": "اقترحت حدودًا زمنية للإعلانات في النهار لتخفيف الضغط على الأسر.",
