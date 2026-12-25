@@ -3182,477 +3182,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-08",
-    "slug": "b2-08-alltag-und-organisation-2",
+    "slug": "b2-08-wer-wissen-schafft-1",
     "nummer": 8,
-    "titelAr": "الحياة اليومية والتنظيم (2)",
-    "titelDe": "Alltag und Organisation (2)",
+    "titelAr": "من يصنع المعرفة (١)",
+    "titelDe": "Wer Wissen schafft … (1)",
     "kern": [
-      "Terminkalender",
-      "Notausgang",
-      "Feuerlöscher",
-      "Fluchtweg",
-      "Verbandskasten",
-      "Schutzbrille",
-      "Warndreieck",
-      "Rettungsweste",
-      "Sicherheitsabstand",
-      "Zugangscode",
-      "Diebstahlschutz",
-      "Alarmanlage",
-      "Versöhnung",
-      "Hilfsbereitschaft",
-      "Meinungsverschiedenheit",
-      "Gebrauchsanweisung",
-      "Hausschlüsselbund",
-      "Regenschirmständer",
-      "Feiertagsregelung",
-      "Gewohnheitsänderung"
+      "Forschungseinrichtung",
+      "Experiment",
+      "experimentieren",
+      "Naturwissenschaft",
+      "naturwissenschaftlich",
+      "Phänomen",
+      "analytisch",
+      "konzentriert",
+      "Konzentration",
+      "Bedarf",
+      "durchführbar",
+      "überlebenswichtig",
+      "verschärfen",
+      "heranführen",
+      "Nachwuchskraft",
+      "qualifizieren",
+      "absolvieren",
+      "Ingenieurwissenschaft",
+      "abstrakt",
+      "regulieren"
     ],
     "extra": [
-      "Handwerkskunst",
-      "Ordnungssystem",
-      "Pflichtprogramm",
-      "Posteingang",
-      "Sparpotential",
-      "Uhrenumstellung",
-      "Zeitmanagement",
-      "Warnweste",
-      "Schnittmuster",
-      "Nahtzugabe"
+      "Pipette",
+      "Becher",
+      "Laborkittel",
+      "Versuchsgruppe",
+      "Bewertung",
+      "Tendenz",
+      "verbreitet",
+      "außergewöhnlich",
+      "Scheu",
+      "Umfeld"
     ],
     "dialoge": [
       {
-        "titelDe": "Alltag und Organisation (2)",
-        "titelAr": "الحوار ١ — المشاوير",
+        "titelDe": "Im Labor",
+        "titelAr": "الحوار ١ — في المعمل",
         "bild": "/szenen/b2-08a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Im Rahmen unseres neuen Ordnungssystems habe ich alle wichtigen Termine im Terminkalender aktualisiert.",
-          "ar": "في إطار نظام التنظيم الجديد الخاص بنا حدّثت كل المواعيد المهمة في أجندة المواعيد."
-        },
-        {
-          "speaker": "B",
-          "de": "Sehr gut! Dabei solltest du auch die Feiertagsregelung und die nächste Uhrenumstellung berücksichtigen.",
-          "ar": "جيد جدًا! وفي هذا يفترض أن تراعي أيضًا لائحة الأعياد وتغيير الساعة القادم."
-        },
-        {
-          "speaker": "A",
-          "de": "Das habe ich bereits erledigt. Übrigens wurde der Fluchtweg heute geprüft, sodass der Notausgang frei bleibt.",
-          "ar": "أنجزت هذا بالفعل. وبالمناسبة فُحص مسار الهروب اليوم بحيث يبقى مخرج الطوارئ فارغًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Und stehen Feuerlöscher und Verbandskasten griffbereit? Die Sicherheit gehört ja zum Pflichtprogramm.",
-          "ar": "وهل طفاية الحريق وحقيبة الإسعافات في متناول اليد؟ الأمان طبعًا جزء من البرنامج الإلزامي."
-        },
-        {
-          "speaker": "A",
-          "de": "Ja! Im Auto liegen außerdem Warndreieck, Warnweste und eine Schutzbrille für den Notfall.",
-          "ar": "نعم! في السيارة هناك أيضًا مثلث التحذير والسترة العاكسة ونظارة الحماية للطوارئ."
-        },
-        {
-          "speaker": "B",
-          "de": "Vorbildlich! Auf der Straße ist ein ausreichender Sicherheitsabstand oft wichtiger als jede Geschwindigkeit.",
-          "ar": "مثالي! على الطريق مسافة الأمان الكافية غالباً أهم من أي سرعة."
-        },
-        {
-          "speaker": "A",
-          "de": "Da stimme ich zu. Zu Hause haben wir jetzt sogar eine Alarmanlage und einen besseren Diebstahlschutz.",
-          "ar": "موافقك. في البيت عندنا الآن حتى جهاز إنذار وحماية أحسن من السرقة."
-        },
-        {
-          "speaker": "B",
-          "de": "Braucht man dafür einen neuen Zugangscode? Ich hoffe, mein Hausschlüsselbund geht nie verloren!",
-          "ar": "لازم عشانها كود دخول جديد؟ أتمنى سلسلة مفاتيح البيت عمرها ما تضيع!"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, den Code bekommst du per Posteingang. Übrigens freut mich die Versöhnung nach eurer letzten Meinungsverschiedenheit.",
-          "ar": "نعم، الكود سيصلك في صندوق الوارد. وبالمناسبة فرحت لكم بالمصالحة بعد آخر خلاف رأي بينكم."
-        },
-        {
-          "speaker": "B",
-          "de": "Danke! Echte Hilfsbereitschaft und gutes Zeitmanagement helfen bei fast jeder Gewohnheitsänderung.",
-          "ar": "شكرًا! الاستعداد الحقيقي للمساعدة وإدارة الوقت الجيدة يساعدان في كل تغيير للعادة تقريبًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Absolut! Und bevor ich den Schrank aufbaue, lese ich diesmal wirklich zuerst die Gebrauchsanweisung.",
-          "ar": "تمامًا! وقبل أن أركّب الخزانة، سأقرأ هذه المرة دليل الاستخدام بجدية أولًا."
-        },
+          {
+            "speaker": "A",
+            "de": "Bevor wir experimentieren, muss klar sein, ob der Versuch überhaupt durchführbar ist.",
+            "ar": "قبل ما نعمل التجربة، لازم يبقى واضح إذا كانت التجربة قابلة للتنفيذ أصلًا."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich habe den Aufbau geprüft. Mit zwei Versuchsgruppen und einer Pipette pro Person ist es machbar.",
+            "ar": "راجعت التجهيز. بمجموعتين للتجربة وأداة سحب لكل شخص، الأمر ممكن."
+          },
+          {
+            "speaker": "A",
+            "de": "Gut. Zieh bitte den Laborkittel an, und arbeite konzentriert: Ein Fehler im Becher verdirbt die ganze Reihe.",
+            "ar": "كويس. البس المعملة لو سمحت، واشتغل بتركيز: خطأ واحد في الكوب بيخرب السلسلة كلها."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wenn das Phänomen nicht auftritt? Dann ist die Tendenz der ersten Reihe wertlos.",
+            "ar": "ولو الظاهرة ما ظهرتش؟ ساعتها اتجاه الصف الأول يبقى بلا قيمة."
+          },
+          {
+            "speaker": "A",
+            "de": "Dann wiederholen wir den Versuch. In der Forschung ist Geduld überlebenswichtig.",
+            "ar": "ساعتها نعيد التجربة. في البحث، الصبر ضروري للبقاء."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich merke, dass ich mich besser konzentrieren kann, wenn ich vorher alles aufschreibe.",
+            "ar": "بلاحظ إني أقدر أركّز أحسن لو كتبت كل حاجة قبل ما أبدأ."
+          }
         ]
       },
       {
-        "titelDe": "Termine verbinden",
-        "titelAr": "الحوار ٢ — ربط المواعيد",
+        "titelDe": "Kinder und Wissenschaft",
+        "titelAr": "الحوار ٢ — الأطفال والعلم",
         "bild": "/szenen/b2-08b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du die Termine für nächste Woche?",
-          "ar": "هل لديك مواعيد الأسبوع القادم؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, Arzt am Montag, Amt am Mittwoch.",
-          "ar": "نعم، الطبيب يوم الاثنين، والمصلحة يوم الأربعاء."
-        },
-        {
-          "speaker": "A",
-          "de": "Liegt beides weit auseinander?",
-          "ar": "الاثنان بعيد عن بعض؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nein, beide in der Innenstadt.",
-          "ar": "لا، كلاهما في وسط المدينة."
-        },
-        {
-          "speaker": "A",
-          "de": "Kannst du das verbinden?",
-          "ar": "هل يمكنك ربطهم؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Gute Idee, ich mache alles an einem Tag.",
-          "ar": "فكرة جميلة، سأفعل كل شيء في يوم واحد."
-        },
-        {
-          "speaker": "A",
-          "de": "Brauchst du Unterlagen dafür?",
-          "ar": "هل تحتاج أوراقًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, ich kopiere alles vorher.",
-          "ar": "نعم، سأصوّر كل شيء قبلها."
-        },
+          {
+            "speaker": "A",
+            "de": "Die Forschungseinrichtung öffnet ihre Türen für Kinder. Man will sie früh an die Naturwissenschaft heranführen.",
+            "ar": "مؤسسة البحث بتفتح أبوابها للأطفال. عايزين يقرّبوهم من العلوم الطبيعية بدري."
+          },
+          {
+            "speaker": "B",
+            "de": "Ist das nicht zu abstrakt für Kinder im Kindergartenalter?",
+            "ar": "مش ده مجرّد جدًا على أطفال في سن الحضانة؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Nicht, wenn man mit einfachen Experimenten anfängt. Kinder haben keine Scheu vor Fragen.",
+            "ar": "لا، لو بدأنا بتجارب بسيطة. الأطفال عندهم جرأة على السؤال."
+          },
+          {
+            "speaker": "B",
+            "de": "Und was ist mit dem Bedarf an Fachkräften? Fehlen wirklich Nachwuchskräfte?",
+            "ar": "وإيه عن الحاجة للكوادر المتخصصة؟ فعلًا ناقصين كوادر جديدة؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ja, besonders in den Ingenieurwissenschaften. Wer sich dort qualifiziert, findet sofort eine Stelle.",
+            "ar": "أيوه، خصوصًا في العلوم الهندسية. اللي بيتأهل فيها بيلاقي شغل على طول."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann muss man das Umfeld verbessern, nicht nur die Kinder begeistern.",
+            "ar": "يبقى لازم نحسّن البيئة المحيطة، مش بس نحمّس الأطفال."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب im Rahmen + Genitiv (في إطار كذا) أسلوب رسمي وراقي جداً في امتحانات B2.",
+        "punktAr": "الجملة الوصفية في المجرور: dessen للمذكر والمحايد، deren للمؤنث والجمع.",
         "beispiele": [
           {
-            "de": "Im Rahmen des Ordnungssystems werden alle Akten sortiert.",
-            "ar": "في إطار نظام التنظيم تُرتَّب كل الملفات."
+            "de": "Die Forscherin, deren Experiment gelang, arbeitet seit Jahren hier.",
+            "ar": "الباحثة التي نجحت تجربتها تعمل هنا منذ سنوات."
           },
           {
-            "de": "Im Rahmen der Feiertagsregelung gelten andere Zeiten.",
-            "ar": "في إطار لائحة الأعياد تسري أوقات أخرى."
+            "de": "Das Institut, dessen Ruf gut ist, bekommt mehr Mittel.",
+            "ar": "المعهد الذي سمعته جيدة يحصل على تمويل أكبر."
           }
         ]
       },
       {
-        "punktAr": "الفعل berücksichtigen معناه يأخذ في الاعتبار/يراعي، ولا يأخذ ge في الماضي التام (hat berücksichtigt).",
+        "punktAr": "السؤال غير المباشر: هل (ob) وأدوات الاستفهام تفتح جملة ثانوية وينتقل الفعل إلى نهايتها.",
         "beispiele": [
           {
-            "de": "Bitte berücksichtigen Sie den Sicherheitsabstand!",
-            "ar": "من فضلك راعي مسافة الأمان!"
+            "de": "Man muss prüfen, ob der Versuch durchführbar ist.",
+            "ar": "يجب التأكد مما إذا كانت التجربة قابلة للتنفيذ."
           },
           {
-            "de": "Er hat die Gebrauchsanweisung genau berücksichtigt.",
-            "ar": "هو راعى دليل الاستخدام بدقة."
+            "de": "Ich weiß nicht, wie das Phänomen entsteht.",
+            "ar": "لا أعرف كيف تنشأ هذه الظاهرة."
           }
         ]
       },
       {
-        "punktAr": "الأفعال القوية في النص: stimmen ... zu (يوافق على)، وbleiben (يبقى/يفضل)، وerledigen (ينجز).",
+        "punktAr": "falls وsolange للشرط والزمن: falls (إن حدث)، solange (طالما)، وكلاهما ينقل الفعل إلى نهاية الجملة.",
         "beispiele": [
           {
-            "de": "Ich stimme dieser Meinung zu.",
-            "ar": "أنا موافق على هذا الرأي."
+            "de": "Falls die Probe verdirbt, wiederholen wir die Reihe.",
+            "ar": "إن فسدت العيّنة، نعيد السلسلة."
           },
           {
-            "de": "Sie hat ihr Pflichtprogramm schon erledigt.",
-            "ar": "هي أنجزت برنامجها الإلزامي بالفعل."
+            "de": "Solange der Bedarf steigt, wächst auch die Zahl der Stellen.",
+            "ar": "طالما الطلب يزيد، يزيد أيضًا عدد الوظائف."
           }
         ]
       },
       {
-        "punktAr": "أدوات الأمان المهمة: der Feuerlöscher (طفاية حريق)، der Verbandskasten (حقيبة إسعافات)، das Warndreieck (مثلث تحذير)، die Rettungsweste (سترة نجاة).",
+        "punktAr": "الاسمية مع حروف الجر الثابتة: bei + Dativ، من مثل «bei der Untersuchung»، شائعة في الأسلوب العلمي.",
         "beispiele": [
           {
-            "de": "Der Fluchtweg führt direkt zum Notausgang.",
-            "ar": "مسار الهروب يوصل مباشرة إلى مخرج الطوارئ."
+            "de": "Bei der Auswertung achtet man auf jede Abweichung.",
+            "ar": "عند التقييم، يُنتبه إلى كل انحراف."
           },
           {
-            "de": "Die Alarmanlage bietet guten Diebstahlschutz.",
-            "ar": "جهاز الإنذار يوفّر حماية جيدة من السرقة."
+            "de": "Beim Experimentieren ist Sauberkeit entscheidend.",
+            "ar": "عند إجراء التجارب، النظافة أمر حاسم."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "berücksichtigen",
-        "ich": "berücksichtige",
-        "du": "berücksichtigst",
-        "er": "berücksichtigt",
-        "wir": "berücksichtigen",
-        "ihr": "berücksichtigt",
-        "sie": "berücksichtigen"
+        "verb": "experimentieren",
+        "ich": "experimentiere",
+        "du": "experimentierst",
+        "er": "experimentiert",
+        "wir": "experimentieren",
+        "ihr": "experimentiert",
+        "sie": "experimentieren"
       },
       {
-        "verb": "erledigen",
-        "ich": "erledige",
-        "du": "erledigst",
-        "er": "erledigt",
-        "wir": "erledigen",
-        "ihr": "erledigt",
-        "sie": "erledigen"
+        "verb": "absolvieren",
+        "ich": "absolviere",
+        "du": "absolvierst",
+        "er": "absolviert",
+        "wir": "absolvieren",
+        "ihr": "absolviert",
+        "sie": "absolvieren"
       },
       {
-        "verb": "zustimmen",
-        "ich": "stimme zu",
-        "du": "stimmst zu",
-        "er": "stimmt zu",
-        "wir": "stimmen zu",
-        "ihr": "stimmt zu",
-        "sie": "stimmen zu"
+        "verb": "sich qualifizieren",
+        "ich": "qualifiziere mich",
+        "du": "qualifizierst dich",
+        "er": "qualifiziert sich",
+        "wir": "qualifizieren uns",
+        "ihr": "qualifiziert euch",
+        "sie": "qualifizieren sich"
       },
       {
-        "verb": "aktualisieren",
-        "ich": "aktualisiere",
-        "du": "aktualisierst",
-        "er": "aktualisiert",
-        "wir": "aktualisieren",
-        "ihr": "aktualisiert",
-        "sie": "aktualisieren"
+        "verb": "regulieren",
+        "ich": "reguliere",
+        "du": "regulierst",
+        "er": "reguliert",
+        "wir": "regulieren",
+        "ihr": "reguliert",
+        "sie": "regulieren"
       }
     ],
     "fragen": [
       {
-        "q": "Welches Gerät benutzt man, um ein kleines Feuer schnell zu löschen?",
+        "q": "Ein Ort, an dem Wissenschaftler arbeiten und forschen, ist eine ___.",
         "options": [
-          "der Feuerlöscher",
-          "der Regenschirmständer",
-          "der Verbandskasten",
-          "der Zugangscode"
+          "Forschungseinrichtung",
+          "Bewertung",
+          "Nachwuchskraft",
+          "Tendenz"
         ],
         "optionsAr": [
-          "طفاية الحريق",
-          "حامل الشماسي",
-          "حقيبة الإسعافات",
-          "كود الدخول"
+          "مؤسسة بحثية",
+          "تقييم",
+          "كوادر جديدة",
+          "اتجاه"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Regenschirmständer هذا مكان وضع المظلة",
-          "Verbandskasten للجروح لا للحريق",
-          "Zugangscode رمز سري للدخول"
+          "Bewertung هي التقييم",
+          "Nachwuchskraft هو الكادر الجديد",
+          "Tendenz هي الاتجاه أو النزعة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wenn zwei Menschen sich nach einem Streit wieder vertragen, ist das eine ___.",
+        "q": "Ein Versuch, den man aufbaut und auswertet, ist ein ___.",
         "options": [
-          "Versöhnung",
-          "Uhrenumstellung",
-          "Feiertagsregelung",
-          "Meinungsverschiedenheit"
+          "Experiment",
+          "Bedarf",
+          "Umfeld",
+          "Scheu"
         ],
         "optionsAr": [
-          "مصالحة",
-          "تغيير الساعة",
-          "لائحة الأعياد",
-          "خلاف في الرأي"
+          "تجربة علمية",
+          "حاجة/طلب",
+          "بيئة محيطة",
+          "تحفظ/خوف"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Uhrenumstellung تغيير التوقيت الصيفي/الشتوي",
-          "Feiertagsregelung خاصة بالإجازات",
-          "Meinungsverschiedenheit هذا الخلاف نفسه"
+          "Bedarf هو الطلب أو الحاجة",
+          "Umfeld هي البيئة المحيطة",
+          "Scheu هي التحفظ"
         ],
         "typ": "wort"
       },
       {
-        "q": "Der gekennzeichnete Weg, über den man im Notfall ein Gebäude verlässt, ist der ___.",
+        "q": "Wenn etwas machbar ist, ist es ___.",
         "options": [
-          "Sicherheitsabstand",
-          "Hausschlüsselbund",
-          "Posteingang",
-          "Fluchtweg"
+          "durchführbar",
+          "abstrakt",
+          "verbreitet",
+          "außergewöhnlich"
         ],
         "optionsAr": [
-          "مسافة الأمان",
-          "سلسلة مفاتيح البيت",
-          "صندوق الوارد",
-          "مسار الهروب"
+          "قابل للتنفيذ",
+          "مجرد",
+          "منتشر",
+          "استثنائي"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Sicherheitsabstand مسافة بين عربيتين",
-          "Hausschlüsselbund مجموعة مفاتيح",
-          "Posteingang للبريد إلكترونيات أو البريد",
-          ""
+          "",
+          "abstrakt تعني مجردًا",
+          "verbreitet تعني منتشرًا",
+          "außergewöhnlich تعني استثنائيًا"
         ],
         "typ": "wort"
       },
       {
-        "q": "Das rote Dreieck, das man bei einer Autopanne aufstellt, heißt ___.",
+        "q": "Was bedeutet «sich konzentrieren»?",
         "options": [
-          "Schnittmuster",
-          "Warndreieck",
-          "Rettungsweste",
-          "Schutzbrille"
+          "die ganze Aufmerksamkeit auf eine Sache richten",
+          "mehrere Dinge gleichzeitig tun",
+          "laut sprechen",
+          "schneller arbeiten"
         ],
         "optionsAr": [
-          "باترون خياطة",
-          "مثلث التحذير",
-          "سترة نجاة",
-          "نظارة حماية"
+          "توجيه الانتباه كله لشيء واحد",
+          "فعل أشياء كثيرة معًا",
+          "الكلام بصوت عالٍ",
+          "العمل بسرعة أكبر"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "Schnittmuster للخياطة",
           "",
-          "Rettungsweste تُلبس في الماء",
-          "Schutzbrille لحماية العينين"
+          "هذا عكس التركيز",
+          "الصوت ليس في المعنى",
+          "السرعة ليست في المعنى"
         ],
         "typ": "wort"
       },
       {
-        "q": "Im Rahmen ___ neuen Ordnungssystems wurden alle Daten sortiert.",
+        "q": "Wenn eine Zahl von Fachkräften gebraucht wird, gibt es einen ___.",
         "options": [
-          "der",
-          "den",
-          "des",
-          "die"
+          "Bedarf",
+          "Becher",
+          "Kittel",
+          "Flügel"
         ],
         "optionsAr": [
-          "Genitiv مؤنث",
-          "مفعول مذكر",
-          "الـ (Genitiv محايد)",
-          "فاعل/مفعول"
+          "حاجة/طلب",
+          "كوب",
+          "معطف مخبري",
+          "جناح"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des",
-          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des",
           "",
-          "Ordnungssystem محايد (das) وبعد im Rahmen نحتاج Genitiv فيأخذ des"
+          "Becher هو الكوب",
+          "Kittel هو المعطف",
+          "Flügel هو الجناح"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Die Firma hat alle Wünsche der Mitarbeiter ___.",
+        "q": "Was ist eine «Nachwuchskraft»?",
         "options": [
-          "geberücksichtigt",
-          "berücksichtigt",
-          "berücksichtigte",
-          "berücksichtigen"
+          "eine junge Fachkraft, die neu ausgebildet wird",
+          "ein altes Gerät im Labor",
+          "ein Buch über Forschung",
+          "eine Prüfung am Ende des Studiums"
         ],
         "optionsAr": [
-          "صيغة خاطئة",
-          "راعت (التصريف الثالث)",
-          "ماضي بسيط",
-          "مصدر"
+          "كادر شاب في طور التأهيل",
+          "جهاز قديم في المعمل",
+          "كتاب عن البحث",
+          "امتحان في نهاية الدراسة"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "الأفعال المبدوءة بـ be- لا تأخذ ge",
           "",
-          "الأفعال المبدوءة بـ be- لا تأخذ ge",
-          "مع hat لازم Partizip II"
+          "الجهاز ليس في المعنى",
+          "الكتاب ليس في المعنى",
+          "الامتحان ليس في المعنى"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Ich stimme Ihrem Vorschlag zum Zeitmanagement voll ___.",
+        "q": "Im ersten Dialog: Was prüft B. vor dem Versuch?",
         "options": [
-          "an",
-          "aus",
-          "zu",
-          "auf"
+          "ob der Aufbau machbar ist",
+          "ob der Laborleiter zustimmt",
+          "ob es genug Kaffee gibt",
+          "ob die Fenster offen sind"
         ],
         "optionsAr": [
-          "مقطع خاطئ",
-          "مقطع خاطئ",
-          "مقطع zustimmen",
-          "مقطع خاطئ"
+          "إذا كان التجهيز ممكنًا",
+          "إذا كان مدير المعمل موافقًا",
+          "إذا كان في قهوة كفاية",
+          "إذا كانت الشبابيك مفتوحة"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الفعل الصحيح مع الموافقة هو zustimmen",
-          "الفعل الصحيح مع الموافقة هو zustimmen",
           "",
-          "الفعل الصحيح مع الموافقة هو zustimmen"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was muss laut Person B immer griffbereit stehen?",
-        "options": [
-          "Code und Schlüsselbund",
-          "Regenschirmständer und Kalender",
-          "Schutzbrille und Warndreieck",
-          "Feuerlöscher und Verbandskasten"
-        ],
-        "optionsAr": [
-          "الكود وسلسلة المفاتيح",
-          "حامل الشماسي والأجندة",
-          "النضارة ومثلث التحذير",
-          "طفاية الحريق وحقيبة الإسعافات"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الحوار قال صراحةً stehen Feuerlöscher und Verbandskasten griffbereit?",
-          "الحوار قال صراحةً stehen Feuerlöscher und Verbandskasten griffbereit?",
-          "الحوار قال صراحةً stehen Feuerlöscher und Verbandskasten griffbereit?",
-          ""
+          "موافقة المدير لم تُذكر",
+          "القهوة لم تُذكر",
+          "الشبابيك لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie bekommt Person B den neuen Zugangscode?",
+        "q": "Im ersten Dialog: Was ist in der Forschung laut A. überlebenswichtig?",
         "options": [
-          "Per Posteingang",
-          "Vom Nachbarn",
-          "Durch die Alarmanlage",
-          "Per Briefpost im Auto"
+          "Geduld",
+          "Geld",
+          "Schnelligkeit",
+          "Werbung"
         ],
         "optionsAr": [
-          "عن طريق صندوق الوارد",
-          "من الجار",
-          "عن طريق الإنذار",
-          "في العربية"
+          "الصبر",
+          "المال",
+          "السرعة",
+          "الدعاية"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال den Code bekommst du per Posteingang",
-          "الحوار قال den Code bekommst du per Posteingang",
-          "الحوار قال den Code bekommst du per Posteingang"
+          "المال لم يُذكر",
+          "السرعة لم تُذكر",
+          "الدعاية لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'ihr'-Form von 'erledigen'?",
+        "q": "Im zweiten Dialog: Warum öffnet die Forschungseinrichtung ihre Türen für Kinder?",
         "options": [
-          "erledigst",
-          "erledigt",
-          "erledige",
-          "erledigen"
+          "um sie früh an die Naturwissenschaft heranzuführen",
+          "um Eintritt zu verdienen",
+          "um Lehrer zu ersetzen",
+          "um das Gebäude zu zeigen"
         ],
         "optionsAr": [
-          "تُنجِز (أنت)",
-          "تُنجِزون (أنتم)",
-          "أُنجِز (أنا)",
-          "نُنجِز (نحن)"
+          "لتقريبهم من العلوم الطبيعية مبكرًا",
+          "لكسب رسوم دخول",
+          "لاستبدال المدرسين",
+          "لعرض المبنى"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف du",
           "",
-          "هذا تصريف ich",
-          "هذا تصريف wir/sie"
+          "الرسوم لم تُذكر",
+          "المدرسون لم يُذكروا",
+          "العرض لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: In welchem Bereich fehlen laut A. besonders Fachkräfte?",
+        "options": [
+          "in den Ingenieurwissenschaften",
+          "in der Gastronomie",
+          "im Tourismus",
+          "in der Landwirtschaft"
+        ],
+        "optionsAr": [
+          "في العلوم الهندسية",
+          "في المطاعم",
+          "في السياحة",
+          "في الزراعة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "المطاعم لم تُذكر",
+          "السياحة لم تُذكر",
+          "الزراعة لم تُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
