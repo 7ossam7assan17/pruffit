@@ -8424,477 +8424,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-20",
-    "slug": "b2-20-einkaufen-und-konsum",
+    "slug": "b2-20-ein-blick-in-die-zukunft-3",
     "nummer": 20,
-    "titelAr": "التسوق والاستهلاك",
-    "titelDe": "Einkaufen und Konsum",
+    "titelAr": "نظرة للمستقبل (٣)",
+    "titelDe": "Ein Blick in die Zukunft (3)",
     "kern": [
-      "Konsumverhalten",
-      "Lieferkette",
-      "Preissteigerung",
-      "Kaufentscheidung",
-      "Lebensdauer",
-      "Preistransparenz",
-      "Produktqualität",
-      "Absatzmarkt",
-      "Kundenbindung",
-      "Reklamationsquote",
-      "Warenfluss",
-      "Kundenorientierung",
-      "Lieferfrist",
-      "Widerrufsrecht",
-      "Kaufvertrag",
-      "Einkaufswagenchip",
-      "Geschenkgutschein",
-      "Kassenzettelrolle",
-      "Reklamationsabteilung",
-      "Expresskasse"
+      "Patent",
+      "Begabung",
+      "Professur",
+      "benennen",
+      "umweltverträglich",
+      "kostengünstig",
+      "energiesparend",
+      "Erfindungsreichtum",
+      "Neuerung",
+      "Zugang",
+      "Verhältnis",
+      "Forschungsteam",
+      "Meerestiefe",
+      "Meerestier",
+      "Qualle",
+      "Hai",
+      "Schwarm",
+      "kentern",
+      "Sonnencreme",
+      "Rauchen"
     ],
     "extra": [
-      "Bargeldgrenze",
-      "Grundpreis",
-      "Händlergarantie",
-      "Kassensystem",
-      "Mindestbestellwert",
-      "Preisgarantie",
-      "Produktbeschreibung",
-      "Reklamationsfrist",
-      "Warenausgabe",
-      "Belastbarkeit"
+      "Dienstleistung",
+      "Mobilität",
+      "Messegelände",
+      "sagenhaft",
+      "sowieso",
+      "Eindruck",
+      "schildern",
+      "anmelden",
+      "Verbrechen",
+      "Zwischenfall"
     ],
     "dialoge": [
       {
-        "titelDe": "Einkaufen und Konsum",
-        "titelAr": "الحوار ١ — الشراء",
+        "titelDe": "Eine Erfindung und ihr Patent",
+        "titelAr": "الحوار ١ — اختراع وبراءة اختراعه",
         "bild": "/szenen/b2-20a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Durch die gestörte Lieferkette und die allgemeine Preissteigerung hat sich unser Konsumverhalten spürbar verändert.",
-          "ar": "بسبب تعطل سلسلة التوريد وارتفاع الأسعار العام، تغيّر سلوكنا الاستهلاكي بشكل ملحوظ."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Vor jeder größeren Kaufentscheidung achte ich inzwischen streng auf Preistransparenz und lange Lebensdauer.",
-          "ar": "بالضبط! قبل أي قرار شراء كبير بقيت أهتم بشدة بشفافية الأسعار وطول العمر الافتراضي."
-        },
-        {
-          "speaker": "A",
-          "de": "Kennst du den Unterschied zwischen Grundpreis, Händlergarantie und dem gesetzlichen Widerrufsrecht?",
-          "ar": "تعرف الفرق بين سعر الوحدة الأساسية وضمان التاجر وحق الإلغاء القانوني؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja! Das Widerrufsrecht gilt beim Online-Kauf, während die Reklamationsfrist greift, sobald die Produktqualität nicht stimmt.",
-          "ar": "نعم! حق الإلغاء يسري في الشراء عبر الإنترنت، بينما تعمل مهلة الشكوى أول ما لا تكون جودة المنتج مضبوطة."
-        },
-        {
-          "speaker": "A",
-          "de": "Bei meiner letzten Bestellung gab es leider Probleme mit dem Warenfluss und der angegebenen Lieferfrist.",
-          "ar": "في آخر طلب ليا للأسف حصلت مشاكل في تدفق البضائع وموعد التوصيل المذكور."
-        },
-        {
-          "speaker": "B",
-          "de": "Hast du dich sofort an die Reklamationsabteilung gewandt, bevor die Frist abgelaufen ist?",
-          "ar": "هل تواصلت فورًا مع قسم الشكاوى قبل أن تنتهي المهلة؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, und zum Glück haben sie den Mindestbestellwert gesenkt und mir einen Geschenkgutschein geschickt.",
-          "ar": "نعم، ولحسن الحظ خفّضوا الحد الأدنى للطلب وأرسلوا لي قسيمة هدية."
-        },
-        {
-          "speaker": "B",
-          "de": "Echte Kundenorientierung stärkt eben die Kundenbindung und senkt dauerhaft die Reklamationsquote.",
-          "ar": "الاهتمام الحقيقي بالعميل فعلًا يقوّي ولاء العملاء ويقلل نسبة الشكاوى على الدوام."
-        },
-        {
-          "speaker": "A",
-          "de": "Im Supermarkt nutze ich meistens die Expresskasse und einen Einkaufswagenchip — das spart enorm Zeit.",
-          "ar": "في السوبرماركت ماركت أستخدم غالبًا الكاشير السريع وعملة عربة التسوق، وهذا يوفّر وقتًا رائعًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Achte nur darauf, dass an der Warenausgabe die richtige Produktbeschreibung und die Belastbarkeit angegeben sind.",
-          "ar": "لكن انتبه إلى أن الوصف الصحيح للمنتج والقدرة على التحمل يكونان مكتوبين عند تسليم البضائع."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf jeden Fall! Und dank Preisgarantie und modernem Kassensystem stimmt der Kaufvertrag eigentlich immer.",
-          "ar": "بالتأكيد! وبفضل ضمان السعر ونظام الكاشير الحديث يكون عقد البيع دائمًا مضبوطًا."
-        },
+          {
+            "speaker": "A",
+            "de": "Unser Forschungsteam hat ein neues Verfahren entwickelt: kostengünstig und energiesparend.",
+            "ar": "فريق البحث بتاعنا طوّر طريقة جديدة: رخيصة وبتوفّر طاقة."
+          },
+          {
+            "speaker": "B",
+            "de": "Und umweltverträglich? Das ist heute die erste Frage.",
+            "ar": "وصديقة للبيئة؟ دي أول سؤال النهارده."
+          },
+          {
+            "speaker": "A",
+            "de": "Ja. Wir haben das Patent letzte Woche angemeldet.",
+            "ar": "أيوه. سجّلنا براءة الاختراع الأسبوع اللي فات."
+          },
+          {
+            "speaker": "B",
+            "de": "Wer hat die Idee gefunden? Bei so einer Neuerung ist der Erfindungsreichtum selten das Werk von einer Person.",
+            "ar": "مين اللي لقى الفكرة؟ في تجديد زي ده، الابتكار مش شغل شخص واحد."
+          },
+          {
+            "speaker": "A",
+            "de": "Eine junge Kollegin mit großer Begabung. Sie hat das Verfahren benannt.",
+            "ar": "زميلة صغيرة عندها موهبة كبيرة. هي اللي سمّت الطريقة."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann wünsche ich ihr eine Professur. Und uns ein gutes Verhältnis zur Industrie.",
+            "ar": "يبقى أتمنالها كرسي أستاذية. ولينا علاقة كويسة بالصناعة."
+          }
         ]
       },
       {
-        "titelDe": "Die Kaufentscheidung",
-        "titelAr": "الحوار ٢ — قرار الشراء",
+        "titelDe": "Plastik im Meer",
+        "titelAr": "الحوار ٢ — البلاستيك في البحر",
         "bild": "/szenen/b2-20b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Willst du das wirklich kaufen?",
-          "ar": "هل تريد شراء هذا فعلًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ich bin unsicher, es ist teuer.",
-          "ar": "أنا متردد، هو غالي."
-        },
-        {
-          "speaker": "A",
-          "de": "Brauchst du es jetzt?",
-          "ar": "هل تحتاجه الآن؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Nicht unbedingt.",
-          "ar": "ليس بالضرورة."
-        },
-        {
-          "speaker": "A",
-          "de": "Dann warte eine Woche.",
-          "ar": "إذن انتظر أسبوعًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Und wenn es dann weg ist?",
-          "ar": "وإن انتهى؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Es gibt immer Alternativen.",
-          "ar": "في بدائل دائمًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Vernünftig. Ich warte.",
-          "ar": "كلام عاقل. سأنتظر."
-        },
+          {
+            "speaker": "A",
+            "de": "In der Meerestiefe findet man Plastik, das kein Meerestier mehr loswird.",
+            "ar": "في أعماق البحر بتلاقي بلاستيك مفيش كائن بحري بيفلت منه."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich habe neulich einen Schwarm Quallen gesehen. Sie fressen die Reste.",
+            "ar": "أنا شفت قريب سرب قناديل. بياكلوا البواقي."
+          },
+          {
+            "speaker": "A",
+            "de": "Und Haie verwechseln Plastik mit Beute. Das ist ein Verbrechen an der Natur.",
+            "ar": "والقرش بيلخبط البلاستيك بالصيد. دي جريمة في حق الطبيعة."
+          },
+          {
+            "speaker": "B",
+            "de": "Auch die Sonnencreme schadet. Manche Filter sind nicht umweltverträglich.",
+            "ar": "وكمان واقي الشمس بيضر. بعض الفلاتر مش صديقة للبيئة."
+          },
+          {
+            "speaker": "A",
+            "de": "Und ein Boot kann kentern, wenn es zu viel Müll zieht.",
+            "ar": "والمركب ممكن تنقلب لو سحبت زبالة كتير."
+          },
+          {
+            "speaker": "B",
+            "de": "Der Zugang zum Meer ist überall anders, aber das Problem ist dasselbe.",
+            "ar": "الوصول للبحر مختلف من مكان لمكان، بس المشكلة واحدة."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط bevor تأتي مع جملة فرعية والفعل في الآخر، ولو كان الكلام في الماضي نستخدم Plusquamperfekt.",
+        "punktAr": "جملة الوصل في الفاعل والمفعول: Erfindungen, die der Umwelt helfen / ein Verfahren, das man patentieren kann.",
         "beispiele": [
           {
-            "de": "Ich melde mich, bevor die Reklamationsfrist abläuft.",
-            "ar": "تتواصل قبل أن تنتهي مهلة الشكوى."
+            "de": "Das ist ein Verfahren, das weniger Strom braucht.",
+            "ar": "دي طريقة بتستهلك كهرباء أقل."
           },
           {
-            "de": "Er rief an, bevor die Frist abgelaufen war.",
-            "ar": "اتصل قبل أن تنتهي المهلة."
+            "de": "Die Kollegin, die das Patent angemeldet hat, ist noch jung.",
+            "ar": "الزميلة اللي سجّلت براءة الاختراع لسه صغيرة."
           }
         ]
       },
       {
-        "punktAr": "الفعل sich wenden an + Akkusativ معناه يتوجه إلى/يتواصل مع جهة رسمية أو قسم.",
+        "punktAr": "lassen sich + Infinitiv بمعنى «ينفع/يمكن»: Das lässt sich recyceln.",
         "beispiele": [
           {
-            "de": "Wenden Sie sich bitte an die Reklamationsabteilung!",
-            "ar": "من فضلك تواصل مع قسم الشكاوى!"
+            "de": "Das Plastik lässt sich nur schwer recyceln.",
+            "ar": "البلاستيك ده صعب يتعاد تدويره."
           },
           {
-            "de": "Der Kunde wandte sich an den Händler.",
-            "ar": "العميل توجّه للتاجر."
+            "de": "Die Kosten lassen sich mit diesem Verfahren senken.",
+            "ar": "التكلفة تنفع تنخفض بالطريقة دي."
           }
         ]
       },
       {
-        "punktAr": "التركيب dank + Genitiv أو Dativ معناه بفضل كذا، ويُستخدم للسبب الإيجابي.",
+        "punktAr": "أسماء من الصفات: umweltverträglich → die Umweltverträglichkeit، kosten — kostengünstig → der Kostenvorteil.",
         "beispiele": [
           {
-            "de": "Dank der Preisgarantie kauft sie ohne Sorge.",
-            "ar": "بفضل ضمان السعر هي تشتري من غير قلق."
+            "de": "Die Umweltverträglichkeit steht bei uns an erster Stelle.",
+            "ar": "الصداقة للبيئة عندنا في المقام الأول."
           },
           {
-            "de": "Dank hoher Belastbarkeit hält das Gerät lange.",
-            "ar": "بفضل التحمل العالي يعيش الجهاز كثيرًا."
+            "de": "Der Kostenvorteil ist deutlich.",
+            "ar": "ميزة التكلفة واضحة."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Widerrufsrecht (حق الرجوع عن الشراء عبر الإنترنت خلال 14 يومًا غالبًا)، وHändlergarantie (ضمان التاجر ضد العيوب)، وLieferfrist (مدة التوصيل).",
+        "punktAr": "bestehen aus + Dativ لوصف المكوّنات، وaus + Dativ للمادة.",
         "beispiele": [
           {
-            "de": "Das Widerrufsrecht schützt Käufer im Internet.",
-            "ar": "حق الإلغاء يحمي المشترين على الإنترنت."
+            "de": "Die Verpackung besteht aus Papier.",
+            "ar": "التغليف مصنوع من ورق."
           },
           {
-            "de": "Die Händlergarantie gilt meistens zwei Jahre.",
-            "ar": "ضمان التاجر يسري غالبًا سنتين."
+            "de": "Das Gerät ist aus recyceltem Plastik.",
+            "ar": "الجهاز من بلاستيك معاد تدويره."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "sich wenden",
-        "ich": "wende mich",
-        "du": "wendest dich",
-        "er": "wendet sich",
-        "wir": "wenden uns",
-        "ihr": "wendet euch",
-        "sie": "wenden sich"
+        "verb": "benennen",
+        "ich": "benenne",
+        "du": "benennst",
+        "er": "benennt",
+        "wir": "benennen",
+        "ihr": "benennt",
+        "sie": "benennen"
       },
       {
-        "verb": "gelten",
-        "ich": "gelte",
-        "du": "giltst",
-        "er": "gilt",
-        "wir": "gelten",
-        "ihr": "geltet",
-        "sie": "gelten"
+        "verb": "kentern",
+        "ich": "kentere",
+        "du": "kenterst",
+        "er": "kentert",
+        "wir": "kentern",
+        "ihr": "kentert",
+        "sie": "kentern"
       },
       {
-        "verb": "verändern",
-        "ich": "verändere",
-        "du": "veränderst",
-        "er": "verändert",
-        "wir": "verändern",
-        "ihr": "verändert",
-        "sie": "verändern"
+        "verb": "anmelden",
+        "ich": "melde an",
+        "du": "meldest an",
+        "er": "meldet an",
+        "wir": "melden an",
+        "ihr": "meldet an",
+        "sie": "melden an"
       },
       {
-        "verb": "stimmen",
-        "ich": "stimme",
-        "du": "stimmst",
-        "er": "stimmt",
-        "wir": "stimmen",
-        "ihr": "stimmt",
-        "sie": "stimmen"
+        "verb": "schildern",
+        "ich": "schildere",
+        "du": "schilderst",
+        "er": "schildert",
+        "wir": "schildern",
+        "ihr": "schildert",
+        "sie": "schildern"
       }
     ],
     "fragen": [
       {
-        "q": "Der Preis pro Kilogramm oder Liter, den man zum Vergleichen braucht, heißt ___.",
+        "q": "Der Schutz einer Erfindung beim Amt heißt ___.",
         "options": [
-          "Einkaufswagenchip",
-          "Geschenkgutschein",
-          "Mindestbestellwert",
-          "Grundpreis"
+          "Patent",
+          "Professur",
+          "Begabung",
+          "Neuerung"
         ],
         "optionsAr": [
-          "عملة سيارة التسوق",
-          "قسيمة هدية",
-          "الحد الأدنى للطلب",
-          "السعر الأساسي (للوحدة)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Einkaufswagenchip القطعة الصغيرة لفتح العربية",
-          "Geschenkgutschein بطاقة رصيد هدية",
-          "Mindestbestellwert أقل قيمة للطلب عبر الإنترنت",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Das Recht, einen Online-Kauf innerhalb einer Frist ohne Grund rückgängig zu machen, ist das ___.",
-        "options": [
-          "Widerrufsrecht",
-          "Absatzmarkt",
-          "Warenfluss",
-          "Kaufvertrag"
-        ],
-        "optionsAr": [
-          "حق الإلغاء/الرجوع",
-          "سوق التصريف/المبيعات",
-          "تدفق البضائع",
-          "عقد البيع"
+          "براءة اختراع",
+          "كرسي أستاذية",
+          "موهبة",
+          "تجديد"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Absatzmarkt المكان الذي تبيع منه",
-          "Warenfluss حركة البضاعة",
-          "Kaufvertrag العقد نفسه"
+          "Professur هو الكرسي",
+          "Begabung هي الموهبة",
+          "Neuerung هو التجديد"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wie lange ein Produkt gut funktioniert, bevor es kaputt geht, ist die ___.",
+        "q": "Was bedeutet «umweltverträglich»?",
         "options": [
-          "Preisgarantie",
-          "Lieferfrist",
-          "Lebensdauer",
-          "Kundenbindung"
+          "der Umwelt nicht schadend",
+          "sehr teuer",
+          "sehr schnell",
+          "sehr laut"
         ],
         "optionsAr": [
-          "ضمان السعر",
-          "مدة التوصيل",
-          "العمر الافتراضي",
-          "ولاء العملاء"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Preisgarantie تعهد بأقل سعر",
-          "Lieferfrist وقت الشحن",
-          "",
-          "Kundenbindung ارتباط الزبون بالشركة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Kasse im Supermarkt, an der man mit wenigen Artikeln schnell zahlt, heißt ___.",
-        "options": [
-          "Kassenzettelrolle",
-          "Reklamationsquote",
-          "Expresskasse",
-          "Warenausgabe"
-        ],
-        "optionsAr": [
-          "لفة ورق الفاتورة",
-          "نسبة الشكاوى",
-          "الكاشير السريع",
-          "تسليم البضائع"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Kassenzettelrolle غدًا الورق",
-          "Reklamationsquote معدل الشكاوى",
-          "",
-          "Warenausgabe شباك استلام البضاعة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Bei einem Fehler wendet sich der Käufer sofort ___ die Reklamationsabteilung.",
-        "options": [
-          "bei",
-          "auf",
-          "an",
-          "aus"
-        ],
-        "optionsAr": [
-          "عند",
-          "على",
-          "إلى (مع sich wenden)",
-          "من"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ",
-          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ",
-          "",
-          "الفعل sich wenden بمعنى يتوجه لجهة يأخذ دائمًا an + Akkusativ"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Das gesetzliche Widerrufsrecht ___ vor allem beim Einkauf im Internet.",
-        "options": [
-          "gelt",
-          "gilt",
-          "gelten",
-          "giltst"
-        ],
-        "optionsAr": [
-          "صيغة خاطئة",
-          "يسري/يُنفَّذ (مفرد)",
-          "جمع",
-          "تصريف du"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Widerrufsrecht مفرد فبتتغير e إلى i مع gelten -> gilt",
-          "",
-          "Widerrufsrecht مفرد فبتتغير e إلى i مع gelten -> gilt",
-          "Widerrufsrecht مفرد فبتتغير e إلى i مع gelten -> gilt"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "___ der modernen Kassensysteme läuft die Bezahlung heute viel schneller.",
-        "options": [
-          "Trotzdem",
-          "Obwohl",
-          "Dank",
-          "Bevor"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "رغم أن",
-          "بفضل (+ Genitiv)",
-          "قبل أن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "المعنى سبب إيجابي ومتبوع باسم في Genitiv فالمناسب Dank",
-          "المعنى سبب إيجابي ومتبوع باسم في Genitiv فالمناسب Dank",
-          "",
-          "المعنى سبب إيجابي ومتبوع باسم في Genitiv فالمناسب Dank"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was hat die Reklamationsabteilung für Person A getan?",
-        "options": [
-          "Den Mindestbestellwert gesenkt und einen Gutschein geschickt",
-          "Die Lieferfrist verlängert",
-          "Den Kaufvertrag gekündigt",
-          "Die Expresskasse geschlossen"
-        ],
-        "optionsAr": [
-          "خفّضت الحد الأدنى وأرسلت قسيمة هدية",
-          "طوّلت مدة التوصيل",
-          "ألغت عقد البيع",
-          "قفلت الكاشير السريع"
+          "غير ضار بالبيئة",
+          "غالي جدًا",
+          "سريع جدًا",
+          "عالي الصوت"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً haben sie den Mindestbestellwert gesenkt und mir einen Geschenkgutschein geschickt",
-          "الحوار قال صراحةً haben sie den Mindestbestellwert gesenkt und mir einen Geschenkgutschein geschickt",
-          "الحوار قال صراحةً haben sie den Mindestbestellwert gesenkt und mir einen Geschenkgutschein geschickt"
+          "السعر ليس في المعنى",
+          "السرعة ليست في المعنى",
+          "الصوت ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn etwas wenig Strom braucht, ist es ___.",
+        "options": [
+          "energiesparend",
+          "kostengünstig",
+          "sagenhaft",
+          "sowieso"
+        ],
+        "optionsAr": [
+          "موفّر للطاقة",
+          "رخيص",
+          "أسطوري",
+          "على أي حال"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "kostengünstig تعني رخيصًا لا موفّرًا للطاقة",
+          "sagenhaft تعني أسطوريًا",
+          "sowieso تعني على أي حال"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Ein großes Tier im Meer mit vielen Zähnen ist ein ___.",
+        "options": [
+          "Hai",
+          "Schwarm",
+          "Qualle",
+          "Meerestier"
+        ],
+        "optionsAr": [
+          "قرش",
+          "سرب",
+          "قنديل",
+          "كائن بحري"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Schwarm هو السرب",
+          "Qualle هو القنديل",
+          "Meerestier هو الكائن البحري عمومًا"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn ein Boot im Wasser umkippt, ___ es.",
+        "options": [
+          "kentert",
+          "schwimmt",
+          "landet",
+          "sinkt nicht"
+        ],
+        "optionsAr": [
+          "تنقلب",
+          "تعوم",
+          "توصل",
+          "مش بتغرق"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "schwimmen ليس الانقلاب",
+          "landen ليس الانقلاب",
+          "sinkt nicht عكس المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «Zugang»?",
+        "options": [
+          "die Möglichkeit, zu etwas zu kommen",
+          "ein Verbot",
+          "ein Geschenk",
+          "eine Strafe"
+        ],
+        "optionsAr": [
+          "إمكانية الوصول",
+          "منع",
+          "هدية",
+          "عقاب"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Verbot عكس المعنى",
+          "Geschenk ليس في المعنى",
+          "Strafe ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Wie ist das neue Verfahren?",
+        "options": [
+          "kostengünstig, energiesparend und umweltverträglich",
+          "teuer, aber schnell",
+          "nur für große Firmen",
+          "noch nicht fertig"
+        ],
+        "optionsAr": [
+          "رخيص وموفّر للطاقة وصديق للبيئة",
+          "غالي بس سريع",
+          "للشركات الكبيرة بس",
+          "لسه مش جاهز"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الغالي عكس الحوار",
+          "الشركات الكبيرة لم تُذكر",
+          "الحوار يقول سجّلوا البراءة"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Worauf achtet Person B vor jeder größeren Kaufentscheidung?",
+        "q": "Im ersten Dialog: Wer hat das Verfahren benannt?",
         "options": [
-          "Auf Preistransparenz und lange Lebensdauer",
-          "Nur auf die Warenausgabe",
-          "Nur auf den Einkaufswagenchip",
-          "Nur auf die Kassenzettelrolle"
+          "eine junge Kollegin",
+          "der Chef des Teams",
+          "ein Professor",
+          "die Industrie"
         ],
         "optionsAr": [
-          "على شفافية الأسعار وطول العمر الافتراضي",
-          "على شباك الاستلام فقط",
-          "على عملة العربية فقط",
-          "على غدًا الورق فقط"
+          "زميلة صغيرة",
+          "رئيس الفريق",
+          "أستاذ",
+          "الصناعة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً streng auf Preistransparenz und lange Lebensdauer",
-          "الحوار قال صراحةً streng auf Preistransparenz und lange Lebensdauer",
-          "الحوار قال صراحةً streng auf Preistransparenz und lange Lebensdauer"
+          "الرئيس لم يُذكر",
+          "الأستاذ أمنية لا فاعل",
+          "الصناعة لم تُذكر كفاعل"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'gelten' im Präsens?",
+        "q": "Im zweiten Dialog: Was fressen die Quallen laut B.?",
         "options": [
-          "gelte",
-          "giltst",
-          "gilt",
-          "geltet"
+          "die Reste des Plastiks",
+          "kleine Fische",
+          "Sonnencreme",
+          "Algen"
         ],
         "optionsAr": [
-          "أسري (أنا)",
-          "تسري (أنت)",
-          "يسري (هو)",
-          "تسرّون (أنتم)"
+          "بواقي البلاستيك",
+          "أسماك صغيرة",
+          "واقي الشمس",
+          "طحالب"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف ich",
-          "هذا تصريف du",
           "",
-          "مع er يتغير حرف العلة من e إلى i"
+          "الأسماك لم تُذكر",
+          "واقي الشمس ذُكر بشكل تاني",
+          "الطحالب لم تُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Warum kann ein Boot kentern?",
+        "options": [
+          "weil es zu viel Müll zieht",
+          "weil es zu schnell fährt",
+          "weil es zu klein ist",
+          "weil es zu alt ist"
+        ],
+        "optionsAr": [
+          "لأنه يسحب زبالة كتير",
+          "لأنه سريع أوي",
+          "لأنه صغير أوي",
+          "لأنه قديم أوي"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "السرعة لم تُذكر",
+          "الحجم لم يُذكر",
+          "القدم لم يُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   }
