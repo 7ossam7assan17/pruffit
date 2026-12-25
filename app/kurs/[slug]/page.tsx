@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { ALT_ZU_KAPITEL } from "@/lib/kurs-legacy-redirects";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
 import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
@@ -67,6 +68,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
+  // An old lesson link opens the chapter that owns the lesson now.
+  const kapitelSlug = ALT_ZU_KAPITEL[slug];
+  if (kapitelSlug) redirect(`/kurs/${kapitelSlug}`);
   const lektion = lektionBySlug(slug);
   if (!lektion) return { title: "درس غير موجود" };
   const titel = `${lektion.titelAr} — درس ${lektion.nummer} في مسار المبتدئين`;
