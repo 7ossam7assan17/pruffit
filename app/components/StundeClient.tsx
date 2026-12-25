@@ -11,7 +11,7 @@ import { speakGermanSlow } from "@/lib/speech";
 // Arabic runs right to left, so a German word inside an Arabic line needs its own
 // left-to-right element; otherwise the browser reorders the whole sentence.
 function Gemischt({ text, className }: { text: string; className?: string }) {
-  const teile = text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9\-\/.,'"()]*)/g);
+  const teile = text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9\-]*(?:\s+[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9\-]*)*)/g);
   return (
     <span className={className}>
       {teile.map((teil, i) =>
