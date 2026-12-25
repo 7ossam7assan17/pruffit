@@ -13,6 +13,7 @@ import { BANK7_WORTSCHATZ } from "./bank7-wortschatz";
 import { BANK8_WORTSCHATZ } from "./bank8-wortschatz";
 import { BANK9_WORTSCHATZ } from "./bank9-wortschatz";
 import { WORTBILDER_EXTRA_2 } from "./wortbilder-extra-2";
+import { WORTBILDER_KAPITEL } from "./wortbilder-kapitel";
 
 export type Thema =
   | "wohnen"
@@ -242,7 +243,7 @@ const LEGACY_ART: Record<string, string> = {
 const withLegacyArt = (list: Wortbild[]): Wortbild[] =>
   list.map((wort) => (LEGACY_ART[wort.id] ? { ...wort, icon: LEGACY_ART[wort.id] } : wort));
 
-export const ALL_WORTBILDER: Wortbild[] = withLegacyArt([...WORTBILDER, ...WORTBILDER_EXTRA, ...WORTBILDER_KLEIDUNG, ...WORTBILDER_NATUR, ...WORTBILDER_TIERE, ...WORTBILDER_HAUSHALT, ...WORTBILDER_KOERPER, ...WORTBILDER_STADT, ...WORTBILDER_UMWELT, ...WORTBILDER_MEDIEN, ...WORTBILDER_EXTRA_2, ...BANK_WORTSCHATZ, ...BANK2_WORTSCHATZ, ...BANK3_WORTSCHATZ, ...BANK4_WORTSCHATZ, ...BANK5_WORTSCHATZ, ...BANK6_WORTSCHATZ, ...BANK7_WORTSCHATZ, ...BANK8_WORTSCHATZ, ...BANK9_WORTSCHATZ]);
+export const ALL_WORTBILDER: Wortbild[] = withLegacyArt([...WORTBILDER, ...WORTBILDER_EXTRA, ...WORTBILDER_KLEIDUNG, ...WORTBILDER_NATUR, ...WORTBILDER_TIERE, ...WORTBILDER_HAUSHALT, ...WORTBILDER_KOERPER, ...WORTBILDER_STADT, ...WORTBILDER_UMWELT, ...WORTBILDER_MEDIEN, ...WORTBILDER_EXTRA_2, ...BANK_WORTSCHATZ, ...BANK2_WORTSCHATZ, ...BANK3_WORTSCHATZ, ...BANK4_WORTSCHATZ, ...BANK5_WORTSCHATZ, ...BANK6_WORTSCHATZ, ...BANK7_WORTSCHATZ, ...BANK8_WORTSCHATZ, ...BANK9_WORTSCHATZ, ...WORTBILDER_KAPITEL]);
 
 // A dash in the plural field means the word has no plural. Both spellings are
 // in the data, and neither should be printed as if it were a plural form.
