@@ -6680,487 +6680,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-16",
-    "slug": "b2-16-telefon-und-kommunikation-1",
+    "slug": "b2-16-mit-viel-gefuehl-1",
     "nummer": 16,
-    "titelAr": "الهاتف والاتصالات (1)",
-    "titelDe": "Telefon und Kommunikation (1)",
+    "titelAr": "بإحساس كبير (١)",
+    "titelDe": "Mit viel Gefühl … (1)",
     "kern": [
-      "Datenvolumen",
-      "Sprachqualität",
-      "Kundenbetreuung",
-      "Rufumleitung",
-      "Erreichbarkeitsdruck",
-      "Sprachbarriere",
-      "Erreichbarkeitsfenster",
-      "Funkloch",
-      "Freisprechanlage",
-      "Warteschleife",
-      "Nutzungsdauer",
-      "Verbindungstest",
-      "Gesprächsdauer",
-      "Anrufweiterleitung",
-      "Festnetzanschluss",
-      "Gesprächspartnerin",
-      "Ladekabelanschluss",
-      "Nachrichtenfunktion",
-      "Rufnummernmitnahme",
-      "Abhörschutz"
+      "Gedächtnis",
+      "Gedächtnisinhalt",
+      "Gehirnregion",
+      "Gehirnaktivität",
+      "Demenz",
+      "Alzheimer",
+      "Schlaganfall",
+      "Sprachstörung",
+      "Bewegungsstörung",
+      "Wahrnehmung",
+      "Erkenntnis",
+      "Abbau",
+      "Lerninhalt",
+      "Lerneffekt",
+      "Blutdruck",
+      "Atmung",
+      "Schmerzempfinden",
+      "chronisch",
+      "senken",
+      "steuern"
     ],
     "extra": [
-      "Akkuanzeige",
-      "Akkulaufzeit",
-      "App-Benachrichtigung",
-      "Bildschirmsperre",
-      "Empfangsbalken",
-      "Empfangsqualität",
-      "Funkverbindung",
-      "Gesprächslautstärke",
-      "Handyladegerät",
-      "Handymodell"
+      "Sauerstoffverbrauch",
+      "Verarbeitung",
+      "Herzfrequenz",
+      "Pulsschlag",
+      "Stoffwechsel",
+      "vorhanden",
+      "zunehmend",
+      "sozusagen",
+      "wohltuend",
+      "Befinden"
     ],
     "dialoge": [
       {
-        "titelDe": "Telefon und Kommunikation (1)",
-        "titelAr": "الحوار ١ — مكالمة",
+        "titelDe": "Beim Arzt: Vergesslichkeit",
+        "titelAr": "الحوار ١ — عند الدكتور: النسيان",
         "bild": "/szenen/b2-16a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Ich hing gestern zwanzig Minuten in der Warteschleife der Kundenbetreuung, obwohl ich nur eine Rufumleitung einrichten wollte.",
-          "ar": "انتظرت أمس عشرين دقيقة في خدمة العملاء، رغم أنني كنت أريد فقط إجراء تحويل مكالمات."
-        },
-        {
-          "speaker": "B",
-          "de": "Das kenne ich! Sobald man ein Funkloch erreicht, sinken Empfangsqualität und Sprachqualität sofort.",
-          "ar": "أعرف هذا الشعور! أول ما تدخل منطقة بلا شبكة، تقل جودة الاستقبال وجودة الصوت فورًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Deshalb habe ich mir zusätzlich einen stabilen Festnetzanschluss legen lassen.",
-          "ar": "لهذا السبب طلبت منهم تركيب خط أرضي ثابت أيضًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Sehr vernünftig! Gerade im Auto nutze ich außerdem immer die Freisprechanlage, sodass beide Hände frei bleiben.",
-          "ar": "عاقل جدًا! خصوصًا في السيارة أستخدم أيضًا دائمًا مكبر الصوت/الهاندفري حتى تبقى يداي فارغتين."
-        },
-        {
-          "speaker": "A",
-          "de": "Hast du deinen Vertrag gewechselt?",
-          "ar": "غيّرت عقدك؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, letzten Monat.",
-          "ar": "نعم، الشهر الماضي."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie lief die Rufnummernmitnahme ab?",
-          "ar": "ونقل الرقم مشي كيف؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Erstaunlich reibungslos! Jetzt habe ich viel mehr Datenvolumen und eine deutlich längere Akkulaufzeit bei meinem neuen Handymodell.",
-          "ar": "بسلاسة مدهشة! الآن لديّ باقة بيانات أكبر بكثير وعمر بطارية أطول بوضوح في موديل هاتفي الجديد."
-        },
-        {
-          "speaker": "A",
-          "de": "Achte aber darauf, den Erreichbarkeitsdruck zu reduzieren! Ein klares Erreichbarkeitsfenster wirkt Wunder.",
-          "ar": "لكن انتبه لتقليل ضغط أن تكون متاحًا طوال الوقت! فترة تواصل محددة تصنع معجزات."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt! Nach sechs Uhr deaktiviere ich jede App-Benachrichtigung, damit ich auch eine Sprachbarriere im Gespräch entspannter nehme.",
-          "ar": "صحيح! بعد الساعة السادسة أغلق كل إشعارات التطبيقات، لأتعامل أيضًا بهدوء مع أي حاجز لغوي في الكلام."
-        },
-        {
-          "speaker": "A",
-          "de": "Prüfst du ab und zu die Gesprächslautstärke und machst einen kurzen Verbindungstest?",
-          "ar": "هل تراجع صوت المكالمة من وقت لآخر وتجري اختبار اتصال سريعًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, und zum Schutz der Privatsphäre aktiviere ich neben der Bildschirmsperre auch jeden verfügbaren Abhörschutz.",
-          "ar": "نعم، ولحماية الخصوصية أفعّل بجوار قفل الشاشة أيضًا كل حماية متاحة ضد التنصت."
-        },
-        {
-          "speaker": "A",
-          "de": "Klug! Und ohne mein Handyladegerät und die richtige Akkuanzeige im Blick gehe ich gar nicht erst aus dem Haus.",
-          "ar": "ذكي! ومن غير شاحن الهاتف وعيني على مؤشر البطارية لا أخرج أصلًا من البيت."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich vergesse in letzter Zeit oft Namen. Macht mir das Angst?",
+            "ar": "بنسى الأسماء كتير الفترة الأخيرة. ده يقلقني؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Nicht jede Vergesslichkeit ist eine Demenz. Wir prüfen zuerst den Blutdruck und die Atmung.",
+            "ar": "مش كل نسيان معناه خرف. هنفحص الأول ضغط الدم والتنفس."
+          },
+          {
+            "speaker": "A",
+            "de": "Meine Mutter hatte Alzheimer. Ist das erblich?",
+            "ar": "أمي كان عندها ألزهايمر. ده بيورث؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Ein Risiko ja, aber kein Schicksal. Bewegung senkt den Blutdruck und steuert den Abbau.",
+            "ar": "فيه خطورة، بس مش قدر محتوم. الحركة بتخفّض الضغط وبتتحكم في التدهور."
+          },
+          {
+            "speaker": "A",
+            "de": "Und was ist mit meinem chronischen Rückenschmerz?",
+            "ar": "وطيب ألم ضهري المزمن؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Das Schmerzempfinden wird besser, wenn Sie regelmäßig gehen. Das ist gut belegt.",
+            "ar": "الإحساس بالألم بيتحسن لو مشيت بانتظام. ده مثبت بكفاية."
+          }
         ]
       },
       {
-        "titelDe": "Herr Weber ist nicht da",
-        "titelAr": "الحوار ٢، فيبر غير موجود",
+        "titelDe": "Wie das Gehirn lernt",
+        "titelAr": "الحوار ٢ — المخ بيتعلّم إزاي",
         "bild": "/szenen/b2-16b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Guten Tag, kann ich Herrn Weber sprechen?",
-          "ar": "طاب نهارك، ممكن أكلم أستاذ فيبر؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Er ist gerade in einer Besprechung.",
-          "ar": "هو في اجتماع الآن."
-        },
-        {
-          "speaker": "A",
-          "de": "Wann erreiche ich ihn besser?",
-          "ar": "متى أفضل وقت للوصول؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ab vierzehn Uhr.",
-          "ar": "من الساعة اثنين."
-        },
-        {
-          "speaker": "A",
-          "de": "Kann ich eine Nachricht hinterlassen?",
-          "ar": "أقدر أسيب رسالة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, ich notiere sie.",
-          "ar": "نعم، سأكتبها."
-        },
-        {
-          "speaker": "A",
-          "de": "Bitte um Rückruf wegen des Angebots.",
-          "ar": "من فضلك يكلمني بخصوص العرض."
-        },
-        {
-          "speaker": "B",
-          "de": "Ich richte es aus.",
-          "ar": "سأوصلها إليه."
-        },
+          {
+            "speaker": "A",
+            "de": "Warum vergisst man einen Lerninhalt so schnell, obwohl man ihn verstanden hat?",
+            "ar": "بننسى محتوى الدرس بسرعة كده ليه، مع إننا فهمناه؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Weil die Gehirnaktivität beim ersten Mal nicht reicht. Der Lerneffekt kommt durch Wiederholung.",
+            "ar": "لأن نشاط المخ أول مرة مش كفاية. أثر التعلّم بييجي من التكرار."
+          },
+          {
+            "speaker": "A",
+            "de": "Also lieber oft kurz als einmal lang?",
+            "ar": "يعني أحسن مرات قصيرة كتير بدل مرة طويلة؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Genau. Eine andere Gehirnregion übernimmt die Verarbeitung, wenn etwas wichtig wird.",
+            "ar": "بالظبط. منطقة تانية في المخ بتاخد التحويل لو الحاجة بقت مهمة."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Wahrnehmung? Sie ist doch bei jedem anders.",
+            "ar": "والإدراك؟ ده عند كل واحد مختلف أصلًا."
+          },
+          {
+            "speaker": "B",
+            "de": "Richtig. Deshalb ist die Erkenntnis der Forschung so wichtig: Jeder Lerninhalt braucht einen eigenen Weg.",
+            "ar": "صح. عشان كده نتيجة البحث دي مهمة: كل محتوى محتاج طريق خاص بيه."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الفعل hängen في الماضي البسيط بمعنى كان معلقًا/موجودًا يأخذ hing (قوي)، وفي حالة الانتظار نقول in der Warteschleife hängen.",
+        "punktAr": "أفعال مع حروف جر ثابتة: leiden an + Dativ، sich erinnern an + Akkusativ، sich beschäftigen mit + Dativ.",
         "beispiele": [
           {
-            "de": "Er hing zehn Minuten in der Warteschleife.",
-            "ar": "هو فضل عشر دقائق على الانتظار."
+            "de": "Sie leidet an einer chronischen Erkrankung.",
+            "ar": "هي بتعاني من مرض مزمن."
           },
           {
-            "de": "Ohne Empfangsbalken hängt die Verbindung oft.",
-            "ar": "من غير شرط شبكة الاتصال غالبًا يعلّق."
+            "de": "Ich kann mich an den Namen nicht mehr erinnern.",
+            "ar": "مش قادر أفتكر الاسم تاني."
           }
         ]
       },
       {
-        "punktAr": "التركيب lassen + Infinitiv (legen lassen / einrichten lassen) معناه خلّى حد متخصص يعمل الخدمة.",
+        "punktAr": "جملة dass كفاعل: Dass Bewegung hilft, ist bekannt. أو الصيغة الأسهل: Es ist bekannt, dass …",
         "beispiele": [
           {
-            "de": "Wir lassen einen Festnetzanschluss legen.",
-            "ar": "نحن نجعلهم يركّبون خطًا أرضيًا."
+            "de": "Es ist bekannt, dass Schlaf das Gedächtnis stärkt.",
+            "ar": "معروف إن النوم بيقوّي الذاكرة."
           },
           {
-            "de": "Sie lässt eine Anrufweiterleitung einrichten.",
-            "ar": "هي تجعلهم يقومون بتحويل مكالمات."
+            "de": "Dass die Atmung den Puls senkt, ist gut belegt.",
+            "ar": "إن التنفس بيخفّض النبض ده مثبت بكفاية."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Rufumleitung (تحويل مكالمات تلقائي)، وRufnummernmitnahme (الاحتفاظ بالرقم عند تغيير الشركة)، وFunkloch (منطقة بلا تغطية).",
+        "punktAr": "ظروف الدرجة والتكرار في النص العلمي: zunehmend، vielfach، durchaus.",
         "beispiele": [
           {
-            "de": "Die Rufnummernmitnahme dauert nur wenige Tage.",
-            "ar": "نقل الرقم يأخذ أيامًا قليلة فقط."
+            "de": "Die Gehirnaktivität nimmt zunehmend ab.",
+            "ar": "نشاط المخ بيقل بشكل متزايد."
           },
           {
-            "de": "Im Tunnel gibt es oft ein Funkloch.",
-            "ar": "في النفق غالبًا لا توجد شبكة."
+            "de": "Das ist durchaus möglich, aber nicht bewiesen.",
+            "ar": "ده ممكن فعلًا، بس مش مُثبت."
           }
         ]
       },
       {
-        "punktAr": "كلمة sodass تبيّن النتيجة الفعلية (بحيث)، وكلمة damit تبيّن الغرض أو النية.",
+        "punktAr": "المبني للمجهول في الحاضر: werden + Partizip II، مع ذكر المكان بـ in + Dativ.",
         "beispiele": [
           {
-            "de": "Die Sprachqualität ist gut, sodass man alles versteht.",
-            "ar": "جودة الصوت جيدة بحيث إن الشخص يفهم كل شيء."
+            "de": "Informationen werden im Gehirn verarbeitet.",
+            "ar": "المعلومات بتتحوّل في المخ."
           },
           {
-            "de": "Ich schalte den Ton ab, damit ich Ruhe habe.",
-            "ar": "أغلق الصوت لأرتاح."
+            "de": "Der Lerninhalt wird in kleinen Schritten wiederholt.",
+            "ar": "محتوى الدرس بيتكرر في خطوات صغيرة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "sinken",
-        "ich": "sinke",
-        "du": "sinkst",
-        "er": "sinkt",
-        "wir": "sinken",
-        "ihr": "sinkt",
-        "sie": "sinken"
+        "verb": "senken",
+        "ich": "senke",
+        "du": "senkst",
+        "er": "senkt",
+        "wir": "senken",
+        "ihr": "senkt",
+        "sie": "senken"
       },
       {
-        "verb": "deaktivieren",
-        "ich": "deaktiviere",
-        "du": "deaktivierst",
-        "er": "deaktiviert",
-        "wir": "deaktivieren",
-        "ihr": "deaktiviert",
-        "sie": "deaktivieren"
+        "verb": "steuern",
+        "ich": "steuere",
+        "du": "steuerst",
+        "er": "steuert",
+        "wir": "steuern",
+        "ihr": "steuert",
+        "sie": "steuern"
       },
       {
-        "verb": "erreichen",
-        "ich": "erreiche",
-        "du": "erreichst",
-        "er": "erreicht",
-        "wir": "erreichen",
-        "ihr": "erreicht",
-        "sie": "erreichen"
+        "verb": "verwandeln",
+        "ich": "verwandle",
+        "du": "verwandelst",
+        "er": "verwandelt",
+        "wir": "verwandeln",
+        "ihr": "verwandelt",
+        "sie": "verwandeln"
       },
       {
-        "verb": "ablaufen",
-        "ich": "laufe ab",
-        "du": "läufst ab",
-        "er": "läuft ab",
-        "wir": "laufen ab",
-        "ihr": "lauft ab",
-        "sie": "laufen ab"
+        "verb": "behaupten",
+        "ich": "behaupte",
+        "du": "behauptest",
+        "er": "behauptet",
+        "wir": "behaupten",
+        "ihr": "behauptet",
+        "sie": "behaupten"
       }
     ],
     "fragen": [
       {
-        "q": "Ein Ort, an dem das Handy überhaupt kein Netz hat, ist ein ___.",
+        "q": "Die Fähigkeit, sich an etwas zu erinnern, ist das ___.",
         "options": [
-          "Verbindungstest",
-          "Festnetzanschluss",
-          "Funkloch",
-          "Ladekabelanschluss"
+          "Gedächtnis",
+          "Gewissen",
+          "Befinden",
+          "Verstand"
         ],
         "optionsAr": [
-          "اختبار الاتصال",
-          "خط أرضي",
-          "منطقة بلا شبكة",
-          "مدخل الشاحن"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Verbindungstest فحص جودة الشبكة",
-          "Festnetzanschluss هذا الهاتف الأرضي",
-          "",
-          "Ladekabelanschluss مكان تركيب السلك"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wenn man den Anbieter wechselt, aber die alte Telefonnummer behält, ist das eine ___.",
-        "options": [
-          "App-Benachrichtigung",
-          "Bildschirmsperre",
-          "Rufnummernmitnahme",
-          "Anrufweiterleitung"
-        ],
-        "optionsAr": [
-          "إشعار التطبيق",
-          "قفل الشاشة",
-          "نقل الرقم للشركة الجديدة",
-          "تحويل المكالمة"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "App-Benachrichtigung تنبيه من برنامج",
-          "Bildschirmsperre لقفل الهاتف",
-          "",
-          "Anrufweiterleitung لتحويل مكالمة لرقم مرة أخرى"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Zeit, die ein Handy mit einer vollen Ladung läuft, nennt man ___.",
-        "options": [
-          "Akkulaufzeit",
-          "Empfangsqualität",
-          "Nutzungsdauer",
-          "Gesprächsdauer"
-        ],
-        "optionsAr": [
-          "عمر البطارية",
-          "جودة الاستقبال",
-          "مدة الاستخدام",
-          "مدة المكالمة"
+          "الذاكرة",
+          "الضمير",
+          "الحالة الصحية",
+          "العقل"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Empfangsqualität قوة الشبكة",
-          "Nutzungsdauer فترة استخدام الجهاز كله",
-          "Gesprächsdauer وقت مكالمة واحدة"
+          "Gewissen هو الضمير",
+          "Befinden هو الحالة",
+          "Verstand هو العقل"
         ],
         "typ": "wort"
       },
       {
-        "q": "Das technische System im Auto, mit dem man telefonieren kann, ohne das Handy zu halten:",
+        "q": "Eine Krankheit, die lange bleibt, ist ___.",
         "options": [
-          "Warteschleife",
-          "Abhörschutz",
-          "Sprachbarriere",
-          "Freisprechanlage"
+          "chronisch",
+          "vorhanden",
+          "zunehmend",
+          "wohltuend"
         ],
         "optionsAr": [
-          "خط الانتظار",
-          "الحماية من التنصت",
-          "الحاجز اللغوي",
-          "نظام التحدث الحر/الهاندفري"
+          "مزمنة",
+          "موجودة",
+          "متزايدة",
+          "مريحة"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Warteschleife الانتظار عند خدمة العملاء",
-          "Abhörschutz الحماية ضد التجسس",
-          "Sprachbarriere صعوبة اللغة",
-          ""
+          "",
+          "vorhanden تعني موجودة",
+          "zunehmend تعني متزايدة",
+          "wohltuend تعني مريحة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Er ___ gestern zehn Minuten in der Warteschleife.",
+        "q": "Was bedeutet «senken»?",
         "options": [
-          "hängte",
-          "gehängt",
-          "hing",
-          "hangen"
+          "niedriger machen",
+          "höher machen",
+          "schneller machen",
+          "lauter machen"
         ],
         "optionsAr": [
-          "صيغة ضعيفة لمعنى مرة أخرى",
-          "التصريف الثالث",
-          "كان عالقاً (ماضي قوي)",
-          "جمع"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "hängen بمعنى يكون معلقاً/منتظراً فعل قوي وماضيه البسيط hing",
-          "hängen بمعنى يكون معلقاً/منتظراً فعل قوي وماضيه البسيط hing",
-          "",
-          "hängen بمعنى يكون معلقاً/منتظراً فعل قوي وماضيه البسيط hing"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Ich deaktiviere die App, ___ ich abends meine Ruhe habe.",
-        "options": [
-          "damit",
-          "trotzdem",
-          "obwohl",
-          "deshalb"
-        ],
-        "optionsAr": [
-          "لكي",
-          "مع ذلك",
-          "رغم أن",
-          "لهذا"
+          "يخفّض",
+          "يرفع",
+          "يسرّع",
+          "يعلي الصوت"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "المعنى غرض ونية والفعل في الآخر فالمناسب damit",
-          "المعنى غرض ونية والفعل في الآخر فالمناسب damit",
-          "المعنى غرض ونية والفعل في الآخر فالمناسب damit"
+          "höher machen عكس المعنى",
+          "schneller machen ليس المعنى",
+          "lauter machen ليس المعنى"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Sie hat sich im Büro einen neuen Festnetzanschluss legen ___.",
+        "q": "Wenn eine Krankheit plötzlich das Gehirn schädigt, ist das ein ___.",
         "options": [
-          "ließt",
-          "gelassen",
-          "lassen",
-          "lasst"
+          "Schlaganfall",
+          "Schnäppchen",
+          "Stoffwechsel",
+          "Pulsschlag"
         ],
         "optionsAr": [
-          "ماضي بسيط",
-          "التصريف الثالث عادي",
-          "جعلت (Ersatzinfinitiv)",
-          "مضارع أنتم"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen",
-          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen",
-          "",
-          "مع فعل آخر في الماضي التام نضع المصدر lassen لا gelassen"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was wollte Person A bei der Kundenbetreuung eigentlich einrichten?",
-        "options": [
-          "Eine Rufumleitung",
-          "Ein neues Handymodell",
-          "Eine Bildschirmsperre",
-          "Eine App-Benachrichtigung"
-        ],
-        "optionsAr": [
-          "تحويل مكالمات",
-          "موديل هاتف جديد",
-          "قفل شاشة",
-          "إشعار تطبيق"
+          "جلطة مخية",
+          "صفقة رخيصة",
+          "أيض",
+          "نبض"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً obwohl ich nur eine Rufumleitung einrichten wollte",
-          "الحوار قال صراحةً obwohl ich nur eine Rufumleitung einrichten wollte",
-          "الحوار قال صراحةً obwohl ich nur eine Rufumleitung einrichten wollte"
+          "Schnäppchen هي الصفقة",
+          "Stoffwechsel هو الأيض",
+          "Pulsschlag هو النبض"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wie nennt man den allmählichen Verlust von Gedächtnisleistung?",
+        "options": [
+          "Abbau",
+          "Ausbau",
+          "Aufbau",
+          "Anbau"
+        ],
+        "optionsAr": [
+          "تدهور",
+          "توسيع",
+          "بناء",
+          "إضافة مبنى"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Ausbau تعني التوسيع",
+          "Aufbau تعني البناء",
+          "Anbau تعني الإضافة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «Wahrnehmung»?",
+        "options": [
+          "das, was man mit den Sinnen aufnimmt",
+          "das, was man vergisst",
+          "das, was man kauft",
+          "das, was man verbietet"
+        ],
+        "optionsAr": [
+          "الإدراك بالحواس",
+          "ما يُنسى",
+          "ما يُشترى",
+          "ما يُمنع"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "النسيان عكس المعنى",
+          "الشراء ليس في المعنى",
+          "المنع ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was prüft der Arzt zuerst?",
+        "options": [
+          "Blutdruck und Atmung",
+          "die Augen und die Zähne",
+          "das Gewicht und das Alter",
+          "den Schlaf und das Essen"
+        ],
+        "optionsAr": [
+          "الضغط والتنفس",
+          "العينين والأسنان",
+          "الوزن والعمر",
+          "النوم والأكل"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "العينين لم تُذكر",
+          "الوزن لم يُذكر",
+          "النوم لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wann deaktiviert Person B jede App-Benachrichtigung?",
+        "q": "Im ersten Dialog: Was sagt der Arzt über Alzheimer und Vererbung?",
         "options": [
-          "Nach sechs Uhr",
-          "Beim Verbindungstest",
-          "Vor dem Frühstück",
-          "Nur im Tunnel"
+          "ein Risiko, aber kein Schicksal",
+          "es ist immer erblich",
+          "es ist gar nicht erblich",
+          "man kann nichts dagegen tun"
         ],
         "optionsAr": [
-          "بعد الساعة ستة",
-          "أثناء اختبار الاتصال",
-          "قبل الفطور",
-          "في النفق فقط"
+          "خطورة بس مش قدر محتوم",
+          "دايمًا بيورث",
+          "مش بيورث خالص",
+          "مفيش حاجة تتعمل"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً Nach sechs Uhr deaktiviere ich jede App-Benachrichtigung",
-          "الحوار قال صراحةً Nach sechs Uhr deaktiviere ich jede App-Benachrichtigung",
-          "الحوار قال صراحةً Nach sechs Uhr deaktiviere ich jede App-Benachrichtigung"
+          "الحوار ينفي الحتمية",
+          "الحوار يذكر خطورة",
+          "الحوار يذكر إجراءات"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'ablaufen' im Präsens?",
+        "q": "Im zweiten Dialog: Warum vergisst man einen Lerninhalt schnell?",
         "options": [
-          "läuft ab",
-          "lauft ab",
-          "laufe ab",
-          "läufst ab"
+          "weil die Gehirnaktivität beim ersten Mal nicht reicht",
+          "weil der Inhalt zu leicht ist",
+          "weil man zu viel schläft",
+          "weil man zu alt ist"
         ],
         "optionsAr": [
-          "يسير/ينتهي (هو)",
-          "تسيرون (أنتم)",
-          "أسير (أنا)",
-          "تسير (أنت)"
+          "لأن نشاط المخ أول مرة مش كفاية",
+          "لأن المحتوى سهل أوي",
+          "لأن النوم كتير",
+          "لأن السن كبير"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "مع er لازم إمالة au إلى äu",
-          "هذا تصريف ich",
-          "هذا تصريف du"
+          "السهولة لم تُذكر",
+          "النوم لم يُذكر",
+          "السن لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was empfiehlt B. zum Lernen?",
+        "options": [
+          "oft kurz wiederholen",
+          "einmal sehr lange lernen",
+          "gar nicht wiederholen",
+          "nur vor der Prüfung lernen"
+        ],
+        "optionsAr": [
+          "تكرار قصير كتير",
+          "مرة طويلة جدًا",
+          "مفيش تكرار",
+          "قبل الامتحان بس"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يفضل القصير المتكرر",
+          "الحوار يوصي بالتكرار",
+          "الحوار لا يقول قبل الامتحان"
+        ],
+        "typ": "dialog"
       }
     ]
   },
