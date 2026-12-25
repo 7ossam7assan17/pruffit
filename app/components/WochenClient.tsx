@@ -40,9 +40,31 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
     if (rest === 0 && start && !fertig) abschliessen();
   }, [rest]);
 
-  const abschliessen = () => {
+  const abschliessen = async () => {
     setFertig(true);
     const meine = pruefung.fragen.filter((f) => antworten[f.id] === f.correct).length;
+
+    // The real ranking lives on the server. When it cannot be reached the paper
+    // still scores, and the rank falls back to the attempts kept on this phone.
+    try {
+      await fetch("/api/wochenpruefung", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ week: pruefung.woche, score: meine }),
+      });
+      const antwort = await fetch(`/api/wochenpruefung?week=${encodeURIComponent(pruefung.woche)}`, {
+        cache: "no-store",
+      });
+      if (antwort.ok) {
+        const daten = (await antwort.json()) as { scores: number[] };
+        const besser = daten.scores.filter((p) => p > meine).length;
+        setRang({ platz: besser + 1, von: daten.scores.length });
+        return;
+      }
+    } catch {
+      // offline or blocked: fall through to the local count
+    }
+
     const alle = [...versuche(), { woche: pruefung.woche, punkte: meine, zeit: Date.now() }];
     try {
       window.localStorage.setItem(SCHLUESSEL, JSON.stringify(alle));
