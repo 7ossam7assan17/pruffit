@@ -22,6 +22,36 @@ const slugify = (text: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+// The core words a chapter teaches, taken from that chapter's own glossary in
+// the book. A chapter that has a list here shows exactly those words as core and
+// keeps every other word it inherited as an additional word, so a chapter can no
+// longer grow a longer and longer "core" list as lessons are rebuilt into it.
+const CHAPTER_KERN: Record<string, string[]> = {
+  // Netzwerk neu A1, Kapitel 1 «Guten Tag!»
+  "a1-01": [
+    "Guten Tag",
+    "Guten Morgen",
+    "Guten Abend",
+    "Auf Wiedersehen",
+    "hallo",
+    "Name",
+    "Vorname",
+    "Nachname",
+    "Land",
+    "Sprache",
+    "Deutschland",
+    "Telefonnummer",
+    "E-Mail-Adresse",
+    "Frau",
+    "Herr",
+    "heißen",
+    "kommen",
+    "wohnen",
+    "sprechen",
+    "buchstabieren",
+  ],
+};
+
 // The chapter title promises the first dialogue, so the lessons inside a chapter
 // are read in the order the title implies: clothes before shopping, shopping
 // before money.
@@ -50,11 +80,21 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
   const konjugation: KursKonjugation[] = [];
   const fragen: KursFrage[] = [];
 
+  const gesehen = new Set<string>();
+  const merke = (wort: string) => {
+    if (gesehen.has(wort)) return false;
+    gesehen.add(wort);
+    return true;
+  };
+  const festeKern = CHAPTER_KERN[chapterId];
+
   for (const source of sources) {
-    // Nothing is dropped: a word that two lessons share is still the same word
-    // the student met twice, so the chapter keeps both lists as they were.
-    kern.push(...source.kern);
-    extra.push(...source.extra);
+    // Nothing is dropped, but nothing is counted twice either: a word that two
+    // lessons share stays one word in the chapter, so rebuilding a lesson into a
+    // chapter cannot make the chapter's word list longer by itself.
+    if (!festeKern) kern.push(...source.kern.filter(merke));
+    extra.push(...source.kern.filter(merke));
+    extra.push(...source.extra.filter(merke));
     dialog.push(...(source.dialog ?? source.dialoge?.flatMap((teil) => teil.zeilen) ?? []));
     for (const teil of source.dialoge ?? []) dialoge.push(teil);
     abschnitte.push(...source.abschnitte);
@@ -62,14 +102,19 @@ function merge(chapterId: string, level: string, nummer: number, titelDe: string
     fragen.push(...source.fragen);
   }
 
+  const kernFinal = festeKern
+    ? [...festeKern.filter((wort) => gesehen.has(wort)), ...festeKern.filter((wort) => !gesehen.has(wort))]
+    : kern;
+  const extraFinal = festeKern ? extra.filter((wort) => !kernFinal.includes(wort)) : extra;
+
   return {
     id: chapterId,
     slug: `${chapterId}-${slugify(titelDe)}`,
     nummer,
     titelAr,
     titelDe,
-    kern,
-    extra,
+    kern: kernFinal,
+    extra: extraFinal,
     dialog,
     dialoge: dialoge.length > 0 ? dialoge : undefined,
     abschnitte,

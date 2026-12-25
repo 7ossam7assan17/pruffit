@@ -110,5 +110,10 @@ export function naechsteLektion(lektion: KursLektion): KursLektion | undefined {
 }
 
 export function zielVon(lektion: KursLektion): string {
-  return `${lektion.kern.length + lektion.extra.length} كلمة، وحوار، وقاعدة.`;
+  // The same two lists the word section prints its headers from, so the goal and
+  // the headers can never disagree.
+  const kern = lektion.kern.length;
+  const extra = lektion.extra.length;
+  const zusatz = extra > 0 ? ` و${extra} كلمة إضافية` : "";
+  return `${kern} كلمة أساسية${zusatz}، وحوار، وقاعدة.`;
 }
