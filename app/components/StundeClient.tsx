@@ -7,6 +7,26 @@ import type { Skill } from "@/lib/mastery";
 import type { HisseFrage, HisseLektion, HissePool } from "@/lib/hisse";
 import { speakGermanSlow } from "@/lib/speech";
 
+
+// Arabic runs right to left, so a German word inside an Arabic line needs its own
+// left-to-right element; otherwise the browser reorders the whole sentence.
+function Gemischt({ text, className }: { text: string; className?: string }) {
+  const teile = text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9\-\/.,'"()]*)/g);
+  return (
+    <span className={className}>
+      {teile.map((teil, i) =>
+        /^[A-Za-zÄÖÜäöüß]/.test(teil) ? (
+          <bdi key={i} dir="ltr" className="font-semibold">
+            {teil}
+          </bdi>
+        ) : (
+          <span key={i}>{teil}</span>
+        ),
+      )}
+    </span>
+  );
+}
+
 type Schritt =
   | { art: "erklaerung"; lektion: HisseLektion }
   | { art: "frage"; frage: HisseFrage; lektion: HisseLektion };
@@ -60,9 +80,20 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
     const stelle = skill ? reihenfolge[skill] : 0;
     // A session moves on day by day, so tomorrow is not the same lesson again.
     const tag = Math.floor(Date.now() / 86400000);
-    const lektion = lektionen[(stelle + tag) % lektionen.length];
+    const stelleImJahr = (stelle + tag) % lektionen.length;
+    const lektion = lektionen[stelleImJahr];
+    const vorher = lektionen[(stelleImJahr - 1 + lektionen.length) % lektionen.length];
     const raus: Schritt[] = [{ art: "erklaerung", lektion }];
-    for (const frage of lektion.fragen.slice(0, FRAGEN_JE_HASSE)) {
+    // One question from the lesson before, so what was learned earlier comes
+    // back before anything new.
+    if (vorher && vorher.id !== lektion.id && vorher.fragen.length > 0) {
+      raus.push({
+        art: "frage",
+        frage: { ...vorher.fragen[0], thema: `مراجعة: ${vorher.titel}` },
+        lektion: vorher,
+      });
+    }
+    for (const frage of lektion.fragen.slice(0, FRAGEN_JE_HASSE - (raus.length - 1))) {
       raus.push({ art: "frage", frage, lektion });
     }
     return raus;
@@ -148,7 +179,9 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
               ? `اخترت الحصة دي لأن أضعف مهارة عندك دلوقتي: ${schwach}.`
               : "دي أول حصة ليك، فبنبدأ من أول مستوى A1 وبنكبر معاك."}
           </p>
-          <p className="mt-3 text-sm leading-8 text-[var(--ink)]">{aktuell.lektion.regel.text}</p>
+          <p className="mt-3 text-sm leading-8 text-[var(--ink)]">
+            <Gemischt text={aktuell.lektion.regel.text} />
+          </p>
           {aktuell.lektion.regel.beispielDe ? (
             <p dir="ltr" className="mt-2 rounded-xl bg-[var(--icon-bg)] px-3 py-2 text-sm font-semibold text-[var(--green)]">
               {aktuell.lektion.regel.beispielDe}
