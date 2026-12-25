@@ -7988,477 +7988,437 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-19",
-    "slug": "b2-19-stadt-und-dienstleistungen-1",
+    "slug": "b2-19-ein-blick-in-die-zukunft-2",
     "nummer": 19,
-    "titelAr": "المدينة والخدمات (1)",
-    "titelDe": "Stadt und Dienstleistungen (1)",
+    "titelAr": "نظرة للمستقبل (٢)",
+    "titelDe": "Ein Blick in die Zukunft (2)",
     "kern": [
-      "Lebensqualität",
-      "Stadtentwicklung",
-      "Bewohner",
-      "Erneuerung",
-      "Erweiterung",
-      "Stadtplanung",
-      "Verkehrsberuhigung",
-      "Bürgerbeteiligung",
-      "Aufenthaltsqualität",
-      "Ballungsraum",
-      "Flächenverbrauch",
-      "Beteiligungsprozess",
-      "Versorgungsnetz",
-      "Kopfsteinpflaster",
-      "Durchgangsstraße",
-      "Bauplanung",
-      "Lärmschutzwand",
-      "Bezirksamt",
-      "Marktplatzbrunnen",
-      "Spielplatzschaukel"
+      "Technikkonzern",
+      "Robotertyp",
+      "Empathie",
+      "interagieren",
+      "Überzeugungskraft",
+      "Verhandlungsgeschick",
+      "Reaktionszeit",
+      "ausführen",
+      "eigenständig",
+      "Einsatzmöglichkeit",
+      "Berufswelt",
+      "zukunftssicher",
+      "Wissensbeschaffung",
+      "Belastung",
+      "Ausbildungsangebot",
+      "IT-Bereich",
+      "Berufsausbildung",
+      "zugänglich",
+      "Innovation",
+      "Nachfrage"
     ],
     "extra": [
-      "Blumenkiosk",
-      "Begegnungsort",
-      "Beleuchtungskonzept",
-      "Erholungsgebiet",
-      "Haltestellenbereich",
-      "Nachbarschaftsgarten",
-      "Parkleitsystem",
-      "Stadtarchiv",
-      "Stadtteilbibliothek",
-      "Veranstaltungsort"
+      "Zukunftsvision",
+      "Angriff",
+      "beschränken",
+      "Anonymität",
+      "befürworten",
+      "vorhersagen",
+      "auslöschen",
+      "manipulieren",
+      "Informationsbeschaffung",
+      "zukunftsweisend"
     ],
     "dialoge": [
       {
-        "titelDe": "Stadt und Dienstleistungen (1)",
-        "titelAr": "الحوار ١ — خدمات",
+        "titelDe": "Ein Roboter im Krankenhaus",
+        "titelAr": "الحوار ١ — روبوت في المستشفى",
         "bild": "/szenen/b2-19a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Im Rahmen der neuen Stadtentwicklung legt unser Bezirksamt endlich mehr Wert auf echte Bürgerbeteiligung.",
-          "ar": "في إطار التطوير العمراني الجديد، مكتب حيّنا أخيرًا يركّز أكثر على مشاركة المواطنين الحقيقية."
-        },
-        {
-          "speaker": "B",
-          "de": "Das wurde auch Zeit! Nur durch einen offenen Beteiligungsprozess steigt die Aufenthaltsqualität im Ballungsraum.",
-          "ar": "كان آن الأوان! لكن من خلال عملية مشاركة منفتحة تزيد جودة الحياة والتواجد في المناطق الحضرية."
-        },
-        {
-          "speaker": "A",
-          "de": "Auf der Durchgangsstraße wird nächste Woche eine neue Lärmschutzwand gebaut, sodass die Verkehrsberuhigung spürbar wird.",
-          "ar": "في الشارع الرئيسي العابر الأسبوع القادم سيُبنى جدًار عازل للصوت بحيث تتحسن تهدئة المرور."
-        },
-        {
-          "speaker": "B",
-          "de": "Super! Und an der Ecke beim alten Kopfsteinpflaster plant die Stadtplanung ein modernes Beleuchtungskonzept.",
-          "ar": "ممتاز! وعند الناصية بجوار الرصيف المرصوف بالحصى القديم يخطط التخطيط العمراني لمفهوم إضاءة حديث."
-        },
-        {
-          "speaker": "A",
-          "de": "Wusstest du, dass das alte Versorgungsnetz und der Marktplatzbrunnen ebenfalls erneuert werden?",
-          "ar": "هل كنت تعرف أن شبكة المرافق القديمة ونافورة الميدان ستُجدَّدان أيضًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, und im Erholungsgebiet entsteht neben dem Nachbarschaftsgarten ein toller neuer Begegnungsort.",
-          "ar": "نعم، وفي منطقة الاستجمام بجوار حديقة الجيران يُنشأ مكان التقاء جديد رائع."
-        },
-        {
-          "speaker": "A",
-          "de": "Sogar die Spielplatzschaukel und der Blumenkiosk sollen im Zuge der Erweiterung modernisiert werden.",
-          "ar": "حتى أرجوحة ساحة اللعب وكشك الورد من المفترض أن يتطورا ضمن التوسعة."
-        },
-        {
-          "speaker": "B",
-          "de": "Sehr gut! Mit dem neuen Parkleitsystem findet man wenigstens schneller einen Platz im Haltestellenbereich.",
-          "ar": "جيد جدًا! مع نظام توجيه الركن الجديد سيجد الشخص على الأقل أسرع مكان في منطقة المواقف."
-        },
-        {
-          "speaker": "A",
-          "de": "Welche Rolle spielt der Flächenverbrauch in der aktuellen Bauplanung?",
-          "ar": "ما الدور الذي يلعبه استهلاك المساحات في تخطيط البناء الحالي؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Einen großen! Deshalb sucht die Stadtteilbibliothek gemeinsam mit dem Stadtarchiv nach einem zentralen Veranstaltungsort.",
-          "ar": "دور كبير! لهذا السبب تبحث مكتبة الحي مع أرشيف المدينة معًا عن مكان فعاليات مركزي."
-        },
-        {
-          "speaker": "A",
-          "de": "Wenn all diese Maßnahmen greifen, verbessert sich unsere Lebensqualität wirklich spürbar.",
-          "ar": "لو نجحت كل هذه الإجراءات، فستتحسن جودة الحياة فعلًا بشكل ملحوظ."
-        },
+          {
+            "speaker": "A",
+            "de": "Der Technikkonzern testet einen neuen Robotertyp. Er soll mit Patienten interagieren.",
+            "ar": "شركة التكنولوجيا بتجرّب نوع روبوت جديد. المفروض يتفاعل مع المرضى."
+          },
+          {
+            "speaker": "B",
+            "de": "Kann ein Roboter Empathie zeigen? Das bezweifle ich.",
+            "ar": "الروبوت يقدر يظهر تعاطف؟ أنا بشك في ده."
+          },
+          {
+            "speaker": "A",
+            "de": "Er ersetzt niemanden. Seine Einsatzmöglichkeit ist die Nacht, wenn wenig Personal da ist.",
+            "ar": "هو مش بديل عن حد. مجال استخدامه الليل، لما يكون الفريق قليل."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wenn ein Patient eine Entscheidung braucht?",
+            "ar": "ولو مريض محتاج قرار؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Dann entscheidet ein Mensch. Der Roboter führt nur aus, eigenständig nur bei Routinearbeiten.",
+            "ar": "يبقى إنسان هو اللي يقرر. الروبوت بينفّذ بس، ولوحده في الأعمال الروتينية فقط."
+          }
         ]
       },
       {
-        "titelDe": "Der Termin beim Bürgeramt",
-        "titelAr": "الحوار ٢ — موعد في المكتب",
+        "titelDe": "Welche Ausbildung ist zukunftssicher?",
+        "titelAr": "الحوار ٢ — أنهي تدريب مضمون مستقبلًا؟",
         "bild": "/szenen/b2-19b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Wo kann ich meinen Ausweis verlängern?",
-          "ar": "أمدد بطاقتي أين؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Im Bürgeramt, aber nur mit Termin.",
-          "ar": "في مكتب المواطنين، لكن بموعد."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie bekomme ich einen Termin?",
-          "ar": "أجيب موعد كيف؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Online oder telefonisch.",
-          "ar": "عبر الإنترنت أو بالهاتف."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie lange dauert die Bearbeitung?",
-          "ar": "كم يستغرق الإجراء؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Etwa drei Wochen.",
-          "ar": "حوالي ثلاث أسابيع."
-        },
-        {
-          "speaker": "A",
-          "de": "Danke für die Auskunft.",
-          "ar": "شكرًا على المعلومة."
-        },
-        {
-          "speaker": "B",
-          "de": "Gern, viel Erfolg.",
-          "ar": "العفو، بالتوفيق."
-        },
+          {
+            "speaker": "A",
+            "de": "Die Berufswelt verändert sich rasant. Welche Ausbildung ist noch zukunftssicher?",
+            "ar": "عالم المهن بيتغير بسرعة. أنهي تدريب لسه مضمون مستقبلًا؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Alles, was mit Wissensbeschaffung zu tun hat, und der ganze IT-Bereich.",
+            "ar": "أي حاجة ليها علاقة بالوصول للمعرفة، ومجال تكنولوجيا المعلومات كله."
+          },
+          {
+            "speaker": "A",
+            "de": "Aber die Belastung im IT-Bereich ist hoch, oder?",
+            "ar": "بس الضغط في مجال الـIT عالي، صح؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Ja. Deshalb ist ein Ausbildungsangebot mit guter Betreuung wichtiger als ein großer Name.",
+            "ar": "أيوه. عشان كده عرض تدريب فيه متابعة كويسة أهم من اسم كبير."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Nachfrage nach Berufen mit Berufsausbildung?",
+            "ar": "والطلب على المهن اللي فيها تدريب مهني؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Steigt wieder. Viele Betriebe suchen Fachkräfte, nicht nur Studierte.",
+            "ar": "بيزيد تاني. شركات كتير بتدوّر على فنيين متخصصين، مش بس خريجي جامعات."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب Wert legen auf + Akkusativ معناه يولي اهتماماً بـ/يهتم بـ، من أهم تعبيرات B2.",
+        "punktAr": "المستقبل مع werden + Infinitiv: للتوقع والخطة.",
         "beispiele": [
           {
-            "de": "Das Bezirksamt legt Wert auf Bürgerbeteiligung.",
-            "ar": "مكتب الحي بيولي اهتماماً بمشاركة المواطنين."
+            "de": "Roboter werden in vielen Berufen arbeiten.",
+            "ar": "الروبوتات هتشتغل في مهن كتير."
           },
           {
-            "de": "Die Stadt legt Wert auf nachhaltige Stadtplanung.",
-            "ar": "المدينة تهتم بتخطيط عمراني مستدام."
+            "de": "Die Nachfrage nach Fachkräften wird steigen.",
+            "ar": "الطلب على الفنيين المتخصصين هيزيد."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول (Passiv) مع Modalverb أو المستقبل: wird gebaut / werden erneuert / sollen modernisiert werden.",
+        "punktAr": "indem + جملة ثانوية تشرح الوسيلة، وsodass تشرح النتيجة.",
         "beispiele": [
           {
-            "de": "Der Marktplatzbrunnen wird bald erneuert.",
-            "ar": "نافورة الميدان ستُجدَّد قريبًا."
+            "de": "Man lernt schneller, indem man jeden Tag kurz übt.",
+            "ar": "الواحد بيتعلم أسرع لما يتمرن شوية كل يوم."
           },
           {
-            "de": "Die Lärmschutzwand soll im Mai gebaut werden.",
-            "ar": "يُفترض أن يُبنى الجدًار العازل للصوت في مايو."
+            "de": "Die Software ist einfach, sodass auch Neue sie nutzen können.",
+            "ar": "البرنامج بسيط، لدرجة إن الجدد كمان يقدروا يستخدموه."
           }
         ]
       },
       {
-        "punktAr": "حرف الجر im Zuge + Genitiv معناه ضمن/في إطار عملية كذا (رسمي جداً في لغة الأخبار والتخطيط).",
+        "punktAr": "حروف جر مع Genitiv في الأسلوب الرسمي: angesichts + Genitiv، anlässlich + Genitiv.",
         "beispiele": [
           {
-            "de": "Im Zuge der Erweiterung entsteht ein Begegnungsort.",
-            "ar": "ضمن التوسعة يُنشأ مكان التقاء."
+            "de": "Angesichts der neuen Technik brauchen wir klare Regeln.",
+            "ar": "في ظل التكنولوجيا الجديدة، محتاجين قواعد واضحة."
           },
           {
-            "de": "Im Zuge der Erneuerung wird das Netz modernisiert.",
-            "ar": "ضمن التجديد تتطور الشبكة."
+            "de": "Anlässlich der Messe stellte die Firma den Roboter vor.",
+            "ar": "بمناسبة المعرض، الشركة قدّمت الروبوت."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Lebensqualität (جودة الحياة عموماً)، وAufenthaltsqualität (جودة التواجد في مكان عام)، وVerkehrsberuhigung (تهدئة المرور).",
+        "punktAr": "المقارنة: im Gegensatz zu + Dativ — تبرز الفرق بين أمرين.",
         "beispiele": [
           {
-            "de": "Parks erhöhen die Aufenthaltsqualität im Viertel.",
-            "ar": "الحدائق ترفع جودة التواجد في الحي."
+            "de": "Im Gegensatz zu früher arbeiten heute viele im IT-Bereich.",
+            "ar": "على عكس زمان، النهارده كتير بيشتغلوا في مجال الـIT."
           },
           {
-            "de": "Verkehrsberuhigung macht Straßen sicherer.",
-            "ar": "تهدئة المرور تجعل الشوارع أكثر أمانًا."
+            "de": "Im Gegensatz zum Roboter versteht der Mensch den Kontext.",
+            "ar": "على عكس الروبوت، الإنسان بيفهم السياق."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "erneuern",
-        "ich": "erneuere",
-        "du": "erneuerst",
-        "er": "erneuert",
-        "wir": "erneuern",
-        "ihr": "erneuert",
-        "sie": "erneuern"
+        "verb": "ausführen",
+        "ich": "führe aus",
+        "du": "führst aus",
+        "er": "führt aus",
+        "wir": "führen aus",
+        "ihr": "führt aus",
+        "sie": "führen aus"
       },
       {
-        "verb": "entstehen",
-        "ich": "entstehe",
-        "du": "entstehst",
-        "er": "entsteht",
-        "wir": "entstehen",
-        "ihr": "entsteht",
-        "sie": "entstehen"
+        "verb": "interagieren",
+        "ich": "interagiere",
+        "du": "interagierst",
+        "er": "interagiert",
+        "wir": "interagieren",
+        "ihr": "interagiert",
+        "sie": "interagieren"
       },
       {
-        "verb": "greifen",
-        "ich": "greife",
-        "du": "greifst",
-        "er": "greift",
-        "wir": "greifen",
-        "ihr": "greift",
-        "sie": "greifen"
+        "verb": "befürworten",
+        "ich": "befürworte",
+        "du": "befürwortest",
+        "er": "befürwortet",
+        "wir": "befürworten",
+        "ihr": "befürwortet",
+        "sie": "befürworten"
       },
       {
-        "verb": "verbessern",
-        "ich": "verbessere",
-        "du": "verbesserst",
-        "er": "verbessert",
-        "wir": "verbessern",
-        "ihr": "verbessert",
-        "sie": "verbessern"
+        "verb": "beschränken",
+        "ich": "beschränke",
+        "du": "beschränkst",
+        "er": "beschränkt",
+        "wir": "beschränken",
+        "ihr": "beschränkt",
+        "sie": "beschränken"
       }
     ],
     "fragen": [
       {
-        "q": "Ein dicht bebautes Gebiet mit vielen Städten und sehr vielen Menschen heißt ___.",
+        "q": "Die Fähigkeit, Gefühle anderer zu verstehen, ist ___.",
         "options": [
-          "Blumenkiosk",
-          "Ballungsraum",
-          "Begegnungsort",
-          "Marktplatzbrunnen"
+          "Empathie",
+          "Reaktionszeit",
+          "Nachfrage",
+          "Innovation"
         ],
         "optionsAr": [
-          "كشك ورد",
-          "منطقة حضرية مزدحمة",
-          "مكان التقاء",
-          "نافورة الميدان"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Blumenkiosk محل ورد صغير",
-          "",
-          "Begegnungsort مكان تجمع للناس",
-          "Marktplatzbrunnen نافورة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Eine hohe Mauer an einer Straße, die den Verkehrslärm dämpft, ist eine ___.",
-        "options": [
-          "Spielplatzschaukel",
-          "Stadtentwicklung",
-          "Durchgangsstraße",
-          "Lärmschutzwand"
-        ],
-        "optionsAr": [
-          "مرجيحة ملاعب",
-          "تطوير حضري",
-          "شارع عابر/رئيسي",
-          "جدًار عازل للصوت"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Spielplatzschaukel لعبة أطفال",
-          "Stadtentwicklung التخطيط والتطوير كله",
-          "Durchgangsstraße هذا الشارع نفسه",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Das System mit Anzeigen, das Autofahrern freie Parkplätze zeigt, nennt man ___.",
-        "options": [
-          "Flächenverbrauch",
-          "Beleuchtungskonzept",
-          "Versorgungsnetz",
-          "Parkleitsystem"
-        ],
-        "optionsAr": [
-          "استهلاك المساحات",
-          "مفهوم الإضاءة",
-          "شبكة المرافق",
-          "نظام توجيه الركن"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Flächenverbrauch مساحة البناء",
-          "Beleuchtungskonzept خطة الإنارة",
-          "Versorgungsnetz كهرباء وماء وغاز",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die aktive Einbindung der Menschen in Entscheidungen der Stadt ist die ___.",
-        "options": [
-          "Bürgerbeteiligung",
-          "Verkehrsberuhigung",
-          "Erneuerung",
-          "Erweiterung"
-        ],
-        "optionsAr": [
-          "مشاركة المواطنين",
-          "تهدئة المرور",
-          "التجديد",
-          "التوسعة"
+          "التعاطف",
+          "زمن رد الفعل",
+          "الطلب",
+          "الابتكار"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Verkehrsberuhigung تقليل سرعة وضغط السيارات",
-          "Erneuerung إصلاح وتحديث",
-          "Erweiterung زيادة المساحة"
+          "Reaktionszeit هو زمن رد الفعل",
+          "Nachfrage هو الطلب",
+          "Innovation هو الابتكار"
         ],
         "typ": "wort"
       },
       {
-        "q": "Unser Bezirksamt legt großen Wert ___ eine transparente Stadtplanung.",
+        "q": "Wie schnell jemand auf einen Reiz reagiert, ist seine ___.",
         "options": [
-          "mit",
-          "vor",
-          "aus",
-          "auf"
+          "Reaktionszeit",
+          "Belastung",
+          "Berufsausbildung",
+          "Wissensbeschaffung"
         ],
         "optionsAr": [
-          "مع",
-          "أمام/من",
-          "من (مصدر)",
-          "على (مع Wert legen)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "التعبير الثابت هو Wert legen auf + Akkusativ",
-          "التعبير الثابت هو Wert legen auf + Akkusativ",
-          "التعبير الثابت هو Wert legen auf + Akkusativ",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die alte Spielplatzschaukel soll bald modernisiert ___.",
-        "options": [
-          "haben",
-          "werden",
-          "wird",
-          "worden"
-        ],
-        "optionsAr": [
-          "فعل haben",
-          "تُحدَّث (Passiv + مصدر)",
-          "مضارع",
-          "التصريف الثالث"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden",
-          "",
-          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden",
-          "بعد Modalverb (soll) في المبني للمجهول نضع مصدر werden"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "___ der Erweiterung werden viele neue Straßen beleuchtet.",
-        "options": [
-          "Im Zuge",
-          "Trotzdem",
-          "Sodass",
-          "Obwohl"
-        ],
-        "optionsAr": [
-          "في إطار/ضمن (+ Genitiv)",
-          "مع ذلك",
-          "بحيث",
-          "رغم أن"
+          "زمن رد الفعل",
+          "الضغط",
+          "التدريب المهني",
+          "الوصول للمعرفة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الاسم هنا في Genitiv (der Erweiterung) فالمناسب Im Zuge",
-          "الاسم هنا في Genitiv (der Erweiterung) فالمناسب Im Zuge",
-          "الاسم هنا في Genitiv (der Erweiterung) فالمناسب Im Zuge"
+          "Belastung هو الضغط",
+          "Berufsausbildung هو التدريب",
+          "Wissensbeschaffung هو الوصول للمعرفة"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Was wird nächste Woche auf der Durchgangsstraße gebaut?",
+        "q": "Was bedeutet «eigenständig»?",
         "options": [
-          "Ein neuer Blumenkiosk",
-          "Ein Marktplatzbrunnen",
-          "Eine Stadtteilbibliothek",
-          "Eine neue Lärmschutzwand"
+          "ohne Hilfe anderer",
+          "nur mit Anleitung",
+          "sehr langsam",
+          "sehr teuer"
         ],
         "optionsAr": [
-          "كشك ورد جديد",
-          "نافورة ميدان",
-          "مكتبة حي",
-          "جدًار عازل للصوت جديد"
+          "من غير مساعدة حد",
+          "بس بتوجيه",
+          "بطيء جدًا",
+          "غالي جدًا"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً wird nächste Woche eine neue Lärmschutzwand gebaut",
-          "الحوار قال صراحةً wird nächste Woche eine neue Lärmschutzwand gebaut",
-          "الحوار قال صراحةً wird nächste Woche eine neue Lärmschutzwand gebaut",
-          ""
+          "",
+          "mit Anleitung عكس المعنى",
+          "البطء ليس في المعنى",
+          "السعر ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Ein Beruf, der auch in Zukunft sicher ist, ist ___.",
+        "options": [
+          "zukunftssicher",
+          "umstritten",
+          "anormal",
+          "kursiv"
+        ],
+        "optionsAr": [
+          "مضمون مستقبلًا",
+          "عليه خلاف",
+          "غير طبيعي",
+          "مائل"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "umstritten تعني عليه خلاف",
+          "anormal تعني غير طبيعي",
+          "kursiv تعني مائل"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «Belastung»?",
+        "options": [
+          "eine starke Anforderung",
+          "eine Erholung",
+          "ein Geschenk",
+          "ein Verbot"
+        ],
+        "optionsAr": [
+          "حمل وضغط",
+          "راحة",
+          "هدية",
+          "منع"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Erholung عكس المعنى",
+          "Geschenk ليس في المعنى",
+          "Verbot ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Die Gesamtheit der Berufe und ihrer Regeln nennt man ___.",
+        "options": [
+          "Berufswelt",
+          "Zukunftsvision",
+          "Anonymität",
+          "Nachfrage"
+        ],
+        "optionsAr": [
+          "عالم المهن",
+          "رؤية مستقبلية",
+          "إخفاء الهوية",
+          "الطلب"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Zukunftsvision هي الرؤية",
+          "Anonymität هو إخفاء الهوية",
+          "Nachfrage هو الطلب"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was bezweifelt B.?",
+        "options": [
+          "dass ein Roboter Empathie zeigen kann",
+          "dass der Roboter funktioniert",
+          "dass es Personal gibt",
+          "dass das Krankenhaus zahlt"
+        ],
+        "optionsAr": [
+          "إن الروبوت يقدر يظهر تعاطف",
+          "إن الروبوت بيشتغل",
+          "إن فيه فريق عمل",
+          "إن المستشفى بتدفع"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الوظيفة ليست موضع الشك",
+          "الفريق لم يُذكر بهذا المعنى",
+          "الدفع لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was suchen die Stadtteilbibliothek und das Stadtarchiv gemeinsam?",
+        "q": "Im ersten Dialog: Wann ist der Roboter laut A. einsetzbar?",
         "options": [
-          "Einen zentralen Veranstaltungsort",
-          "Einen neuen Nachbarschaftsgarten",
-          "Ein Parkleitsystem",
-          "Ein Beleuchtungskonzept"
+          "in der Nacht",
+          "am Morgen",
+          "nur am Wochenende",
+          "gar nicht"
         ],
         "optionsAr": [
-          "مكان فعاليات مركزي",
-          "جنينة جيران جديدة",
-          "نظام توجيه ركن",
-          "خطة إضاءة"
+          "في الليل",
+          "في الصباح",
+          "في الويكند بس",
+          "ولا مرة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً nach einem zentralen Veranstaltungsort",
-          "الحوار قال صراحةً nach einem zentralen Veranstaltungsort",
-          "الحوار قال صراحةً nach einem zentralen Veranstaltungsort"
+          "الصباح لم يُذكر",
+          "الويكند لم يُذكر",
+          "الحوار يقول في الليل"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'entstehen'?",
+        "q": "Im zweiten Dialog: Welcher Bereich wird laut B. gebraucht?",
         "options": [
-          "entstehen",
-          "entsteht",
-          "entstehe",
-          "entstehst"
+          "der IT-Bereich",
+          "der Tourismus",
+          "die Landwirtschaft",
+          "die Mode"
         ],
         "optionsAr": [
-          "ننشأ (نحن)",
-          "ينشأ (هو)",
-          "أنشأ (أنا)",
-          "تنشأ (أنت)"
+          "مجال تكنولوجيا المعلومات",
+          "السياحة",
+          "الزراعة",
+          "الموضة"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف wir/sie",
           "",
-          "هذا تصريف ich",
-          "هذا تصريف du"
+          "السياحة لم تُذكر",
+          "الزراعة لم تُذكر",
+          "الموضة لم تُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was ist laut B. wichtiger als ein großer Name?",
+        "options": [
+          "ein Ausbildungsangebot mit guter Betreuung",
+          "ein hohes Gehalt",
+          "ein kurzer Weg zur Arbeit",
+          "ein großes Büro"
+        ],
+        "optionsAr": [
+          "عرض تدريب فيه متابعة كويسة",
+          "راتب عالي",
+          "طريق قصير للشغل",
+          "مكتب كبير"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الراتب لم يُذكر",
+          "الطريق لم يُذكر",
+          "المكتب لم يُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
