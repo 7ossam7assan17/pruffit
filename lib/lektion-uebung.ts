@@ -75,7 +75,7 @@ const ZUORDNUNG: Record<string, { hoeren?: string; schreiben?: string }> = {
   "b2-01": { hoeren: "x4-b2-2", schreiben: "m2-b2s2" },
   "b2-02": { hoeren: "x4-b2-3", schreiben: "gb-s-b2-16" },
   "b2-03": { hoeren: "gb-h-b2-13", schreiben: "gb-s-b2-26" },
-  "b2-04": { schreiben: "gb-s-b2-02" },
+  "b2-04": { hoeren: "gb-h-b2-11", schreiben: "gb-s-b2-27" },
   "b2-05": { schreiben: "gb-s-b2-18" },
   "b2-06": { schreiben: "gb-s-b2-24" },
   "b2-07": { hoeren: "x3-b2-3", schreiben: "gb-s-b2-11" },
