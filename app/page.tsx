@@ -78,6 +78,14 @@ export default async function HomePage() {
           <figcaption>{hero.caption}</figcaption>
         </figure>
 
+        <Link
+          href="/stunde"
+          className="mb-3 flex items-center justify-between rounded-2xl bg-[var(--ink)] px-4 py-3 text-white"
+        >
+          <span className="text-sm font-bold">حصة النهاردة مع فراو ليل</span>
+          <span className="text-xs opacity-80">شرح ← سؤال ← تصحيح</span>
+        </Link>
+
         <ContinueCard className="mb-3" />
         <PlanCard />
 

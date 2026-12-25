@@ -58,7 +58,9 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
     // vocabulary, then reading, listening and writing, each on its own lesson.
     const reihenfolge: Record<Skill, number> = { grammatik: 0, wortschatz: 1, lesen: 2, hoeren: 3, schreiben: 4 };
     const stelle = skill ? reihenfolge[skill] : 0;
-    const lektion = lektionen[stelle % lektionen.length];
+    // A session moves on day by day, so tomorrow is not the same lesson again.
+    const tag = Math.floor(Date.now() / 86400000);
+    const lektion = lektionen[(stelle + tag) % lektionen.length];
     const raus: Schritt[] = [{ art: "erklaerung", lektion }];
     for (const frage of lektion.fragen.slice(0, FRAGEN_JE_HASSE)) {
       raus.push({ art: "frage", frage, lektion });
@@ -190,6 +192,16 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
   const nummer = schritte.slice(0, schritt + 1).filter((s) => s.art === "frage").length;
   const fortschritt = Math.round(((nummer - (geprueft ? 0 : 1)) / Math.max(1, gesamt)) * 100);
 
+  const fehlerTyp = (): "bedeutung" | "konjugation" | "fall" | "artikel" | "wortstellung" | "sonstiges" => {
+    const q = frage.q.toLowerCase();
+    if (q.includes("was bedeutet") || q.includes("bedeutet")) return "bedeutung";
+    if (q.includes("konjugier") || q.includes("verb")) return "konjugation";
+    if (q.includes("artikel") || q.includes("der/die/das")) return "artikel";
+    if (q.includes("fall") || q.includes("akkusativ") || q.includes("dativ")) return "fall";
+    if (q.includes("satz") || q.includes("stellung") || q.includes("reihenfolge")) return "wortstellung";
+    return "sonstiges";
+  };
+
   const korrektur = () => {
     if (gewaehlt === null) return "";
     if (gewaehlt === frage.correct) {
@@ -263,7 +275,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
                 topic: frage.thema,
                 correct: korrekt,
                 ms: Date.now() - start,
-                errorType: "bedeutung",
+                errorType: fehlerTyp(),
               });
               setStart(Date.now());
             }}
