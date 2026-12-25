@@ -110,5 +110,5 @@ export function naechsteLektion(lektion: KursLektion): KursLektion | undefined {
 }
 
 export function zielVon(lektion: KursLektion): string {
-  return `تتعلّم ${lektion.kern.length + lektion.extra.length} كلمة عن «${lektion.titelAr}» وتستعملها في حوار، وتفهم القاعدة التي في الشرح.`;
+  return `${lektion.kern.length + lektion.extra.length} كلمة، وحوار، وقاعدة.`;
 }

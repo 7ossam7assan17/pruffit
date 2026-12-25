@@ -36,14 +36,9 @@ export default function PreiseClient() {
   return (
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
       <PageIntro
-        kicker="PREISE"
         title="الباقات"
         lead="تدريب مجاني من غير حساب، واشتراك واحد لـ3 شهور بفودافون كاش."
       />
-      <p className="text-sm leading-7 text-slate-600">
-        المجاني: القاموس (20 بحث في اليوم)، بطاقات الكلمات بالصور (موضوعين)، الاستماع (نصين)، القراءة
-        والجرامر وبناء الجملة من غير حد، و3 تصحيحات كتابة في اليوم.
-      </p>
 
       {subscribed && (
         <p className="mt-4 rounded-xl bg-[var(--icon-bg)] p-4 text-sm text-[var(--green)]">
