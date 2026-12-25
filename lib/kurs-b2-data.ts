@@ -1383,477 +1383,457 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-04",
-    "slug": "b2-04-behoerden-und-dokumente-2",
+    "slug": "b2-04-sprich-mit-mir-2",
     "nummer": 4,
-    "titelAr": "الجهات الرسمية والأوراق (2)",
-    "titelDe": "Behörden und Dokumente (2)",
+    "titelAr": "تحدّث معي (٢)",
+    "titelDe": "Sprich mit mir! (2)",
     "kern": [
-      "Einspruchsfrist",
-      "Amtsleiter",
-      "Niederlassungserlaubnis",
-      "Ausländerbehörde",
-      "Wohnungsgeberbestätigung",
-      "Personalausweisnummer",
-      "Steueridentifikationsnummer",
-      "Wohnsitzanmeldung",
-      "Abmeldebescheinigung",
-      "Abteilungsstempel",
-      "Aktennotiz",
-      "Amtsblatt",
-      "Amtsgericht",
-      "Amtshandlung",
-      "Antragsannahme",
-      "Antragseingang",
-      "Antragsnummer",
-      "Aufenthaltskarte",
-      "Auskunftspflicht",
-      "Bearbeitungsnummer"
+      "Kritik",
+      "Vorwurf",
+      "Ich-Botschaft",
+      "hinhören",
+      "Konsens",
+      "konstruktiv",
+      "destruktiv",
+      "Konfliktlösung",
+      "Unstimmigkeit",
+      "Schwäche",
+      "auslösen",
+      "hinnehmen",
+      "Spielraum",
+      "Rücksicht",
+      "berücksichtigen",
+      "verlangen",
+      "auffordern",
+      "Resümee",
+      "Druck",
+      "hitzig"
     ],
     "extra": [
-      "Behördengang",
-      "Belegexemplar",
-      "Bescheiddatum",
-      "Bürgerdialog",
-      "Eigentumsnachweis",
-      "Einbürgerungstest",
-      "Einkommensnachweis",
-      "Einsichtnahme",
-      "Finanzamt",
-      "Gebührenfreiheit"
+      "Mitleid",
+      "Verbesserung",
+      "Aufgabenteilung",
+      "Erledigung",
+      "erzeugen",
+      "blamieren",
+      "hektisch",
+      "Probe",
+      "Seminar",
+      "Ausgang"
     ],
     "dialoge": [
       {
-        "titelDe": "Behörden und Dokumente (2)",
-        "titelAr": "الحوار ١ — الاعتراض",
+        "titelDe": "Kritik im Team",
+        "titelAr": "الحوار ١ — النقد داخل الفريق",
         "bild": "/szenen/b2-04a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Mein Behördengang zur Ausländerbehörde hat gestern fast den ganzen Vormittag gedauert.",
-          "ar": "استغرق مشواري إلى مكتب الأجانب أمس الصباح كله تقريبًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Konntest du deinen Antrag für die Niederlassungserlaubnis wenigstens abgeben?",
-          "ar": "استطعت على الأقل أن تسلم طلبك للإقامة الدائمة؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Ja, die Antragsannahme hat mir sofort eine Bearbeitungsnummer und den Antragseingang bestätigt.",
-          "ar": "نعم، قسم استلام الطلبات أكّد لي فورًا رقم المعالجة وتاريخ استلام الطلب."
-        },
-        {
-          "speaker": "B",
-          "de": "Hast du auch die Wohnungsgeberbestätigung und den Einkommensnachweis dabei gehabt?",
-          "ar": "هل كان معك أيضًا إقرار صاحب السكن وإثبات الدخل؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Selbstverständlich! Ohne die Steueridentifikationsnummer und die Personalausweisnummer wäre nichts bearbeitet worden.",
-          "ar": "بالتأكيد! من غير الرقم الضريبي ورقم البطاقة الشخصية لم يكن هناك شيء سيُعالج."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt, die Behörde hat ja eine Auskunftspflicht, aber ohne vollständige Unterlagen droht die Einspruchsfrist.",
-          "ar": "صح، المصلحة عليها فعلاً واجب الإفصاح، لكن من غير ورق كامل قد تحتاج إلى متابعة مهلة الاعتراض."
-        },
-        {
-          "speaker": "A",
-          "de": "Sobald meine neue Aufenthaltskarte fertig ist, muss ich noch beim Finanzamt vorsprechen.",
-          "ar": "أول ما تجهز بطاقة الإقامة الجديدة، يجب أيضًا أن أمرّ على مصلحة الضرائب."
-        },
-        {
-          "speaker": "B",
-          "de": "Mein Bekannter hat gerade erst den Einbürgerungstest bestanden und sich über die Gebührenfreiheit gefreut.",
-          "ar": "أحد معارفي نجح للتو في اختبار الجنسية وفرح بالإعفاء من الرسوم."
-        },
-        {
-          "speaker": "A",
-          "de": "Hat er denn schon einen Eigentumsnachweis oder braucht er noch eine Abmeldebescheinigung?",
-          "ar": "حسنًا، هل معه إثبات ملكية أم ما زال يحتاج إلى شهادة إلغاء قيد السكن؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Abmeldebescheinigung bekam er schon mit dem Abteilungsstempel, sodass alles im Amtsblatt registriert wurde.",
-          "ar": "شهادة إلغاء القيد أخذها بالفعل بختم القسم، بحيث إن كل شيء سُجّل في الجريدة الرسمية."
-        },
-        {
-          "speaker": "A",
-          "de": "Perfekt! Dann machen wir uns eine kurze Aktennotiz mit dem Bescheiddatum, damit nichts verloren geht.",
-          "ar": "ممتاز! إذن نكتب ملاحظة ملف قصيرة تحمل تاريخ القرار حتى لا يضيع شيء."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich muss dir etwas sagen, ohne dass es wie ein Vorwurf klingt: Die letzte Aufgabe ist liegen geblieben.",
+            "ar": "لازم أقولك حاجة، من غير ما تبان كأنها لوم: المهمة الأخيرة فضلت من غير تنفيذ."
+          },
+          {
+            "speaker": "B",
+            "de": "Ich höre zu. Sag mir bitte genau, was dich gestört hat.",
+            "ar": "أنا سامعك. قول لي بالضبط إيه اللي ضايقك."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich formuliere es als Ich-Botschaft: Ich brauche die Ergebnisse früher, weil ich sonst unter Druck arbeite.",
+            "ar": "هصيغها كرسالة بصيغة المتكلم: أنا محتاج النتائج أبكر، لأنني بغير ذلك أعمل تحت ضغط."
+          },
+          {
+            "speaker": "B",
+            "de": "Das verstehe ich. War meine Kritik am Projektplan für dich destruktiv?",
+            "ar": "أنا فاهم ده. هل كان نقدي لخطة المشروع هدّامًا بالنسبة لك؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Nein, aber sie kam hitzig an. Konstruktiv wird sie erst, wenn wir über die Lösung sprechen und nicht über den Fehler.",
+            "ar": "لا، لكنها وصلتني بحدة. تصبح بنّاءة فقط حين نتكلم عن الحل لا عن الخطأ."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann lass uns die Aufgabenteilung neu machen. Ich verlange nicht, dass du alles allein trägst.",
+            "ar": "إذن لنُعِد توزيع المهام. أنا لا أطالبك بأن تحمل كل شيء وحدك."
+          },
+          {
+            "speaker": "A",
+            "de": "Gut. Und ich fordere dich auf, früher Bescheid zu geben, wenn etwas nicht fertig wird.",
+            "ar": "طيب. وأنا أطلب منك أن تخبرني أبكر إذا لم تكن مهمة ما ستُنجز."
+          },
+          {
+            "speaker": "B",
+            "de": "Abgemacht. Mein Resümee: offen reden, aber sachlich bleiben.",
+            "ar": "اتفقنا. خلاصة الأمر عندي: نتكلم بصراحة، لكن بلا حدة."
+          }
         ]
       },
       {
-        "titelDe": "Der Widerspruch",
-        "titelAr": "الحوار ٢ — الاعتراض على قرار",
+        "titelDe": "Ein Gespräch in der Pause",
+        "titelAr": "الحوار ٢ — حديث في الاستراحة",
         "bild": "/szenen/b2-04b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Sie möchten Widerspruch einlegen?",
-          "ar": "حضرتك تريد أن تعترض؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, die Entscheidung ist für mich nicht nachvollziehbar.",
-          "ar": "نعم، القرار غير مفهوم بالنسبة لي."
-        },
-        {
-          "speaker": "A",
-          "de": "Haben Sie die Begründung schriftlich?",
-          "ar": "هل معك الأسباب مكتوبة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, mit allen Nachweisen.",
-          "ar": "نعم، مع كل المستندات."
-        },
-        {
-          "speaker": "A",
-          "de": "Dann gilt eine Frist von einem Monat.",
-          "ar": "يبقى المدة شهر."
-        },
-        {
-          "speaker": "B",
-          "de": "Und was passiert in der Zeit?",
-          "ar": "وماذا يحدث في هذه الفترة؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Der Bescheid bleibt vorläufig gültig.",
-          "ar": "القرار يفضل ساري مؤقتاً."
-        },
-        {
-          "speaker": "B",
-          "de": "Danke, das hilft mir weiter.",
-          "ar": "شكرًا، هذا يساعدني."
-        },
+          {
+            "speaker": "A",
+            "de": "Im Seminar gab es eine hitzige Diskussion. Am Ende hatten wir keinen Konsens.",
+            "ar": "في الحلقة كان فيه نقاش حاد. وفي النهاية لم نصل إلى توافق."
+          },
+          {
+            "speaker": "B",
+            "de": "Woran lag es? An der Sache oder an den Personen?",
+            "ar": "فيمَ كان الخلاف؟ في الموضوع أم في الأشخاص؟"
+          },
+          {
+            "speaker": "A",
+            "de": "An einer kleinen Unstimmigkeit, die einen großen Streit ausgelöst hat.",
+            "ar": "في خلاف صغير أطلق خلافًا كبيرًا."
+          },
+          {
+            "speaker": "B",
+            "de": "Das passiert, wenn niemand hinhört. Man muss die Schwäche des anderen nicht hinnehmen, aber man kann sie berücksichtigen.",
+            "ar": "ده بيحصل لما مفيش حد يسمع فعلًا. مش لازم تقبل ضعف الآخر، لكن يمكنك أن تراعيه."
+          },
+          {
+            "speaker": "A",
+            "de": "Genau. Und Rücksicht heißt nicht, dass man alles hinnimmt, was verlangt wird.",
+            "ar": "بالضبط. والمراعاة لا تعني أن تقبل كل ما يُطلب منك."
+          },
+          {
+            "speaker": "B",
+            "de": "Wie ist der Ausgang? Gibt es noch Spielraum für eine Konfliktlösung?",
+            "ar": "وإيه النتيجة؟ لسه فيه مجال لحل الخلاف؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Ja. Wir treffen uns vor der Probe und sprechen ruhig, ohne Vorwürfe.",
+            "ar": "نعم. هنلتقي قبل البروفة ونتكلم بهدوء، من غير لوم."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "في المبني للمجهول مع Konjunktiv II في الماضي (wäre ... worden) نعبّر عن نتيجة افتراضية لم تحدث.",
+        "punktAr": "الجملة الثانوية مع damit (لكي) وohne dass (من دون أن) تعبّر عن الهدف أو عن غياب أمر متوقع، والفعل المتصرف في آخرها.",
         "beispiele": [
           {
-            "de": "Ohne Einkommensnachweis wäre der Antrag abgelehnt worden.",
-            "ar": "من غير إثبات دخل كان الطلب سيُرفض."
+            "de": "Ich sage es dir offen, ohne dass es wie ein Vorwurf klingt.",
+            "ar": "أقولها لك بصراحة، من دون أن تبدو كأنها لوم."
           },
           {
-            "de": "Ohne Stempel wäre das Dokument nicht akzeptiert worden.",
-            "ar": "من غير الختم لم يكن المستند سيُقبل."
+            "de": "Wir sprechen über die Lösung, damit der Streit nicht größer wird.",
+            "ar": "نتكلم عن الحل حتى لا يكبر الخلاف."
           }
         ]
       },
       {
-        "punktAr": "الأسماء المركبة في لغة المكاتب دائمًا تأخذ أداة الكلمة الأخيرة: die Wohnungsgeberbestätigung، der Einkommensnachweis.",
+        "punktAr": "الفعل lassen في تركيب lassen + مصدر يعني «يدع / يجعل»، ويُستخدم كثيرًا في الكلام عن التعامل مع الآخرين.",
         "beispiele": [
           {
-            "de": "Die Ausländerbehörde prüft die Aufenthaltskarte.",
-            "ar": "مصلحة الأجانب تفحص بطاقة الإقامة."
+            "de": "Lass mich bitte ausreden, bevor du antwortest.",
+            "ar": "دعني أكمل كلامي من فضلك قبل أن ترد."
           },
           {
-            "de": "Der Eigentumsnachweis liegt beim Amtsgericht.",
-            "ar": "إثبات الملكية موجود في المحكمة الابتدائية."
+            "de": "Diese Bemerkung lässt sich auch freundlicher sagen.",
+            "ar": "يمكن قول هذه الملاحظة بشكل ألطف أيضًا."
           }
         ]
       },
       {
-        "punktAr": "حرف الجر ohne يأخذ Akkusativ ولا نضع معه أداة نكرة غالبًا.",
+        "punktAr": "الأسماء المؤنثة المنتهية بـ -ung و-heit و-keit و-schaft تأخذ أداة die دائمًا، وهي شائعة جدًا في لغة النقد والإدارة.",
         "beispiele": [
           {
-            "de": "Ohne Bearbeitungsnummer ist eine Nachfrage schwierig.",
-            "ar": "من غير رقم معالجة الاستفسار صعب."
+            "de": "Die Verbesserung der Aufgabenteilung braucht Zeit.",
+            "ar": "تحسين توزيع المهام يحتاج وقتًا."
           },
           {
-            "de": "Ohne Abteilungsstempel gilt die Kopie nicht.",
-            "ar": "من غير ختم القسم النسخة غير سارية."
+            "de": "Seine Schwäche ist nicht die Erledigung, sondern die Planung.",
+            "ar": "ضعفه ليس في التنفيذ، بل في التخطيط."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Behördengang (زيارة/مشوار لمصلحة حكومية) وAmtshandlung (إجراء رسمي) وEinsichtnahme (الاطلاع على الملف).",
+        "punktAr": "المبني للمجهول مع الفاعل المذكور بـ von يُستخدم حين يكون الفاعل معروفًا لكن الحدث أهم، ويُبنى بـ werden + Partizip II.",
         "beispiele": [
           {
-            "de": "Die Einsichtnahme in die Akte ist erlaubt.",
-            "ar": "الاطلاع على الملف مسموح."
+            "de": "Der Streit wurde von einer kleinen Unstimmigkeit ausgelöst.",
+            "ar": "الخلاف أطلقه اختلاف صغير."
           },
           {
-            "de": "Der Amtsleiter unterschreibt die Amtshandlung.",
-            "ar": "رئيس المصلحة يوقّع الإجراء الرسمي."
+            "de": "Im Team wird offen über Fehler gesprochen.",
+            "ar": "في الفريق يُتحدث عن الأخطاء بصراحة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "bestätigen",
-        "ich": "bestätige",
-        "du": "bestätigst",
-        "er": "bestätigt",
-        "wir": "bestätigen",
-        "ihr": "bestätigt",
-        "sie": "bestätigen"
+        "verb": "hinhören",
+        "ich": "höre hin",
+        "du": "hörst hin",
+        "er": "hört hin",
+        "wir": "hören hin",
+        "ihr": "hört hin",
+        "sie": "hören hin"
       },
       {
-        "verb": "vorsprechen",
-        "ich": "spreche vor",
-        "du": "sprichst vor",
-        "er": "spricht vor",
-        "wir": "sprechen vor",
-        "ihr": "sprecht vor",
-        "sie": "sprechen vor"
+        "verb": "berücksichtigen",
+        "ich": "berücksichtige",
+        "du": "berücksichtigst",
+        "er": "berücksichtigt",
+        "wir": "berücksichtigen",
+        "ihr": "berücksichtigt",
+        "sie": "berücksichtigen"
       },
       {
-        "verb": "bearbeiten",
-        "ich": "bearbeite",
-        "du": "bearbeitest",
-        "er": "bearbeitet",
-        "wir": "bearbeiten",
-        "ihr": "bearbeitet",
-        "sie": "bearbeiten"
+        "verb": "verlangen",
+        "ich": "verlange",
+        "du": "verlangst",
+        "er": "verlangt",
+        "wir": "verlangen",
+        "ihr": "verlangt",
+        "sie": "verlangen"
       },
       {
-        "verb": "drohen",
-        "ich": "drohe",
-        "du": "drohst",
-        "er": "droht",
-        "wir": "drohen",
-        "ihr": "droht",
-        "sie": "drohen"
+        "verb": "auslösen",
+        "ich": "löse aus",
+        "du": "löst aus",
+        "er": "löst aus",
+        "wir": "lösen aus",
+        "ihr": "löst aus",
+        "sie": "lösen aus"
       }
     ],
     "fragen": [
       {
-        "q": "Das Dokument vom Vermieter, das man für die Wohnsitzanmeldung braucht, heißt ___.",
+        "q": "Eine Rückmeldung, die einen Fehler benennt, ohne den anderen anzugreifen, ist ___.",
         "options": [
-          "Abmeldebescheinigung",
-          "Gebührenfreiheit",
-          "Niederlassungserlaubnis",
-          "Wohnungsgeberbestätigung"
+          "destruktiv",
+          "konstruktiv",
+          "hitzig",
+          "hektisch"
         ],
         "optionsAr": [
-          "شهادة إلغاء التسجيل",
-          "الإعفاء من الرسوم",
-          "الإقامة الدائمة",
-          "إقرار صاحب السكن"
+          "هدّام",
+          "بنّاء",
+          "حاد",
+          "متعجل"
         ],
-        "correct": 3,
+        "correct": 1,
         "whyWrong": [
-          "Abmeldebescheinigung لما تعزل وتلغي سكنك",
-          "Gebührenfreiheit تعني بدون رسوم",
-          "Niederlassungserlaubnis هي إقامة دائمة",
-          ""
+          "destruktiv هو العكس تمامًا",
+          "",
+          "hitzig تصف حدة النقاش لا بناء النقد",
+          "hektisch تصف السرعة والتوتر"
         ],
         "typ": "wort"
       },
       {
-        "q": "Welche Prüfung macht man in Deutschland, wenn man die Staatsbürgerschaft beantragt?",
+        "q": "Wer sagt «Ich brauche mehr Zeit», benutzt eine ___.",
         "options": [
-          "Einsichtnahme",
-          "Bürgerdialog",
-          "Einkommensnachweis",
-          "Einbürgerungstest"
+          "Ich-Botschaft",
+          "Unstimmigkeit",
+          "Aufgabenteilung",
+          "Probe"
         ],
         "optionsAr": [
-          "الاطلاع على الملف",
-          "حوار المواطنين",
-          "إثبات الدخل",
-          "اختبار التجنيس"
+          "رسالة بصيغة المتكلم",
+          "خلاف",
+          "توزيع المهام",
+          "بروفة"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Einsichtnahme لقراءة ملف رسمي",
-          "Bürgerdialog هذا لقاء عام مع المسؤولين",
-          "Einkommensnachweis لإثبات المرتب",
-          ""
+          "",
+          "Unstimmigkeit هي الخلاف نفسه",
+          "Aufgabenteilung تخص توزيع العمل",
+          "Probe هي البروفة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Welche Behörde ist für Steuern zuständig?",
+        "q": "Wenn zwei Seiten am Ende dasselbe wollen, finden sie einen ___.",
         "options": [
-          "die Ausländerbehörde",
-          "das Finanzamt",
-          "das Amtsgericht",
-          "das Amtsblatt"
+          "Vorwurf",
+          "Konsens",
+          "Druck",
+          "Schwäche"
         ],
         "optionsAr": [
-          "مصلحة الأجانب",
-          "مصلحة الضرائب",
-          "المحكمة الابتدائية",
-          "الجريدة الرسمية"
+          "لوم",
+          "توافق",
+          "ضغط",
+          "ضعف"
         ],
         "correct": 1,
         "whyWrong": [
-          "Ausländerbehörde للإقامات والأجانب",
+          "Vorwurf هو اللوم ويعمّق الخلاف",
           "",
-          "Amtsgericht هي محكمة لا ضرائب",
-          "Amtsblatt هي نشرة/جريدة رسمية"
+          "Druck هو الضغط",
+          "Schwäche هي الضعف"
         ],
         "typ": "wort"
       },
       {
-        "q": "Eine kurze schriftliche Notiz für die Unterlagen heißt ___.",
+        "q": "Wer einem anderen bewusst zuhört, statt nur zu warten, bis er reden kann, ___.",
         "options": [
-          "Abteilungsstempel",
-          "Aktennotiz",
-          "Ausländerbehörde",
-          "Antragsnummer"
+          "hört hin",
+          "nimmt hin",
+          "löst aus",
+          "verlangt"
         ],
         "optionsAr": [
-          "ختم القسم",
-          "ملاحظة ملف",
-          "مصلحة الأجانب",
-          "رقم الطلب"
+          "يُصغي بانتباه",
+          "يقبل/يتحمل",
+          "يُطلق/يسبب",
+          "يطالب"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "Abteilungsstempel هذا الختم الرسمي",
           "",
-          "Ausländerbehörde هذا المكان نفسه",
-          "Antragsnummer رقم تعريفي لا ملاحظة"
+          "hinnehmen تعني القبول أو التحمل",
+          "auslösen تعني التسبب",
+          "verlangen تعني المطالبة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Ohne vollständige Unterlagen ___ der Antrag nicht bearbeitet worden.",
+        "q": "Was bedeutet «Rücksicht nehmen»?",
         "options": [
-          "würde",
-          "wäre",
-          "hatte",
-          "wurde"
+          "auf die Lage des anderen achten",
+          "den anderen kritisieren",
+          "schneller arbeiten",
+          "eine Pause machen"
         ],
         "optionsAr": [
-          "Konj. II مضارع",
-          "كان سيُعالَج (Konj. II ماضي)",
-          "فعل haben",
-          "Passiv ماضي عادي"
+          "أن تراعي حال الآخر",
+          "أن تنتقد الآخر",
+          "أن تعمل أسرع",
+          "أن تأخذ استراحة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "هذا عكس المعنى",
+          "السرعة ليست في المعنى",
+          "الاستراحة لا علاقة لها"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Ein Gespräch, das sehr laut und schnell geführt wird, ist ___.",
+        "options": [
+          "hitzig",
+          "sachlich",
+          "geduldig",
+          "eindeutig"
+        ],
+        "optionsAr": [
+          "حاد",
+          "موضوعي",
+          "صبور",
+          "واضح"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "sachlich تعني هادئًا موضوعيًا وهو العكس",
+          "geduldig تعني صبورًا",
+          "eindeutig تعني واضح الدلالة"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Wie formuliert A. das Problem?",
+        "options": [
+          "als Vorwurf an B.",
+          "als Ich-Botschaft über den eigenen Bedarf",
+          "als Befehl",
+          "als Witz"
+        ],
+        "optionsAr": [
+          "كلوم موجّه لـB",
+          "كرسالة بصيغة المتكلم عن حاجته",
+          "كأمر",
+          "كنكتة"
         ],
         "correct": 1,
         "whyWrong": [
-          "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
+          "A. يقول صراحة إنها ليست لومًا",
           "",
-          "مع worden في جملة شرطية غير حقيقية نستخدم wäre",
-          "würde + worden خطأ"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die Bearbeitungsnummer ist wichtig, ___ man später nachfragen kann.",
-        "options": [
-          "trotzdem",
-          "deshalb",
-          "obwohl",
-          "damit"
-        ],
-        "optionsAr": [
-          "مع ذلك",
-          "لهذا",
-          "رغم أن",
-          "لكي"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "damit للغرض وتؤدي بالفعل إلى آخر الجملة",
-          "damit للغرض وتؤدي بالفعل إلى آخر الجملة",
-          "deshalb وtrotzdem يأتيان في جملة رئيسية",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Der Stempel wurde auf das Dokument ___ dem Amtsleiter gesetzt.",
-        "options": [
-          "aus",
-          "mit",
-          "von",
-          "bei"
-        ],
-        "optionsAr": [
-          "من (مصدر)",
-          "مع",
-          "من قِبل (Passiv)",
-          "عند"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "mit للوسيلة لا الفاعل العاقل",
-          "في المبني للمجهول الفاعل العاقل يأخذ von + Dativ",
-          "",
-          "في المبني للمجهول الفاعل العاقل يأخذ von + Dativ"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Was bestätigte die Antragsannahme sofort?",
-        "options": [
-          "Den Einbürgerungstest",
-          "Bearbeitungsnummer und Antragseingang",
-          "Die Gebührenfreiheit",
-          "Das Amtsgericht"
-        ],
-        "optionsAr": [
-          "اختبار التجنيس",
-          "رقم المعالجة وتاريخ استلام الطلب",
-          "الإعفاء من الرسوم",
-          "المحكمة الابتدائية"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B",
-          "",
-          "لم تُذكر المحكمة في الحوار",
-          "اختبار التجنيس والإعفاء كانا إلى معرفة الشخص B"
+          "لم يستخدم صيغة الأمر",
+          "لم يُذكر أي مزاح"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wohin muss Person A gehen, sobald die Aufenthaltskarte fertig ist?",
+        "q": "Im ersten Dialog: Was fordert A. von B.?",
         "options": [
-          "Zum Amtsgericht",
-          "Zum Finanzamt",
-          "Zur Schule",
-          "Zur Polizei"
+          "früher Bescheid zu geben",
+          "die Aufgabe allein zu machen",
+          "das Team zu verlassen",
+          "mehr Geld"
         ],
         "optionsAr": [
-          "للمحكمة الابتدائية",
-          "لمصلحة الضرائب",
-          "للمدرسة",
-          "للشرطة"
+          "أن يخبره أبكر",
+          "أن ينجز المهمة وحده",
+          "أن يترك الفريق",
+          "مالًا أكثر"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً beim Finanzamt vorsprechen",
           "",
-          "الثلاثة الآخرون لم يُذكروا",
-          "الحوار قال صراحةً beim Finanzamt vorsprechen"
+          "B. يقول إنه لا يطلب ذلك",
+          "لم يُذكر ترك الفريق",
+          "المال لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'vorsprechen' im Präsens?",
+        "q": "Im zweiten Dialog: Was hat den großen Streit ausgelöst?",
         "options": [
-          "spreche vor",
-          "sprecht vor",
-          "spricht vor",
-          "sprichst vor"
+          "eine kleine Unstimmigkeit",
+          "ein falscher Termin",
+          "ein technisches Problem",
+          "ein neues Seminar"
         ],
         "optionsAr": [
-          "أتحدث (أنا)",
-          "تتحدثون (أنتم)",
-          "يحضر/يتحدث (هو)",
-          "تتحدث (أنت)"
+          "خلاف صغير",
+          "موعد خاطئ",
+          "مشكلة تقنية",
+          "حلقة جديدة"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف ich",
-          "مع er يتغير حرف العلة من e إلى i",
           "",
-          "هذا تصريف du"
+          "المواعيد لم تُذكر",
+          "لم يُذكر أي عطل",
+          "الحلقة كانت المكان لا السبب"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wie wollen sie den Konflikt lösen?",
+        "options": [
+          "sie sprechen ruhig vor der Probe, ohne Vorwürfe",
+          "sie schweigen bis morgen",
+          "sie fragen den Chef",
+          "sie schreiben eine Beschwerde"
+        ],
+        "optionsAr": [
+          "يتكلمان بهدوء قبل البروفة من غير لوم",
+          "يصمتان إلى الغد",
+          "يسألان المدير",
+          "يكتبان شكوى"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الصمت لم يُذكر",
+          "المدير لم يُذكر",
+          "الشكوى لم تُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
