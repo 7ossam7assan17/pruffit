@@ -1,0 +1,33 @@
+// Chapter 1 of Netzwerk neu A2: jobs, family and the first days in a course,
+// from that chapter's glossary.
+import type { Wortbild } from "./wortbilder-data";
+
+export const WORTBILDER_A2_KAPITEL1: Wortbild[] = [
+  { id: "a2-bankkauffrau", wort: "Bankkauffrau", artikel: "die", plural: "Bankkauffrauen", arabisch: "موظفة بنك", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Sie ist gelernte Bankkauffrau.", beispielAr: "هي موظفة بنك مدرَّبة." },
+  { id: "a2-bankkaufmann", wort: "Bankkaufmann", artikel: "der", plural: "Bankkaufleute", arabisch: "موظف بنك", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Er arbeitet als Bankkaufmann in der Filiale.", beispielAr: "هو يعمل موظف بنك في الفرع." },
+  { id: "a2-fliessend", wort: "fließend", arabisch: "بطلاقة", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Sie spricht fließend Deutsch.", beispielAr: "هي تتكلم الألمانية بطلاقة." },
+  { id: "a2-geschieden", wort: "geschieden", arabisch: "مطلَّق", niveau: "A2", thema: "familie", icon: "person", beispiel: "Meine Eltern sind seit zwei Jahren geschieden.", beispielAr: "والداي مطلَّقان منذ سنتين." },
+  { id: "a2-stadtzentrum", wort: "Stadtzentrum", artikel: "das", plural: "Stadtzentren", arabisch: "وسط المدينة", niveau: "A2", thema: "stadt", icon: "stadt", beispiel: "Die Wohnung liegt im Stadtzentrum.", beispielAr: "الشقة في وسط المدينة." },
+  { id: "a2-anmelden", wort: "anmelden", arabisch: "يسجّل", niveau: "A2", thema: "amt", icon: "amt", beispiel: "Ich melde mich für den Kurs an.", beispielAr: "أسجّل نفسي في الدورة." },
+  { id: "a2-biologie", wort: "Biologie", artikel: "die", plural: "-", arabisch: "علم الأحياء", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Biologie war mein Lieblingsfach.", beispielAr: "علم الأحياء كان مادتي المفضلة." },
+  { id: "a2-mathematik", wort: "Mathematik", artikel: "die", plural: "-", arabisch: "رياضيات", niveau: "A2", thema: "schule", icon: "stift", beispiel: "In Mathematik war er immer gut.", beispielAr: "كان دائمًا جيدًا في الرياضيات." },
+  { id: "a2-weitersuchen", wort: "weitersuchen", arabisch: "يواصل البحث", niveau: "A2", thema: "arbeit", icon: "frage", beispiel: "Ich suche noch weiter nach einer Wohnung.", beispielAr: "ما زلت أواصل البحث عن شقة." },
+  { id: "a2-zusammenleben", wort: "zusammenleben", arabisch: "يعيش معًا", niveau: "A2", thema: "familie", icon: "haus", beispiel: "Wir leben seit einem Jahr zusammen.", beispielAr: "نعيش معًا منذ سنة." },
+  { id: "a2-genitiv", wort: "Genitiv", artikel: "der", plural: "Genitive", arabisch: "حالة الإضافة", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Im Genitiv steht «des» oder «der».", beispielAr: "في حالة الإضافة ترد «des» أو «der»." },
+  { id: "a2-hauptsatz", wort: "Hauptsatz", artikel: "der", plural: "Hauptsätze", arabisch: "جملة رئيسية", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Im Hauptsatz steht das Verb an zweiter Stelle.", beispielAr: "في الجملة الرئيسية يأتي الفعل في الموضع الثاني." },
+  { id: "a2-nebensatz", wort: "Nebensatz", artikel: "der", plural: "Nebensätze", arabisch: "جملة تابعة", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Im Nebensatz steht das Verb am Ende.", beispielAr: "في الجملة التابعة يأتي الفعل في الآخر." },
+  { id: "a2-absagen", wort: "absagen", arabisch: "يعتذر عن", niveau: "A2", thema: "alltag", icon: "telefon", beispiel: "Ich muss den Termin leider absagen.", beispielAr: "للأسف يجب أن أعتذر عن الموعد." },
+  { id: "a2-vorschlagen", wort: "vorschlagen", arabisch: "يقترح", niveau: "A2", thema: "alltag", icon: "stern", beispiel: "Ich schlage vor, dass wir früher anfangen.", beispielAr: "أقترح أن نبدأ أبكر." },
+  { id: "a2-zusagen", wort: "zusagen", arabisch: "يقبل / يوافق", niveau: "A2", thema: "alltag", icon: "haken", beispiel: "Sie hat für Samstag zugesagt.", beispielAr: "هي وافقت على السبت." },
+  { id: "a2-gemeinsam", wort: "gemeinsam", arabisch: "مشترك", niveau: "A2", thema: "familie", icon: "person", beispiel: "Wir kochen gemeinsam am Abend.", beispielAr: "نطبخ معًا في المساء." },
+  { id: "a2-auswaehlen", wort: "auswählen", arabisch: "يختار", niveau: "A2", thema: "alltag", icon: "haken", beispiel: "Wählen Sie einen Kurs aus der Liste aus.", beispielAr: "اختر دورة من القائمة." },
+  { id: "a2-dafuer", wort: "dafür", arabisch: "من أجله / لأجله", niveau: "A2", thema: "alltag", icon: "haken", beispiel: "Ich bin dafür, dass wir morgen starten.", beispielAr: "أنا مع أن نبدأ غدًا." },
+  { id: "a2-sinn", wort: "Sinn", artikel: "der", plural: "Sinne", arabisch: "معنى", niveau: "A2", thema: "alltag", icon: "stern", beispiel: "Das macht keinen Sinn.", beispielAr: "هذا لا معنى له." },
+  { id: "a2-spaetestens", wort: "spätestens", arabisch: "في موعد أقصاه", niveau: "A2", thema: "alltag", icon: "uhr", beispiel: "Komm spätestens um acht.", beispielAr: "تعال في موعد أقصاه الثامنة." },
+  { id: "a2-weiterhelfen", wort: "weiterhelfen", arabisch: "يساعد أكثر", niveau: "A2", thema: "amt", icon: "person", beispiel: "Können Sie mir weiterhelfen?", beispielAr: "هل يمكنك أن تساعدني أكثر؟" },
+  { id: "a2-aufenthalt", wort: "Aufenthalt", artikel: "der", plural: "Aufenthalte", arabisch: "إقامة", niveau: "A2", thema: "amt", icon: "amt", beispiel: "Wie lange dauert Ihr Aufenthalt in Deutschland?", beispielAr: "كم تستغرق إقامتك في ألمانيا؟" },
+  { id: "a2-lernerfahrung", wort: "Lernerfahrung", artikel: "die", plural: "Lernerfahrungen", arabisch: "خبرة تعلّم", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Welche Lernerfahrung hast du gemacht?", beispielAr: "أي خبرة تعلّم اكتسبتها؟" },
+  { id: "a2-gegenstand", wort: "Gegenstand", artikel: "der", plural: "Gegenstände", arabisch: "غرض", niveau: "A2", thema: "alltag", icon: "haken", beispiel: "Jeder Gegenstand hat ein Etikett.", beispielAr: "كل غرض له بطاقة." },
+  { id: "a2-zuhoeren", wort: "zuhören", arabisch: "ينصت", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Hör bitte bis zum Ende zu.", beispielAr: "أنصت حتى النهاية من فضلك." },
+  { id: "a2-konjugiert", wort: "konjugiert", arabisch: "مصرَّف", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Das Verb ist hier falsch konjugiert.", beispielAr: "الفعل مصرَّف خطأً هنا." },
+];
