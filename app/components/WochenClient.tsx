@@ -27,6 +27,22 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
   const audioRef = useRef<HTMLAudioElement>(null);
 
   const frage = pruefung.fragen[index];
+  // The passage and the recording are sent once per part, so a question that
+  // follows reuses the one shown for the first question of its part.
+  const teilText = (() => {
+    for (let i = index; i >= 0; i -= 1) {
+      const f = pruefung.fragen[i];
+      if (f.teilId === frage.teilId && f.text) return f.text;
+    }
+    return undefined;
+  })();
+  const teilAudio = (() => {
+    for (let i = index; i >= 0; i -= 1) {
+      const f = pruefung.fragen[i];
+      if (f.teilId === frage.teilId && f.audio) return f.audio;
+    }
+    return undefined;
+  })();
   const beantwortet = Object.keys(antworten).length;
   const punkte = pruefung.fragen.filter((f) => antworten[f.id] === f.correct).length;
 
@@ -137,6 +153,11 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
               type="button"
               disabled={!name.trim() || !email.includes("@")}
               onClick={() => {
+                void fetch("/api/wochenpruefung", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({ week: pruefung.woche, score: punkte, name, email }),
+                }).catch(() => undefined);
                 try {
                   window.localStorage.setItem(
                     "pruffit.wochenpruefung.kontakt",
@@ -172,14 +193,14 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
         <div className="h-full rounded-full bg-[var(--green)]" style={{ width: `${((index + 1) / pruefung.fragen.length) * 100}%` }} />
       </div>
 
-      {frage.text ? (
+      {teilText ? (
         <div className="app-card app-pad">
           <p className="mb-1 text-[11px] font-bold text-[var(--muted)]">النص</p>
-          <p dir="ltr" className="whitespace-pre-line text-sm leading-8 text-[var(--ink)]">{frage.text}</p>
+          <p dir="ltr" className="whitespace-pre-line text-sm leading-8 text-[var(--ink)]">{teilText}</p>
         </div>
       ) : null}
 
-      {frage.audio ? (
+      {teilAudio ? (
         <div className="app-card app-pad">
           <p className="mb-1 text-[11px] font-bold text-[var(--muted)]">التسجيل</p>
           <button
@@ -192,7 +213,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
           >
             شغّل التسجيل
           </button>
-          <audio ref={audioRef} src={frage.audio} preload="none" />
+          <audio ref={audioRef} src={teilAudio} preload="none" />
         </div>
       ) : null}
 

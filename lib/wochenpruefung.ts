@@ -7,6 +7,8 @@ import { BANK_GRAMMATIK } from "./bank-grammatik";
 
 export type WochenFrage = {
   id: string;
+  /** Lesen/Hören group: the passage or the recording is sent once per group. */
+  teilId: string;
   teil: "Lesen" | "Hören" | "Sprachbausteine";
   frage: string;
   options: string[];
@@ -56,11 +58,13 @@ export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
       teil.questions.slice(0, 5).forEach((q, i) => {
         fragen.push({
           id: `${teil.id}-${i}`,
+          teilId: teil.id,
           teil: "Lesen",
           frage: q.text,
           options: q.options,
           correct: q.correctIndex,
-          text: teil.passage,
+          // The passage travels once per part, not once per question.
+          text: i === 0 ? teil.passage : undefined,
           punkte: 1,
         });
       });
@@ -74,11 +78,12 @@ export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
       (teil.items ?? []).slice(0, 4).forEach((item: any, i: number) => {
         fragen.push({
           id: `${teil.id}-${i}`,
+          teilId: teil.id,
           teil: "Hören",
           frage: item.question ?? item.frage ?? item.text ?? "",
           options: item.options ?? [],
           correct: item.correctIndex ?? item.correct ?? 0,
-          audio: teil.audioSrc,
+          audio: i === 0 ? teil.audioSrc : undefined,
           punkte: 1,
         });
       });
@@ -91,6 +96,7 @@ export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
     .forEach((g) => {
       fragen.push({
         id: g.id,
+        teilId: g.id,
         teil: "Sprachbausteine",
         frage: g.frage,
         options: g.options,
@@ -107,6 +113,7 @@ export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
     if (benutzt.has(g.id)) continue;
     fragen.push({
       id: g.id,
+      teilId: g.id,
       teil: "Sprachbausteine",
       frage: g.frage,
       options: g.options,
