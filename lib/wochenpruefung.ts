@@ -39,6 +39,29 @@ export function wochenSchluessel(datum = new Date()): string {
   return `${d.getUTCFullYear()}-W${String(woche).padStart(2, "0")}`;
 }
 
+// Option order is shuffled per question so the right answer is not always in the
+// same place; Richtig/Falsch pairs keep their fixed order, as in the real paper.
+function mischenOptionen(
+  options: string[],
+  correct: number,
+  zufall: () => number,
+): { options: string[]; correct: number } {
+  if (options.length < 3) return { options, correct };
+  // The bank writes "a) …", "b) …": the letters belong to the position, not to
+  // the text, so they are stripped before shuffling and re-applied afterwards.
+  const texte = options.map((o) => o.replace(/^[a-d]\)\s*/i, ""));
+  const plaetze = texte.map((_, i) => i);
+  for (let i = plaetze.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.abs(zufall()) * (i + 1)) % (i + 1);
+    [plaetze[i], plaetze[j]] = [plaetze[j], plaetze[i]];
+  }
+  const buchstabe = ["a", "b", "c", "d"];
+  return {
+    options: plaetze.map((i, stelle) => `${buchstabe[stelle]}) ${texte[i]}`),
+    correct: plaetze.indexOf(correct),
+  };
+}
+
 export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
   const woche = wochenSchluessel(datum);
   const seed = Number(woche.replace(/\D/g, "")) || 1;
@@ -122,5 +145,10 @@ export function baueWochenpruefung(datum = new Date()): Wochenpruefung {
     });
   }
 
-  return { woche, titel: `امتحان الأسبوع · ${woche} · B1`, fragen: fragen.slice(0, 25) };
+  const fertig = fragen.slice(0, 25).map((frage, i) => {
+    const gemischt = mischenOptionen(frage.options, frage.correct, () => mischen(i, frage.options.length));
+    return { ...frage, options: gemischt.options, correct: gemischt.correct };
+  });
+
+  return { woche, titel: `امتحان الأسبوع · ${woche} · B1`, fragen: fertig };
 }
