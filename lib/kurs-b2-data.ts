@@ -4941,477 +4941,442 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-12",
-    "slug": "b2-12-medien-und-meinung-2",
+    "slug": "b2-12-kulturwelten-1",
     "nummer": 12,
-    "titelAr": "الإعلام والرأي العام (2)",
-    "titelDe": "Medien und Meinung (2)",
+    "titelAr": "عوالم الثقافة (١)",
+    "titelDe": "Kulturwelten (1)",
     "kern": [
-      "Falschmeldung",
-      "Quellenangabe",
-      "Meinungsfreiheit",
-      "Artikelüberschrift",
-      "Datenschutzhinweis",
-      "Internetverbindung",
-      "Nachrichtenportal",
-      "Pressemitteilung",
-      "Tageszeitungsabo",
-      "Mausklick",
-      "Archivbeitrag",
-      "Audiobeitrag",
-      "Hörbeitrag",
-      "Magazinbeitrag",
-      "Nachrichtenagentur",
-      "Nachrichtenticker",
-      "Pressearbeit",
-      "Quellennachweis",
-      "Radiofeature",
-      "Rundfunksendung"
+      "Kunstwerk",
+      "Weltkulturerbe",
+      "schützenswert",
+      "kaiserlich",
+      "Hofzeremoniell",
+      "Audioguide",
+      "besteigen",
+      "Regierungszeit",
+      "Kulturdenkmal",
+      "Schlossanlage",
+      "Schlossgarten",
+      "weltbekannt",
+      "imposant",
+      "Anlage",
+      "entstehen",
+      "reformieren",
+      "Pflanzensammlung",
+      "Tiergarten",
+      "Thron",
+      "vermitteln"
     ],
     "extra": [
-      "Sendungsarchiv",
-      "Streamingplattform",
-      "Unternehmensblog",
-      "Elternzeit",
-      "Infrastruktur",
-      "Verkehrsaufkommen",
-      "Verkehrsanbindung",
-      "Reisegewohnheit",
-      "Reiseveranstalter",
-      "Aufenthaltsdauer"
+      "Palmenhaus",
+      "Glashaus",
+      "Schulpflicht",
+      "Welterbe",
+      "erwähnen",
+      "glaubhaft",
+      "Textzusammenhang",
+      "Synonym",
+      "Kunstraub",
+      "Einbruch"
     ],
     "dialoge": [
       {
-        "titelDe": "Medien und Meinung (2)",
-        "titelAr": "الحوار ١ — النقاش",
+        "titelDe": "Vor dem Schloss",
+        "titelAr": "الحوار ١ — قدام القصر",
         "bild": "/szenen/b2-12a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du die übertriebene Artikelüberschrift auf diesem Nachrichtenportal gesehen? Das wirkt wie eine Falschmeldung.",
-          "ar": "هل رأيت عنوان هذا المقال الشديد المبالغة على بوابة الأخبار هذه؟ هذا يبدو خبرًا غير صحيح."
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, und es fehlte sogar jede Quellenangabe! Eine seriöse Nachrichtenagentur würde so etwas nie senden.",
-          "ar": "نعم، وحتى كان ناقصًا أي ذكر للمصدر! وكالة أنباء جادة لا ترسل شيئًا كهذا أبدًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Trotzdem schützt die Meinungsfreiheit auch kritische Beiträge, sofern sie einen klaren Quellennachweis haben.",
-          "ar": "مع ذلك تحمي حرية الرأي أيضًا المقالات النقدية، بشرط أن يكون لها إثبات مصدر واضح."
-        },
-        {
-          "speaker": "B",
-          "de": "Stimmt! Ich höre morgens lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature statt dem Nachrichtenticker.",
-          "ar": "صح! في الصباح أفضّل أن أسمع تقريرًا صوتيًا معدًا ببحث جيد أو برنامجًا إذاعيًا بدل نشرة الأخبار العاجلة."
-        },
-        {
-          "speaker": "A",
-          "de": "Mein altes Tageszeitungsabo habe ich durch eine Streamingplattform mit Sendungsarchiv ersetzt.",
-          "ar": "استبدلت اشتراكي القديم في الجريدة اليومية بمنصة بث فيها أرشيف برامج."
-        },
-        {
-          "speaker": "B",
-          "de": "Sehr praktisch! Auf dem Unternehmensblog wird heute übrigens über die neue Elternzeit diskutiert.",
-          "ar": "عملي جدًا! على مدونة الشركة اليوم، بالمناسبة، يتناقشون في إجازة الأبوة/الأمومة الجديدة."
-        },
-        {
-          "speaker": "A",
-          "de": "Wirklich? Ich dachte, es ginge um die Verkehrsanbindung und das steigende Verkehrsaufkommen in der Stadt.",
-          "ar": "حقًا؟ كنت أظن أن الموضوع عن ربط المواصلات وحركة المرور المتزايدة في المدينة."
-        },
-        {
-          "speaker": "B",
-          "de": "Das war gestern im Magazinbeitrag! Ohne moderne Infrastruktur leidet sogar unsere Reisegewohnheit.",
-          "ar": "هذا كان أمس في تقرير المجلة! من غير بنية تحتية حديثة حتى عادة سفرنا تتضرر."
-        },
-        {
-          "speaker": "A",
-          "de": "Jeder Mausklick auf dem Portal speichert Daten — hast du den Datenschutzhinweis genau gelesen?",
-          "ar": "كل نقرة ماوس على البوابة تحفظ بيانات: هل قرأت تنويه حماية البيانات بدقة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, und vor einer Buchung beim Reiseveranstalter prüfe ich immer genau die Aufenthaltsdauer und alle Kosten.",
-          "ar": "نعم، وقبل أي حجز مع شركة السياحة أراجع دائمًا بدقة مدة الإقامة وكل التكاليف."
-        },
-        {
-          "speaker": "A",
-          "de": "Vernünftig! Ein guter Archivbeitrag liefert oft mehr Ruhe als eine schnelle Pressemitteilung.",
-          "ar": "عاقل! مقال الأرشيف الجيد غالبًا يعطي هدوءًا أكثر من بيان صحفي سريع."
-        },
+          {
+            "speaker": "A",
+            "de": "Die ganze Schlossanlage ist wirklich imposant. Hast du den Audioguide schon geholt?",
+            "ar": "مجموعة القصر كلها مهيبة فعلًا. جبت جهاز الشرح الصوتي؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Ja. Er erklärt das Hofzeremoniell: Wer durfte wann vor den Thron treten.",
+            "ar": "أيوه. بيشرح بروتوكول البلاط: مين كان يقدر يقف قدام العرش وإمتى."
+          },
+          {
+            "speaker": "A",
+            "de": "In der Regierungszeit Maria Theresias wurde vieles reformiert, auch die Schulpflicht.",
+            "ar": "في عهد ماريا تيريزا اتصلّح كتير من الأمور، حتى التعليم الإلزامي."
+          },
+          {
+            "speaker": "B",
+            "de": "Deshalb gilt das Schloss heute als Weltkulturerbe und als schützenswertes Kulturdenkmal.",
+            "ar": "عشان كده القصر بيتعدّ دلوقتي تراث عالمي وأثر ثقافي يستحق الحماية."
+          },
+          {
+            "speaker": "A",
+            "de": "Können wir den Turm besteigen? Von oben sieht man den Schlossgarten komplett.",
+            "ar": "نقدر نطلع البرج؟ من فوق بتشوف جنينة القصر كلها."
+          },
+          {
+            "speaker": "B",
+            "de": "Nur mit Führung. Die kaiserlichen Räume sind heute geschlossen.",
+            "ar": "بس مع مرشد. قاعات القياصرة مقفولة النهارده."
+          }
         ]
       },
       {
-        "titelDe": "Das Gegenargument",
-        "titelAr": "الحوار ٢ — الحجة المضادة",
+        "titelDe": "Ein Gespräch über Denkmalpflege",
+        "titelAr": "الحوار ٢ — حديث عن حفظ الآثار",
         "bild": "/szenen/b2-12b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Hast du den Artikel gelesen?",
-          "ar": "قريت المقال؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, aber ich sehe das anders.",
-          "ar": "نعم، لكنني أرى غير ذلك."
-        },
-        {
-          "speaker": "A",
-          "de": "Was ist dein Gegenargument?",
-          "ar": "ما حجتك المضادة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Zahlen sind unvollständig.",
-          "ar": "الأرقام ناقصة."
-        },
-        {
-          "speaker": "A",
-          "de": "Hast du bessere Daten?",
-          "ar": "هل لديك أرقام أفضل؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, von einer Studie aus diesem Jahr.",
-          "ar": "نعم، من دراسة هذه السنة."
-        },
-        {
-          "speaker": "A",
-          "de": "Dann lass uns das vergleichen.",
-          "ar": "يبقى نقارنهم."
-        },
-        {
-          "speaker": "B",
-          "de": "Gern, sachlich bleibt es interessanter.",
-          "ar": "بكل سرور، الهدوء يجعل النقاش أجمل."
-        },
+          {
+            "speaker": "A",
+            "de": "Wie vermittelt ein Museum heute ein Kunstwerk, das vor dreihundert Jahren entstanden ist?",
+            "ar": "المتحف بيوصّل للزائر عمل فني اتعمل قبل تلت قرون إزاي؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Über Texte, Audioguides und Führungen. Wichtig ist der Textzusammenhang, nicht nur das Bild.",
+            "ar": "عن طريق النصوص والأجهزة الصوتية والجولات. المهم سياق النص، مش الصورة بس."
+          },
+          {
+            "speaker": "A",
+            "de": "Und was macht eine Anlage wie den Tiergarten so weltbekannt?",
+            "ar": "وإيه اللي بيخلّي مكان زي حديقة الحيوان مشهور عالميًا كده؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Das Alter, die Pflanzensammlung und die Bauwerke: das Palmenhaus, das Glashaus, die ganze Anlage.",
+            "ar": "القدم ومجموعة النباتات والمباني: بيت النخيل وبيت الزجاج والمكان كله."
+          },
+          {
+            "speaker": "A",
+            "de": "Ist das alles wirklich so alt, wie es aussieht?",
+            "ar": "كل ده فعلًا قديم زي ما شكله؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Nicht ganz. Vieles wurde im Krieg zerstört und später wieder aufgebaut.",
+            "ar": "مش بالكامل. حاجات كتير اتهدّت في الحرب واتبنى تاني بعدها."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "نستخدم Konjunktiv II في الكلام غير المباشر أو الافتراض: Ich dachte, es ginge um ... (كنت أظن أن الموضوع عن...).",
+        "punktAr": "الإضافة بالـ Genitiv: die Regierungszeit Maria Theresias — الاسم الثاني يأخذ -s أو يبقى كما هو مع Artikel.",
         "beispiele": [
           {
-            "de": "Ich dachte, es ginge um die Infrastruktur.",
-            "ar": "كنت فاكر الموضوع عن البنية التحتية."
+            "de": "Die Regierungszeit des Kaisers dauerte vierzig Jahre.",
+            "ar": "عهد الإمبراطور استمر أربعين سنة."
           },
           {
-            "de": "Eine seriöse Redaktion würde das nie veröffentlichen.",
-            "ar": "هيئة تحرير جادة لا تنشر هذا أبدًا."
+            "de": "Die Geschichte der Schlossanlage beginnt im siebzehnten Jahrhundert.",
+            "ar": "تاريخ مجموعة القصر بيبدأ في القرن السبعتاشر."
           }
         ]
       },
       {
-        "punktAr": "حرف الجر statt (بدلًا من) يأخذ Genitiv في اللغة المكتوبة الرسمية (statt des Nachrichtentickers).",
+        "punktAr": "جملة الوصل مع حرف جر: das Schloss, in dem … / die Zeit, in der …",
         "beispiele": [
           {
-            "de": "Statt der Pressemitteilung liest er das Radiofeature.",
-            "ar": "بدل البيان الصحفي هو يسمع/يقرأ التقرير الإذاعي."
+            "de": "Das Palmenhaus, in dem tropische Pflanzen stehen, ist über hundert Jahre alt.",
+            "ar": "بيت النخيل اللي فيه نباتات استوائية عمره أكتر من مية سنة."
           },
           {
-            "de": "Statt eines Mausklicks prüft sie zuerst die Quelle.",
-            "ar": "بدل نقرة ماوس هي تفحص المصدر الأول."
+            "de": "Die Zeit, in der das Schloss gebaut wurde, war politisch unruhig.",
+            "ar": "الفترة اللي اتبنى فيها القصر كانت مضطربة سياسيًا."
           }
         ]
       },
       {
-        "punktAr": "الفعل ersetzen يأخذ حرف الجر durch + Akkusativ (يستبدل شيئًا بشيء).",
+        "punktAr": "تصريف الصفة بعد أداة نكرة: ein imposantes Bauwerk, eine weltbekannte Anlage.",
         "beispiele": [
           {
-            "de": "Er ersetzt die Zeitung durch ein Nachrichtenportal.",
-            "ar": "هو يستبدل الجريدة ببوابة أخبار."
+            "de": "Das ist ein imposantes Bauwerk aus Stein.",
+            "ar": "ده مبنى مهيب من الحجر."
           },
           {
-            "de": "Sie hat das Abo durch eine App ersetzt.",
-            "ar": "هي استبدلت الاشتراك بتطبيق."
+            "de": "Wir haben eine weltbekannte Anlage besucht.",
+            "ar": "زرنا مكان مشهور عالميًا."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Nachrichtenagentur (وكالة أنباء)، وNachrichtenportal (موقع إخباري)، وPressemitteilung (بيان صحفي).",
+        "punktAr": "أفعال منفصلة البادئة: annehmen, andeuten, anpassen — البادئة تروح آخر الجملة.",
         "beispiele": [
           {
-            "de": "Die Nachrichtenagentur meldet den neuen Termin.",
-            "ar": "وكالة الأنباء تعلن عن الموعد الجديد."
+            "de": "Der Führer deutet an, dass der Turm früher höher war.",
+            "ar": "المرشد بيلمّح إن البرج كان أعلى زمان."
           },
           {
-            "de": "Die Pressemitteilung enthält alle wichtigen Fakten.",
-            "ar": "البيان الصحفي يحتوي على كل الحقائق المهمة."
+            "de": "Wir nehmen an, dass die Ausstellung im Mai öffnet.",
+            "ar": "إحنا مفترضين إن المعرض هيفتح في مايو."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "ersetzen",
-        "ich": "ersetze",
-        "du": "ersetzt",
-        "er": "ersetzt",
-        "wir": "ersetzen",
-        "ihr": "ersetzt",
-        "sie": "ersetzen"
+        "verb": "besteigen",
+        "ich": "besteige",
+        "du": "besteigst",
+        "er": "besteigt",
+        "wir": "besteigen",
+        "ihr": "besteigt",
+        "sie": "besteigen"
       },
       {
-        "verb": "fehlen",
-        "ich": "fehle",
-        "du": "fehlst",
-        "er": "fehlt",
-        "wir": "fehlen",
-        "ihr": "fehlt",
-        "sie": "fehlen"
+        "verb": "entstehen",
+        "ich": "entstehe",
+        "du": "entstehst",
+        "er": "entsteht",
+        "wir": "entstehen",
+        "ihr": "entsteht",
+        "sie": "entstehen"
       },
       {
-        "verb": "diskutieren",
-        "ich": "diskutiere",
-        "du": "diskutierst",
-        "er": "diskutiert",
-        "wir": "diskutieren",
-        "ihr": "diskutiert",
-        "sie": "diskutieren"
+        "verb": "vermitteln",
+        "ich": "vermittele",
+        "du": "vermittelst",
+        "er": "vermittelt",
+        "wir": "vermitteln",
+        "ihr": "vermittelt",
+        "sie": "vermitteln"
       },
       {
-        "verb": "recherchieren",
-        "ich": "recherchiere",
-        "du": "recherchierst",
-        "er": "recherchiert",
-        "wir": "recherchieren",
-        "ihr": "recherchiert",
-        "sie": "recherchieren"
+        "verb": "reformieren",
+        "ich": "reformiere",
+        "du": "reformierst",
+        "er": "reformiert",
+        "wir": "reformieren",
+        "ihr": "reformiert",
+        "sie": "reformieren"
       }
     ],
     "fragen": [
       {
-        "q": "Eine absichtlich falsche Information in den Medien heißt ___.",
+        "q": "Ein Gebäude, das unter Denkmalschutz steht, ist ein ___.",
         "options": [
-          "Quellenangabe",
-          "Falschmeldung",
-          "Rundfunksendung",
-          "Meinungsfreiheit"
+          "Kulturdenkmal",
+          "Kunstwerk",
+          "Audioguide",
+          "Tiergarten"
         ],
         "optionsAr": [
-          "ذكر المصدر",
-          "خبر كاذب/مضلل",
-          "برنامج إذاعي/تلفزيوني",
-          "حرية الرأي"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Quellenangabe هذا توثيق المصدر",
-          "",
-          "Rundfunksendung بث إذاعي أو تلفزيوني",
-          "Meinungsfreiheit حق التعبير"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Das gesamte System aus Straßen, Bahnen, Brücken und Internet in einem Land ist die ___.",
-        "options": [
-          "Aufenthaltsdauer",
-          "Elternzeit",
-          "Reisegewohnheit",
-          "Infrastruktur"
-        ],
-        "optionsAr": [
-          "مدة الإقامة",
-          "إجازة الأبوة/الأمومة",
-          "عادة السفر",
-          "البنية التحتية"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Aufenthaltsdauer عدد أيام السفر",
-          "Elternzeit إجازة لرعاية الأطفال",
-          "Reisegewohnheit أسلوب السفر المعتاد",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Eine Firma, die komplette Urlaubsreisen plant und verkauft, ist ein ___.",
-        "options": [
-          "Nachrichtenticker",
-          "Reiseveranstalter",
-          "Unternehmensblog",
-          "Sendungsarchiv"
-        ],
-        "optionsAr": [
-          "شريط أخبار",
-          "منظّم رحلات/شركة سياحة",
-          "مدونة شركة",
-          "أرشيف البرامج"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة",
-          "",
-          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة",
-          "الثلاثة الآخرون مصطلحات إعلامية ورقمية لا سياحة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Eine offizielle schriftliche Mitteilung einer Firma für Journalisten heißt ___.",
-        "options": [
-          "Internetverbindung",
-          "Mausklick",
-          "Artikelüberschrift",
-          "Pressemitteilung"
-        ],
-        "optionsAr": [
-          "اتصال بالإنترنت",
-          "نقرة ماوس",
-          "عنوان مقال",
-          "بيان صحفي"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Internetverbindung خط الإنترنت",
-          "Mausklick ضغطة بالماوس",
-          "Artikelüberschrift عنوان المقال فقط",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Er hat sein Tageszeitungsabo ___ eine App ersetzt.",
-        "options": [
-          "über",
-          "von",
-          "vor",
-          "durch"
-        ],
-        "optionsAr": [
-          "عن",
-          "من",
-          "أمام",
-          "بـ (مع ersetzen)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
-          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
-          "الفعل ersetzen يأخذ دائمًا durch + Akkusativ",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Ich dachte wirklich, es ___ um die neue Verkehrsanbindung.",
-        "options": [
-          "ginge",
-          "gegangen",
-          "geht",
-          "gehe"
-        ],
-        "optionsAr": [
-          "يتعلق بـ (Konj. II)",
-          "التصريف الثالث",
-          "مضارع",
-          "مضارع ich"
+          "أثر ثقافي",
+          "عمل فني",
+          "جهاز شرح صوتي",
+          "حديقة حيوان"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge",
-          "بعد ich dachte للحديث عن اعتقاد مختلف عن الواقع نستخدم Konjunktiv II: ginge"
+          "Kunstwerk هو العمل الفني",
+          "Audioguide هو الجهاز",
+          "Tiergarten هي الحديقة"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Eine seriöse Redaktion ___ eine Falschmeldung niemals senden.",
+        "q": "Etwas, das man erhalten muss, ist ___.",
         "options": [
-          "hat",
-          "wird",
-          "würde",
-          "ist"
+          "schützenswert",
+          "weltbekannt",
+          "imposant",
+          "kaiserlich"
         ],
         "optionsAr": [
-          "فعل haben",
-          "مستقبل مؤكد",
-          "كانت ستفعل (Konj. II)",
-          "فعل sein"
+          "يستحق الحماية",
+          "مشهور عالميًا",
+          "مهيب",
+          "إمبراطوري"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv",
-          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv",
           "",
-          "للتعبير الافتراضي مع niemals نستخدم würde + Infinitiv"
+          "weltbekannt تعني مشهورًا",
+          "imposant تعني مهيبًا",
+          "kaiserlich تعني إمبراطوريًا"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Was fehlte bei dem Artikel auf dem Nachrichtenportal?",
+        "q": "Wer eine Führung ohne Menschen macht, hört einen ___.",
         "options": [
-          "Die Artikelüberschrift",
-          "Der Mausklick",
-          "Jede Quellenangabe",
-          "Der Unternehmensblog"
+          "Audioguide",
+          "Hofzeremoniell",
+          "Thron",
+          "Glashaus"
         ],
         "optionsAr": [
-          "عنوان المقال",
-          "نقرة الماوس",
-          "أي ذكر للمصدر",
-          "مدونة الشركة"
+          "جهاز شرح صوتي",
+          "بروتوكول البلاط",
+          "العرش",
+          "بيت الزجاج"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً es fehlte sogar jede Quellenangabe!",
-          "الحوار قال صراحةً es fehlte sogar jede Quellenangabe!",
           "",
-          "الحوار قال صراحةً es fehlte sogar jede Quellenangabe!"
+          "Hofzeremoniell هو البروتوكول",
+          "Thron هو العرش",
+          "Glashaus هو البيت الزجاجي"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «besteigen»?",
+        "options": [
+          "hinaufsteigen",
+          "hinuntergehen",
+          "stehen bleiben",
+          "sich hinsetzen"
+        ],
+        "optionsAr": [
+          "يصعد",
+          "ينزل",
+          "يقف مكانه",
+          "يقعد"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "hinuntergehen عكس المعنى",
+          "الوقوف ليس في المعنى",
+          "الجلوس ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Die Zeit, in der ein Herrscher regiert, ist seine ___.",
+        "options": [
+          "Regierungszeit",
+          "Anlage",
+          "Pflanzensammlung",
+          "Schulpflicht"
+        ],
+        "optionsAr": [
+          "عهد الحكم",
+          "المكان",
+          "مجموعة النباتات",
+          "التعليم الإلزامي"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "Anlage هو المكان",
+          "Pflanzensammlung هي النباتات",
+          "Schulpflicht هو التعليم الإلزامي"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «vermitteln»?",
+        "options": [
+          "jemandem etwas verständlich machen",
+          "etwas verkaufen",
+          "etwas verbieten",
+          "etwas reparieren"
+        ],
+        "optionsAr": [
+          "يوضّح شيئًا لشخص",
+          "يبيع شيئًا",
+          "يمنع شيئًا",
+          "يصلّح شيئًا"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "البيع ليس في المعنى",
+          "المنع ليس في المعنى",
+          "الإصلاح ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was erklärt der Audioguide?",
+        "options": [
+          "das Hofzeremoniell",
+          "die Eintrittspreise",
+          "den Fahrplan",
+          "die Pflanzensammlung"
+        ],
+        "optionsAr": [
+          "بروتوكول البلاط",
+          "أسعار الدخول",
+          "جدول المواصلات",
+          "مجموعة النباتات"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الأسعار لم تُذكر",
+          "المواصلات لم تُذكر",
+          "النباتات ذُكرت في الحوار التاني"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was bevorzugt Person B morgens statt des Nachrichtentickers?",
+        "q": "Im ersten Dialog: Warum kann man den Turm nicht einfach besteigen?",
         "options": [
-          "Eine Pressemitteilung",
-          "Ein Tageszeitungsabo",
-          "Den Datenschutzhinweis",
-          "Einen Audiobeitrag oder ein Radiofeature"
+          "nur mit Führung",
+          "er ist gesperrt für immer",
+          "es kostet zu viel",
+          "er ist zu niedrig"
         ],
         "optionsAr": [
-          "بيان صحفي",
-          "اشتراك جرنال يومي",
-          "تنويه حماية البيانات",
-          "تقرير صوتي أو برنامج إذاعي"
+          "بس مع مرشد",
+          "مقفول للأبد",
+          "التكلفة عالية",
+          "البرج قصير أوي"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature",
-          "الحوار قال صراحةً lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature",
-          "الحوار قال صراحةً lieber einen gut recherchierten Audiobeitrag oder ein Radiofeature",
-          ""
+          "",
+          "الحوار يقول مع مرشد لا للأبد",
+          "التكلفة لم تُذكر",
+          "الارتفاع لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'recherchieren'?",
+        "q": "Im zweiten Dialog: Was ist laut B. wichtiger als das Bild allein?",
         "options": [
-          "recherchierst",
-          "recherchieren",
-          "recherchiert",
-          "recherchiere"
+          "der Textzusammenhang",
+          "der Preis",
+          "die Größe des Museums",
+          "das Alter des Besuchers"
         ],
         "optionsAr": [
-          "تبحث (أنت)",
-          "نبحث (نحن)",
-          "يبحث/يتحرى (هو)",
-          "أبحث (أنا)"
+          "سياق النص",
+          "السعر",
+          "حجم المتحف",
+          "عمر الزائر"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف du",
-          "هذا تصريف wir/sie",
           "",
-          "هذا تصريف ich"
+          "السعر لم يُذكر",
+          "حجم المتحف لم يُذكر",
+          "عمر الزائر لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was wurde nach dem Krieg gemacht?",
+        "options": [
+          "Vieles wurde wieder aufgebaut",
+          "alles blieb zerstört",
+          "man verkaufte die Anlage",
+          "man baute einen neuen Turm"
+        ],
+        "optionsAr": [
+          "حاجات كتير اتبنت تاني",
+          "كل حاجة فضلت مهدومة",
+          "باعوا المكان",
+          "بنوا برج جديد"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يقول اتبنى تاني",
+          "البيع لم يُذكر",
+          "البرج الجديد لم يُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
