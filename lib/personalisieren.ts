@@ -36,7 +36,7 @@ export function leseLektion(profil: Profil, stufe: "A1" | "A2" | "B1" = "B1"): L
       fragen: [
         {
           text: fuellen("{{NAME}} wohnt in {{STADT}}.", profil),
-          options: ["Richtig (صح)", "Falsch (خطأ)"],
+          options: ["Richtig", "Falsch"],
           correct: 0,
           why: "النص بيقول إنه ساكن هناك في أول سطر.",
         },
@@ -76,7 +76,7 @@ export function leseLektion(profil: Profil, stufe: "A1" | "A2" | "B1" = "B1"): L
     fragen: [
       {
         text: "{{NAME}} fährt mit dem Fahrrad zur Arbeit.".replace("{{NAME}}", profil.name),
-        options: ["Richtig (صح)", "Falsch (خطأ)"],
+        options: ["Richtig", "Falsch"],
         correct: profil.verkehr.toLowerCase().includes("fahrrad") ? 0 : 1,
         why: "النص بيقول إنه بيروح الشغل بنفس الوسيلة المكتوبة فيه، مش بالعجلة.",
       },
