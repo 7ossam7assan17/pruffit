@@ -111,6 +111,7 @@ export default async function LektionPage({ params }: PageProps) {
   const lektion = lektionBySlug(slug);
   if (!lektion) notFound();
 
+
   const kern = worteVon(lektion.kern);
   const extra = worteVon(lektion.extra);
   const naechste = naechsteLektion(lektion);
