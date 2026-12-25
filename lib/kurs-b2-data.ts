@@ -6254,477 +6254,427 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-15",
-    "slug": "b2-15-berufe-und-fachsprache-1",
+    "slug": "b2-15-das-macht-geschichte-2",
     "nummer": 15,
-    "titelAr": "المهن والتخصص (1)",
-    "titelDe": "Berufe und Fachsprache (1)",
+    "titelAr": "اللي صنع التاريخ (٢)",
+    "titelDe": "Das macht(e) Geschichte (2)",
     "kern": [
-      "Probezeit",
-      "Fortbildung",
-      "Anerkennung",
-      "Qualifikation",
-      "Fachkräftebedarf",
-      "Aufstiegsmöglichkeit",
-      "Berufszufriedenheit",
-      "Zahntechniker",
-      "Steuerberaterin",
-      "Notarin",
-      "Rechtsanwaltsfachangestellte",
-      "Logopäde",
-      "Abschlussprojekt",
-      "Ausbildungsplatz",
-      "Bewerbungsunterlagen",
-      "Führungsposition",
-      "Lebenslaufvorlage",
-      "Praktikumsstelle",
-      "Qualifizierungsmaßnahme",
-      "Stellenausschreibung"
+      "Mauerfall",
+      "Grenzkontrolle",
+      "Massenflucht",
+      "Wiedervereinigung",
+      "Bewachung",
+      "Grenzöffnung",
+      "Ausreise",
+      "Besatzungszone",
+      "Zusammenbruch",
+      "Massenprotest",
+      "überwinden",
+      "überwachen",
+      "errichten",
+      "festlegen",
+      "Genehmigung",
+      "ungehindert",
+      "friedlich",
+      "Wachturm",
+      "Schließung",
+      "beitragen"
     ],
     "extra": [
-      "Weiterbildungskurs",
-      "Abschlussarbeitsthema",
-      "Anforderungsprofil",
-      "Arbeitsmarkt",
-      "Bewerbungsschreiben",
-      "Fachbereich",
-      "Fachterminus",
-      "Fortbildungsbudget",
-      "Führungskraft",
-      "Gehaltsgruppe"
+      "Zaun",
+      "zumauern",
+      "strikt",
+      "endgültig",
+      "Revolution",
+      "Ausreisekontrolle",
+      "Familienbesuch",
+      "ungewiss",
+      "einlenken",
+      "rücksichtslos"
     ],
     "dialoge": [
       {
-        "titelDe": "Berufe und Fachsprache (1)",
-        "titelAr": "الحوار ١ — المصطلحات",
+        "titelDe": "Ein Familienbesuch an der Grenze",
+        "titelAr": "الحوار ١ — زيارة عائلية على الحدود",
         "bild": "/szenen/b2-15a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Angesichts des großen Fachkräftebedarfs auf dem Arbeitsmarkt suchen viele Firmen dringend neue Talente.",
-          "ar": "في ظل الاحتياج الكبير للكفاءات المتخصصة في سوق العمل، تبحث شركات كثيرة بشدة عن مواهب جديدة."
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Selbst während der Probezeit wird heute schon eine bezahlte Fortbildung angeboten.",
-          "ar": "بالضبط! حتى خلال فترة التجربة اليوم يُقدَّم تدريب إضافي مدفوع."
-        },
-        {
-          "speaker": "A",
-          "de": "Meine Cousine hat ihre ausländische Qualifikation prüfen lassen und endlich die volle Anerkennung erhalten.",
-          "ar": "بنت عمي فحصت مؤهلها الأجنبي وخدت أخيراً الاعتراف الكامل."
-        },
-        {
-          "speaker": "B",
-          "de": "Das freut mich! In welchem Fachbereich arbeitet sie denn jetzt?",
-          "ar": "فرحت لها! هي تعمل الآن في أي مجال تخصص؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Sie arbeitet als Rechtsanwaltsfachangestellte, während ihr Bruder gerade eine Ausbildung zum Zahntechniker macht.",
-          "ar": "هي تعمل مساعدة قانونية في مكتب محاماة، وأخوها ما زال يعمل تدريبًا كفني أسنان."
-        },
-        {
-          "speaker": "B",
-          "de": "Beeindruckend! Mein bester Freund ist Logopäde, und seine Schwester arbeitet als Steuerberaterin oder Notarin.",
-          "ar": "رائع! أعز أصحابي أخصائي تخاطب، وأخته تعمل مستشارة ضرائب أو موثقة عقود."
-        },
-        {
-          "speaker": "A",
-          "de": "Die brauchen sicher eine starke Stellenausschreibung mit einem klaren Anforderungsprofil.",
-          "ar": "هؤلاء بالتأكيد يحتاجون إعلان وظيفة قويًا بملف متطلبات واضح."
-        },
-        {
-          "speaker": "B",
-          "de": "Richtig, und für die Bewerbungsunterlagen nutzt man am besten eine übersichtliche Lebenslaufvorlage.",
-          "ar": "صحيح، ولمستندات التقديم أفضل شيء أن تستخدم نموذج سيرة ذاتية واضحًا ومرتبًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Steigt dadurch auch die Berufszufriedenheit, wenn man gute Aufstiegsmöglichkeiten und ein Fortbildungsbudget hat?",
-          "ar": "هل يرفع هذا أيضًا الرضا الوظيفي حين تكون هناك فرص ترقية وميزانية تدريب؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Auf jeden Fall! Gerade jede Führungskraft weiß, wie wertvoll eine passende Qualifizierungsmaßnahme ist.",
-          "ar": "بالتأكيد! خصوصًا أن كل مدير قيادي يعرف كم برامج التأهيل المناسبة قيّمة."
-        },
-        {
-          "speaker": "A",
-          "de": "Und nach dem Abschlussprojekt winkt vielleicht direkt eine höhere Gehaltsgruppe!",
-          "ar": "وبعد مشروع التخرج يمكن أن تُفتح لك فورًا فئة راتب أعلى!"
-        },
+          {
+            "speaker": "A",
+            "de": "Für einen Familienbesuch brauchte man eine Genehmigung. Ohne sie gab es keine Ausreise.",
+            "ar": "لزيارة العيلة كنت محتاج تصريح. من غيره ماكانش فيه خروج."
+          },
+          {
+            "speaker": "B",
+            "de": "Die Grenzkontrolle war strikt. Jeder Wagen wurde zweimal überwacht.",
+            "ar": "نقطة الحدود كانت صارمة. كل عربية كانت بتتراقب مرتين."
+          },
+          {
+            "speaker": "A",
+            "de": "Und die Bewachung am Wachturm hat alles festgelegt: wann man fahren durfte und wie lange.",
+            "ar": "والحراسة على برج المراقبة كانت بتحدد كل حاجة: إمتى تقدر تمشي وقد إيه."
+          },
+          {
+            "speaker": "B",
+            "de": "Wer zurückkam, erzählte von Massenflucht und von der Schließung der Grenze.",
+            "ar": "اللي كان بيرجع كان بيحكي عن هروب جماعي وعن إغلاق الحدود."
+          }
         ]
       },
       {
-        "titelDe": "Fachbegriffe",
-        "titelAr": "الحوار ٢ — كلام العمل",
+        "titelDe": "Die Nacht der Grenzöffnung",
+        "titelAr": "الحوار ٢ — ليلة فتح الحدود",
         "bild": "/szenen/b2-15b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Kennst du den Begriff Aufwand?",
-          "ar": "تعرف معنى Aufwand؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, das ist der Arbeitsaufwand.",
-          "ar": "نعم، هذا هو المجهود المطلوب."
-        },
-        {
-          "speaker": "A",
-          "de": "Und Freigabe?",
-          "ar": "وFreigabe؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Die Erlaubnis, etwas zu nutzen.",
-          "ar": "الموافقة على استخدام شيء."
-        },
-        {
-          "speaker": "A",
-          "de": "Im Protokoll stand etwas Unklares.",
-          "ar": "في المحضر كان هناك شيء غير واضح."
-        },
-        {
-          "speaker": "B",
-          "de": "Dann frag beim nächsten Termin nach.",
-          "ar": "إذن اسأل في الاجتماع القادم."
-        },
-        {
-          "speaker": "A",
-          "de": "Gute Idee, ich schreibe es mir auf.",
-          "ar": "فكرة جميلة، سأكتبها."
-        },
-        {
-          "speaker": "B",
-          "de": "Fachsprache lernt man im Gespräch.",
-          "ar": "المصطلحات تُتعلَّم في الكلام."
-        },
+          {
+            "speaker": "A",
+            "de": "Am 9. November 1989 war der Massenprotest so groß, dass die Grenzöffnung kam.",
+            "ar": "في ٩ نوفمبر ١٩٨٩ المظاهرات الجماعية كانت كبيرة لدرجة إن فتح الحدود جه."
+          },
+          {
+            "speaker": "B",
+            "de": "Es war friedlich. Niemand hat die Mauer mit Gewalt überwunden.",
+            "ar": "كانت سلمية. محدش عدّى السور بالعنف."
+          },
+          {
+            "speaker": "A",
+            "de": "Danach konnten die Menschen ungehindert reisen. Der Mauerfall war der Anfang.",
+            "ar": "بعدها الناس قدروا يسافروا من غير قيود. سقوط السور كان البداية."
+          },
+          {
+            "speaker": "B",
+            "de": "Ein Jahr später kam die Wiedervereinigung. Der Zusammenbruch der alten Ordnung war endgültig.",
+            "ar": "بعد سنة جه الوحدة. انهيار النظام القديم بقى نهائي."
+          },
+          {
+            "speaker": "A",
+            "de": "Viele haben dazu beigetragen: in der Besatzungszone, in den Kirchen, in den Betrieben.",
+            "ar": "كتير ساهموا في ده: في منطقة الاحتلال، في الكنايس، في المصانع."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "التركيب lassen + Infinitiv معناه يجعل أحدًا يفعل شيئًا (خدمة أو إجراء رسمي).",
+        "punktAr": "المبني للمجهول مع الأفعال المساعدة في الماضي: musste/kontrollierte + werden.",
         "beispiele": [
           {
-            "de": "Sie hat ihre Qualifikation offiziell anerkennen lassen.",
-            "ar": "جعلت مؤهلها يُعترف به رسميًا."
+            "de": "Jedes Auto musste an der Grenze kontrolliert werden.",
+            "ar": "كل عربية كان لازم تتفتّش على الحدود."
           },
           {
-            "de": "Er lässt das Bewerbungsschreiben noch einmal prüfen.",
-            "ar": "هو يجعل خطاب التقديم يُراجَع مرة أخرى."
+            "de": "Die Mauer wurde über dreißig Jahre bewacht.",
+            "ar": "السور كان بيتحرّس عليه أكتر من تلاتين سنة."
           }
         ]
       },
       {
-        "punktAr": "المبني للمجهول مع الزمن الحالي: wird ... angeboten (يُقدَّم)، مع كلمة während للربط بين وضعين.",
+        "punktAr": "als وnachdem لترتيب الأحداث في الماضي: Als die Mauer fiel, … / Nachdem die Grenze geöffnet worden war, …",
         "beispiele": [
           {
-            "de": "In jedem Fachbereich wird ein Weiterbildungskurs angeboten.",
-            "ar": "في كل قسم تُقدَّم دورة تطوير."
+            "de": "Als die Mauer fiel, feierten die Menschen auf den Straßen.",
+            "ar": "لما سقط السور، الناس احتفلوا في الشوارع."
           },
           {
-            "de": "Während sie als Notarin arbeitet, studiert er weiter.",
-            "ar": "وفيما تعمل موثّقة، هو يكمل الدراسة."
+            "de": "Nachdem die Grenze geöffnet worden war, reisten viele sofort.",
+            "ar": "بعد ما الحدود اتفتحت، كتير سافروا على طول."
           }
         ]
       },
       {
-        "punktAr": "ألقاب المهن المتخصصة مهمة في B2: der Zahntechniker، die Steuerberaterin، die Notarin، die Rechtsanwaltsfachangestellte، der Logopäde.",
+        "punktAr": "حروف جر مع Genitiv: wegen، trotz، während — وهي ترفع أسلوب النص.",
         "beispiele": [
           {
-            "de": "Der Logopäde hilft Kindern beim Sprechen.",
-            "ar": "أخصائي التخاطب يساعد الأطفال في الكلام."
+            "de": "Wegen der Schließung der Grenze blieben viele Familien getrennt.",
+            "ar": "بسبب إغلاق الحدود كتير عائلات فضلت متفرقة."
           },
           {
-            "de": "Die Steuerberaterin erklärt die neue Gehaltsgruppe.",
-            "ar": "مستشارة الضرائب تشرح فئة الراتب الجديدة."
+            "de": "Trotz der Kontrollen kamen jeden Tag Besucher.",
+            "ar": "رغم التفتيش، كان بيجي زوار كل يوم."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Probezeit (فترة التجربة في العمل)، وPraktikumsstelle (مكان تدريب عملي)، وAusbildungsplatz (مقعد تدريب مهني).",
+        "punktAr": "تحويل الفعل لاسم بـ -ung: überwachen → die Überwachung، öffnen → die Öffnung، regeln → die Regelung.",
         "beispiele": [
           {
-            "de": "Die Probezeit dauert meistens sechs Monate.",
-            "ar": "فترة التجربة غالبًا تدوم ستة أشهر."
+            "de": "Die Überwachung an der Grenze wurde verstärkt.",
+            "ar": "المراقبة على الحدود اتقوّت."
           },
           {
-            "de": "Er bewirbt sich um einen Ausbildungsplatz.",
-            "ar": "هو يتقدم على مقعد تدريب مهني."
+            "de": "Die Öffnung der Grenze kam plötzlich.",
+            "ar": "فتح الحدود جه فجأة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "anbieten",
-        "ich": "biete an",
-        "du": "bietest an",
-        "er": "bietet an",
-        "wir": "bieten an",
-        "ihr": "bietet an",
-        "sie": "bieten an"
+        "verb": "überwinden",
+        "ich": "überwinde",
+        "du": "überwindest",
+        "er": "überwindet",
+        "wir": "überwinden",
+        "ihr": "überwindet",
+        "sie": "überwinden"
       },
       {
-        "verb": "erhalten",
-        "ich": "erhalte",
-        "du": "erhältst",
-        "er": "erhält",
-        "wir": "erhalten",
-        "ihr": "erhaltet",
-        "sie": "erhalten"
+        "verb": "errichten",
+        "ich": "errichte",
+        "du": "errichtest",
+        "er": "errichtet",
+        "wir": "errichten",
+        "ihr": "errichtet",
+        "sie": "errichten"
       },
       {
-        "verb": "lassen",
-        "ich": "lasse",
-        "du": "lässt",
-        "er": "lässt",
-        "wir": "lassen",
-        "ihr": "lasst",
-        "sie": "lassen"
+        "verb": "überwachen",
+        "ich": "überwache",
+        "du": "überwachst",
+        "er": "überwacht",
+        "wir": "überwachen",
+        "ihr": "überwacht",
+        "sie": "überwachen"
       },
       {
-        "verb": "winken",
-        "ich": "winke",
-        "du": "winkst",
-        "er": "winkt",
-        "wir": "winken",
-        "ihr": "winkt",
-        "sie": "winken"
+        "verb": "beitragen",
+        "ich": "trage bei",
+        "du": "trägst bei",
+        "er": "trägt bei",
+        "wir": "tragen bei",
+        "ihr": "tragt bei",
+        "sie": "tragen bei"
       }
     ],
     "fragen": [
       {
-        "q": "Die ersten Monate einer neuen Arbeit, in denen beide Seiten testen, ob es passt, sind die ___.",
+        "q": "Das Ende der Teilung Deutschlands nennt man ___.",
         "options": [
-          "Probezeit",
-          "Berufszufriedenheit",
-          "Gehaltsgruppe",
-          "Führungsposition"
+          "Wiedervereinigung",
+          "Massenflucht",
+          "Grenzkontrolle",
+          "Besatzungszone"
         ],
         "optionsAr": [
-          "فترة التجربة",
-          "الرضا الوظيفي",
-          "فئة الراتب",
-          "منصب قيادي"
+          "الوحدة",
+          "هروب جماعي",
+          "تفتيش الحدود",
+          "منطقة احتلال"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Berufszufriedenheit: كم يكون الشخص راضيًا عن عمله",
-          "Gehaltsgruppe مستوى المرتب",
-          "Führungsposition وظيفة إدارية"
+          "Massenflucht هو الهروب الجماعي",
+          "Grenzkontrolle هو التفتيش",
+          "Besatzungszone هي منطقة الاحتلال"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wer berät Menschen und Firmen bei Fragen zu Steuern?",
+        "q": "Wenn viele Menschen gleichzeitig das Land verlassen, spricht man von ___.",
         "options": [
-          "die Steuerberaterin",
-          "der Zahntechniker",
-          "der Logopäde",
-          "die Notarin"
+          "Massenflucht",
+          "Ausreise",
+          "Einreise",
+          "Revolution"
         ],
         "optionsAr": [
-          "مستشارة الضرائب",
-          "فني الأسنان",
-          "أخصائي التخاطب",
-          "الموثّقة/كاتبة العدل"
+          "هروب جماعي",
+          "خروج",
+          "دخول",
+          "ثورة"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Zahntechniker لتركيبات الأسنان",
-          "Logopäde لعلاج مشاكل النطق",
-          "Notarin لتوثيق العقود"
+          "Ausreise هي الخروج الفردي",
+          "Einreise هي الدخول",
+          "Revolution هي الثورة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Eine fertige Vorlage, mit der man einen Lebenslauf sauber gestaltet, heißt ___.",
+        "q": "Ein Dokument, das etwas erlaubt, ist eine ___.",
         "options": [
-          "Qualifizierungsmaßnahme",
-          "Stellenausschreibung",
-          "Abschlussarbeitsthema",
-          "Lebenslaufvorlage"
+          "Genehmigung",
+          "Bewachung",
+          "Schließung",
+          "Überwachung"
         ],
         "optionsAr": [
-          "إجراء تأهيلي",
-          "إعلان الوظيفة",
-          "موضوع رسالة التخرج",
-          "نموذج السيرة الذاتية"
+          "تصريح",
+          "حراسة",
+          "إغلاق",
+          "مراقبة"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "Qualifizierungsmaßnahme دورة/برنامج تدريب",
-          "Stellenausschreibung هذا الإعلان عن الوظيفة",
-          "Abschlussarbeitsthema عنوان البحث",
-          ""
+          "",
+          "Bewachung هي الحراسة",
+          "Schließung هو الإغلاق",
+          "Überwachung هي المراقبة"
         ],
         "typ": "wort"
       },
       {
-        "q": "Die Chance, in einer Firma in eine höhere Position zu kommen, nennt man ___.",
+        "q": "Was bedeutet «errichten»?",
         "options": [
-          "Praktikumsstelle",
-          "Anerkennung",
-          "Aufstiegsmöglichkeit",
-          "Fachterminus"
+          "aufbauen",
+          "abreißen",
+          "verkaufen",
+          "reparieren"
         ],
         "optionsAr": [
-          "فرصة تدريب عملي",
-          "الاعتراف",
-          "فرصة للترقية/الصعود",
-          "مصطلح تخصصي"
+          "يبني",
+          "يهدّ",
+          "يبيع",
+          "يصلّح"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "Praktikumsstelle مكان تدريب",
-          "Anerkennung تعني معادلة أو قبول شهادة",
           "",
-          "Fachterminus مصطلح علمي"
+          "abreißen عكس المعنى",
+          "البيع ليس في المعنى",
+          "الإصلاح ليس في المعنى"
         ],
         "typ": "wort"
       },
       {
-        "q": "Sie hat ihre Qualifikation beim Amt prüfen ___.",
+        "q": "Ohne Hindernis durchgehen heißt ___ durchgehen.",
         "options": [
-          "ließt",
-          "gelassen",
-          "lassen",
-          "lasst"
+          "ungehindert",
+          "strikt",
+          "endgültig",
+          "rücksichtslos"
         ],
         "optionsAr": [
-          "ماضي بسيط",
-          "التصريف الثالث عادي",
-          "جعلت/تركت (مع فعل آخر)",
-          "مضارع أنتم"
+          "من غير عائق",
+          "بصرامة",
+          "نهائيًا",
+          "بلا مراعاة"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen",
-          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen",
           "",
-          "مع فعل آخر في الماضي التام (Ersatzinfinitiv) نستخدم المصدر lassen لا gelassen"
+          "strikt تعني بصرامة",
+          "endgültig تعني نهائيًا",
+          "rücksichtslos تعني بلا مراعاة"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Der Begriff 'Fachkräftebedarf' steht ___ dem Arbeitsmarkt im Mittelpunkt.",
+        "q": "Was bedeutet «beitragen»?",
         "options": [
-          "bei",
-          "auf",
-          "aus",
-          "vor"
+          "zu etwas beitragen: einen Teil geben",
+          "etwas wegtragen",
+          "etwas bezahlen",
+          "etwas verbieten"
         ],
         "optionsAr": [
-          "عند",
-          "في (سوق العمل)",
-          "من",
-          "أمام"
+          "يساهم",
+          "يشيل حاجة",
+          "يدفع حاجة",
+          "يمنع حاجة"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "حرف الجر الثابت مع Arbeitsmarkt هو auf dem Arbeitsmarkt",
           "",
-          "حرف الجر الثابت مع Arbeitsmarkt هو auf dem Arbeitsmarkt",
-          "حرف الجر الثابت مع Arbeitsmarkt هو auf dem Arbeitsmarkt"
+          "wegtragen تعني الشيل",
+          "الدفع ليس في المعنى",
+          "المنع ليس في المعنى"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Eine gute Führungskraft ___ ihren Mitarbeitern ein faires Fortbildungsbudget.",
+        "q": "Im ersten Dialog: Was brauchte man für einen Familienbesuch?",
         "options": [
-          "biete",
-          "bietet",
-          "bieten",
-          "bietest"
+          "eine Genehmigung",
+          "einen Wachturm",
+          "ein Auto",
+          "einen Pass aus dem Ausland"
         ],
         "optionsAr": [
-          "تصريف ich",
-          "تقدّم (مفرد)",
-          "جمع",
-          "تصريف du"
+          "تصريح",
+          "برج مراقبة",
+          "عربية",
+          "جواز من الخارج"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "Führungskraft مفرد مؤنث فيأخذ bietet",
           "",
-          "Führungskraft مفرد مؤنث فيأخذ bietet",
-          "Führungskraft مفرد مؤنث فيأخذ bietet"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Welchen Beruf übt die Cousine von Person A aus?",
-        "options": [
-          "Logopädin",
-          "Steuerberaterin",
-          "Zahntechnikerin",
-          "Rechtsanwaltsfachangestellte"
-        ],
-        "optionsAr": [
-          "أخصائية تخاطب",
-          "مستشارة ضرائب",
-          "فنية أسنان",
-          "مساعدة قانونية بمكتب محاماة"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "الاثنان الآخران لصديق B وأخته",
-          "أخوها هو الذي يتدرب كفني أسنان",
-          "أخوها هو الذي يتدرب كفني أسنان",
-          ""
+          "البرج مكان حراسة",
+          "العربية وسيلة لا شرط",
+          "الجواز الأجنبي لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Was winkt laut Person A nach dem Abschlussprojekt?",
+        "q": "Im ersten Dialog: Wie oft wurde jeder Wagen kontrolliert?",
         "options": [
-          "Ein Umzug ins Ausland",
-          "Eine längere Probezeit",
-          "Eine höhere Gehaltsgruppe",
-          "Eine Absage"
+          "zweimal",
+          "einmal",
+          "gar nicht",
+          "jede Stunde"
         ],
         "optionsAr": [
-          "نقل للخارج",
-          "فترة تجربة أطول",
-          "فئة راتب أعلى",
-          "رفض"
+          "مرتين",
+          "مرة",
+          "ولا مرة",
+          "كل ساعة"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً winkt vielleicht direkt eine höhere Gehaltsgruppe!",
-          "الحوار قال صراحةً winkt vielleicht direkt eine höhere Gehaltsgruppe!",
           "",
-          "الحوار قال صراحةً winkt vielleicht direkt eine höhere Gehaltsgruppe!"
+          "الحوار يقول مرتين",
+          "الحوار يقول مرتين لا صفر",
+          "كل ساعة لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'erhalten' im Präsens?",
+        "q": "Im zweiten Dialog: Wie war der Protest am 9. November 1989?",
         "options": [
-          "erhalte",
-          "erhalt",
-          "erhält",
-          "erhältst"
+          "friedlich",
+          "gewalttätig",
+          "sehr klein",
+          "verboten"
         ],
         "optionsAr": [
-          "أحصل (أنا)",
-          "صيغة خاطئة",
-          "يحصل على (هو)",
-          "تحصل (أنت)"
+          "سلمي",
+          "عنيف",
+          "صغير جدًا",
+          "محظور"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف ich",
-          "مع er لازم إمالة a إلى ä",
           "",
-          "هذا تصريف du"
+          "الحوار يقول سلمي",
+          "الحوار يقول كبير",
+          "الحظر لم يُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Wann kam die Wiedervereinigung?",
+        "options": [
+          "ein Jahr später",
+          "am nächsten Tag",
+          "zehn Jahre später",
+          "gar nicht"
+        ],
+        "optionsAr": [
+          "بعد سنة",
+          "تاني يوم",
+          "بعد عشر سنين",
+          "ما جاتش خالص"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يقول بعد سنة",
+          "عشر سنين غير مذكورة",
+          "الحوار يقول حصلت"
+        ],
+        "typ": "dialog"
       }
     ]
   },
