@@ -4064,477 +4064,437 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-10",
-    "slug": "b2-10-umwelt-und-nachhaltigkeit-2",
+    "slug": "b2-10-fit-fuer-1",
     "nummer": 10,
-    "titelAr": "البيئة والاستدامة (2)",
-    "titelDe": "Umwelt und Nachhaltigkeit (2)",
+    "titelAr": "جاهز لـ… (١)",
+    "titelDe": "Fit für … (1)",
     "kern": [
-      "Plastikverbrauch",
-      "Regenwasserspeicher",
-      "Abgasnorm",
-      "Biodiversität",
-      "CO2-Bilanz",
-      "Dämmstoff",
-      "Energiekreislauf",
-      "Energiewende",
-      "Fernwärme",
-      "Förderkredit",
-      "Gewässerschutz",
-      "Klimaabkommen",
-      "Klimaanpassung",
-      "Klimabilanz",
-      "Mehrwegsystem",
-      "Naturstrom",
-      "Pfandsystem",
-      "Solarthermie",
-      "Umweltbelastungsgrad",
-      "Umweltbildung"
+      "Bestellvorgang",
+      "Bestellformular",
+      "Versandkosten",
+      "Lieferzeit",
+      "Zahlungsmöglichkeit",
+      "Kundenkonto",
+      "Passwort",
+      "Verschlüsselung",
+      "Kontodaten",
+      "Kreditkartenbetrug",
+      "widerrufen",
+      "erstatten",
+      "Reklamation",
+      "Rechnungsbetrag",
+      "Produktbeschreibung",
+      "Suchmaschine",
+      "vollständig",
+      "sperren",
+      "ausverkauft",
+      "Geschäftsbedingungen"
     ],
     "extra": [
-      "Wertstofftonne",
-      "Schutzkleidung",
-      "Gürteltier",
-      "Schnabeltier",
-      "Seepferdchen",
-      "Libellenlarve",
-      "Wirbelsäule",
-      "Rippenbogen",
-      "Sehne",
-      "Trommelfell"
+      "Preisvergleich",
+      "Mindestbestellwert",
+      "Virenschutzprogramm",
+      "Virus",
+      "Auskunft",
+      "Anprobe",
+      "ersetzen",
+      "eingeben",
+      "Wartezeit",
+      "Browser"
     ],
     "dialoge": [
       {
-        "titelDe": "Umwelt und Nachhaltigkeit (2)",
-        "titelAr": "الحوار ١ — فرز القمامة",
+        "titelDe": "Eine Reklamation am Telefon",
+        "titelAr": "الحوار ١ — شكوى بالتليفون",
         "bild": "/szenen/b2-10a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Im neuen Klimaabkommen wird betont, dass die Energiewende ohne bessere Dämmstoffe kaum zu schaffen ist.",
-          "ar": "في اتفاقية المناخ الجديدة يُؤكَّد أن تحول الطاقة يصعب جدًا تحقيقه من غير مواد عزل أفضل."
-        },
-        {
-          "speaker": "B",
-          "de": "Richtig! Deshalb beantragen viele Hauseigentümer einen Förderkredit für Solarthermie oder Fernwärme.",
-          "ar": "صحيح! لهذا السبب يتقدم كثير من ملاك البيوت للحصول على قرض دعم للطاقة الشمسية الحرارية أو التدفئة المركزية."
-        },
-        {
-          "speaker": "A",
-          "de": "Wird durch Naturstrom und eine strengere Abgasnorm die CO2-Bilanz tatsächlich verbessert?",
-          "ar": "هل فعلًا تحسّن الكهرباء النظيفة ومعيار العوادم الأشد البصمة الكربونية؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, allerdings muss auch der Plastikverbrauch sinken, indem wir konsequent auf ein Mehrwegsystem setzen.",
-          "ar": "نعم، لكن استهلاك البلاستيك يجب أن يقل أيضًا، من خلال أن نعتمد بجدية على نظام العبوات القابلة لإعادة الاستخدام."
-        },
-        {
-          "speaker": "A",
-          "de": "Unser Pfandsystem funktioniert ja schon gut, und in die Wertstofftonne kommt nur richtig sortierter Müll.",
-          "ar": "نظام الوديعة على الزجاجات يعمل عندنا جيدًا أصلًا، وفي سلة التدوير تُوضع فقط القمامة المفروزة صحيحًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Für die Gärten empfehle ich außerdem einen Regenwasserspeicher, weil er den Gewässerschutz aktiv unterstützt.",
-          "ar": "للحدائق ننصح أيضًا بخزان مياه مطر، لأنه يدعم حماية المياه بفاعلية."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie hängt das alles mit der Biodiversität zusammen?",
-          "ar": "كيف يرتبط هذا كله بالتنوع البيولوجي؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Sobald wir unsere Klimabilanz verbessern, schützen wir Lebensräume seltener Arten wie Gürteltier, Schnabeltier oder Seepferdchen.",
-          "ar": "أول ما نحسّن رصيدنا المناخي، نحمي مواطن أنواع نادرة مثل المدرّع وخلد الماء وفرس البحر."
-        },
-        {
-          "speaker": "A",
-          "de": "Auch die Libellenlarve im Teich reagiert empfindlich auf schlechte Wasserqualität!",
-          "ar": "حتى يرقة اليعسوب في البركة تتأثر بحساسية من جودة الماء السيئة!"
-        },
-        {
-          "speaker": "B",
-          "de": "Genau! Deshalb spielt frühe Umweltbildung eine wichtige Rolle bei der langfristigen Klimaanpassung.",
-          "ar": "بالضبط! لهذا السبب يلعب التعليم البيئي المبكر دورًا مهمًا في التكيف المناخي على المدى الطويل."
-        },
-        {
-          "speaker": "A",
-          "de": "Wer im Labor an Dämmstoffen arbeitet, sollte übrigens immer passende Schutzkleidung tragen.",
-          "ar": "ومن يعمل في المعمل على مواد العزل، يفترض أن يلبس دائمًا ملابس وقاية مناسبة، بالمناسبة."
-        },
+          {
+            "speaker": "A",
+            "de": "Guten Tag, ich möchte eine Reklamation anmelden. Der Rechnungsbetrag stimmt nicht mit dem Preis in der Produktbeschreibung überein.",
+            "ar": "نهارك سعيد، عايز أقدّم شكوى. مبلغ الفاتورة مش متوافق مع السعر اللي في وصف المنتج."
+          },
+          {
+            "speaker": "B",
+            "de": "Haben Sie die Geschäftsbedingungen gelesen? Innerhalb von vierzehn Tagen können Sie den Kaufvertrag widerrufen.",
+            "ar": "قريت الشروط والأحكام؟ في خلال أربعتاشر يوم تقدر تتراجع عن عقد الشراء."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich habe den Bestellvorgang komplett abgeschlossen und sofort bezahlt. Die Lieferzeit war aber drei Wochen.",
+            "ar": "أنا كمّلت الطلب بالكامل ودفعت على طول. بس مدة التوصيل كانت تلات أسابيع."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann erstatten wir Ihnen die Versandkosten und schicken ein Ersatzteil.",
+            "ar": "يبقى بنرجّعلك مصاريف الشحن ونبعتلك قطعة بديلة."
+          },
+          {
+            "speaker": "A",
+            "de": "Danke. Und bitte prüfen Sie, ob die Zahlung auf Rechnung noch möglich ist.",
+            "ar": "شكرًا. وكمان راجعوا إذا كان الدفع على الفاتورة لسه متاح."
+          }
         ]
       },
       {
-        "titelDe": "Mülltrennung",
-        "titelAr": "الحوار ٢ — إعادة التدوير",
+        "titelDe": "Sicher einkaufen im Netz",
+        "titelAr": "الحوار ٢ — الشراء الآمن على الإنترنت",
         "bild": "/szenen/b2-10b.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Wie trennt ihr den Müll?",
-          "ar": "كيف تفصلون القمامة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Papier, Plastik, Glas und Restmüll.",
-          "ar": "ورق، بلاستيك، زجاج، وباقي."
-        },
-        {
-          "speaker": "A",
-          "de": "Ist das nicht aufwendig?",
-          "ar": "أليس هذا متعبًا؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Am Anfang ja, jetzt ist es Routine.",
-          "ar": "في الأول نعم، الآن أصبح عادة."
-        },
-        {
-          "speaker": "A",
-          "de": "Und der Biomüll?",
-          "ar": "والزبالة العضوية؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Kommt in den Garten.",
-          "ar": "تذهب إلى الحديقة."
-        },
-        {
-          "speaker": "A",
-          "de": "Ich sollte damit anfangen.",
-          "ar": "يجب أن أبدأ أنا أيضًا."
-        },
-        {
-          "speaker": "B",
-          "de": "Fang mit einer Tonne an.",
-          "ar": "ابدأ بسلة واحدة."
-        },
+          {
+            "speaker": "A",
+            "de": "Ich habe ein Kundenkonto angelegt, aber das Passwort war zu einfach.",
+            "ar": "عملت حساب عميل، بس كلمة السر كانت سهلة أوي."
+          },
+          {
+            "speaker": "B",
+            "de": "Dann sperren Sie das Konto sofort. Ohne Verschlüsselung sind Ihre Kontodaten nicht sicher.",
+            "ar": "يبقى اقفل الحساب على طول. من غير تشفير، بيانات حسابك مش آمنة."
+          },
+          {
+            "speaker": "A",
+            "de": "Woran erkenne ich eigentlich einen seriösen Shop?",
+            "ar": "أعرف من إيه إن المتجر موثوق؟"
+          },
+          {
+            "speaker": "B",
+            "de": "An der Datensicherheit und an einem vollständigen Impressum. Ein Preisvergleich hilft auch.",
+            "ar": "من أمان البيانات ومن وجود بيانات ناشر كاملة. ومقارنة السعر بتساعد كمان."
+          },
+          {
+            "speaker": "A",
+            "de": "Und wenn das Produkt ausverkauft ist?",
+            "ar": "ولو المنتج خلص من المخزن؟"
+          },
+          {
+            "speaker": "B",
+            "de": "Dann lassen Sie sich per E-Mail benachrichtigen, statt jeden Tag die Suchmaschine zu bemühen.",
+            "ar": "يبقى خلّيهم يبلغوك بالإيميل، بدل ما تدوّر كل يوم على محرك البحث."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "أداة الربط indem (من خلال أن/عن طريق) توضّح الوسيلة أو الطريقة، والفعل يذهب إلى آخر الجملة.",
+        "punktAr": "المبني للمجهول مع الأفعال المساعدة: muss/kann + Partizip II + werden — صيغة شائعة في الشروط والإجراءات.",
         "beispiele": [
           {
-            "de": "Wir sparen Plastik, indem wir ein Mehrwegsystem nutzen.",
-            "ar": "نوفّر بلاستيك من خلال استخدام نظام إعادة الاستخدام."
+            "de": "Der Kaufvertrag muss innerhalb von vierzehn Tagen widerrufen werden.",
+            "ar": "لازم يُتراجع عن عقد الشراء في خلال أربعتاشر يوم."
           },
           {
-            "de": "Er schützt das Klima, indem er Naturstrom bezieht.",
-            "ar": "هو يحمي المناخ باستخدام كهرباء نظيفة."
+            "de": "Die Versandkosten können erstattet werden.",
+            "ar": "مصاريف الشحن يمكن إرجاعها."
           }
         ]
       },
       {
-        "punktAr": "الفعل setzen auf + Akkusativ معناه يراهن على/يعتمد بشكل أساسي على.",
+        "punktAr": "Konjunktiv II للطلب المؤدب: ich möchte / könnten Sie / wäre es möglich.",
         "beispiele": [
           {
-            "de": "Die Stadt setzt verstärkt auf Fernwärme.",
-            "ar": "المدينة تعتمد بشكل متزايد على التدفئة المركزية."
+            "de": "Könnten Sie mir den Rechnungsbetrag genauer erklären?",
+            "ar": "ممكن توضّحلي مبلغ الفاتورة بالتفصيل؟"
           },
           {
-            "de": "Viele Betriebe setzen auf ein faires Pfandsystem.",
-            "ar": "شركات كثيرة تعتمد على نظام وديعة عادل."
+            "de": "Ich möchte das Bestellformular vollständig ausfüllen.",
+            "ar": "عايز أكمّل نموذج الطلب بالكامل."
           }
         ]
       },
       {
-        "punktAr": "الفعل reagieren على حرف الجر auf + Akkusativ معناه يتفاعل مع/يستجيب لـ.",
+        "punktAr": "الأفعال المنفصلة في الاستخدام اليومي: eingeben, ausfüllen, zurückschicken — البادئة تروح آخر الجملة.",
         "beispiele": [
           {
-            "de": "Das Ökosystem reagiert empfindlich auf Schadstoffe.",
-            "ar": "النظام البيئي يتفاعل بحساسية مع الملوثات."
+            "de": "Geben Sie das Passwort bitte noch einmal ein.",
+            "ar": "اكتب كلمة السر تاني من فضلك."
           },
           {
-            "de": "Das Trommelfell reagiert auf laute Geräusche.",
-            "ar": "طبلة الأذن تستجيب للأصوات العالية."
+            "de": "Ich fülle das Bestellformular am Abend aus.",
+            "ar": "بكمّل نموذج الطلب بالليل."
           }
         ]
       },
       {
-        "punktAr": "التركيب zusammenhängen mit + Dativ معناه يرتبط بـ، وهو فعل منفصل.",
+        "punktAr": "حروف الجر مع الزمن والشرط: innerhalb von + Dativ، «auf Rechnung» و«per E-Mail» تراكيب ثابتة.",
         "beispiele": [
           {
-            "de": "Umweltbildung hängt eng mit der Klimaanpassung zusammen.",
-            "ar": "التعليم البيئي مرتبط وثيقاً بالتكيف المناخي."
+            "de": "Innerhalb von drei Tagen bekommen Sie eine Antwort per E-Mail.",
+            "ar": "في خلال تلات أيام بتوصلك إجابة على الإيميل."
           },
           {
-            "de": "Die Abgasnorm hängt direkt mit der CO2-Bilanz zusammen.",
-            "ar": "معيار العوادم مرتبط مباشرةً بالبصمة الكربونية."
+            "de": "Man kann die Ware auf Rechnung bestellen.",
+            "ar": "يمكن طلب البضاعة بالدفع لاحقًا على الفاتورة."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "beantragen",
-        "ich": "beantrage",
-        "du": "beantragst",
-        "er": "beantragt",
-        "wir": "beantragen",
-        "ihr": "beantragt",
-        "sie": "beantragen"
+        "verb": "widerrufen",
+        "ich": "widerrufe",
+        "du": "widerrufst",
+        "er": "widerruft",
+        "wir": "widerrufen",
+        "ihr": "widerruft",
+        "sie": "widerrufen"
       },
       {
-        "verb": "reagieren",
-        "ich": "reagiere",
-        "du": "reagierst",
-        "er": "reagiert",
-        "wir": "reagieren",
-        "ihr": "reagiert",
-        "sie": "reagieren"
+        "verb": "erstatten",
+        "ich": "erstatte",
+        "du": "erstattest",
+        "er": "erstattet",
+        "wir": "erstatten",
+        "ihr": "erstattet",
+        "sie": "erstatten"
       },
       {
-        "verb": "schützen",
-        "ich": "schütze",
-        "du": "schützt",
-        "er": "schützt",
-        "wir": "schützen",
-        "ihr": "schützt",
-        "sie": "schützen"
+        "verb": "sperren",
+        "ich": "sperre",
+        "du": "sperrst",
+        "er": "sperrt",
+        "wir": "sperren",
+        "ihr": "sperrt",
+        "sie": "sperren"
       },
       {
-        "verb": "zusammenhängen",
-        "ich": "hänge zusammen",
-        "du": "hängst zusammen",
-        "er": "hängt zusammen",
-        "wir": "hängen zusammen",
-        "ihr": "hängt zusammen",
-        "sie": "hängen zusammen"
+        "verb": "eingeben",
+        "ich": "gebe ein",
+        "du": "gibst ein",
+        "er": "gibt ein",
+        "wir": "geben ein",
+        "ihr": "gebt ein",
+        "sie": "geben ein"
       }
     ],
     "fragen": [
       {
-        "q": "Ein System, bei dem Flaschen zurückgegeben und wieder verwendet werden, heißt ___.",
+        "q": "Die Kosten für den Versand nennt man ___.",
         "options": [
-          "Energiekreislauf",
-          "Dämmstoff",
-          "Förderkredit",
-          "Mehrwegsystem"
+          "Versandkosten",
+          "Lieferzeit",
+          "Reklamation",
+          "Verschlüsselung"
         ],
         "optionsAr": [
-          "دورة الطاقة",
-          "مادة عزل",
-          "قرض دعم",
-          "نظام العبوات المتعددة الاستخدام"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Energiekreislauf دورة الطاقة",
-          "Dämmstoff للعزل الحراري للمباني",
-          "Förderkredit قرض تمويل",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Vielfalt aller Tiere und Pflanzen auf der Erde ist die ___.",
-        "options": [
-          "Fernwärme",
-          "Solarthermie",
-          "Abgasnorm",
-          "Biodiversität"
-        ],
-        "optionsAr": [
-          "التدفئة المركزية",
-          "الطاقة الشمسية الحرارية",
-          "معيار العوادم",
-          "التنوع البيولوجي"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Fernwärme شبكة تدفئة للمدينة",
-          "Solarthermie تسخين بالشمس",
-          "Abgasnorm قاعدة للانبعاثات",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Welche Tonne ist speziell für recycelbare Verpackungen gedacht?",
-        "options": [
-          "der Regenwasserspeicher",
-          "die Wirbelsäule",
-          "das Trommelfell",
-          "die Wertstofftonne"
-        ],
-        "optionsAr": [
-          "خزان مياه المطر",
-          "العمود الفقري",
-          "طبلة الأذن",
-          "سلة المواد القابلة للتدوير"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "Regenwasserspeicher للمطر",
-          "Regenwasserspeicher للمطر",
-          "Trommelfell وWirbelsäule أجزاء من جسم الإنسان",
-          ""
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Strom aus Wind, Sonne oder Wasser wird oft ___ genannt.",
-        "options": [
-          "Umweltbelastungsgrad",
-          "Plastikverbrauch",
-          "Naturstrom",
-          "Klimaabkommen"
-        ],
-        "optionsAr": [
-          "درجة التلوث البيئي",
-          "استهلاك البلاستيك",
-          "كهرباء نظيفة/طبيعية",
-          "اتفاقية مناخ"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة",
-          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة",
-          "",
-          "الثلاثة الآخرون ليست مسميات للكهرباء المتجددة"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Wir senken den Plastikverbrauch, ___ wir auf Mehrweg setzen.",
-        "options": [
-          "indem",
-          "trotzdem",
-          "obwohl",
-          "deshalb"
-        ],
-        "optionsAr": [
-          "من خلال أن",
-          "مع ذلك",
-          "رغم أن",
-          "لذلك"
+          "مصاريف الشحن",
+          "مدة التوصيل",
+          "شكوى",
+          "تشفير"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة",
-          "indem تعبّر عن الوسيلة وتؤدي بالفعل إلى آخر الجملة"
+          "Lieferzeit هي مدة التوصيل",
+          "Reklamation هي الشكوى",
+          "Verschlüsselung هي التشفير"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Viele Gemeinden setzen heute stark ___ Fernwärme.",
+        "q": "Wenn ein Kunde sich beschwert, spricht man von einer ___.",
         "options": [
-          "aus",
-          "vor",
-          "auf",
-          "bei"
+          "Reklamation",
+          "Bestellformular",
+          "Zahlungsmöglichkeit",
+          "Produktbeschreibung"
         ],
         "optionsAr": [
-          "من (مصدر)",
-          "أمام/من",
-          "على (مع setzen)",
-          "عند"
+          "شكوى",
+          "نموذج طلب",
+          "طريقة دفع",
+          "وصف المنتج"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ",
-          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ",
           "",
-          "الفعل setzen بمعنى يعتمد على يأخذ دائمًا auf + Akkusativ"
+          "Bestellformular هو النموذج",
+          "Zahlungsmöglichkeit هي طريقة الدفع",
+          "Produktbeschreibung هو الوصف"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Die Energiewende ist ohne Dämmstoffe kaum ___.",
+        "q": "Der Betrag, den man bezahlen soll, steht auf der Rechnung. Er heißt ___.",
         "options": [
-          "schafft",
-          "schaffen zu",
-          "geschafft",
-          "zu schaffen"
+          "Rechnungsbetrag",
+          "Mindestbestellwert",
+          "Preisvergleich",
+          "Versandkosten"
         ],
         "optionsAr": [
-          "مضارع",
-          "ترتيب خاطئ",
-          "التصريف الثالث",
-          "يمكن تحقيقها (sein + zu + Inf.)"
+          "مبلغ الفاتورة",
+          "أقل قيمة للطلب",
+          "مقارنة أسعار",
+          "مصاريف الشحن"
         ],
-        "correct": 3,
+        "correct": 0,
         "whyWrong": [
-          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
-          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
-          "تركيب kaum + zu + Infinitiv يعبّر عن صعوبة حدوث الشيء",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Wofür beantragen viele Hauseigentümer einen Förderkredit?",
-        "options": [
-          "Für ein Pfandsystem",
-          "Für Solarthermie oder Fernwärme",
-          "Für Schutzkleidung",
-          "Für eine neue Wertstofftonne"
-        ],
-        "optionsAr": [
-          "لنظام الوديعة",
-          "للطاقة الشمسية الحرارية أو التدفئة المركزية",
-          "لملابس وقاية",
-          "لسلة تدوير جديدة"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الحوار قال صراحةً Förderkredit für Solarthermie oder Fernwärme",
           "",
-          "الحوار قال صراحةً Förderkredit für Solarthermie oder Fernwärme",
-          "الحوار قال صراحةً Förderkredit für Solarthermie oder Fernwärme"
+          "Mindestbestellwert هو الحد الأدنى للطلب",
+          "Preisvergleich هي المقارنة",
+          "Versandkosten هي الشحن"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «widerrufen»?",
+        "options": [
+          "einen Vertrag rückgängig machen",
+          "einen Vertrag unterschreiben",
+          "eine Ware bezahlen",
+          "eine Ware bestellen"
+        ],
+        "optionsAr": [
+          "إلغاء العقد",
+          "توقيع العقد",
+          "دفع ثمن البضاعة",
+          "طلب البضاعة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "التوقيع عكس المعنى",
+          "الدفع ليس في المعنى",
+          "الطلب ليس في المعنى"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn das Geld zurück auf das Konto kommt, hat der Shop es ___.",
+        "options": [
+          "erstattet",
+          "gesperrt",
+          "eingegeben",
+          "bestellt"
+        ],
+        "optionsAr": [
+          "أرجعه",
+          "قفله",
+          "أدخله",
+          "طلبه"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "gesperrt تعني مقفول",
+          "eingegeben تعني مُدخل",
+          "bestellt تعني مطلوب"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was schützt Daten bei der Übertragung im Internet?",
+        "options": [
+          "die Verschlüsselung",
+          "die Lieferzeit",
+          "die Anprobe",
+          "der Rechnungsbetrag"
+        ],
+        "optionsAr": [
+          "التشفير",
+          "مدة التوصيل",
+          "القياس",
+          "مبلغ الفاتورة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "مدة التوصيل لا تحمي البيانات",
+          "القياس لا علاقة له",
+          "المبلغ لا يحمي شيئًا"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Womit stimmt der Rechnungsbetrag nicht überein?",
+        "options": [
+          "mit dem Preis in der Produktbeschreibung",
+          "mit der Lieferadresse",
+          "mit dem Passwort",
+          "mit der Anprobe"
+        ],
+        "optionsAr": [
+          "مع السعر في وصف المنتج",
+          "مع عنوان التوصيل",
+          "مع كلمة السر",
+          "مع القياس"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "العنوان لم يُذكر",
+          "كلمة السر في الحوار التاني",
+          "القياس لم يُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Welches Tier im Teich reagiert empfindlich auf schlechte Wasserqualität?",
+        "q": "Im ersten Dialog: Wie lange kann man den Kaufvertrag widerrufen?",
         "options": [
-          "Das Schnabeltier",
-          "Das Gürteltier",
-          "Die Libellenlarve",
-          "Das Seepferdchen"
+          "innerhalb von vierzehn Tagen",
+          "innerhalb von drei Tagen",
+          "nach drei Wochen",
+          "nur am selben Tag"
         ],
         "optionsAr": [
-          "خلد الماء",
-          "المدرّع",
-          "يرقة اليعسوب",
-          "فرس البحر"
+          "في خلال أربعتاشر يوم",
+          "في خلال تلات أيام",
+          "بعد تلات أسابيع",
+          "في نفس اليوم فقط"
         ],
-        "correct": 2,
+        "correct": 0,
         "whyWrong": [
-          "الحوار قال صراحةً Auch die Libellenlarve im Teich reagiert empfindlich",
-          "الحوار قال صراحةً Auch die Libellenlarve im Teich reagiert empfindlich",
           "",
-          "الحوار قال صراحةً Auch die Libellenlarve im Teich reagiert empfindlich"
+          "تلات أيام هي مدة الرد في الحوار التاني",
+          "تلات أسابيع هي مدة التوصيل",
+          "الحوار يقول أربعتاشر يوم"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wie lautet die 'er'-Form von 'zusammenhängen'?",
+        "q": "Im zweiten Dialog: Was soll A. sofort tun?",
         "options": [
-          "hängen zusammen",
-          "hängt zusammen",
-          "hänge zusammen",
-          "hängst zusammen"
+          "das Konto sperren",
+          "die Ware zurückschicken",
+          "einen Preisvergleich machen",
+          "das Impressum lesen"
         ],
         "optionsAr": [
-          "نرتبط (نحن)",
-          "يرتبط (هو)",
-          "أرتبط (أنا)",
-          "ترتبط (أنت)"
+          "يقفل الحساب",
+          "يرجّع البضاعة",
+          "يعمل مقارنة أسعار",
+          "يقرأ بيانات الناشر"
         ],
-        "correct": 1,
+        "correct": 0,
         "whyWrong": [
-          "هذا تصريف wir/sie",
           "",
-          "هذا تصريف ich",
-          "هذا تصريف du"
+          "إرجاع البضاعة لم يُطلب",
+          "المقارنة نصيحة عامة لا إجراء فوري",
+          "قراءة البيانات نصيحة لا إجراء"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Woran erkennt man laut B. einen seriösen Shop?",
+        "options": [
+          "an der Datensicherheit und am vollständigen Impressum",
+          "an der Farbe der Startseite",
+          "an der Zahl der Kundenkonten",
+          "an der Wartezeit"
+        ],
+        "optionsAr": [
+          "أمان البيانات وبيانات الناشر الكاملة",
+          "لون الصفحة الرئيسية",
+          "عدد حسابات العملاء",
+          "مدة الانتظار"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "اللون لم يُذكر",
+          "عدد الحسابات لم يُذكر",
+          "مدة الانتظار لم تُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
