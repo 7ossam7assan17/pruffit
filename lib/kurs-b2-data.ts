@@ -2285,477 +2285,452 @@ export const KURS_B2: KursLektion[] = [
   },
   {
     "id": "b2-06",
-    "slug": "b2-06-bank-und-versicherung-2",
+    "slug": "b2-06-zusammen-leben-1",
     "nummer": 6,
-    "titelAr": "البنك والتأمين (2)",
-    "titelDe": "Bank und Versicherung (2)",
+    "titelAr": "نعيش مع بعض (١)",
+    "titelDe": "Zusammen leben (1)",
     "kern": [
-      "Beitragszahlung",
-      "Bonitätsprüfung",
-      "Buchungsbetrag",
-      "Einzahlung",
-      "Festgeld",
-      "Finanzplan",
-      "Fremdwährung",
-      "Geldanlage",
-      "Geldüberweisung",
-      "Gemeinschaftskonto",
-      "Girokonto",
-      "Grundbetrag",
-      "Jahresabrechnung",
-      "Karteninhaber",
-      "Kartensperrung",
-      "Kontoeröffnung",
-      "Kontoübersicht",
-      "Kreditrahmen",
-      "Kreditrate",
-      "Nebenkonto"
+      "Gewalt",
+      "Ärger",
+      "respektieren",
+      "Disziplin",
+      "Selbstbeherrschung",
+      "kriminell",
+      "Diebstahl",
+      "Sachbeschädigung",
+      "Hausverbot",
+      "Kampfsport",
+      "motiviert",
+      "Langeweile",
+      "vertreiben",
+      "regelmäßig",
+      "stärken",
+      "machtlos",
+      "fluchen",
+      "erwischen",
+      "begründen",
+      "tatenlos"
     ],
     "extra": [
-      "PIN-Nummer",
-      "Rückbuchung",
-      "Sicherheitscode",
-      "Sparrate",
-      "Teilzahlung",
-      "Überziehungszins",
-      "Zahlungseingang",
-      "Zahlungsfrist",
-      "Hitzewelle",
-      "Erziehung"
+      "Graffiti",
+      "sprühen",
+      "Faust",
+      "Mist",
+      "Liegestütz",
+      "Taekwondo",
+      "erschreckend",
+      "Wahl",
+      "Führungszeugnis",
+      "Gewaltübergriff"
     ],
     "dialoge": [
       {
-        "titelDe": "Bank und Versicherung (2)",
-        "titelAr": "الحوار ١ — القرض",
+        "titelDe": "Im Jugendzentrum",
+        "titelAr": "الحوار ١ — في مركز الشباب",
         "bild": "/szenen/b2-06a.webp",
         "zeilen": [
-        {
-          "speaker": "A",
-          "de": "Nachdem ich meine Kontoübersicht geprüft hatte, fiel mir eine unerklärliche Rückbuchung auf.",
-          "ar": "بعد ما راجعت كشف حسابي، لفت نظري استرداد مالي غير مبرر."
-        },
-        {
-          "speaker": "B",
-          "de": "Hattest du vielleicht eine Teilzahlung vereinbart oder wurde der Sicherheitscode falsch eingegeben?",
-          "ar": "يمكن كنت اتفقت على دفع بالتقسيط ولا كود الأمان كُتب خطأً؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Nein, das betrifft unser Gemeinschaftskonto. Ich fürchte, ich muss sofort eine Kartensperrung veranlassen.",
-          "ar": "لا، هذا يخص حسابنا المشترك. أخشى أنني يجب أن أطلب فورًا إيقاف البطاقة."
-        },
-        {
-          "speaker": "B",
-          "de": "Das wäre sicher besser, damit kein weiterer Buchungsbetrag ohne Erlaubnis abgebucht wird.",
-          "ar": "هذا سيكون أفضل بالتأكيد، حتى لا يُخصم أي مبلغ آخر من غير إذن."
-        },
-        {
-          "speaker": "A",
-          "de": "Wenigstens liegt der hohe Kreditrahmen nicht bei diesem Girokonto, sondern auf dem Nebenkonto.",
-          "ar": "على الأقل الحد الائتماني العالي ليس على هذا الحساب الجاري، لكن على الحساب الفرعي."
-        },
-        {
-          "speaker": "B",
-          "de": "Achte auch darauf, den Überziehungszins zu vermeiden, sofern der Zahlungseingang verspätet kommt.",
-          "ar": "انتبه أيضًا إلى تجنب فائدة السحب على المكشوف لو وصل تحويل النقود متأخرًا."
-        },
-        {
-          "speaker": "A",
-          "de": "Genau! Für unsere nächste größere Geldanlage möchten wir einen Teil in Festgeld anlegen.",
-          "ar": "بالضبط! لاستثمارنا الكبير القادم نريد أن نضع جزءًا في وديعة ثابتة."
-        },
-        {
-          "speaker": "B",
-          "de": "Gute Idee! Bei der Kontoeröffnung sollte aber erst eine faire Bonitätsprüfung durchgeführt werden.",
-          "ar": "فكرة جميلة! لكن عند فتح الحساب يجب أولًا إجراء فحص جدًارة ائتمانية عادل."
-        },
-        {
-          "speaker": "A",
-          "de": "Und weißt du, ob die Bank bei Reisen in eine Fremdwährung hohe Gebühren für den Karteninhaber verlangt?",
-          "ar": "وهل تعرف أن البنك في السفر بعملة أجنبية يطلب رسومًا عالية من صاحب البطاقة؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Ja, das steht meistens in der Jahresabrechnung. Vergiss auch die Zahlungsfrist für deine Kreditrate nicht!",
-          "ar": "نعم، هذا غالبًا يكون مكتوبًا في كشف الحساب السنوي. ولا تنسَ مهلة السداد لقسط قرضك!"
-        },
-        {
-          "speaker": "A",
-          "de": "Keine Sorge, meine monatliche Sparrate ist im Finanzplan fest eingeplant.",
-          "ar": "لا تقلق، قسط الادخار الشهري الخاص بي مخطط له بشكل ثابت في الخطة المالية."
-        },
+          {
+            "speaker": "A",
+            "de": "Wir haben hier früher oft Ärger gehabt: Graffiti an den Wänden, Sachbeschädigung, manchmal auch Diebstahl.",
+            "ar": "كنا بنتعرض هنا لمشاكل كتير زمان: كتابات على الحيطة، وإتلاف ممتلكات، وأحيانًا سرقة."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wie habt ihr das in den Griff bekommen? Mit Hausverboten?",
+            "ar": "وإزاي سيطرتوا على ده؟ بأوامر منع الدخول؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Am Anfang schon, aber das hat nichts geändert. Wir waren ziemlich machtlos.",
+            "ar": "في الأول أيوه، لكن ده ما غيّرش حاجة. كنا عاجزين تقريبًا."
+          },
+          {
+            "speaker": "B",
+            "de": "Was macht ihr jetzt stattdessen?",
+            "ar": "فتعملون إيه بدل كده دلوقتي؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Wir bieten Kampfsport an, zweimal pro Woche, und die Jugendlichen kommen regelmäßig. Das stärkt die Selbstbeherrschung und die Disziplin.",
+            "ar": "بنقدّم تدريب فنون قتال مرتين في الأسبوع، والشباب بييجوا بانتظام. ده بيقوّي ضبط النفس والانتظام."
+          },
+          {
+            "speaker": "B",
+            "de": "Und wer nicht kommt, bleibt tatenlos zu Hause?",
+            "ar": "واللي مش بييجي بيفضل قاعد في البيت من غير حاجة؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Nein, wir versuchen, die Langeweile zu vertreiben: Musik, Fußball, ein Kurs für Video. Wer mitmacht, ist motivierter und respektiert die Regeln.",
+            "ar": "لا، إحنا بنحاول نطرد الملل: موسيقى، وكورة، ودورة فيديو. واللي بيشارك بيكون أكثر حماسًا وبيحترم القواعد."
+          },
+          {
+            "speaker": "B",
+            "de": "Das klingt nach einem guten Weg. Man muss den Jugendlichen etwas anbieten, nicht nur Verbote aussprechen.",
+            "ar": "ده يبان طريق كويس. لازم تقدّم للشباب حاجة، مش بس تفرض منع."
+          }
         ]
       },
       {
-        "titelDe": "Der Kredit",
-        "titelAr": "الحوار ٢ — القرض والفوائد",
+        "titelDe": "Ein Gespräch mit der Mutter",
+        "titelAr": "الحوار ٢ — حديث مع الأم",
         "bild": "/szenen/b2-06b.webp",
         "zeilen": [
-        {
-          "speaker": "B",
-          "de": "Ich interessiere mich für einen Kredit.",
-          "ar": "مهتم بقرض."
-        },
-        {
-          "speaker": "A",
-          "de": "Wie hoch soll die Summe sein?",
-          "ar": "ما المبلغ قد؟"
-        },
-        {
-          "speaker": "B",
-          "de": "Zehn Tausend Euro über drei Jahre.",
-          "ar": "عشرة آلاف يورو على ثلاث سنين."
-        },
-        {
-          "speaker": "A",
-          "de": "Ihre Bonität sieht gut aus.",
-          "ar": "تقييمك الائتماني جيد."
-        },
-        {
-          "speaker": "B",
-          "de": "Welcher Zinssatz wäre möglich?",
-          "ar": "أنهي فايدة ممكنة؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Derzeit vier Komma zwei Prozent.",
-          "ar": "الآن أربعة فاصلة اثنين في المائة."
-        },
-        {
-          "speaker": "B",
-          "de": "Können Sie das schriftlich festhalten?",
-          "ar": "هل يمكنك كتابة هذا في عرض؟"
-        },
-        {
-          "speaker": "A",
-          "de": "Selbstverständlich, ich schicke es heute.",
-          "ar": "طبعًا، سأرسله اليوم."
-        },
+          {
+            "speaker": "A",
+            "de": "Die Lehrerin hat gesagt, mein Sohn hat geflucht und einen Mitschüler geschubst.",
+            "ar": "المعلمة قالت إن ابني سَبّ ودز زميله."
+          },
+          {
+            "speaker": "B",
+            "de": "Das ist ein ernster Vorfall. Hat er erklärt, warum?",
+            "ar": "دي واقعة خطيرة. هل شرح السبب؟"
+          },
+          {
+            "speaker": "A",
+            "de": "Er sagt, der andere habe ihn zuerst beleidigt. Aber das begründet keine Gewalt.",
+            "ar": "بيقول إن التاني سبّه الأول. لكن ده مش مبرر للعنف."
+          },
+          {
+            "speaker": "B",
+            "de": "Wichtig ist, dass er nicht kriminell wird. Einmal erwischt, und es gibt einen Eintrag.",
+            "ar": "المهم إنه ما يبقاش مجرمًا. مرة واحدة يُمسك بها، ويبقى في سجل."
+          },
+          {
+            "speaker": "A",
+            "de": "Ich habe mit ihm gesprochen. Er geht jetzt zum Taekwondo, damit er lernt, seine Faust zu kontrollieren.",
+            "ar": "اتكلمت معاه. بيذهب الآن إلى التايكوندو، عشان يتعلم يتحكم في قبضته."
+          },
+          {
+            "speaker": "B",
+            "de": "Das ist besser, als tatenlos zu warten. Regeln zu respektieren ist Teil der Erziehung.",
+            "ar": "ده أفضل من الانتظار بلا فعل. احترام القواعد جزء من التربية."
+          }
         ]
       }
     ],
     "abschnitte": [
       {
-        "punktAr": "الأداة nachdem تفرض فرقًا زمنيًا: مع ماضٍ بسيط في الجملة الرئيسية نستخدم Plusquamperfekt في الجملة الفرعية.",
+        "punktAr": "المبني للمجهول مع الأفعال الناقصة: müssen/sollen/können + Partizip II + werden، ويُستعمل في لغة القواعد واللوائح.",
         "beispiele": [
           {
-            "de": "Nachdem die Karte gesperrt worden war, rief ich an.",
-            "ar": "بعد أن أُوقفت البطاقة، اتصلت."
+            "de": "Regeln müssen von allen respektiert werden.",
+            "ar": "يجب أن يحترم الجميع القواعد."
           },
           {
-            "de": "Nachdem er die Jahresabrechnung gelesen hatte, zahlte er.",
-            "ar": "بعد ما قرا الكشف السنوي، دفع."
+            "de": "Die Wände sollen nicht mehr besprüht werden.",
+            "ar": "ينبغي ألا تُرشّ الجدران بعد الآن."
           }
         ]
       },
       {
-        "punktAr": "في B2 نستخدم المبني للمجهول مع الفعل المساعد (Modalverb): sollte durchgeführt werden.",
+        "punktAr": "dadurch, dass وindem توضّحان الوسيلة أو الطريقة، وينتقل الفعل المتصرف إلى نهاية الجملة الثانوية.",
         "beispiele": [
           {
-            "de": "Die Bonitätsprüfung muss sorgfältig durchgeführt werden.",
-            "ar": "يجب أن يُجرى فحص الجدًارة الائتمانية بعناية."
+            "de": "Die Gewalt sinkt dadurch, dass die Jugendlichen Angebote haben.",
+            "ar": "يقل العنف بسبب أن الشباب يجدون أنشطة."
           },
           {
-            "de": "Die Kartensperrung sollte sofort veranlasst werden.",
-            "ar": "إيقاف البطاقة يفترض أن يتم فورًا."
+            "de": "Man stärkt die Disziplin, indem man klare Regeln aufstellt.",
+            "ar": "يقوّي المرء الانتظام بوضع قواعد واضحة."
           }
         ]
       },
       {
-        "punktAr": "نفرق بين Einzahlung (إيداع)، وRückbuchung (استرداد/عكس قيد)، وTeilzahlung (دفع جزئي/تقسيط).",
+        "punktAr": "حروف الجر مع المجرور: wegen (بسبب)، trotz (رغم)، aufgrund (استنادًا إلى)، während (أثناء).",
         "beispiele": [
           {
-            "de": "Die Einzahlung erscheint sofort auf dem Girokonto.",
-            "ar": "الإيداع يظهر فورًا على الحساب الجاري."
+            "de": "Wegen der Sachbeschädigung gab es ein Hausverbot.",
+            "ar": "بسبب إتلاف الممتلكات صدر منع دخول."
           },
           {
-            "de": "Durch eine Teilzahlung sinkt die monatliche Belastung.",
-            "ar": "عن طريق الدفع الجزئي يقل العبء الشهري."
+            "de": "Trotz des Ärgers bleibt das Projekt sinnvoll.",
+            "ar": "رغم المشاكل، يبقى المشروع مفيدًا."
           }
         ]
       },
       {
-        "punktAr": "كلمة damit تعبّر عن الغرض حين يكون الفاعلان في الجملتين مختلفين، والفعل يذهب إلى آخر الجملة.",
+        "punktAr": "Konjunktiv II للتعبير عن شرط غير حقيقي في الحاضر: wäre / hätte / gäbe + الفعل في آخر الجملة.",
         "beispiele": [
           {
-            "de": "Er sperrt die Karte, damit niemand Geld abhebt.",
-            "ar": "هو يوقف البطاقة حتى لا يسحب أحد مالًا."
+            "de": "Wenn es keine Angebote gäbe, wäre die Langeweile größer.",
+            "ar": "لو ما كانش في أنشطة، لكان الملل أكبر."
           },
           {
-            "de": "Wir erstellen einen Finanzplan, damit jede Sparrate passt.",
-            "ar": "نحن نضع خطة مالية حتى ينتظم كل قسط ادخار."
+            "de": "Hätte er früher Hilfe bekommen, wäre es nicht so weit gekommen.",
+            "ar": "لو حصل على مساعدة أبكر، لما وصل الأمر إلى هذا الحد."
           }
         ]
       }
     ],
     "konjugation": [
       {
-        "verb": "veranlassen",
-        "ich": "veranlasse",
-        "du": "veranlasst",
-        "er": "veranlasst",
-        "wir": "veranlassen",
-        "ihr": "veranlasst",
-        "sie": "veranlassen"
+        "verb": "respektieren",
+        "ich": "respektiere",
+        "du": "respektierst",
+        "er": "respektiert",
+        "wir": "respektieren",
+        "ihr": "respektiert",
+        "sie": "respektieren"
       },
       {
-        "verb": "vermeiden",
-        "ich": "vermeide",
-        "du": "vermeidest",
-        "er": "vermeidet",
-        "wir": "vermeiden",
-        "ihr": "vermeidet",
-        "sie": "vermeiden"
+        "verb": "vertreiben",
+        "ich": "vertreibe",
+        "du": "vertreibst",
+        "er": "vertreibt",
+        "wir": "vertreiben",
+        "ihr": "vertreibt",
+        "sie": "vertreiben"
       },
       {
-        "verb": "auffallen",
-        "ich": "falle auf",
-        "du": "fällst auf",
-        "er": "fällt auf",
-        "wir": "fallen auf",
-        "ihr": "fallt auf",
-        "sie": "fallen auf"
+        "verb": "stärken",
+        "ich": "stärke",
+        "du": "stärkst",
+        "er": "stärkt",
+        "wir": "stärken",
+        "ihr": "stärkt",
+        "sie": "stärken"
       },
       {
-        "verb": "durchführen",
-        "ich": "führe durch",
-        "du": "führst durch",
-        "er": "führt durch",
-        "wir": "führen durch",
-        "ihr": "führt durch",
-        "sie": "führen durch"
+        "verb": "begründen",
+        "ich": "begründe",
+        "du": "begründest",
+        "er": "begründet",
+        "wir": "begründen",
+        "ihr": "begründet",
+        "sie": "begründen"
       }
     ],
     "fragen": [
       {
-        "q": "Ein Konto, das zwei Personen zusammen nutzen, heißt ___.",
+        "q": "Wer andere Menschen und ihre Regeln achtet, ___ sie.",
         "options": [
-          "Gemeinschaftskonto",
-          "Grundbetrag",
-          "Nebenkonto",
-          "Festgeld"
+          "respektiert",
+          "vertreibt",
+          "flucht",
+          "erwischt"
         ],
         "optionsAr": [
-          "حساب مشترك",
-          "المبلغ الأساسي",
-          "حساب فرعي",
-          "وديعة ثابتة"
+          "يحترمها",
+          "يطردها",
+          "يسبّ",
+          "يمسك بها"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Grundbetrag هذا المبلغ الأصلي قبل الفوائد أو الإضافات",
-          "Nebenkonto حساب ثانوي منفصل",
-          "Festgeld هذا استثمار مغلق لمدة محددة"
+          "vertreiben تعني الطرد",
+          "fluchen تعني السباب",
+          "erwischen تعني الإمساك بشخص"
         ],
         "typ": "wort"
       },
       {
-        "q": "Wenn eine Karte verloren geht, veranlasst man sofort eine ___.",
+        "q": "Wenn jemand absichtlich eine Wand beschmiert, ist das eine ___.",
         "options": [
-          "Kontoeröffnung",
-          "Einzahlung",
-          "Kartensperrung",
-          "Fremdwährung"
+          "Sachbeschädigung",
+          "Selbstbeherrschung",
+          "Disziplin",
+          "Wahl"
         ],
         "optionsAr": [
-          "فتح حساب",
-          "إيداع",
-          "إيقاف البطاقة",
-          "عملة أجنبية"
-        ],
-        "correct": 2,
-        "whyWrong": [
-          "Kontoeröffnung تعني فتح حساب جديد",
-          "Einzahlung تعني تضع مالًا في الحساب",
-          "",
-          "Fremdwährung عملة دولة أخرى"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Die Überprüfung, ob ein Kunde einen Kredit zuverlässig zurückzahlen kann, ist die ___.",
-        "options": [
-          "Jahresabrechnung",
-          "Bonitätsprüfung",
-          "Beitragszahlung",
-          "Teilzahlung"
-        ],
-        "optionsAr": [
-          "التسوية السنوية",
-          "فحص الجدًارة الائتمانية",
-          "دفع الاشتراك",
-          "دفع جزئي"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "Jahresabrechnung كشف نهاية السنة",
-          "",
-          "Beitragszahlung دفع قسط أو اشتراك",
-          "Teilzahlung سداد جزء من المبلغ"
-        ],
-        "typ": "wort"
-      },
-      {
-        "q": "Der höchste Betrag, den man auf Kredit ausgeben darf, heißt ___.",
-        "options": [
-          "Kreditrahmen",
-          "Buchungsbetrag",
-          "Zahlungseingang",
-          "Überziehungszins"
-        ],
-        "optionsAr": [
-          "الحد الائتماني",
-          "مبلغ القيد",
-          "وصول الدفعة",
-          "فائدة السحب على المكشوف"
+          "إتلاف ممتلكات",
+          "ضبط النفس",
+          "انتظام",
+          "اختيار"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "Buchungsbetrag قيمة عملية واحدة",
-          "Zahlungseingang وصول مال للحساب",
-          "Überziehungszins هي الفائدة لو دخل الحساب بالسالب"
+          "Selbstbeherrschung هي التحكم في النفس",
+          "Disziplin هي الالتزام",
+          "Wahl هي الاختيار"
         ],
         "typ": "wort"
       },
       {
-        "q": "Nachdem er die Kontoübersicht geprüft ___, rief er die Bank an.",
+        "q": "Wer etwas wegnimmt, das ihm nicht gehört, begeht einen ___.",
         "options": [
-          "war",
-          "hatte",
-          "habe",
-          "wird"
+          "Diebstahl",
+          "Ärger",
+          "Hausverbot",
+          "Liegestütz"
         ],
         "optionsAr": [
-          "ماضي sein",
-          "كان قد (Plusquamperfekt)",
-          "مضارع تام",
-          "مستقبل/Passiv"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "مع nachdem وجملة رئيسية ماضية لازم Plusquamperfekt",
-          "",
-          "مع nachdem وجملة رئيسية ماضية لازم Plusquamperfekt",
-          "prüfen يأخذ haben لا sein"
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Die Bonitätsprüfung muss vor der Kontoeröffnung durchgeführt ___.",
-        "options": [
-          "haben",
-          "wird",
-          "worden",
-          "werden"
-        ],
-        "optionsAr": [
-          "فعل haben",
-          "مضارع",
-          "التصريف الثالث",
-          "يُنفَّذ (Passiv + مصدر)"
-        ],
-        "correct": 3,
-        "whyWrong": [
-          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
-          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
-          "بعد Modalverb (muss) في المبني للمجهول نضع Partizip II + werden",
-          ""
-        ],
-        "typ": "regel"
-      },
-      {
-        "q": "Ich prüfe den Finanzplan, ___ die monatliche Sparrate stimmt.",
-        "options": [
-          "damit",
-          "trotzdem",
-          "obwohl",
-          "deshalb"
-        ],
-        "optionsAr": [
-          "لكي",
-          "مع ذلك",
-          "رغم أن",
-          "لذلك"
+          "سرقة",
+          "مشكلة/غضب",
+          "منع دخول",
+          "تمرين ضغط"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit",
-          "الفاعل في الجملتين مختلف (ich وSparrate) والمعنى غرضي فنستخدم damit"
+          "Ärger هو الانزعاج أو المتاعب",
+          "Hausverbot هو المنع من الدخول",
+          "Liegestütz هو تمرين رياضي"
         ],
-        "typ": "regel"
+        "typ": "wort"
       },
       {
-        "q": "Welches Konto ist von der unerklärlichen Rückbuchung betroffen?",
+        "q": "Wenn man nichts tun kann, ist man ___.",
         "options": [
-          "Das Gemeinschaftskonto",
-          "Das Tagesgeldkonto",
-          "Das Nebenkonto",
-          "Das Festgeldkonto"
+          "machtlos",
+          "motiviert",
+          "regelmäßig",
+          "kriminell"
         ],
         "optionsAr": [
-          "الحساب المشترك",
-          "حساب التوفير اليومي",
-          "الحساب الفرعي",
-          "حساب الوديعة الثابتة"
+          "عاجز",
+          "متحمس",
+          "بانتظام",
+          "مجرم"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "الحوار قال صراحةً das betrifft unser Gemeinschaftskonto",
-          "الحوار قال صراحةً das betrifft unser Gemeinschaftskonto",
-          "الحوار قال صراحةً das betrifft unser Gemeinschaftskonto"
+          "motiviert تعني متحمسًا",
+          "regelmäßig تعني بانتظام",
+          "kriminell تعني مجرمًا"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Was bedeutet «die Langeweile vertreiben»?",
+        "options": [
+          "etwas tun, damit die Zeit schneller vergeht",
+          "sich mehr langweilen",
+          "die Schule verlassen",
+          "laut fluchen"
+        ],
+        "optionsAr": [
+          "أن يفعل شيئًا ليقطع الوقت",
+          "أن يزيد الملل",
+          "أن يترك المدرسة",
+          "أن يسبّ بصوت عالٍ"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "هذا عكس المعنى",
+          "ترك المدرسة ليس في المعنى",
+          "السباب لا علاقة له"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Wenn jemand einen Fehler zugibt und erklärt, warum er passiert ist, ___ er ihn.",
+        "options": [
+          "begründet",
+          "vertreibt",
+          "stärkt",
+          "erwischt"
+        ],
+        "optionsAr": [
+          "يشرح سببه",
+          "يطرده",
+          "يقوّي",
+          "يمسك به"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "vertreiben تعني الطرد",
+          "stärken تعني التقوية",
+          "erwischen تعني الإمساك"
+        ],
+        "typ": "wort"
+      },
+      {
+        "q": "Im ersten Dialog: Was hat sich im Jugendzentrum geändert?",
+        "options": [
+          "man bietet Kampfsport und andere Angebote an",
+          "man hat alle Jugendlichen weggeschickt",
+          "man hat das Zentrum geschlossen",
+          "man hat die Polizei gerufen"
+        ],
+        "optionsAr": [
+          "قدّموا فنون قتال وأنشطة أخرى",
+          "طردوا كل الشباب",
+          "أغلقوا المركز",
+          "اتصلوا بالشرطة"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "الحوار يقول إنهم لم يطردوا أحدًا",
+          "الإغلاق لم يُذكر",
+          "الشرطة لم تُذكر"
         ],
         "typ": "dialog"
       },
       {
-        "q": "Wo möchten sie einen Teil ihrer nächsten Geldanlage anlegen?",
+        "q": "Im ersten Dialog: Was stärkt der Kampfsport laut A.?",
         "options": [
-          "In Teilzahlung",
-          "In Festgeld",
-          "In Fremdwährung",
-          "In Überziehungszins"
+          "Selbstbeherrschung und Disziplin",
+          "die Note in der Schule",
+          "das Einkommen",
+          "die Zahl der Verbote"
         ],
         "optionsAr": [
-          "في دفع جزئي",
-          "في وديعة ثابتة",
-          "في عملة أجنبية",
-          "في فايدة سحب مكشوف"
-        ],
-        "correct": 1,
-        "whyWrong": [
-          "الحوار قال möchten wir einen Teil in Festgeld anlegen",
-          "",
-          "الحوار قال möchten wir einen Teil in Festgeld anlegen",
-          "الحوار قال möchten wir einen Teil in Festgeld anlegen"
-        ],
-        "typ": "dialog"
-      },
-      {
-        "q": "Wie lautet die 'er'-Form von 'auffallen' im Präsens?",
-        "options": [
-          "fällt auf",
-          "falle auf",
-          "fallt auf",
-          "fällst auf"
-        ],
-        "optionsAr": [
-          "يلفت النظر (هو)",
-          "ألفت (أنا)",
-          "تلفتون (أنتم)",
-          "تلفت (أنت)"
+          "ضبط النفس والانتظام",
+          "الدرجة في المدرسة",
+          "الدخل",
+          "عدد المنوعات"
         ],
         "correct": 0,
         "whyWrong": [
           "",
-          "هذا تصريف ich",
-          "مع er لازم إمالة a إلى ä",
-          "هذا تصريف du"
+          "الدرجات لم تُذكر",
+          "الدخل لم يُذكر",
+          "المنوعات لم تُذكر"
         ],
-        "typ": "verb"
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Warum geht der Sohn jetzt zum Taekwondo?",
+        "options": [
+          "damit er lernt, seine Faust zu kontrollieren",
+          "weil er die Schule wechselt",
+          "weil er Geld verdienen will",
+          "weil die Mutter es befohlen hat"
+        ],
+        "optionsAr": [
+          "ليتعلم التحكم في قبضته",
+          "لأنه يغيّر المدرسة",
+          "لأنه يريد كسب مال",
+          "لأن الأم أمرت بذلك"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "تغيير المدرسة لم يُذكر",
+          "المال لم يُذكر",
+          "الأم قالت إنها تكلمت معه، لا إنها أمرت"
+        ],
+        "typ": "dialog"
+      },
+      {
+        "q": "Im zweiten Dialog: Was begründet laut A. keine Gewalt?",
+        "options": [
+          "eine Beleidigung",
+          "ein Diebstahl",
+          "ein Hausverbot",
+          "eine Prüfung"
+        ],
+        "optionsAr": [
+          "الإهانة",
+          "السرقة",
+          "منع الدخول",
+          "الامتحان"
+        ],
+        "correct": 0,
+        "whyWrong": [
+          "",
+          "السرقة فعل آخر لم يُذكر هنا",
+          "منع الدخول نتيجة لا سببًا",
+          "الامتحان لم يُذكر"
+        ],
+        "typ": "dialog"
       }
     ]
   },
