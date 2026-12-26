@@ -12,8 +12,8 @@ import type { MenuIconName } from "@/lib/nav";
 const ITEMS: { href: string; label: string; icon: MenuIconName; match: string[] }[] = [
   { href: "/", label: "الرئيسية", icon: "book-open", match: ["/"] },
   { href: "/kurs", label: "الدروس", icon: "notebook-tabs", match: ["/kurs"] },
-  { href: "/plan", label: "خطتي", icon: "map", match: ["/plan"] },
-  { href: "/fortschritt", label: "تقدمي", icon: "chart-column", match: ["/fortschritt"] },
+  { href: "/mein-plan", label: "خطتي", icon: "map", match: ["/mein-plan"] },
+  { href: "/werkzeuge", label: "الأدوات", icon: "notebook-tabs", match: ["/werkzeuge", "/grammatik", "/woerterbuch", "/fehlerheft", "/sprechen", "/satzbau"] },
   { href: "/konto", label: "حسابي", icon: "user", match: ["/konto"] },
 ];
 

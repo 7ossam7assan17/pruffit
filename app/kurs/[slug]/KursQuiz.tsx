@@ -105,6 +105,11 @@ export default function KursQuiz({
         <p className="text-sm leading-7 text-slate-600">
           {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، ترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وتاعرض التصحيح بعد كل إجابة.
         </p>
+        {/* The first question as a preview, so the block shows what it holds
+            before the learner presses start. */}
+        <p className="mx-auto mt-3 max-w-md rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-bold leading-7 text-slate-700">
+          {fragen[0]?.q}
+        </p>
         <button
           type="button"
           onClick={() => setGestartet(true)}

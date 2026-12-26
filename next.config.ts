@@ -120,7 +120,9 @@ const ALT_ZU_KAPITEL: [string, string][] = [
 ];
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* The dev overlay badge is not part of the site: screenshots and reviews
+     should show the page as a visitor sees it. Dev only; builds ignore it. */
+  devIndicators: false,
   // الشيت بيتحط جوه الـHTML بدل ملف خارجي: أول رسم مبقاش مستني رحلة شبكة
   experimental: { inlineCss: true },
   cacheComponents: !cfBuild,

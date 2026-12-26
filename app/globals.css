@@ -885,7 +885,8 @@ main.app-home + footer {
 }
 
 /* Five doors on a 390px phone leave about 76px each, so the label gets one
-   line, no padding of its own, and a tinted plate under the active one. */
+   line, no padding of its own, and a tinted plate under the active one. A 320px
+   phone leaves 64px, so the label steps down instead of losing its last letter. */
 .app-nav-item {
   display: flex;
   flex: 1 1 0;
@@ -894,7 +895,7 @@ main.app-home + footer {
   justify-content: center;
   gap: 3px;
   min-width: 0;
-  padding: 5px 1px 3px;
+  padding: 5px 0 3px;
   border-radius: 12px;
   font-size: 10px;
   line-height: 1.3;
@@ -907,6 +908,11 @@ main.app-home + footer {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
+}
+
+@media (max-width: 380px) {
+  .app-nav-item { font-size: 9.5px; gap: 2px; padding: 4px 0 2px; }
+  .app-nav-item > span:first-of-type { overflow: visible; text-overflow: clip; }
 }
 
 .app-nav-item.is-active {
@@ -1658,13 +1664,16 @@ main,
 .kurs-bar-nr { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 999px; background: var(--paper-2); font-size: 10.5px; font-weight: 800; }
 [data-theme="dark"] .kurs-bar-step.is-done { background: #1b2b22; color: #93d3b3; border-color: #2f6a4f; }
 [data-theme="dark"] .kurs-bar-step.is-now { background: #3a3a2a; color: #e6cf9a; border-color: #86642b; }
-.kurs-step { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 14px 14px 6px; }
+.kurs-step { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 16px 16px 16px; }
+.kurs-step-inhalt { min-height: 1px; }
 .kurs-step-titel { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--ink); }
 .kurs-step-zaehler { font-weight: 600; color: var(--ink-soft); font-size: 12px; }
 .kurs-step-ok { margin: 6px 0 10px; font-size: 12px; font-weight: 800; color: var(--green); }
 /* The two ways on sit at the bottom of the screen, not at the end of a long
    page: on a phone the next step has to be under the thumb. */
-.kurs-schritte { padding-bottom: 150px; }
+/* Room for the two buttons and the app's own bar, so neither sits on top
+   of the last card on a phone. */
+.kurs-schritte { padding-bottom: calc(190px + env(safe-area-inset-bottom, 0px)); }
 .kurs-nav {
   position: fixed;
   inset-inline: 0;
@@ -1687,6 +1696,21 @@ main,
 
 .kurs-mini { margin: 14px 0 4px; border: 1px dashed var(--line); border-radius: 14px; padding: 12px; background: var(--paper-2); }
 .kurs-mini-titel { margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--ink); }
+
+/* On a wide screen the two buttons belong under the step, not pinned to the
+   window: a fixed bar over a tall page left a band of empty paper below the
+   card. The phone keeps the pinned bar under the thumb. */
+@media (min-width: 900px) {
+  .kurs-schritte { padding-bottom: 28px; }
+  .kurs-nav {
+    position: static;
+    margin-top: 16px;
+    padding: 10px 0 0;
+    border-top: 1px solid var(--line);
+    background: transparent;
+    backdrop-filter: none;
+  }
+}
 
 .tafel { display: flex; flex-direction: column; gap: 14px; }
 .tafel-block { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: var(--paper-2); }

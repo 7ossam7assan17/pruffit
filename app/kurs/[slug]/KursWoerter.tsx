@@ -67,15 +67,15 @@ function Karte({ wort, onOeffnen }: { wort: KursWort; onOeffnen: () => void }) {
             className="min-w-0 flex-1 text-right"
             aria-expanded={offen}
           >
-            <span className="block text-[15px] font-bold leading-6 text-slate-900">
+            <span className="block break-words text-[15px] font-bold leading-6 text-slate-900 [overflow-wrap:anywhere]">
               <bdi dir="ltr">{voll}</bdi>
             </span>
             {wort.plural ? (
-              <span className="mt-0.5 block truncate text-[11px] text-slate-400">
+              <span className="mt-0.5 block break-words text-[11px] text-slate-400 [overflow-wrap:anywhere]">
                 <bdi dir="ltr">{wort.plural}</bdi>
               </span>
             ) : null}
-            <span className="mt-1 block truncate text-[13px] leading-5 text-slate-600">{wort.arabisch}</span>
+            <span className="mt-1 block break-words text-[13px] leading-5 text-slate-600">{wort.arabisch}</span>
           </button>
           <AudioButton text={voll} label="اسمع الكلمة" compact />
         </div>
@@ -136,7 +136,7 @@ export default function KursWoerter({
           <span aria-hidden className="text-slate-400">{offen ? "▲" : "▼"}</span>
         </button>
         {offen ? (
-          <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+          <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-3">
             {reihe.map((wort) => (
               <Karte key={wort.id} wort={wort} onOeffnen={() => geoeffnet(wort.id)} />
             ))}
@@ -149,7 +149,7 @@ export default function KursWoerter({
   return (
     <section aria-label={titel}>
       <h3 className="text-sm font-bold text-slate-900">{titel}</h3>
-      <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+      <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-3">
         {reihe.map((wort) => (
           <Karte key={wort.id} wort={wort} onOeffnen={() => geoeffnet(wort.id)} />
         ))}

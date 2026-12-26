@@ -2,7 +2,7 @@
 // header, the phone menu and the home screen all read this list, so a section
 // never shows up in one place and goes missing in another.
 
-export type NavGroupKey = "training" | "exams" | "tools" | "account";
+export type NavGroupKey = "training" | "plan" | "tools" | "exams" | "account";
 
 export type MenuIconName =
   | "book-open"
@@ -46,11 +46,10 @@ export const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
-    key: "exams",
-    label: "امتحانات",
+    key: "plan",
+    label: "خطتي",
     links: [
-      { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "65 دقيقة", icon: "timer" },
-      { href: "/einstufung", label: "تحديد المستوى", sub: "15 سؤال", icon: "gauge" },
+      { href: "/mein-plan", label: "خطتي", sub: "خطة واحدة تمشي عليها", icon: "chart-column" },
     ],
   },
   {
@@ -63,11 +62,19 @@ export const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
+    key: "exams",
+    label: "امتحانات",
+    links: [
+      { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "65 دقيقة", icon: "timer" },
+      { href: "/einstufung", label: "تحديد المستوى", sub: "15 سؤال", icon: "gauge" },
+    ],
+  },
+  {
     key: "account",
     label: "حسابي",
     links: [
-      { href: "/mein-plan", label: "خطتي", sub: "خطة واحدة تمشي عليها", icon: "chart-column" },
-      { href: "/fortschritt", label: "تقدمي", sub: "درجاتك في كل جزء", icon: "user" },
+      { href: "/konto", label: "حسابي", sub: "بياناتك", icon: "user" },
+      { href: "/fortschritt", label: "تقدمي", sub: "درجاتك في كل جزء", icon: "chart-column" },
       { href: "/karten", label: "بطاقاتي", sub: "مراجعة أخطائك", icon: "id-card" },
     ],
   },
