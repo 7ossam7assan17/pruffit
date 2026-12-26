@@ -55,8 +55,15 @@ export default function KontoPage() {
                 <p className="app-row-label" dir="ltr">
                   {email}
                 </p>
+                {/* The plan comes from the database, not from the session: until
+                    that answer arrives the page must not name a plan, or a paid
+                    account reads "الحساب المجاني" for a moment. */}
                 <p className="app-row-sub">
-                  {plan.paid ? `الباقة الكاملة${expires ? ` حتى ${expires}` : ""}` : "الحساب المجاني"}
+                  {!plan.ready
+                    ? "نجلب بيانات الاشتراك…"
+                    : plan.paid
+                      ? `الباقة الكاملة${expires ? ` حتى ${expires}` : ""}`
+                      : "الحساب المجاني"}
                 </p>
               </>
             ) : (
