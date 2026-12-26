@@ -46,7 +46,7 @@ export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
                   </span>{" "}
                   {lektion.titelAr}
                 </span>
-                <span className="mt-0.5 block text-xs text-slate-500" dir="ltr">
+                <span className="mt-0.5 block text-right text-xs text-slate-500" dir="ltr">
                   {lektion.titelDe}
                 </span>
               </span>

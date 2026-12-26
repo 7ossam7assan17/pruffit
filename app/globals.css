@@ -501,7 +501,7 @@ body {
   --green-lift: #124734;
   --gold: #c9a227;
   --gold-soft: #d8c48a;
-  --gold-line: #b9a97f;
+  --gold-line: #8a6d2f;
   --icon-bg: #f4f7f2;
 
   /* The grammar map is one big drawing, so its colours are tokens too: a card
@@ -542,7 +542,7 @@ body {
   --green-lift: #2b3330;
   --gold: #d9b46a;
   --gold-soft: #c8a35a;
-  --gold-line: #8f7c4f;
+  --gold-line: #c8a35a;
   --icon-bg: #333c38;
 
   --map-bg: #17261f;
