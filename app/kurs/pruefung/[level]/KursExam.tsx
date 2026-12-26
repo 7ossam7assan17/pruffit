@@ -28,6 +28,9 @@ export default function KursExam({
   const [antworten, setAntworten] = useState<Record<number, number>>({});
   const [fertig, setFertig] = useState(false);
   const [bestanden, setBestanden] = useState(false);
+  // Which levels this device already passed. The line under the title must not
+  // tell a learner to pass a level they have already passed.
+  const [geschafft, setGeschafft] = useState<string[]>([]);
 
   // a fresh 25 from the level's bank on every attempt, never the ones from the
   // attempt before; the draw stays put while the learner works on this paper
@@ -36,6 +39,7 @@ export default function KursExam({
   }, [level, pool]);
 
   useEffect(() => {
+    setGeschafft(bestandeneLevel());
     setBestanden(bestandeneLevel().includes(level));
   }, [level]);
 
@@ -154,7 +158,7 @@ export default function KursExam({
         </span>
       </div>
       <p className="mt-1 text-xs text-slate-500">
-        {vorheriges ? `لازم تعدّي ${vorheriges} الأول. ` : ""}
+        {vorheriges && !geschafft.includes(vorheriges) ? `لازم تعدّي ${vorheriges} الأول. ` : ""}
         {FRAGEN_ZAHL} سؤال بمزيج جديد كل محاولة · النجاح {BESTEHEN}%.
       </p>
 
