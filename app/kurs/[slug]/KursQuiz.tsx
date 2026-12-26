@@ -34,7 +34,6 @@ export default function KursQuiz({
   titel,
   hinweis,
   fortschritt,
-  gesamt,
   naechsterSlug,
   naechsterTitel,
 }: {
@@ -69,7 +68,6 @@ export default function KursQuiz({
   // and the four options come in a new order each time as well
   const gruppen: KursQuizTeil[] = teile && teile.length > 0 ? teile : [{ id: "alle", titel: "", bank, anzahl }];
   const plan = gruppen.map((gruppe) => `${gruppe.id}:${gruppe.anzahl}:${gruppe.bank.length}`).join("|");
-  const bankGroesse = gruppen.reduce((summe, gruppe) => summe + gruppe.bank.length, 0);
 
   useEffect(() => {
     const gezogen = gruppen.flatMap((gruppe) =>
@@ -148,19 +146,9 @@ export default function KursQuiz({
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
         {titel ? <p className="text-sm font-bold text-slate-900">{titel}</p> : null}
         <p className="mt-1 text-sm leading-7 text-slate-600">
-          {zahlWort(fragen.length)} {hinweis ?? "على كلمات الدرس وقواعده وتصريف أفعاله"}
-          {bankGroesse > fragen.length ? `، من بنك ${bankGroesse} سؤالًا` : ""}
-          {gesamt && gesamt > bankGroesse ? `، والدرس كله ${gesamt} سؤالًا` : ""}، بترتيب ومزيج جديد في كل محاولة. كل سؤال بأربعة اختيارات، ويظهر التصحيح بعد كل إجابة.
+          {zahlWort(fragen.length)} {hinweis ?? "على كلمات الدرس وقواعده وتصريف أفعاله"}، بترتيب ومزيج جديد في كل
+          محاولة. كل سؤال بأربعة اختيارات، ويظهر التصحيح بعد كل إجابة.
         </p>
-        {teile && teile.length > 1 ? (
-          <ul className="mx-auto mt-2 grid w-fit gap-1 text-xs leading-6 text-slate-600">
-            {teile.map((teil) => (
-              <li key={teil.id}>
-                {teil.titel}: {Math.min(teil.anzahl, teil.bank.length)} من بنك {teil.bank.length} سؤالًا
-              </li>
-            ))}
-          </ul>
-        ) : null}
         {/* The first question as a preview, so the block shows what it holds
             before the learner presses start. */}
         <p dir="ltr" className="mx-auto mt-3 max-w-md rounded-lg border border-slate-200 bg-white px-3 py-2 text-right text-sm font-bold leading-7 text-slate-700">
