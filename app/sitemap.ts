@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
-import { KURS_LEKTIONEN } from "@/lib/kurs";
+import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 
 const BASE = "https://pruffit.vercel.app";
 
@@ -31,7 +31,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms",
     "/privacy",
   ];
-  const kursPages = KURS_LEKTIONEN.map((lektion) => ({
+  // الدروس من نفس المصدر اللي بيبني صفحاتها فعلاً، وإلا الخريطة بتدل على
+  // روابط قديمة بتحوّل (308) بدل الصفحات الحقيقية.
+  const kursPages = KURS_CHAPTERS.map((lektion) => ({
     url: `${BASE}/kurs/${lektion.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import PageHeader from "@/app/components/PageHeader";
+import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import { arZahl } from "@/lib/zahl";
 import { bestandeneLevel, fertigeLektionen } from "@/lib/kurs-progress";
 import { LEVELS, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
@@ -82,7 +83,7 @@ export default function StufeClient({
               className="mt-3 flex min-h-12 items-center justify-between gap-3 rounded-xl bg-[var(--ink)] px-4 text-sm font-bold text-[var(--paper)]"
             >
               <span>امتحان المستوى — {arZahl(25)} سؤال، والنجاح ٦٠٪</span>
-              <span aria-hidden>←</span>
+              <ChevronLeft />
             </Link>
           ) : (
             <p className="mt-3 rounded-xl border border-dashed border-[var(--line)] p-3 text-sm leading-7 text-[var(--muted)]">

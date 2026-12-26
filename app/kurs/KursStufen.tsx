@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+import { ChevronLeft } from "@/app/components/home/MenuIcon";
+
 import { bestandeneLevel } from "@/lib/kurs-progress";
 import { LEVELS, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
 
@@ -66,7 +68,7 @@ function Stufe({
             <span>
               امتحان المستوى — ٢٥ سؤال، والنجاح <bdi dir="ltr">٦٠٪</bdi>
             </span>
-            <span aria-hidden>←</span>
+            <ChevronLeft />
           </Link>
           <div className="mt-3">
             <KursList lektionen={lektionen} />
