@@ -16,7 +16,7 @@ import HomeAccountLinks from "@/app/components/HomeAccountLinks";
 export const metadata: Metadata = {
   title: "PrüFit — خطتك اليوم",
   description:
-    `منصة التدريب على امتحان جوته B1 و B2: خطة يومية، دروس، قراءة واستماع، تصحيح كتابة بالعربية، وقاموس ${PLAN_WORDS.length} كلمة.`,
+    "تعلم الألماني من الصفر إلى B2: دروس مرتبة، تمارين وامتحانات مستوى، تحضير لامتحان جوته، وشرح بالعربي.",
 };
 
 // Two rows carry a number instead of a phrase, and both are counted from the
