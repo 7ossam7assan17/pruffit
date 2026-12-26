@@ -110,7 +110,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
             setStart(true);
             setRest(20 * 60);
           }}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white"
+          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
         >
           ابدأ
         </button>
@@ -168,7 +168,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
                 }
                 setGespeichert(true);
               }}
-              className="mt-2 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
+              className="mt-2 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
             >
               ابعتلي التحليل
             </button>
@@ -250,7 +250,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
           <button
             type="button"
             onClick={() => setIndex((i) => i + 1)}
-            className="flex-1 rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white"
+            className="flex-1 rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
           >
             التالي
           </button>

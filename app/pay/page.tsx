@@ -31,7 +31,7 @@ export default function PayPage() {
       />
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5">
-        <p className="text-xs font-semibold text-slate-500">باقة 3 شهور</p>
+        <p className="text-xs font-semibold text-slate-500">باقة ٣ شهور</p>
         <p className="mt-1 text-3xl font-extrabold text-slate-900">
           {founding ? founding.priceEGP : price} <span className="text-base font-bold">ج.م</span>
         </p>

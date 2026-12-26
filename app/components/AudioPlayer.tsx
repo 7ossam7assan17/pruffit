@@ -29,7 +29,7 @@ export default function AudioPlayer({ src, titel, dauer }: { src: string; titel:
         type="button"
         onClick={umschalten}
         aria-label={laeuft ? "إيقاف" : "تشغيل"}
-        className="grid h-32 w-32 place-items-center rounded-full bg-[var(--ink)] text-white shadow-lg"
+        className="grid h-32 w-32 place-items-center rounded-full bg-[var(--ink)] text-[var(--paper)] shadow-lg"
       >
         <span className="text-4xl">{laeuft ? "❚❚" : "▶"}</span>
       </button>

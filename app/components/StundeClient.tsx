@@ -155,7 +155,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
             setFertig(false);
             setStart(Date.now());
           }}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white"
+          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
         >
           ابدأ حصة بكرة
         </button>
@@ -216,7 +216,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
         <button
           type="button"
           onClick={() => setSchritt(1)}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white"
+          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
         >
           يلا نبدأ
         </button>
@@ -315,7 +315,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
               });
               setStart(Date.now());
             }}
-            className="mt-3 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
+            className="mt-3 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
           >
             تحقق
           </button>

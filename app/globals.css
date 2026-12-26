@@ -1743,8 +1743,10 @@ main,
   z-index: 120;
   padding: 10px 16px;
   border-radius: 10px;
-  background: var(--green, #0f3d2e);
-  color: #fff;
+  /* الأسود اللي بيقلب في الوضع الغامق: الخلفية من ink والنص من paper،
+     فالتباين يفضل صح في الوضعين. */
+  background: var(--ink);
+  color: var(--paper);
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
