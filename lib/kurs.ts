@@ -114,6 +114,8 @@ export function zielVon(lektion: KursLektion): string {
   // the headers can never disagree.
   const kern = lektion.kern.length;
   const extra = lektion.extra.length;
-  const zusatz = extra > 0 ? ` و${extra} كلمة إضافية` : "";
+  // A space after the «و»: joined to the number, the shaper draws a stray glyph
+  // after the digits («و76g») on screen, whatever the font.
+  const zusatz = extra > 0 ? ` و ${extra} كلمة إضافية` : "";
   return `${kern} كلمة أساسية${zusatz}، وحوار، وقاعدة.`;
 }

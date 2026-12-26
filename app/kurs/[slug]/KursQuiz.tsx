@@ -10,16 +10,48 @@ import { KURS_TYP_LABEL as TYP_LABEL } from "@/lib/kurs-typ-label";
 import { arMitDeutsch } from "@/lib/bidi";
 
 
+/** Arabic counts the first ten differently, so the line never reads «12 أسئلة». */
+export function zahlWort(anzahl: number): string {
+  if (anzahl === 1) return "سؤال واحد";
+  if (anzahl === 2) return "سؤالان";
+  if (anzahl >= 3 && anzahl <= 10) return `${anzahl} أسئلة`;
+  return `${anzahl} سؤالًا`;
+}
+
+/** One part of a mixed exercise: its own bank and how many to draw from it. */
+export interface KursQuizTeil {
+  id: string;
+  titel: string;
+  bank: KursFrageMitKey[];
+  anzahl: number;
+}
+
 export default function KursQuiz({
   lektionId,
-  bank,
+  bank = [],
   anzahl = 10,
+  teile,
+  titel,
+  hinweis,
+  fortschritt,
+  gesamt,
   naechsterSlug,
   naechsterTitel,
 }: {
   lektionId: string;
-  bank: KursFrageMitKey[];
+  bank?: KursFrageMitKey[];
   anzahl?: number;
+  /** A mixed exercise: a fixed share from every part, so one part can never
+   *  crowd out the others in a single attempt. */
+  teile?: KursQuizTeil[];
+  titel?: string;
+  /** What the questions are about, printed under the count. */
+  hinweis?: string;
+  /** The lesson whose progress the last answer closes. A part drill leaves it
+   *  empty: practising the words alone does not finish the lesson. */
+  fortschritt?: string;
+  /** Every question the lesson holds, both sets together. */
+  gesamt?: number;
   naechsterSlug?: string;
   naechsterTitel?: string;
 }) {
@@ -33,12 +65,19 @@ export default function KursQuiz({
   // A tap on the feedback stops the count, so a reader keeps the explanation.
   const [autoPause, setAutoPause] = useState(false);
 
-  // a different ten on every attempt, never the ten from the attempt before,
+  // a different draw on every attempt, never the set from the attempt before,
   // and the four options come in a new order each time as well
+  const gruppen: KursQuizTeil[] = teile && teile.length > 0 ? teile : [{ id: "alle", titel: "", bank, anzahl }];
+  const plan = gruppen.map((gruppe) => `${gruppe.id}:${gruppe.anzahl}:${gruppe.bank.length}`).join("|");
+  const bankGroesse = gruppen.reduce((summe, gruppe) => summe + gruppe.bank.length, 0);
+
   useEffect(() => {
-    const gezogen = zieheAus(`quiz-${lektionId}`, bank, (item) => item.key, anzahl);
+    const gezogen = gruppen.flatMap((gruppe) =>
+      zieheAus(`quiz-${lektionId}:${gruppe.id}`, gruppe.bank, (item) => item.key, gruppe.anzahl),
+    );
+    const gemischt = mischen(gezogen, `${lektionId}-${Date.now()}`);
     setFragen(
-      gezogen.map((frage) => {
+      gemischt.map((frage) => {
         const reihenfolge = mischen(
           frage.options.map((_, index) => index),
           `${frage.key}-${Date.now()}`,
@@ -52,9 +91,15 @@ export default function KursQuiz({
         };
       }),
     );
-  }, [lektionId, bank, anzahl]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lektionId, plan]);
 
   const frage = fragen ? fragen[index] : undefined;
+
+  function abschliessen() {
+    if (fortschritt) markiereFertig(fortschritt);
+    setFertig(true);
+  }
 
   function waehlen(option: number) {
     if (gewaehlt !== null || !frage) return;
@@ -69,8 +114,7 @@ export default function KursQuiz({
     const uhr = window.setTimeout(() => {
       if (typeof document !== "undefined" && document.hidden) return;
       if (index + 1 >= fragen.length) {
-        markiereFertig(lektionId);
-        setFertig(true);
+        abschliessen();
         return;
       }
       setIndex((value) => value + 1);
@@ -78,13 +122,13 @@ export default function KursQuiz({
       setAutoPause(false);
     }, 2000);
     return () => window.clearTimeout(uhr);
-  }, [gewaehlt, autoPause, index, fragen, lektionId]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [gewaehlt, autoPause, index, fragen, fortschritt]);
 
   function weiter() {
     if (!fragen) return;
     if (index + 1 >= fragen.length) {
-      markiereFertig(lektionId);
-      setFertig(true);
+      abschliessen();
       return;
     }
     setIndex((value) => value + 1);
@@ -102,12 +146,24 @@ export default function KursQuiz({
   if (!gestartet) {
     return (
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
-        <p className="text-sm leading-7 text-slate-600">
-          {fragen.length} أسئلة على كلمات الدرس وحواره والقاعدة، ترتيب ومزيج جديد كل محاولة. كل سؤال 4 اختيارات، وتاعرض التصحيح بعد كل إجابة.
+        {titel ? <p className="text-sm font-bold text-slate-900">{titel}</p> : null}
+        <p className="mt-1 text-sm leading-7 text-slate-600">
+          {zahlWort(fragen.length)} {hinweis ?? "على كلمات الدرس وقواعده وتصريف أفعاله"}
+          {bankGroesse > fragen.length ? `، من بنك ${bankGroesse} سؤالًا` : ""}
+          {gesamt && gesamt > bankGroesse ? `، والدرس كله ${gesamt} سؤالًا` : ""}، بترتيب ومزيج جديد في كل محاولة. كل سؤال بأربعة اختيارات، ويظهر التصحيح بعد كل إجابة.
         </p>
+        {teile && teile.length > 1 ? (
+          <ul className="mx-auto mt-2 grid w-fit gap-1 text-xs leading-6 text-slate-600">
+            {teile.map((teil) => (
+              <li key={teil.id}>
+                {teil.titel}: {Math.min(teil.anzahl, teil.bank.length)} من بنك {teil.bank.length} سؤالًا
+              </li>
+            ))}
+          </ul>
+        ) : null}
         {/* The first question as a preview, so the block shows what it holds
             before the learner presses start. */}
-        <p className="mx-auto mt-3 max-w-md rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-bold leading-7 text-slate-700">
+        <p dir="ltr" className="mx-auto mt-3 max-w-md rounded-lg border border-slate-200 bg-white px-3 py-2 text-right text-sm font-bold leading-7 text-slate-700">
           {fragen[0]?.q}
         </p>
         <button
