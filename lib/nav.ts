@@ -65,8 +65,8 @@ export const NAV_GROUPS: NavGroup[] = [
     key: "exams",
     label: "امتحانات",
     links: [
-      { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "65 دقيقة", icon: "timer" },
-      { href: "/einstufung", label: "تحديد المستوى", sub: "15 سؤال", icon: "gauge" },
+      { href: "/pruefung", label: "امتحان كامل بالوقت", sub: "٦٥ دقيقة", icon: "timer" },
+      { href: "/einstufung", label: "تحديد المستوى", sub: "١٥ سؤال", icon: "gauge" },
     ],
   },
   {

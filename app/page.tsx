@@ -7,6 +7,7 @@ import ErrorsLine from "@/app/components/home/ErrorsLine";
 import MenuIcon, { ChevronLeft, SearchIcon } from "@/app/components/home/MenuIcon";
 import PlanCard from "@/app/components/home/PlanCard";
 import ContinueCard from "@/app/components/ContinueCard";
+import { arZahl } from "@/lib/zahl";
 import { NAV_GROUPS, type NavLink } from "@/lib/nav";
 import { KNOTEN } from "@/lib/grammatik";
 import { PLAN_WORDS } from "@/lib/plan-index";
@@ -21,8 +22,8 @@ export const metadata: Metadata = {
 // Two rows carry a number instead of a phrase, and both are counted from the
 // bank itself, so the menu can never promise more than the platform holds.
 const COUNTS: Record<string, string> = {
-  "/grammatik": `${KNOTEN.length} موضوع`,
-  "/woerterbuch": `${PLAN_WORDS.length} كلمة`,
+  "/grammatik": `${arZahl(KNOTEN.length)} موضوع`,
+  "/woerterbuch": `${arZahl(PLAN_WORDS.length)} كلمة`,
 };
 
 function Zeile({ link }: { link: NavLink }) {
