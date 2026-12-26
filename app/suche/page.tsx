@@ -26,6 +26,8 @@ export default async function SuchePage({ searchParams }: { searchParams: Promis
           </div>
         </header>
 
+        <h1 className="sr-only">بحث</h1>
+
         <form action="/suche" role="search" className="app-search">
           <input
             type="search"

@@ -19,7 +19,7 @@ const TOOLS: { href: string; label: string; sub: string; icon: MenuIconName }[] 
 
 export default function WerkzeugePage() {
   return (
-    <>
+    <main>
       <PageHeader
         title="الأدوات"
         crumbs={[{ href: "/", label: "الرئيسية" }, { label: "الأدوات" }]}
@@ -44,6 +44,6 @@ export default function WerkzeugePage() {
           ))}
         </ul>
       </div>
-    </>
+    </main>
   );
 }
