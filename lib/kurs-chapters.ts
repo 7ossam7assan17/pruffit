@@ -411,6 +411,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Zimmer",
     "Zumba",
     "Ärztin",
+    "Friseurin",    "Ingenieurin",    "Journalist",    "Köchin",    "Lehrerin",    "Patientin",    "Verkäuferin",    "nachts",
   ],
   // Netzwerk neu A1, Kapitel 3 «In Hamburg»
   "a1-03": [
@@ -537,6 +538,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "zu Fuß",
     "Zug",
     "ähnlich",
+    "Besucher",    "Filmfan",    "Orchester",    "Produktion",    "Regisseurin",    "Requiem",    "Schauspielerin",    "Solist",    "Solistin",    "Turm",    "deutschsprachig",    "dirigieren",    "grüezi",    "kreisen",    "moin",    "passend",    "unbestimmt",    "würfeln",
   ],
   // Netzwerk neu A1, Kapitel 4 «Guten Appetit!»
   "a1-04": [
@@ -715,6 +717,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "zurück",
     "zusammen",
     "Zwiebel",
+    "Metzgerei",    "abends",    "länger",    "morgens",    "nachmittags",
   ],
   // Netzwerk neu A1, Kapitel 5 «Alltag und Familie»
   "a1-05": [
@@ -851,6 +854,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "ziehen",
     "zu Hause",
     "zu Mittag essen",
+    "Satzende",    "Wortende",    "Zeitangabe",
   ],
   // Netzwerk neu A1, Kapitel 6 «Zeit mit Freunden»
   "a1-06": [
@@ -969,6 +973,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "wieder",
     "wissen",
     "zahlen",
+    "Beisl",
   ],
   // Netzwerk neu A1, Kapitel 7 «Arbeitsalltag»
   "a1-07": [
@@ -1080,6 +1085,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "zeigen",
     "Zufall",
     "öffnen",
+    "Empfängerin",    "Hausmeisterin",    "Mitarbeiterin",    "Ortsangabe",    "Silbenanfang",    "Wortanfang",    "Zahnärztin",    "samstags",
   ],
   // Netzwerk neu A1, Kapitel 9 «Meine Wohnung»
   "a1-09": [
@@ -1207,6 +1213,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "zurzeit",
     "zwischen",
     "Äußerung",
+    "Bewohnerin",    "Samstagabend",    "fehlend",    "top",
   ],
   "a1-12": [
     "Badeurlaub",
@@ -1341,6 +1348,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Traumurlaub",
     "wunderschön",
     "Urlaubsort",
+    "Abschnitt",    "Route",    "vorne",
   ],
   "a1-11": [
     "gefallen",
@@ -1487,6 +1495,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Interrogativartikel",
     "Kleiderkauf",
     "orientieren",
+    "Architektur",    "Modell",    "Technik",
   ],
   "a1-10": [
     "betreuen",
@@ -1590,6 +1599,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Statist",
     "Statistin",
     "Saison-Job",
+    "Künstlerin",    "Zuschauerin",
   ],
   "a1-08": [
     "leben",
@@ -1738,6 +1748,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Erlaubnis",
     "Gebot",
     "verboten",
+    "Deutsche",    "Doktorin",    "Süßigkeit",    "Verbot",
   ],
   "a2-01": [
     "Ausbildung",
@@ -1802,6 +1813,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "scharf",
     "ganz",
     "konjugiert",
+    "Augenoptikerin",    "Rentner",    "folgen",    "salzig",
   ],
   "a2-02": [
     "wahrscheinlich",
@@ -1916,6 +1928,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Stundenplan",
     "Traum",
     "Unterrichtszeit",
+    "Altenpflegerin",    "Direktor",    "Gärtner",    "Handwerk",    "Informatik",    "Lehre",    "erwachsen",
   ],
   "a2-03": [
     "ausprobieren",
@@ -2029,6 +2042,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "kommentieren",
     "zuletzt",
     "vergleichen",
+    "Runde",    "nah",
   ],
   "a2-04": [
     "Babykleidung",
@@ -2132,6 +2146,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "unsympathisch",
     "unwichtig",
     "verspätet",
+    "Sieg",
   ],
   "a2-05": [
     "Behörde",
@@ -2223,6 +2238,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Tourist",
     "Touristin",
     "Verwaltung",
+    "Fahrerin",    "Malerin",    "Politiker",    "Wunder",
   ],
   "a2-06": [
     "ärgern",
@@ -2366,6 +2382,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Zusammenarbeit",
     "Schlüsselwort",
     "Verwendung",
+    "Anrufer",    "Mediziner",    "Musiker",    "Sängerin",    "Telefonat",
   ],
   "a2-07": [
     "Konzertsaal",
@@ -2484,6 +2501,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "vorn",
     "klatschen",
     "erfragen",
+    "Radfahrerin",
   ],
   "a2-08": [
     "Schrift",
@@ -2625,6 +2643,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "vortragen",
     "Zuhörer",
     "Zuhörerin",
+    "Autorin",    "einzeln",    "flüssig",    "sorgen",
   ],
   "a2-09": [
     "Fußballschuh",
@@ -2728,6 +2747,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Einwohner",
     "Kitesurfen",
     "Surfschule",
+    "Einwohnerin",    "Führerin",    "Tor",    "faszinierend",
   ],
   "a2-10": [
     "breit",
@@ -2845,6 +2865,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Verbesserungsvorschlag",
     "mehrmalig",
     "Vergangenheit",
+    "Mieter",    "Roller",    "Stil",    "Tierärztin",    "einmalig",    "einsam",    "füttern",    "mitten",    "schaukeln",    "spiegeln",
   ],
   "a2-11": [
     "verbringen",
@@ -2922,6 +2943,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "effektiv",
     "Erklärung",
     "außer",
+    "Gas",    "Rat",    "Sprichwörter",    "Weile",    "bestens",    "äußern",
   ],
   "a2-12": [
     "König",
@@ -3053,6 +3075,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "hell",
     "Hintergrund",
     "anschließend",
+    "Hit",    "Stille",    "Werk",    "netto",    "rockig",
   ],
   "b1-01": [
     "faulenzen",
@@ -3170,6 +3193,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Abneigung",
     "Kausalsatz",
     "Konzessivsatz",
+    "entspannend",    "momentan",    "sorry",
   ],
   "b1-02": [
     "benötigen",
@@ -3301,6 +3325,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "da vorne",
     "Konsekutivsatz",
     "Silbe",
+    "Handyladen",    "Zentrale",    "ansprechend",    "davor",    "genügen",    "nähen",    "steuern",
   ],
   "b1-03": [
     "Arbeiterin",
@@ -3447,6 +3472,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Verhalten",
     "Verkehr",
     "Wange",
+    "Baustein",    "Benimmbuch",    "Gastgeber",    "Gastgeberin",    "Geschäftsfrau",    "Geschäftsmann",    "Kuss",    "Lift",    "Mark",    "Personal",    "Pfennig",    "anwesend",    "begrüßen",    "beziehungsweise",    "duzen",    "erben",    "hierarchisch",    "nachher",    "niesen",    "siezen",    "theoretisch",    "umarmen",    "umgekehrt",    "unsicher",    "zufällig",
   ],
   "b1-04": [
     "Akte",
@@ -3610,6 +3636,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Zweifel",
     "inhaltlich",
     "speziell",
+    "Arbeitnehmerin",    "Briefträgerin",    "Interessent",    "Profi",    "Reporterin",    "färben",    "zukünftig",
   ],
   "b1-05": [
     "Autofahrer",
@@ -3791,6 +3818,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "entfallen",
     "Finalsatz",
     "Umweltaktion",
+    "Bürger",    "Gegend",    "Infomaterial",    "Naturfreundin",    "Teilnehmerin",    "ernten",    "extra",    "hageln",    "krumm",    "messen",    "pflanzen",    "schwül",    "völlig",
   ],
   "b1-06": [
     "Chips",
@@ -3918,6 +3946,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Doktorand",
     "Doktorandin",
     "Internationalismus",
+    "Chip",    "Klinik",    "Praktikantin",    "Song",    "Tiefe",    "dauernd",    "stapeln",
   ],
   "b1-07": [
     "Erhöhung",
@@ -4061,6 +4090,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Konfliktgespräch",
     "Temporalsatz",
     "Tempus",
+    "Jagd",    "Prof",    "Streit",    "selbe",
   ],
   "b1-08": [
     "Apfelmus",
@@ -4233,6 +4263,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Villa",
     "visuell",
     "Wunde",
+    "Klassik",    "Metal",    "Ton",    "beruhigend",    "blutig",    "wundern",    "zuständig",
   ],
   "b1-09": [
     "Kunststück",
@@ -4380,6 +4411,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "vergeblich",
     "zerreißen",
     "relativieren",
+    "Meister",    "Putzfirma",    "Schranke",    "Spieß",    "durcheinander",    "heran",
   ],
   "b1-10": [
     "Ehrlichkeit",
@@ -4537,6 +4569,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "ins Stocken kommen",
     "vortragen",
     "abschließen",
+    "Not",    "Union",    "abschließend",    "gell",    "national",    "qualitativ",    "sichern",
   ],
   "b1-12": [
     "Bankgeschäft",
@@ -4650,6 +4683,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Urgroßvater",
     "zusätzlich",
     "Zustand",
+    "Bankgeschäfte",    "Nachtwächterin",    "Rate",    "Staub",
   ],
   "b1-11": [
     "Bürogebäude",
@@ -4758,6 +4792,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Geschäftspartner",
     "Geschäftspartnerin",
     "halbformell",
+    "Fußgängerin",    "Schmutz",    "Stadträtin",    "entsprechend",    "fern",    "fließen",    "irgendeins",    "rollen",    "sowie",
   ],
   "b2-01": [
     "Auftakt",
@@ -4975,6 +5010,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Grammatik",
     "Nonsens",
     "unerwartet",
+    "Geste",    "Härte",    "Wandel",    "entscheidend",    "sehnsüchtig",
   ],
   "b2-02": [
     "Auftakt",
@@ -5158,6 +5194,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Sturm",
     "Gewitter",
     "Hagel",
+    "Gunst",    "Naturerscheinung",    "Probe",    "Schwäche",    "Zeiterscheinung",    "donnern",    "dreckig",    "geduldig",    "gewittern",    "umgehen",    "weisen",
   ],
   "b2-03": [
     "Auftakt",
@@ -5411,6 +5448,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Grammatik",
     "final",
     "Komma",
+    "Garn",    "Liebling",    "Mitarbeit",    "Rezeptur",    "Wette",    "angestellt",    "bisherig",    "lästig",    "mangelnd",
   ],
   "b2-04": [
     "Auftakt",
@@ -5688,6 +5726,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Fairness",
     "Flucht",
     "Wirkung",
+    "Stand",    "Unterhalt",    "ausreichen",    "gebürtig",    "geistig",    "scheren",
   ],
   "b2-05": [
     "Auftakt",
@@ -6007,6 +6046,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Grammatik",
     "Vordergrund",
     "Vorgang",
+    "Damm",    "Effekt",    "Flügel",    "Seele",    "Weiche",    "dösen",    "ruhen",    "spritzen",
   ],
   "b2-06": [
     "Auftakt",
@@ -6205,6 +6245,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Nationalmannschaft",
     "Grammatik",
     "voranstellen",
+    "Korrektur",    "Lager",    "Silber",
   ],
   "b2-07": [
     "Auftakt",
@@ -6489,6 +6530,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "monoton",
     "verweisen",
     "zusammenschreiben",
+    "Bande",    "Fakt",    "Monotonie",    "fein",    "gütig",    "prominent",    "vordergründig",    "äußere",
   ],
   "b2-08": [
     "Auftakt",
@@ -6710,6 +6752,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Verwandtschaft",
     "Examen",
     "Wut",
+    "Laute",    "Neugier",
   ],
   "b2-09": [
     "Auftakt",
@@ -6917,6 +6960,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "Zensur",
     "mythologisch",
     "Niederlage",
+    "Gelenkschmerzen",    "Schale",    "Treue",    "Weste",    "Zweig",    "bedeutend",    "sehnen",    "zunehmend",
   ],
   "b2-10": [
     "Auftakt",
@@ -7116,6 +7160,7 @@ const CHAPTER_KERN: Record<string, string[]> = {
     "anlässlich",
     "Ausbildungsmöglichkeit",
     "ausprobieren",
+    "Patent",    "Platte",    "energiesparend",    "kursiv",    "vorhersagen",
   ],
 };
 

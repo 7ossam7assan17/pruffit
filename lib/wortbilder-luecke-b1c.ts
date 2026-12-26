@@ -1,0 +1,31 @@
+// Words from the B1 book glossary that had no card yet: chapters 9 to 12.
+import type { Wortbild } from "./wortbilder-data";
+
+export const WORTBILDER_LUECKE_B1C: Wortbild[] = [
+  { id: "b1-lk-meister", wort: "Meister", artikel: "der", plural: "Meister", arabisch: "معلّم حرفة / بطل", niveau: "B1", thema: "arbeit", icon: "person", beispiel: "Er ist Meister in seiner Werkstatt.", beispielAr: "هو معلّم في ورشته." },
+  { id: "b1-lk-putzfirma", wort: "Putzfirma", artikel: "die", plural: "Putzfirmen", arabisch: "شركة تنظيف", niveau: "B1", thema: "arbeit", icon: "haus", beispiel: "Die Putzfirma kommt zweimal pro Woche.", beispielAr: "شركة التنظيف تأتي مرتين أسبوعيًا." },
+  { id: "b1-lk-schranke", wort: "Schranke", artikel: "die", plural: "Schranken", arabisch: "حاجز", niveau: "B1", thema: "verkehr", icon: "haken", beispiel: "Die Schranke am Bahnübergang war geschlossen.", beispielAr: "كان الحاجز عند تقاطع السكة مغلقًا." },
+  { id: "b1-lk-spiess", wort: "Spieß", artikel: "der", plural: "Spieße", arabisch: "سيخ", niveau: "B1", thema: "essen", icon: "haken", beispiel: "Auf dem Grill liegen Spieße mit Gemüse.", beispielAr: "على الشواية أسياخ بالخضار." },
+  { id: "b1-lk-durcheinander", wort: "durcheinander", arabisch: "مختلط / في فوضى", niveau: "B1", thema: "alltag", icon: "frage", beispiel: "Nach dem Umzug lag alles durcheinander.", beispielAr: "بعد الانتقال كان كل شيء في فوضى." },
+  { id: "b1-lk-heran", wort: "heran", arabisch: "مقتربًا", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Er kam langsam an das Fenster heran.", beispielAr: "اقترب ببطء من النافذة." },
+  { id: "b1-lk-not", wort: "Not", artikel: "die", plural: "Nöte", arabisch: "ضيق / حاجة", niveau: "B1", thema: "alltag", icon: "frage", beispiel: "In der Not hilft man sich gegenseitig.", beispielAr: "في الضيق يساعد الناس بعضهم." },
+  { id: "b1-lk-union", wort: "Union", artikel: "die", plural: "Unionen", arabisch: "اتحاد", niveau: "B1", thema: "amt", icon: "brief", beispiel: "Die Union der beiden Vereine war schwierig.", beispielAr: "اتحاد الناديين كان صعبًا." },
+  { id: "b1-lk-abschliessend", wort: "abschließend", arabisch: "في الختام", niveau: "B1", thema: "schule", icon: "stift", beispiel: "Abschließend möchte ich allen danken.", beispielAr: "في الختام أريد أن أشكر الجميع." },
+  { id: "b1-lk-gell", wort: "gell", arabisch: "أليس كذلك؟ (جنوب ألمانيا)", niveau: "B1", thema: "alltag", icon: "person", beispiel: "Das ist doch schön, gell?", beispielAr: "هذا جميل، أليس كذلك؟" },
+  { id: "b1-lk-national", wort: "national", arabisch: "وطني", niveau: "B1", thema: "amt", icon: "brief", beispiel: "Das ist eine nationale Aufgabe.", beispielAr: "هذه مهمة وطنية." },
+  { id: "b1-lk-qualitativ", wort: "qualitativ", arabisch: "من حيث الجودة", niveau: "B1", thema: "arbeit", icon: "haken", beispiel: "Qualitativ ist das Produkt sehr gut.", beispielAr: "من حيث الجودة المنتج جيد جدًا." },
+  { id: "b1-lk-sichern", wort: "sichern", arabisch: "يؤمّن", niveau: "B1", thema: "arbeit", icon: "haken", beispiel: "Die Daten werden jede Nacht gesichert.", beispielAr: "تُؤمَّن البيانات كل ليلة." },
+  { id: "b1-lk-fussgaengerin", wort: "Fußgängerin", artikel: "die", plural: "Fußgängerinnen", arabisch: "ماشية", niveau: "B1", thema: "verkehr", icon: "person", beispiel: "Eine Fußgängerin wartete an der Ampel.", beispielAr: "ماشية انتظرت عند الإشارة." },
+  { id: "b1-lk-schmutz", wort: "Schmutz", artikel: "der", plural: "-", arabisch: "أوساخ", niveau: "B1", thema: "haushalt", icon: "frage", beispiel: "Der Schmutz an den Schuhen bleibt im Flur.", beispielAr: "أوساخ الحذاء تبقى في الردهة." },
+  { id: "b1-lk-stadtraetin", wort: "Stadträtin", artikel: "die", plural: "Stadträtinnen", arabisch: "عضو مجلس المدينة", niveau: "B1", thema: "amt", icon: "person", beispiel: "Die Stadträtin eröffnete die neue Bibliothek.", beispielAr: "عضوة مجلس المدينة افتتحت المكتبة الجديدة." },
+  { id: "b1-lk-entsprechend", wort: "entsprechend", arabisch: "وفقًا لذلك", niveau: "B1", thema: "schule", icon: "stift", beispiel: "Die Preise sind entsprechend gestiegen.", beispielAr: "ارتفعت الأسعار وفقًا لذلك." },
+  { id: "b1-lk-fern", wort: "fern", arabisch: "بعيد", niveau: "B1", thema: "reisen", icon: "karte", beispiel: "Der Bahnhof ist nicht fern von hier.", beispielAr: "المحطة ليست بعيدة من هنا." },
+  { id: "b1-lk-fliessen", wort: "fließen", arabisch: "يتدفق", niveau: "B1", thema: "natur", icon: "haken", beispiel: "Der Fluss fließt durch die ganze Stadt.", beispielAr: "النهر يتدفق عبر المدينة كلها." },
+  { id: "b1-lk-irgendeins", wort: "irgendeins", arabisch: "أي واحد", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Nimm dir irgendeins von den Büchern.", beispielAr: "خذ أي واحد من الكتب." },
+  { id: "b1-lk-rollen", wort: "rollen", arabisch: "يدحرج / يتدحرج", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Der Ball rollte die Treppe hinunter.", beispielAr: "تدحرجت الكرة على الدرج." },
+  { id: "b1-lk-sowie", wort: "sowie", arabisch: "وكذلك", niveau: "B1", thema: "schule", icon: "stift", beispiel: "Bitte bringen Sie Ausweis sowie Anmeldeformular mit.", beispielAr: "أحضر من فضلك الهوية وكذلك استمارة التسجيل." },
+  { id: "b1-lk-bankgeschaefte", wort: "Bankgeschäfte", arabisch: "معاملات مصرفية", niveau: "B1", thema: "bank", icon: "geld", beispiel: "Bankgeschäfte erledige ich online.", beispielAr: "أنجز المعاملات المصرفية عبر الإنترنت." },
+  { id: "b1-lk-nachtwaechterin", wort: "Nachtwächterin", artikel: "die", plural: "Nachtwächterinnen", arabisch: "حارسة ليل", niveau: "B1", thema: "beruf", icon: "person", beispiel: "Die Nachtwächterin geht jede Stunde ihre Runde.", beispielAr: "حارسة الليل تقوم بجولتها كل ساعة." },
+  { id: "b1-lk-rate", wort: "Rate", artikel: "die", plural: "Raten", arabisch: "قسط", niveau: "B1", thema: "bank", icon: "geld", beispiel: "Er zahlt das Auto in zwölf Raten ab.", beispielAr: "يسدد ثمن السيارة على ١٢ قسطًا." },
+  { id: "b1-lk-staub", wort: "Staub", artikel: "der", plural: "-", arabisch: "غبار", niveau: "B1", thema: "haushalt", icon: "frage", beispiel: "Auf dem Regal liegt viel Staub.", beispielAr: "على الرف غبار كثير." },
+];

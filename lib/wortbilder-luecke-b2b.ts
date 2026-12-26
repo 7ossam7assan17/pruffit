@@ -1,0 +1,31 @@
+// Words from the B2 book glossary that had no card yet: chapters 6 to 10.
+import type { Wortbild } from "./wortbilder-data";
+
+export const WORTBILDER_LUECKE_B2B: Wortbild[] = [
+  { id: "b2-lk-korrektur", wort: "Korrektur", artikel: "die", plural: "Korrekturen", arabisch: "تصحيح", niveau: "B2", thema: "schule", icon: "stift", beispiel: "Der Lehrer machte nur wenige Korrekturen.", beispielAr: "أجرى المعلم تصحيحات قليلة فقط." },
+  { id: "b2-lk-lager", wort: "Lager", artikel: "das", plural: "Lager", arabisch: "مستودع / معسكر", niveau: "B2", thema: "arbeit", icon: "haus", beispiel: "Die Ware liegt noch im Lager.", beispielAr: "البضاعة ما زالت في المستودع." },
+  { id: "b2-lk-silber", wort: "Silber", artikel: "das", plural: "-", arabisch: "فضة", niveau: "B2", thema: "einkaufen", icon: "stern", beispiel: "Der Ring ist aus Silber.", beispielAr: "الخاتم من الفضة." },
+  { id: "b2-lk-bande", wort: "Bande", artikel: "die", plural: "Banden", arabisch: "عصابة", niveau: "B2", thema: "amt", icon: "frage", beispiel: "Die Bande wurde gefasst.", beispielAr: "أُلقي القبض على العصابة." },
+  { id: "b2-lk-fakt", wort: "Fakt", artikel: "der", plural: "Fakten", arabisch: "واقعة", niveau: "B2", thema: "schule", icon: "haken", beispiel: "Das ist ein Fakt, keine Meinung.", beispielAr: "هذه واقعة لا رأي." },
+  { id: "b2-lk-monotonie", wort: "Monotonie", artikel: "die", plural: "-", arabisch: "رتابة", niveau: "B2", thema: "arbeit", icon: "frage", beispiel: "Die Monotonie der Arbeit macht müde.", beispielAr: "رتابة العمل تُتعب." },
+  { id: "b2-lk-fein", wort: "fein", arabisch: "رفيع / دقيق", niveau: "B2", thema: "alltag", icon: "haken", beispiel: "Der Stoff ist sehr fein.", beispielAr: "القماش رفيع جدًا." },
+  { id: "b2-lk-guetig", wort: "gütig", arabisch: "طيب القلب", niveau: "B2", thema: "alltag", icon: "person", beispiel: "Sie hatte ein gütiges Lächeln.", beispielAr: "كانت ابتسامتها طيبة." },
+  { id: "b2-lk-prominent", wort: "prominent", arabisch: "شهير", niveau: "B2", thema: "medien", icon: "stern", beispiel: "Der Gast war ein prompter Redner.", beispielAr: "كان الضيف متحدثًا حاضر البديهة." },
+  { id: "b2-lk-vordergruendig", wort: "vordergründig", arabisch: "ظاهري", niveau: "B2", thema: "schule", icon: "frage", beispiel: "Der Grund war nur vordergründig plausibel.", beispielAr: "كان السبب مقنعًا ظاهريًا فقط." },
+  { id: "b2-lk-aeussere", wort: "äußere", arabisch: "خارجي", niveau: "B2", thema: "alltag", icon: "auge", beispiel: "Der äußere Eindruck täuscht oft.", beispielAr: "الانطباع الخارجي يخدع كثيرًا." },
+  { id: "b2-lk-laute", wort: "Laute", arabisch: "أصوات", niveau: "B2", thema: "medien", icon: "haken", beispiel: "Aus der Wohnung kamen laute Laute.", beispielAr: "من الشقة جاءت أصوات عالية." },
+  { id: "b2-lk-neugier", wort: "Neugier", artikel: "die", plural: "-", arabisch: "فضول", niveau: "B2", thema: "alltag", icon: "auge", beispiel: "Aus Neugier öffnete sie den Brief.", beispielAr: "من الفضول فتحت الخطاب." },
+  { id: "b2-lk-gelenkschmerzen", wort: "Gelenkschmerzen", arabisch: "آلام المفاصل", niveau: "B2", thema: "gesundheit", icon: "schmerz", beispiel: "Bei Kälte hat sie Gelenkschmerzen.", beispielAr: "عند البرد تشعر بآلام المفاصل." },
+  { id: "b2-lk-schale", wort: "Schale", artikel: "die", plural: "Schalen", arabisch: "وعاء / قشرة", niveau: "B2", thema: "essen", icon: "haken", beispiel: "Die Schale der Orange ist dick.", beispielAr: "قشرة البرتقالة سميكة." },
+  { id: "b2-lk-treue", wort: "Treue", artikel: "die", plural: "-", arabisch: "وفاء", niveau: "B2", thema: "alltag", icon: "person", beispiel: "Treue ist ihm wichtig.", beispielAr: "الوفاء مهم له." },
+  { id: "b2-lk-weste", wort: "Weste", artikel: "die", plural: "Westen", arabisch: "سترة بلا أكمام", niveau: "B2", thema: "kleidung", icon: "haken", beispiel: "Unter der Jacke trägt er eine Weste.", beispielAr: "تحت السترة يرتدي سترة بلا أكمام." },
+  { id: "b2-lk-zweig", wort: "Zweig", artikel: "der", plural: "Zweige", arabisch: "غصن / فرع", niveau: "B2", thema: "natur", icon: "stern", beispiel: "Ein Zweig brach unter dem Schnee.", beispielAr: "انكسر غصن تحت الثلج." },
+  { id: "b2-lk-bedeutend", wort: "bedeutend", arabisch: "مهم / بارز", niveau: "B2", thema: "alltag", icon: "stern", beispiel: "Sie ist eine bedeutende Forscherin.", beispielAr: "هي باحثة بارزة." },
+  { id: "b2-lk-sehnen", wort: "sehnen", arabisch: "يتلهف", niveau: "B2", thema: "alltag", icon: "person", beispiel: "Er sehnt sich nach Ruhe.", beispielAr: "يتلهف إلى الهدوء." },
+  { id: "b2-lk-zunehmend", wort: "zunehmend", arabisch: "متزايد", niveau: "B2", thema: "alltag", icon: "uhr", beispiel: "Zunehmend arbeiten Menschen von zu Hause.", beispielAr: "عدد متزايد من الناس يعمل من البيت." },
+  { id: "b2-lk-patent", wort: "Patent", artikel: "das", plural: "Patente", arabisch: "براءة اختراع", niveau: "B2", thema: "arbeit", icon: "brief", beispiel: "Die Firma meldete ein Patent an.", beispielAr: "الشركة سجّلت براءة اختراع." },
+  { id: "b2-lk-platte", wort: "Platte", artikel: "die", plural: "Platten", arabisch: "لوح / صحن", niveau: "B2", thema: "haushalt", icon: "haus", beispiel: "Die Platte aus Glas ist zerbrochen.", beispielAr: "اللوح الزجاجي انكسر." },
+  { id: "b2-lk-energiesparend", wort: "energiesparend", arabisch: "موفّر للطاقة", niveau: "B2", thema: "umwelt", icon: "haken", beispiel: "Die neue Lampe ist energiesparend.", beispielAr: "المصباح الجديد موفّر للطاقة." },
+  { id: "b2-lk-kursiv", wort: "kursiv", arabisch: "مائل (خط)", niveau: "B2", thema: "schule", icon: "stift", beispiel: "Das Wort steht kursiv im Text.", beispielAr: "الكلمة مكتوبة بخط مائل في النص." },
+  { id: "b2-lk-vorhersagen", wort: "vorhersagen", arabisch: "يتنبأ", niveau: "B2", thema: "natur", icon: "stern", beispiel: "Niemand kann das Wetter genau vorhersagen.", beispielAr: "لا أحد يستطيع التنبؤ بالطقس بدقة." },
+];

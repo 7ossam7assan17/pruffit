@@ -1,0 +1,28 @@
+// Words from the A2 book glossary that had no card yet: chapters 1 to 6.
+import type { Wortbild } from "./wortbilder-data";
+
+export const WORTBILDER_LUECKE_A2A: Wortbild[] = [
+  { id: "a2-lk-augenoptikerin", wort: "Augenoptikerin", artikel: "die", plural: "Augenoptikerinnen", arabisch: "أخصائية بصريات", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Die Augenoptikerin misst meine Sehstärke.", beispielAr: "أخصائية البصريات تقيس حدة بصري." },
+  { id: "a2-lk-rentner", wort: "Rentner", artikel: "der", plural: "Rentner", arabisch: "متقاعد", niveau: "A2", thema: "arbeit", icon: "person", beispiel: "Mein Nachbar ist Rentner und arbeitet im Garten.", beispielAr: "جاري متقاعد ويعمل في الحديقة." },
+  { id: "a2-lk-folgen", wort: "folgen", arabisch: "يتبع", niveau: "A2", thema: "alltag", icon: "haken", beispiel: "Der Hund folgt mir auf Schritt und Tritt.", beispielAr: "الكلب يتبعني في كل خطوة." },
+  { id: "a2-lk-salzig", wort: "salzig", arabisch: "مالح", niveau: "A2", thema: "essen", icon: "haken", beispiel: "Die Suppe ist mir zu salzig.", beispielAr: "الحساء مالح أكثر من اللازم بالنسبة لي." },
+  { id: "a2-lk-altenpflegerin", wort: "Altenpflegerin", artikel: "die", plural: "Altenpflegerinnen", arabisch: "ممرضة مسنين", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Sie arbeitet als Altenpflegerin im Heim.", beispielAr: "تعمل ممرضة مسنين في الدار." },
+  { id: "a2-lk-direktor", wort: "Direktor", artikel: "der", plural: "Direktoren", arabisch: "مدير", niveau: "A2", thema: "arbeit", icon: "person", beispiel: "Der Direktor der Schule spricht zu den Eltern.", beispielAr: "مدير المدرسة يتحدث إلى الآباء." },
+  { id: "a2-lk-gaertner", wort: "Gärtner", artikel: "der", plural: "Gärtner", arabisch: "بستاني", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Der Gärtner pflanzt neue Bäume.", beispielAr: "البستاني يزرع أشجارًا جديدة." },
+  { id: "a2-lk-handwerk", wort: "Handwerk", artikel: "das", plural: "Handwerke", arabisch: "حرفة يدوية", niveau: "A2", thema: "arbeit", icon: "haken", beispiel: "Er hat ein Handwerk gelernt.", beispielAr: "تعلّم حرفة يدوية." },
+  { id: "a2-lk-informatik", wort: "Informatik", artikel: "die", plural: "-", arabisch: "علوم الحاسوب", niveau: "A2", thema: "schule", icon: "stift", beispiel: "Sie studiert Informatik in München.", beispielAr: "تدرس علوم الحاسوب في ميونخ." },
+  { id: "a2-lk-lehre", wort: "Lehre", artikel: "die", plural: "Lehren", arabisch: "تدريب مهني", niveau: "A2", thema: "arbeit", icon: "brief", beispiel: "Er macht eine Lehre als Elektriker.", beispielAr: "يتدرب تدريبًا مهنيًا كهربائيًا." },
+  { id: "a2-lk-erwachsen", wort: "erwachsen", arabisch: "بالغ / راشد", niveau: "A2", thema: "familie", icon: "person", beispiel: "Ihre Kinder sind schon erwachsen.", beispielAr: "أطفالها أصبحوا بالغين." },
+  { id: "a2-lk-runde", wort: "Runde", artikel: "die", plural: "Runden", arabisch: "جولة / دورة", niveau: "A2", thema: "sport", icon: "haken", beispiel: "Wir laufen noch eine Runde um den Park.", beispielAr: "نجري جولة أخرى حول الحديقة." },
+  { id: "a2-lk-nah", wort: "nah", arabisch: "قريب", niveau: "A2", thema: "stadt", icon: "karte", beispiel: "Der Bahnhof ist ganz nah.", beispielAr: "المحطة قريبة جدًا." },
+  { id: "a2-lk-sieg", wort: "Sieg", artikel: "der", plural: "Siege", arabisch: "فوز / انتصار", niveau: "A2", thema: "sport", icon: "stern", beispiel: "Der Sieg war knapp, aber verdient.", beispielAr: "الفوز كان بفارق ضئيل لكنه مستحق." },
+  { id: "a2-lk-fahrerin", wort: "Fahrerin", artikel: "die", plural: "Fahrerinnen", arabisch: "سائقة", niveau: "A2", thema: "verkehr", icon: "person", beispiel: "Die Fahrerin wartet vor dem Hotel.", beispielAr: "السائقة تنتظر أمام الفندق." },
+  { id: "a2-lk-malerin", wort: "Malerin", artikel: "die", plural: "Malerinnen", arabisch: "رسامة / دهانة", niveau: "A2", thema: "beruf", icon: "person", beispiel: "Die Malerin arbeitet an einem neuen Bild.", beispielAr: "الرسامة تعمل على لوحة جديدة." },
+  { id: "a2-lk-politiker", wort: "Politiker", artikel: "der", plural: "Politiker", arabisch: "سياسي", niveau: "A2", thema: "amt", icon: "person", beispiel: "Der Politiker verspricht mehr Wohnungen.", beispielAr: "السياسي يعد بشقق أكثر." },
+  { id: "a2-lk-wunder", wort: "Wunder", artikel: "das", plural: "Wunder", arabisch: "معجزة", niveau: "A2", thema: "alltag", icon: "stern", beispiel: "Es ist ein Wunder, dass niemand verletzt wurde.", beispielAr: "من المعجزات ألا يُصاب أحد." },
+  { id: "a2-lk-anrufer", wort: "Anrufer", artikel: "der", plural: "Anrufer", arabisch: "متصل", niveau: "A2", thema: "telefon", icon: "person", beispiel: "Der Anrufer wollte nur eine Auskunft.", beispielAr: "المتصل أراد معلومة فقط." },
+  { id: "a2-lk-mediziner", wort: "Mediziner", artikel: "der", plural: "Mediziner", arabisch: "طبيب / دارس طب", niveau: "A2", thema: "gesundheit", icon: "person", beispiel: "Der Mediziner erklärt die Ergebnisse.", beispielAr: "الطبيب يشرح النتائج." },
+  { id: "a2-lk-musiker", wort: "Musiker", artikel: "der", plural: "Musiker", arabisch: "موسيقي", niveau: "A2", thema: "medien", icon: "person", beispiel: "Der Musiker spielt abends im Club.", beispielAr: "الموسيقي يعزف مساءً في النادي." },
+  { id: "a2-lk-saengerin", wort: "Sängerin", artikel: "die", plural: "Sängerinnen", arabisch: "مغنية", niveau: "A2", thema: "medien", icon: "person", beispiel: "Die Sängerin hat eine starke Stimme.", beispielAr: "المغنية صوتها قوي." },
+  { id: "a2-lk-telefonat", wort: "Telefonat", artikel: "das", plural: "Telefonate", arabisch: "مكالمة هاتفية", niveau: "A2", thema: "telefon", icon: "haken", beispiel: "Das Telefonat hat nur zwei Minuten gedauert.", beispielAr: "المكالمة استغرقت دقيقتين فقط." },
+];
