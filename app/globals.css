@@ -1730,3 +1730,47 @@ main,
 .tafel-alle.is-stop { border-color: #c0453b; color: #c0453b; }
 .tafel-buchstabe.is-aktiv, .tafel-person.is-aktiv { background: #f2e6c8; border-color: var(--gold-ink); }
 [data-theme="dark"] .tafel-buchstabe.is-aktiv, [data-theme="dark"] .tafel-person.is-aktiv { background: #3a3a2a; border-color: var(--gold); }
+
+/* ------------------------------------------------------------------ */
+/* الوصول بالكيبورد                                                    */
+/* ------------------------------------------------------------------ */
+
+/* لينك التخطي: أول عنصر في ترتيب الـTab، مخفي لحد ما يوصله الكيبورد. */
+.skip-link {
+  position: fixed;
+  inset-inline-start: 12px;
+  top: 8px;
+  z-index: 120;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--green, #0f3d2e);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform 120ms ease;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* مؤشر التركيز يبان على كل عنصر بيتفعّل بالكيبورد، حتى اللي عنده outline:0. */
+:where(a, button, summary, [role="button"], [tabindex]):focus-visible {
+  outline: 2px solid var(--green, #0f3d2e);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+:where(input, select, textarea):focus-visible {
+  outline: 2px solid var(--green, #0f3d2e);
+  outline-offset: 1px;
+}
+
+/* خانة البحث بتمسح الأوتلاين بتاعها، فبنحطه على الإطار الخارجي بدالها. */
+.app-search:focus-within {
+  border-color: var(--green, #0f3d2e);
+  box-shadow: 0 0 0 2px var(--green, #0f3d2e);
+}

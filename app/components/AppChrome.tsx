@@ -32,6 +32,22 @@ export default function AppChrome() {
 
   return (
     <>
+      {/* أول حاجة في ترتيب الـTab: لينك بيوصل لصاحب الصفحة على المحتوى نفسه،
+          ومخفي لحد ما الكيبورد يوصله. */}
+      <a
+        href="#main"
+        className="skip-link"
+        onClick={(event) => {
+          const main = document.querySelector("main");
+          if (!main) return;
+          event.preventDefault();
+          main.setAttribute("tabindex", "-1");
+          main.focus();
+          main.scrollIntoView({ block: "start" });
+        }}
+      >
+        تخطَّ إلى المحتوى
+      </a>
       {isHome || isLesson || hasOwnHeader ? null : (
         <div className="back-strip">
           <button
