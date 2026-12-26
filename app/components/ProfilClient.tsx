@@ -19,7 +19,7 @@ export default function ProfilClient() {
         <p className="mt-2 text-xs leading-6 text-[var(--muted)]">
           كل درس وكل نص وكل سؤال من هنا ورايح بيتكتب من الإجابات دي.
         </p>
-        <a href="/probe/lesen" className="mt-4 block rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white">
+        <a href="/probe/lesen" className="mt-4 block rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]">
           شوف درسك
         </a>
       </div>
@@ -65,7 +65,7 @@ export default function ProfilClient() {
             if (schritt + 1 >= FRAGEN.length) setFertig(true);
             else setSchritt((n) => n + 1);
           }}
-          className="flex-1 rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-white"
+          className="flex-1 rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
         >
           {schritt + 1 >= FRAGEN.length ? "خلاص" : "التالي"}
         </button>

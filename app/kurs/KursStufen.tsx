@@ -22,7 +22,14 @@ function Stufe({
   return (
     <section id={level} className="scroll-mt-6">
       <div className="flex items-center justify-between gap-3">
-        <h2 className="text-base font-bold text-slate-900">{level}</h2>
+        <h2 className="text-base font-bold text-slate-900">
+          <Link
+            href={`/kurs/stufe/${level.toLowerCase()}`}
+            className="underline-offset-4 hover:underline"
+          >
+            {level}
+          </Link>
+        </h2>
         <span
           className={`rounded-lg border px-2.5 py-1 text-xs font-bold ${
             bestanden

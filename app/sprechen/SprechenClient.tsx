@@ -322,7 +322,7 @@ export default function SprechenClient() {
                     result.passed ? "bg-[var(--icon-bg)] text-[var(--green)]" : "bg-amber-100 text-amber-800"
                   }`}
                 >
-                  {result.passed ? "فوق حد النجاح في التدريب (60%+)" : "تحت حد النجاح في التدريب"}
+                  {result.passed ? "فوق حد النجاح في التدريب (٦٠٪+)" : "تحت حد النجاح في التدريب"}
                 </span>
               </div>
 

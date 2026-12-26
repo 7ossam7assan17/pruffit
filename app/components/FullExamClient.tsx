@@ -397,7 +397,7 @@ export default function FullExamClient({
         detail: `${correct} من ${items.length} صح`,
         note:
           items.length !== 30
-            ? `الورقة الرسمية 30 سؤال؛ هذه ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} غير موجودة)` : ""}`
+            ? `الورقة الرسمية ٣٠ سؤال؛ هذه ${items.length} أسئلة تدريب${emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} غير موجودة)` : ""}`
             : undefined,
       },
     ]);
@@ -432,7 +432,7 @@ export default function FullExamClient({
         detail: items.length ? `${correct} من ${items.length} صح` : "لا يوجد نص متاح",
         note:
           emptyParts.length || items.length !== 30
-            ? `الورقة الرسمية 30 سؤال على 4 أجزاء؛ هذا الامتحان ${items.length} سؤال${
+            ? `الورقة الرسمية ٣٠ سؤال على ٤ أجزاء؛ هذا الامتحان ${items.length} سؤال${
                 emptyParts.length ? ` (الأجزاء ${emptyParts.join("، ")} ناقصة)` : ""
               }`
             : undefined,
@@ -964,7 +964,7 @@ export default function FullExamClient({
             </span>
           </div>
           <p className="text-xs text-slate-500">
-            إجمالي القراءة في هذا الامتحان {lesenItemTotal} سؤال على 5 أجزاء. الورقة الرسمية 30 سؤال.
+            إجمالي القراءة في هذا الامتحان {lesenItemTotal} سؤال على 5 أجزاء. الورقة الرسمية ٣٠ سؤال.
           </p>
           {lesenGroup.missing && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{lesenGroup.missing}</p>
@@ -1040,7 +1040,7 @@ export default function FullExamClient({
             إجمالي الاستماع في هذا الامتحان {hoerenItemTotal} سؤال على {hoerenGroups.length} أجزاء.
             {hoerenVoiceTotal > 0
               ? ` ومعه ${hoerenVoiceTotal} سؤال لم يُرفع تسجيلها بعد، فنقرأها بصوت الجهاز وتُحسب في الدرجة مثل الباقي.`
-              : " الورقة الرسمية 30 سؤال."}
+              : " الورقة الرسمية ٣٠ سؤال."}
           </p>
           {timeUp && (
             <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">
@@ -1400,7 +1400,7 @@ export default function FullExamClient({
             </p>
             {(lesenItemTotal !== 30 || hoerenItemTotal !== 30) && (
               <p className="mt-2 text-xs text-slate-500">
-                الورقة الرسمية فيها 30 سؤال في القراءة و30 في الاستماع. الأرقام أعلاه هي المتاح على المنصة
+                الورقة الرسمية فيها ٣٠ سؤال في القراءة و٣٠ في الاستماع. الأرقام أعلاه هي المتاح على المنصة
                 اليوم، والباقي مسجل على الجزء الذي ينقصه محتوى. النتيجة تقدير تدريب، ليست درجة رسمية.
               </p>
             )}

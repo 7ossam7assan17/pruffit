@@ -37,7 +37,7 @@ export default function PreiseClient() {
     <main dir="rtl" className="mx-auto max-w-5xl px-4 py-10">
       <PageIntro
         title="الباقات"
-        lead="تدريب مجاني من غير حساب، واشتراك واحد لـ3 شهور بفودافون كاش."
+        lead="تدريب مجاني من غير حساب، واشتراك واحد لـ٣ شهور بفودافون كاش."
       />
 
       {subscribed && (

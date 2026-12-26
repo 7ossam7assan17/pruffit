@@ -359,7 +359,7 @@ export default function FortschrittClient() {
                   );
                 })}
               </div>
-              <p className="text-xs text-slate-500 mt-2">الأخضر من 60% وأعلى، والعنبري أقل من ذلك.</p>
+              <p className="text-xs text-slate-500 mt-2">الأخضر من ٦٠٪ وأعلى، والعنبري أقل من ذلك.</p>
             </div>
           </>
         )}

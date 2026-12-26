@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import { fertigeLektionen } from "@/lib/kurs-progress";
 
 export interface KursZeile {
@@ -11,7 +12,7 @@ export interface KursZeile {
   nummer: number;
   titelAr: string;
   titelDe: string;
-  level: "A1" | "A2";
+  level: "A1" | "A2" | "B1" | "B2";
 }
 
 export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
@@ -49,14 +50,9 @@ export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
                   {lektion.titelDe}
                 </span>
               </span>
-              <span
-                className={`shrink-0 rounded-lg border px-3 py-1.5 text-xs font-bold ${
-                  istFertig
-                    ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
-                    : "border-slate-900 bg-slate-900 text-white"
-                }`}
-              >
-                {istFertig ? "أنهيت" : "افتح"}
+              {/* الصف كله لينك، فالسهم بيقول «افتح» من غير زرار جوه زرار. */}
+              <span className="shrink-0 text-slate-400" aria-hidden="true">
+                <ChevronLeft />
               </span>
             </>
           );

@@ -80,7 +80,7 @@ export default async function HomePage() {
 
         <Link
           href="/stunde"
-          className="mb-3 block rounded-2xl bg-[var(--ink)] px-4 py-3 text-center text-sm font-bold text-white"
+          className="mb-3 block rounded-2xl bg-[var(--ink)] px-4 py-3 text-center text-sm font-bold text-[var(--paper)]"
         >
           حصة النهاردة
         </Link>

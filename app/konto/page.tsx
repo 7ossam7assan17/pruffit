@@ -96,8 +96,8 @@ export default function KontoPage() {
           <div className="app-card">
             <Link href="/einloesen" className="app-row">
               <span className="app-row-text">
-                <span className="app-row-label">فعّل كود</span>
-                <span className="app-row-sub">كود التفعيل يفتح الباقة الكاملة</span>
+                <span className="app-row-label">فعّل كود التفعيل</span>
+                <span className="app-row-sub">يفتح الباقة الكاملة</span>
               </span>
               <span className="app-row-chevron">
                 <ChevronLeft />
@@ -106,7 +106,7 @@ export default function KontoPage() {
             <Link href="/preise" className="app-row">
               <span className="app-row-text">
                 <span className="app-row-label">الباقات والأسعار</span>
-                <span className="app-row-sub">449 جنيه لـ3 شهور، وأول 100 حساب بـ299</span>
+                <span className="app-row-sub">٤٤٩ جنيه لـ٣ شهور، وأول ١٠٠ حساب بـ٢٩٩</span>
               </span>
               <span className="app-row-chevron">
                 <ChevronLeft />

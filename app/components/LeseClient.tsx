@@ -62,7 +62,7 @@ export default function LeseClient({ lektion, uebung }: { lektion: LeseLektion; 
               type="button"
               disabled={antworten[i] === undefined}
               onClick={() => setGeprueft((g) => ({ ...g, [i]: true }))}
-              className="mt-2 rounded-xl bg-[var(--ink)] px-3 py-2 text-xs font-bold text-white disabled:opacity-40"
+              className="mt-2 rounded-xl bg-[var(--ink)] px-3 py-2 text-xs font-bold text-[var(--paper)] disabled:opacity-40"
             >
               تحقق
             </button>
@@ -104,7 +104,7 @@ export default function LeseClient({ lektion, uebung }: { lektion: LeseLektion; 
             type="button"
             disabled={uebungAntwort === null}
             onClick={() => setUebungGeprueft(true)}
-            className="mt-2 rounded-xl bg-[var(--ink)] px-3 py-2 text-xs font-bold text-white disabled:opacity-40"
+            className="mt-2 rounded-xl bg-[var(--ink)] px-3 py-2 text-xs font-bold text-[var(--paper)] disabled:opacity-40"
           >
             تحقق
           </button>
