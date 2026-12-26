@@ -8,9 +8,9 @@ import KursStufen from "./KursStufen";
 import { type KursZeile } from "./KursList";
 
 export const metadata: Metadata = {
-  title: "مسار المبتدئين — ألماني من الصفر A1 و A2",
+  title: "مسار المبتدئين — ألماني من الصفر A1–B2",
   description:
-    "مسار دروس متسلسل للألماني من الصفر: عشرين درس A1 وعشرين درس A2، كل درس هدف وشرح عربي وكلمات بصوتها وقاعدة وتمرين قصير.",
+    "مسار دروس متسلسل للألماني من الصفر: ١٢ درسًا في A1، ١٢ في A2، ١٢ في B1، و١٠ في B2. كل درس هدف وشرح عربي وكلمات بصوتها وقاعدة وتمرين قصير.",
 };
 
 function zahl(prefix: string): number {
