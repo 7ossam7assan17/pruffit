@@ -13,6 +13,10 @@ export const metadata: Metadata = {
     "مسار دروس متسلسل للألماني من الصفر: عشرين درس A1 وعشرين درس A2، كل درس هدف وشرح عربي وكلمات بصوتها وقاعدة وتمرين قصير.",
 };
 
+function zahl(prefix: string): number {
+  return KURS_CHAPTERS.filter((lektion) => lektion.id.startsWith(prefix)).length;
+}
+
 function zeilen(prefix: string): KursZeile[] {
   return KURS_CHAPTERS.filter((lektion) => lektion.id.startsWith(prefix)).map((lektion) => ({
     id: lektion.id,
@@ -46,7 +50,7 @@ export default function KursPage() {
       <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: zeilen("b1"), B2: zeilen("b2") }} />
 
       <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
-        A1 فيه {KURS_CHAPTERS.length} درس منشور. اجتز امتحان المستوى (٦٠٪) ليُفتح المستوى التالي، ويمكنك العودة إلى أي مستوى اجتزته في أي وقت.
+        A1 فيه {zahl("a1")} درس منشور. اجتز امتحان المستوى (٦٠٪) ليُفتح المستوى التالي، ويمكنك العودة إلى أي مستوى اجتزته في أي وقت.
       </p>
     </main>
   );
