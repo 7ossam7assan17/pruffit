@@ -3,6 +3,18 @@
 import AudioButton from "@/app/components/AudioButton";
 import type { KursAbschnitt } from "@/lib/kurs";
 
+// بطاقة الحرف بتنطق حاجتين مختلفتين: اسم الحرف (أو صوت المجموعة) لوحده،
+// والكلمة كاملة لوحدها. الاتنين مقاطع مسجّلة زي باقي المنصة.
+function buchstabeTon(de: string): string {
+  const links = de.split("→")[0] ?? "";
+  return links.split("/")[0].trim();
+}
+
+function wortTon(de: string): string {
+  const rechts = de.split("→")[1] ?? "";
+  return rechts.split("(")[0].trim();
+}
+
 function mitBdi(text: string) {
   return text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß,./\- ]*[A-Za-zÄÖÜäöüß.])/g).map((teil, index) =>
     /[A-Za-zÄÖÜäöüß]/.test(teil) ? (
@@ -36,7 +48,14 @@ export default function KursErklaerung({ abschnitte }: { abschnitte: KursAbschni
                     <p dir="ltr" className="text-right text-[15px] leading-7 text-slate-900">
                       {beispiel.de}
                     </p>
-                    <AudioButton text={beispiel.de} label="اسمع" compact />
+                    {beispiel.lautAr ? (
+                      <span className="flex shrink-0 items-center gap-1.5">
+                        <AudioButton text={buchstabeTon(beispiel.de)} label="الحرف" />
+                        <AudioButton text={wortTon(beispiel.de)} label="الكلمة" />
+                      </span>
+                    ) : (
+                      <AudioButton text={beispiel.de} label="اسمع" compact />
+                    )}
                   </div>
                   {beispiel.lautAr ? (
                     <p className="mt-1 text-sm leading-7 text-slate-800">
