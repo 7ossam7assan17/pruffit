@@ -40,7 +40,7 @@ export default function StufeClient({
   const erledigt = lektionen.filter((lektion) => fertig.includes(lektion.id)).length;
   const naechste = LEVELS[LEVELS.indexOf(level) + 1] ?? null;
 
-  const stand = geschafft ? "مكتمل" : offen ? "مفتوح" : "مغلق";
+  const stand = geschafft ? "اجتزت الامتحان" : offen ? "مفتوح" : "مغلق";
 
   return (
     <>

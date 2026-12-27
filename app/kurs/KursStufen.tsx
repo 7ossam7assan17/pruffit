@@ -41,7 +41,7 @@ function Stufe({
                 : "border-slate-200 text-slate-400"
           }`}
         >
-          {bestanden ? "مكتمل" : zustand === "offen" ? "مفتوح" : "مغلق"}
+          {bestanden ? "اجتزت الامتحان" : zustand === "offen" ? "مفتوح" : "مغلق"}
         </span>
       </div>
 

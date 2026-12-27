@@ -36,7 +36,7 @@ export default function KontoPage() {
     setEmail(null);
   }
 
-  const expires = plan.expiresAt ? new Date(plan.expiresAt).toLocaleDateString("ar-EG-u-nu-latn") : null;
+  const expires = plan.expiresAt ? new Date(plan.expiresAt).toLocaleDateString("ar-EG-u-nu-arab") : null;
 
   return (
     <main dir="rtl" className="app-home">
