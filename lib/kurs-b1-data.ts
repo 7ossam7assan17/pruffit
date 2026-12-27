@@ -3587,7 +3587,9 @@ export const KURS_B1: KursLektion[] = [
         "wir": "wenden an",
         "ihr": "wendet an",
         "sie": "wenden an"
-      }
+      },
+      { "verb": "fahren", "ich": "fahre", "du": "fährst", "er": "fährt", "wir": "fahren", "ihr": "fahrt", "sie": "fahren" }
+    
     ],
     "fragen": [
       {

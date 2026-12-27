@@ -387,6 +387,31 @@ function konjugationFragen(lektion: KursLektion): KursFrage[] {
       const ohneTeil = trenner ? richtig.slice(0, -(trenner.length + 1)) : richtig;
       const stamm = (trenner ? basis.slice(trenner.length) : basis).replace(/en$/, "");
       const wechsel = stamm + (ENDUNG_OHNE[person] ?? "") !== ohneTeil;
+      // A form that belongs to one person only can be asked from the other
+      // side: «fährst» is du, and nothing else.
+      const besitzer = PERSONEN.filter((p) => verb[p] === richtig);
+      if (besitzer.length === 1) {
+        const wer = baueOptionen(
+          person,
+          mischen(PERSONEN.filter((p) => p !== person), `${seed}-w`),
+          `${seed}-w`,
+        );
+        if (wer) {
+          out.push({
+            q: `«${richtig}» — welche Person?`,
+            qAr: `أي ضمير يأخذ هذه الصيغة من الفعل «${verb.verb}»؟`,
+            options: wer.options,
+            optionsAr: wer.options.map((option) => PERSONEN_AR[option] ?? option),
+            correct: wer.correct,
+            whyWrong: leer(4),
+            erklaerung: {
+              regel: `الصيغة «${richtig}» تخص «${person}» وحدها مع الفعل «${verb.verb}».`,
+              falsch: "بقية الضمائر لها صيغ أخرى في نفس الجدول.",
+            },
+            typ: "verb",
+          });
+        }
+      }
       out.push({
         q: `«${verb.verb}» mit «${person}» → ____`,
         qAr: `صيغة الفعل «${verb.verb}» مع الضمير «${person}».`,
@@ -420,10 +445,10 @@ function dialogFragen(lektion: KursLektion): KursFrage[] {
     if (zeilen.length < 3) continue;
     const alleAr = Array.from(new Set(zeilen.map((zeile) => zeile.ar).filter(Boolean)));
     const alleDe = Array.from(new Set(zeilen.map((zeile) => zeile.de).filter(Boolean)));
-    // Every other line is asked, so a long dialogue does not turn into thirty
-    // questions and the two speakers stay evenly covered.
+    // Every line is asked, in both directions: what it says, which German line
+    // says it, and what answers it. A short dialogue then still carries enough
+    // questions for a drill of its own.
     zeilen.forEach((zeile, index) => {
-      if (index % 2 !== teilIndex % 2) return;
       const seed = `${lektion.id}-d${teilIndex}-${index}`;
       const gebaut = baueOptionen(
         zeile.ar,
@@ -441,6 +466,25 @@ function dialogFragen(lektion: KursLektion): KursFrage[] {
             regel: `الجملة تعني: ${zeile.ar}`,
             beispiel: zeile.de,
             falsch: "بقية الاختيارات ترجمة جمل أخرى من الحوار نفسه.",
+          },
+          typ: "dialog",
+        });
+      }
+      const gebautDe = baueOptionen(
+        zeile.de,
+        mischen(alleDe.filter((satz) => satz !== zeile.de), seed),
+        `${seed}-de`,
+      );
+      if (gebautDe) {
+        out.push({
+          q: `Welche Zeile im Dialog bedeutet «\u2067${zeile.ar}\u2069»?`,
+          qAr: "أي جملة في الحوار تحمل هذا المعنى؟",
+          options: gebautDe.options,
+          correct: gebautDe.correct,
+          whyWrong: leer(4),
+          erklaerung: {
+            regel: `الجملة الألمانية هي: «${zeile.de}»`,
+            falsch: "بقية الجمل أسطر أخرى من الحوار نفسه.",
           },
           typ: "dialog",
         });

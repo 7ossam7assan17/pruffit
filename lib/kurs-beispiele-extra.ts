@@ -249,5 +249,54 @@ export const BEISPIELE_EXTRA: Record<string, Record<number, KursBeispiel[]>> = {
     1: [{ de: "Das Salz steht neben dem Herd.", ar: "الملح جنب الموقد." }],
     2: [{ de: "Die Schere liegt in der Schublade.", ar: "المقص في الدرج." }],
     3: [{ de: "Die Schüler machen ihre Aufgaben.", ar: "الطلاب يعملون واجباتهم." }],
+  },  "b1-07": {
+    0: [
+      { de: "Sie hat Angst vor der Prüfung.", ar: "هي تخاف من الامتحان." },
+      { de: "Die Kinder haben Angst vor dem dunklen Keller.", ar: "الأطفال يخافون من القبو المظلم." },
+    ],
+    1: [
+      { de: "Ich ärgere mich über den lauten Nachbarn.", ar: "أنا أتضايق من الجار الصاخب." },
+      { de: "Wir ärgern uns über die laute Musik.", ar: "نحن نتضايق من الموسيقى الصاخبة." },
+    ],
+    2: [{ de: "Wir sind stolz auf die kleine Wohnung.", ar: "نحن فخورون بالشقة الصغيرة." }],
+    3: [
+      { de: "Mein Bruder gibt jeden Monat zu viel Geld aus.", ar: "أخي يصرف كل شهر مالًا أكثر من اللازم." },
+      { de: "Wofür gibst du dein Geld aus?", ar: "فيم تصرف مالك؟" },
+    ],
+  },
+  "b2-03": {
+    0: [
+      { de: "Das ist der Kollege, mit dem ich das Projekt leite.", ar: "هذا هو الزميل الذي أدير المشروع معه." },
+      { de: "Die Firma, bei der ich arbeite, ist international.", ar: "الشركة التي أعمل بها عالمية." },
+      { de: "Die Kollegin, deren Büro nebenan liegt, ist heute krank.", ar: "الزميلة التي يقع مكتبها بجانبنا مريضة اليوم." },
+    ],
+    1: [
+      { de: "Das Gehalt ist niedrig, dennoch nehme ich die Stelle an.", ar: "الراتب منخفض، ومع ذلك أقبل الوظيفة." },
+      { de: "Der Weg war weit, stattdessen habe ich online gearbeitet.", ar: "كان الطريق بعيدًا، فعملت بدلًا من ذلك عبر الإنترنت." },
+    ],
+    2: [
+      { de: "Könnten Sie mir bitte den Vertrag vorher schicken?", ar: "هل يمكنكم أن ترسلوا لي العقد قبل ذلك من فضلكم؟" },
+      { de: "Ich würde mich freuen, wenn wir das Gespräch verschieben könnten.", ar: "سأكون ممتنًا لو أمكننا تأجيل المحادثة." },
+    ],
+    3: [
+      { de: "Die Bewerbung um die Ausbildung war erfolgreich.", ar: "كان التقدّم على التدريب المهني ناجحًا." },
+      { de: "Die Freude auf die neue Stelle war groß.", ar: "كان الفرح بالوظيفة الجديدة كبيرًا." },
+    ],
+  },
+  "b1-01": {
+    1: [{ de: "Vor der Stadt gibt es einen langen Stau.", ar: "أمام المدينة زحام مرور طويل." }],
+    2: [{ de: "Wir fahren mit dem Zug nach Berlin.", ar: "نسافر بالقطار إلى برلين." }],
+  },
+  "b1-04": {
+    0: [{ de: "Die Firma hat alle Bewerbungen beantwortet.", ar: "أجابت الشركة على جميع طلبات التقدّم." }],
+  },
+  "b1-06": {
+    0: [{ de: "Einerseits ist die Stelle nah, andererseits ist sie schlecht bezahlt.", ar: "من ناحية، الوظيفة قريبة، ومن ناحية أخرى، أجرها ضعيف." }],
+  },
+  "b1-09": {
+    3: [{ de: "Er regt sich über den lauten Verkehr auf.", ar: "هو ينفعل بسبب الضجيج الشديد للمرور." }],
+  },
+  "b1-10": {
+    0: [{ de: "Achten Sie auf die kleine Schrift.", ar: "انتبهوا إلى الخط الصغير." }],
   },
 };

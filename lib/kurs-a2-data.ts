@@ -439,6 +439,12 @@ export const KURS_A2: KursLektion[] = [
       { verb: "reisen", ich: "reise", du: "reist", er: "reist", wir: "reisen", ihr: "reist", sie: "reisen" },
       { verb: "verreisen", ich: "verreise", du: "verreist", er: "verreist", wir: "verreisen", ihr: "verreist", sie: "verreisen" },
       { verb: "reservieren", ich: "reserviere", du: "reservierst", er: "reserviert", wir: "reservieren", ihr: "reserviert", sie: "reservieren" },
+      // The chapter's own dialogue travels by plane, train and car, so the verbs
+      // it uses are practised with the others.
+      { verb: "fahren", ich: "fahre", du: "fährst", er: "fährt", wir: "fahren", ihr: "fahrt", sie: "fahren" },
+      { verb: "fliegen", ich: "fliege", du: "fliegst", er: "fliegt", wir: "fliegen", ihr: "fliegt", sie: "fliegen" },
+      { verb: "nehmen", ich: "nehme", du: "nimmst", er: "nimmt", wir: "nehmen", ihr: "nehmt", sie: "nehmen" },
+      { verb: "kaufen", ich: "kaufe", du: "kaufst", er: "kauft", wir: "kaufen", ihr: "kauft", sie: "kaufen" },
     ],
     fragen: [
       { q: "Ein Buch mit Tipps für Touristen heißt ___.", options: ["Reiseführer", "Fernseher", "Flughafen", "Bahnsteig"], optionsAr: ["دليل سياحي", "تلفزيون", "مطار", "رصيف قطر"], correct: 0, whyWrong: ["", "هذا التلفزيون", "هذا المطار", "هذا الرصيف"], typ: "wort" },
