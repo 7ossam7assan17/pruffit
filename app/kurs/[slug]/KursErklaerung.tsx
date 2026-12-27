@@ -1,10 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
 import AudioButton from "@/app/components/AudioButton";
 import type { KursAbschnitt } from "@/lib/kurs";
-import { zieheAus } from "@/lib/rotation";
 
 function mitBdi(text: string) {
   return text.split(/([A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß,./\- ]*[A-Za-zÄÖÜäöüß.])/g).map((teil, index) =>
@@ -18,39 +15,14 @@ function mitBdi(text: string) {
   );
 }
 
-export default function KursErklaerung({
-  lektionId,
-  abschnitte,
-  proAbschnitt = 2,
-}: {
-  lektionId: string;
-  abschnitte: KursAbschnitt[];
-  proAbschnitt?: number;
-}) {
-  const [auswahl, setAuswahl] = useState<Record<number, string[]>>({});
-
-  // the examples under each rule change on every visit, out of the rule's own bank
-  useEffect(() => {
-    const naechste: Record<number, string[]> = {};
-    abschnitte.forEach((abschnitt, index) => {
-      const gezogen = zieheAus(
-        `bsp-${lektionId}-${index}`,
-        abschnitt.beispiele,
-        (beispiel) => beispiel.de,
-        proAbschnitt,
-      );
-      naechste[index] = gezogen.map((beispiel) => beispiel.de);
-    });
-    setAuswahl(naechste);
-  }, [lektionId, abschnitte, proAbschnitt]);
+export default function KursErklaerung({ abschnitte }: { abschnitte: KursAbschnitt[] }) {
+  // كل أمثلة القاعدة تظهر بترتيبها، مش عيّنة عشوائية: الطالب لازم يشوف الحرف
+  // أو الشكل اللي بيدور عليه، والاختيار العشوائي كان بيخفيه عنه.
 
   return (
     <div className="space-y-3">
       {abschnitte.map((abschnitt, index) => {
-        const gewaehlt = auswahl[index];
-        const beispiele = gewaehlt
-          ? abschnitt.beispiele.filter((beispiel) => gewaehlt.includes(beispiel.de))
-          : abschnitt.beispiele.slice(0, proAbschnitt);
+        const beispiele = abschnitt.beispiele;
         return (
           <article key={index} className="rounded-xl border border-slate-200 bg-white p-3.5">
             <h3 className="text-[15px] font-bold leading-7 text-slate-900">

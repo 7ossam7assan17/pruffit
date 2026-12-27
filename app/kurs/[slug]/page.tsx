@@ -311,7 +311,7 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${lektion.abschnitte.length} نقاط`,
               inhalt: (
                 <div>
-                  <KursErklaerung lektionId={lektion.id} abschnitte={abschnitte} />
+                  <KursErklaerung abschnitte={abschnitte} />
                   <div className="mt-5" id="drill-grammatik">
                     <TeilUebung
                       id={`${lektion.id}:grammatik`}
