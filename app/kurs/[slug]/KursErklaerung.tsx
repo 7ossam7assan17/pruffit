@@ -38,6 +38,17 @@ export default function KursErklaerung({ abschnitte }: { abschnitte: KursAbschni
                     </p>
                     <AudioButton text={beispiel.de} label="اسمع" compact />
                   </div>
+                  {beispiel.lautAr ? (
+                    <p className="mt-1 text-sm leading-7 text-slate-800">
+                      <span className="font-bold">نطق الحرف:</span> {beispiel.lautAr}
+                    </p>
+                  ) : null}
+                  {beispiel.wortAr ? (
+                    <p className="mt-0.5 text-sm leading-7 text-slate-800">
+                      <span className="font-bold">نطق الكلمة:</span>{" "}
+                      {beispiel.de.split("→")[1]?.split("(")[0]?.trim() || ""} = {beispiel.wortAr}
+                    </p>
+                  ) : null}
                   <p className="mt-1 text-sm leading-7 text-slate-600">{beispiel.ar}</p>
                 </li>
               ))}

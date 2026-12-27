@@ -8,6 +8,9 @@ import { NEUE_FRAGEN } from "./kurs-neue-fragen";
 export interface KursSatz {
   de: string;
   ar: string;
+  // في بطاقات الحروف بس: اسم الحرف بنطقه العربي، ونطق الكلمة كاملة بالعربي.
+  lautAr?: string;
+  wortAr?: string;
 }
 
 export interface KursAbschnitt {
