@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { LEVELS } from "@/lib/kurs-exam";
 
 const BASE = "https://pruffit.vercel.app";
 
@@ -30,6 +31,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/einloesen",
     "/terms",
     "/privacy",
+    "/uebungen",
+    "/werkzeuge",
+    "/fortschritt",
   ];
   // الدروس من نفس المصدر اللي بيبني صفحاتها فعلاً، وإلا الخريطة بتدل على
   // روابط قديمة بتحوّل (308) بدل الصفحات الحقيقية.
@@ -38,6 +42,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
   }));
+  // صفحات المستوى وامتحانات المستوى: جزء من مسار الكورس ولازم يبقوا في الخريطة.
+  const levelPages = LEVELS.flatMap((level) => [
+    {
+      url: `${BASE}/kurs/stufe/${level.toLowerCase()}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${BASE}/kurs/pruefung/${level.toLowerCase()}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+  ]);
   const wordPages = ALL_WORTBILDER.map((wort) => ({
     url: `${BASE}/wort/${wordSlug(wort.wort)}`,
     lastModified: new Date(),
@@ -51,6 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: path === "" ? 1 : 0.7,
     })),
+    ...levelPages,
     ...kursPages,
     ...wordPages,
   ];

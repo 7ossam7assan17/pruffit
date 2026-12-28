@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     locale: "ar_EG",
     url: "https://pruffit.vercel.app",
     siteName: "PrüFit",
-    title: "PrüFit — تدريب امتحان جوته B1 و B2",
+    title: "PrüFit — تعلّم الألماني من A1 إلى B2",
     description: siteDescription,
     images: [
       {
@@ -60,13 +60,13 @@ export const metadata: Metadata = {
         type: "image/png",
         width: 1200,
         height: 630,
-        alt: "PrüFit — منصة تدريب لامتحان جوته B1 و B2",
+        alt: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PrüFit — تدريب امتحان جوته B1 و B2",
+    title: "PrüFit — تعلّم الألماني من A1 إلى B2",
     description: siteDescription,
     images: ["/og-card.png"],
   },
