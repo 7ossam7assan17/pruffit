@@ -14,7 +14,7 @@ import { PLAN_WORDS } from "@/lib/plan-index";
 import HomeAccountLinks from "@/app/components/HomeAccountLinks";
 
 export const metadata: Metadata = {
-  title: "PrüFit — خطتك اليوم",
+  title: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
   description:
     "تعلم الألماني من الصفر إلى B2: دروس مرتبة، تمارين وامتحانات مستوى، تحضير لامتحان جوته، وشرح بالعربي.",
 };
