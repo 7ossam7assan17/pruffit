@@ -20,6 +20,7 @@ import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
 import TeilUebung, { KursUebungenProvider } from "./KursUebungen";
 import KursWoerter, { type KursWort } from "./KursWoerter";
+import { ordneWoerter } from "@/lib/wort-reihenfolge";
 import KursDialog from "./KursDialog";
 import A1BasisTafel from "./A1BasisTafel";
 import { uebungFuer } from "@/lib/lektion-uebung";
@@ -118,8 +119,10 @@ export default async function LektionPage({ params }: PageProps) {
   if (!lektion) notFound();
 
 
-  const kern = worteVon(lektion.kern);
-  const extra = worteVon(lektion.extra);
+  // Pronouns, numbers and weekdays read in their own order, not scattered
+  // through the alphabetical list.
+  const kern = ordneWoerter(worteVon(lektion.kern));
+  const extra = ordneWoerter(worteVon(lektion.extra));
   const naechste = naechsteLektion(lektion);
   const stufe = lektion.id.slice(0, 2).toUpperCase();
   const vorherigeStufe = stufe === "A2" ? "A1" : stufe === "B1" ? "A2" : stufe === "B2" ? "B1" : null;
