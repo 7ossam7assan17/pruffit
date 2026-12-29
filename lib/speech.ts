@@ -8,6 +8,8 @@
 // audio file from /api/tts played through an <audio> element that we unlock
 // inside the first tap. The browser voice stays as a fallback.
 
+import { installAudioFocus, registerPlayer, registerSource, releaseSource, stopAllAudio } from "./audio-focus";
+
 // 0.15 s of real silence. A zero-length WAV does not count as playback on
 // iOS, so the element never gets unlocked and the later play() is rejected.
 const SILENT_WAV =
@@ -47,6 +49,7 @@ export function getAudioElement(): HTMLAudioElement {
     audioEl.setAttribute("playsinline", "");
     audioEl.style.cssText = "position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0";
     if (typeof document !== "undefined") document.body.appendChild(audioEl);
+    registerPlayer(audioEl);
   }
   return audioEl;
 }
@@ -111,6 +114,9 @@ export function speakWithDeviceVoice(text: string, rate = 0.95, onEnd?: () => vo
     utterance.lang = "de-DE";
     utterance.rate = rate;
     if (voice) utterance.voice = voice;
+    // The device voice is a player too: it takes over from whatever is
+    // still sounding.
+    stopAllAudio();
     // Safari leaves the synth paused after a call interruption.
     synth.resume();
     if (synth.speaking || synth.pending) synth.cancel();
@@ -163,6 +169,7 @@ let entsperrt = false;
 
 export function primeAudio(): void {
   if (typeof window === "undefined") return;
+  installAudioFocus();
   const el = getAudioElement();
   el.load();
   // The first touch on the page unlocks the player, so the first speaker tap is
@@ -262,7 +269,11 @@ function spielePuffer(buf: AudioBuffer, rate: number, onDone?: () => void, url?:
     lautstaerke.gain.value = (url ? gewinn.get(url) ?? 1 : 1) * 1.25;
     quelle.connect(lautstaerke);
     lautstaerke.connect(ctx.destination);
-    quelle.onended = () => onDone?.();
+    registerSource(quelle);
+    quelle.onended = () => {
+      releaseSource(quelle);
+      onDone?.();
+    };
     quelle.start(0);
     return true;
   } catch {
@@ -359,8 +370,9 @@ export async function speakGerman(
     speechDetail = "empty-text";
     return "failed";
   }
-  // One voice at a time: a new request stops whatever is still playing.
-  stopSpeaking();
+  // One voice at a time: a new request stops whatever is still playing,
+  // including an exam recording or a dialogue line on the same page.
+  stopAllAudio();
   const el = getAudioElement();
 
   // A line the platform already recorded: play the file, no server in the way.
@@ -477,10 +489,5 @@ export function silenceAllAudio(): void {
 }
 
 export function stopSpeaking(): void {
-  try {
-    getAudioElement().pause();
-  } catch {
-    // nothing to stop
-  }
-  if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+  stopAllAudio();
 }

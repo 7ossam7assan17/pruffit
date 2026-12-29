@@ -13,6 +13,7 @@ import { VERB_AR } from "@/lib/verb-ar";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
 import KursDialogAudio from "./KursDialogAudio";
+import { dialogAudio } from "@/lib/kurs-dialog-audio";
 import KursErklaerung from "./KursErklaerung";
 import KursKonjugationTabelle from "./KursKonjugation";
 import KursLektion from "./KursLektion";
@@ -274,7 +275,7 @@ export default async function LektionPage({ params }: PageProps) {
                 <div>
                   <div className="lesson-listen">
                     <span>اسمع الحوار كامل بصوتين</span>
-                    <KursDialogAudio src={`/audio/kurs/${lektion.slug}.mp3`} />
+                    <KursDialogAudio src={dialogAudio(lektion.id)} />
                   </div>
                   {(lektion.dialoge ?? [
                     {

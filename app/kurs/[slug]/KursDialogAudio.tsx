@@ -7,10 +7,14 @@ import { useSektionFertig } from "./KursLektion";
 // One small play button for the whole dialogue. The native audio element is
 // kept out of sight: on a phone its own controls take a full row and look
 // nothing like the rest of the page.
-export default function KursDialogAudio({ src }: { src: string }) {
+export default function KursDialogAudio({ src }: { src: string | null }) {
   const sektion = useSektionFertig();
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [laeuft, setLaeuft] = useState(false);
+
+  // A chapter with no recording gets no button at all: a speaker that makes no
+  // sound reads as a broken page.
+  if (!src) return null;
 
   function toggle() {
     const audio = audioRef.current;
