@@ -9,6 +9,7 @@ anything else still goes to /api/tts.
     python3 scripts/build_tts_clips.py --texts texts.json --out public/audio/tts
 """
 import argparse
+import os
 import asyncio
 import hashlib
 import json
@@ -17,9 +18,9 @@ import subprocess
 
 import edge_tts
 
-CLIP_VERSION = "4"
+CLIP_VERSION = os.environ.get("CLIP_VERSION", "4")
 VOICE = "de-DE-ChristophNeural"
-RATE = "-10%"
+RATE = os.environ.get("CLIP_RATE", "-10%")
 FILTER = ("silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB,"
           "highpass=f=70,equalizer=f=2600:width_type=q:w=1.4:g=2.5,"
           "loudnorm=I=-16:TP=-1.5:LRA=11,"
