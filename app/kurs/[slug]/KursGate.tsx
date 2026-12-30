@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { levelBestanden } from "@/lib/kurs-progress";
+import { SPERREN_AKTIV } from "@/lib/kurs-lock";
 
 const NAMEN: Record<string, string> = { A1: "A1", A2: "A2", B1: "B1", B2: "B2" };
 
@@ -22,7 +23,7 @@ export default function KursGate({
 
   useEffect(() => {
     const check = () => {
-      if (!vorheriges) return setState("open");
+      if (!SPERREN_AKTIV || !vorheriges) return setState("open");
       setState(levelBestanden(vorheriges) ? "open" : "locked");
     };
     check();

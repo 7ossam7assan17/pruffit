@@ -8,6 +8,7 @@ import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import { arZahl } from "@/lib/zahl";
 import { bestandeneLevel, fertigeLektionen } from "@/lib/kurs-progress";
 import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
+import { SPERREN_AKTIV } from "@/lib/kurs-lock";
 
 import KursList, { type KursZeile } from "../../KursList";
 
@@ -35,7 +36,7 @@ export default function StufeClient({
   }, []);
 
   const vorher = vorherigesLevel(level);
-  const offen = !vorher || bestanden.includes(vorher) || bestanden.includes(level);
+  const offen = !SPERREN_AKTIV || !vorher || bestanden.includes(vorher) || bestanden.includes(level);
   const geschafft = bestanden.includes(level);
   const erledigt = lektionen.filter((lektion) => fertig.includes(lektion.id)).length;
   const naechste = ALLE_LEVELS[ALLE_LEVELS.indexOf(level) + 1] ?? null;

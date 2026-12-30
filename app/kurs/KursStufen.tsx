@@ -7,6 +7,7 @@ import { ChevronLeft } from "@/app/components/home/MenuIcon";
 
 import { bestandeneLevel } from "@/lib/kurs-progress";
 import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
+import { SPERREN_AKTIV } from "@/lib/kurs-lock";
 
 import KursList, { type KursZeile } from "./KursList";
 
@@ -47,7 +48,10 @@ function Stufe({
 
       {lektionen.length ? (
         <p className="mt-1 text-xs text-slate-500">
-          {lektionen.length} درس · كل الدروس مفتوحة، والامتحان هو الذي يفتح المستوى التالي
+          {lektionen.length} درس
+          {/* «كل الدروس مفتوحة» describes an open level; on a locked one it would
+              contradict the line that says the level is locked. */}
+          {zustand === "offen" || bestanden ? " · كل الدروس مفتوحة، والامتحان هو الذي يفتح المستوى التالي" : ""}
         </p>
       ) : null}
 
@@ -93,7 +97,7 @@ export default function KursStufen({ proLevel }: { proLevel: Record<string, Kurs
     <div className="space-y-8">
       {ALLE_LEVELS.map((level) => {
         const vorher = vorherigesLevel(level);
-        const offen = !vorher || bestanden.includes(vorher) || bestanden.includes(level);
+        const offen = !SPERREN_AKTIV || !vorher || bestanden.includes(vorher) || bestanden.includes(level);
         return (
           <Stufe
             key={level}

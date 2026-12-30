@@ -24,7 +24,7 @@ function zeilen(prefix: string): KursZeile[] {
     nummer: lektion.nummer,
     titelAr: lektion.titelAr,
     titelDe: lektion.titelDe,
-    level: prefix === "a1" ? ("A1" as const) : ("A2" as const),
+    level: lektion.id.slice(0, 2).toUpperCase() as "A1" | "A2" | "B1" | "B2" | "C1",
   }));
 }
 
@@ -47,11 +47,20 @@ export default function KursPage() {
         </Link>
       </div>
 
-      <KursStufen proLevel={{ A1: zeilen("a1"), A2: zeilen("a2"), B1: zeilen("b1"), B2: zeilen("b2"), C1: [] }} />
-
-      <p className="mt-8 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
-        A1 فيه {zahl("a1")} درس منشور. اجتز امتحان المستوى (٦٠٪) ليُفتح المستوى التالي، ويمكنك العودة إلى أي مستوى اجتزته في أي وقت.
+      <p className="mb-6 rounded-xl border border-dashed border-slate-300 p-4 text-xs leading-6 text-slate-500">
+        {zahl("a1")} درسًا في A1، {zahl("a2")} في A2، {zahl("b1")} في B1، {zahl("b2")} في B2، و{zahl("c1")} في C1.
+        اجتز امتحان المستوى (<bdi dir="ltr">٦٠٪</bdi>) ليُفتح المستوى التالي، ويمكنك العودة إلى أي مستوى اجتزته في أي وقت.
       </p>
+
+      <KursStufen
+        proLevel={{
+          A1: zeilen("a1"),
+          A2: zeilen("a2"),
+          B1: zeilen("b1"),
+          B2: zeilen("b2"),
+          C1: zeilen("c1"),
+        }}
+      />
     </main>
   );
 }
