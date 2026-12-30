@@ -43,7 +43,6 @@ export default async function KapitelPdfPage({ params }: PageProps) {
   const stufe = lektion.id.slice(0, 2).toUpperCase();
   const namen = namenFuer(lektion);
   const kern = ordneWoerter(worteVon(lektion.kern));
-  const extra = ordneWoerter(worteVon(lektion.extra));
   const zusatz = BEISPIELE_EXTRA[lektion.id] ?? {};
   const abschnitte = lektion.abschnitte.map((abschnitt, index) => ({
     ...abschnitt,
@@ -76,11 +75,11 @@ export default async function KapitelPdfPage({ params }: PageProps) {
           <p className="pdf-goal">هدف الدرس: {zielVon(lektion)}</p>
         </header>
 
-        {kern.length + extra.length > 0 ? (
+        {kern.length > 0 ? (
           <section className="pdf-sec">
-            <h2 className="pdf-sec-h">المفردات</h2>
+            <h2 className="pdf-sec-h">المفردات الأساسية</h2>
             <ul className="pdf-worte">
-              {[...kern, ...extra].map((wort) => (
+              {kern.map((wort) => (
                 <li key={wort.id} className="pdf-wort-item">
                   <span dir="ltr" className="pdf-wort">
                     {wort.artikel ? `${wort.artikel} ` : ""}
