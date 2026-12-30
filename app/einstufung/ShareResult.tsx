@@ -35,8 +35,8 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
     }
 
     const gradient = ctx.createLinearGradient(0, 0, 1080, 1350);
-    gradient.addColorStop(0, "#0c3327");
-    gradient.addColorStop(1, "#124734");
+    gradient.addColorStop(0, "#0f6b5c");
+    gradient.addColorStop(1, "#14806e");
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, 1080, 1350);
 
@@ -130,7 +130,7 @@ export default function ShareResult({ level, levelAr, correct, total }: Props) {
         <button
           type="button"
           onClick={shareImage}
-          className="min-h-11 text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
+          className="min-h-11 text-xs font-semibold bg-[var(--green-deep)] hover:bg-slate-800 text-white min-h-11 min-h-11 px-4 py-2 rounded-lg transition"
         >
           شاركها كصورة
         </button>

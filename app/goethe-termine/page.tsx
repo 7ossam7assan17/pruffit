@@ -194,7 +194,7 @@ export default async function GoetheTerminePage() {
       </p>
 
       <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
-        <span className="rounded-full bg-slate-900 px-4 py-2 font-semibold text-white">
+        <span className="rounded-full bg-[var(--green-deep)] px-4 py-2 font-semibold text-white">
           آخر تحديث: {updatedLabel}
         </span>
         <span className="rounded-full bg-slate-100 px-4 py-2 text-slate-700">

@@ -266,7 +266,7 @@ export default function StartClient() {
                 "محاكاة كاملة بعد الأسبوع، والخطة تتحدث وحدها حسب نتيجتها",
               ].map((item, index) => (
                 <li key={item} className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-4 py-2">
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--green-deep)] text-xs font-bold text-white">
                     {index + 1}
                   </span>
                   <span className="text-slate-700">{item}</span>
@@ -362,7 +362,7 @@ export default function StartClient() {
                     </span>
                   );
                 })}
-                <span className="rounded-lg bg-slate-900 px-2 py-2 text-xs font-semibold text-white">
+                <span className="rounded-lg bg-[var(--green-deep)] px-2 py-2 text-xs font-semibold text-white">
                   المجموع <span dir="ltr">{verdict?.correct ?? stored.correct ?? 0}/{verdict?.total ?? stored.total ?? 20}</span>
                 </span>
               </div>
@@ -408,7 +408,7 @@ export default function StartClient() {
               </div>
 
               {weakestGroup ? (
-                <div className="mt-4 rounded-xl bg-slate-900 p-4 text-white">
+                <div className="mt-4 rounded-xl bg-[var(--green-deep)] p-4 text-white">
                   <p className="text-sm font-bold">
                     أضعف مجموعة: {weakestGroup.ar} (<span dir="ltr">{weakestGroup.pct}%</span>)
                   </p>
@@ -448,7 +448,7 @@ export default function StartClient() {
               <button
                 onClick={() => void gradeWriting()}
                 disabled={writingBusy}
-                className="mt-2 w-full rounded-xl bg-slate-900 py-2 text-sm font-semibold text-white disabled:opacity-60"
+                className="mt-2 w-full rounded-xl bg-[var(--green-deep)] py-2 text-sm font-semibold text-white disabled:opacity-60"
               >
                 {writingBusy ? "تتصحح…" : `صحح كتابتي مع ${LEIL_DE}`}
               </button>
@@ -548,7 +548,7 @@ export default function StartClient() {
                   </p>
                 </div>
               ) : (
-                <Link href="/pruefung" className="min-h-11 mt-4 block rounded-xl bg-slate-900 py-2 text-center text-sm font-semibold text-white">
+                <Link href="/pruefung" className="min-h-11 mt-4 block rounded-xl bg-[var(--green-deep)] py-2 text-center text-sm font-semibold text-white">
                   ابدأ المحاكاة الكاملة
                 </Link>
               )}

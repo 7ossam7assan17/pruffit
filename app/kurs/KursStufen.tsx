@@ -38,7 +38,7 @@ function Stufe({
             bestanden
               ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
               : zustand === "offen"
-                ? "border-slate-900 bg-slate-900 text-white"
+                ? "border-[var(--green-deep)] bg-[var(--green-deep)] text-white"
                 : "border-slate-200 text-slate-400"
           }`}
         >
@@ -70,7 +70,7 @@ function Stufe({
           {(EXAM_LEVELS as readonly string[]).includes(level) ? (
             <Link
               href={`/kurs/pruefung/${level.toLowerCase()}`}
-              className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-slate-900 bg-slate-900 px-4 text-sm font-bold text-white"
+              className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-[var(--green-deep)] bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
             >
               <span>
                 امتحان المستوى — ٢٥ سؤال، والنجاح <bdi dir="ltr">٦٠٪</bdi>

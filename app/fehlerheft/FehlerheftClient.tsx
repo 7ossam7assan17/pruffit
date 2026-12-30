@@ -224,7 +224,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
                   type="button"
                   onClick={next}
                   disabled={picked === null}
-                  className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
+                  className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white disabled:bg-slate-300"
                 >
                   {index + 1 >= queue.length ? "أنهيت المراجعة" : "السؤال التالي"}
                 </button>
@@ -243,7 +243,7 @@ export default function FehlerheftClient({ embedded = false }: { embedded?: bool
         {mode === "quiz" && !current && (
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
             <p className="text-sm text-slate-700">لا توجد أسئلة في الدفتر الآن.</p>
-            <button type="button" onClick={() => setMode("list")} className="mt-4 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white">
+            <button type="button" onClick={() => setMode("list")} className="mt-4 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white">
               رجوع للدفتر
             </button>
           </div>

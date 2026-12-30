@@ -368,7 +368,7 @@ export default function PanelClient() {
         </div>
         <button
           onClick={startNew}
-          className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 text-white hover:bg-slate-800"
+          className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white hover:bg-slate-800"
         >
           تمرين جديد
         </button>
@@ -475,7 +475,7 @@ export default function PanelClient() {
               setGenerated(result.codes ?? []);
               setCodeMessage(`اتولّد ${result.codes?.length ?? 0} كود.`);
             }}
-            className="mt-4 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
+            className="mt-4 rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white"
           >
             ولّد أكواد
           </button>
@@ -533,7 +533,7 @@ export default function PanelClient() {
               </ul>
               <button
                 onClick={() => void copy(generated.join("\n"), "all")}
-                className="mt-2 rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white"
+                className="mt-2 rounded-lg bg-[var(--green-deep)] px-4 py-2 text-xs font-semibold text-white"
               >
                 انسخ الكل
               </button>

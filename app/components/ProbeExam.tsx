@@ -44,7 +44,7 @@ export default function ProbeExam(props: {
             key={m}
             className={[
               "flex-1 rounded-lg px-2 py-1 text-center text-[10px] font-bold",
-              i === 0 ? "bg-[var(--ink)] text-[var(--paper)]" : "bg-[var(--line)] text-[var(--muted)]",
+              i === 0 ? "bg-[var(--green-deep)] text-white" : "bg-[var(--line)] text-[var(--muted)]",
             ].join(" ")}
           >
             {m}
@@ -96,7 +96,7 @@ export default function ProbeExam(props: {
           type="button"
           disabled={beantwortet < props.questions.length}
           onClick={() => setAbgegeben(true)}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
         >
           تسليم
         </button>

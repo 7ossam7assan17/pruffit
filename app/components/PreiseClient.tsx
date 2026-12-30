@@ -88,7 +88,7 @@ export default function PreiseClient() {
             </ul>
             <Link
               href="/einloesen"
-              className="min-h-11 mt-4 inline-flex w-full justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+              className="min-h-11 mt-4 inline-flex w-full justify-center rounded-xl bg-[var(--green-deep)] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
             >
               فعّل اشتراكك
             </Link>

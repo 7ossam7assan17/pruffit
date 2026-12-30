@@ -9,8 +9,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "تدريب على امتحان جوته من A1 لـ B2 بالعربي: تصحيح Schreiben، ونماذج Lesen، وخطة يومية.",
     start_url: "/",
     display: "standalone",
-    background_color: "#fbf9f4",
-    theme_color: "#0f3d2e",
+    background_color: "#fbf8f1",
+    theme_color: "#0f6b5c",
     lang: "ar",
     dir: "rtl",
     icons: [

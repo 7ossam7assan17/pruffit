@@ -104,7 +104,7 @@ export default async function ExamFormatPage({ params }: { params: Promise<{ lev
             <ul className="mt-1 space-y-1 text-sm leading-7 text-[var(--muted)]">
               {modul.braucht.map((punkt) => (
                 <li key={punkt} className="flex gap-2">
-                  <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--green)]" />
+                  <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--green-deep)]" />
                   <span>{punkt}</span>
                 </li>
               ))}
@@ -137,7 +137,7 @@ export default async function ExamFormatPage({ params }: { params: Promise<{ lev
           <ul className="mt-2 space-y-1 text-sm leading-7 text-[var(--muted)]">
             {format.plan.map((punkt) => (
               <li key={punkt} className="flex gap-2">
-                <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--green)]" />
+                <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--green-deep)]" />
                 <span>{punkt}</span>
               </li>
             ))}

@@ -81,7 +81,7 @@ export default async function HomePage() {
 
         <Link
           href="/stunde"
-          className="mb-3 flex min-h-12 items-center justify-center rounded-2xl bg-[var(--ink)] px-4 text-center text-base font-bold text-[var(--paper)]"
+          className="mb-3 flex min-h-12 items-center justify-center rounded-2xl bg-[var(--green-deep)] px-4 text-center text-base font-bold text-white"
         >
           حصة النهاردة
         </Link>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { LEVELS, levelFragen, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
+import { pfadName } from "@/lib/levels";
 
 import KursExam from "./KursExam";
 
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const upper = level.toUpperCase() as KursLevel;
   if (!LEVELS.includes(upper)) return { title: "امتحان غير موجود" };
   return {
-    title: `امتحان مستوى ${upper} — مسار المبتدئين`,
+    title: `امتحان مستوى ${upper} — ${pfadName(upper)}`,
     description: `امتحان ${upper} من دروس المستوى نفسه، 25 سؤال بمزيج جديد كل محاولة، والنجاح 60% يفتح المستوى التالي.`,
     robots: { index: false, follow: false },
   };
@@ -37,8 +38,8 @@ export default async function LevelExamPage({ params }: PageProps) {
   return (
     <main dir="rtl" className="mx-auto w-full max-w-2xl px-4 py-8">
       <div className="mb-4 flex items-center justify-between gap-3">
-        <Link href="/kurs" className="text-sm font-semibold text-slate-600 underline">
-          مسار المبتدئين
+        <Link href="/kurs" className="text-sm font-semibold text-[var(--green)] underline">
+          {pfadName(upper)}
         </Link>
         <span className="text-xs text-slate-500">{upper}</span>
       </div>

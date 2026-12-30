@@ -423,7 +423,7 @@ export default function GrammatikClient() {
 
       {openNode && (
         <div
-          className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:items-center sm:justify-start"
+          className="fixed inset-0 z-40 flex items-end bg-[var(--green-deep)]/40 sm:items-center sm:justify-start"
           onClick={() => setOpenId(null)}
         >
           <div

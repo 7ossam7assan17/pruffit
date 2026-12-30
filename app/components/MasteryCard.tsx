@@ -88,7 +88,7 @@ export default function MasteryCard() {
             <span className="w-20 shrink-0 text-xs text-[var(--muted)]">{SKILL_AR[view.skill as Skill]}</span>
             <span className="h-2 flex-1 overflow-hidden rounded-full bg-[var(--line)]">
               <span
-                className="block h-full rounded-full bg-[var(--green)]"
+                className="block h-full rounded-full bg-[var(--green-deep)]"
                 style={{ width: `${Math.round(view.mastery * 100)}%` }}
               />
             </span>

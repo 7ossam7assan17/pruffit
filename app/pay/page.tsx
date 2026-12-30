@@ -67,7 +67,7 @@ export default function PayPage() {
         <ol className="mt-3 space-y-2">
           {STEPS.map((step, index) => (
             <li key={step} className="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-3">
-              <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">
+              <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--green-deep)] text-xs font-bold text-white">
                 {index + 1}
               </span>
               <span className="text-sm leading-7 text-slate-700">{step}</span>

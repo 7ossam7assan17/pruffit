@@ -69,7 +69,7 @@ export default function AskGrader({
         <button
           type="submit"
           disabled={loading}
-          className="min-h-11 w-full bg-slate-900 hover:bg-slate-800 disabled:bg-slate-200 disabled:text-slate-600 text-sm font-semibold py-2 rounded-xl transition"
+          className="min-h-11 w-full bg-[var(--green-deep)] hover:bg-slate-800 disabled:bg-slate-200 disabled:text-slate-600 text-sm font-semibold py-2 rounded-xl transition"
         >
           {loading ? "يسأل…" : "اسأل"}
         </button>

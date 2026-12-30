@@ -29,13 +29,13 @@ export default function AudioPlayer({ src, titel, dauer }: { src: string; titel:
         type="button"
         onClick={umschalten}
         aria-label={laeuft ? "إيقاف" : "تشغيل"}
-        className="grid h-32 w-32 place-items-center rounded-full bg-[var(--ink)] text-[var(--paper)] shadow-lg"
+        className="grid h-32 w-32 place-items-center rounded-full bg-[var(--green-deep)] text-white shadow-lg"
       >
         <span className="text-4xl">{laeuft ? "❚❚" : "▶"}</span>
       </button>
 
       <div className="h-1 w-48 overflow-hidden rounded-full bg-[var(--line)]">
-        <div className="h-full rounded-full bg-[var(--green)]" style={{ width: `${anteil}%` }} />
+        <div className="h-full rounded-full bg-[var(--green-deep)]" style={{ width: `${anteil}%` }} />
       </div>
 
       <audio

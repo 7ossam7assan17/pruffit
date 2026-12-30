@@ -157,7 +157,7 @@ export default function KursQuiz({
         <button
           type="button"
           onClick={() => setGestartet(true)}
-          className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-5 text-sm font-bold text-white"
+          className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-[var(--green-deep)] px-5 text-sm font-bold text-white hover:bg-[var(--green-lift)]"
         >
           ابدأ التمرين
         </button>
@@ -174,7 +174,7 @@ export default function KursQuiz({
         {naechsterSlug ? (
           <Link
             href={`/kurs/${naechsterSlug}`}
-            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
           >
             الدرس التالي: {naechsterTitel}
           </Link>
@@ -199,7 +199,7 @@ export default function KursQuiz({
 
       <div dir="ltr" className="mt-2 h-1 overflow-hidden rounded-full bg-slate-200">
         <div
-          className="h-full rounded-full bg-slate-900 transition-all"
+          className="h-full rounded-full bg-[var(--green-deep)] transition-all"
           style={{ width: `${((index + 1) / fragen.length) * 100}%` }}
         />
       </div>
@@ -331,7 +331,7 @@ export default function KursQuiz({
           <button
             type="button"
             onClick={weiter}
-            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
           >
             {index + 1 >= fragen.length ? "شاهد النتيجة" : "السؤال التالي"}
           </button>

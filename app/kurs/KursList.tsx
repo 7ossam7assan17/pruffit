@@ -34,7 +34,7 @@ export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {
             <>
               <span
                 className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold ${
-                  istFertig ? "bg-emerald-600 text-white" : "bg-slate-900 text-white"
+                  istFertig ? "bg-emerald-600 text-white" : "bg-[var(--green-deep)] text-white"
                 }`}
               >
                 {istFertig ? "✓" : lektion.nummer}

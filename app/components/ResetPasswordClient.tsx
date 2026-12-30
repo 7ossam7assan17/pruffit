@@ -113,7 +113,7 @@ export default function ResetPasswordClient() {
       {(phase === "expired" || phase === "error") && (
         <div className="mt-4 space-y-4">
           <p className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900">{message}</p>
-          <Link href="/login" className="min-h-11 inline-flex rounded-xl bg-slate-900 px-4 py-2 text-white">
+          <Link href="/login" className="min-h-11 inline-flex rounded-xl bg-[var(--green-deep)] px-4 py-2 text-white">
             رجوع لتسجيل الدخول
           </Link>
         </div>

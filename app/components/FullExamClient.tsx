@@ -823,7 +823,7 @@ export default function FullExamClient({
         {stage !== "intro" && stage !== "report" && (
           <span
             className={`rounded-full px-4 py-2 font-mono text-sm text-white ${
-              timeUp ? "bg-rose-600" : "bg-slate-900"
+              timeUp ? "bg-rose-600" : "bg-[var(--green-deep)]"
             }`}
             dir="ltr"
           >
@@ -862,7 +862,7 @@ export default function FullExamClient({
                 key={option}
                 onClick={() => setLevel(option)}
                 className={`min-h-11 rounded-xl border px-4 py-2 text-sm font-semibold ${
-                  level === option ? "border-slate-900 bg-slate-900 text-white" : "border-slate-200 text-slate-700"
+                  level === option ? "border-[var(--green-deep)] bg-[var(--green-deep)] text-white" : "border-slate-200 text-slate-700"
                 }`}
               >
                 {option}
@@ -1016,7 +1016,7 @@ export default function FullExamClient({
               void scoreLesen();
               setStage("hoeren");
             }}
-            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
+            className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white"
           >
             {lesenIdx < lesenGroups.length - 1
               ? `أنهيت الجزء ${lesenGroup.part} — انتقل إلى الجزء ${lesenGroup.part + 1}`
@@ -1138,7 +1138,7 @@ export default function FullExamClient({
               void scoreHoeren();
               setStage("schreiben");
             }}
-            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white"
+            className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white"
           >
             {hoerenIdx < hoerenGroups.length - 1
               ? `أنهيت الجزء ${hoerenGroup.part} — انتقل إلى الجزء ${hoerenGroup.part + 1}`
@@ -1207,7 +1207,7 @@ export default function FullExamClient({
               void scoreSchreiben();
             }}
             disabled={Boolean(busy)}
-            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
           >
             {busy ||
               (schreibenIdx < schreibenTasks.length - 1
@@ -1251,7 +1251,7 @@ export default function FullExamClient({
                   {!examinerSpeaking ? (
                     <button
                       onClick={() => speakExaminer(sprechenPart)}
-                      className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white"
+                      className="rounded-lg bg-[var(--green-deep)] px-4 py-2 text-xs font-semibold text-white"
                     >
                       اسمع أسئلة الممتحن
                     </button>
@@ -1333,7 +1333,7 @@ export default function FullExamClient({
               finishSpeaking();
             }}
             disabled={Boolean(busy)}
-            className="w-full rounded-xl bg-slate-900 py-4 font-semibold text-white disabled:opacity-60"
+            className="w-full rounded-xl bg-[var(--green-deep)] py-4 font-semibold text-white disabled:opacity-60"
           >
             {sprechenIdx < sprechenParts.length - 1
               ? `أنهيت الجزء ${sprechenIdx + 1} — انتقل إلى الجزء ${sprechenIdx + 2}`
@@ -1481,7 +1481,7 @@ export default function FullExamClient({
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <button onClick={start} className="min-h-11 rounded-xl bg-slate-900 px-4 py-2 font-semibold text-white">
+            <button onClick={start} className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 py-2 font-semibold text-white">
               امتحان جديد
             </button>
             <Link href="/fortschritt" className="min-h-11 rounded-xl border border-slate-300 px-4 py-2 text-slate-700">

@@ -155,7 +155,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
             setFertig(false);
             setStart(Date.now());
           }}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
         >
           ابدأ حصة بكرة
         </button>
@@ -216,7 +216,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
         <button
           type="button"
           onClick={() => setSchritt(1)}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
         >
           يلا نبدأ
         </button>
@@ -261,7 +261,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
         <span>{fortschritt}%</span>
       </div>
       <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--line)]">
-        <div className="h-full rounded-full bg-[var(--green)]" style={{ width: `${fortschritt}%` }} />
+        <div className="h-full rounded-full bg-[var(--green-deep)]" style={{ width: `${fortschritt}%` }} />
       </div>
 
       <div className="app-card app-pad">
@@ -315,7 +315,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
               });
               setStart(Date.now());
             }}
-            className="mt-3 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
+            className="mt-3 w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
           >
             تحقق
           </button>
@@ -341,7 +341,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
                 setGewaehlt(null);
                 setGeprueft(false);
               }}
-              className="mt-3 w-full rounded-2xl bg-[var(--green)] px-4 py-3 text-sm font-bold text-white"
+              className="mt-3 w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
             >
               السؤال اللي بعده
             </button>

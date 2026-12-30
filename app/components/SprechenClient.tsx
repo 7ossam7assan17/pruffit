@@ -178,7 +178,7 @@ export default function SprechenClient() {
           </p>
           <p className="mt-2 text-xs text-[var(--muted)]">A1 · Teil 1 · تعريف بالنفس · ٦ أسئلة</p>
         </div>
-        <button type="button" onClick={starten} className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]">
+        <button type="button" onClick={starten} className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white">
           ابدأ
         </button>
       </div>
@@ -215,7 +215,7 @@ export default function SprechenClient() {
             setSchritt(-1);
             setErgebnis(null);
           }}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
         >
           جرّب تاني
         </button>
@@ -248,7 +248,7 @@ export default function SprechenClient() {
             type="button"
             onClick={hoeren}
             disabled={hoert}
-            className="flex-1 rounded-2xl bg-[var(--green)] px-4 py-3 text-sm font-bold text-white disabled:opacity-50"
+            className="flex-1 rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-50"
           >
             {hoert ? "بسمعك…" : "اتكلم"}
           </button>
@@ -276,7 +276,7 @@ export default function SprechenClient() {
         type="button"
         onClick={weiter}
         disabled={!text.trim()}
-        className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
+        className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
       >
         {schritt + 1 >= TEIL_1.length ? "خلّص الامتحان" : "السؤال اللي بعده"}
       </button>

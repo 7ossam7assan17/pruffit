@@ -45,7 +45,7 @@ export default function KursExam({
 
   if (!fragen) {
     return (
-      <p className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-500">
+      <p className="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-5 text-sm text-[var(--muted)]">
         نجهّز ورقة الامتحان…
       </p>
     );
@@ -88,7 +88,7 @@ export default function KursExam({
       .sort((a, b) => a.quote - b.quote)[0];
 
     return (
-      <section className="rounded-2xl border border-slate-200 bg-white p-5">
+      <section className="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-5">
         <p className="text-sm text-slate-500">نتيجة امتحان {level}</p>
         <p className="mt-1 text-3xl font-bold text-slate-900">{prozent}%</p>
         <p className="mt-1 text-sm text-slate-600">
@@ -104,7 +104,7 @@ export default function KursExam({
             {naechstes ? (
               <Link
                 href={`/kurs#${naechstes}`}
-                className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+                className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
               >
                 انتقل إلى المستوى {naechstes}
               </Link>
@@ -119,7 +119,7 @@ export default function KursExam({
             </p>
             <Link
               href="/kurs"
-              className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+              className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
             >
               رجوع للدروس
             </Link>
@@ -151,24 +151,27 @@ export default function KursExam({
 
   return (
     <section>
-      <div className="flex items-baseline justify-between gap-3">
-        <h1 className="text-base font-bold text-slate-900">امتحان {level}</h1>
-        <span className="text-xs text-slate-500">
-          سؤال {index + 1} من {fragen.length}
-        </span>
+      <div className="rounded-2xl border border-[var(--line)] border-t-[3px] border-t-[var(--gold)] bg-[var(--card)] px-4 py-3">
+        <div className="flex items-baseline justify-between gap-3">
+          <h1 className="text-base font-bold text-[var(--green)]">امتحان {level}</h1>
+          <span className="text-xs font-bold text-[var(--gold)]">
+            سؤال {index + 1} من {fragen.length}
+          </span>
+        </div>
+        <p className="mt-1 text-xs text-[var(--muted)]">
+          {vorheriges && !geschafft.includes(vorheriges) ? `لازم تعدّي ${vorheriges} الأول. ` : ""}
+          {FRAGEN_ZAHL} سؤال بمزيج جديد كل محاولة · النجاح {BESTEHEN}%.
+        </p>
       </div>
-      <p className="mt-1 text-xs text-slate-500">
-        {vorheriges && !geschafft.includes(vorheriges) ? `لازم تعدّي ${vorheriges} الأول. ` : ""}
-        {FRAGEN_ZAHL} سؤال بمزيج جديد كل محاولة · النجاح {BESTEHEN}%.
-      </p>
 
-      <p dir="ltr" className="mt-5 text-right text-[17px] font-semibold leading-8 text-slate-900">
+      <p dir="ltr" className="mt-5 text-right text-[17px] font-semibold leading-8 text-[var(--ink)]">
         {frage.q}
       </p>
 
       <div className="mt-3 grid gap-2">
         {frage.options.map((option, optionIndex) => {
           const istGewaehlt = gewaehlt === optionIndex;
+          const buchstabe = ["A", "B", "C", "D", "E", "F"][optionIndex] ?? String(optionIndex + 1);
           return (
             <button
               key={option}
@@ -176,15 +179,23 @@ export default function KursExam({
               onClick={() => waehlen(optionIndex)}
               dir="ltr"
               aria-pressed={istGewaehlt}
-              className={`flex min-h-11 w-full items-center gap-2 rounded-xl border px-3 py-2 text-right text-base transition ${
+              className={`flex min-h-11 w-full items-center gap-3 rounded-xl border px-3 py-2 text-right text-base transition ${
                 istGewaehlt
-                  ? "border-slate-900 bg-slate-100 font-bold text-slate-900"
-                  : "border-slate-200 bg-white font-medium text-slate-800"
+                  ? "border-[var(--green)] bg-[var(--paper-2)] font-bold text-[var(--ink)]"
+                  : "border-[var(--line)] bg-[var(--card)] font-medium text-[var(--ink)] hover:border-[var(--green)]"
               }`}
             >
+              <span
+                aria-hidden="true"
+                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
+                  istGewaehlt ? "bg-[var(--green-deep)] text-white" : "bg-[var(--paper-2)] text-[var(--gold)]"
+                }`}
+              >
+                {buchstabe}
+              </span>
               <span className="min-w-0 flex-1">{option}</span>
               {istGewaehlt ? (
-                <span aria-hidden="true" className="shrink-0 text-sm font-bold text-slate-900">
+                <span aria-hidden="true" className="shrink-0 text-sm font-bold text-[var(--green)]">
                   ✓
                 </span>
               ) : null}
@@ -198,7 +209,7 @@ export default function KursExam({
           type="button"
           onClick={weiter}
           disabled={gewaehlt === undefined}
-          className="min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white disabled:bg-slate-300"
+          className="min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white disabled:bg-slate-300"
         >
           {index + 1 >= fragen.length ? "صحّح الامتحان" : "السؤال التالي"}
         </button>

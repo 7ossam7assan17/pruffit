@@ -65,7 +65,7 @@ export default function HomeReport({ score, parts }: { score: number; parts: Rep
                 />
                 <span
                   aria-hidden
-                  className="absolute inset-y-0 w-px bg-slate-900/60"
+                  className="absolute inset-y-0 w-px bg-[var(--green-deep)]/60"
                   style={{ right: `${TARGET}%` }}
                 />
               </div>

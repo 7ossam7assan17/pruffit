@@ -9,7 +9,7 @@ export default function Mark({
   variant?: "blue" | "white";
 }) {
   const bubble = variant === "white" ? "#ffffff" : "currentColor";
-  const tick = variant === "white" ? "#0f3d2e" : "#ffffff";
+  const tick = variant === "white" ? "#0f6b5c" : "#ffffff";
   return (
     <svg
       viewBox="0 0 48 48"

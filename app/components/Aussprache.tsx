@@ -316,7 +316,7 @@ export default function Aussprache({
                   setRepeatTarget(wrong.map((word) => word.target).join(" "));
                   setResult(null);
                 }}
-                className="mt-2 min-h-11 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white hover:bg-slate-800"
+                className="mt-2 min-h-11 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white hover:bg-slate-800"
               >
                 أعد ما هو خطأ فقط
               </button>

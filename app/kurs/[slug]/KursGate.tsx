@@ -41,7 +41,7 @@ export default function KursGate({
         </p>
         <Link
           href={`/kurs/pruefung/${(vorheriges ?? "a1").toLowerCase()}`}
-          className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-slate-900 px-4 text-sm font-bold text-white"
+          className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
         >
           امتحان {NAMEN[vorheriges ?? ""] ?? vorheriges}
         </Link>

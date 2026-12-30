@@ -86,7 +86,7 @@ export default function KorrekturClient() {
                     onClick={() => setPunkte((p) => ({ ...p, [k.key]: n }))}
                     className={[
                       "h-7 w-7 rounded-lg text-[11px] font-bold",
-                      punkte[k.key] === n ? "bg-[var(--ink)] text-[var(--paper)]" : "bg-[var(--line)] text-[var(--ink)]",
+                      punkte[k.key] === n ? "bg-[var(--green-deep)] text-white" : "bg-[var(--line)] text-[var(--ink)]",
                       gezeigt && ECHT[k.key] === n ? "outline outline-2 outline-emerald-500" : "",
                     ].join(" ")}
                   >
@@ -104,7 +104,7 @@ export default function KorrekturClient() {
           type="button"
           disabled={!bereit}
           onClick={() => setGezeigt(true)}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
         >
           شوف تقييم الممتحن
         </button>

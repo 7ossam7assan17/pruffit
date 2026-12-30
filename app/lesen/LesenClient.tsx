@@ -304,7 +304,7 @@ export default function LesenClient({ tests }: { tests: PublicTest[] }) {
                   }}
                   className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold transition ${
                     currentTest.part === part
-                      ? "border-slate-900 bg-slate-900 text-white"
+                      ? "border-[var(--green-deep)] bg-[var(--green-deep)] text-white"
                       : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
                   }`}
                 >

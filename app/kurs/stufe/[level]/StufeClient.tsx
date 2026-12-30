@@ -65,7 +65,7 @@ export default function StufeClient({
                 geschafft
                   ? "border-[var(--line)] bg-[var(--icon-bg)] text-[var(--green)]"
                   : offen
-                    ? "border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)]"
+                    ? "border-[var(--ink)] bg-[var(--green-deep)] text-white"
                     : "border-[var(--line)] text-[var(--muted)]"
               }`}
             >
@@ -82,7 +82,7 @@ export default function StufeClient({
             (EXAM_LEVELS as readonly string[]).includes(level) ? (
             <Link
               href={`/kurs/pruefung/${level.toLowerCase()}`}
-              className="mt-3 flex min-h-12 items-center justify-between gap-3 rounded-xl bg-[var(--ink)] px-4 text-sm font-bold text-[var(--paper)]"
+              className="mt-3 flex min-h-12 items-center justify-between gap-3 rounded-xl bg-[var(--green-deep)] px-4 text-sm font-bold text-white"
             >
               <span>امتحان المستوى — {arZahl(25)} سؤال، والنجاح ٦٠٪</span>
               <ChevronLeft />

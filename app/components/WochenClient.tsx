@@ -110,7 +110,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
             setStart(true);
             setRest(20 * 60);
           }}
-          className="w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
+          className="w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
         >
           ابدأ
         </button>
@@ -168,7 +168,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
                 }
                 setGespeichert(true);
               }}
-              className="mt-2 w-full rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)] disabled:opacity-40"
+              className="mt-2 w-full rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white disabled:opacity-40"
             >
               ابعتلي التحليل
             </button>
@@ -190,7 +190,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
         <span className="font-bold tabular-nums text-[var(--green)]">{uhr}</span>
       </div>
       <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--line)]">
-        <div className="h-full rounded-full bg-[var(--green)]" style={{ width: `${((index + 1) / pruefung.fragen.length) * 100}%` }} />
+        <div className="h-full rounded-full bg-[var(--green-deep)]" style={{ width: `${((index + 1) / pruefung.fragen.length) * 100}%` }} />
       </div>
 
       {teilText ? (
@@ -250,7 +250,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
           <button
             type="button"
             onClick={() => setIndex((i) => i + 1)}
-            className="flex-1 rounded-2xl bg-[var(--ink)] px-4 py-3 text-sm font-bold text-[var(--paper)]"
+            className="flex-1 rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
           >
             التالي
           </button>
@@ -258,7 +258,7 @@ export default function WochenClient({ pruefung }: { pruefung: Wochenpruefung })
           <button
             type="button"
             onClick={abschliessen}
-            className="flex-1 rounded-2xl bg-[var(--green)] px-4 py-3 text-sm font-bold text-white"
+            className="flex-1 rounded-2xl bg-[var(--green-deep)] px-4 py-3 text-sm font-bold text-white"
           >
             سلّم
           </button>

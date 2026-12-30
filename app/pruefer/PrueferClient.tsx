@@ -421,7 +421,7 @@ export default function PrueferClient() {
                     type="button"
                     onClick={() => void sendTyped()}
                     disabled={!typed.trim()}
-                    className="text-xs font-semibold bg-slate-900 disabled:opacity-40 text-white min-h-11 min-h-11 px-4 py-2 rounded-xl transition"
+                    className="text-xs font-semibold bg-[var(--green-deep)] disabled:opacity-40 text-white min-h-11 min-h-11 px-4 py-2 rounded-xl transition"
                   >
                     ابعت
                   </button>

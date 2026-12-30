@@ -84,7 +84,7 @@ function Exercise({ row }: { row: Row }) {
   return (
     <article className="rounded-2xl border border-slate-200 bg-white p-6">
       <div className="flex flex-wrap items-center gap-2 text-xs">
-        <span dir="ltr" className="rounded-full bg-slate-900 px-2 py-2 text-white">
+        <span dir="ltr" className="rounded-full bg-[var(--green-deep)] px-2 py-2 text-white">
           {row.level}
         </span>
         <span className="rounded-full border border-slate-200 px-2 py-2 text-slate-600">
@@ -140,7 +140,7 @@ function Exercise({ row }: { row: Row }) {
                       const isRight = optionIndex === item.correctIndex;
                       const style = !geprueft
                         ? isChosen
-                          ? "border-slate-900 bg-slate-900 text-white"
+                          ? "border-[var(--green-deep)] bg-[var(--green-deep)] text-white"
                           : "border-slate-200 hover:bg-slate-50"
                         : isRight
                           ? "border-emerald-300 bg-[var(--icon-bg)] text-emerald-800"
@@ -191,7 +191,7 @@ function Exercise({ row }: { row: Row }) {
                 });
               }}
               disabled={Object.keys(picked).length === 0}
-              className="min-h-10 rounded-xl bg-slate-900 px-5 text-sm font-semibold text-white disabled:bg-slate-300"
+              className="min-h-10 rounded-xl bg-[var(--green-deep)] px-5 text-sm font-semibold text-white disabled:bg-slate-300"
             >
               تحقق
             </button>
