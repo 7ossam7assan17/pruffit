@@ -20,3 +20,11 @@ export function stufenAus<T>(items: T[], levelVon: (item: T) => string): Level[]
   const vorhanden = new Set(items.map((item) => levelVon(item).toUpperCase()));
   return LEVELS.filter((level) => vorhanden.has(level));
 }
+
+/** The name of the course path a level belongs to, as the pages label it. */
+export function pfadName(level: string | undefined | null): string {
+  const stufe = alsLevel(level);
+  if (stufe === "B1" || stufe === "B2") return "مسار المتوسطين";
+  if (stufe === "C1") return "مسار المتقدمين";
+  return "مسار المبتدئين";
+}

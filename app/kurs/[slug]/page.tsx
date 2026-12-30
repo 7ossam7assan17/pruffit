@@ -4,6 +4,7 @@ import { notFound, redirect } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { pfadName } from "@/lib/levels";
 import { videosFor } from "@/lib/lesson-videos";
 import KursVideo from "./KursVideo";
 import { ALT_ZU_KAPITEL } from "@/lib/kurs-legacy-redirects";
@@ -78,7 +79,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (kapitelSlug) redirect(`/kurs/${kapitelSlug}`);
   const lektion = lektionBySlug(slug);
   if (!lektion) return { title: "درس غير موجود" };
-  const titel = `${lektion.titelAr} — درس ${lektion.nummer} في مسار المبتدئين`;
+  const titel = `${lektion.titelAr} — درس ${lektion.nummer} في ${pfadName(lektion.id.slice(0, 2))}`;
   return {
     title: titel,
     description: `${lektion.titelAr} (${lektion.titelDe}): كلمات بصوتها، حوار مترجم، القاعدة في جدول، وتمرين على كل جزء من الدرس.`,
@@ -231,7 +232,7 @@ export default async function LektionPage({ params }: PageProps) {
           <h1 className="lesson-bar-name">{lektion.titelAr}</h1>
         </div>
         <Link href="/kurs" className="lesson-bar-path" dir="rtl">
-          مسار المبتدئين
+          {pfadName(stufe)}
         </Link>
       </div>
 
