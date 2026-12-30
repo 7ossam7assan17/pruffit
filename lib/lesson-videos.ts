@@ -1,15 +1,15 @@
-// Videos that belong to a lesson, shown inside the lesson page.
+// Videos that belong to a chapter, shown on the chapter's lesson page.
 //
-// The list is keyed by the lesson's own id, not by its book chapter: a lesson
-// gets a video about the thing the lesson teaches.
+// The key is the chapter id from lib/chapters.ts. A chapter page gathers the
+// platform's lessons for that chapter, so its video is chosen for the chapter's
+// own topic rather than for one lesson inside it.
 //
-// Every entry was checked one by one: the video exists, it sits on the channel
-// of the publisher that made it (Deutsch lernen mit der DW, or Goethe-Institut),
-// and the publisher allows it to be embedded. Nothing is downloaded, copied or
-// re-uploaded. The player loads the publisher's own embed only after the learner
-// presses play, and every video carries a link to the source page.
-//
-// A lesson with no video that truly matches its topic is left without one.
+// Every entry below was checked one by one: the video exists, it sits on the
+// channel of the publisher that made it (Deutsch lernen mit der DW, or
+// Goethe-Institut), and the publisher allows it to be embedded. Nothing is
+// downloaded, copied or re-uploaded. The player loads the publisher's own embed
+// only after the learner presses play, and every video carries a link to the
+// source page so it can be watched there.
 
 export interface LessonVideo {
   /** What the video shows, in Arabic, in one line. */
@@ -23,14 +23,6 @@ export interface LessonVideo {
 }
 
 export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
-  'a1-00': [
-    {
-      titelAr: 'الأرقام من ١ إلى ١٠٠ وكيف تُنطق',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 9: Zahlen von 1 bis 100',
-      quelle: 'DW',
-      youtubeId: 'p1dci7nBJRo',
-    },
-  ],
   'a1-01': [
     {
       titelAr: 'التحية والتعريف بالنفس في أول لقاء',
@@ -41,18 +33,18 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
   ],
   'a1-02': [
     {
-      titelAr: 'الحديث عن العائلة وأفرادها',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 61: Meine Familie',
+      titelAr: 'السؤال عن البلد الذي جاء منه كل واحد واللغات التي يتحدثها',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 7: Woher kommst du?',
       quelle: 'DW',
-      youtubeId: '6CQ32OWDyq4',
+      youtubeId: 'Q7ECRAQrzFc',
     },
   ],
   'a1-03': [
     {
-      titelAr: 'وصف الشقة والأثاث',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folg 26: Meine Wohnung',
+      titelAr: 'السؤال عن الأماكن والاتجاهات داخل المدينة',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 18: Wo liegt das?',
       quelle: 'DW',
-      youtubeId: 'YRWehEtSPQY',
+      youtubeId: '3K991pj4Uic',
     },
   ],
   'a1-04': [
@@ -65,45 +57,35 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
   ],
   'a1-05': [
     {
-      titelAr: 'الكميات والأسعار عند الشراء',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 49: Mengen und Preise',
+      titelAr: 'الحديث عن العائلة وأفرادها',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 61: Meine Familie',
       quelle: 'DW',
-      youtubeId: 'ySrfaSqtdfw',
+      youtubeId: '6CQ32OWDyq4',
     },
   ],
   'a1-06': [
     {
-      titelAr: 'أحلام العمل: ماذا يريد كل واحد أن يصبح',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 40: Traumberufe',
+      titelAr: 'طلب موعد وتحديد وقت للقاء',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 34: Hast du morgen Zeit?',
       quelle: 'DW',
-      youtubeId: 'qaQd9wFy1l4',
+      youtubeId: 'Vvt6H_EvGX0',
     },
   ],
   'a1-07': [
     {
-      titelAr: 'يوم دراسي في مدرسة ألمانية',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 34: Schulalltag',
+      titelAr: 'يوم عمل داخل مكتب: ما الذي يحدث فيه',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 44: Im Büro',
       quelle: 'DW',
-      youtubeId: '6L9T0ws9G4A',
+      youtubeId: 'dsPDJb2956A',
+    },
+    {
+      titelAr: 'اليوم الأول في العمل: كيف يستقبل الزملاء الوافد الجديد',
+      titelDe: 'Typisch!? Episode 2: Am ersten Tag',
+      quelle: 'Goethe-Institut',
+      youtubeId: 'Ql8blAWGeno',
     },
   ],
   'a1-08': [
-    {
-      titelAr: 'في دائرة حكومية: الأوراق والإجراءات',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 12: Auf dem Amt',
-      quelle: 'DW',
-      youtubeId: 'IhLqeX8QjSg',
-    },
-  ],
-  'a1-09': [
-    {
-      titelAr: 'رحلة في يوم واحد: الطقس والتنزه',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 55: Der Ausflug',
-      quelle: 'DW',
-      youtubeId: 'chmqnserFqM',
-    },
-  ],
-  'a1-10': [
     {
       titelAr: 'عند الطبيب: وصف ما تشعر به',
       titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 70: Beim Arzt',
@@ -111,116 +93,90 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'cTJ1KFzmhbc',
     },
   ],
+  'a1-09': [
+    {
+      titelAr: 'وصف الشقة والأثاث',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folg 26: Meine Wohnung',
+      quelle: 'DW',
+      youtubeId: 'YRWehEtSPQY',
+    },
+  ],
+  'a1-10': [
+    {
+      titelAr: 'أحلام العمل: ماذا يريد كل واحد أن يصبح',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 40: Traumberufe',
+      quelle: 'DW',
+      youtubeId: 'qaQd9wFy1l4',
+    },
+  ],
   'a1-11': [
     {
-      titelAr: 'أوقات اليوم: صباح وظهر ومساء',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 30: Tageszeiten',
-      quelle: 'DW',
-      youtubeId: 'jUElkIpQlNw',
-    },
-  ],
-  'a1-12': [
-    {
-      titelAr: 'ما الذي نستمتع به في وقت الفراغ',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 25: Das macht mir Spaß!',
-      quelle: 'DW',
-      youtubeId: '8tgE0aw2Z1s',
-    },
-  ],
-  'a1-13': [
-    {
-      titelAr: 'في المتجر: المقاس والإعجاب بالملابس',
+      titelAr: 'في المتجر: المقاس والقياس والإعجاب بالملابس',
       titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 59: Das passt gut!',
       quelle: 'DW',
       youtubeId: 'pCRS-oxE61k',
     },
   ],
-  'a1-14': [
+  'a1-12': [
     {
-      titelAr: 'فصول السنة والطقس',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 54: Jahreszeiten',
+      titelAr: 'رحلة في يوم واحد: الطقس والتنزه',
+      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 55: Der Ausflug',
       quelle: 'DW',
-      youtubeId: 'b4ki5lMyd4Q',
-    },
-  ],
-  'a1-15': [
-    {
-      titelAr: 'السؤال عن الأماكن والاتجاهات في المدينة',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 18: Wo liegt das?',
-      quelle: 'DW',
-      youtubeId: '3K991pj4Uic',
-    },
-  ],
-  'a1-16': [
-    {
-      titelAr: 'أرقام مهمة: الهاتف والطوارئ',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 10: Wichtige Nummern',
-      quelle: 'DW',
-      youtubeId: '5wyalwdmpzk',
-    },
-  ],
-  'a1-17': [
-    {
-      titelAr: 'الحساب البنكي والتعامل مع النقود',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 6: Mein Bankkonto',
-      quelle: 'DW',
-      youtubeId: 'geYuMJBnDSs',
-    },
-  ],
-  'a1-19': [
-    {
-      titelAr: 'التهنئة في المناسبة',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 61: Herzlichen Glückwunsch!',
-      quelle: 'DW',
-      youtubeId: 'f2H3Nn06sZw',
+      youtubeId: 'chmqnserFqM',
     },
   ],
   'a2-01': [
     {
-      titelAr: 'اختيار المهنة والطريق إليها',
+      titelAr: 'وضع الخطط والحديث عن المستقبل القريب',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 3: Pläne machen',
+      quelle: 'DW',
+      youtubeId: 'A1k6ZjKFycM',
+    },
+  ],
+  'a2-02': [
+    {
+      titelAr: 'اختيار المهنة بعد انتهاء المدرسة',
       titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 49: Berufswahl',
       quelle: 'DW',
       youtubeId: 'ykG8dVplZ_g',
     },
   ],
-  'a2-02': [
-    {
-      titelAr: 'الانتقال إلى شقة جديدة',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 43: Der Umzug',
-      quelle: 'DW',
-      youtubeId: 'vjAr8ESS224',
-    },
-  ],
   'a2-03': [
     {
-      titelAr: 'الحوادث في البيت والإسعافات',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 44: Unfälle im Haushalt',
+      titelAr: 'الإنترنت والحياة اليومية عليه',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 30: Das Internet',
       quelle: 'DW',
-      youtubeId: 'UIRE7AzCqW4',
+      youtubeId: 'xuVnMMMztx0',
     },
   ],
   'a2-04': [
     {
-      titelAr: 'الحديث عن التعلم وطرقه',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 35: Lernen',
+      titelAr: 'الحديث عما يقلقنا وما يهمنا',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 27: Das macht mir Sorgen!',
       quelle: 'DW',
-      youtubeId: 'mcRkGyix6W0',
+      youtubeId: 'IIKgD8vCV6M',
     },
   ],
   'a2-05': [
     {
-      titelAr: 'الرسائل الرسمية والصيغ المؤدبة',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 31: Mit freundlichen Grüßen',
+      titelAr: 'جولة في المدينة والتعرف على معالمها',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 54: Eine Stadtbesichtigung',
       quelle: 'DW',
-      youtubeId: 'CRga4lKBmKI',
+      youtubeId: 'T3CrZNcK51w',
     },
   ],
   'a2-06': [
     {
-      titelAr: 'الشكوى وإرجاع منتج معيب',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 32: Reklamation',
+      titelAr: 'وظيفة شاغرة: هل ما زال المكان متاحًا؟',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 51: Ist die Stelle noch frei?',
       quelle: 'DW',
-      youtubeId: 'aGW9URYStCA',
+      youtubeId: '906tHgfvtm0',
+    },
+    {
+      titelAr: 'مقابلة العمل في مكتب ألماني: كيف تسير خطوة بخطوة',
+      titelDe: 'Typisch!? Episode 1: Das Vorstellungsgespräch',
+      quelle: 'Goethe-Institut',
+      youtubeId: 'X-J1t8q0wxM',
     },
   ],
   'a2-07': [
@@ -233,199 +189,29 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
   ],
   'a2-08': [
     {
-      titelAr: 'التنقل بالباص والقطار داخل المدينة',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 43: Mit Bus und Bahn',
+      titelAr: 'يوم دراسي في مدرسة ألمانية',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 34: Schulalltag',
       quelle: 'DW',
-      youtubeId: '4us1ZoH9K04',
+      youtubeId: '6L9T0ws9G4A',
     },
   ],
   'a2-09': [
     {
-      titelAr: 'البنك الآلي وسحب النقود',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 8: Am Bankautomaten',
+      titelAr: 'الحديث عن كرة القدم والتشجيع',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 72: Ich bin Fußballfan',
       quelle: 'DW',
-      youtubeId: 'n_l-rfcG5Uo',
+      youtubeId: '_AQEm1Q_HYU',
     },
   ],
   'a2-10': [
     {
-      titelAr: 'الإنترنت والحياة اليومية عليه',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 30: Das Internet',
+      titelAr: 'السكن المشترك: كيف يعيش الطلاب معًا',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 13: Wohngemeinschaft',
       quelle: 'DW',
-      youtubeId: 'xuVnMMMztx0',
+      youtubeId: 'JmjnyhFLXKg',
     },
   ],
   'a2-11': [
-    {
-      titelAr: 'في المطعم: طلب الطعام والدفع',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 34: Die Karte, bitte!',
-      quelle: 'DW',
-      youtubeId: 'G9QmyF9kswg',
-    },
-  ],
-  'a2-12': [
-    {
-      titelAr: 'حكايات العائلة والحديث عنها',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 9: Familiengeschichten',
-      quelle: 'DW',
-      youtubeId: 'uOcZq9rS13Y',
-    },
-  ],
-  'a2-13': [
-    {
-      titelAr: 'وضع الخطط والحديث عن المستقبل القريب',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 3: Pläne machen',
-      quelle: 'DW',
-      youtubeId: 'A1k6ZjKFycM',
-    },
-  ],
-  'a2-14': [
-    {
-      titelAr: 'الطقس والمناخ',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 41: Wetter und Klima',
-      quelle: 'DW',
-      youtubeId: '4C5ZSPgm8_Y',
-    },
-  ],
-  'a2-15': [
-    {
-      titelAr: 'اليوم العادي ووقت الفراغ',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 21: Alltag und Freizeit',
-      quelle: 'DW',
-      youtubeId: 'oEWakpD2JaQ',
-    },
-  ],
-  'a2-16': [
-    {
-      titelAr: 'جولة في المدينة والتعرف على معالمها',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 54: Eine Stadtbesichtigung',
-      quelle: 'DW',
-      youtubeId: 'T3CrZNcK51w',
-    },
-  ],
-  'a2-17': [
-    {
-      titelAr: 'الجسم واللياقة: هل أنت في حال جيدة؟',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 66: Bist du fit?',
-      quelle: 'DW',
-      youtubeId: 'B7MMM3SrSlg',
-    },
-  ],
-  'a2-18': [
-    {
-      titelAr: 'الحديث عما يقلقنا وما يهمنا',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 27: Das macht mir Sorgen!',
-      quelle: 'DW',
-      youtubeId: 'IIKgD8vCV6M',
-    },
-  ],
-  'b1-01': [
-    {
-      titelAr: 'يوم في العمل داخل شركة',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 3: Bei der Arbeit',
-      quelle: 'DW',
-      youtubeId: '2itTid0YMtw',
-    },
-    {
-      titelAr: 'مقابلة العمل في مكتب ألماني: كيف تسير',
-      titelDe: 'Typisch!? Episode 1: Das Vorstellungsgespräch',
-      quelle: 'Goethe-Institut',
-      youtubeId: 'X-J1t8q0wxM',
-    },
-  ],
-  'b1-02': [
-    {
-      titelAr: 'الانتخابات والسياسة: كيف يشارك الناس',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 64: Wir haben die Wahl',
-      quelle: 'DW',
-      youtubeId: 'zIZ2QKPgQv0',
-    },
-  ],
-  'b1-03': [
-    {
-      titelAr: 'فصل النفايات وإعادة التدوير',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 48: Wertstoffe',
-      quelle: 'DW',
-      youtubeId: 'jvESl1J1a3s',
-    },
-    {
-      titelAr: 'ورقي أم رقمي: الإعلام اليوم',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 51: Analog oder digital?',
-      quelle: 'DW',
-      youtubeId: 'hjAsFLhtHsg',
-    },
-  ],
-  'b1-04': [
-    {
-      titelAr: 'الجمعيات والتطوع: كيف ينضم الناس',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 26: Im Verein',
-      quelle: 'DW',
-      youtubeId: 'Nvm2oVmhAQQ',
-    },
-  ],
-  'b1-05': [
-    {
-      titelAr: 'الضغط والمشاكل اليومية وكيف نتحدث عنها',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 16: Alle haben Probleme',
-      quelle: 'DW',
-      youtubeId: 'SaS8pVzOw4o',
-    },
-  ],
-  'b1-06': [
-    {
-      titelAr: 'الدراسة والجامعة ثم العمل',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 40: Studium und Beruf',
-      quelle: 'DW',
-      youtubeId: 'WnEdvr4j-S4',
-    },
-  ],
-  'b1-07': [
-    {
-      titelAr: 'البحث عن شقة',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 42: Auf Wohnungssuche',
-      quelle: 'DW',
-      youtubeId: '5Qu4i1syMyg',
-    },
-  ],
-  'b1-08': [
-    {
-      titelAr: 'الوصول إلى الفندق وتسجيل الدخول',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 18: Im Hotel',
-      quelle: 'DW',
-      youtubeId: '0ijgOLUE3NQ',
-    },
-  ],
-  'b1-09': [
-    {
-      titelAr: 'في المتجر: ماذا تريد أن تشتري',
-      titelDe: 'Deutsch lernen (A1) | Nicos Weg | Folge 50: Was darf es sein?',
-      quelle: 'DW',
-      youtubeId: 'dOdHXwy0cME',
-    },
-  ],
-  'b1-10': [
-    {
-      titelAr: 'اختراعات غيّرت الحياة اليومية: من اخترعها',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 76: Wer hat\'s erfunden?',
-      quelle: 'DW',
-      youtubeId: 'wml6VnrgPcc',
-    },
-  ],
-  'b1-11': [
-    {
-      titelAr: 'الثقافة والفن في ألمانيا',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 68: Kultur',
-      quelle: 'DW',
-      youtubeId: 'H1XVv8kdgm4',
-    },
-    {
-      titelAr: 'المسرح والحفلات',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 56: Theater und Konzerte',
-      quelle: 'DW',
-      youtubeId: 'eyA-znUsG6s',
-    },
-  ],
-  'b1-12': [
     {
       titelAr: 'الأعياد والمناسبات في السنة الألمانية',
       titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 57: Feste und Feiertage',
@@ -433,7 +219,69 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: '3E5-72iBE-g',
     },
   ],
-  'b1-13': [
+  'a2-12': [
+    {
+      titelAr: 'الحديث عن فيلم بعد مشاهدته',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 66: Der Film war toll!',
+      quelle: 'DW',
+      youtubeId: 'ybXqenCs6IA',
+    },
+  ],
+  'b1-01': [
+    {
+      titelAr: 'الوصول إلى الفندق وتسجيل الدخول',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 18: Im Hotel',
+      quelle: 'DW',
+      youtubeId: '0ijgOLUE3NQ',
+    },
+  ],
+  'b1-02': [
+    {
+      titelAr: 'اختراعات غيّرت الحياة اليومية: من اخترعها',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 76: Wer hat\'s erfunden?',
+      quelle: 'DW',
+      youtubeId: 'wml6VnrgPcc',
+    },
+  ],
+  'b1-03': [
+    {
+      titelAr: 'الانتقال إلى شقة جديدة',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 43: Der Umzug',
+      quelle: 'DW',
+      youtubeId: 'vjAr8ESS224',
+    },
+  ],
+  'b1-04': [
+    {
+      titelAr: 'يوم في العمل داخل شركة',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 3: Bei der Arbeit',
+      quelle: 'DW',
+      youtubeId: '2itTid0YMtw',
+    },
+    {
+      titelAr: 'الالتزام بالوقت في العمل الألماني',
+      titelDe: 'Typisch!? Episode 3: Pünktlich!',
+      quelle: 'Goethe-Institut',
+      youtubeId: 'E6rhLqzUM1k',
+    },
+  ],
+  'b1-05': [
+    {
+      titelAr: 'فصل النفايات وإعادة التدوير في ألمانيا',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 48: Wertstoffe',
+      quelle: 'DW',
+      youtubeId: 'jvESl1J1a3s',
+    },
+  ],
+  'b1-06': [
+    {
+      titelAr: 'خطط المستقبل: ماذا نريد بعد سنوات',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 4: Zukunftspläne',
+      quelle: 'DW',
+      youtubeId: 'du_3kNU5Fkc',
+    },
+  ],
+  'b1-07': [
     {
       titelAr: 'العلاقات بين الناس: الشراكة والحياة المشتركة',
       titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 26: Partnerschaft',
@@ -441,79 +289,61 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'mhZN7rjapNg',
     },
   ],
-  'b1-14': [
+  'b1-08': [
     {
-      titelAr: 'أسباب الهجرة والإقامة في ألمانيا',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 70: Migrationsgründe',
+      titelAr: 'رقم الطوارئ ١١٢: ماذا يحدث عند الاتصال به',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 31: 112',
       quelle: 'DW',
-      youtubeId: 'YKnX6XtOxqg',
+      youtubeId: 'ckeiIwN7hsc',
     },
   ],
-  'b1-15': [
+  'b1-09': [
     {
-      titelAr: 'ضيق الوقت: المواعيد والالتزامات',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 5: Zu wenig Zeit?',
+      titelAr: 'الثقافة والفن في ألمانيا',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 68: Kultur',
       quelle: 'DW',
-      youtubeId: 'EZo4Eja_36Y',
+      youtubeId: 'H1XVv8kdgm4',
     },
   ],
-  'b1-16': [
+  'b1-10': [
     {
-      titelAr: 'الطبخ الألماني: كعكة الغابة السوداء',
-      titelDe: 'Deutsch lernen mit Videos | Die Schwarzwälder Kirschtorte: Tradition und Genuss | mit Untertiteln',
+      titelAr: 'قواعد السلوك بين الناس',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 55: Benimmregeln',
       quelle: 'DW',
-      youtubeId: 'JggUsZ0neZo',
+      youtubeId: 'k1wv5qVy2NY',
+    },
+    {
+      titelAr: 'وقت الغداء في العمل: عادات الزملاء الألمان',
+      titelDe: 'Typisch!? Episode 4: Mahlzeit!',
+      quelle: 'Goethe-Institut',
+      youtubeId: 'zf5zYqeQC9Y',
     },
   ],
-  'b1-17': [
+  'b1-11': [
     {
-      titelAr: 'كرة القدم والتشجيع',
-      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 72: Ich bin Fußballfan',
+      titelAr: 'منطقة الرور: كيف تغيّرت من صناعة إلى ثقافة',
+      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 65: Das Ruhrgebiet',
       quelle: 'DW',
-      youtubeId: '_AQEm1Q_HYU',
+      youtubeId: '0ITiIdOYDU4',
     },
   ],
-  'b1-18': [
+  'b1-12': [
     {
-      titelAr: 'مشاكل النقود والفواتير',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 14: Geldprobleme',
+      titelAr: 'الحساب البنكي والتعامل مع النقود',
+      titelDe: 'Deutsch lernen (A2) | Nicos Weg | Folge 6: Mein Bankkonto',
       quelle: 'DW',
-      youtubeId: 'FL0n-FMuxhA',
+      youtubeId: 'geYuMJBnDSs',
     },
   ],
-  'b1-19': [
+  'b2-01': [
     {
-      titelAr: 'حديقة صغيرة خلف البيت: حلم كثير من الألمان',
+      titelAr: 'الوطن: ما معنى أن يكون لك مكان تنتمي إليه',
       titelDe: 'Deutsch lernen mit Videos | Der Traum vom eigenen Schrebergarten | mit deutschen Untertiteln',
       quelle: 'DW',
       youtubeId: 'Qdmmr2tyx1Q',
     },
   ],
-  'b1-20': [
-    {
-      titelAr: 'الولايات والحكومة في ألمانيا',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 61: Bund und Länder',
-      quelle: 'DW',
-      youtubeId: 'F4Uqilxa58A',
-    },
-  ],
-  'b2-01': [
-    {
-      titelAr: 'وطن جديد: كيف يبدأ الناس من جديد',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 73: Neue Heimat',
-      quelle: 'DW',
-      youtubeId: 'B0B2Lpte73E',
-    },
-  ],
   'b2-02': [
-    {
-      titelAr: 'الحياة على جزيرة صغيرة بين المد والجزر',
-      titelDe: 'Deutsch lernen mit Videos | Zwischen Ebbe und Flut: das Leben auf einer Hallig | mit Untertiteln',
-      quelle: 'DW',
-      youtubeId: 'Tq2l6TJ4sEg',
-    },
-  ],
-  'b2-03': [
     {
       titelAr: 'اللغة الألمانية: لماذا تبدو قاسية في أذن كثير من الناس',
       titelDe: 'Deutsch lernen mit Videos | Warum die deutsche Sprache für viele hart klingt | mit Untertiteln',
@@ -521,15 +351,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'V3Pg3EknMgY',
     },
   ],
-  'b2-04': [
-    {
-      titelAr: 'الشاي في شرق فريزيا: مكان ولهجة وعادة',
-      titelDe: 'Deutsch lernen mit Videos | Tee: das Nationalgetränk Ostfrieslands | mit deutschen Untertiteln',
-      quelle: 'DW',
-      youtubeId: 'NshG71-P3eQ',
-    },
-  ],
-  'b2-05': [
+  'b2-03': [
     {
       titelAr: 'العمل بعد الستين: هل يتوقف العمر عن العمل؟',
       titelDe: 'Deutsch lernen mit Videos | Arbeiten im Alter? Ein Wiener Café zeigt wie | mit deutschen Untertiteln',
@@ -537,7 +359,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'qD-OCKiwXjA',
     },
   ],
-  'b2-06': [
+  'b2-04': [
     {
       titelAr: 'الأسر الجديدة وأشكالها في ألمانيا',
       titelDe: 'Deutsch lernen (B2/C1) | Die neuen Familien',
@@ -545,15 +367,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'Obo0tSsZMyo',
     },
   ],
-  'b2-07': [
-    {
-      titelAr: 'مقهى لمرضى الخرف: حياة اجتماعية',
-      titelDe: 'Deutsch lernen mit Videos | Zurück ins Leben: eine Kneipe für Demenzkranke | deutsche Untertitel',
-      quelle: 'DW',
-      youtubeId: 'smkSz3uxiec',
-    },
-  ],
-  'b2-08': [
+  'b2-05': [
     {
       titelAr: 'البحث العلمي: بدائل للتجارب على الحيوانات',
       titelDe: 'Deutsch lernen mit Videos | Algentest statt Tierversuch | mit deutschen Untertiteln',
@@ -561,15 +375,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'B5WqqzBMzVM',
     },
   ],
-  'b2-09': [
-    {
-      titelAr: 'ويكيبيديا: موسوعة يكتبها الجميع',
-      titelDe: 'Deutsch lernen (B2/C1) | Wikipedia – das Online-Lexikon für alle',
-      quelle: 'DW',
-      youtubeId: 'ekOnEIoj6NA',
-    },
-  ],
-  'b2-10': [
+  'b2-06': [
     {
       titelAr: 'الحركة والصحة: الرقص كتمرين',
       titelDe: 'Deutsch lernen mit Videos | Fit mit afrikanischen Tänzen | mit deutschen Untertiteln',
@@ -577,15 +383,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'zPFUg_X2VQM',
     },
   ],
-  'b2-11': [
-    {
-      titelAr: 'التزحلق على الجليد في الغابة السوداء',
-      titelDe: 'Deutsch lernen (B2/C1) | Der Schwarzwald – ein Paradies für Skilangläufer',
-      quelle: 'DW',
-      youtubeId: 'crh7rQoq-oY',
-    },
-  ],
-  'b2-12': [
+  'b2-07': [
     {
       titelAr: 'الثقافة بين التقدير والانتقاد: حالة ويني تو',
       titelDe: 'Deutsch lernen mit Videos | Winnetou: zwischen Kult und Kritik | mit deutschen Untertiteln',
@@ -593,15 +391,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'GneHMTwzyo8',
     },
   ],
-  'b2-13': [
-    {
-      titelAr: 'أكتوبرفيست: مهرجان شعبي كبير',
-      titelDe: 'Deutsch lernen mit Videos | Riesenspaß auf dem Oktoberfest | mit deutschen Untertiteln',
-      quelle: 'DW',
-      youtubeId: 'iZZaC6VVhCQ',
-    },
-  ],
-  'b2-14': [
+  'b2-08': [
     {
       titelAr: 'اتفاقية شنغن: حدود مفتوحة في أوروبا',
       titelDe: 'Deutsch lernen (B2/C1) | Schengen – Symbol für ein offenes Europa',
@@ -609,15 +399,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'hw2x11EM2Vk',
     },
   ],
-  'b2-15': [
-    {
-      titelAr: 'سقوط السور: صفحة من تاريخ ألمانيا',
-      titelDe: 'Deutsch lernen (B1) | Nicos Weg | Folge 11: Die Mauer',
-      quelle: 'DW',
-      youtubeId: '3P7t_K9vH4g',
-    },
-  ],
-  'b2-16': [
+  'b2-09': [
     {
       titelAr: 'المال كموضوع خلاف بين الشريكين',
       titelDe: 'Deutsch lernen mit Videos | Geld – Ein Konfliktthema in Beziehungen? | mit deutschen Untertiteln',
@@ -625,15 +407,7 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'HX7xeKPDsrA',
     },
   ],
-  'b2-17': [
-    {
-      titelAr: 'الجمال نسبي: كيف نرى أنفسنا',
-      titelDe: 'Deutsch lernen mit Videos: Schönheit ist relativ',
-      quelle: 'DW',
-      youtubeId: 'G7oFsFQQpFY',
-    },
-  ],
-  'b2-18': [
+  'b2-10': [
     {
       titelAr: 'نساء في مجال الفضاء: نظرة إلى المستقبل',
       titelDe: 'Deutsch lernen (B2/C1) | Mehr Frauen in die Raumfahrt',
@@ -641,26 +415,10 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
       youtubeId: 'zSFPFWiraMo',
     },
   ],
-  'b2-19': [
-    {
-      titelAr: 'طاقة نظيفة من شمال ألمانيا',
-      titelDe: 'Deutsch lernen (B2/C1) | Saubere Energie aus Norddeutschland',
-      quelle: 'DW',
-      youtubeId: 'nyFM658JR9c',
-    },
-  ],
-  'b2-20': [
-    {
-      titelAr: 'تخزين الطاقة لمستقبل الكهرباء',
-      titelDe: 'Deutsch lernen mit Videos | Batteriespeicher für die Energiewende | mit deutschen Untertiteln',
-      quelle: 'DW',
-      youtubeId: 'mhpiNf2ZWZ4',
-    },
-  ],
 };
 
-export function videosFor(lessonId: string): LessonVideo[] {
-  return LESSON_VIDEOS[lessonId] ?? [];
+export function videosFor(chapterId: string): LessonVideo[] {
+  return LESSON_VIDEOS[chapterId] ?? [];
 }
 
 /** The address the publisher's player is framed from. */

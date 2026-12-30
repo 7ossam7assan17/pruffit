@@ -149,8 +149,8 @@ export default async function LektionPage({ params }: PageProps) {
   // exercise at the end draws a fixed share from every part except the dialogue:
   // a line of dialogue on its own is hard to follow once the scene is gone, so
   // it is asked in the dialogue step and never in the closing exercise.
-  // The videos of this lesson. They follow the lesson's own topic, so a lesson
-  // without a video that matches it simply shows no video step.
+  // The videos of this chapter. A chapter without a matching video simply shows
+  // no video step.
   const lektionVideos = videosFor(lektion.id);
   const uebungen = uebungenFuer(lektion, kern);
   const mitKey = (fragen: typeof uebungen.wortschatz, kuerzel: string): KursFrageMitKey[] =>
