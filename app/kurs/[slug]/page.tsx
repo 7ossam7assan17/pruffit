@@ -22,8 +22,10 @@ import KursKonjugationTabelle from "./KursKonjugation";
 import KursLektion from "./KursLektion";
 import KursGate from "./KursGate";
 import TeilUebung, { KursUebungenProvider } from "./KursUebungen";
-import KursWoerter, { type KursWort } from "./KursWoerter";
+import KursWoerter from "./KursWoerter";
 import { ordneWoerter } from "@/lib/wort-reihenfolge";
+import { worteVon } from "@/lib/kurs-woerter";
+import { namenFuer } from "@/lib/kurs-namen";
 import KursDialog from "./KursDialog";
 import A1BasisTafel from "./A1BasisTafel";
 import { uebungFuer } from "@/lib/lektion-uebung";
@@ -43,27 +45,6 @@ function szeneFuer(lektion: { titelDe: string; slug: string }) {
   if (/telefon|anruf|handy|nummer/.test(text)) return "/szenen/telefon.webp";
   if (/begr|vorstell|person|kennenlern|name/.test(text)) return "/szenen/vorstellen.webp";
   return "/szenen/kurs.webp";
-}
-
-// Two speakers need two names. Lessons that do not name their people get a
-// pair from this list, picked by the lesson itself so the same lesson always
-// shows the same two people.
-const NAMEN_PAARE: { A: string; B: string }[] = [
-  { A: "Lena", B: "Karim" },
-  { A: "Sara", B: "Jonas" },
-  { A: "Mia", B: "Omar" },
-  { A: "Nour", B: "Felix" },
-  { A: "Hana", B: "David" },
-  { A: "Yara", B: "Tobias" },
-  { A: "Mona", B: "Lukas" },
-  { A: "Rania", B: "Jan" },
-];
-
-function namenFuer(lektion: { slug: string; personen?: { A?: string; B?: string } }) {
-  if (lektion.personen?.A && lektion.personen?.B) return { A: lektion.personen.A, B: lektion.personen.B };
-  let h = 0;
-  for (let i = 0; i < lektion.slug.length; i++) h = (h * 31 + lektion.slug.charCodeAt(i)) % 9973;
-  return NAMEN_PAARE[h % NAMEN_PAARE.length];
 }
 
 export function generateStaticParams() {
@@ -88,32 +69,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-function worteVon(namen: string[]): KursWort[] {
-  const out: KursWort[] = [];
-  for (const name of namen) {
-    const gesucht = name.toLowerCase().replace(/-$/, "");
-    // A stem such as "Lieblings-" is written to be completed by the dictionary, so
-    // it may match a longer word. A whole word may not: "schön" must never come
-    // back as "Schönwetterphase", and "bar" never as "Bargeld".
-    const treffer =
-      ALL_WORTBILDER.find((item) => item.wort === name) ??
-      ALL_WORTBILDER.find((item) => item.wort.toLowerCase() === gesucht) ??
-      (name.endsWith("-") ? ALL_WORTBILDER.find((item) => item.wort.toLowerCase().startsWith(gesucht)) : undefined);
-    if (treffer) {
-      out.push({
-        id: treffer.id,
-        wort: treffer.wort,
-        artikel: treffer.artikel,
-        plural: treffer.plural,
-        arabisch: treffer.arabisch,
-        beispiel: treffer.beispiel,
-        beispielAr: treffer.beispielAr,
-        thema: treffer.thema,
-      });
-    }
-  }
-  return out;
-}
 
 
 export default async function LektionPage({ params }: PageProps) {
@@ -245,6 +200,12 @@ export default async function LektionPage({ params }: PageProps) {
             <span className="font-bold">هدف الدرس: </span>
             {zielVon(lektion)}
           </p>
+          <Link
+            href={`/kurs/${lektion.slug}/pdf`}
+            className="mt-3 inline-flex min-h-10 items-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--card)] px-3 text-sm font-semibold text-[var(--green)]"
+          >
+            نسخة للطباعة — PDF
+          </Link>
         </header>
 
         {(() => {
