@@ -6,6 +6,7 @@ for speaker B, joined with a short pause and mastered to the platform level.
 import argparse
 import asyncio
 import json
+import os
 import pathlib
 import subprocess
 import tempfile
@@ -13,7 +14,8 @@ import tempfile
 import edge_tts
 
 VOICE = {"A": "de-DE-ChristophNeural", "B": "de-DE-TanjaNeural"}
-RATE = "-10%"
+# The beginner path is spoken slower; the rest keeps the platform rate.
+RATE = os.environ.get("DIALOG_RATE", "-10%")
 FILTER = ("highpass=f=70,equalizer=f=2600:width_type=q:w=1.4:g=2.5,"
           "loudnorm=I=-16:TP=-1.5:LRA=11")
 
