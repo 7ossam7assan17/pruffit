@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHeader from "@/app/components/PageHeader";
-import MenuIcon from "@/app/components/home/MenuIcon";
+import MenuIcon, { SearchIcon } from "@/app/components/home/MenuIcon";
 import type { MenuIconName } from "@/lib/nav";
 
 export const metadata: Metadata = {
@@ -25,6 +25,11 @@ export default function WerkzeugePage() {
         crumbs={[{ href: "/", label: "الرئيسية" }, { label: "الأدوات" }]}
       />
       <div className="mx-auto w-full max-w-5xl px-4 pb-10 pt-4">
+        {/* Search left the home screen and lives here with the rest of the tools. */}
+        <form action="/suche" role="search" className="app-search mb-4">
+          <SearchIcon className="app-search-icon" />
+          <input type="search" name="q" placeholder="ابحث عن درس أو كلمة أو قاعدة" aria-label="ابحث عن درس أو كلمة أو قاعدة" />
+        </form>
         <ul className="grid gap-3 sm:grid-cols-2">
           {TOOLS.map((tool) => (
             <li key={tool.href}>

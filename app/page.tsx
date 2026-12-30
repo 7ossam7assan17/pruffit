@@ -1,17 +1,9 @@
 import type { Metadata } from "next";
-import { cacheLife } from "next/cache";
 import Link from "next/link";
-import { heroSlideAt } from "@/lib/hero-rotation";
 
-import ErrorsLine from "@/app/components/home/ErrorsLine";
-import MenuIcon, { ChevronLeft, SearchIcon } from "@/app/components/home/MenuIcon";
-import PlanCard from "@/app/components/home/PlanCard";
+import MenuIcon from "@/app/components/home/MenuIcon";
 import ContinueCard from "@/app/components/ContinueCard";
-import { arZahl } from "@/lib/zahl";
-import { NAV_GROUPS, type NavLink } from "@/lib/nav";
-import { KNOTEN } from "@/lib/grammatik";
-import { PLAN_WORDS } from "@/lib/plan-index";
-import HomeAccountLinks from "@/app/components/HomeAccountLinks";
+import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 
 export const metadata: Metadata = {
   title: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
@@ -19,40 +11,29 @@ export const metadata: Metadata = {
     "تعلم الألماني من الصفر إلى B2: دروس مرتبة، تمارين وامتحانات مستوى، تحضير لامتحان جوته، وشرح بالعربي.",
 };
 
-// Two rows carry a number instead of a phrase, and both are counted from the
-// bank itself, so the menu can never promise more than the platform holds.
-const COUNTS: Record<string, string> = {
-  "/grammatik": `${arZahl(KNOTEN.length)} موضوع`,
-  "/woerterbuch": `${arZahl(PLAN_WORDS.length)} كلمة`,
-};
+// The path is the whole page: four steps, each one a door to its own level. The
+// numbers come from the course itself, so a step can never promise more lessons
+// than the level holds.
+const STUFEN = [
+  { level: "a1", name: "A1", label: "البداية" },
+  { level: "a2", name: "A2", label: "الأساسيات" },
+  { level: "b1", name: "B1", label: "المتوسط" },
+  { level: "b2", name: "B2", label: "المتقدّم" },
+] as const;
 
-function Zeile({ link }: { link: NavLink }) {
-  return (
-    <Link href={link.href} className="app-row">
-      <span className="app-row-icon">
-        <MenuIcon name={link.icon} />
-      </span>
-      <span className="app-row-text">
-        <span className="app-row-label">{link.label}</span>
-        {link.href === "/fehlerheft" ? <ErrorsLine fallback={link.sub} /> : <span className="app-row-sub">{COUNTS[link.href] ?? link.sub}</span>}
-      </span>
-      <span className="app-row-chevron">
-        <ChevronLeft />
-      </span>
-    </Link>
-  );
-}
+const BEWEISE = [
+  { titel: "امتحانات كاملة", text: "نماذج على ترتيب الامتحان وتوقيته." },
+  { titel: "تصحيح فوري", text: "تعرف خطأك وسببه بعد كل سؤال." },
+  { titel: "ملازم للطباعة", text: "كل درس في ورقة تحمل اسمه وترقيمها." },
+];
 
-// The banner picture is picked from the clock. Caching it for five minutes lets
-// the page stay static and still swap to the next picture within one slot.
-async function currentHero() {
-  "use cache";
-  cacheLife({ stale: 0, revalidate: 300, expire: 3600 });
-  return heroSlideAt(Date.now());
-}
+export default function HomePage() {
+  const zahlen = new Map<string, number>();
+  for (const chapter of KURS_CHAPTERS) {
+    const key = chapter.id.slice(0, 2);
+    zahlen.set(key, (zahlen.get(key) ?? 0) + 1);
+  }
 
-export default async function HomePage() {
-  const hero = await currentHero();
   return (
     <main dir="rtl" className="app-home">
       <div className="app-shell">
@@ -68,41 +49,39 @@ export default async function HomePage() {
           </Link>
         </header>
 
-        <form action="/suche" role="search" className="app-search">
-          <SearchIcon className="app-search-icon" />
-          <input type="search" name="q" placeholder="ابحث عن درس أو كلمة أو قاعدة" aria-label="ابحث عن درس أو كلمة أو قاعدة" />
-        </form>
+        <section className="home-kopf">
+          <h1 className="home-satz">
+            تعلّم الألمانية من A1 إلى B2 بشرح عربي، مع تدريب على امتحان جوته.
+          </h1>
+          <Link href="/kurs/stufe/a1" className="home-start">
+            ابدأ الآن
+          </Link>
+        </section>
 
-        <figure className="app-hero">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={hero.src} alt={hero.alt} width={1200} height={700} loading="eager" />
-          <figcaption>{hero.caption}</figcaption>
-        </figure>
+        <ContinueCard className="home-weiter" />
 
-        <Link
-          href="/stunde"
-          className="mb-3 flex min-h-12 items-center justify-center rounded-2xl bg-[var(--green-deep)] px-4 text-center text-base font-bold text-white"
-        >
-          حصة النهاردة
-        </Link>
+        <section className="home-stufen" aria-label="مسار المستويات">
+          {STUFEN.map((stufe, index) => (
+            <Link key={stufe.level} href={`/kurs/stufe/${stufe.level}`} className="home-stufe">
+              <span className="home-stufe-num">{index + 1}</span>
+              <span className="home-stufe-name" dir="ltr">
+                {stufe.name}
+              </span>
+              <span className="home-stufe-label">{stufe.label}</span>
+              <span className="home-stufe-zahl">{zahlen.get(stufe.level) ?? 0} درسًا</span>
+            </Link>
+          ))}
+        </section>
 
-        <ContinueCard className="mb-3" />
-        <PlanCard />
-
-        {NAV_GROUPS.map((group) => (
-          <section key={group.key} className="app-section">
-            <h2 className="app-section-title">{group.label}</h2>
-            <div className="app-card">
-              {group.links.map((link) => (
-                <Zeile key={link.href} link={link} />
-              ))}
+        <section className="home-beweise" aria-label="ما تجده على المنصة">
+          {BEWEISE.map((beweis) => (
+            <div key={beweis.titel} className="home-beweis">
+              <span className="home-beweis-titel">{beweis.titel}</span>
+              <span className="home-beweis-text">{beweis.text}</span>
             </div>
-          </section>
-        ))}
-
-        <HomeAccountLinks />
+          ))}
+        </section>
       </div>
-
     </main>
   );
 }
