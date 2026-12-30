@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { ChevronLeft } from "@/app/components/home/MenuIcon";
 
 import { bestandeneLevel } from "@/lib/kurs-progress";
-import { LEVELS, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
 
 import KursList, { type KursZeile } from "./KursList";
 
@@ -16,7 +16,7 @@ function Stufe({
   zustand,
   bestanden,
 }: {
-  level: KursLevel;
+  level: AlleLevel;
   lektionen: KursZeile[];
   zustand: "offen" | "gesperrt";
   bestanden: boolean;
@@ -91,7 +91,7 @@ export default function KursStufen({ proLevel }: { proLevel: Record<string, Kurs
 
   return (
     <div className="space-y-8">
-      {LEVELS.map((level) => {
+      {ALLE_LEVELS.map((level) => {
         const vorher = vorherigesLevel(level);
         const offen = !vorher || bestanden.includes(vorher) || bestanden.includes(level);
         return (

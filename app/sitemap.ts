@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 import { wordSlug } from "@/lib/word-slug";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
-import { LEVELS } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, LEVELS } from "@/lib/kurs-exam";
 
 const BASE = "https://pruffit.vercel.app";
 
@@ -43,19 +43,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
   }));
   // صفحات المستوى وامتحانات المستوى: جزء من مسار الكورس ولازم يبقوا في الخريطة.
-  const levelPages = LEVELS.flatMap((level) => [
+  const levelPages = ALLE_LEVELS.flatMap((level) => [
     {
       url: `${BASE}/kurs/stufe/${level.toLowerCase()}`,
       lastModified: new Date(),
       changeFrequency: "weekly" as const,
       priority: 0.8,
     },
-    {
-      url: `${BASE}/kurs/pruefung/${level.toLowerCase()}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    },
+    // An exam page exists only for a level whose chapters are written.
+    ...((LEVELS as readonly string[]).includes(level)
+      ? [
+          {
+            url: `${BASE}/kurs/pruefung/${level.toLowerCase()}`,
+            lastModified: new Date(),
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+          },
+        ]
+      : []),
   ]);
   // شرح الامتحان لكل مستوى: صفحات محتوى ثابتة تظهر في البحث.
   const formatPages = LEVELS.map((level) => ({

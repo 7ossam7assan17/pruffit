@@ -21,7 +21,7 @@ export default function KursExam({
   level: KursLevel;
   pool: ExamFrage[];
   naechstes: KursLevel | null;
-  vorheriges: KursLevel | null;
+  vorheriges: string | null;
 }) {
   const [fragen, setFragen] = useState<ExamFrage[] | null>(null);
   const [index, setIndex] = useState(0);

@@ -12,7 +12,7 @@ export interface KursZeile {
   nummer: number;
   titelAr: string;
   titelDe: string;
-  level: "A1" | "A2" | "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2" | "C1";
 }
 
 export default function KursList({ lektionen }: { lektionen: KursZeile[] }) {

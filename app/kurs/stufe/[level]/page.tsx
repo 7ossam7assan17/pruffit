@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
-import { LEVELS, type KursLevel } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, type AlleLevel } from "@/lib/kurs-exam";
 
 import StufeClient from "./StufeClient";
 
@@ -10,12 +10,12 @@ import StufeClient from "./StufeClient";
 // يبقى مجرد عنوان فوق قائمة طويلة جوه صفحة المسار كلها.
 
 export function generateStaticParams() {
-  return LEVELS.map((level) => ({ level: level.toLowerCase() }));
+  return ALLE_LEVELS.map((level) => ({ level: level.toLowerCase() }));
 }
 
-function alsLevel(wert: string): KursLevel | null {
+function alsLevel(wert: string): AlleLevel | null {
   const oben = wert.toUpperCase();
-  return (LEVELS as readonly string[]).includes(oben) ? (oben as KursLevel) : null;
+  return (ALLE_LEVELS as readonly string[]).includes(oben) ? (oben as AlleLevel) : null;
 }
 
 export async function generateMetadata({

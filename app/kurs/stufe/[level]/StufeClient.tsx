@@ -7,7 +7,7 @@ import PageHeader from "@/app/components/PageHeader";
 import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import { arZahl } from "@/lib/zahl";
 import { bestandeneLevel, fertigeLektionen } from "@/lib/kurs-progress";
-import { LEVELS, vorherigesLevel, type KursLevel } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
 
 import KursList, { type KursZeile } from "../../KursList";
 
@@ -18,7 +18,7 @@ export default function StufeClient({
   level,
   lektionen,
 }: {
-  level: KursLevel;
+  level: AlleLevel;
   lektionen: KursZeile[];
 }) {
   const [bestanden, setBestanden] = useState<string[]>([]);
@@ -38,7 +38,7 @@ export default function StufeClient({
   const offen = !vorher || bestanden.includes(vorher) || bestanden.includes(level);
   const geschafft = bestanden.includes(level);
   const erledigt = lektionen.filter((lektion) => fertig.includes(lektion.id)).length;
-  const naechste = LEVELS[LEVELS.indexOf(level) + 1] ?? null;
+  const naechste = ALLE_LEVELS[ALLE_LEVELS.indexOf(level) + 1] ?? null;
 
   const stand = geschafft ? "اجتزت الامتحان" : offen ? "مفتوح" : "مغلق";
 
