@@ -1839,6 +1839,7 @@ main,
 }
 
 .pdf-sheet {
+  position: relative;
   max-width: 210mm;
   margin: 0 auto;
   background: #fff;
@@ -2088,7 +2089,7 @@ main,
   .back-strip,
   .app-nav,
   .scroll-top,
-  footer {
+  footer:not(.pdf-fuss) {
     display: none !important;
   }
 
@@ -2140,4 +2141,284 @@ main,
 .pdf-wort-ar {
   margin-inline-start: 6px;
   color: var(--ink);
+}
+
+/* The sheet carries the notebook's furniture: the level and the PrüFit mark at
+   the top right, the chapter's own number and titles opposite them, the green
+   spine down the right edge, the pale PrüFit watermark across the paper and the
+   foot line under everything. On screen they sit in the sheet; in print they
+   are fixed, so the browser repeats them on every page it prints. */
+.pdf-kopf {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10mm;
+  padding-bottom: 3mm;
+  border-bottom: 1px solid var(--line);
+}
+
+.pdf-kopf-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pdf-stufe {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: var(--green-deep);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.pdf-marke {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--green-deep);
+}
+
+.pdf-kopf-rechts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  text-align: left;
+}
+
+.pdf-folge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.pdf-kopf-ar {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--green-deep);
+}
+
+.pdf-kopf-de {
+  font-size: 11.5px;
+  color: var(--muted);
+  text-align: left;
+}
+
+.pdf-kopf-strich {
+  display: block;
+  width: 28mm;
+  height: 2px;
+  margin-top: 3px;
+  background: var(--gold);
+}
+
+.pdf-ruecken {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 5mm;
+  background: var(--green-deep);
+  border-radius: 0 10px 10px 0;
+}
+
+.pdf-wasserzeichen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 140px;
+  font-weight: 800;
+  color: var(--green);
+  opacity: 0.06;
+  transform: rotate(-30deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.pdf-head,
+.pdf-sec,
+.pdf-fuss {
+  position: relative;
+  z-index: 1;
+}
+
+.pdf-fuss {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6mm;
+  margin-top: 16px;
+  padding-top: 2mm;
+  border-top: 1px solid var(--line);
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.pdf-fuss-marke {
+  font-weight: 800;
+  color: var(--green-deep);
+}
+
+.pdf-fuss-kapitel {
+  text-align: left;
+}
+
+@media print {
+  /* Room for the fixed head and foot on every page. */
+  @page {
+    size: A4;
+    margin: 26mm 14mm 18mm;
+  }
+
+  .pdf-kopf {
+    position: fixed;
+    top: -21mm;
+    right: 0;
+    left: 0;
+    padding-bottom: 2mm;
+    background: #fff;
+    z-index: 3;
+  }
+
+  .pdf-fuss {
+    position: fixed;
+    bottom: -13mm;
+    right: 0;
+    left: 0;
+    margin: 0;
+    background: #fff;
+    z-index: 3;
+  }
+
+  .pdf-ruecken {
+    position: fixed;
+    top: -26mm;
+    bottom: -18mm;
+    right: -14mm;
+    width: 5mm;
+    border-radius: 0;
+    z-index: 3;
+  }
+
+  .pdf-wasserzeichen {
+    position: fixed;
+    font-size: 150px;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+/* One sheet of paper per page: the head, the foot, the spine and the watermark
+   belong to the page box itself, so what the browser prints is exactly what the
+   screen shows, page for page. */
+.pdf-seite {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+  min-height: 297mm;
+  padding: 12mm 16mm 12mm 12mm;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 8mm;
+  overflow: hidden;
+}
+
+.pdf-inhalt {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+
+.pdf-seite .pdf-kopf,
+.pdf-seite .pdf-fuss,
+.pdf-seite .pdf-ruecken,
+.pdf-seite .pdf-wasserzeichen {
+  position: absolute;
+}
+
+.pdf-seite .pdf-kopf {
+  top: 10mm;
+  right: 16mm;
+  left: 12mm;
+  z-index: 2;
+}
+
+.pdf-seite .pdf-fuss {
+  bottom: 8mm;
+  right: 16mm;
+  left: 12mm;
+  margin: 0;
+  z-index: 2;
+}
+
+.pdf-seite .pdf-ruecken {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 5mm;
+  border-radius: 0 10px 10px 0;
+  z-index: 2;
+}
+
+.pdf-seite .pdf-wasserzeichen {
+  inset: 0;
+  z-index: 0;
+}
+
+.pdf-seite .pdf-inhalt {
+  margin-top: 22mm;
+  margin-bottom: 12mm;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  .pdf-sheet {
+    display: contents;
+  }
+
+  .pdf-seite {
+    height: 100vh;
+    min-height: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .pdf-seite:last-child {
+    break-after: avoid;
+    page-break-after: avoid;
+    margin-bottom: 0;
+    height: auto;
+    min-height: 0;
+  }
+
+  /* Nothing after the last sheet: a stray margin prints an empty page. */
+  .pdf-page,
+  .pdf-sheet {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    background: #fff !important;
+  }
+
+  html,
+  body {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0;
+    display: block !important;
+  }
 }
