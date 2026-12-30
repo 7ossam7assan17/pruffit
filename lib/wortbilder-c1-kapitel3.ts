@@ -1,0 +1,26 @@
+// Chapter 3 of Aspekte neu C1, «An die Arbeit!»: applying for a job, studying,
+// and the words a working life is described with. Articles and plurals are the
+// ones Wiktionary gives; a noun without a plural carries "-".
+import type { Wortbild } from "./wortbilder-data";
+
+export const WORTBILDER_C1_KAPITEL3: Wortbild[] = [
+  { id: "c1-03-bewerbung", wort: "Bewerbung", artikel: "die", plural: "Bewerbungen", arabisch: "طلب التوظيف", niveau: "C1", thema: "arbeit", icon: "brief", beispiel: "Meine Bewerbung ist seit Montag unterwegs.", beispielAr: "طلب توظيفي في الطريق منذ الاثنين." },
+  { id: "c1-03-lebenslauf", wort: "Lebenslauf", artikel: "der", plural: "Lebensläufe", arabisch: "السيرة الذاتية", niveau: "C1", thema: "arbeit", icon: "dokument", beispiel: "Im Lebenslauf fehlt noch das Praktikum.", beispielAr: "ما زال التدريب العملي ناقصًا في السيرة الذاتية." },
+  { id: "c1-03-qualifikation", wort: "Qualifikation", artikel: "die", plural: "Qualifikationen", arabisch: "مؤهل", niveau: "C1", thema: "arbeit", icon: "heft", beispiel: "Für diese Stelle fehlt mir eine Qualifikation.", beispielAr: "ينقصني مؤهل واحد لهذه الوظيفة." },
+  { id: "c1-03-ausbildung", wort: "Ausbildung", artikel: "die", plural: "Ausbildungen", arabisch: "تدريب مهني", niveau: "C1", thema: "arbeit", icon: "arbeit", beispiel: "Sie macht eine Ausbildung zur Krankenpflegerin.", beispielAr: "تتلقى تدريبًا مهنيًا لتصبح ممرضة." },
+  { id: "c1-03-praktikum", wort: "Praktikum", artikel: "das", plural: "Praktika", arabisch: "تدريب عملي", niveau: "C1", thema: "arbeit", icon: "arbeit", beispiel: "Das Praktikum dauert sechs Wochen.", beispielAr: "التدريب العملي يستمر ستة أسابيع." },
+  { id: "c1-03-zeugnis", wort: "Zeugnis", artikel: "das", plural: "Zeugnisse", arabisch: "شهادة", niveau: "C1", thema: "arbeit", icon: "dokument", beispiel: "Er hat das Zeugnis der letzten Firma dabei.", beispielAr: "معَه شهادة الشركة الأخيرة." },
+  { id: "c1-03-faehigkeit", wort: "Fähigkeit", artikel: "die", plural: "Fähigkeiten", arabisch: "قدرة", niveau: "C1", thema: "arbeit", icon: "hand", beispiel: "Geduld ist eine Fähigkeit, die man üben kann.", beispielAr: "الصبر قدرة يمكن تدريبها." },
+  { id: "c1-03-arbeitgeber", wort: "Arbeitgeber", artikel: "der", plural: "Arbeitgeber", arabisch: "صاحب العمل", niveau: "C1", thema: "arbeit", icon: "amt", beispiel: "Der Arbeitgeber zahlt die Fahrtkosten.", beispielAr: "صاحب العمل يدفع تكاليف التنقل." },
+  { id: "c1-03-vorstellungsgespraech", wort: "Vorstellungsgespräch", artikel: "das", plural: "Vorstellungsgespräche", arabisch: "مقابلة العمل", niveau: "C1", thema: "arbeit", icon: "gespraech", beispiel: "Das Vorstellungsgespräch ist am Dienstag.", beispielAr: "مقابلة العمل يوم الثلاثاء." },
+  { id: "c1-03-stelle", wort: "Stelle", artikel: "die", plural: "Stellen", arabisch: "وظيفة", niveau: "C1", thema: "arbeit", icon: "arbeit", beispiel: "Die Stelle ist nur in Teilzeit zu haben.", beispielAr: "الوظيفة متاحة بدوام جزئي فقط." },
+  { id: "c1-03-gehalt", wort: "Gehalt", artikel: "das", plural: "Gehälter", arabisch: "راتب", niveau: "C1", thema: "arbeit", icon: "geld", beispiel: "Das Gehalt wird am Monatsende überwiesen.", beispielAr: "يُحوَّل الراتب في نهاية الشهر." },
+  { id: "c1-03-berufserfahrung", wort: "Berufserfahrung", artikel: "die", plural: "Berufserfahrungen", arabisch: "خبرة مهنية", niveau: "C1", thema: "arbeit", icon: "heft", beispiel: "Sie bringt zehn Jahre Berufserfahrung mit.", beispielAr: "تجلب معها عشر سنوات من الخبرة المهنية." },
+  { id: "c1-03-sabbatical", wort: "Sabbatical", artikel: "das", plural: "Sabbaticals", arabisch: "إجازة طويلة", niveau: "C1", thema: "arbeit", icon: "amt", beispiel: "Er nimmt ein Sabbatical von sechs Monaten.", beispielAr: "يأخذ إجازة طويلة مدتها ستة أشهر." },
+  { id: "c1-03-flexibilitaet", wort: "Flexibilität", artikel: "die", plural: "-", arabisch: "مرونة", niveau: "C1", thema: "arbeit", icon: "hand", beispiel: "Der Beruf verlangt viel Flexibilität.", beispielAr: "المهنة تتطلب مرونة كبيرة." },
+  { id: "c1-03-zuverlaessigkeit", wort: "Zuverlässigkeit", artikel: "die", plural: "-", arabisch: "الالتزام بالمواعيد", niveau: "C1", thema: "arbeit", icon: "haken", beispiel: "Zuverlässigkeit zählt mehr als Tempo.", beispielAr: "الالتزام أهم من السرعة." },
+  { id: "c1-03-kuendigung", wort: "Kündigung", artikel: "die", plural: "Kündigungen", arabisch: "إنهاء عقد العمل", niveau: "C1", thema: "arbeit", icon: "dokument", beispiel: "Die Kündigung muss schriftlich kommen.", beispielAr: "يجب أن يأتي إنهاء العقد كتابةً." },
+  { id: "c1-03-aufstieg", wort: "Aufstieg", artikel: "der", plural: "Aufstiege", arabisch: "ترقٍّ", niveau: "C1", thema: "arbeit", icon: "berg", beispiel: "Ohne Fortbildung gibt es keinen Aufstieg.", beispielAr: "بلا تدريب إضافي لا ترقّي." },
+  { id: "c1-03-teilzeit", wort: "Teilzeit", artikel: "die", plural: "Teilzeiten", arabisch: "دوام جزئي", niveau: "C1", thema: "arbeit", icon: "arbeit", beispiel: "Nach der Geburt arbeitet sie in Teilzeit.", beispielAr: "بعد الولادة تعمل بدوام جزئي." },
+  { id: "c1-03-studiengang", wort: "Studiengang", artikel: "der", plural: "Studiengänge", arabisch: "تخصص جامعي", niveau: "C1", thema: "schule", icon: "heft", beispiel: "Dieser Studiengang dauert vier Semester.", beispielAr: "هذا التخصص الجامعي يستمر أربعة فصول." },
+];
