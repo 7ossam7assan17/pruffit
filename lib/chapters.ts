@@ -67,6 +67,7 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "c1-07", level: "C1", nummer: 7, titelDe: "Recht so!", titelAr: "القانون كذلك" },
   { id: "c1-08", level: "C1", nummer: 8, titelDe: "Du bist, was du bist", titelAr: "أنت ما أنت" },
   { id: "c1-09", level: "C1", nummer: 9, titelDe: "Die schöne Welt der Künste", titelAr: "عالم الفنون الجميل" },
+  { id: "c1-10", level: "C1", nummer: 10, titelDe: "Erinnerungen", titelAr: "ذكريات" },
 ];
 
 export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwerk neu A2", B1: "Netzwerk neu B1", B2: "Aspekte neu B2", C1: "Aspekte neu C1" };
@@ -85,6 +86,7 @@ export const LESSON_TO_CHAPTER: Record<string, string> = {
  "c1-08": "c1-07",
  "c1-09": "c1-08",
  "c1-10": "c1-09",
+ "c1-11": "c1-10",
  "a1-00": "a1-01",
  "a1-01": "a1-01",
  "a1-02": "a1-05",
