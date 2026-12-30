@@ -15,10 +15,10 @@ export const metadata: Metadata = {
 // numbers come from the course itself, so a step can never promise more lessons
 // than the level holds.
 const STUFEN = [
-  { level: "a1", name: "A1", label: "البداية" },
-  { level: "a2", name: "A2", label: "الأساسيات" },
-  { level: "b1", name: "B1", label: "المتوسط" },
-  { level: "b2", name: "B2", label: "المتقدّم" },
+  { level: "a1", name: "A1", label: "البداية", text: "الحروف والتحيات والتعريف بالنفس." },
+  { level: "a2", name: "A2", label: "الأساسيات", text: "الحياة اليومية والسؤال والجواب." },
+  { level: "b1", name: "B1", label: "المتوسط", text: "المواقف والرأي والرسائل." },
+  { level: "b2", name: "B2", label: "المتقدّم", text: "النقاش والنصوص الطويلة والامتحان." },
 ] as const;
 
 const BEWEISE = [
@@ -56,6 +56,10 @@ export default function HomePage() {
           <Link href="/kurs/stufe/a1" className="home-start">
             ابدأ الآن
           </Link>
+          <p className="home-neben">
+            البداية مجانية، ولو لم تعرف مستواك فاختبار تحديد المستوى{" "}
+            <Link href="/einstufung">من هنا</Link>.
+          </p>
         </section>
 
         <ContinueCard className="home-weiter" />
@@ -64,11 +68,14 @@ export default function HomePage() {
           {STUFEN.map((stufe, index) => (
             <Link key={stufe.level} href={`/kurs/stufe/${stufe.level}`} className="home-stufe">
               <span className="home-stufe-num">{index + 1}</span>
-              <span className="home-stufe-name" dir="ltr">
-                {stufe.name}
+              <span className="home-stufe-body">
+                <span className="home-stufe-name" dir="ltr">
+                  {stufe.name}
+                </span>
+                <span className="home-stufe-label">{stufe.label}</span>
+                <span className="home-stufe-text">{stufe.text}</span>
+                <span className="home-stufe-zahl">{zahlen.get(stufe.level) ?? 0} درسًا</span>
               </span>
-              <span className="home-stufe-label">{stufe.label}</span>
-              <span className="home-stufe-zahl">{zahlen.get(stufe.level) ?? 0} درسًا</span>
             </Link>
           ))}
         </section>
@@ -81,6 +88,13 @@ export default function HomePage() {
             </div>
           ))}
         </section>
+
+        {/* A reader who reaches the end of the page finds the same door again. */}
+        <div className="home-schluss">
+          <Link href="/kurs/stufe/a1" className="home-start">
+            ابدأ الآن
+          </Link>
+        </div>
       </div>
     </main>
   );
