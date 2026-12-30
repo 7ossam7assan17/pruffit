@@ -702,7 +702,7 @@ export const KURS_C1: KursLektion[] = [
       { q: "Was bedeutet „Schlagfertigkeit“?", qAr: "ما معنى Schlagfertigkeit؟", options: ["schnelle, treffende Antworten", "laute Stimme", "langes Schweigen", "höfliche Begrüßung"], optionsAr: ["ردود سريعة وموجزة", "صوت عالٍ", "صمت طويل", "تحية مهذبة"], correct: 0, whyWrong: ["", "علو الصوت ليس سرعة بديهة.", "الصمت ضد المهارة المطلوبة.", "التحية لا علاقة لها بها."], typ: "wort", erklaerung: { regel: "Schlagfertigkeit هي القدرة على الرد السريع المناسب.", beispiel: "Ihre Schlagfertigkeit hat das Gespräch gerettet.", beispielAr: "سرعة بديهتها أنقذت الحوار.", falsch: "لا تعني الصوت العالي ولا الصمت." } },
       { q: "Welcher Satz steht im Nominalstil?", qAr: "أي جملة مكتوبة بالأسلوب الاسمي؟", options: ["Nach dem Lesen des Beitrags änderte sie ihre Meinung.", "Nachdem sie den Beitrag gelesen hatte, änderte sie ihre Meinung.", "Sie las den Beitrag und änderte ihre Meinung.", "Sie hat den Beitrag gelesen."], optionsAr: ["الأسلوب الاسمي", "الأسلوب الفعلي", "جملتان معطوفتان", "جملة فعلية قصيرة"], correct: 0, whyWrong: ["", "هذه جملة تابعة فعلية.", "هذه جملتان معطوفتان.", "هذه جملة فعلية بسيطة."], typ: "regel", erklaerung: { regel: "الأسلوب الاسمي يحوّل الفعل إلى اسم: nach dem Lesen.", regelListe: ["Nach dem Lesen des Beitrags …", "Beim Lernen neuer Wörter …"], falsch: "الجمل التابعة الفعلية تنتمي إلى الأسلوب الفعلي." } },
       { q: "„Er deutet an, dass er anderer Meinung ist.“ — Was macht er?", qAr: "ماذا يفعل من يقول هذه الجملة؟", options: ["Er sagt es nur indirekt.", "Er sagt es sehr deutlich.", "Er schweigt dazu.", "Er stimmt zu."], optionsAr: ["يشير إليه بصورة غير مباشرة", "يقوله بوضوح شديد", "يصمت عنه", "يوافق عليه"], correct: 0, whyWrong: ["", "الوضوح يخالف معنى andeuten.", "الصمت نقيض الإشارة.", "الموافقة عكس ما تقوله الجملة."], typ: "wort", erklaerung: { regel: "andeuten تعني الإشارة إلى شيء دون قوله صريحًا.", regelListe: ["Er deutet an, dass er anderer Meinung ist."], falsch: "الوضوح والصمت والموافقة لا تنقل معنى الفعل." } },
-      { q: "„Der Lehrer sagt, man ___ die Quellen prüfen.“", qAr: "أكمل بفعل modal في الاقتباس غير المباشر.", options: ["solle", "soll", "sollte gewesen", "sollen"], optionsAr: ["الشرطية الأولى", "الصيغة العادية", "تركيب خاطئ", "المصدر"], correct: 0, whyWrong: ["", "الصيغة العادية لا تصلح في النقل غير المباشر.", "التركيب غير موجود في الألمانية.", "المصدر لا يقع هنا."], typ: "luecke", erklaerung: { regel: "أفعال modal في الشرطية الأولى: solle, könne, müsse.", regelListe: ["Der Lehrer sagt, man solle die Quellen prüfen."], falsch: "الصيغة العادية تخص الكلام المباشر." } },
+      { q: "„Der Lehrer sagt, man ___ die Quellen prüfen.“", qAr: "أكمل بفعل موقف في الاقتباس غير المباشر.", options: ["solle", "soll", "sollte gewesen", "sollen"], optionsAr: ["الشرطية الأولى", "الصيغة العادية", "تركيب خاطئ", "المصدر"], correct: 0, whyWrong: ["", "الصيغة العادية لا تصلح في النقل غير المباشر.", "التركيب غير موجود في الألمانية.", "المصدر لا يقع هنا."], typ: "luecke", erklaerung: { regel: "أفعال الموقف في الشرطية الأولى: solle, könne, müsse.", regelListe: ["Der Lehrer sagt, man solle die Quellen prüfen."], falsch: "الصيغة العادية تخص الكلام المباشر." } },
       { q: "Was ist eine „Quelle“ in einem Bericht?", qAr: "ما المقصود بمصدر الخبر في التقرير؟", options: ["der Ursprung einer Information", "das Ende eines Textes", "die Überschrift", "die Meinung des Lesers"], optionsAr: ["أصل المعلومة", "نهاية النص", "العنوان", "رأي القارئ"], correct: 0, whyWrong: ["", "نهاية النص ليست مصدرًا.", "العنوان ليس مصدر المعلومة.", "رأي القارئ ليس مصدرًا."], typ: "wort", erklaerung: { regel: "Quelle هي الجهة أو المستند الذي جاءت منه المعلومة.", beispiel: "Ohne Quelle glaube ich solche Zahlen nicht.", beispielAr: "بلا مصدر لا أصدق مثل هذه الأرقام.", falsch: "العنوان ونهاية النص ورأي القارئ ليست مصادر." } },
       { q: "Welche Aussage ist eine Wiedergabe fremder Worte?", qAr: "أي جملة تنقل كلام غيرك؟", options: ["Sie sagt, sie habe früher besser geschlafen.", "Ich habe früher besser geschlafen.", "Schlaf besser!", "Schlafen ist wichtig."], optionsAr: ["نقل لكلام غيرك", "كلام المتكلم عن نفسه", "صيغة أمر", "جملة عامة"], correct: 0, whyWrong: ["", "هذه جملة المتكلم نفسه.", "هذه صيغة أمر.", "هذه جملة عامة بلا نقل."], typ: "dialog", erklaerung: { regel: "نقل الكلام يبدأ بفعل مثل sagen أو erzählen ثم الشرطية الأولى.", regelListe: ["Sie sagt, sie habe früher besser geschlafen."], falsch: "الجمل الأخرى لا تنقل كلام أحد." } },
     ],
@@ -1256,7 +1256,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "المشاركة الوصفية مع zu: تعني «يجب أن»",
+        punktAr: "اسم المفعول الوصفي مع zu: تعني «يجب أن»",
         beispiele: [
           { de: "Die zu zahlende Strafe ist hoch.", ar: "الغرامة الواجب دفعها كبيرة." },
           { de: "Der zu unterschreibende Vertrag liegt bereit.", ar: "العقد الواجب توقيعه جاهز." },
@@ -1347,7 +1347,7 @@ export const KURS_C1: KursLektion[] = [
     ],
     abschnitte: [
       {
-        punktAr: "أفعال modal الذاتية: الادعاء بأن شيئًا صحيح",
+        punktAr: "أفعال الموقف: الادعاء بصحة شيء",
         beispiele: [
           { de: "Er will die Lösung sofort gesehen haben.", ar: "يزعم أنه رأى الحل فورًا." },
           { de: "Sie soll sehr begabt sein.", ar: "يُقال إنها موهوبة جدًا." },
@@ -1355,7 +1355,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "أفعال modal الذاتية: الترجيح والتقدير",
+        punktAr: "أفعال الموقف: الترجيح والتقدير",
         beispiele: [
           { de: "Die Expertin dürfte recht haben.", ar: "يُرجَّح أن الخبيرة محقة." },
           { de: "Das könnte auch anders erklärt werden.", ar: "قد يُفسَّر ذلك على نحو آخر." },
@@ -1363,7 +1363,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "التعبير عن الترجيح بغير أفعال modal",
+        punktAr: "التعبير عن الترجيح بغير أفعال الموقف",
         beispiele: [
           { de: "Wahrscheinlich liegt es an der Methode.", ar: "الأرجح أن السبب في المنهج." },
           { de: "Es spricht einiges dafür, dass die These stimmt.", ar: "ثمة ما يدعم صحة الأطروحة." },
@@ -1371,7 +1371,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "المشاركة المضارعة بدل الجملة الموصولة",
+        punktAr: "اسم الفاعل بدل الجملة الموصولة",
         beispiele: [
           { de: "Die überraschten Forscher wiederholten den Versuch.", ar: "أعاد الباحثون المتفاجئون التجربة." },
           { de: "Die an der Studie beteiligten Kinder waren zwischen sechs und zehn.", ar: "الأطفال المشاركون في الدراسة كانت أعمارهم بين السادسة والعاشرة." },
@@ -1387,8 +1387,8 @@ export const KURS_C1: KursLektion[] = [
     fragen: [
       { q: "Was bedeutet „Vermutung“?", qAr: "ما معنى Vermutung؟", options: ["eine Annahme ohne sicheren Beweis", "ein fertiger Beweis", "ein gemessenes Ergebnis", "eine feste Regel"], optionsAr: ["افتراض بلا دليل قاطع", "دليل جاهز", "نتيجة مقيسة", "قاعدة ثابتة"], correct: 0, whyWrong: ["", "الدليل شيء آخر.", "النتيجة المقيسة ليست تخمينًا.", "القاعدة الثابتة ليست ترجيحًا."], typ: "wort", erklaerung: { regel: "Vermutung ترجيح بلا يقين.", regelListe: ["Die Expertin vermutet, dass viele Kinder unterfordert sind."], falsch: "لا تخلط بينها وبين الدليل أو النتيجة." } },
       { q: "„Sie ___ sehr begabt sein.“ — Was drückt der Satz aus?", qAr: "ماذا تعبّر عنه الجملة: يُقال إنها موهوبة جدًا؟", options: ["eine Behauptung anderer", "eine sichere Tatsache", "einen Befehl", "eine Frage"], optionsAr: ["ادعاء نُقل عن آخرين", "حقيقة مؤكدة", "أمرًا", "سؤالًا"], correct: 0, whyWrong: ["", "soll هنا لا تفيد اليقين.", "ليست أمرًا.", "ليست سؤالًا."], typ: "regel", erklaerung: { regel: "soll تفيد نقل ادعاء عن آخرين لا تأكيده.", regelListe: ["Sie soll sehr begabt sein."], falsch: "الصيغة لا تعني اليقين ولا الأمر." } },
-      { q: "„Das Ergebnis ___ die Forscher überraschen.“", qAr: "أكمل بفعل modal يفيد الترجيح.", options: ["dürfte", "darf", "muss gewesen", "sollte gewesen"], optionsAr: ["يُرجَّح أن", "مسموح له", "تركيب خاطئ", "تركيب خاطئ"], correct: 0, whyWrong: ["", "darf تفيد الإذن.", "التركيب غير موجود.", "التركيب غير موجود."], typ: "luecke", erklaerung: { regel: "dürfte تفيد الترجيح في الحاضر.", regelListe: ["Das Ergebnis dürfte die Forscher überraschen."], falsch: "darf لا تنقل الترجيح." } },
-      { q: "Welcher Satz enthält ein subjektives Modalverb?", qAr: "أي جملة فيها فعل modal ذاتي؟", options: ["Er will die Lösung sofort gesehen haben.", "Er will nach Hause gehen.", "Er muss heute arbeiten.", "Er kann gut schwimmen."], optionsAr: ["ادعاء لا إرادة", "إرادة حقيقية", "ضرورة حقيقية", "قدرة حقيقية"], correct: 0, whyWrong: ["", "هنا will إرادة حقيقية.", "هنا muss ضرورة.", "هنا kann قدرة."], typ: "regel", erklaerung: { regel: "الفعل الذاتي ينقل موقف المتكلم من الخبر لا قدرة ولا إرادة.", regelListe: ["Er will die Lösung sofort gesehen haben."], falsch: "الاستخدام العادي يعبر عن الإرادة أو القدرة." } },
+      { q: "„Das Ergebnis ___ die Forscher überraschen.“", qAr: "أكمل بفعل موقف يفيد الترجيح.", options: ["dürfte", "darf", "muss gewesen", "sollte gewesen"], optionsAr: ["يُرجَّح أن", "مسموح له", "تركيب خاطئ", "تركيب خاطئ"], correct: 0, whyWrong: ["", "darf تفيد الإذن.", "التركيب غير موجود.", "التركيب غير موجود."], typ: "luecke", erklaerung: { regel: "dürfte تفيد الترجيح في الحاضر.", regelListe: ["Das Ergebnis dürfte die Forscher überraschen."], falsch: "darf لا تنقل الترجيح." } },
+      { q: "Welcher Satz enthält ein subjektives Modalverb?", qAr: "أي جملة فيها فعل موقف؟", options: ["Er will die Lösung sofort gesehen haben.", "Er will nach Hause gehen.", "Er muss heute arbeiten.", "Er kann gut schwimmen."], optionsAr: ["ادعاء لا إرادة", "إرادة حقيقية", "ضرورة حقيقية", "قدرة حقيقية"], correct: 0, whyWrong: ["", "هنا will إرادة حقيقية.", "هنا muss ضرورة.", "هنا kann قدرة."], typ: "regel", erklaerung: { regel: "الفعل الذاتي ينقل موقف المتكلم من الخبر لا قدرة ولا إرادة.", regelListe: ["Er will die Lösung sofort gesehen haben."], falsch: "الاستخدام العادي يعبر عن الإرادة أو القدرة." } },
       { q: "„Die an der Studie ___ Kinder waren zwischen sechs und zehn.“", qAr: "أكمل بالمشاركة الصحيحة.", options: ["beteiligten", "beteiligen", "beteiligt", "beteiligte"], optionsAr: ["جمع معرّف", "المصدر", "صيغة خاطئة", "مفرد"], correct: 0, whyWrong: ["", "المصدر لا يوصف به الاسم.", "الصيغة لا تطابق الجمع.", "المفرد لا يطابق Kinder."], typ: "luecke", erklaerung: { regel: "المشاركة تصف الاسم وتطابقه في العدد والحالة.", regelListe: ["Die an der Studie beteiligten Kinder …"], falsch: "بقية الصيغ لا تطابق الجمع." } },
       { q: "Was bedeutet „Wahrnehmung“?", qAr: "ما معنى Wahrnehmung؟", options: ["das Erkennen von Reizen über die Sinne", "das Erfinden von Erinnerungen", "das Messen von Zeit", "das Bewerten von Preisen"], optionsAr: ["إدراك المنبهات عبر الحواس", "اختراع ذكريات", "قياس الزمن", "تقييم الأسعار"], correct: 0, whyWrong: ["", "الذاكرة ليست إدراكًا.", "قياس الزمن ليس إدراكًا.", "تقييم الأسعار لا علاقة له."], typ: "wort", erklaerung: { regel: "Wahrnehmung هي إدراك ما يصل عبر الحواس.", regelListe: ["Über die Wahrnehmung von Gesichtern?"], falsch: "بقية الخيارات تصف وظائف أخرى." } },
       { q: "„Die Forscher betonen, der Unterschied ___ klein.“", qAr: "أكمل بالاقتباس غير المباشر.", options: ["sei", "ist", "war gewesen", "sein"], optionsAr: ["الشرطية الأولى", "الصيغة العادية", "تركيب زائد", "المصدر"], correct: 0, whyWrong: ["", "الصيغة العادية لا تصلح في النقل غير المباشر.", "التركيب زائد.", "المصدر لا يقع هنا."], typ: "luecke", erklaerung: { regel: "في النقل غير المباشر نستخدم الشرطية الأولى: sei.", regelListe: ["Die Forscher betonen, der Unterschied sei klein."], falsch: "الصيغة العادية تخص الكلام المباشر." } },
@@ -1594,7 +1594,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "أفعال modal الذاتية للتعبير عن الاحتمال في الماضي",
+        punktAr: "أفعال الموقف للاحتمال في الماضي",
         beispiele: [
           { de: "Er will die Schule damals gehasst haben.", ar: "يزعم أنه كره المدرسة آنذاك." },
           { de: "Sie mag das Foto vergessen haben.", ar: "قد تكون نسيت الصورة." },
@@ -1602,7 +1602,7 @@ export const KURS_C1: KursLektion[] = [
         ],
       },
       {
-        punktAr: "أفعال modal بمعنى النقل والترجيح: sollen وwollen",
+        punktAr: "أفعال الموقف للنقل والترجيح: sollen وwollen",
         beispiele: [
           { de: "Das Dorf soll früher dreihundert Einwohner gehabt haben.", ar: "يُقال إن القرية كان فيها ثلاثمائة نسمة في السابق." },
           { de: "Er will als Kind jeden Tag am Fluss gewesen sein.", ar: "يزعم أنه كان يذهب إلى النهر كل يوم طفلًا." },
@@ -1620,7 +1620,7 @@ export const KURS_C1: KursLektion[] = [
       { q: "„Hätte sie damals geschrieben, ___ wir mehr.“", qAr: "أكمل الجملة الشرطية غير الواقعية.", options: ["wüssten", "wissen", "wussten gewesen", "wissend"], optionsAr: ["الشرطية الثانية", "المضارع العادي", "تركيب خاطئ", "اسم الفاعل"], correct: 0, whyWrong: ["", "المضارع العادي لا يصلح هنا.", "التركيب غير موجود.", "اسم الفاعل لا يقع موقع الفعل."], typ: "luecke", erklaerung: { regel: "الجملة غير الواقعية في الماضي تحتاج الشرطية الثانية في الجواب.", regelListe: ["Hätte sie geschrieben, wüssten wir mehr."], falsch: "المضارع العادي يغيّر المعنى إلى الواقع." } },
       { q: "Welcher Satz ist eine Konditionalform ohne „wenn“?", qAr: "أي جملة شرطية بلا wenn؟", options: ["Wäre er geblieben, hätte sich alles anders entwickelt.", "Wenn er geblieben wäre, hätte sich alles anders entwickelt.", "Er ist geblieben und alles hat sich geändert.", "Obwohl er blieb, änderte sich nichts."], optionsAr: ["شرطية بلا wenn", "شرطية بـ wenn", "جملة خبرية", "جملة تنازل"], correct: 0, whyWrong: ["", "هذه فيها wenn.", "هذه جملة خبرية.", "هذه جملة تنازل."], typ: "regel", erklaerung: { regel: "في الشرط بلا wenn يبدأ الفعل الجملة ويُحذف wenn.", regelListe: ["Wäre er geblieben, hätte sich alles anders entwickelt."], falsch: "بقية الجمل ليست شرطًا بلا wenn." } },
       { q: "„Er ___ die Schule damals gehasst haben.“ — Was drückt der Satz aus?", qAr: "ماذا تعبّر عنه الجملة: يزعم أنه كره المدرسة آنذاك؟", options: ["eine Behauptung über die Vergangenheit", "eine sichere Tatsache", "einen Wunsch", "einen Befehl"], optionsAr: ["ادعاء عن الماضي", "حقيقة مؤكدة", "أمنية", "أمرًا"], correct: 0, whyWrong: ["", "will هنا لا تفيد اليقين.", "ليست أمنية.", "ليست أمرًا."], typ: "regel", erklaerung: { regel: "wollen الذاتية تنقل ادعاءً عن الماضي.", regelListe: ["Er will die Schule damals gehasst haben."], falsch: "الصيغة لا تعني اليقين ولا الأمر." } },
-      { q: "„Das Dorf ___ früher dreihundert Einwohner gehabt haben.“", qAr: "أكمل بفعل modal يفيد «يُقال».", options: ["soll", "will", "muss gewesen", "darf gewesen"], optionsAr: ["يُقال", "يزعم", "تركيب خاطئ", "تركيب خاطئ"], correct: 0, whyWrong: ["", "will تنقل ادعاء المتكلم نفسه.", "التركيب غير موجود.", "التركيب غير موجود."], typ: "luecke", erklaerung: { regel: "soll الذاتية تفيد «يُقال عن الآخرين».", regelListe: ["Das Dorf soll früher dreihundert Einwohner gehabt haben."], falsch: "بقية الأفعال لا تنقل كلام الآخرين." } },
+      { q: "„Das Dorf ___ früher dreihundert Einwohner gehabt haben.“", qAr: "أكمل بفعل موقف يفيد «يُقال».", options: ["soll", "will", "muss gewesen", "darf gewesen"], optionsAr: ["يُقال", "يزعم", "تركيب خاطئ", "تركيب خاطئ"], correct: 0, whyWrong: ["", "will تنقل ادعاء المتكلم نفسه.", "التركيب غير موجود.", "التركيب غير موجود."], typ: "luecke", erklaerung: { regel: "soll الذاتية تفيد «يُقال عن الآخرين».", regelListe: ["Das Dorf soll früher dreihundert Einwohner gehabt haben."], falsch: "بقية الأفعال لا تنقل كلام الآخرين." } },
       { q: "Was bedeutet „Nostalgie“?", qAr: "ما معنى Nostalgie؟", options: ["eine wehmütige Sehnsucht nach der Vergangenheit", "die Angst vor der Zukunft", "die Freude an neuen Plänen", "das Vergessen von Namen"], optionsAr: ["حنين حزين إلى الماضي", "الخوف من المستقبل", "الفرح بخطط جديدة", "نسيان الأسماء"], correct: 0, whyWrong: ["", "الخوف من المستقبل ليس حنينًا.", "الفرح بالجديد نقيضه.", "نسيان الأسماء عَرَض آخر."], typ: "wort", erklaerung: { regel: "Nostalgie حنين إلى زمن مضى.", regelListe: ["Nostalgie macht alte Fotos wertvoll."], falsch: "بقية الخيارات تصف مشاعر أخرى." } },
       { q: "„Meine Großmutter hat ein Tagebuch ___.“", qAr: "أكمل: جدتي كانت تكتب مفكرة.", options: ["geführt", "führen", "führend", "führt"], optionsAr: ["اسم المفعول", "المصدر", "اسم الفاعل", "فعل مصرّف"], correct: 0, whyWrong: ["", "المصدر لا يصلح بعد hat في الماضي التام.", "اسم الفاعل لا يصلح.", "الفعل المصرّف لا يصلح بعد hat."], typ: "konjugation", erklaerung: { regel: "الماضي التام: hat + اسم المفعول (geführt).", regelListe: ["Sie hat ein Tagebuch geführt."], falsch: "بقية الصيغ لا تكمل hat." } },
       { q: "Welche Aussage über Erinnerungen trifft der Text?", qAr: "أي عبارة عن الذكريات ترد في النص؟", options: ["Erinnerungen verändern sich, wenn man sie oft erzählt.", "Erinnerungen bleiben immer gleich.", "Fotos sind die zuverlässigsten Beweise.", "Nur die Kindheit bleibt im Gedächtnis."], optionsAr: ["الذكريات تتغير إذا رُويت كثيرًا", "الذكريات تبقى كما هي دائمًا", "الصور أدق الأدلة", "الطفولة وحدها تبقى في الذاكرة"], correct: 0, whyWrong: ["", "النص يخالف ذلك.", "النص يرى أن الصور مناسبات للحكاية.", "النص لا يحصر الذاكرة في الطفولة."], typ: "dialog", erklaerung: { regel: "النص يرى أن الذكرى تُبنى من جديد مع كل حكاية.", regelListe: ["Wenn wir etwas oft erzählen, verändert sich die Erinnerung."], falsch: "بقية العبارات تخالف النص." } },
