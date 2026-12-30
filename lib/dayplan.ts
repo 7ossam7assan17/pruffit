@@ -32,19 +32,19 @@ export interface PlanDay {
   items: PlanItem[];
 }
 
-export const LESSON_MINUTES = 25;
+// How long one lesson takes is worked out from what the lesson page holds, not
+// from a number somebody guessed: every word card, every dialogue line, every
+// grammar point and every question carries its own time.
+export const MIN_PER_PAGE = 5;
+export const MIN_PER_WORD = 1.2;
+export const MIN_PER_SENTENCE = 0.75;
+export const MIN_PER_GRAMMAR_POINT = 5;
+export const MIN_PER_QUESTION = 1;
+
 export const HOEREN_MINUTES = 12;
 export const LESEN_MINUTES = 18;
 export const SCHREIBEN_MINUTES = 20;
 
-// The shortest a level can honestly be done in: one chapter a day. A chapter is
-// now a whole book chapter (several of the old lessons merged), so it carries
-// more words, a longer dialogue and more questions than a lesson used to.
-export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 12, A2: 12, B1: 12, B2: 10, C1: 10 };
-
-export function minDaysFor(level: PlanLevel): number {
-  return MIN_PLAN_DAYS[level];
-}
 export const MIN_DAYS = 3;
 export const MAX_DAYS = 365;
 
@@ -71,14 +71,29 @@ export function daysUntil(examDate: string, today = new Date()): number | null {
   return dayNumber(exam) - dayNumber(today);
 }
 
-export function totalMinutes(settings: PlanSettings): number {
-  const lessons = lessonsFor(settings.level).length;
-  return lessons * LESSON_MINUTES;
+/** The minutes one lesson page asks for, from its own content counts. */
+export function minutesForLesson(lektion: {
+  worte: number;
+  saetze: number;
+  punkte: number;
+  fragen: number;
+}): number {
+  return Math.round(
+    MIN_PER_PAGE +
+      lektion.worte * MIN_PER_WORD +
+      lektion.saetze * MIN_PER_SENTENCE +
+      lektion.punkte * MIN_PER_GRAMMAR_POINT +
+      lektion.fragen * MIN_PER_QUESTION,
+  );
 }
 
-/** The smallest plan this level can carry, and whether the answer fits it. */
-export function planFits(level: PlanLevel, days: number): boolean {
-  return clampDays(days) >= minDaysFor(level);
+export function totalMinutes(settings: PlanSettings): number {
+  return lessonsFor(settings.level).reduce((summe, lektion) => summe + minutesForLesson(lektion), 0);
+}
+
+/** Whether an answer fits the smallest plan the platform can carry. */
+export function planFits(_level: PlanLevel, days: number): boolean {
+  return clampDays(days) >= MIN_DAYS;
 }
 
 // How many days the whole level is spread over.
@@ -87,12 +102,14 @@ export function planDays(settings: PlanSettings, today = new Date()): number {
     const left = daysUntil(settings.examDate, today);
     if (left !== null) return clampDays(Math.max(1, left));
   }
-  if (settings.days) return Math.max(minDaysFor(settings.level), clampDays(settings.days));
+  if (settings.days) return clampDays(settings.days);
   if (settings.hoursPerDay && settings.hoursPerDay > 0) {
+    // The floor must never hide the answer: a student who gives two hours a day
+    // sees a shorter plan than one who gives half an hour, on every level.
     const byLoad = Math.ceil(totalMinutes(settings) / (settings.hoursPerDay * 60));
-    return Math.max(minDaysFor(settings.level), clampDays(byLoad));
+    return clampDays(byLoad);
   }
-  return Math.max(minDaysFor(settings.level), 30);
+  return clampDays(30);
 }
 
 // Which day of the plan a piece of content falls on. Multiplying instead of
@@ -116,7 +133,7 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
       title: lektion.titelAr,
       sub: `مستوى ${lektion.level}`,
       href: `/kurs/${lektion.slug}`,
-      minutes: LESSON_MINUTES,
+      minutes: minutesForLesson(lektion),
     });
   });
 
@@ -165,7 +182,7 @@ export function planForDay(settings: PlanSettings, dayIndex: number, today = new
     lessons,
     exercises,
     minutes:
-      lessons * LESSON_MINUTES +
+      items.filter((item) => item.kind === "lektion").reduce((summe, item) => summe + item.minutes, 0) +
       (items.some((item) => item.kind === "hoeren") ? HOEREN_MINUTES : 0) +
       (items.some((item) => item.kind === "lesen") ? LESEN_MINUTES : 0) +
       (items.some((item) => item.kind === "schreiben") ? SCHREIBEN_MINUTES : 0),

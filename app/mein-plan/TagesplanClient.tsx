@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { dateKey } from "@/lib/examplan";
-import { minDaysFor, planDays, totalMinutes } from "@/lib/dayplan";
+import { lessonsFor, planDays, totalMinutes } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
 import { autoDoneToday } from "@/lib/plan-auto";
 import { planFromModel, type SmartItem } from "@/lib/plan-smart";
@@ -199,7 +199,7 @@ export default function TagesplanClient() {
   }, [today]);
 
   const auth = useSignedIn();
-  const minDays = minDaysFor(level);
+  const kapitel = lessonsFor(level).length;
   // What the level holds and what the answer works out to, so the screen and the
   // saved plan always show the same number.
   const levelMinutes = totalMinutes({ goal, level, startedAt: dateKey(new Date()), hoursPerDay: load });
@@ -299,8 +299,12 @@ export default function TagesplanClient() {
               </p>
               <p className="plan-days-line">
                 الخطة: <bdi dir="ltr">{geplanteTage}</bdi> يومًا
-                {geplanteTage === minDays ? ` (أقل مدة واقعية لمستوى ${level})` : ""}
               </p>
+              {geplanteTage < kapitel ? (
+                <p className="plan-hint">
+                  الخطة دي معناها أكثر من فصل في اليوم: المستوى فيه <bdi dir="ltr">{kapitel}</bdi> فصلًا.
+                </p>
+              ) : null}
             </>
           )}
 

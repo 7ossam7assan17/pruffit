@@ -4,5 +4,6 @@ import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
 import { KURS_B2 } from "./kurs-b2-data";
+import { KURS_C1 } from "./kurs-c1-data";
 
-export const KURS_CHAPTERS = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
+export const KURS_CHAPTERS = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2, ...KURS_C1];

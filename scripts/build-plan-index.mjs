@@ -37,11 +37,17 @@ const { ALL_WORTBILDER } = await import(pathToFileURL(wortZiel).href);
 
 const level = (id) => String(id).slice(0, 2).toUpperCase();
 
+// The counts travel with the lesson so the plan can work out its real length
+// from what the page actually holds, instead of a duration somebody guessed.
 const lessons = KURS_LEKTIONEN.map((lektion) => ({
   id: lektion.id,
   slug: lektion.slug,
   titelAr: lektion.titelAr,
   level: level(lektion.id),
+  worte: (lektion.kern?.length ?? 0) + (lektion.extra?.length ?? 0),
+  saetze: (lektion.dialoge?.reduce((summe, teil) => summe + teil.zeilen.length, 0) ?? lektion.dialog?.length ?? 0),
+  punkte: lektion.abschnitte?.length ?? 0,
+  fragen: lektion.fragen?.length ?? 0,
 }));
 
 const words = ALL_WORTBILDER.map((wort) => ({
@@ -61,6 +67,10 @@ export interface PlanLessonRef {
   slug: string;
   titelAr: string;
   level: PlanIndexLevel;
+  worte: number;
+  saetze: number;
+  punkte: number;
+  fragen: number;
 }
 
 export interface PlanWordRef {
