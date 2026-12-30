@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 // belong to the page itself, so the browser cannot push them onto the next sheet
 // or leave them off. The blocks are packed by an estimated height in millimetres
 // rather than by a count, because a question and a word are not the same size.
-const PAGE_HEIGHT_MM = 218;
+const PAGE_HEIGHT_MM = 225;
 
 interface Block {
   mm: number;
@@ -93,7 +93,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
     // Two words share a line, so a word costs about half its own height.
     for (const wort of kern) {
       blocks.push({
-        mm: 2.7,
+        mm: 9,
         node: (
           <li className="pdf-wort-item">
             <span dir="ltr" className="pdf-wort">
@@ -117,7 +117,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
   teile.forEach((teil, index) => {
     if (teil.zeilen.length === 0) return;
     blocks.push({
-      mm: 14 + teil.zeilen.length * 15,
+      mm: 16 + teil.zeilen.length * 17,
       node: (
         <>
           <h2 className="pdf-sec-h">
@@ -141,7 +141,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
 
   if (lektion.konjugation.length > 0) {
     blocks.push({
-      mm: 18 + lektion.konjugation.length * 9,
+      mm: 20 + lektion.konjugation.length * 10,
       node: (
         <>
           <h2 className="pdf-sec-h">التصريف</h2>
@@ -180,7 +180,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
 
   abschnitte.forEach((abschnitt, index) => {
     blocks.push({
-      mm: 12 + abschnitt.beispiele.length * 7,
+      mm: 18 + abschnitt.beispiele.length * 10,
       node: (
         <div className="pdf-regel">
           {index === 0 ? <h2 className="pdf-sec-h">القواعد</h2> : null}
@@ -202,7 +202,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
 
   lektion.fragen.forEach((frage, index) => {
     blocks.push({
-      mm: 30,
+      mm: 40,
       node: (
         <div className="pdf-frage">
           {index === 0 ? <h2 className="pdf-sec-h">أسئلة الفصل</h2> : null}
@@ -252,7 +252,7 @@ export default async function KapitelPdfPage({ params }: PageProps) {
 
       <div className="pdf-sheet">
         {pages.map((page, pageIndex) => (
-          <article className="pdf-seite" key={pageIndex}>
+          <article className="pdf-seite" data-mm={page.reduce((n, b) => n + b.mm, 0)} key={pageIndex}>
             <div className="pdf-ruecken" aria-hidden="true" />
             <div className="pdf-wasserzeichen" aria-hidden="true">
               PrüFit
