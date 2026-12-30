@@ -11,6 +11,10 @@ import { ordneWoerter } from "@/lib/wort-reihenfolge";
 
 import DruckKnopf from "./DruckKnopf";
 
+// The sheet is rendered on request: every chapter is already in the bundle, and
+// prerendering a hundred sheets at build time buys nothing.
+export const instant = false;
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
