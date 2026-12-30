@@ -79,6 +79,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="ar"
       dir="rtl"
+      // The theme script sets data-theme on this element before React hydrates,
+      // so the first frame is already in the right theme. React does not manage
+      // that attribute, and the difference is the point.
+      suppressHydrationWarning
       className={`${geistSans.variable} ${cairo.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
