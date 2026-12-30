@@ -2182,9 +2182,8 @@ main,
 
 .pdf-kopf-rechts {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1px;
+  align-items: baseline;
+  gap: 6px;
   text-align: left;
 }
 
@@ -2196,14 +2195,20 @@ main,
 }
 
 .pdf-kopf-ar {
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 800;
-  color: var(--green-deep);
+  color: var(--ink);
+}
+
+.pdf-kopf-trenner {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .pdf-kopf-de {
-  font-size: 11.5px;
-  color: var(--muted);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
   text-align: left;
 }
 
@@ -2231,11 +2236,12 @@ main,
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 140px;
-  font-weight: 800;
+  font-size: 170px;
+  font-weight: 700;
+  font-style: italic;
   color: var(--green);
-  opacity: 0.06;
-  transform: rotate(-30deg);
+  opacity: 0.05;
+  transform: rotate(-28deg);
   pointer-events: none;
   user-select: none;
 }

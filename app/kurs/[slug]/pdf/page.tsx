@@ -264,12 +264,13 @@ export default async function KapitelPdfPage({ params }: PageProps) {
                 <span className="pdf-marke">PrüFit</span>
               </div>
               <div className="pdf-kopf-rechts">
-                <span className="pdf-folge">FOLGE {String(lektion.nummer).padStart(2, "0")}</span>
                 <span className="pdf-kopf-ar">{lektion.titelAr}</span>
+                <span className="pdf-kopf-trenner" aria-hidden="true">
+                  —
+                </span>
                 <span dir="ltr" className="pdf-kopf-de">
                   {lektion.titelDe}
                 </span>
-                <span className="pdf-kopf-strich" aria-hidden="true" />
               </div>
             </header>
 
