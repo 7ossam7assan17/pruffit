@@ -4,6 +4,9 @@ import { notFound, redirect } from "next/navigation";
 
 import AudioButton from "@/app/components/AudioButton";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { LESSON_TO_CHAPTER } from "@/lib/chapters";
+import { videosFor } from "@/lib/lesson-videos";
+import KursVideo from "./KursVideo";
 import { ALT_ZU_KAPITEL } from "@/lib/kurs-legacy-redirects";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
 import { zusatzFragen } from "@/lib/kurs-zusatz-fragen";
@@ -147,6 +150,9 @@ export default async function LektionPage({ params }: PageProps) {
   // exercise at the end draws a fixed share from every part except the dialogue:
   // a line of dialogue on its own is hard to follow once the scene is gone, so
   // it is asked in the dialogue step and never in the closing exercise.
+  // The videos of the chapter this lesson belongs to. Every lesson of a chapter
+  // shows the same videos; a chapter without videos shows no video step at all.
+  const lektionVideos = videosFor(LESSON_TO_CHAPTER[lektion.id] ?? lektion.id);
   const uebungen = uebungenFuer(lektion, kern);
   const mitKey = (fragen: typeof uebungen.wortschatz, kuerzel: string): KursFrageMitKey[] =>
     fragen.map((frage, index) => ({ ...frage, key: `${lektion.id}-${kuerzel}${index}` }));
@@ -309,6 +315,16 @@ export default async function LektionPage({ params }: PageProps) {
                 </div>
               ),
             },
+            ...(lektionVideos.length > 0
+              ? [
+                  {
+                    id: "video",
+                    titel: "فيديو الدرس",
+                    zaehler: lektionVideos.length === 1 ? "فيديو واحد" : `${lektionVideos.length} فيديوهات`,
+                    inhalt: <KursVideo videos={lektionVideos} />,
+                  },
+                ]
+              : []),
             {
               id: "erklaerung",
               titel: "الشرح",
