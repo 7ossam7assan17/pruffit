@@ -12,6 +12,7 @@ import ContinueCard from "@/app/components/ContinueCard";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
 import { useSignedIn } from "@/lib/use-signed-in";
+import { readStoredPlacement, type StoredPlacement } from "@/lib/placement";
 
 // One plan for the whole platform: two answers and the plan is there. What the
 // student picks changes how the lessons and the practice are spread over the days,
@@ -41,6 +42,7 @@ const LEVELS: { value: PlanLevel; label: string }[] = [
   { value: "A2", label: "A2" },
   { value: "B1", label: "B1" },
   { value: "B2", label: "B2" },
+  { value: "C1", label: "C1" },
 ];
 
 // What each kind of plan task is called on the row.
@@ -73,6 +75,9 @@ export default function TagesplanClient() {
   const [streak, setStreak] = useState(0);
   const [ready, setReady] = useState(false);
   const [editing, setEditing] = useState(false);
+  const [placement, setPlacement] = useState<StoredPlacement | null>(null);
+
+  useEffect(() => setPlacement(readStoredPlacement()), []);
 
   const [goal, setGoal] = useState<PlanGoal>("learn");
   const [level, setLevel] = useState<PlanLevel>("B1");
@@ -126,7 +131,11 @@ export default function TagesplanClient() {
     void refresh(stored);
   }, [refresh]);
 
+  // A plan above A1 is only built on a level the student has actually tested for.
+  const brauchtTest = level !== "A1" && !placement;
+
   function save() {
+    if (brauchtTest) return;
     const next: PlanSettings = {
       goal,
       level,
@@ -295,7 +304,16 @@ export default function TagesplanClient() {
             </>
           )}
 
-          <button type="button" onClick={save} className="plan-save" disabled={goal === "exam" && !examDate}>
+          {brauchtTest ? (
+            <p className="plan-hint">
+              اخترت مستوى أعلى من A1، والخطة لا تُبنى على مستوى غير مُختبر.{" "}
+              <Link href="/einstufung">حدّد مستواك أولًا</Link> في امتحان قصير، ثم عُد وأكمل.
+            </p>
+          ) : placement && level !== "A1" ? (
+            <p className="plan-hint">مستواك حسب امتحان تحديد المستوى: {placement.level}.</p>
+          ) : null}
+
+          <button type="button" onClick={save} className="plan-save" disabled={brauchtTest || (goal === "exam" && !examDate)}>
             ابدأ الخطة
           </button>
         </section>

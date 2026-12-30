@@ -40,7 +40,7 @@ export const SCHREIBEN_MINUTES = 20;
 // The shortest a level can honestly be done in: one chapter a day. A chapter is
 // now a whole book chapter (several of the old lessons merged), so it carries
 // more words, a longer dialogue and more questions than a lesson used to.
-export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 12, A2: 12, B1: 12, B2: 10 };
+export const MIN_PLAN_DAYS: Record<PlanLevel, number> = { A1: 12, A2: 12, B1: 12, B2: 10, C1: 10 };
 
 export function minDaysFor(level: PlanLevel): number {
   return MIN_PLAN_DAYS[level];

@@ -212,3 +212,27 @@ export function presentedKey(question: PlacementQuestion): { options: string[]; 
     correctIndex: order.findIndex((item) => item.index === question.correctIndex),
   };
 }
+
+// What the level test left on the device, for the pages that need to know the
+// student has actually sat it.
+export interface StoredPlacement {
+  level: PlacementLevel;
+  takenAt: number;
+  total: number;
+  correct: number;
+}
+
+const STORED_KEY = "pruffit.placement.v1";
+
+export function readStoredPlacement(): StoredPlacement | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(STORED_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as StoredPlacement;
+    if (!parsed || typeof parsed.takenAt !== "number" || !LEVELS.includes(parsed.level)) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
