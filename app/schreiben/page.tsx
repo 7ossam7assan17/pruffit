@@ -8,6 +8,7 @@ import { BANK2_SCHREIBEN } from "@/lib/bank2-schreiben";
 import { BANK3_SCHREIBEN } from "@/lib/bank3-schreiben";
 import { BANK4_SCHREIBEN } from "@/lib/bank4-schreiben";
 
+import { alsLevel, stufenAus } from "@/lib/levels";
 import SchreibenClient, { type PublicSchreibenTask } from "./SchreibenClient";
 import SubTabs from "@/app/components/SubTabs";
 
@@ -30,18 +31,20 @@ function publicTasks(): PublicSchreibenTask[] {
   }));
 }
 
-const STUFEN = ["A1", "A2", "B1", "B2"] as const;
-type Stufe = (typeof STUFEN)[number];
-
 export default async function SchreibenPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
   const { level } = await searchParams;
-  const startLevel = STUFEN.includes((level ?? "").toUpperCase() as Stufe) ? ((level ?? "").toUpperCase() as Stufe) : undefined;
+  // The levels on offer are the levels that have tasks: a new level appears the
+  // day its first task lands.
+  const tasks = publicTasks();
+  const stufen = stufenAus(tasks, (task) => task.level);
+  const gewuenscht = alsLevel(level);
+  const startLevel = gewuenscht && stufen.includes(gewuenscht) ? gewuenscht : undefined;
   return (
     <>
       <div className="mx-auto w-full max-w-5xl px-4 pt-4">
         <SubTabs tabs={[{ href: "/schreiben", label: "تدريب الكتابة" }, { href: "/grader", label: "مصحح الكتابة" }]} />
       </div>
-      <SchreibenClient tasks={publicTasks()} startLevel={startLevel} />
+      <SchreibenClient tasks={tasks} stufen={stufen} startLevel={startLevel} />
     </>
   );
 }

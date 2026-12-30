@@ -4,10 +4,11 @@ import Link from "next/link";
 import { useState } from "react";
 
 import PageHeader from "@/app/components/PageHeader";
+import type { Level } from "@/lib/levels";
 
 export interface PublicSchreibenTask {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2";
+  level: Level;
   part: number;
   title: string;
   task_de: string;
@@ -16,10 +17,17 @@ export interface PublicSchreibenTask {
   model_de: string;
 }
 
-const LEVELS = ["A1", "A2", "B1", "B2"] as const;
 
-export default function SchreibenClient({ tasks, startLevel }: { tasks: PublicSchreibenTask[]; startLevel?: (typeof LEVELS)[number] }) {
-  const [level, setLevel] = useState<(typeof LEVELS)[number]>(startLevel ?? "B1");
+export default function SchreibenClient({
+  tasks,
+  stufen,
+  startLevel,
+}: {
+  tasks: PublicSchreibenTask[];
+  stufen: Level[];
+  startLevel?: Level;
+}) {
+  const [level, setLevel] = useState<Level>(startLevel ?? (stufen.includes("B1") ? "B1" : (stufen[0] ?? "A1")));
   const list = tasks.filter((task) => task.level === level);
 
   return (
@@ -36,7 +44,7 @@ export default function SchreibenClient({ tasks, startLevel }: { tasks: PublicSc
       <div className="max-w-4xl mx-auto px-4 mt-6">
         <div className="bg-white p-6 rounded-2xl border border-slate-200 mb-6">
           <div className="flex flex-wrap items-center gap-2 mb-3">
-            {LEVELS.map((option) => (
+            {stufen.map((option) => (
               <button
                 key={option}
                 type="button"

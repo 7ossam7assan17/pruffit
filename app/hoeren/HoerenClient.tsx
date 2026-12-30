@@ -20,7 +20,7 @@ export interface PublicHoerenItem {
 
 export interface PublicHoerenText {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2";
+  level: Level;
   part: number;
   title: string;
   audioSrc: string;
@@ -31,7 +31,7 @@ export interface PublicHoerenText {
 
 type KeyEntry = { correctIndex: number; why: string };
 
-function textsForLevel(all: PublicHoerenText[], level: "A1" | "A2" | "B1" | "B2"): PublicHoerenText[] {
+function textsForLevel(all: PublicHoerenText[], level: Level): PublicHoerenText[] {
   return all
     .filter((text) => text.level === level)
     .map((text, index) => ({ text, index }))
@@ -42,11 +42,20 @@ import { SectionChip } from "@/app/components/Section";
 import TapWords from "@/app/components/TapWords";
 import { recordWrong } from "@/lib/fehlerheft";
 import { AUDIO_RATE } from "@/lib/speed";
+import type { Level } from "@/lib/levels";
 
 const MAX_PLAYS = 2;
 
-export default function HoerenClient({ texts: allTexts, startLevel }: { texts: PublicHoerenText[]; startLevel?: "A1" | "A2" | "B1" | "B2" }) {
-  const [level, setLevel] = useState<"A1" | "A2" | "B1" | "B2">(startLevel ?? "B1");
+export default function HoerenClient({
+  texts: allTexts,
+  stufen,
+  startLevel,
+}: {
+  texts: PublicHoerenText[];
+  stufen: Level[];
+  startLevel?: Level;
+}) {
+  const [level, setLevel] = useState<Level>(startLevel ?? (stufen.includes("B1") ? "B1" : (stufen[0] ?? "A1")));
   const [answers, setAnswers] = useState<Record<string, number>>({});
   // One question per screen, per text: the part no longer turns into a wall of
   // questions the learner has to scroll through.
@@ -280,7 +289,7 @@ export default function HoerenClient({ texts: allTexts, startLevel }: { texts: P
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2 mb-2">
-                {(["A1", "A2", "B1", "B2"] as const).map((option) => (
+                {stufen.map((option) => (
                   <button
                     key={option}
                     type="button"

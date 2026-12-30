@@ -8,6 +8,7 @@ import { BANK4_HOEREN } from "@/lib/bank4-hoeren";
 import { BANK5_HOEREN } from "@/lib/bank5-hoeren";
 import { BANK6_HOEREN } from "@/lib/bank6-hoeren";
 
+import { alsLevel, stufenAus } from "@/lib/levels";
 import HoerenClient, { type PublicHoerenText } from "./HoerenClient";
 
 export const metadata: Metadata = {
@@ -31,17 +32,20 @@ function publicTexts(): PublicHoerenText[] {
   }));
 }
 
-const STUFEN = ["A1", "A2", "B1", "B2"] as const;
-type Stufe = (typeof STUFEN)[number];
 
 export default async function HoerenPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
-  // A lesson links here with its own level, so the student does not have to pick.
   const { level } = await searchParams;
-  const startLevel = STUFEN.includes((level ?? "").toUpperCase() as Stufe) ? ((level ?? "").toUpperCase() as Stufe) : undefined;
+  // The levels on offer are the levels that have texts, so a new level appears
+  // by itself the day its first text lands.
+  const texts = publicTexts();
+  const stufen = stufenAus(texts, (text) => text.level);
+  // A lesson links here with its own level, so the student does not have to pick.
+  const gewuenscht = alsLevel(level);
+  const startLevel = gewuenscht && stufen.includes(gewuenscht) ? gewuenscht : undefined;
   // .pf-look carries the approved cream/ink/green accent on this page only.
   return (
     <div className="pf-look">
-      <HoerenClient texts={publicTexts()} startLevel={startLevel} />
+      <HoerenClient texts={texts} stufen={stufen} startLevel={startLevel} />
     </div>
   );
 }

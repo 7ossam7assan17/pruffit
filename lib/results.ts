@@ -7,7 +7,8 @@ import { markDayActive } from "./streak";
 // localStorage stays the offline copy, exactly like the review cards.
 
 export type Section = "lesen" | "hoeren" | "schreiben" | "sprechen" | "grammatik";
-export type Level = "A1" | "A2" | "B1" | "B2";
+export type { Level } from "./levels";
+import type { Level } from "./levels";
 
 export interface SavedResult {
   id: string;
