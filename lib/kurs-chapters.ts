@@ -9,10 +9,11 @@ import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
 import { KURS_B2 } from "./kurs-b2-data";
+import { KURS_C1 } from "./kurs-c1-data";
 
 // Read straight from the four level files: kurs.ts imports this module, so
 // going back through it would be a circle.
-const ALL_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
+const ALL_LEKTIONEN: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2, ...KURS_C1];
 import { CHAPTERS, LESSON_TO_CHAPTER } from "./chapters";
 
 const slugify = (text: string) =>

@@ -2,6 +2,7 @@ import { KURS_A1 } from "./kurs-a1-data";
 import { KURS_A2 } from "./kurs-a2-data";
 import { KURS_B1 } from "./kurs-b1-data";
 import { KURS_B2 } from "./kurs-b2-data";
+import { KURS_C1 } from "./kurs-c1-data";
 import { KURS_CHAPTERS } from "./kurs-chapters";
 import { NEUE_FRAGEN } from "./kurs-neue-fragen";
 
@@ -88,7 +89,7 @@ export interface KursLektion {
   dialoge?: KursDialogTeil[];
 }
 
-const KURS_BASIS: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2];
+const KURS_BASIS: KursLektion[] = [...KURS_A1, ...KURS_A2, ...KURS_B1, ...KURS_B2, ...KURS_C1];
 
 // The new exercise batch hangs off the lesson it belongs to, after the lesson's
 // own questions, so every question keeps its place in the rotation.

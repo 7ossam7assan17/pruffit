@@ -4,7 +4,7 @@
 
 export interface ChapterRef {
   id: string;
-  level: "A1" | "A2" | "B1" | "B2";
+  level: "A1" | "A2" | "B1" | "B2" | "C1";
   nummer: number;
   titelDe: string;
   titelAr: string;
@@ -57,14 +57,17 @@ export const CHAPTERS: ChapterRef[] = [
   { id: "b2-08", level: "B2", nummer: 8, titelDe: "Das macht(e) Geschichte", titelAr: "هذا يصنع التاريخ" },
   { id: "b2-09", level: "B2", nummer: 9, titelDe: "Mit viel Gefühl …", titelAr: "بإحساس كبير…" },
   { id: "b2-10", level: "B2", nummer: 10, titelDe: "Ein Blick in die Zukunft", titelAr: "نظرة للمستقبل" },
+  // Aspekte neu C1: ten chapters, from the publisher's own contents page.
+  { id: "c1-01", level: "C1", nummer: 1, titelDe: "Alltägliches", titelAr: "الحياة اليومية" },
 ];
 
-export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwerk neu A2", B1: "Netzwerk neu B1", B2: "Aspekte neu B2" };
+export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwerk neu A2", B1: "Netzwerk neu B1", B2: "Aspekte neu B2", C1: "Aspekte neu C1" };
 
 // Which of the old lessons feed which chapter. Every one of the eighty has a
 // home: a chapter takes one to four lessons and keeps all of their words,
 // dialogue and questions.
 export const LESSON_TO_CHAPTER: Record<string, string> = {
+ "c1-01": "c1-01",
  "a1-00": "a1-01",
  "a1-01": "a1-01",
  "a1-02": "a1-05",
