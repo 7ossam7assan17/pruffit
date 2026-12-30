@@ -1225,6 +1225,17 @@ body {
   color: var(--muted);
 }
 
+.plan-days-line {
+  margin-top: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--icon-bg);
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
 .plan-hint a {
   color: var(--green);
   text-decoration: underline;

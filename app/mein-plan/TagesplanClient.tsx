@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { dateKey } from "@/lib/examplan";
-import { minDaysFor } from "@/lib/dayplan";
+import { minDaysFor, planDays, totalMinutes } from "@/lib/dayplan";
 import { doneTodayKeys, setDoneToday } from "@/lib/plan-progress";
 import { autoDoneToday } from "@/lib/plan-auto";
 import { planFromModel, type SmartItem } from "@/lib/plan-smart";
@@ -132,8 +132,9 @@ export default function TagesplanClient() {
       level,
       startedAt: dateKey(new Date()),
       ...(goal === "exam" && examDate ? { examDate } : {}),
-      ...(goal === "exam" ? {} : { days: length }),
-      ...(goal === "learn" && load !== 1 ? { hoursPerDay: load } : {}),
+      // The days are not an answer of their own: they follow from how much time
+      // the student has each day, so the two can never disagree.
+      ...(goal === "exam" ? {} : { hoursPerDay: load }),
     };
     writeSettings(next);
     setSettings(next);
@@ -190,6 +191,10 @@ export default function TagesplanClient() {
 
   const auth = useSignedIn();
   const minDays = minDaysFor(level);
+  // What the level holds and what the answer works out to, so the screen and the
+  // saved plan always show the same number.
+  const levelMinutes = totalMinutes({ goal, level, startedAt: dateKey(new Date()), hoursPerDay: load });
+  const geplanteTage = planDays({ goal, level, startedAt: dateKey(new Date()), hoursPerDay: load });
   // A tick is the stored one or the one the work itself produced.
   const marked = useCallback(
     (key: string) => done.includes(key) || auto.includes(key),
@@ -266,40 +271,7 @@ export default function TagesplanClient() {
             </>
           ) : (
             <>
-              <h2 className="plan-q mt-5">٢. مدة التعلم</h2>
-              <div className="plan-choices">
-                {LENGTHS.map((value) => (
-                  <button
-                    key={value}
-                    type="button"
-                    className={`plan-choice${length === value ? " is-on" : ""}`}
-                    onClick={() => setLength(value)}
-                  >
-                    {value} يوم
-                  </button>
-                ))}
-              </div>
-              <div className="mt-3 flex flex-wrap items-center gap-2">
-                <label htmlFor="plan-days" className="text-xs font-semibold text-[var(--ink-soft)]">
-                  أو اكتب عدد الأيام بنفسك:
-                </label>
-                <input
-                  id="plan-days"
-                  type="number"
-                  min={minDays}
-                  max={365}
-                  value={length}
-                  onChange={(event) => setLength(Number(event.target.value) || minDays)}
-                  className="w-24 rounded-lg border border-[var(--line)] bg-[var(--card)] px-3 py-2 text-sm"
-                  dir="ltr"
-                />
-                <span className="text-xs text-[var(--muted)]">يوم</span>
-              </div>
-              <p className="plan-hint">
-                أقل مدة واقعية لمستوى {level} هي {minDays} يوم. إن كتبت أقل من ذلك، ستُولّد الخطة على {minDays} يوم
-                ليبقى حمل اليوم معقولًا.
-              </p>
-              <p className="plan-hint">أو حدد وقتك في اليوم، ونحن نضبط عدد الدروس والتمارين:</p>
+              <h2 className="plan-q mt-5">٢. وقتك في اليوم</h2>
               <div className="plan-choices">
                 {LOADS.map((value) => (
                   <button
@@ -312,6 +284,14 @@ export default function TagesplanClient() {
                   </button>
                 ))}
               </div>
+              <p className="plan-hint">
+                عدد الأيام يُحسب من وقتك في اليوم، لا تكتبه بنفسك: المستوى كله يحتاج{" "}
+                <bdi dir="ltr">{Math.round(levelMinutes / 60)}</bdi> ساعة، ووقتك اليومي يحدد كم يومًا تأخذ.
+              </p>
+              <p className="plan-days-line">
+                الخطة: <bdi dir="ltr">{geplanteTage}</bdi> يومًا
+                {geplanteTage === minDays ? ` (أقل مدة واقعية لمستوى ${level})` : ""}
+              </p>
             </>
           )}
 
