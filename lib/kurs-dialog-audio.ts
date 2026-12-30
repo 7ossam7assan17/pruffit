@@ -7,6 +7,7 @@ const DATEIEN: Record<string, string> = {
   "c1-02": "c1-02-alltaegliches-2",
   "c1-03": "c1-03-hast-du-worte",
   "c1-04": "c1-04-an-die-arbeit",
+  "c1-05": "c1-05-wirtschaftsgipfel",
   "a1-01": "a1-01-begruessung-und-person",
   "a1-02": "a1-02-familie-und-menschen",
   "a1-03": "a1-03-wohnen",
