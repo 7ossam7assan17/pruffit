@@ -417,7 +417,14 @@ export const LESSON_VIDEOS: Record<string, LessonVideo[]> = {
   ],
 };
 
+// Off for now: the lesson video step waits for the videos the platform will make
+// itself. The list above stays as it is, so switching this back on is the only
+// change needed when those videos are ready. While it is off no video is shown
+// and no step is left empty.
+export const VIDEOS_SICHTBAR = false;
+
 export function videosFor(chapterId: string): LessonVideo[] {
+  if (!VIDEOS_SICHTBAR) return [];
   return LESSON_VIDEOS[chapterId] ?? [];
 }
 
