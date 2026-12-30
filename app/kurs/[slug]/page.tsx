@@ -15,7 +15,6 @@ import { BEISPIELE_EXTRA } from "@/lib/kurs-beispiele-extra";
 import { VERB_AR } from "@/lib/verb-ar";
 import { ALL_WORTBILDER } from "@/lib/wortbilder-data";
 
-import KursDialogAudio from "./KursDialogAudio";
 import { dialogAudio } from "@/lib/kurs-dialog-audio";
 import KursErklaerung from "./KursErklaerung";
 import KursKonjugationTabelle from "./KursKonjugation";
@@ -243,10 +242,6 @@ export default async function LektionPage({ params }: PageProps) {
               zaehler: `${(lektion.dialoge ?? [{ zeilen: lektion.dialog ?? [] }]).reduce((n, teil) => n + teil.zeilen.length, 0)} جمل`,
               inhalt: (
                 <div>
-                  <div className="lesson-listen">
-                    <span>اسمع الحوار كامل بصوتين</span>
-                    <KursDialogAudio src={dialogAudio(lektion.id)} />
-                  </div>
                   {(lektion.dialoge ?? [
                     {
                       titelAr: lektion.titelAr,
@@ -263,6 +258,7 @@ export default async function LektionPage({ params }: PageProps) {
                       bild={teil.bild}
                       nummer={alle.length > 1 ? index + 1 : 1}
                       titel={teil.titelAr}
+                      audio={dialogAudio(lektion.id, index)}
                     />
                   ))}
                   <div className="mt-5" id="drill-dialog">

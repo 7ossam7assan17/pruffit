@@ -4,9 +4,9 @@ import { useRef, useState } from "react";
 
 import { useSektionFertig } from "./KursLektion";
 
-// One small play button for the whole dialogue. The native audio element is
-// kept out of sight: on a phone its own controls take a full row and look
-// nothing like the rest of the page.
+// One play button for one dialogue, printed at the head of that dialogue. The
+// native audio element is kept out of sight: on a phone its own controls take a
+// full row and look nothing like the rest of the page.
 export default function KursDialogAudio({ src }: { src: string | null }) {
   const sektion = useSektionFertig();
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -27,7 +27,7 @@ export default function KursDialogAudio({ src }: { src: string | null }) {
   }
 
   return (
-    <span className="inline-flex items-center gap-2">
+    <span className="lesson-listen dlg-listen">
       <audio
         ref={audioRef}
         preload="none"
@@ -41,6 +41,7 @@ export default function KursDialogAudio({ src }: { src: string | null }) {
       >
         <track kind="captions" />
       </audio>
+      <span>اسمع الحوار كامل بصوتين</span>
       <button
         type="button"
         onClick={toggle}

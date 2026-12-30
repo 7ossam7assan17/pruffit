@@ -3,6 +3,7 @@
 // for a chapter is listed here by chapter id (a1-01, b2-14, ...). Without this
 // list the page asked for a file that does not exist and the button was silent.
 const DATEIEN: Record<string, string> = {
+  "a1-00": "a1-00-alphabet-und-zahlen",
   "c1-01": "c1-01-alltaegliches-1",
   "c1-02": "c1-02-alltaegliches-2",
   "c1-03": "c1-03-hast-du-worte",
@@ -96,7 +97,10 @@ const DATEIEN: Record<string, string> = {
   "b2-20": "b2-20-einkaufen-und-konsum",
 };
 
-export function dialogAudio(chapterId: string): string | null {
+// Every dialogue carries its own recording: a chapter with two dialogues has
+// -d1 and -d2, so the button at the head of a dialogue plays that dialogue and
+// nothing else.
+export function dialogAudio(chapterId: string, index = 0): string | null {
   const datei = DATEIEN[chapterId];
-  return datei ? `/audio/kurs/${datei}.mp3` : null;
+  return datei ? `/audio/kurs/${datei}-d${index + 1}.mp3` : null;
 }

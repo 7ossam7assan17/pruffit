@@ -9,6 +9,7 @@
 import { useMemo, useState } from "react";
 
 import AudioButton from "@/app/components/AudioButton";
+import KursDialogAudio from "./KursDialogAudio";
 import { speakGerman, unlockAudio } from "@/lib/speech";
 
 export interface DialogZeile {
@@ -79,6 +80,7 @@ export default function KursDialog({
   bild,
   nummer,
   titel,
+  audio,
 }: {
   zeilen: DialogZeile[];
   namen: { A: string; B: string };
@@ -86,6 +88,7 @@ export default function KursDialog({
   bild: string;
   nummer?: number;
   titel?: string;
+  audio?: string | null;
 }) {
   const luecken = useMemo(() => baueLuecken(zeilen), [zeilen]);
   const [offen, setOffen] = useState<number[]>([]);
@@ -118,6 +121,11 @@ export default function KursDialog({
           <span>{titel}</span>
         </h3>
       ) : null}
+
+      {/* The recording of this dialogue sits at its head, so a learner plays the
+          conversation he is looking at instead of hunting for one button for the
+          whole chapter. */}
+      <KursDialogAudio src={audio ?? null} />
 
       <figure className="dlg-ort">
         {/* eslint-disable-next-line @next/next/no-img-element */}
