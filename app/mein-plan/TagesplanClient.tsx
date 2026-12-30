@@ -11,6 +11,7 @@ import { planFromModel, type SmartItem } from "@/lib/plan-smart";
 import ContinueCard from "@/app/components/ContinueCard";
 import { clearSettings, readSettings, writeSettings, type PlanGoal, type PlanLevel, type PlanSettings } from "@/lib/plan-settings";
 import { currentWeek, readActiveDays, streakCount, type WeekCell } from "@/lib/streak";
+import { useSignedIn } from "@/lib/use-signed-in";
 
 // One plan for the whole platform: two answers and the plan is there. What the
 // student picks changes how the lessons and the practice are spread over the days,
@@ -187,6 +188,7 @@ export default function TagesplanClient() {
     };
   }, [today]);
 
+  const auth = useSignedIn();
   const minDays = minDaysFor(level);
   // A tick is the stored one or the one the work itself produced.
   const marked = useCallback(
@@ -195,6 +197,25 @@ export default function TagesplanClient() {
   );
   const finished = today ? today.items.filter((item) => marked(item.key)).length : 0;
   const percent = today && today.total > 0 ? Math.round((finished / today.total) * 100) : 0;
+
+  // The plan is kept in an account, so a plan is never built for a visitor who
+  // has none: the screen asks for a sign-in first.
+  if (auth === "out") {
+    return (
+      <section className="app-card app-pad mt-4">
+        <h2 className="plan-q">الخطة تحتاج حسابًا</h2>
+        <p className="plan-hint">
+          تُحفظ الخطة في حسابك وتُفتح من أي جهاز، فأنشئ حسابًا مجانيًا أولًا ثم عد إلى هنا.
+        </p>
+        <Link
+          href="/login?next=/mein-plan"
+          className="mt-4 inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--green-deep)] px-5 text-sm font-bold text-white"
+        >
+          تسجيل الدخول أو إنشاء حساب
+        </Link>
+      </section>
+    );
+  }
 
   if (!ready) {
     return <p className="mt-8 text-sm text-[var(--muted)]">نجهز خطتك…</p>;

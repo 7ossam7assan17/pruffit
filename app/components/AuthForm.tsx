@@ -23,6 +23,14 @@ function arabicError(message: string): string {
 }
 
 export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
+  // Where to go after signing in: a page that asked for the account first, or
+  // the flash cards as before.
+  const ziel = () => {
+    if (typeof window === "undefined") return "/karten";
+    const next = new URLSearchParams(window.location.search).get("next");
+    return next && next.startsWith("/") && !next.startsWith("//") ? next : "/karten";
+  };
+
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -58,7 +66,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
 
         if (data.session) {
           await syncCardsQuietly();
-          router.push("/karten");
+          router.push(ziel());
           return;
         }
         setNotice("بعتنالك رسالة تأكيد على البريد إلكتروني. افتحها واضغط على اللينك، وبعدها سجّل الدخول.");
@@ -69,7 +77,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
         });
         if (signInError) throw signInError;
         await syncCardsQuietly();
-        router.push("/karten");
+        router.push(ziel());
       }
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : "حدث خطأ";
