@@ -57,6 +57,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
   ]);
+  // شرح الامتحان لكل مستوى: صفحات محتوى ثابتة تظهر في البحث.
+  const formatPages = LEVELS.map((level) => ({
+    url: `${BASE}/pruefung/format/${level.toLowerCase()}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
   const wordPages = ALL_WORTBILDER.map((wort) => ({
     url: `${BASE}/wort/${wordSlug(wort.wort)}`,
     lastModified: new Date(),
@@ -71,6 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: path === "" ? 1 : 0.7,
     })),
     ...levelPages,
+    ...formatPages,
     ...kursPages,
     ...wordPages,
   ];

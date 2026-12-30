@@ -5,6 +5,7 @@ import { listeningGroups, readingGroups, writingTasks } from "@/lib/exam-paper";
 import type { ExamLevel } from "@/lib/full-exam";
 import type { ModelId } from "@/lib/exam-papers";
 import SubTabs from "@/app/components/SubTabs";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "امتحان كامل بالوقت",
@@ -58,6 +59,20 @@ export default function PruefungPage() {
     <>
       <div className="mx-auto w-full max-w-5xl px-4 pt-4">
         <SubTabs tabs={[{ href: "/pruefung", label: "امتحان كامل" }, { href: "/modellsatz", label: "تدريب بالوقت" }]} />
+        <div className="mt-3 rounded-xl border border-[var(--line)] bg-[var(--card)] p-3">
+          <p className="text-xs font-bold text-[var(--ink)]">قبل ما تبدأ: اعرف الامتحان أجزاءً ووقتًا</p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {["A1", "A2", "B1", "B2"].map((level) => (
+              <Link
+                key={level}
+                href={`/pruefung/format/${level.toLowerCase()}`}
+                className="inline-flex min-h-9 items-center rounded-lg border border-[var(--line)] bg-[var(--icon-bg)] px-3 text-xs font-bold text-[var(--green-deep)]"
+              >
+                شرح {level}
+              </Link>
+            ))}
+          </div>
+        </div>
       </div>
       <FullExamClient papers={buildPapers()} schreiben={buildSchreiben()} />
     </>
