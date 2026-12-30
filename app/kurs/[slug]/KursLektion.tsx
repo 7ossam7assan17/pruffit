@@ -42,7 +42,6 @@ const WEITER_TEXT: Record<string, string> = {
 const SCHRITTE: { id: string; titel: string; sektionen: string[] }[] = [
   { id: "worte", titel: "المفردات", sektionen: ["worte"] },
   { id: "dialog", titel: "الحوار", sektionen: ["dialog"] },
-  { id: "video", titel: "فيديو", sektionen: ["video"] },
   { id: "regeln", titel: "القواعد", sektionen: ["erklaerung", "konjugation"] },
   { id: "uebung", titel: "التمرين", sektionen: ["uebung"] },
 ];
