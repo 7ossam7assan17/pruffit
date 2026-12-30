@@ -7,7 +7,7 @@ import PageHeader from "@/app/components/PageHeader";
 import { ChevronLeft } from "@/app/components/home/MenuIcon";
 import { arZahl } from "@/lib/zahl";
 import { bestandeneLevel, fertigeLektionen } from "@/lib/kurs-progress";
-import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, LEVELS as EXAM_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
 import { SPERREN_AKTIV } from "@/lib/kurs-lock";
 
 import KursList, { type KursZeile } from "../../KursList";
@@ -79,6 +79,7 @@ export default function StufeClient({
           </p>
 
           {offen || geschafft ? (
+            (EXAM_LEVELS as readonly string[]).includes(level) ? (
             <Link
               href={`/kurs/pruefung/${level.toLowerCase()}`}
               className="mt-3 flex min-h-12 items-center justify-between gap-3 rounded-xl bg-[var(--ink)] px-4 text-sm font-bold text-[var(--paper)]"
@@ -86,6 +87,11 @@ export default function StufeClient({
               <span>امتحان المستوى — {arZahl(25)} سؤال، والنجاح ٦٠٪</span>
               <ChevronLeft />
             </Link>
+            ) : (
+              <p className="mt-3 rounded-xl border border-dashed border-[var(--line)] p-3 text-sm leading-7 text-[var(--muted)]">
+                امتحان هذا المستوى يُفتح أول ما تكتمل أسئلته. الدروس متاحة الآن.
+              </p>
+            )
           ) : (
             <p className="mt-3 rounded-xl border border-dashed border-[var(--line)] p-3 text-sm leading-7 text-[var(--muted)]">
               المستوى ده بيفتح لما تجتاز امتحان {vorher}. وأي مستوى عدّيته بيفضل مفتوح في أي وقت.

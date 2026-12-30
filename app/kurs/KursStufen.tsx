@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { ChevronLeft } from "@/app/components/home/MenuIcon";
 
 import { bestandeneLevel } from "@/lib/kurs-progress";
-import { ALLE_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
+import { ALLE_LEVELS, LEVELS as EXAM_LEVELS, vorherigesLevel, type AlleLevel } from "@/lib/kurs-exam";
 import { SPERREN_AKTIV } from "@/lib/kurs-lock";
 
 import KursList, { type KursZeile } from "./KursList";
@@ -65,15 +65,23 @@ function Stufe({
         </p>
       ) : (
         <>
-          <Link
-            href={`/kurs/pruefung/${level.toLowerCase()}`}
-            className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-slate-900 bg-slate-900 px-4 text-sm font-bold text-white"
-          >
-            <span>
-              امتحان المستوى — ٢٥ سؤال، والنجاح <bdi dir="ltr">٦٠٪</bdi>
-            </span>
-            <ChevronLeft />
-          </Link>
+          {/* A level gets an exam button only when its exam exists: a button that
+              opens a missing page is worse than no button. */}
+          {(EXAM_LEVELS as readonly string[]).includes(level) ? (
+            <Link
+              href={`/kurs/pruefung/${level.toLowerCase()}`}
+              className="mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl border border-slate-900 bg-slate-900 px-4 text-sm font-bold text-white"
+            >
+              <span>
+                امتحان المستوى — ٢٥ سؤال، والنجاح <bdi dir="ltr">٦٠٪</bdi>
+              </span>
+              <ChevronLeft />
+            </Link>
+          ) : (
+            <p className="mt-2 rounded-xl border border-dashed border-slate-300 p-4 text-sm leading-7 text-slate-500">
+              امتحان هذا المستوى يُفتح أول ما تكتمل أسئلته. الدروس متاحة الآن.
+            </p>
+          )}
           <div className="mt-3">
             <KursList lektionen={lektionen} />
           </div>
