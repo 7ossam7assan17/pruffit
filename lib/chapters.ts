@@ -68,6 +68,7 @@ export const BOOK: Record<string, string> = { A1: "Netzwerk neu A1", A2: "Netzwe
 // dialogue and questions.
 export const LESSON_TO_CHAPTER: Record<string, string> = {
  "c1-01": "c1-01",
+ "c1-02": "c1-01",
  "a1-00": "a1-01",
  "a1-01": "a1-01",
  "a1-02": "a1-05",

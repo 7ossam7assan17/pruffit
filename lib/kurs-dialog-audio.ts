@@ -4,6 +4,7 @@
 // list the page asked for a file that does not exist and the button was silent.
 const DATEIEN: Record<string, string> = {
   "c1-01": "c1-01-alltaegliches-1",
+  "c1-02": "c1-02-alltaegliches-2",
   "a1-01": "a1-01-begruessung-und-person",
   "a1-02": "a1-02-familie-und-menschen",
   "a1-03": "a1-03-wohnen",
