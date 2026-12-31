@@ -5,7 +5,7 @@ import type { Wortbild } from "./wortbilder-data";
 export const WORTBILDER_B2_KAPITEL10C: Wortbild[] = [
   { id: "b2-forschungsteam", wort: "Forschungsteam", artikel: "das", plural: "Forschungsteams", arabisch: "فريق بحث", niveau: "B2", thema: "schule", icon: "person", beispiel: "Das Forschungsteam arbeitet seit Jahren an dem Projekt.", beispielAr: "فريق البحث يعمل على المشروع منذ سنوات." },
   { id: "b2-entfliehen", wort: "entfliehen", arabisch: "يفر", niveau: "B2", thema: "alltag", icon: "frage", beispiel: "Die Fische konnten dem Netz entfliehen.", beispielAr: "استطاعت الأسماك الفرار من الشبكة." },
-  { id: "b2-hai", wort: "Hai", artikel: "der", plural: "Haie", arabisch: "قرش", niveau: "B2", thema: "tiere", icon: "stern", beispiel: "Ein Hai schwamm dicht am Boot.", beispielAr: "قرش سبح قريبًا من القارب." },
+  { id: "b2-hai", wort: "Hai", artikel: "der", plural: "Haie", arabisch: "قرش", niveau: "B2", thema: "tiere", icon: "b2-hai", beispiel: "Ein Hai schwamm dicht am Boot.", beispielAr: "قرش سبح قريبًا من القارب." },
   { id: "b2-generationenwohnprojekt", wort: "Generationenwohnprojekt", artikel: "das", plural: "Generationenwohnprojekte", arabisch: "مشروع سكن أجيال", niveau: "B2", thema: "wohnen", icon: "haus", beispiel: "Im Generationenwohnprojekt leben Junge und Alte zusammen.", beispielAr: "في مشروع سكن الأجيال يعيش الشباب والمسنون معًا." },
   { id: "b2-kostenguenstig", wort: "kostengünstig", arabisch: "منخفض التكلفة", niveau: "B2", thema: "bank", icon: "geld", beispiel: "Die Wohnungen sind kostengünstig.", beispielAr: "الشقق منخفضة التكلفة." },
   { id: "b2-kentern", wort: "kentern", arabisch: "ينقلب", niveau: "B2", thema: "reisen", icon: "frage", beispiel: "Das Boot kenterte im Sturm.", beispielAr: "انقلب القارب في العاصفة." },
