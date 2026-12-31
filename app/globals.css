@@ -1381,8 +1381,8 @@ html {
 /* The bar at the bottom is 62px tall and it floats over the page, so every
    page keeps room for it: the last card must sit above the bar, not under it. */
 :root {
-  --nav-h: 62px;
-  --nav-gap: 16px;
+  --nav-h: 68px;
+  --nav-gap: 24px;
 }
 
 main,
@@ -1697,8 +1697,10 @@ main,
 .kurs-nav {
   position: fixed;
   inset-inline: 0;
-  /* Above the app's own tab bar, which keeps the bottom edge. */
-  bottom: calc(58px + env(safe-area-inset-bottom, 0px));
+  /* Above the app's own tab bar, which keeps the bottom edge. The offset is
+     the bar's own height, so a taller bar (a bigger font, a wider phone)
+     pushes these two buttons up instead of covering them. */
+  bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px));
   z-index: 30;
   display: flex;
   gap: 8px;
@@ -3078,13 +3080,17 @@ main,
 
 /* The browser's own file button speaks English and cannot be translated, so the
    real input hides and an Arabic label opens it. */
+.app-field input.app-file-hidden,
 .app-file-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
+  min-width: 0;
   padding: 0;
+  border: 0;
   opacity: 0;
   pointer-events: none;
+  overflow: hidden;
 }
 
 .app-shot {

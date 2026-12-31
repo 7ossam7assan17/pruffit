@@ -97,7 +97,7 @@ export default function PreiseClient() {
       </div>
 
       <p className="mt-4 text-xs text-slate-500">
-        الأسعار بالجنيه المصري. الاشتراك يُفعّل على حسابك ولا يتجدد تلقائيًالقائيًا.
+        الأسعار بالجنيه المصري. الاشتراك يُفعّل على حسابك ولا يتجدد تلقائيًا.
       </p>
 
       <TransferInstructions />
