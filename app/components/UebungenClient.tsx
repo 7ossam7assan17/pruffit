@@ -301,7 +301,20 @@ export default function UebungenClient() {
         lead="قراءة واستماع وكتابة، مع شرح عربي."
       />
 
-      {rows === null && <p className="mt-8 text-slate-500">نحمّل…</p>}
+      {rows === null && (
+        <div className="mt-6 space-y-4" aria-hidden="true">
+          {[0, 1, 2].map((platz) => (
+            <div
+              key={platz}
+              className="animate-pulse rounded-2xl border border-slate-200 p-5"
+            >
+              <div className="h-3 w-24 rounded bg-slate-200" />
+              <div className="mt-4 h-4 w-3/4 rounded bg-slate-200" />
+              <div className="mt-3 h-3 w-1/2 rounded bg-slate-200" />
+            </div>
+          ))}
+        </div>
+      )}
       {error && <p className="mt-8 text-rose-700">مشكلة في التحميل: {error}</p>}
       {rows && rows.length === 0 && (
         <p className="mt-8 rounded-2xl border border-dashed border-slate-300 p-6 text-slate-500">
@@ -318,7 +331,9 @@ export default function UebungenClient() {
       {rows && rows.length > 0 && !fertig && (
         <div ref={sentinel} className="mt-6 h-1" aria-hidden="true" />
       )}
-      {laedt && <p className="mt-4 text-center text-sm text-slate-500">نحمّل…</p>}
+      {rows && laedt && (
+        <p className="mt-4 text-center text-sm text-slate-500">نحمّل…</p>
+      )}
 
       <p className="mt-10 text-sm text-slate-500">
         <Link href="/hoeren" className="text-sky-700 hover:underline">
