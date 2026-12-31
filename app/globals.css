@@ -574,7 +574,9 @@ body {
   min-height: 100dvh;
   background: var(--paper);
   color: var(--ink);
-  padding-bottom: calc(104px + env(safe-area-inset-bottom));
+  /* Room for the fixed bottom bar under the last block, so the closing
+     button is never half hidden behind it at the end of the page. */
+  padding-bottom: calc(150px + env(safe-area-inset-bottom));
 }
 
 /* The menu is a phone screen: on a wide display it stays one column instead of
@@ -2631,6 +2633,18 @@ main,
   color: var(--ink-soft);
 }
 
+/* The exam block shows its table across the whole column: a table cropped to
+   half a column is too small to read, and an unreadable picture looks untidy. */
+.home-block-weit {
+  grid-template-areas:
+    "titel titel"
+    "bild bild"
+    "text text";
+}
+.home-block-weit .home-block-bild {
+  margin-bottom: 14px;
+}
+
 /* The last door: a green band across the page, one white button in it. */
 .home-schluss {
   margin: 4px 0 14px;
@@ -2713,11 +2727,30 @@ main,
     font-size: 13.5px;
   }
   .home-schluss {
-    margin: 6px 0 22px;
+    margin: 6px 0 0;
     padding: 30px 28px;
   }
   .home-schluss-knopf {
     min-height: 64px;
     font-size: 19px;
+  }
+}
+
+/* The exam block breaks the two-column rhythm on a laptop: its table runs the
+   full width, because a table cut to half a column cannot be read. */
+@media (min-width: 900px) {
+  .home-block.home-block-weit {
+    grid-template-areas:
+      "titel titel"
+      "bild bild"
+      "text text";
+  }
+  .home-block.home-block-weit .home-block-bild {
+    margin-bottom: 16px;
+  }
+  .home-block.home-block-weit .home-block-text {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 30px;
   }
 }
