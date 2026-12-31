@@ -146,16 +146,26 @@ export default function GraderClient() {
         <div className="max-w-5xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="mr-auto min-[1025px]:hidden"><MobileMenu /></div>
           <Link href="/" className="font-bold text-[var(--green)] text-lg shrink-0">PrüFit</Link>
-          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 pb-2 text-xs [&_a]:text-xs sm:flex-nowrap sm:overflow-x-auto sm:whitespace-nowrap sm:pb-0 sm:text-xs sm:[&_a]:text-xs">
-            <Link href="/sprechen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
-              محاكي المحادثة
-            </Link>
-            <Link href="/lesen" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
-              محاكي القراءة
-            </Link>
-            <Link href="/fortschritt" className="text-xs sm:text-xs font-medium text-slate-600 hover:text-[var(--green)]">
-              تقدمي
-            </Link>
+          <div className="hidden min-[1025px]:flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0 text-xs [&_a]:text-xs">
+            {/* Three destinations sat loose in this row and pushed the address
+                into the timer. They live behind one word now, so the header
+                reads as a bar again instead of a list. */}
+            <details className="relative" data-menu>
+              <summary className="flex min-h-11 cursor-pointer list-none items-center whitespace-nowrap rounded-lg px-3 py-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-[var(--green)]">
+                أدوات <span aria-hidden="true" className="ms-1">▾</span>
+              </summary>
+              <div className="absolute right-0 top-full z-40 mt-1 w-52 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
+                <Link href="/sprechen" className="block min-h-11 rounded-lg px-3 py-2 text-xs font-medium leading-[1.6] text-slate-700 hover:bg-slate-50 hover:text-[var(--green)]">
+                  محاكي المحادثة
+                </Link>
+                <Link href="/lesen" className="block min-h-11 rounded-lg px-3 py-2 text-xs font-medium leading-[1.6] text-slate-700 hover:bg-slate-50 hover:text-[var(--green)]">
+                  محاكي القراءة
+                </Link>
+                <Link href="/fortschritt" className="block min-h-11 rounded-lg px-3 py-2 text-xs font-medium leading-[1.6] text-slate-700 hover:bg-slate-50 hover:text-[var(--green)]">
+                  تقدمي
+                </Link>
+              </div>
+            </details>
             {moduleMinutes > 0 && (
               <span
                 className={`text-xs font-mono min-h-11 px-4 py-2 rounded-full font-bold ${
