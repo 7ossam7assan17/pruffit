@@ -34,7 +34,7 @@ export const WORTBILDER_KAPITEL: Wortbild[] = [
     thema: "alltag",
     icon: "person",
     beispiel: "Guten Tag, wie geht es Ihnen?",
-    beispielAr: "طاب نهارك، كيف حالك؟",
+    beispielAr: "نهارك سعيد، كيف حالك؟",
   },
   {
     id: "ergaenzen",

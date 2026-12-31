@@ -58,20 +58,23 @@ export default function AuthStatus() {
 
   if (email) {
     return (
-      <div className="flex items-center gap-2">
-        <span className="text-xs text-slate-600 max-w-[10rem] truncate" title={email}>
-          {email}
+      <div className="flex min-w-0 items-center gap-2">
+        {/* The address is long and the row already carries six items, so the
+            header shows the name before the @ and keeps the whole address in
+            the tooltip instead of cutting it in the middle. */}
+        <span className="min-w-0 max-w-[9rem] truncate text-xs text-slate-600" title={email} dir="ltr">
+          {email.split("@")[0]}
         </span>
-        <PremiumBadge />
+        <span className="shrink-0"><PremiumBadge /></span>
         {author && (
-          <Link href="/panel" className="text-xs font-semibold text-[var(--green)] hover:underline">
+          <Link href="/panel" className="shrink-0 text-xs font-semibold text-[var(--green)] hover:underline">
             اللوحة
           </Link>
         )}
         <button
           type="button"
           onClick={signOut}
-          className="text-xs font-semibold text-slate-600 hover:text-[var(--green)]"
+          className="shrink-0 text-xs font-semibold text-slate-600 hover:text-[var(--green)]"
         >
           خروج
         </button>

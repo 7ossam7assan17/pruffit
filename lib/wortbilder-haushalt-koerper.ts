@@ -13,7 +13,7 @@ export const WORTBILDER_HAUSHALT = makeWortbilder("haushalt", [
   ["buegeleisen", "Bügeleisen", "das", "Bügeleisen", "مكوة", "A2", "Das Bügeleisen ist noch heiß.", "المكواة ما زالت ساخنة."],
   ["eimer", "Eimer", "der", "Eimer", "دلو", "A2", "Füll den Eimer mit Wasser.", "املأ الدلو ماءً."],
   ["besen", "Besen", "der", "Besen", "مقشّة", "A2", "Mit dem Besen fege ich den Boden.", "بكنس الأرض بالمقشّة."],
-  ["handtuch", "Handtuch", "das", "Handtücher", "فوطة", "A2", "Das Handtuch hängt neben der Dusche.", "الفوطة متعلقة جنب الدش."],
+  ["handtuch", "Handtuch", "das", "Handtücher", "منشفة", "A2", "Das Handtuch hängt neben der Dusche.", "المنشفة معلقة بجانب الدش."],
   ["vorhang", "Vorhang", "der", "Vorhänge", "ستارة", "A2", "Zieh bitte den Vorhang zu.", "أغلق الستارة من فضلك."],
   ["waeschestaender", "Wäscheständer", "der", "Wäscheständer", "منشر غسيل", "A2", "Ich hänge die Wäsche auf den Wäscheständer.", "ننشر الغسيل على المنشر."],
   ["steckdose", "Steckdose", "die", "Steckdosen", "بريزة", "B1", "Neben dem Sofa gibt es keine Steckdose.", "لا يوجد مقبس بجوار الأريكة."],
