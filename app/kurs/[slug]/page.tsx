@@ -6,6 +6,8 @@ import AudioButton from "@/app/components/AudioButton";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 import { pfadName } from "@/lib/levels";
 import { videosFor } from "@/lib/lesson-videos";
+import { videoDateiFuer } from "@/lib/lesson-video-files";
+import KursVideoDatei from "./KursVideoDatei";
 import KursVideo from "./KursVideo";
 import { ALT_ZU_KAPITEL } from "@/lib/kurs-legacy-redirects";
 import { KURS_LEKTIONEN, lektionBySlug, naechsteLektion, zielVon, type KursFrageMitKey, type KursKonjugation } from "@/lib/kurs";
@@ -171,6 +173,9 @@ export default async function LektionPage({ params }: PageProps) {
     allgemeinMix[0].anzahl = Math.min(allgemeinMix[0].anzahl + fehlend, bank.wortschatz.length);
   }
   const allgemeinAnzahl = allgemeinMix.reduce((summe, teil) => summe + teil.anzahl, 0);
+  // A lesson shows a video file only when one is configured for it; otherwise the
+  // page is exactly what it was, with no placeholder where the player would be.
+  const videoDatei = videoDateiFuer(lektion.id);
 
   return (
     <main dir="rtl" className="mx-auto w-full max-w-3xl px-4 py-8">
@@ -189,6 +194,8 @@ export default async function LektionPage({ params }: PageProps) {
           {pfadName(stufe)}
         </Link>
       </div>
+
+      {videoDatei ? <KursVideoDatei video={videoDatei} /> : null}
 
       <KursGate level={stufe} vorheriges={vorherigeStufe}>
         <header className="mt-2">
