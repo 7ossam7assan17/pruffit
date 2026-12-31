@@ -4,7 +4,7 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_KAPITEL4: Wortbild[] = [
-  { id: "apfelsaft", wort: "Apfelsaft", artikel: "der", plural: "Apfelsäfte", arabisch: "عصير تفاح", niveau: "A1", thema: "essen", icon: "trinken", beispiel: "Ein Glas Apfelsaft bitte.", beispielAr: "كوب عصير تفاح من فضلك." },
+  { id: "apfelsaft", wort: "Apfelsaft", artikel: "der", plural: "Apfelsäfte", arabisch: "عصير تفاح", niveau: "A1", thema: "essen", icon: "apfelsaft", beispiel: "Ein Glas Apfelsaft bitte.", beispielAr: "كوب عصير تفاح من فضلك." },
   { id: "cola", wort: "Cola", artikel: "die", plural: "Colas", arabisch: "كولا", niveau: "A1", thema: "essen", icon: "trinken", beispiel: "Ich trinke lieber Wasser als Cola.", beispielAr: "أفضل شرب الماء على الكولا." },
   { id: "guten-appetit", wort: "guten Appetit", arabisch: "بالهناء والشفاء", niveau: "A1", thema: "essen", icon: "essen", beispiel: "Guten Appetit, das Essen ist fertig!", beispielAr: "بالهناء والشفاء، الطعام جاهز!" },
   { id: "joghurt", wort: "Joghurt", artikel: "der", plural: "Joghurts", arabisch: "زبادي", niveau: "A1", thema: "essen", icon: "joghurt", beispiel: "Zum Frühstück esse ich Joghurt mit Obst.", beispielAr: "في الفطور آكل زبادي مع الفاكهة." },
@@ -15,7 +15,7 @@ export const WORTBILDER_KAPITEL4: Wortbild[] = [
   { id: "verbinden", wort: "verbinden", arabisch: "يربط", niveau: "A1", thema: "schule", icon: "haken", beispiel: "Verbinden Sie die Wörter mit den Bildern.", beispielAr: "اربط الكلمات بالصور." },
   { id: "muttersprache", wort: "Muttersprache", artikel: "die", plural: "Muttersprachen", arabisch: "اللغة الأم", niveau: "A1", thema: "schule", icon: "sprechen", beispiel: "Meine Muttersprache ist Arabisch.", beispielAr: "لغتي الأم هي العربية." },
   { id: "bis-spaeter", wort: "bis später", arabisch: "إلى وقت لاحق", niveau: "A1", thema: "alltag", icon: "winken", beispiel: "Ich muss los. Bis später!", beispielAr: "لازم أمشي. إلى وقت لاحق!" },
-  { id: "grillparty", wort: "Grillparty", artikel: "die", plural: "Grillpartys", arabisch: "حفلة شواء", niveau: "A1", thema: "essen", icon: "essen", beispiel: "Am Samstag machen wir eine Grillparty.", beispielAr: "يوم السبت نقيم حفلة شواء." },
+  { id: "grillparty", wort: "Grillparty", artikel: "die", plural: "Grillpartys", arabisch: "حفلة شواء", niveau: "A1", thema: "essen", icon: "grillparty", beispiel: "Am Samstag machen wir eine Grillparty.", beispielAr: "يوم السبت نقيم حفلة شواء." },
   { id: "stimmen", wort: "stimmen", arabisch: "يكون صحيحًا", niveau: "A1", thema: "schule", icon: "haken", beispiel: "Stimmt die Antwort? Ja, sie stimmt.", beispielAr: "هل الإجابة صحيحة؟ نعم، هي صحيحة." },
   { id: "birne", wort: "Birne", artikel: "die", plural: "Birnen", arabisch: "كمثرى", niveau: "A1", thema: "essen", icon: "birne", beispiel: "Die Birne ist noch hart.", beispielAr: "الكمثرى لا تزال صلبة." },
   { id: "olive", wort: "Olive", artikel: "die", plural: "Oliven", arabisch: "زيتونة", niveau: "A1", thema: "essen", icon: "olive", beispiel: "Ich esse gern Oliven zum Salat.", beispielAr: "أحب أكل الزيتون مع السلطة." },

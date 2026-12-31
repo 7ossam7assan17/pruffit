@@ -3,7 +3,7 @@ import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_LUECKE_B1C: Wortbild[] = [
   { id: "b1-lk-meister", wort: "Meister", artikel: "der", plural: "Meister", arabisch: "معلّم حرفة / بطل", niveau: "B1", thema: "arbeit", icon: "person", beispiel: "Er ist Meister in seiner Werkstatt.", beispielAr: "هو معلّم في ورشته." },
-  { id: "b1-lk-putzfirma", wort: "Putzfirma", artikel: "die", plural: "Putzfirmen", arabisch: "شركة تنظيف", niveau: "B1", thema: "arbeit", icon: "haus", beispiel: "Die Putzfirma kommt zweimal pro Woche.", beispielAr: "شركة التنظيف تأتي مرتين أسبوعيًا." },
+  { id: "b1-lk-putzfirma", wort: "Putzfirma", artikel: "die", plural: "Putzfirmen", arabisch: "شركة تنظيف", niveau: "B1", thema: "arbeit", icon: "b1-lk-putzfirma", beispiel: "Die Putzfirma kommt zweimal pro Woche.", beispielAr: "شركة التنظيف تأتي مرتين أسبوعيًا." },
   { id: "b1-lk-schranke", wort: "Schranke", artikel: "die", plural: "Schranken", arabisch: "حاجز", niveau: "B1", thema: "verkehr", icon: "haken", beispiel: "Die Schranke am Bahnübergang war geschlossen.", beispielAr: "كان الحاجز عند تقاطع السكة مغلقًا." },
   { id: "b1-lk-spiess", wort: "Spieß", artikel: "der", plural: "Spieße", arabisch: "سيخ", niveau: "B1", thema: "essen", icon: "haken", beispiel: "Auf dem Grill liegen Spieße mit Gemüse.", beispielAr: "على الشواية أسياخ بالخضار." },
   { id: "b1-lk-durcheinander", wort: "durcheinander", arabisch: "مختلط / في فوضى", niveau: "B1", thema: "alltag", icon: "frage", beispiel: "Nach dem Umzug lag alles durcheinander.", beispielAr: "بعد الانتقال كان كل شيء في فوضى." },

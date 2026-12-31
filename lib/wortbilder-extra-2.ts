@@ -6,12 +6,12 @@ import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_EXTRA_2: Wortbild[] = [
   // Essen und Restaurant
-  { id: "w3-wasserflasche", wort: "Wasserflasche", artikel: "die", plural: "Wasserflaschen", arabisch: "زجاجة ماء", niveau: "A2", thema: "essen", icon: "getraenk", beispiel: "Eine Wasserflasche kostet hier zwei Euro.", beispielAr: "زجاجة الماء هنا بـ٢ يورو." },
+  { id: "w3-wasserflasche", wort: "Wasserflasche", artikel: "die", plural: "Wasserflaschen", arabisch: "زجاجة ماء", niveau: "A2", thema: "essen", icon: "w3-wasserflasche", beispiel: "Eine Wasserflasche kostet hier zwei Euro.", beispielAr: "زجاجة الماء هنا بـ٢ يورو." },
 
   // Verkehr und Reisen
 
   // Gesundheit
-  { id: "w3-tierarzt", wort: "Tierarzt", artikel: "der", plural: "Tierärzte", arabisch: "دكتور بيطري", niveau: "A2", thema: "tiere", icon: "arzt", beispiel: "Der Tierarzt hat gesagt, dass die Katze gesund ist.", beispielAr: "قال الطبيب البيطري إن القطة بخير." },
+  { id: "w3-tierarzt", wort: "Tierarzt", artikel: "der", plural: "Tierärzte", arabisch: "دكتور بيطري", niveau: "A2", thema: "tiere", icon: "w3-tierarzt", beispiel: "Der Tierarzt hat gesagt, dass die Katze gesund ist.", beispielAr: "قال الطبيب البيطري إن القطة بخير." },
 
   // Ämter und Papiere
 

@@ -3,7 +3,7 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_B1_KAPITEL11A: Wortbild[] = [
-  { id: "b1-buerogebaeude", wort: "Bürogebäude", artikel: "das", plural: "Bürogebäude", arabisch: "مبنى مكاتب", niveau: "B1", thema: "stadt", icon: "haus", beispiel: "Das Bürogebäude ist neu.", beispielAr: "مبنى المكاتب جديد." },
+  { id: "b1-buerogebaeude", wort: "Bürogebäude", artikel: "das", plural: "Bürogebäude", arabisch: "مبنى مكاتب", niveau: "B1", thema: "stadt", icon: "b1-buerogebaeude", beispiel: "Das Bürogebäude ist neu.", beispielAr: "مبنى المكاتب جديد." },
   { id: "b1-dreck", wort: "Dreck", artikel: "der", plural: "-", arabisch: "أوساخ", niveau: "B1", thema: "stadt", icon: "haushalt", beispiel: "Auf der Straße liegt viel Dreck.", beispielAr: "في الشارع أوساخ كثيرة." },
   { id: "b1-tempo", wort: "Tempo", artikel: "das", plural: "Tempi", arabisch: "سرعة", niveau: "B1", thema: "stadt", icon: "uhr", beispiel: "In der Stadt ist das Tempo hoch.", beispielAr: "في المدينة السرعة عالية." },
   { id: "b1-stadtmensch", wort: "Stadtmensch", artikel: "der", plural: "Stadtmenschen", arabisch: "ابن المدينة", niveau: "B1", thema: "stadt", icon: "person", beispiel: "Als Stadtmensch braucht er Lärm.", beispielAr: "بوصفه ابن مدينة يحتاج الضوضاء." },
@@ -13,7 +13,7 @@ export const WORTBILDER_B1_KAPITEL11A: Wortbild[] = [
   { id: "b1-eindeutig", wort: "eindeutig", arabisch: "واضح", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Die Antwort war eindeutig.", beispielAr: "كان الجواب واضحًا." },
   { id: "b1-forumsname", wort: "Forumsname", artikel: "der", plural: "Forumsnamen", arabisch: "اسم في منتدى", niveau: "B1", thema: "medien", icon: "computer", beispiel: "Sein Forumsname ist kurz.", beispielAr: "اسمه في المنتدى قصير." },
   { id: "b1-irgendein", wort: "irgendein", arabisch: "أي واحد", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Irgendein Nachbar hat geholfen.", beispielAr: "أحد الجيران ساعد." },
-  { id: "b1-kulturfest", wort: "Kulturfest", artikel: "das", plural: "Kulturfeste", arabisch: "مهرجان ثقافي", niveau: "B1", thema: "stadt", icon: "stern", beispiel: "Das Kulturfest ist im Juni.", beispielAr: "المهرجان الثقافي في يونيو." },
+  { id: "b1-kulturfest", wort: "Kulturfest", artikel: "das", plural: "Kulturfeste", arabisch: "مهرجان ثقافي", niveau: "B1", thema: "stadt", icon: "b1-kulturfest", beispiel: "Das Kulturfest ist im Juni.", beispielAr: "المهرجان الثقافي في يونيو." },
   { id: "b1-landmensch", wort: "Landmensch", artikel: "der", plural: "Landmenschen", arabisch: "ابن الريف", niveau: "B1", thema: "stadt", icon: "person", beispiel: "Als Landmensch mag sie die Ruhe.", beispielAr: "بوصفها من الريف تحب الهدوء." },
   { id: "b1-sportsachen", wort: "Sportsachen", arabisch: "أدوات رياضية", niveau: "B1", thema: "sport", icon: "sport", beispiel: "Nimm deine Sportsachen mit.", beispielAr: "خُذ أدواتك الرياضية." },
   { id: "b1-singularform", wort: "Singularform", artikel: "die", plural: "Singularformen", arabisch: "صيغة المفرد", niveau: "B1", thema: "schule", icon: "stift", beispiel: "Die Singularform fehlt hier.", beispielAr: "صيغة المفرد ناقصة هنا." },

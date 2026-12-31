@@ -4,7 +4,7 @@ import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_B1_KAPITEL2A: Wortbild[] = [
   { id: "b1-benoetigen", wort: "benötigen", arabisch: "يحتاج إلى", niveau: "B1", thema: "alltag", icon: "haken", beispiel: "Wir benötigen noch einen Adapter.", beispielAr: "نحتاج إلى محوّل آخر." },
-  { id: "b1-funkkopfhoerer", wort: "Funkkopfhörer", artikel: "der", plural: "Funkkopfhörer", arabisch: "سماعة لاسلكية", niveau: "B1", thema: "medien", icon: "computer", beispiel: "Die Funkkopfhörer liegen in der Schublade.", beispielAr: "السماعة اللاسلكية في الدرج." },
+  { id: "b1-funkkopfhoerer", wort: "Funkkopfhörer", artikel: "der", plural: "Funkkopfhörer", arabisch: "سماعة لاسلكية", niveau: "B1", thema: "medien", icon: "b1-funkkopfhoerer", beispiel: "Die Funkkopfhörer liegen in der Schublade.", beispielAr: "السماعة اللاسلكية في الدرج." },
   { id: "b1-lastenfahrrad", wort: "Lastenfahrrad", artikel: "das", plural: "Lastenfahrräder", arabisch: "دراجة شحن", niveau: "B1", thema: "verkehr", icon: "auto", beispiel: "Mit dem Lastenfahrrad transportiert sie die Einkäufe.", beispielAr: "بالدراجة تنقل المشتريات." },
   { id: "b1-sprachassistent", wort: "Sprachassistent", artikel: "der", plural: "Sprachassistenten", arabisch: "مساعد صوتي", niveau: "B1", thema: "medien", icon: "computer", beispiel: "Der Sprachassistent schaltet das Licht.", beispielAr: "المساعد الصوتي يشغّل النور." },
   { id: "b1-steh-sitz-tisch", wort: "Steh-Sitz-Tisch", artikel: "der", plural: "Steh-Sitz-Tische", arabisch: "مكتب وقوف وجلوس", niveau: "B1", thema: "arbeit", icon: "haus", beispiel: "Ein Steh-Sitz-Tisch ist gesünder.", beispielAr: "مكتب الوقوف والجلوس أصح." },

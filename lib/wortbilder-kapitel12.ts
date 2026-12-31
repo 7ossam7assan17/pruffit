@@ -3,16 +3,16 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_KAPITEL12: Wortbild[] = [
-  { id: "badeurlaub", wort: "Badeurlaub", artikel: "der", plural: "Badeurlaube", arabisch: "عطلة شاطئ", niveau: "A1", thema: "reisen", icon: "strand", beispiel: "Wir machen dieses Jahr Badeurlaub.", beispielAr: "سنقضي عطلة شاطئ هذا العام." },
+  { id: "badeurlaub", wort: "Badeurlaub", artikel: "der", plural: "Badeurlaube", arabisch: "عطلة شاطئ", niveau: "A1", thema: "reisen", icon: "badeurlaub", beispiel: "Wir machen dieses Jahr Badeurlaub.", beispielAr: "سنقضي عطلة شاطئ هذا العام." },
   { id: "campingurlaub", wort: "Campingurlaub", artikel: "der", plural: "Campingurlaube", arabisch: "عطلة تخييم", niveau: "A1", thema: "reisen", icon: "zelt", beispiel: "Ein Campingurlaub ist billiger als ein Hotel.", beispielAr: "عطلة التخييم أرخص من الفندق." },
   { id: "ski-urlaub", wort: "Ski-Urlaub", artikel: "der", plural: "Ski-Urlaube", arabisch: "عطلة تزلج", niveau: "A1", thema: "reisen", icon: "schnee", beispiel: "Im Februar fahren wir in den Ski-Urlaub.", beispielAr: "في فبراير نذهب في عطلة تزلج." },
   { id: "snowboard-urlaub", wort: "Snowboard-Urlaub", artikel: "der", plural: "Snowboard-Urlaube", arabisch: "عطلة تزلج باللوح", niveau: "A1", thema: "reisen", icon: "schnee", beispiel: "Er möchte einen Snowboard-Urlaub machen.", beispielAr: "هو يريد قضاء عطلة تزلج باللوح." },
-  { id: "stadturlaub", wort: "Stadturlaub", artikel: "der", plural: "Stadturlaube", arabisch: "عطلة في المدينة", niveau: "A1", thema: "reisen", icon: "stadt", beispiel: "Ein Stadturlaub in Wien lohnt sich.", beispielAr: "عطلة في مدينة فيينا تستحق." },
+  { id: "stadturlaub", wort: "Stadturlaub", artikel: "der", plural: "Stadturlaube", arabisch: "عطلة في المدينة", niveau: "A1", thema: "reisen", icon: "stadturlaub", beispiel: "Ein Stadturlaub in Wien lohnt sich.", beispielAr: "عطلة في مدينة فيينا تستحق." },
   { id: "bikini", wort: "Bikini", artikel: "der", plural: "Bikinis", arabisch: "بكيني", niveau: "A1", thema: "kleidung", icon: "kleidung", beispiel: "Den Bikini habe ich schon eingepackt.", beispielAr: "البكيني حزمته بالفعل." },
   { id: "handtasche", wort: "Handtasche", artikel: "die", plural: "Handtaschen", arabisch: "حقيبة يد", niveau: "A1", thema: "kleidung", icon: "tasche", beispiel: "Meine Handtasche ist im Schrank.", beispielAr: "حقيبة يدي في الخزانة." },
   { id: "helm", wort: "Helm", artikel: "der", plural: "Helme", arabisch: "خوذة", niveau: "A1", thema: "kleidung", icon: "kleidung", beispiel: "Ohne Helm darfst du nicht fahren.", beispielAr: "لا يجوز القيادة بدون خوذة." },
   { id: "sonnenbrille", wort: "Sonnenbrille", artikel: "die", plural: "Sonnenbrillen", arabisch: "نظارة شمسية", niveau: "A1", thema: "kleidung", icon: "sonne", beispiel: "Nimm die Sonnenbrille mit, die Sonne ist stark.", beispielAr: "خُذ النظارة الشمسية، الشمس قوية." },
-  { id: "winterjacke", wort: "Winterjacke", artikel: "die", plural: "Winterjacken", arabisch: "سترة شتاء", niveau: "A1", thema: "kleidung", icon: "kleidung", beispiel: "Im Ski-Urlaub brauchst du eine Winterjacke.", beispielAr: "في عطلة التزلج تحتاج سترة شتاء." },
+  { id: "winterjacke", wort: "Winterjacke", artikel: "die", plural: "Winterjacken", arabisch: "سترة شتاء", niveau: "A1", thema: "kleidung", icon: "winterjacke", beispiel: "Im Ski-Urlaub brauchst du eine Winterjacke.", beispielAr: "في عطلة التزلج تحتاج سترة شتاء." },
   { id: "einpacken", wort: "einpacken", arabisch: "يحزم", niveau: "A1", thema: "reisen", icon: "koffer", beispiel: "Ich packe den Koffer heute Abend ein.", beispielAr: "أحزم الحقيبة هذا المساء." },
   { id: "kofferpacken", wort: "Kofferpacken", artikel: "das", plural: "-", arabisch: "حزم الحقائب", niveau: "A1", thema: "reisen", icon: "koffer", beispiel: "Das Kofferpacken dauert bei mir lange.", beispielAr: "حزم الحقائب يأخذ مني وقتًا طويلًا." },
   { id: "da-vorne", wort: "da vorne", arabisch: "هناك في المقدمة", niveau: "A1", thema: "stadt", icon: "karte", beispiel: "Der Bahnhof ist da vorne links.", beispielAr: "المحطة هناك في المقدمة على اليسار." },
@@ -53,7 +53,7 @@ export const WORTBILDER_KAPITEL12: Wortbild[] = [
   { id: "schuetten", wort: "schütten", arabisch: "تهمي", niveau: "A1", thema: "wetter", icon: "regen", beispiel: "Es schüttet wie aus Eimern.", beispielAr: "المطر يهطل بغزارة." },
   { id: "selten", wort: "selten", arabisch: "نادرًا", niveau: "A1", thema: "alltag", icon: "haken", beispiel: "So ein Wetter gibt es hier selten.", beispielAr: "مثل هذا الطقس نادرًا ما يحدث هنا." },
   { id: "populaer", wort: "populär", arabisch: "شائع", niveau: "A1", thema: "alltag", icon: "stern", beispiel: "Der Ort ist bei Touristen populär.", beispielAr: "المكان شائع عند السياح." },
-  { id: "traumurlaub", wort: "Traumurlaub", artikel: "der", plural: "Traumurlaube", arabisch: "عطلة الأحلام", niveau: "A1", thema: "reisen", icon: "strand", beispiel: "Das war ein Traumurlaub.", beispielAr: "كانت عطلة أحلام." },
+  { id: "traumurlaub", wort: "Traumurlaub", artikel: "der", plural: "Traumurlaube", arabisch: "عطلة الأحلام", niveau: "A1", thema: "reisen", icon: "traumurlaub", beispiel: "Das war ein Traumurlaub.", beispielAr: "كانت عطلة أحلام." },
   { id: "wunderschoen", wort: "wunderschön", arabisch: "بديع", niveau: "A1", thema: "reisen", icon: "stern", beispiel: "Die Landschaft ist wunderschön.", beispielAr: "المنظر بديع." },
   { id: "urlaubsort", wort: "Urlaubsort", artikel: "der", plural: "Urlaubsorte", arabisch: "مكان العطلة", niveau: "A1", thema: "reisen", icon: "karte", beispiel: "Der Urlaubsort liegt direkt am Meer.", beispielAr: "مكان العطلة على البحر مباشرة." },
 ];
