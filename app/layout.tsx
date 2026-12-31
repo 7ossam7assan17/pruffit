@@ -72,6 +72,8 @@ export const metadata: Metadata = {
     images: ["/og-card.png"],
   },
   robots: { index: true, follow: true },
+  // Google Search Console ownership check for the whole site.
+  verification: { google: "A_fNLElXJcHth3pkeJU9Bj57xFsYGKZesau7HAKiRHM" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
