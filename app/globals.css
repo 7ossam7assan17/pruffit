@@ -3170,3 +3170,61 @@ main,
   font-weight: 700;
   color: var(--green);
 }
+/* One colour per word topic. It is used where a card has no picture: the
+   word's own letter stands in for the picture, in the colour of its topic,
+   so the card reads as a decision rather than a missing image. */
+:root {
+  --t-wohnen: #8a6d3f;
+  --t-haushalt: #8a6d3f;
+  --t-arbeit: #3f5f8a;
+  --t-beruf: #3f5f8a;
+  --t-gesundheit: #8a3f52;
+  --t-koerper: #8a3f52;
+  --t-reisen: #3f7a8a;
+  --t-verkehr: #3f7a8a;
+  --t-amt: #5f6472;
+  --t-stadt: #5f6472;
+  --t-einkaufen: #8a7434;
+  --t-schule: #4a4f8a;
+  --t-alltag: #4a7a4a;
+  --t-essen: #8a5a2f;
+  --t-bank: #2f7a5f;
+  --t-telefon: #5f3f8a;
+  --t-wetter: #3f6a8a;
+  --t-sport: #8a3f3f;
+  --t-familie: #8a3f70;
+  --t-kleidung: #7a3f8a;
+  --t-natur: #3f7a52;
+  --t-tiere: #6a5a3f;
+  --t-umwelt: #4f7a3f;
+  --t-medien: #5a4f8a;
+  --t-default: #0f6b5c;
+}
+
+[data-theme="dark"] {
+  --t-wohnen: #d8b877;
+  --t-haushalt: #d8b877;
+  --t-arbeit: #8fb3d8;
+  --t-beruf: #8fb3d8;
+  --t-gesundheit: #d88fa0;
+  --t-koerper: #d88fa0;
+  --t-reisen: #87c5d4;
+  --t-verkehr: #87c5d4;
+  --t-amt: #a9b0c0;
+  --t-stadt: #a9b0c0;
+  --t-einkaufen: #d8c07a;
+  --t-schule: #9aa0d8;
+  --t-alltag: #8fc78f;
+  --t-essen: #d8a877;
+  --t-bank: #7fd0b0;
+  --t-telefon: #ab8fd8;
+  --t-wetter: #8fbadd;
+  --t-sport: #d88f8f;
+  --t-familie: #d88fbb;
+  --t-kleidung: #c48fd8;
+  --t-natur: #8fd0a2;
+  --t-tiere: #c0aa85;
+  --t-umwelt: #a2d08f;
+  --t-medien: #a89fd8;
+  --t-default: #6fc3b1;
+}

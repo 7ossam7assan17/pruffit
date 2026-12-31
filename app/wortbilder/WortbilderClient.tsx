@@ -3,8 +3,8 @@
 import MobileMenu from "@/app/components/MobileMenu";
 
 import { useEffect, useMemo, useState, type KeyboardEvent } from "react";
-import { emojiFor } from "@/lib/wort-emoji";
 import { fluent3dSrc } from "@/lib/fluent3d";
+import WortBild from "@/app/components/WortBild";
 import Link from "next/link";
 
 import { wordSlug } from "@/lib/word-slug";
@@ -230,31 +230,24 @@ export default function WortbilderClient({ words }: { words: Wortbild[] }) {
   );
 }
 
-// The drawing when the set has one, and an emoji that means the word when it
-// does not. A card must never show a broken image.
+// The picture when the set has one. A word the set cannot draw shows its own
+// letter instead, so the card never wears a picture that means something else.
 function WortImage({ icon, wort, thema }: { icon: string; wort: string; thema: string }) {
   const [broken, setBroken] = useState(false);
-  const emoji = emojiFor(wort, thema);
-  if (broken || !emoji) {
-    // No picture that truly means this word: the card is built from the word
-    // itself, with no empty square where a picture would have been.
-    if (!emoji) return null;
+  if (fluent3dSrc(icon)) return <WortBild icon={icon} wort={wort} thema={thema} size={80} />;
+  if (!broken) {
     return (
-      <span aria-hidden="true" className="mx-auto flex h-20 w-20 items-center justify-center text-4xl">
-        {emoji}
-      </span>
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={`/wortbilder/${icon}.svg`}
+        alt=""
+        width={80}
+        height={80}
+        loading="lazy"
+        onError={() => setBroken(true)}
+        className="mx-auto h-20 w-20"
+      />
     );
   }
-  return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={fluent3dSrc(icon) ?? `/wortbilder/${icon}.svg`}
-      alt=""
-      width={80}
-      height={80}
-      loading="lazy"
-      onError={() => setBroken(true)}
-      className="mx-auto h-20 w-20"
-    />
-  );
+  return <WortBild icon={icon} wort={wort} thema={thema} size={80} />;
 }

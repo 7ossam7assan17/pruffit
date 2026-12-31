@@ -3,8 +3,8 @@ import Image from "next/image";
 import fs from "node:fs";
 import path from "node:path";
 
-import { emojiFor } from "@/lib/wort-emoji";
 import { fluent3dSrc } from "@/lib/fluent3d";
+import WortBild from "@/app/components/WortBild";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -93,19 +93,13 @@ export default async function WortPage({ params }: PageProps) {
             </h1>
             <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
-          {(fluent3d || hasDrawing || emojiFor(wort.wort, wort.thema)) && (
           <div className="rounded-xl bg-slate-50 p-2">
             {fluent3d || hasDrawing ? (
               <Image src={fluent3d ?? `/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
             ) : (
-              // Generated words have no hand-drawn card yet: show the same emoji
-              // the vocabulary grid falls back to instead of a broken image.
-              <span aria-hidden className="flex h-18 w-18 items-center justify-center text-4xl">
-                {emojiFor(wort.wort, wort.thema)}
-              </span>
+              <WortBild icon={wort.icon} wort={wort.wort} thema={wort.thema} size={72} />
             )}
           </div>
-          )}
         </div>
 
         <dl className="mt-4 grid gap-2 text-sm text-slate-700">
