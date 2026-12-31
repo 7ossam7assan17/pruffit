@@ -2764,3 +2764,245 @@ main,
     gap: 0 30px;
   }
 }
+
+/* ------------------------------------------------------------------
+ * Two blocks that let a visitor try the thing before signing up: a real
+ * lesson tasted in three words, and a five-question level check. Both grade
+ * on the spot; the only colours they use are green (right) and gold (the
+ * answer that was not chosen), never red.
+ * ------------------------------------------------------------------ */
+.home-try {
+  margin: 0 0 30px;
+  padding: 18px 16px 16px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--card);
+}
+.home-try-titel {
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.home-try-hinweis {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+.home-try-worte {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+.home-try-wort {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+.home-try-wort-de {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.home-try-wort-ar {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.home-try-wort-beispiel {
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.home-try-audio {
+  margin-top: 2px;
+}
+.home-try-frage {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.home-try-frage-text {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--ink);
+  text-align: right;
+}
+.home-try-optionen {
+  display: grid;
+  gap: 8px;
+}
+.home-try-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: right;
+  cursor: pointer;
+}
+.home-try-option:disabled {
+  cursor: default;
+}
+.home-try-option-ar {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.home-try-option[data-state="richtig"] {
+  border-color: var(--green);
+  background: color-mix(in srgb, var(--green) 12%, var(--card));
+}
+.home-try-option[data-state="richtig"] .home-try-option-ar {
+  color: var(--green);
+}
+.home-try-option[data-state="daneben"] {
+  border-color: var(--gold-line);
+  background: color-mix(in srgb, var(--gold) 14%, var(--card));
+}
+.home-try-ergebnis {
+  margin: 12px 0 0;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+.home-try-ergebnis[data-art="richtig"] {
+  border-color: var(--green);
+}
+.home-try-knopf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  margin-top: 14px;
+  border-radius: 999px;
+  background: var(--green-deep);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.home-try-knopf:hover {
+  background: var(--green-lift);
+}
+.home-try-schritt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.home-try-marke {
+  padding: 3px 10px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  color: var(--gold);
+  font-weight: 800;
+}
+.home-try-weiter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 12px;
+  border: 1px solid var(--green);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--green-deep);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.home-try-fazit {
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+}
+.home-try-fazit-label {
+  font-size: 12px;
+  color: var(--muted);
+}
+.home-try-fazit-level {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--green-deep);
+}
+.home-try-fazit-zaehler {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.home-try-fazit-hinweis {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+.home-try-wieder {
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--green-deep);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .home-try-worte {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .home-try {
+    margin-bottom: 38px;
+    padding: 24px 26px 22px;
+  }
+  .home-try-titel {
+    font-size: 22px;
+  }
+  .home-try-hinweis,
+  .home-try-ergebnis {
+    font-size: 13.5px;
+  }
+  .home-try-frage-text {
+    font-size: 16px;
+  }
+  .home-try-option {
+    font-size: 14.5px;
+  }
+  .home-try-inhalt-eng {
+    max-width: 640px;
+  }
+}

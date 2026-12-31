@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import HomeProbe from "@/app/components/home/HomeProbe";
+import HomeStufe, { type StufeFrage } from "@/app/components/home/HomeStufe";
 import MenuIcon from "@/app/components/home/MenuIcon";
 import type { MenuIconName } from "@/lib/nav";
 import ContinueCard from "@/app/components/ContinueCard";
 import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
+import { worteVon } from "@/lib/kurs-woerter";
 
 export const metadata: Metadata = {
   title: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
@@ -22,6 +25,25 @@ const STUFEN: { level: string; name: string; label: string; text: string; icon: 
   { level: "b2", name: "B2", label: "المتقدّم", text: "النقاش والنصوص الطويلة والامتحان.", icon: "chart-column" },
 ];
 
+// One question from a lesson's own bank, found by the start of its German text so
+// a reordered bank cannot quietly hand the front page a different question.
+function frageAus(chapterId: string, anfang: string): StufeFrage | null {
+  const chapter = KURS_CHAPTERS.find((item) => item.id === chapterId);
+  const frage = chapter?.fragen.find((item) => item.q.startsWith(anfang));
+  if (!chapter || !frage) return null;
+  const level = chapterId.slice(0, 2);
+  return {
+    id: `${chapterId}:${anfang}`,
+    level,
+    levelName: level.toUpperCase(),
+    q: frage.q,
+    options: frage.options,
+    optionsAr: frage.optionsAr,
+    correct: frage.correct,
+    warum: frage.whyWrong[frage.correct] ?? "",
+  };
+}
+
 const IM_UNTERRICHT = [
   "تفتح الدرس فتجد كلماته في كروت: الكلمة ومثالها وترجمتها.",
   "تسمع كل سطر من الحوار بصوته، والحوار كله بزرار واحد في أوله.",
@@ -34,6 +56,36 @@ export default function HomePage() {
     const key = chapter.id.slice(0, 2);
     zahlen.set(key, (zahlen.get(key) ?? 0) + 1);
   }
+
+  // The trial lesson and the level check borrow their content from the course
+  // itself: three words of the first lesson and questions from five real lessons.
+  const probeLektion = KURS_CHAPTERS.find((chapter) => chapter.id === "a1-01");
+  const probeWorte = worteVon(["Guten Tag", "Name", "Telefonnummer"])
+    .slice(0, 3)
+    .map((wort) => ({
+      id: wort.id,
+      wort: wort.wort,
+      artikel: wort.artikel,
+      arabisch: wort.arabisch,
+      beispiel: wort.beispiel,
+    }));
+  const probeFrageRoh = probeLektion?.fragen.find((item) => item.q.startsWith("Am ersten Tag im Kurs")) ?? probeLektion?.fragen[0];
+  const probeFrage = probeFrageRoh
+    ? {
+        q: probeFrageRoh.q,
+        options: probeFrageRoh.options,
+        optionsAr: probeFrageRoh.optionsAr,
+        correct: probeFrageRoh.correct,
+        warum: probeFrageRoh.whyWrong[probeFrageRoh.correct] ?? "",
+      }
+    : null;
+  const stufeFragen = [
+    frageAus("a1-01", "Welche Zahl ist"),
+    frageAus("a1-02", "Vor dem Essen sagt man"),
+    frageAus("a2-01", "Ein Ort, an dem man alte Bilder"),
+    frageAus("b1-01", "Was braucht man, wenn man selbst ein Auto"),
+    frageAus("b2-01", "Wer immer wieder an ein fernes Land"),
+  ].filter((item): item is StufeFrage => item !== null);
 
   return (
     <main dir="rtl" className="app-home">
@@ -88,6 +140,15 @@ export default function HomePage() {
           ))}
         </section>
 
+        {probeLektion && probeFrage && probeWorte.length === 3 ? (
+          <HomeProbe
+            worte={probeWorte}
+            frage={probeFrage}
+            lektionHref={`/kurs/${probeLektion.slug}`}
+            lektionName={probeLektion.titelAr}
+          />
+        ) : null}
+
         <section className="home-block" aria-labelledby="home-unterricht">
           <h2 id="home-unterricht" className="home-block-titel">
             جوّه الدرس
@@ -121,6 +182,8 @@ export default function HomePage() {
             <p className="home-absatz">التصحيح فوري: تعرف الخطأ وسببه قبل أن تنتقل إلى السؤال التالي.</p>
           </div>
         </section>
+
+        {stufeFragen.length === 5 ? <HomeStufe fragen={stufeFragen} hrefBase="/kurs/stufe/" /> : null}
 
         <div className="home-schluss">
           <Link href="/kurs/stufe/a1" className="home-schluss-knopf">
