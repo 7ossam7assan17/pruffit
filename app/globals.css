@@ -2338,6 +2338,25 @@ main,
   border-radius: 10px;
   margin-bottom: 8mm;
   overflow: hidden;
+  /* A sheet of paper is paper in either theme. Without this the dark theme's
+     light ink lands on the white sheet and the page reads as blank. */
+  --paper: #fff;
+  --paper-2: #f8fafc;
+  --card: #fff;
+  --line: #d7e3de;
+  --line-soft: #e8f0ec;
+  --ink: #16202b;
+  --ink-soft: #44525f;
+  --muted: #5a6875;
+  --label: #7d8a94;
+  --green: #0f6b5c;
+  --green-deep: #0f6b5c;
+  --green-lift: #14806e;
+  --gold: #b8912f;
+  --gold-soft: #e0cf9e;
+  --gold-line: #b8912f;
+  --icon-bg: #f4f8f6;
+  color: var(--ink);
 }
 
 .pdf-inhalt {
