@@ -103,13 +103,16 @@ export default function HomePage() {
           </ul>
         </section>
 
-        <section className="home-block home-block-weit" aria-labelledby="home-pruefung">
+        <section id="pruefung" className="home-block home-block-weit" aria-labelledby="home-pruefung">
           <h2 id="home-pruefung" className="home-block-titel">
             امتحانات كاملة
           </h2>
           <figure className="home-block-bild">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/home/pruefung.webp" alt="جدول نتيجة امتحان: نقاط كل قسم والنتيجة" width={1236} height={482} loading="lazy" />
+            <picture>
+              <source media="(max-width: 640px)" srcSet="/home/pruefung-mobile.webp" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/home/pruefung.webp" alt="صفحة تدريب على ترتيب الامتحان: الأقسام الأربعة وأوقاتها" width={1400} height={780} loading="lazy" />
+            </picture>
           </figure>
           <div className="home-block-text">
             <p className="home-absatz">
