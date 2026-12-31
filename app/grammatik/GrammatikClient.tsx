@@ -289,6 +289,10 @@ export default function GrammatikClient() {
         })}
       </div>
 
+      <p className="mt-2 text-xs text-slate-500">
+        {KNOTEN.length} قاعدة على الخريطة، منها {KNOTEN.filter((node) => node.level === "B1/B2").length} تخدم B1 و B2 معًا، فتُحسب في المستويين.
+      </p>
+
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
         <span className="flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-full border border-slate-300 bg-slate-50" /> لم تجرّبه بعد

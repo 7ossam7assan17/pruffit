@@ -362,7 +362,8 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               )}
               <p className="text-xs text-slate-400 mt-2">
                 هذه النقاط وردت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
-                {verdict.weakTopics.length > 5 && ` ومعه ${verdict.weakTopics.length - 5} نقاط أخرى بعد هذه الخمسة.`}
+                {verdict.weakTopics.length > 5 &&
+                  ` وأمامك ${verdict.weakTopics.length - 5} نقاط أخرى بعد هذه الخمسة، فالمجموع ${verdict.weakTopics.length} نقطة من ${verdict.total - verdict.correct} سؤالًا أخطأت فيه؛ النقطة الواحدة قد تجمع أكثر من سؤال.`}
               </p>
             </div>
 

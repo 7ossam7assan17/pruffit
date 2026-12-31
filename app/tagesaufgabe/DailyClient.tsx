@@ -7,6 +7,8 @@ import Link from "next/link";
 
 import { saveResult } from "@/lib/results";
 import { completeToday, dailyTask, isDoneToday, readStreak, type DailyTask, type Streak } from "@/lib/daily";
+import { readSettings } from "@/lib/plan-settings";
+import { readStoredPlacement } from "@/lib/placement";
 import Mark from "@/app/components/Mark";
 
 export default function DailyClient() {
@@ -19,7 +21,8 @@ export default function DailyClient() {
 
   useEffect(() => {
     setStreak(readStreak());
-    setTask(dailyTask());
+    const stufe = readSettings()?.level ?? readStoredPlacement()?.level;
+    setTask(dailyTask(new Date(), stufe));
   }, []);
 
   function submit() {

@@ -43,7 +43,7 @@ export default function HomeProbe({
   return (
     <section id="home-probe" className="home-try" aria-labelledby="home-probe-titel">
       <h2 id="home-probe-titel" className="home-try-titel">
-        جرّب درس دلوقتي
+        جرّب درسًا الآن
       </h2>
       <p className="home-try-hinweis">
         ثلاث كلمات من درس «{lektionName}»، تسمع كل واحدة وتقرأ معناها، ثم سؤال واحد من أسئلة الدرس.

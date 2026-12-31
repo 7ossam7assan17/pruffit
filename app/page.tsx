@@ -227,7 +227,7 @@ export default function HomePage() {
 
         <section className="home-block" aria-labelledby="home-unterricht">
           <h2 id="home-unterricht" className="home-block-titel">
-            جوّه الدرس
+            داخل الدرس
           </h2>
           <figure className="home-block-bild">
             {/* eslint-disable-next-line @next/next/no-img-element */}

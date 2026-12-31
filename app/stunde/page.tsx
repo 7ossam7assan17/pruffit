@@ -4,7 +4,7 @@ import { hissePool } from "@/lib/hisse";
 // A single guided session: Frau Layl explains, asks, corrects, and the next
 // question follows on the same screen.
 export const metadata = {
-  title: "حصة النهاردة — PrüFit",
+  title: "حصة اليوم",
   description: "حصة واحدة متسلسلة: شرح قصير، سؤال، تصحيح فوري، والسؤال اللي بعده.",
 };
 

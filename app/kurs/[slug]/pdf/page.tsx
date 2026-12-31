@@ -23,7 +23,7 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const lektion = lektionBySlug(slug);
-  if (!lektion) return { title: "الفصل غير موجود | PrüFit" };
+  if (!lektion) return { title: "الفصل غير موجود" };
   return {
     title: `${lektion.titelAr} — نسخة للطباعة | PrüFit`,
     description: `فصل ${lektion.nummer} من ${lektion.titelAr}: المفردات الأساسية والحوار والتصريف والقواعد في ورقة تُطبع أو تُحفظ PDF.`,

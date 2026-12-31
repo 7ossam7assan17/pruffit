@@ -127,6 +127,10 @@ export default function TagesplanClient() {
       if (stored.examDate) setExamDate(stored.examDate);
       if (stored.days) setLength(stored.days);
       if (stored.hoursPerDay) setLoad(stored.hoursPerDay);
+    } else {
+      // A fresh form opens on the level the test measured, not on a fixed guess.
+      const getestet = readStoredPlacement();
+      if (getestet) setLevel(getestet.level);
     }
     void refresh(stored);
   }, [refresh]);

@@ -48,7 +48,7 @@ export default function MasteryCard() {
       <section className="app-card app-pad">
         <h2 className="text-base font-bold text-[var(--ink)]">نموذج مستواك</h2>
         <p className="mt-2 text-sm leading-7 text-[var(--muted)]">
-          لسه مفيش بيانات كفاية. حل أول تمرين أو اقرا قطعة، والنموذج هيبدأ يبان هنا: كل مهارة لوحدها، وأضعف حاجة
+          لا توجد بيانات كافية بعد. حل أول تمرين أو اقرأ قطعة، وسيبدأ النموذج بالظهور هنا: كل مهارة لوحدها، وأضعف موضع
           فيك وسببها.
         </p>
       </section>

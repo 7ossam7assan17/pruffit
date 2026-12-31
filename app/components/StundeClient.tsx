@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 
 import { recordAnswer, skillView, weakestSkill, SKILL_AR } from "@/lib/mastery";
+import { readSettings } from "@/lib/plan-settings";
+import { readStoredPlacement } from "@/lib/placement";
 import type { Skill } from "@/lib/mastery";
 import type { HisseFrage, HisseLektion, HissePool } from "@/lib/hisse";
 import { speakGermanSlow } from "@/lib/speech";
@@ -34,6 +36,12 @@ type Schritt =
 const FRAGEN_JE_HASSE = 5;
 
 function stufeWaehlen(): string {
+  // The session follows the level the student actually has: the plan he built,
+  // then the level test, and only then the levels he has already finished.
+  const plan = readSettings();
+  if (plan?.level) return plan.level;
+  const getestet = readStoredPlacement();
+  if (getestet?.level) return getestet.level;
   try {
     const bestanden = JSON.parse(window.localStorage.getItem("pruffit.kurs.levels.v1") ?? "[]") as string[];
     const reihenfolge = ["A1", "A2", "B1", "B2"];
@@ -69,7 +77,11 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
   }, []);
 
   const schritte = useMemo<Schritt[]>(() => {
-    const lektionen = pool[stufe] ?? pool.A1 ?? [];
+    // A level the pool does not carry yet (C1 today) falls back to the level
+    // below it, never to A1 for a student who is on B2.
+    const reihen = ["A1", "A2", "B1", "B2"];
+    const passend = pool[stufe]?.length ? stufe : ([...reihen].reverse().find((s) => s <= stufe && pool[s]?.length) ?? "A1");
+    const lektionen = pool[passend] ?? [];
     if (lektionen.length === 0) return [];
     // The weakest skill decides what to practise: grammar and vocabulary both
     // come from the rule and its questions, so the first lesson of the level is
@@ -175,7 +187,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
             </div>
           </div>
           <p className="mt-2 rounded-xl bg-[var(--icon-bg)] px-3 py-2 text-[11px] leading-6 text-[var(--green)]">
-            {schwach ? `أضعف مهارة عندك: ${schwach}` : "أول حصة ليك — بدأنا من A1"}
+            {schwach ? `أضعف مهارة عندك: ${schwach}` : `حصة مستوى ${stufe}`}
           </p>
           <p className="mt-3 text-sm leading-8 text-[var(--ink)]">
             <Gemischt text={aktuell.lektion.regel.text} />
@@ -350,7 +362,7 @@ export default function StundeClient({ pool }: { pool: HissePool }) {
       </div>
 
       <p className="text-center text-[11px] text-[var(--muted)]">
-        {skillView().length > 0 ? "كل إجابة بتحدّث نموذج مستواك" : "أول حصة ليك، فبنبدأ من A1"}
+        {skillView().length > 0 ? "كل إجابة تحدّث نموذج مستواك" : `الحصة من مستوى ${stufe}`}
       </p>
     </div>
   );

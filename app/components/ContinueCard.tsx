@@ -23,7 +23,7 @@ export default function ContinueCard({ className = "" }: { className?: string })
         ↺
       </span>
       <span className="app-row-text">
-        <span className="app-row-label">كمّل من هنا</span>
+        <span className="app-row-label">أكمل من هنا</span>
         <span className="app-row-sub">
           {place.label}
           {place.sub ? ` · ${place.sub}` : ""}

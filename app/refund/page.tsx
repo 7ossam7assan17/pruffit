@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "سياسة الاسترجاع والاستبدال — PrüFit",
+  title: "سياسة الاسترجاع والاستبدال",
   description: "شروط استرجاع الاشتراك في PrüFit: دفع لمرة واحدة لمدة 3 شهور، استرجاع كامل قبل تفعيل الكود.",
 };
 

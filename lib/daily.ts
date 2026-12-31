@@ -30,8 +30,12 @@ function dayNumber(date: Date): number {
   return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000);
 }
 
-export function dailyTask(date = new Date()): DailyTask {
-  const test = READING_TESTS[dayNumber(date) % READING_TESTS.length];
+export function dailyTask(date = new Date(), level?: string): DailyTask {
+  // The day's text comes from the student's own level when one is known, so a
+  // beginner is not handed a B2 text every morning.
+  const eigene = level ? READING_TESTS.filter((test) => test.level === level) : [];
+  const pool = eigene.length ? eigene : READING_TESTS;
+  const test = pool[dayNumber(date) % pool.length];
   return {
     date: dateKey(date),
     testId: test.id,
