@@ -43,6 +43,9 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/schreiben", label: "الكتابة", sub: "مصحح + تدريب", icon: "file-pen" },
       { href: "/sprechen", label: "المحادثة", sub: "محاكي + دروس", icon: "messages-square" },
       { href: "/tagesaufgabe", label: "تحدي اليوم", sub: "سؤال واحد", icon: "flame" },
+      { href: "/hundert", label: "تأسيس في ١٠٠ يوم", sub: "خطة يومية", icon: "map" },
+      { href: "/callcenter", label: "ألماني للكول سنتر", sub: "جمل ومكالمات", icon: "messages-square" },
+      { href: "/saetze", label: "مكتبة الجمل", sub: "بالصوت والترجمة", icon: "notebook-tabs" },
     ],
   },
   {

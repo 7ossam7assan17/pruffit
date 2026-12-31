@@ -34,6 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/uebungen",
     "/werkzeuge",
     "/fortschritt",
+    "/hundert",
+    "/callcenter",
+    "/saetze",
   ];
   // الدروس من نفس المصدر اللي بيبني صفحاتها فعلاً، وإلا الخريطة بتدل على
   // روابط قديمة بتحوّل (308) بدل الصفحات الحقيقية.
