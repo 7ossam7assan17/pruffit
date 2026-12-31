@@ -3,6 +3,7 @@ import UebungenClient from "@/app/components/UebungenClient";
 import SubTabs from "@/app/components/SubTabs";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/uebungen" },
   title: "تمارين إضافية",
   description:
     "تمارين منشورة من قاعدة البيانات: قراءة واستماع وكتابة ومحادثة، بمستويات A1 وA2 وB1 وB2، مع الإجابة الصحيحة وشرحها بالعربية.",

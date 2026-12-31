@@ -21,6 +21,7 @@ import { BANK21_LESEN } from "@/lib/bank21-lesen";
 import LesenClient, { type PublicTest } from "./LesenClient";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/lesen" },
   title: "محاكي القراءة (Lesen) — نصوص B1 و B2 بالوقت",
   description:
     "نصوص قراءة بنمط امتحان جوته B1 و B2 مع وقت محدد وشرح عربي لكل إجابة، واضغط على أي كلمة ألمانية لترى معناها وتحفظها في بطاقاتك.",

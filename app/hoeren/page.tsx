@@ -12,6 +12,7 @@ import { alsLevel, stufenAus } from "@/lib/levels";
 import HoerenClient, { type PublicHoerenText } from "./HoerenClient";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/hoeren" },
   title: "محاكي الاستماع (Hören) — Goethe B1 Teil 1",
   description:
     "تدرّب على Hören Teil 1 من امتحان جوته B1: خمسة نصوص قصيرة، كل نص تسمعه مرتين، سؤالان لكل نص، والنص والشرح بالعربية بعد الاعتماد.",

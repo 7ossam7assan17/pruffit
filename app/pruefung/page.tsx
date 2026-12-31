@@ -8,6 +8,7 @@ import SubTabs from "@/app/components/SubTabs";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pruefung" },
   title: "امتحان كامل بالوقت",
   description:
     "امتحان تجريبي كامل ترتيب جوته: قراءة ثم استماع ثم كتابة ثم محادثة، بمؤقت واحد متواصل وتقرير نهائي بنقاط كل جزء وحد النجاح.",

@@ -5,6 +5,7 @@ import SubTabs from "@/app/components/SubTabs";
 import PageHeader from "@/app/components/PageHeader";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sprechen" },
   title: "تمرين تقديم نفسك (Sich vorstellen) — تسخين قبل Sprechen",
   description:
     "تمرين تسخين لتقديم نفسك بالألمانية بصوتك مع تقييم فوري بالعربية. التقديم القصير موجود في إجراء امتحان Goethe B1 في أول Sprechen لكنه غير محتسب في الدرجة؛ الجزء الرسمي الأول هو التخطيط المشترك (gemeinsam planen)، وهذا موجود في صفحة التخطيط وفي ممتحن Sprechen.",

@@ -5,6 +5,7 @@ import { QUESTIONS } from "@/lib/placement-bank";
 import EinstufungClient, { type PublicPlacementQuestion } from "./EinstufungClient";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/einstufung" },
   title: "تحديد المستوى",
   description:
     "امتحان تحديد مستوى في عشر دقائق: عشرة أسئلة تتغير حسب إجاباتك من A1 لـ B2، وفي الآخر حكم واضح بمستواك مع تفصيل كل مستوى وأجوبة الأسئلة.",

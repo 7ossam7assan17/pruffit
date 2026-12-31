@@ -12,7 +12,79 @@ import { worteVon } from "@/lib/kurs-woerter";
 export const metadata: Metadata = {
   title: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
   description:
-    "تعلم الألماني من الصفر إلى B2: دروس مرتبة، تمارين وامتحانات مستوى، تحضير لامتحان جوته، وشرح بالعربي.",
+    "تعلم الألماني من الصفر إلى B2 (Deutsch lernen A1–B2): دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتحضير لامتحان جوته، بشرح عربي.",
+  alternates: { canonical: "/" },
+  keywords: ["تعلم الألمانية", "Deutsch lernen", "A1", "A2", "B1", "B2", "امتحان جوته", "Goethe-Zertifikat", "كورس ألماني"],
+};
+
+// The two things a search engine should read off the front page: what the site
+// teaches and how long it takes, then the questions a beginner actually asks.
+// PrüFit is its own platform, not an arm of the Goethe-Institut, and the markup
+// says so.
+const STRUKTURDATEN = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Course",
+      name: "PrüFit — تعلّم الألمانية من A1 إلى B2 مع تدريب على امتحان جوته",
+      description:
+        "مسار دروس للألمانية من A1 إلى B2 بشرح عربي: كلمات بصوتها، حوارات مترجمة، قواعد، وتمارين، مع تدريب على ترتيب امتحان جوته وأقسامه الأربعة.",
+      inLanguage: "ar",
+      teaches: "Deutsch als Fremdsprache (A1–B2)",
+      provider: {
+        "@type": "EducationalOrganization",
+        name: "PrüFit",
+        url: "https://pruffit.vercel.app",
+      },
+      hasCourseInstance: [
+        { "@type": "CourseInstance", courseMode: "online", name: "A1" },
+        { "@type": "CourseInstance", courseMode: "online", name: "A2" },
+        { "@type": "CourseInstance", courseMode: "online", name: "B1" },
+        { "@type": "CourseInstance", courseMode: "online", name: "B2" },
+      ],
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "EGP",
+        category: "free",
+        availability: "https://schema.org/InStock",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "هل يمكنني البدء من الصفر؟",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "نعم. يبدأ المسار من درس A1 الأول: الحروف والتحيات والتعريف بالنفس، ثم يتدرّج إلى B2.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "هل الدروس مجانية؟",
+          acceptedAnswer: { "@type": "Answer", text: "نعم، البدء والدروس والتدريب مجانية." },
+        },
+        {
+          "@type": "Question",
+          name: "كيف أعرف مستواي الحالي؟",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "من الصفحة الرئيسية: اختبار من خمسة أسئلة يعطي أقرب نقطة بداية، وهناك اختبار تحديد مستوى أطول في صفحة تحديد المستوى.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "هل هذا امتحان جوته الرسمي؟",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "لا. PrüFit منصة تدريب مستقلة على ترتيب الامتحان وتوقيته وأسئلته، وليست جهة امتحان معتمدة.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 // The path is the page: four steps, each one a door to its own level. The
@@ -89,6 +161,10 @@ export default function HomePage() {
 
   return (
     <main dir="rtl" className="app-home">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUKTURDATEN) }}
+      />
       <div className="app-shell">
         <header className="app-brand">
           <div className="app-brand-wrap">
