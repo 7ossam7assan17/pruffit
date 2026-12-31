@@ -25,7 +25,7 @@ export const WORTBILDER_KAPITEL5: Wortbild[] = [
   { id: "verwandte", wort: "Verwandte", artikel: "der", plural: "Verwandten", arabisch: "قريب", niveau: "A1", thema: "familie", icon: "person", beispiel: "Meine Verwandten wohnen in Kairo.", beispielAr: "أقاربي يسكنون في القاهرة." },
   { id: "fantasie", wort: "Fantasie", artikel: "die", plural: "Fantasien", arabisch: "خيال", niveau: "A1", thema: "schule", icon: "stern", beispiel: "Kinder haben viel Fantasie.", beispielAr: "الأطفال عندهم خيال واسع." },
   { id: "gaestebuch", wort: "Gästebuch", artikel: "das", plural: "Gästebücher", arabisch: "سجل الزوار", niveau: "A1", thema: "telefon", icon: "computer", beispiel: "Schreib etwas ins Gästebuch!", beispielAr: "اكتب شيئًا في سجل الزوار!" },
-  { id: "motorrad", wort: "Motorrad", artikel: "das", plural: "Motorräder", arabisch: "دراجة نارية", niveau: "A1", thema: "verkehr", icon: "auto", beispiel: "Er fährt im Sommer Motorrad.", beispielAr: "هو يقود دراجة نارية في الصيف." },
+  { id: "motorrad", wort: "Motorrad", artikel: "das", plural: "Motorräder", arabisch: "دراجة نارية", niveau: "A1", thema: "verkehr", icon: "motorrad", beispiel: "Er fährt im Sommer Motorrad.", beispielAr: "هو يقود دراجة نارية في الصيف." },
   { id: "cool", wort: "cool", arabisch: "رائع", niveau: "A1", thema: "alltag", icon: "stern", beispiel: "Deine Idee ist wirklich cool.", beispielAr: "فكرتك رائعة حقًا." },
   { id: "hey", wort: "hey", arabisch: "يا (نداء)", niveau: "A1", thema: "alltag", icon: "sprechen", beispiel: "Hey, wie geht es dir?", beispielAr: "يا، كيف حالك؟" },
   { id: "plus", wort: "plus", arabisch: "زائد", niveau: "A1", thema: "schule", icon: "zahl", beispiel: "Zwei plus drei ist fünf.", beispielAr: "اثنان زائد ثلاثة يساوي خمسة." },

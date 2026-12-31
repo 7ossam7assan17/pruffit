@@ -5,7 +5,7 @@ import type { Wortbild } from "./wortbilder-data";
 export const WORTBILDER_C1_KAPITEL7: Wortbild[] = [
   { id: "c1-07-recht", wort: "Recht", artikel: "das", plural: "Rechte", arabisch: "حق / قانون", niveau: "C1", thema: "amt", icon: "dokument", beispiel: "Jeder hat das Recht auf eine Antwort.", beispielAr: "لكلٍّ حق في الحصول على جواب." },
   { id: "c1-07-urteil", wort: "Urteil", artikel: "das", plural: "Urteile", arabisch: "حكم قضائي", niveau: "C1", thema: "amt", icon: "dokument", beispiel: "Das Urteil fiel nach zwei Wochen.", beispielAr: "صدر الحكم بعد أسبوعين." },
-  { id: "c1-07-vertrag", wort: "Vertrag", artikel: "der", plural: "Verträge", arabisch: "عقد", niveau: "C1", thema: "amt", icon: "brief", beispiel: "Der Vertrag gilt für zwei Jahre.", beispielAr: "العقد ساري لمدة عامين." },
+  { id: "c1-07-vertrag", wort: "Vertrag", artikel: "der", plural: "Verträge", arabisch: "عقد", niveau: "C1", thema: "amt", icon: "c1-07-vertrag", beispiel: "Der Vertrag gilt für zwei Jahre.", beispielAr: "العقد ساري لمدة عامين." },
   { id: "c1-07-klage", wort: "Klage", artikel: "die", plural: "Klagen", arabisch: "دعوى", niveau: "C1", thema: "amt", icon: "dokument", beispiel: "Die Klage wurde abgewiesen.", beispielAr: "رُفضت الدعوى." },
   { id: "c1-07-anwalt", wort: "Anwalt", artikel: "der", plural: "Anwälte", arabisch: "محامٍ", niveau: "C1", thema: "amt", icon: "amt", beispiel: "Sein Anwalt riet ihm zu schweigen.", beispielAr: "نصحه محاميه بالصمت." },
   { id: "c1-07-zeuge", wort: "Zeuge", artikel: "der", plural: "Zeugen", arabisch: "شاهد", niveau: "C1", thema: "amt", icon: "person", beispiel: "Ein Zeuge hat den Unfall gesehen.", beispielAr: "شاهد رأى الحادث." },

@@ -5,7 +5,7 @@ import type { Wortbild } from "./wortbilder-data";
 export const WORTBILDER_B2_KAPITEL1A: Wortbild[] = [
   { id: "b2-auftakt", wort: "Auftakt", artikel: "der", plural: "Auftakte", arabisch: "افتتاحية", niveau: "B2", thema: "medien", icon: "stern", beispiel: "Der Auftakt des Kapitels ist ein Foto.", beispielAr: "افتتاحية الفصل صورة." },
   { id: "b2-fernweh", wort: "Fernweh", artikel: "das", plural: "-", arabisch: "شوق إلى البعيد", niveau: "B2", thema: "reisen", icon: "karte", beispiel: "Im Winter habe ich Fernweh.", beispielAr: "في الشتاء عندي شوق إلى البعيد." },
-  { id: "b2-arbeitsvertrag", wort: "Arbeitsvertrag", artikel: "der", plural: "Arbeitsverträge", arabisch: "عقد عمل", niveau: "B2", thema: "arbeit", icon: "brief", beispiel: "Der Arbeitsvertrag gilt zwei Jahre.", beispielAr: "عقد العمل ساري سنتين." },
+  { id: "b2-arbeitsvertrag", wort: "Arbeitsvertrag", artikel: "der", plural: "Arbeitsverträge", arabisch: "عقد عمل", niveau: "B2", thema: "arbeit", icon: "b2-arbeitsvertrag", beispiel: "Der Arbeitsvertrag gilt zwei Jahre.", beispielAr: "عقد العمل ساري سنتين." },
   { id: "b2-horizont", wort: "Horizont", artikel: "der", plural: "Horizonte", arabisch: "أفق", niveau: "B2", thema: "alltag", icon: "stern", beispiel: "Reisen erweitert den Horizont.", beispielAr: "السفر يوسّع الأفق." },
   { id: "b2-leichtfallen", wort: "leichtfallen", arabisch: "يكون سهلًا على", niveau: "B2", thema: "schule", icon: "haken", beispiel: "Das Sprechen fällt ihr leicht.", beispielAr: "الكلام سهل عليها." },
   { id: "b2-knuepfen", wort: "knüpfen", arabisch: "يعقد", niveau: "B2", thema: "arbeit", icon: "person", beispiel: "Sie knüpft Kontakte im Ausland.", beispielAr: "تعقد علاقات في الخارج." },

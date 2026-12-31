@@ -3,13 +3,13 @@
 import type { Wortbild } from "./wortbilder-data";
 
 export const WORTBILDER_KAPITEL10: Wortbild[] = [
-  { id: "studium", wort: "Studium", artikel: "das", plural: "Studien", arabisch: "دراسة جامعية", niveau: "A1", thema: "schule", icon: "stift", beispiel: "Ihr Studium dauert vier Jahre.", beispielAr: "دراستها الجامعية تستغرق أربع سنوات." },
+  { id: "studium", wort: "Studium", artikel: "das", plural: "Studien", arabisch: "دراسة جامعية", niveau: "A1", thema: "schule", icon: "studium", beispiel: "Ihr Studium dauert vier Jahre.", beispielAr: "دراستها الجامعية تستغرق أربع سنوات." },
   { id: "betreuen", wort: "betreuen", arabisch: "يرعى", niveau: "A1", thema: "arbeit", icon: "person", beispiel: "Sie betreut die Kinder am Nachmittag.", beispielAr: "هي ترعى الأطفال بعد الظهر." },
   { id: "segeln", wort: "segeln", arabisch: "يبحر", niveau: "A1", thema: "sport", icon: "wasser", beispiel: "Am Wochenende segeln wir auf dem See.", beispielAr: "في عطلة الأسبوع نبحر على البحيرة." },
   { id: "radiosendung", wort: "Radiosendung", artikel: "die", plural: "Radiosendungen", arabisch: "برنامج إذاعي", niveau: "A1", thema: "medien", icon: "computer", beispiel: "Die Radiosendung läuft um acht.", beispielAr: "البرنامج الإذاعي يُبث في الثامنة." },
   { id: "segellehrer", wort: "Segellehrer", artikel: "der", plural: "Segellehrer", arabisch: "مدرب إبحار", niveau: "A1", thema: "beruf", icon: "person", beispiel: "Der Segellehrer zeigt uns die Knoten.", beispielAr: "مدرب الإبحار يعلّمنا العقد." },
   { id: "segellehrerin", wort: "Segellehrerin", artikel: "die", plural: "Segellehrerinnen", arabisch: "مدربة إبحار", niveau: "A1", thema: "beruf", icon: "person", beispiel: "Die Segellehrerin arbeitet im Sommer am See.", beispielAr: "مدربة الإبحار تعمل في الصيف عند البحيرة." },
-  { id: "arbeitsplatz", wort: "Arbeitsplatz", artikel: "der", plural: "Arbeitsplätze", arabisch: "مكان عمل", niveau: "A1", thema: "arbeit", icon: "haus", beispiel: "Mein Arbeitsplatz ist am Fenster.", beispielAr: "مكان عملي عند النافذة." },
+  { id: "arbeitsplatz", wort: "Arbeitsplatz", artikel: "der", plural: "Arbeitsplätze", arabisch: "مكان عمل", niveau: "A1", thema: "arbeit", icon: "arbeitsplatz", beispiel: "Mein Arbeitsplatz ist am Fenster.", beispielAr: "مكان عملي عند النافذة." },
   { id: "karriere", wort: "Karriere", artikel: "die", plural: "Karrieren", arabisch: "مسار مهني", niveau: "A1", thema: "arbeit", icon: "stern", beispiel: "Sie macht Karriere in einer Bank.", beispielAr: "هي تبني مسارًا مهنيًا في بنك." },
   { id: "professor", wort: "Professor", artikel: "der", plural: "Professoren", arabisch: "أستاذ جامعي", niveau: "A1", thema: "schule", icon: "person", beispiel: "Der Professor hält heute eine Vorlesung.", beispielAr: "الأستاذ الجامعي يُلقي محاضرة اليوم." },
   { id: "professorin", wort: "Professorin", artikel: "die", plural: "Professorinnen", arabisch: "أستاذة جامعية", niveau: "A1", thema: "schule", icon: "person", beispiel: "Die Professorin hat ein neues Buch geschrieben.", beispielAr: "الأستاذة الجامعية كتبت كتابًا جديدًا." },
@@ -18,7 +18,7 @@ export const WORTBILDER_KAPITEL10: Wortbild[] = [
   { id: "ebenso", wort: "ebenso", arabisch: "كذلك", niveau: "A1", thema: "alltag", icon: "haken", beispiel: "Er arbeitet ebenso wie sein Vater.", beispielAr: "هو يعمل كذلك مثل أبيه." },
   { id: "partizip", wort: "Partizip", artikel: "das", plural: "Partizipien", arabisch: "اسم المفعول", niveau: "A1", thema: "schule", icon: "stift", beispiel: "«gelernt» ist das Partizip von «lernen».", beispielAr: "«gelernt» هي اسم المفعول من «lernen»." },
   { id: "perfekt", wort: "Perfekt", artikel: "das", plural: "-", arabisch: "الماضي التام", niveau: "A1", thema: "schule", icon: "stift", beispiel: "Im Perfekt steht das Partizip am Ende.", beispielAr: "في الماضي التام يأتي اسم المفعول في الآخر." },
-  { id: "pruefung", wort: "Prüfung", artikel: "die", plural: "Prüfungen", arabisch: "امتحان", niveau: "A1", thema: "schule", icon: "stift", beispiel: "Die Prüfung ist am Montag.", beispielAr: "الامتحان يوم الاثنين." },
+  { id: "pruefung", wort: "Prüfung", artikel: "die", plural: "Prüfungen", arabisch: "امتحان", niveau: "A1", thema: "schule", icon: "pruefung", beispiel: "Die Prüfung ist am Montag.", beispielAr: "الامتحان يوم الاثنين." },
   { id: "statistik", wort: "Statistik", artikel: "die", plural: "Statistiken", arabisch: "إحصاء", niveau: "A1", thema: "schule", icon: "computer", beispiel: "Die Statistik zeigt, wie viele Studenten arbeiten.", beispielAr: "الإحصاء يبيّن كم طالبًا يعمل." },
   { id: "studio", wort: "Studio", artikel: "das", plural: "Studios", arabisch: "استوديو", niveau: "A1", thema: "beruf", icon: "computer", beispiel: "Sie arbeitet im Studio beim Radio.", beispielAr: "هي تعمل في استوديو الإذاعة." },
   { id: "unicafe", wort: "Unicafe", artikel: "das", plural: "Unicafes", arabisch: "مقهى الجامعة", niveau: "A1", thema: "essen", icon: "kaffee", beispiel: "Wir treffen uns im Unicafe.", beispielAr: "نتقابل في مقهى الجامعة." },

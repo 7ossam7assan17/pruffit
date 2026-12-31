@@ -193,7 +193,7 @@ export const WORTBILDER: Wortbild[] = [
   { id: "schmerzen", wort: "Schmerzen", artikel: "die", plural: "-", arabisch: "ألم", niveau: "A2", thema: "gesundheit", icon: "schmerz", beispiel: "Ich habe starke Schmerzen im Rücken.", beispielAr: "أشعر بألم شديد في ظهري." },
 
   // Reisen
-  { id: "fahrkarte", wort: "Fahrkarte", artikel: "die", plural: "Fahrkarten", arabisch: "تذكرة سفر", niveau: "A2", thema: "reisen", icon: "ticket", beispiel: "Eine Fahrkarte nach München kostet 25 Euro.", beispielAr: "التذكرة لميونخ بـ٢٥ يورو." },
+  { id: "fahrkarte", wort: "Fahrkarte", artikel: "die", plural: "Fahrkarten", arabisch: "تذكرة سفر", niveau: "A2", thema: "reisen", icon: "fahrkarte", beispiel: "Eine Fahrkarte nach München kostet 25 Euro.", beispielAr: "التذكرة لميونخ بـ٢٥ يورو." },
 
   // Ämter
   { id: "aufenthaltserlaubnis", wort: "Aufenthaltserlaubnis", artikel: "die", plural: "Aufenthaltserlaubnisse", arabisch: "تصريح إقامة", niveau: "B1", thema: "amt", icon: "karte", beispiel: "Meine Aufenthaltserlaubnis läuft im Mai ab.", beispielAr: "تصريح إقامتي ينتهي في مايو." },

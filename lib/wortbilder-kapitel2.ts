@@ -38,7 +38,7 @@ export const WORTBILDER_KAPITEL2: Wortbild[] = [
   { id: "blau", wort: "blau", arabisch: "أزرق", niveau: "A1", thema: "alltag", icon: "farbe", beispiel: "Ich möchte das blaue Hemd.", beispielAr: "أريد القميص الأزرق." },
   { id: "gruen", wort: "grün", arabisch: "أخضر", niveau: "A1", thema: "alltag", icon: "farbe", beispiel: "Der Park ist im Sommer sehr grün.", beispielAr: "الحديقة خضراء جدًا في الصيف." },
   { id: "rot", wort: "rot", arabisch: "أحمر", niveau: "A1", thema: "alltag", icon: "farbe", beispiel: "Sie trägt eine rote Jacke.", beispielAr: "هي ترتدي سترة حمراء." },
-  { id: "spritze", wort: "Spritze", artikel: "die", plural: "Spritzen", arabisch: "حقنة", niveau: "A1", thema: "gesundheit", icon: "medizin", beispiel: "Die Spritze tut nicht weh.", beispielAr: "الحقنة لا توجع." },
+  { id: "spritze", wort: "Spritze", artikel: "die", plural: "Spritzen", arabisch: "حقنة", niveau: "A1", thema: "gesundheit", icon: "spritze", beispiel: "Die Spritze tut nicht weh.", beispielAr: "الحقنة لا توجع." },
   { id: "sensation", wort: "Sensation", artikel: "die", plural: "Sensationen", arabisch: "حدث مثير", niveau: "A1", thema: "alltag", icon: "stern", beispiel: "Der Sieg war eine Sensation.", beispielAr: "الفوز كان حدثًا مثيرًا." },
   { id: "taxifahrt", wort: "Taxifahrt", artikel: "die", plural: "Taxifahrten", arabisch: "رحلة بسيارة أجرة", niveau: "A1", thema: "verkehr", icon: "auto", beispiel: "Die Taxifahrt zum Flughafen kostet dreißig Euro.", beispielAr: "رحلة سيارة الأجرة إلى المطار تكلف ثلاثين يورو." },
   { id: "mehrere", wort: "mehrere", arabisch: "عدة", niveau: "A1", thema: "alltag", icon: "zahl", beispiel: "Mehrere Kollegen sind heute krank.", beispielAr: "عدة زملاء مرضى اليوم." },
@@ -61,6 +61,6 @@ export const WORTBILDER_KAPITEL2: Wortbild[] = [
   { id: "persoenlich", wort: "persönlich", arabisch: "شخصي", niveau: "A1", thema: "amt", icon: "person", beispiel: "Diese Angaben sind persönlich.", beispielAr: "هذه البيانات شخصية." },
   { id: "angabe", wort: "Angabe", artikel: "die", plural: "Angaben", arabisch: "بيان", niveau: "A1", thema: "amt", icon: "dokument", beispiel: "Machen Sie bitte genaue Angaben.", beispielAr: "اذكر بيانات دقيقة من فضلك." },
   { id: "spaghetti", wort: "Spaghetti", artikel: "die", plural: "Spaghetti", arabisch: "سباجيتي", niveau: "A1", thema: "essen", icon: "essen", beispiel: "Heute gibt es Spaghetti mit Tomatensoße.", beispielAr: "اليوم هناك سباجيتي بصلصة الطماطم." },
-  { id: "cafe", wort: "Café", artikel: "das", plural: "Cafés", arabisch: "مقهى", niveau: "A1", thema: "essen", icon: "kaffee", beispiel: "Wir treffen uns im Café am Markt.", beispielAr: "نتقابل في المقهى عند السوق." },
+  { id: "cafe", wort: "Café", artikel: "das", plural: "Cafés", arabisch: "مقهى", niveau: "A1", thema: "essen", icon: "cafe", beispiel: "Wir treffen uns im Café am Markt.", beispielAr: "نتقابل في المقهى عند السوق." },
   { id: "dritt", wort: "dritt", arabisch: "ثالث", niveau: "A1", thema: "alltag", icon: "zahl", beispiel: "Er wohnt im dritten Stock.", beispielAr: "هو يسكن في الطابق الثالث." },
 ];
