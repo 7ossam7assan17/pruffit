@@ -290,7 +290,10 @@ export default function GrammatikClient() {
       </div>
 
       <p className="mt-2 text-xs text-slate-500">
-        {KNOTEN.length} قاعدة على الخريطة، منها {KNOTEN.filter((node) => node.level === "B1/B2").length} تخدم B1 و B2 معًا، فتُحسب في المستويين.
+        {KNOTEN.length} قاعدة على الخريطة، منها{" "}
+        {KNOTEN.filter((node) => node.level === "B1/B2").length} تخدم B1 و B2 معًا، فتُحسب في
+        المستويين، ومجموع أزرار المستويات{" "}
+        {KNOTEN.length + KNOTEN.filter((node) => node.level === "B1/B2").length}.
       </p>
 
       <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">

@@ -350,7 +350,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               <h2 className="font-bold mb-4">ما الذي ينقصك بالضبط</h2>
               {verdict.weakTopics.length ? (
                 <ul className="space-y-2">
-                  {verdict.weakTopics.slice(0, 5).map((item) => (
+                  {verdict.weakTopics.map((item) => (
                     <li key={item.topic} className="flex items-center justify-between gap-4 bg-slate-50 rounded-xl px-4 py-2">
                       <span className="text-sm text-slate-800">{item.topic}</span>
                       <span dir="ltr" className="text-xs font-bold text-slate-500">{item.level}</span>
@@ -362,8 +362,7 @@ export default function EinstufungClient({ bank }: { bank: PublicPlacementQuesti
               )}
               <p className="text-xs text-slate-400 mt-2">
                 هذه النقاط وردت من الأسئلة التي أخطأت فيها فقط، وكل نقطة بجانبها مستوى السؤال.
-                {verdict.weakTopics.length > 5 &&
-                  ` وأمامك ${verdict.weakTopics.length - 5} نقاط أخرى بعد هذه الخمسة، فالمجموع ${verdict.weakTopics.length} نقطة من ${verdict.total - verdict.correct} سؤالًا أخطأت فيه؛ النقطة الواحدة قد تجمع أكثر من سؤال.`}
+                النقطة الواحدة قد تجمع أكثر من سؤال، فعدد النقاط قد يقل عن عدد الأسئلة.
               </p>
             </div>
 
