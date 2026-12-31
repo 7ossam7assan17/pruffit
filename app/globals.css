@@ -3006,3 +3006,142 @@ main,
     max-width: 640px;
   }
 }
+
+/* ------------------------------------------------------------------ *
+ * Support page. One green WhatsApp door, then the form. Every colour
+ * comes from the palette tokens so the dark mode needs no second rule.
+ * ------------------------------------------------------------------ */
+.app-wa {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--green-deep);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.app-wa-num {
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.9;
+  letter-spacing: 0.02em;
+}
+
+.app-field {
+  display: block;
+  margin-top: 16px;
+}
+
+.app-field > span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.app-field input,
+.app-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.app-field textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.app-field input:focus,
+.app-field textarea:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+}
+
+.app-file-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* The browser's own file button speaks English and cannot be translated, so the
+   real input hides and an Arabic label opens it. */
+.app-file-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.app-shot {
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.app-shot img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  background: var(--paper);
+}
+
+.app-shot-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--line);
+}
+
+.app-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--icon-bg);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.app-send {
+  width: 100%;
+  margin-top: 18px;
+  padding: 15px 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--green-deep);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.app-send:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.app-ok-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--green);
+}

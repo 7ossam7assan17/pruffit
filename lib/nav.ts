@@ -16,7 +16,8 @@ export type MenuIconName =
   | "triangle-alert"
   | "chart-column"
   | "user"
-  | "id-card";
+  | "id-card"
+  | "life-buoy";
 
 export interface NavLink {
   href: string;
@@ -79,6 +80,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/konto", label: "حسابي", sub: "بياناتك", icon: "user" },
       { href: "/fortschritt", label: "تقدمي", sub: "درجاتك في كل جزء", icon: "chart-column" },
       { href: "/karten", label: "بطاقاتي", sub: "مراجعة أخطائك", icon: "id-card" },
+      { href: "/support", label: "الدعم", sub: "مشكلة أو سؤال", icon: "life-buoy" },
     ],
   },
 ];

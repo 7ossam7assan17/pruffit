@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { createCodes, listCodes, type CodeRow } from "@/lib/access";
+import { listSupport, setSupportStatus, type SupportRow } from "@/lib/support";
 import { PLANS } from "@/lib/plans";
 import FoundingOfferCounter from "./FoundingOfferCounter";
 
@@ -110,6 +111,10 @@ export default function PanelClient() {
   const [viewsTotal, setViewsTotal] = useState(0);
   const [audioStats, setAudioStats] = useState<{ ok: number; cached: number; fail: number; quota: number } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [tab, setTab] = useState<"authoring" | "support">("authoring");
+  const [support, setSupport] = useState<SupportRow[]>([]);
+  const [supportLoaded, setSupportLoaded] = useState(false);
+  const [supportBusy, setSupportBusy] = useState("");
 
   useEffect(() => {
     const sb = supabase();
@@ -323,6 +328,37 @@ export default function PanelClient() {
     setStatus("اتمسح.");
   }
 
+  useEffect(() => {
+    if (tab !== "support" || !allowed) return;
+    let active = true;
+    void listSupport().then((rows) => {
+      if (!active) return;
+      setSupport(rows);
+      setSupportLoaded(true);
+    });
+    return () => {
+      active = false;
+    };
+  }, [tab, allowed]);
+
+  async function toggleSupport(row: SupportRow) {
+    const next = row.status === "new" ? "replied" : "new";
+    setSupportBusy(row.id);
+    const ok = await setSupportStatus(row.id, next);
+    setSupportBusy("");
+    if (!ok) {
+      setStatus("لا أستطيع تغيير الحالة.");
+      return;
+    }
+    setSupport((rows) =>
+      rows.map((item) =>
+        item.id === row.id
+          ? { ...item, status: next, replied_at: next === "replied" ? new Date().toISOString() : null }
+          : item,
+      ),
+    );
+  }
+
   if (!ready) {
     return (
       <main dir="rtl" className="mx-auto max-w-3xl px-4 py-16 text-slate-500">
@@ -374,7 +410,29 @@ export default function PanelClient() {
         </button>
       </div>
 
-      <div className="mt-8 grid gap-6 lg:grid-cols-[280px_1fr]">
+      <div className="mt-6 flex gap-2 border-b border-slate-200">
+        {([
+          { key: "authoring", label: "التأليف" },
+          { key: "support", label: "الدعم" },
+        ] as const).map((item) => (
+          <button
+            key={item.key}
+            onClick={() => setTab(item.key)}
+            className={`-mb-px min-h-11 border-b-2 px-4 py-2 text-sm font-semibold ${
+              tab === item.key
+                ? "border-[var(--green-deep)] text-[var(--green-deep)]"
+                : "border-transparent text-slate-500 hover:text-slate-700"
+            }`}
+          >
+            {item.label}
+            {item.key === "support" && support.some((row) => row.status === "new")
+              ? ` (${support.filter((row) => row.status === "new").length})`
+              : ""}
+          </button>
+        ))}
+      </div>
+
+      <div className={tab === "authoring" ? "mt-8 grid gap-6 lg:grid-cols-[280px_1fr]" : "hidden"}>
         <aside className="space-y-4">
           {grouped.length === 0 && (
             <p className="rounded-2xl border border-dashed border-slate-300 p-4 text-sm text-slate-500">
@@ -680,6 +738,86 @@ export default function PanelClient() {
         </section>
         </div>
       </div>
+
+      {tab === "support" ? (
+        <section className="mt-8 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-lg font-semibold text-slate-900">رسائل الدعم</h2>
+            <span className="text-sm text-slate-500">
+              {!supportLoaded
+                ? "نحمّل…"
+                : support.length === 0
+                  ? "لا توجد رسائل بعد."
+                  : `${support.length} رسالة، منها ${support.filter((row) => row.status === "new").length} جديدة`}
+            </span>
+          </div>
+
+          {support.map((row) => {
+            const digits = row.contact.replace(/[^0-9+]/g, "");
+            const wa = digits.replace(/\D/g, "").length >= 9
+              ? `https://wa.me/${digits.replace(/^\+/, "").replace(/^0/, "20")}`
+              : null;
+            const isMail = row.contact.includes("@");
+            return (
+              <article key={row.id} className="rounded-2xl border border-slate-200 bg-white p-5">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-900">{row.name}</p>
+                    <p className="text-xs text-slate-500">
+                      {new Date(row.created_at).toLocaleString("ar-EG-u-nu-latn", { dateStyle: "short", timeStyle: "short" })}
+                      {row.page ? ` · ${row.page}` : ""}
+                      {row.email ? ` · ${row.email}` : ""}
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span
+                      className={`rounded-full px-3 py-1 text-xs font-semibold ${
+                        row.status === "new"
+                          ? "bg-amber-50 text-amber-700"
+                          : "bg-emerald-50 text-emerald-700"
+                      }`}
+                    >
+                      {row.status === "new" ? "جديد" : "اترد عليه"}
+                    </span>
+                    <button
+                      onClick={() => void toggleSupport(row)}
+                      disabled={supportBusy === row.id}
+                      className="min-h-9 rounded-lg border border-slate-300 px-3 py-1 text-xs text-slate-700 hover:bg-slate-50 disabled:opacity-50"
+                    >
+                      {row.status === "new" ? "علّمه كـ اترد عليه" : "رجّعه جديد"}
+                    </button>
+                  </div>
+                </div>
+
+                <p className="mt-3 whitespace-pre-line text-sm leading-6 text-slate-800">{row.body}</p>
+
+                <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
+                  <span className="text-slate-500">وسيلة التواصل:</span>
+                  {isMail ? (
+                    <a dir="ltr" className="font-mono text-[var(--green-deep)] underline" href={`mailto:${row.contact}`}>
+                      {row.contact}
+                    </a>
+                  ) : wa ? (
+                    <a dir="ltr" className="font-mono text-[var(--green-deep)] underline" href={wa} target="_blank" rel="noreferrer">
+                      {row.contact}
+                    </a>
+                  ) : (
+                    <span dir="ltr" className="font-mono text-slate-700">{row.contact}</span>
+                  )}
+                </div>
+
+                {row.shot ? (
+                  <details className="mt-3">
+                    <summary className="cursor-pointer text-sm text-slate-600">صورة الشاشة المرفقة</summary>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={row.shot} alt={`صورة من ${row.name}`} className="mt-2 max-h-96 w-auto rounded-xl border border-slate-200" />
+                  </details>
+                ) : null}
+              </article>
+            );
+          })}
+        </section>
+      ) : null}
     </main>
   );
 }

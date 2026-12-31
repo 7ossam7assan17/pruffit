@@ -15,6 +15,7 @@ const ITEMS: { href: string; label: string; icon: MenuIconName; match: string[] 
   { href: "/mein-plan", label: "خطتي", icon: "map", match: ["/mein-plan"] },
   { href: "/werkzeuge", label: "الأدوات", icon: "notebook-tabs", match: ["/werkzeuge", "/grammatik", "/woerterbuch", "/fehlerheft", "/sprechen", "/satzbau"] },
   { href: "/konto", label: "حسابي", icon: "user", match: ["/konto"] },
+  { href: "/support", label: "الدعم", icon: "life-buoy", match: ["/support"] },
 ];
 
 export default function BottomNav() {

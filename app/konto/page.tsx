@@ -92,6 +92,21 @@ export default function KontoPage() {
         </section>
 
         <section className="app-section">
+          <h2 className="app-section-title">مساعدة</h2>
+          <div className="app-card">
+            <Link href="/support" className="app-row">
+              <span className="app-row-text">
+                <span className="app-row-label">الدعم</span>
+                <span className="app-row-sub">مشكلة في المنصة؟ اكتب لنا على واتساب أو من الفورم</span>
+              </span>
+              <span className="app-row-chevron">
+                <ChevronLeft />
+              </span>
+            </Link>
+          </div>
+        </section>
+
+        <section className="app-section">
           <h2 className="app-section-title">الاشتراك</h2>
           <div className="app-card">
             <Link href="/einloesen" className="app-row">

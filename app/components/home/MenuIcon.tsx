@@ -84,6 +84,14 @@ const SHAPES: Record<MenuIconName, Shape[]> = {
     { kind: "path", d: "M13 17V5" },
     { kind: "path", d: "M8 17v-3" },
   ],
+  "life-buoy": [
+    { kind: "circle", cx: 12, cy: 12, r: 10 },
+    { kind: "circle", cx: 12, cy: 12, r: 4 },
+    { kind: "path", d: "m4.93 4.93 4.24 4.24" },
+    { kind: "path", d: "m14.83 9.17 4.24-4.24" },
+    { kind: "path", d: "m14.83 14.83 4.24 4.24" },
+    { kind: "path", d: "m9.17 14.83-4.24 4.24" },
+  ],
   user: [
     { kind: "path", d: "M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" },
     { kind: "circle", cx: 12, cy: 7, r: 4 },
