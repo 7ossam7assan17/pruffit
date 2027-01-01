@@ -67,7 +67,7 @@ export default function PruefungPage() {
               <Link
                 key={level}
                 href={`/pruefung/format/${level.toLowerCase()}`}
-                className="inline-flex min-h-9 items-center rounded-lg border border-[var(--line)] bg-[var(--icon-bg)] px-3 text-xs font-bold text-[var(--green-deep)]"
+                className="inline-flex min-h-9 items-center rounded-lg border border-[var(--line)] bg-[var(--icon-bg)] px-3 text-xs font-bold text-[var(--green)]"
               >
                 شرح {level}
               </Link>

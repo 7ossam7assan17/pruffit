@@ -543,7 +543,7 @@ body {
   --green-deep: #14806e;
   --green-lift: #1a9a85;
   --gold: #d9b96a;
-  --gold-soft: #c8a35a;
+  --gold-soft: #ecd9a8;
   --gold-line: #c8a35a;
   --icon-bg: #263230;
 
@@ -2594,7 +2594,7 @@ main,
   font-size: 26px;
   font-weight: 800;
   line-height: 1.15;
-  color: var(--green-deep);
+  color: var(--green);
 }
 .home-stufe-label {
   grid-area: label;

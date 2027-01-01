@@ -65,7 +65,7 @@ export default async function ExamFormatPage({ params }: { params: Promise<{ lev
           </p>
           <h2 className="mt-1 text-lg font-bold text-[var(--ink)]">{format.titelAr}</h2>
           <p className="mt-2 text-sm leading-7 text-[var(--muted)]">{format.introAr}</p>
-          <p className="mt-3 rounded-xl bg-[var(--icon-bg)] px-3 py-2 text-sm font-semibold text-[var(--green-deep)]">
+          <p className="mt-3 rounded-xl bg-[var(--icon-bg)] px-3 py-2 text-sm font-semibold text-[var(--green)]">
             {format.gesamtAr}
           </p>
         </section>
@@ -165,7 +165,7 @@ export default async function ExamFormatPage({ params }: { params: Promise<{ lev
               href={`/pruefung/format/${other.toLowerCase()}`}
               className={`inline-flex min-h-9 items-center rounded-lg border px-3 text-xs font-bold ${
                 other === format.level
-                  ? "border-[var(--green)] bg-[var(--icon-bg)] text-[var(--green-deep)]"
+                  ? "border-[var(--green)] bg-[var(--icon-bg)] text-[var(--green)]"
                   : "border-[var(--line)] bg-[var(--card)] text-[var(--muted)]"
               }`}
             >

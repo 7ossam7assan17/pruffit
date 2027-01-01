@@ -24,7 +24,7 @@ export default function KursVideo({ videos }: { videos: LessonVideo[] }) {
             </div>
             <span
               dir="ltr"
-              className="shrink-0 whitespace-nowrap rounded-md bg-[var(--icon-bg)] px-2 py-0.5 text-[10px] font-bold text-[var(--green-deep)]"
+              className="shrink-0 whitespace-nowrap rounded-md bg-[var(--icon-bg)] px-2 py-0.5 text-[10px] font-bold text-[var(--green)]"
             >
               {video.quelle}
             </span>

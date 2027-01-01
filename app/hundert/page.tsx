@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const ART_FARBE: Record<string, string> = {
-  lektion: "bg-[var(--green)]/10 text-[var(--green-deep)]",
+  lektion: "bg-[var(--green)]/10 text-[var(--green)]",
   wiederholung: "bg-[var(--gold)]/15 text-[var(--gold)]",
   pruefung: "bg-[var(--green-deep)] text-white",
   schreiben: "bg-black/5 text-[var(--ink)]",
@@ -46,7 +46,7 @@ export default function HundertPage() {
               { zahl: pruefungen, label: "امتحان كامل" },
             ].map((item) => (
               <div key={item.label} className="rounded-xl bg-[var(--paper)] px-3 py-2 text-center">
-                <div className="text-xl font-extrabold text-[var(--green-deep)]">{item.zahl}</div>
+                <div className="text-xl font-extrabold text-[var(--green)]">{item.zahl}</div>
                 <div className="text-[11px] text-[var(--muted)]">{item.label}</div>
               </div>
             ))}
