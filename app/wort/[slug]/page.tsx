@@ -87,13 +87,16 @@ export default async function WortPage({ params }: PageProps) {
 
       <article className="mt-4 rounded-2xl border border-slate-200 bg-white p-6">
         <div className="flex items-start justify-between gap-4">
-          <div>
-            <h1 className="text-3xl font-bold text-slate-900">
+          {/* A long German compound (Widerspruchsrecht, Staatsverschuldung) must
+              break inside the card instead of pushing the page wider than the
+              phone. */}
+          <div className="min-w-0 flex-1">
+            <h1 className="text-3xl font-bold text-slate-900 [overflow-wrap:anywhere]">
               <span dir="ltr" lang="de">{fullWord(wort)}</span>
             </h1>
             <p className="mt-2 text-lg text-slate-700">{wort.arabisch}</p>
           </div>
-          <div className="rounded-xl bg-slate-50 p-2">
+          <div className="shrink-0 rounded-xl bg-slate-50 p-2">
             {fluent3d || hasDrawing ? (
               <Image src={fluent3d ?? `/wortbilder/${wort.icon}.svg`} alt="" width={72} height={72} unoptimized className="h-18 w-18" />
             ) : (
