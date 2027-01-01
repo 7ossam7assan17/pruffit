@@ -3199,6 +3199,9 @@ main,
   --t-umwelt: #4f7a3f;
   --t-medien: #5a4f8a;
   --t-default: #0f6b5c;
+  --modul-hoeren: #8a5a00;
+  --modul-schreiben: #1f5b8a;
+  --modul-sprechen: #7a2f6b;
 }
 
 [data-theme="dark"] {
@@ -3227,4 +3230,7 @@ main,
   --t-umwelt: #a2d08f;
   --t-medien: #a89fd8;
   --t-default: #6fc3b1;
+  --modul-hoeren: #d8a860;
+  --modul-schreiben: #7fb3dd;
+  --modul-sprechen: #c48fd8;
 }

@@ -26,11 +26,13 @@ export async function generateMetadata({ params }: { params: Promise<{ level: st
   };
 }
 
+// One colour per exam part. The values live in the theme so the labels stay
+// readable in the dark palette instead of sinking into the card.
 const MODUL_FARBE: Record<string, string> = {
   lesen: "var(--green)",
-  hoeren: "#8a5a00",
-  schreiben: "#1f5b8a",
-  sprechen: "#7a2f6b",
+  hoeren: "var(--modul-hoeren)",
+  schreiben: "var(--modul-schreiben)",
+  sprechen: "var(--modul-sprechen)",
 };
 
 export default async function ExamFormatPage({ params }: { params: Promise<{ level: string }> }) {
