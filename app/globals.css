@@ -2718,9 +2718,11 @@ main,
     display: inline-flex;
     min-height: 56px;
   }
+  /* Five levels now (A1–C1), so the row is five columns: a step never drops
+     alone onto a second line. */
   .home-stufen {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
     margin-bottom: 38px;
   }
   .home-stufe {

@@ -10,11 +10,11 @@ import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 import { worteVon } from "@/lib/kurs-woerter";
 
 export const metadata: Metadata = {
-  title: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
+  title: "PrüFit — تعلّم الألماني من A1 إلى C1 مع تدريب على امتحان جوته",
   description:
-    "تعلم الألماني من الصفر إلى B2 (Deutsch lernen A1–B2): دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتحضير لامتحان جوته، بشرح عربي.",
+    "تعلم الألماني من الصفر إلى C1 (Deutsch lernen A1–C1): دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتحضير لامتحان جوته، بشرح عربي.",
   alternates: { canonical: "/" },
-  keywords: ["تعلم الألمانية", "Deutsch lernen", "A1", "A2", "B1", "B2", "امتحان جوته", "Goethe-Zertifikat", "كورس ألماني"],
+  keywords: ["تعلم الألمانية", "Deutsch lernen", "A1", "A2", "B1", "B2", "C1", "امتحان جوته", "Goethe-Zertifikat", "كورس ألماني"],
 };
 
 // The two things a search engine should read off the front page: what the site
@@ -26,11 +26,11 @@ const STRUKTURDATEN = {
   "@graph": [
     {
       "@type": "Course",
-      name: "PrüFit — تعلّم الألمانية من A1 إلى B2 مع تدريب على امتحان جوته",
+      name: "PrüFit — تعلّم الألمانية من A1 إلى C1 مع تدريب على امتحان جوته",
       description:
-        "مسار دروس للألمانية من A1 إلى B2 بشرح عربي: كلمات بصوتها، حوارات مترجمة، قواعد، وتمارين، مع تدريب على ترتيب امتحان جوته وأقسامه الأربعة.",
+        "مسار دروس للألمانية من A1 إلى C1 بشرح عربي: كلمات بصوتها، حوارات مترجمة، قواعد، وتمارين، مع تدريب على ترتيب امتحان جوته وأقسامه الأربعة.",
       inLanguage: "ar",
-      teaches: "Deutsch als Fremdsprache (A1–B2)",
+      teaches: "Deutsch als Fremdsprache (A1–C1)",
       provider: {
         "@type": "EducationalOrganization",
         name: "PrüFit",
@@ -41,6 +41,7 @@ const STRUKTURDATEN = {
         { "@type": "CourseInstance", courseMode: "online", name: "A2" },
         { "@type": "CourseInstance", courseMode: "online", name: "B1" },
         { "@type": "CourseInstance", courseMode: "online", name: "B2" },
+        { "@type": "CourseInstance", courseMode: "online", name: "C1" },
       ],
       offers: {
         "@type": "Offer",
@@ -58,7 +59,7 @@ const STRUKTURDATEN = {
           name: "هل يمكنني البدء من الصفر؟",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "نعم. يبدأ المسار من درس A1 الأول: الحروف والتحيات والتعريف بالنفس، ثم يتدرّج إلى B2.",
+            text: "نعم. يبدأ المسار من درس A1 الأول: الحروف والتحيات والتعريف بالنفس، ثم يتدرّج إلى C1.",
           },
         },
         {
@@ -95,6 +96,7 @@ const STUFEN: { level: string; name: string; label: string; text: string; icon: 
   { level: "a2", name: "A2", label: "الأساسيات", text: "الحياة اليومية والسؤال والجواب.", icon: "messages-square" },
   { level: "b1", name: "B1", label: "المتوسط", text: "المواقف والرأي والرسائل.", icon: "file-pen" },
   { level: "b2", name: "B2", label: "المتقدّم", text: "النقاش والنصوص الطويلة والامتحان.", icon: "chart-column" },
+  { level: "c1", name: "C1", label: "الإتقان", text: "نصوص أكاديمية ولغة العمل والتعبير الدقيق.", icon: "book-open" },
 ];
 
 // One question from a lesson's own bank, found by the start of its German text so
@@ -181,7 +183,7 @@ export default function HomePage() {
         <section className="home-hero">
           <div className="home-hero-text">
             <h1 className="home-satz">
-              تعلّم الألمانية من A1 إلى B2 بشرح عربي، مع تدريب على امتحان جوته.
+              تعلّم الألمانية من A1 إلى C1 بشرح عربي، مع تدريب على امتحان جوته.
             </h1>
             <Link href="/kurs/stufe/a1" className="home-start">
               ابدأ الآن
