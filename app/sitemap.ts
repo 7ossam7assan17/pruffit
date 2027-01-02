@@ -10,6 +10,7 @@ const BASE = "https://pruffit.vercel.app";
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: string[] = [
     "",
+    "/about",
     "/pruefung",
     "/kurs",
     "/einstufung",

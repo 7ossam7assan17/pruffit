@@ -24,11 +24,11 @@ const cairo = Cairo({
   display: "swap",
 });
 
-// The preview card says what the platform is in one line: the exam, the four
+// The preview card says what the platform is in one line: the exam, the five
 // levels, and the three things a learner actually does here. No claim of any
 // kind of official approval; the course order only follows the Klett book.
 const siteDescription =
-  "منصة عربية للتدريب على امتحان جوته من A1 إلى B2: تصحيح فوري لمواضيع Schreiben بالعربية، ونماذج Lesen تفاعلية، وخطة يومية على ٤٦ فصلًا من كتاب Netzwerk neu.";
+  "بروفيت PrüFit (PrufFit · بروفت) منصة عربية لتعلم الألماني من A1 إلى C1: دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتدريب على امتحان جوته Goethe بشرح عربي.";
 
 export const viewport: Viewport = {
   themeColor: [
@@ -42,18 +42,35 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://pruffit.vercel.app"),
   title: {
-    default: "PrüFit — تدريب امتحان جوته B1 و B2",
+    default: "بروفيت PrüFit — منصة تعلم الألماني وامتحان جوته A1–C1",
     template: "%s | PrüFit",
   },
   description: siteDescription,
-  applicationName: "PrüFit",
-  keywords: ["جوته", "Goethe", "B1", "B2", "Schreiben", "Lesen", "امتحان ألماني"],
+  applicationName: "PrüFit (بروفيت)",
+  keywords: [
+    "بروفيت",
+    "بروفت",
+    "PrüFit",
+    "PrufFit",
+    "منصة تعلم الألماني",
+    "تعلم الألمانية",
+    "Deutsch lernen",
+    "امتحان جوته",
+    "Goethe",
+    "Goethe-Zertifikat",
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "كورس ألماني",
+  ],
   openGraph: {
     type: "website",
     locale: "ar_EG",
     url: "https://pruffit.vercel.app",
     siteName: "PrüFit",
-    title: "PrüFit — تعلّم الألماني من A1 إلى B2",
+    title: "بروفيت PrüFit — منصة تعلم الألماني وامتحان جوته A1–C1",
     description: siteDescription,
     images: [
       {
@@ -61,13 +78,13 @@ export const metadata: Metadata = {
         type: "image/png",
         width: 1200,
         height: 630,
-        alt: "PrüFit — تعلّم الألماني من A1 إلى B2 مع تدريب على امتحان جوته",
+        alt: "PrüFit — منصة تعلم الألماني من A1 إلى C1 مع تدريب على امتحان جوته",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PrüFit — تعلّم الألماني من A1 إلى B2",
+    title: "بروفيت PrüFit — منصة تعلم الألماني وامتحان جوته A1–C1",
     description: siteDescription,
     images: ["/og-card.png"],
   },

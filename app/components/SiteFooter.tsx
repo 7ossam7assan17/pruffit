@@ -17,6 +17,9 @@ export default function SiteFooter() {
           </a>
         </div>
         <nav className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+          <Link href="/about" className="hover:underline">
+            عن المنصة
+          </Link>
           <Link href="/terms" className="hover:underline">
             شروط الاستخدام
           </Link>

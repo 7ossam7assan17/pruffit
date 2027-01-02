@@ -10,11 +10,27 @@ import { KURS_CHAPTERS } from "@/lib/kurs-chapters";
 import { worteVon } from "@/lib/kurs-woerter";
 
 export const metadata: Metadata = {
-  title: "PrüFit — تعلّم الألماني من A1 إلى C1 مع تدريب على امتحان جوته",
+  title: "بروفيت PrüFit (بروفت) — منصة تعلم الألماني وامتحان جوته A1–C1",
   description:
-    "تعلم الألماني من الصفر إلى C1 (Deutsch lernen A1–C1): دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتحضير لامتحان جوته، بشرح عربي.",
+    "بروفيت PrüFit (PrufFit · بروفت) منصة عربية لتعلم الألماني من A1 إلى C1: دروس مرتبة، كلمات بصوتها، تمارين وامتحانات مستوى، وتدريب على امتحان جوته Goethe بشرح عربي.",
   alternates: { canonical: "/" },
-  keywords: ["تعلم الألمانية", "Deutsch lernen", "A1", "A2", "B1", "B2", "C1", "امتحان جوته", "Goethe-Zertifikat", "كورس ألماني"],
+  keywords: [
+    "بروفيت",
+    "بروفت",
+    "PrüFit",
+    "PrufFit",
+    "منصة تعلم الألماني",
+    "تعلم الألمانية",
+    "Deutsch lernen",
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "امتحان جوته",
+    "Goethe-Zertifikat",
+    "كورس ألماني",
+  ],
 };
 
 // The two things a search engine should read off the front page: what the site
@@ -26,7 +42,8 @@ const STRUKTURDATEN = {
   "@graph": [
     {
       "@type": "Course",
-      name: "PrüFit — تعلّم الألمانية من A1 إلى C1 مع تدريب على امتحان جوته",
+      name: "PrüFit — منصة تعلم الألمانية من A1 إلى C1 مع تدريب على امتحان جوته",
+      alternateName: ["بروفيت", "بروفت", "PrufFit"],
       description:
         "مسار دروس للألمانية من A1 إلى C1 بشرح عربي: كلمات بصوتها، حوارات مترجمة، قواعد، وتمارين، مع تدريب على ترتيب امتحان جوته وأقسامه الأربعة.",
       inLanguage: "ar",
@@ -34,6 +51,7 @@ const STRUKTURDATEN = {
       provider: {
         "@type": "EducationalOrganization",
         name: "PrüFit",
+        alternateName: ["بروفيت", "بروفت", "PrufFit"],
         url: "https://pruffit.vercel.app",
       },
       hasCourseInstance: [
@@ -183,7 +201,7 @@ export default function HomePage() {
         <section className="home-hero">
           <div className="home-hero-text">
             <h1 className="home-satz">
-              تعلّم الألمانية من A1 إلى C1 بشرح عربي، مع تدريب على امتحان جوته.
+              بروفيت PrüFit — منصة تعلم الألماني من A1 إلى C1، مع تدريب على امتحان جوته.
             </h1>
             <Link href="/kurs/stufe/a1" className="home-start">
               ابدأ الآن
