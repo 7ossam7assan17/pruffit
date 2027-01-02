@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "شروط الاستخدام",
@@ -46,10 +47,8 @@ export default function TermsPage() {
       <p className="mt-2">
         قد نغيّر المحتوى أو الميزات في أي وقت، وقد يتوقف الموقع قليلًا للصيانة. نحاول
         إصلاح أي مشكلة بسرعة، ولا ضمان أن يبقى الموقع يعمل دون انقطاع. إن حدثت مشكلة،
-        كلّمنا الأول على{" "}
-        <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-sky-700 hover:underline">
-          hossam.h.abdullah@gmail.com
-        </a>
+        تواصل معنا أولًا من{" "}
+        <Link href="/support" className="text-sky-700 hover:underline">صفحة الدعم</Link>
         .
       </p>
     </main>

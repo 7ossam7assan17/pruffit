@@ -48,7 +48,6 @@ const ORGANISATION = {
   url: BASE,
   description:
     "منصة عربية لتعلّم اللغة الألمانية من A1 إلى C1 والتحضير لامتحان جوته بشرح عربي.",
-  email: "hossam.h.abdullah@gmail.com",
   telephone: "+201027806877",
   areaServed: "EG",
 };
@@ -164,15 +163,13 @@ export default function AboutPage() {
       <section className="mt-8">
         <h2 className="text-lg font-semibold">التواصل</h2>
         <p className="mt-2">
-          لأي سؤال أو مشكلة:{" "}
-          <a dir="ltr" href="mailto:hossam.h.abdullah@gmail.com" className="text-[var(--green)] underline">
-            hossam.h.abdullah@gmail.com
-          </a>{" "}
-          أو{" "}
+          لأي سؤال أو مشكلة تواصل معنا من{" "}
+          <Link href="/support" className="text-[var(--green)] underline">صفحة الدعم</Link>{" "}
+          داخل المنصة، أو على واتساب{" "}
           <a dir="ltr" href="tel:+201027806877" className="text-[var(--green)] underline">
             01027806877
           </a>
-          ، وهناك أيضًا <Link href="/support" className="text-[var(--green)] underline">صفحة الدعم</Link> داخل المنصة.
+          .
         </p>
       </section>
     </main>
