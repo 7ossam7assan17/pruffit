@@ -40,7 +40,7 @@ export default function PrivacyPage() {
       <h2 className="mt-8 text-lg font-semibold text-slate-900">المدة والحذف</h2>
       <p className="mt-2">
         نحفظ بياناتك طول ما الحساب موجود. إن أردت حذف كل شيء، أرسل طلبك من{" "}
-        <Link href="/support" className="text-sky-700 hover:underline">صفحة الدعم</Link>{" "}
+        <Link href="/support" className="text-sky-700 underline">صفحة الدعم</Link>{" "}
         وسنمسح الحساب والنتائج المرتبطة به. ويمكنك في أي وقت مسح بيانات المتصفح بنفسك.
       </p>
 

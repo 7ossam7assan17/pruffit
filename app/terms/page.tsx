@@ -48,7 +48,7 @@ export default function TermsPage() {
         قد نغيّر المحتوى أو الميزات في أي وقت، وقد يتوقف الموقع قليلًا للصيانة. نحاول
         إصلاح أي مشكلة بسرعة، ولا ضمان أن يبقى الموقع يعمل دون انقطاع. إن حدثت مشكلة،
         تواصل معنا أولًا من{" "}
-        <Link href="/support" className="text-sky-700 hover:underline">صفحة الدعم</Link>
+        <Link href="/support" className="text-sky-700 underline">صفحة الدعم</Link>
         .
       </p>
     </main>
